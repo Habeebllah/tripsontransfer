@@ -39,7 +39,7 @@ export default function ContactUsForm() {
           errorMessage={errors.message}
         />
       </div>
-      <SubmitButton isSubmitting={isSubmitting} className="w-full !py-2">
+      <SubmitButton isSubmitting={isSubmitting} className="w-full">
         Send Message
       </SubmitButton>
     </form>

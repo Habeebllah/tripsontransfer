@@ -14,7 +14,7 @@ import VerifyEmailAddress from "./verify-email-address";
 export default function AuthModal() {
   const searchParams = useSearchParams();
   const query = searchParams.get("query");
-  const { push } = useRouter();
+  const { back } = useRouter();
   const { setStep, step, register, onSubmit, formState, email } = useAuth();
 
   const title =
@@ -55,7 +55,7 @@ export default function AuthModal() {
     <Dialog
       open={query === "auth"}
       onOpenChange={() => {
-        push("/");
+        back();
       }}
     >
       <DialogContent

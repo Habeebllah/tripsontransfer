@@ -248,7 +248,7 @@ export default function page() {
                   </span>
                   <div className="bg-Grey-300 h-[1px] w-2/4 md:w-[139px]" />
                 </div>
-                <BaseButton className="!text-Grey-900 !bg-white !font-semibold">
+                <BaseButton href="?query=auth" className="!text-Grey-900 !bg-white !font-semibold">
                   Sign up
                 </BaseButton>
               </div>
