@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";
 import { Minus, Plus } from "lucide-react";
 import { useState } from "react";
 
-const faqQuestions = [
+export const faqQuestions = [
   {
     id: 1,
     title: "How do I book a transfer?",
@@ -31,7 +31,11 @@ const faqQuestions = [
   },
 ];
 
-export default function Faq() {
+type FaqSectionType = {
+  data?: { id: number; title: string; content: string }[];
+};
+
+export default function Faq({ data = faqQuestions }: FaqSectionType) {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
   const toggleFaq = (id: number) => {
@@ -45,12 +49,12 @@ export default function Faq() {
   return (
     <section id="faq" className="text-Gray-900 w-full bg-white">
       <div className="container py-16">
-        <div className="grid w-full lg:grid-cols-[403px_1fr]">
-          <div className="flex w-full flex-col items-start justify-start gap-3">
-            <h6 className="text-Aqua-300 text-sm font-bold uppercase">
+        <div className="grid w-full gap-6 lg:grid-cols-[403px_1fr]">
+          <div className="flex w-full flex-col items-center justify-center gap-6 lg:items-start lg:justify-start">
+            <h6 className="text-Aqua-300 text-center text-sm font-bold uppercase lg:text-start">
               common questions
             </h6>
-            <h2 className="text-center text-4xl font-bold lg:text-start lg:text-5xl lg:leading-[100%]">
+            <h2 className="text-center text-4xl font-bold lg:text-start lg:text-5xl">
               Frequently asked questions
             </h2>
             <div className="flex-start gap-2">
@@ -68,7 +72,7 @@ export default function Faq() {
                   />
                 </svg>
               </div>
-              <div className="col-start mt-5 gap-1">
+              <div className="col-start gap-1">
                 <h5 className="text-Grey-900 text-base font-bold">
                   Help desk{" "}
                   <span className="bg-Aqua-0 text-Aqua-300 rounded-full px-2 py-1 text-sm">
@@ -82,11 +86,11 @@ export default function Faq() {
             </div>
           </div>
           <div className="col-start ml-auto w-full gap-y-3 lg:max-w-[90%]">
-            {faqQuestions.map((question) => (
+            {data.map((question) => (
               <button
                 key={question.id}
                 onClick={() => toggleFaq(question.id)}
-                className="border-Gray-50 w-full rounded-2xl border p-3 text-start outline-none"
+                className="w-full rounded-2xl border border-[#E7E8EA] p-3 text-start outline-none"
               >
                 <div className="flex w-full items-center justify-between select-none">
                   <h4 className="max-w-[511px] text-base font-semibold md:text-lg">

@@ -2,6 +2,7 @@
 
 import DynamicSwiper from "@/components/ui/swiper/dynamic-swiper";
 import Image from "next/image";
+import { JSX } from "react";
 
 const testimonials = [
   "TripsonTransfer has been a game changer for my frequent business trips. Reliable drivers and transparent pricing every time.",
@@ -12,7 +13,15 @@ const testimonials = [
   "I booked a luxury van for my family vacation. The ride was smooth, on time, and extremely comfortable.",
 ];
 
-export default function Testimony() {
+export default function Testimony({
+  title = (
+    <h2 className="max-w-[305px] text-center text-3xl font-bold md:text-4xl lg:text-5xl">
+      Stories From the Road
+    </h2>
+  ),
+}: {
+  title?: JSX.Element;
+}) {
   return (
     <section className="bg-Aqua-300 text-white">
       <div className="container py-12 md:py-20">
@@ -33,9 +42,7 @@ export default function Testimony() {
               </svg>
               Testimonies
             </h4>
-            <h2 className="max-w-[305px] text-center text-3xl font-bold md:text-4xl lg:text-5xl">
-              Stories From the Road
-            </h2>
+            {title}
           </div>
         </div>
 

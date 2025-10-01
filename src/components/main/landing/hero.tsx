@@ -15,10 +15,10 @@ export default function Hero() {
   const currentTab = searchParams.get("tab") || "ride";
 
   return (
-    <section className="bg-Primary-25 py-16 bg-[url('/images/hero.png')] bg-center bg-no-repeat bg-cover">
+    <section className="bg-Primary-25 bg-[url('/images/hero.png')] bg-cover bg-center bg-no-repeat py-16">
       <div className="container py-16 md:py-24">
         <div className="flex size-full items-center">
-          <div className="col-start w-full max-w-[480px] gap-5 rounded-2xl border bg-[#DDDDDD3D] pt-5 md:p-5 shadow-[2px_4px_8px_0px_#00000014] backdrop-blur-[6px]">
+          <div className="col-start w-full max-w-[480px] gap-5 rounded-2xl border bg-[#DDDDDD3D] pt-5 shadow-[2px_4px_8px_0px_#00000014] backdrop-blur-[6px] md:p-5">
             <div className="flex-between bg-Grey-25 w-full rounded-full p-1">
               {heroTabs.map((tab, idx) => (
                 <button
@@ -35,7 +35,6 @@ export default function Hero() {
                 </button>
               ))}
             </div>
-
             <div className="w-full">
               <RideTab />
             </div>

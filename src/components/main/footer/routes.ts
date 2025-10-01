@@ -3,15 +3,15 @@ export const footerLinks = [
     title: "Service",
     links: [
       {
-        href: "#",
+        href: "/airport-transfer",
         text: "Airport Transfer",
       },
       {
-        href: "#",
+        href: "/vip-transfer",
         text: "VIP Transfer",
       },
       {
-        href: "#",
+        href: "/bus-rental",
         text: "Bus Rental",
       },
     ],
@@ -20,19 +20,19 @@ export const footerLinks = [
     title: "Company",
     links: [
       {
-        href: "#",
+        href: "/destinations",
         text: "Our Destinations",
       },
       {
-        href: "#",
+        href: "/drivers",
         text: "For Drivers",
       },
       {
-        href: "#",
+        href: "/business",
         text: "For Business",
       },
       {
-        href: "#",
+        href: "/agents",
         text: "For Agents",
       },
     ],
@@ -41,11 +41,11 @@ export const footerLinks = [
     title: "Support",
     links: [
       {
-        href: "#",
+        href: "/contact-us",
         text: "Get Help",
       },
       {
-        href: "#",
+        href: "/faqs",
         text: "FAQ",
       },
     ],
@@ -55,7 +55,7 @@ export const footerLinks = [
     links: [
       {
         text: "Privacy Policy",
-        href: "#",
+        href: "/privacy-policy",
       },
       {
         text: "Service Agreement",

@@ -38,8 +38,8 @@ export default function Why() {
           <div className="col-start gap-6">
             <div className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6">
               <Image src={Why1} alt="icon" />
-              <div className="col-start">
-                <h3 className="text-Grey-90 text-lg font-semibold md:text-xl">
+              <div className="col-start gap-4">
+                <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
                   Reliable Every Time
                 </h3>
                 <p className="text-Grey-500 text-sm font-normal md:text-base">
@@ -50,8 +50,8 @@ export default function Why() {
             </div>
             <div className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6">
               <Image src={Why2} alt="icon" />
-              <div className="col-start">
-                <h3 className="text-Grey-90 text-lg font-semibold md:text-xl">
+              <div className="col-start gap-4">
+                <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
                   Transparent Pricing
                 </h3>
                 <p className="text-Grey-500 text-sm font-normal md:text-base">
@@ -67,8 +67,8 @@ export default function Why() {
           <div className="col-start gap-6">
             <div className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6">
               <Image src={Why3} alt="icon" />
-              <div className="col-start">
-                <h3 className="text-Grey-90 text-lg font-semibold md:text-xl">
+              <div className="col-start gap-4">
+                <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
                   Comfort & Choice
                 </h3>
                 <p className="text-Grey-500 text-sm font-normal md:text-base">
@@ -79,8 +79,8 @@ export default function Why() {
             </div>
             <div className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6">
               <Image src={Why4} alt="icon" />
-              <div className="col-start">
-                <h3 className="text-Grey-90 text-lg font-semibold md:text-xl">
+              <div className="col-start gap-4">
+                <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
                   Safety First Always
                 </h3>
                 <p className="text-Grey-500 text-sm font-normal md:text-base">
