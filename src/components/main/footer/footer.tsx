@@ -11,7 +11,7 @@ export default function Footer() {
     <footer className="text-Grey-900 bg-white px-4 py-12">
       <div className="container !mx-0 md:!mx-auto">
         <div className="grid w-full grid-cols-2 gap-5 pb-14 md:grid-cols-3 lg:grid-cols-6">
-          <div className="flex w-full flex-col items-start justify-start gap-4">
+          <div className="flex w-full flex-col items-start justify-start gap-4 col-span-2 md:col-span-1">
             <h3 className="text-sm font-semibold md:text-lg">Get The App</h3>
             <Image src={Qrcode} alt="qr code" />
             <div className="col-start gap-3">
@@ -40,9 +40,9 @@ export default function Footer() {
             </div>
           ))}
         </div>
-        <div className="border-Grey-100 flex w-full flex-col items-center justify-center border-t py-4 md:flex-row md:justify-between">
+        <div className="border-Grey-100 flex w-full flex-col items-center justify-center border-t gap-3 py-4 md:flex-row md:justify-between">
           <div className="flex flex-wrap items-start justify-start gap-2 md:gap-5 md:flex-nowrap md:items-center md:justify-center">
-            <div>
+            <div className="w-full md:w-fit">
               <CountryChanger />
             </div>
             {socialLinks.map((social, idx) => (
@@ -60,7 +60,7 @@ export default function Footer() {
               </Link>
             ))}
           </div>
-          <p className="text-Grey-600 text-sm font-medium">
+          <p className="text-Grey-600 text-xs md:text-sm font-medium">
             © Tripsontransfer 2025. All Rights Reserved
           </p>
         </div>

@@ -4,6 +4,7 @@ import { cn } from "@/lib/utils";
 import USAFlag from "/public/svgs/flags/usa.svg";
 import Image from "next/image";
 import { useEffect, useState } from "react";
+import Link from "next/link";
 
 export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -46,13 +47,12 @@ export default function Header() {
             <button className="text-Grey-800 hidden text-base font-semibold md:inline-block">
               <Image src={USAFlag} alt="country flag" />
             </button>
-            <button className="text-sm font-semibold md:text-base">
-              <span className="hidden md:inline">Login /</span> Sign up
-            </button>
+            <Link href={"?query=auth"} className="text-xs font-semibold md:text-base truncate">
+              Login / Sign up
+            </Link>
             <button>
               <svg
-                width="28"
-                height="28"
+                className="size-6 -translate-x-3 md:size-8 md:translate-0"
                 viewBox="0 0 28 28"
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"

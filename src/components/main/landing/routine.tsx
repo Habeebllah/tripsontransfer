@@ -38,17 +38,17 @@ export default function Routine() {
   return (
     <section className="w-full">
       <div className="container py-12">
-        <div className="grid w-full lg:grid-cols-[688px_1fr]">
+        <div className="grid w-full gap-8 lg:grid-cols-[688px_1fr]">
           <div className="col-start w-full gap-6">
             {routeData.map((info, idx) => (
               <div
                 key={idx}
-                className="relative flex w-[90%] items-start justify-between gap-5"
+                className="relative flex w-full md:w-[90%] items-start justify-between gap-5"
               >
                 <button
                   onClick={() => toggleInfo(info.id)}
                   className={cn(
-                    "col-start w-full gap-6 rounded-xl border bg-white p-4 text-start md:p-6 lg:max-w-[90%]",
+                    "col-start w-full gap-6 rounded-xl border bg-white p-4 text-start md:p-6 max-w-[90%]",
                     info.id === openInfo ? "border-Aqua-100" : "border-Grey-50",
                   )}
                 >
@@ -62,11 +62,11 @@ export default function Routine() {
                     />
                   )}
                   <div className="col-start">
-                    <h3 className="text-Grey-900 text-xl font-semibold md:text-2xl">
+                    <h3 className="text-Grey-900 text-lg sm:text-xl font-semibold md:text-2xl">
                       {info.title}
                     </h3>
                     {info.id === openInfo && (
-                      <p className="text-Grey-700 text-base font-normal">
+                      <p className="text-Grey-700 text-sm sm:text-base font-normal">
                         {info.content}
                       </p>
                     )}
