@@ -49,12 +49,15 @@
   --color-Primary-100: #73f3a7;
   --color-Primary-200: #51ef91;
   --color-Primary-300: #14e067;
-  --color-Primary-900: #0FA74D;
+  --color-Primary-900: #0fa74d;
 
-  --color-Secondary-900: #1F0F94;
+  --color-Secondary-0: #F4F7FE;
+  --color-Secondary-800: #2612b4;
+  --color-Secondary-900: #1f0f94;
 
-  --color-Grey-10: #FAFAFA;
+  --color-Grey-10: #fafafa;
   --color-Grey-25: #f8f9fb;
+  --color-Grey-30: #eeeeee;
   --color-Grey-50: #eeeff2;
   --color-Grey-100: #dfe1e6;
   --color-Grey-200: #c1c7cf;
