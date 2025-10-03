@@ -1,10 +1,9 @@
 "use client";
+
 import AppLogo from "@/components/ui/app-logo/app-logo";
 import { cn } from "@/lib/utils";
-import USAFlag from "/public/svgs/flags/usa.svg";
-import Image from "next/image";
-import { useEffect, useState } from "react";
-import Link from "next/link";
+import { Suspense, useEffect, useState } from "react";
+import AuthStatus from "./auth-status";
 
 export default function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -44,12 +43,14 @@ export default function Header() {
             <button className="text-Grey-800 hidden text-base font-semibold md:inline-block">
               km
             </button>
-            <button className="text-Grey-800 hidden text-base font-semibold md:inline-block">
-              <Image src={USAFlag} alt="country flag" />
-            </button>
-            <Link href={"?query=auth"} className="text-xs font-semibold md:text-base truncate">
-              Login / Sign up
-            </Link>
+            <Suspense
+              fallback={
+                <div className="bg-Grey-100 size-12 animate-pulse rounded-full" />
+              }
+            >
+              <AuthStatus />
+            </Suspense>
+
             <button>
               <svg
                 className="size-6 -translate-x-3 md:size-8 md:translate-0"

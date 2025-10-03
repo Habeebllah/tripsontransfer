@@ -1,0 +1,110 @@
+"use client";
+
+import { useState } from "react";
+import Link from "next/link";
+import {
+  Popover,
+  PopoverContent,
+  PopoverTrigger,
+} from "@/components/ui/popover";
+import GetUserName from "./get-user-name";
+import Logout from "./logout";
+import { ChevronDown } from "lucide-react";
+
+type UserData = {
+  fullName: string;
+  email: string;
+};
+
+const UserAvatar: React.FC<UserData> = ({ fullName, email }) => {
+  const [isOpen, setIsOpen] = useState(false);
+
+  return (
+    <Popover open={isOpen} onOpenChange={setIsOpen}>
+      <PopoverTrigger asChild>
+        <div className="flex cursor-pointer items-center gap-2">
+          <GetUserName fullName={fullName} className="size-10" />
+          <ChevronDown />
+        </div>
+      </PopoverTrigger>
+      <PopoverContent className="w-[273px] rounded-2xl !px-0 py-3">
+        <div className="flex w-full flex-wrap items-start gap-3 px-4 py-3">
+          <div className="flex flex-col items-start justify-start gap-0.5 text-sm font-normal">
+            <h4 className="text-base font-semibold md:text-lg">{fullName}</h4>
+            <p className="text-Grey-400">{email}</p>
+          </div>
+        </div>
+
+        <Link
+          href="/user/my-orders?authenticated=true"
+          onClick={() => setIsOpen(false)}
+          className="text-Grey-600 hover:text-Secondary-900 flex-start gap-2 px-4 py-3 text-sm font-normal md:text-base"
+        >
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 20 20"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M1.75 5.5V17.5L7 14.5L13 17.5L18.25 14.5V2.5L13 5.5L7 2.5L1.75 5.5Z"
+              stroke="currentColor"
+              strokeWidth="1.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+            <path
+              d="M13 5.5V17.5"
+              stroke="currentColor"
+              strokeWidth="1.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+            <path
+              d="M7 2.5V14.5"
+              stroke="currentColor"
+              strokeWidth="1.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </svg>
+          My Orders
+        </Link>
+        <Link
+          href="/user/profile?authenticated=true"
+          onClick={() => setIsOpen(false)}
+          className="text-Grey-600 hover:text-Secondary-900 flex-start gap-2 px-4 py-3 text-sm font-normal md:text-base"
+        >
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 20 20"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M16 16.75V15.25C16 14.4544 15.6839 13.6913 15.1213 13.1287C14.5587 12.5661 13.7956 12.25 13 12.25H7C6.20435 12.25 5.44129 12.5661 4.87868 13.1287C4.31607 13.6913 4 14.4544 4 15.25V16.75"
+              stroke="currentColor"
+              strokeWidth="1.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+            <path
+              d="M10 9.25C11.6569 9.25 13 7.90685 13 6.25C13 4.59315 11.6569 3.25 10 3.25C8.34315 3.25 7 4.59315 7 6.25C7 7.90685 8.34315 9.25 10 9.25Z"
+              stroke="currentColor"
+              strokeWidth="1.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </svg>
+          Account
+        </Link>
+
+        <Logout />
+      </PopoverContent>
+    </Popover>
+  );
+};
+
+export default UserAvatar;
