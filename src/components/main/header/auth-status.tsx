@@ -1,9 +1,8 @@
 "use client";
 import Link from "next/link";
-import USAFlag from "/public/svgs/flags/usa.svg";
-import Image from "next/image";
 import { useSearchParams } from "next/navigation";
 import UserAvatar from "./user-avatar";
+import LanguageModal from "./modals/language-modal";
 
 export default function AuthStatus() {
   const searchParams = useSearchParams();
@@ -12,9 +11,7 @@ export default function AuthStatus() {
   if (AUTHENTICATED !== "true") {
     return (
       <>
-        <button className="text-Grey-800 hidden text-base font-semibold md:inline-block">
-          <Image src={USAFlag} alt="country flag" />
-        </button>
+        <LanguageModal />
         <Link
           href={"?query=auth"}
           className="truncate text-xs font-semibold md:text-base"
