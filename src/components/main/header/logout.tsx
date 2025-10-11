@@ -130,12 +130,12 @@ const Logout: React.FC = () => {
 
         <div className="bg-Navsidebar border-cardbordercolor my-6 flex w-full flex-col items-start justify-start gap-6 rounded-lg border px-3 py-4 md:flex-row md:items-start md:justify-between">
           <div className="col-start gap-2">
-            <h6 className="text-sm font-medium text-Grey-800">Full name</h6>
-            <h3 className="text-base font-bold text-Grey-500">John doe</h3>
+            <h6 className="text-Grey-800 text-sm font-medium">Full name</h6>
+            <h3 className="text-Grey-500 text-base font-bold">John doe</h3>
           </div>
           <div className="col-start gap-2">
-            <h6 className="text-sm font-medium text-Grey-800">Signed in as</h6>
-            <h3 className="text-base font-bold text-Grey-500">
+            <h6 className="text-Grey-800 text-sm font-medium">Signed in as</h6>
+            <h3 className="text-Grey-500 text-base font-bold">
               habeeb@techllahb.com
             </h3>
           </div>
@@ -144,7 +144,7 @@ const Logout: React.FC = () => {
         <div className="flex flex-col items-start gap-4 md:flex-row md:items-center md:justify-between">
           <label
             htmlFor="remember"
-            className="flex-start gap-2 text-base font-bold text-Grey-500"
+            className="flex-start text-Grey-500 gap-2 text-base font-bold"
           >
             <input
               type="checkbox"
@@ -154,7 +154,7 @@ const Logout: React.FC = () => {
             />
             remember this device
           </label>
-          <span className="text-sm font-medium text-Grey-500">
+          <span className="text-Grey-500 text-sm font-medium">
             last activity: 2 mins ago
           </span>
         </div>
@@ -162,7 +162,7 @@ const Logout: React.FC = () => {
           <DialogClose asChild>
             <Button
               type="button"
-              className="bg-Navsidebar border-cardbordercolor rounded border px-8 py-2"
+              className="bg-white text-Grey-500 border-Grey-100 hover:bg-Grey-25 rounded border px-8 py-2"
             >
               Cancel
             </Button>

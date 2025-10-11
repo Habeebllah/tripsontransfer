@@ -2,7 +2,6 @@
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import UserAvatar from "./user-avatar";
-import LanguageModal from "./modals/language-modal";
 
 export default function AuthStatus() {
   const searchParams = useSearchParams();
@@ -10,15 +9,12 @@ export default function AuthStatus() {
 
   if (AUTHENTICATED !== "true") {
     return (
-      <>
-        <LanguageModal />
-        <Link
-          href={"?query=auth"}
-          className="truncate text-xs font-semibold md:text-base"
-        >
-          Login / Sign up
-        </Link>
-      </>
+      <Link
+        href={"?query=auth"}
+        className="truncate text-xs font-semibold md:text-base"
+      >
+        Login / Sign up
+      </Link>
     );
   }
 

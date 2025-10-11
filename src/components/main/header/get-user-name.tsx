@@ -12,7 +12,7 @@ const GetUserName: React.FC<GetUserNameProps> = ({
   return (
     <div
       className={cn(
-        "flex items-center justify-center rounded-full font-bold text-white",
+        "text-Secondary-900 flex items-center justify-center rounded-full font-bold",
         className,
         getColor(fullName),
       )}

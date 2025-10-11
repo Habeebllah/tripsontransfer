@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import AuthStatus from "./auth-status";
 import CurrencyModal from "./modals/currency-modal";
 import DistanceModal from "./modals/distance-modal";
+import LanguageModal from "./modals/language-modal";
 
 export default function Header() {
   return (
@@ -15,6 +16,7 @@ export default function Header() {
           <div className="flex items-center justify-end gap-5">
             <CurrencyModal />
             <DistanceModal />
+             <LanguageModal />
             <Suspense
               fallback={
                 <div className="bg-Grey-100 size-12 animate-pulse rounded-full" />

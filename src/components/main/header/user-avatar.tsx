@@ -9,7 +9,6 @@ import {
 } from "@/components/ui/popover";
 import GetUserName from "./get-user-name";
 import Logout from "./logout";
-import { ChevronDown } from "lucide-react";
 
 type UserData = {
   fullName: string;
@@ -24,7 +23,6 @@ const UserAvatar: React.FC<UserData> = ({ fullName, email }) => {
       <PopoverTrigger asChild>
         <div className="flex cursor-pointer items-center gap-2">
           <GetUserName fullName={fullName} className="size-10" />
-          <ChevronDown />
         </div>
       </PopoverTrigger>
       <PopoverContent className="w-[273px] rounded-2xl !px-0 py-3">
