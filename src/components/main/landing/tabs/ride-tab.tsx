@@ -18,6 +18,8 @@ export default function RideTab() {
 
   const pickupDate = watch("pickup");
   const pickupTime = watch("time");
+  const adultNumber = watch("adult");
+  const luggageNumber = watch("luggage");
 
   return (
     <div className="col-start w-full gap-5 rounded-xl bg-white p-4">
@@ -51,7 +53,7 @@ export default function RideTab() {
           time={pickupTime}
           onTimeChange={(time) => setValue("time", time)}
           errorMessage={errors.pickup || errors.time}
-          required
+          required={false}
         />
 
         {fields.slice(0, 1).map((field, index) => (
@@ -92,40 +94,109 @@ export default function RideTab() {
             type="button"
             variant="outline"
             onClick={() => append({ date: undefined, time: "" })}
-            className="h-12 w-full"
+            className="h-12 w-full border-dashed"
           >
             Add Return
           </Button>
         )}
+        <div className="grid grid-cols-2 gap-4">
+          <div className="flex flex-col gap-y-1.5">
+            <label htmlFor="passenger" className="text-sm font-medium">
+              Adult
+            </label>
+            <div className="border-Grey-100 bg-Grey-10 flex items-center justify-between rounded-lg border px-2.5">
+              <Button
+                type="button"
+                variant="ghost"
+                onClick={() =>
+                  setValue("adult", Math.max(1, watch("adult") - 1))
+                }
+                className="border-Grey-900 bg-Grey-900 flex-center size-6 rounded-full border p-0 text-white md:size-8"
+                disabled={adultNumber === 1}
+              >
+                <Minus />
+              </Button>
+              <InputField
+                icon={""}
+                type="number"
+                label=""
+                showLabel={false}
+                className="flex-1"
+                containerClassName="flex-center"
+                min={1}
+                inputClassName="!border-none text-center !p-0"
+                {...register("adult", {
+                  valueAsNumber: true,
+                })}
+              />
+              <Button
+                type="button"
+                variant="ghost"
+                onClick={() => setValue("adult", watch("adult") + 1)}
+                className="border-Grey-900 bg-Grey-900 flex-center size-6 rounded-full border p-0 text-white md:size-8"
+              >
+                <Plus />
+              </Button>
+            </div>
+          </div>
+          <InputField
+            icon={""}
+            type="number"
+            label="Children"
+            placeholder="0"
+            min={1}
+            inputClassName="text-center"
+            {...register("children", {
+              valueAsNumber: true,
+            })}
+          />
+          {errors.adult && errors.children && (
+            <p className="text-Red-100 col-span-2 text-xs md:text-sm">
+              Adult and children required
+            </p>
+          )}
+        </div>
 
         <div className="flex flex-col gap-y-1.5">
-          <label htmlFor="passenger" className="text-sm font-medium">
-            Passengers
+          <label htmlFor="luggage" className="text-sm font-medium">
+            Luggage
           </label>
-          <div className="border-Grey-100 bg-Grey-10 flex items-center justify-between rounded-lg border p-2.5">
+          <div className="border-Grey-100 bg-Grey-10 flex items-center justify-between rounded-lg border px-2.5">
             <Button
               type="button"
               variant="ghost"
               onClick={() =>
-                setValue("passenger", Math.max(1, watch("passenger") - 1))
+                setValue("luggage", Math.max(1, watch("luggage") - 1))
               }
-              className="border-Grey-800 flex-center size-8 rounded-full border p-0"
+              className="border-Grey-900 bg-Grey-900 flex-center size-6 rounded-full border p-0 text-white md:size-8"
+              disabled={luggageNumber === 1}
             >
               <Minus />
             </Button>
-            <span className="text-lg font-medium">{watch("passenger")}</span>
+            <InputField
+              icon={""}
+              type="number"
+              label=""
+              showLabel={false}
+              className="flex-1"
+              min={1}
+              inputClassName="!border-none text-center"
+              {...register("luggage", {
+                valueAsNumber: true,
+              })}
+            />
             <Button
               type="button"
               variant="ghost"
-              onClick={() => setValue("passenger", watch("passenger") + 1)}
-              className="border-Grey-800 flex-center size-8 rounded-full border p-0"
+              onClick={() => setValue("luggage", watch("luggage") + 1)}
+              className="border-Grey-900 bg-Grey-900 flex-center size-6 rounded-full border p-0 text-white md:size-8"
             >
               <Plus />
             </Button>
           </div>
-          {errors.passenger && (
+          {errors.luggage && (
             <p className="text-Red-100 text-xs md:text-sm">
-              {errors.passenger.message}
+              {errors.luggage.message}
             </p>
           )}
         </div>

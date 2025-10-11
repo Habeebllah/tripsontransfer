@@ -11,7 +11,7 @@ export default function Why() {
       <div className="container py-12 md:py-20">
         <div className="col-center mb-12 gap-7">
           <div className="col-center w-full gap-5">
-            <h4 className="flex-center text-Aqua-300 text-sm font-medium">
+            <h4 className="flex-center text-Aqua-300 text-sm font-medium shadow-[0px_1px_2px_0px_#0D0D120F] p-1 rounded-md">
               <svg
                 width="21"
                 height="20"

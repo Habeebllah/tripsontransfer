@@ -53,7 +53,7 @@ export default function Page(props: {
 
   return (
     <main>
-      <section className="bg-Primary-25 bg-[url('/images/airport.png')] bg-cover bg-center bg-no-repeat py-16 text-white">
+      <section className="bg-Primary-25 bg-[url('/images/vip.png')] bg-cover bg-no-repeat text-white">
         <div className="container py-16 md:py-24">
           <div className="flex size-full flex-col items-center justify-center gap-6 lg:flex-row lg:items-start lg:justify-between lg:gap-0">
             <div className="col-start text-Grey-900 w-full max-w-[480px] gap-5 rounded-2xl border bg-[#DDDDDD3D] pt-5 shadow-[2px_4px_8px_0px_#00000014] backdrop-blur-[6px] md:p-5">
@@ -266,7 +266,10 @@ export default function Page(props: {
                   </span>
                   <div className="bg-Grey-300 h-[1px] w-2/4 md:w-[139px]" />
                 </div>
-                <BaseButton href="?query=auth" className="!text-Grey-900 !bg-white !font-semibold">
+                <BaseButton
+                  href="?query=auth"
+                  className="!text-Grey-900 !bg-white !font-semibold"
+                >
                   Sign up
                 </BaseButton>
               </div>
@@ -278,7 +281,7 @@ export default function Page(props: {
         <div className="container py-12 md:py-20">
           <div className="col-center mb-12 gap-7">
             <div className="col-center w-full gap-5">
-              <h4 className="flex-center text-Aqua-300 text-sm font-medium">
+              <h4 className="flex-center text-Aqua-300 text-sm font-medium shadow-[0px_1px_2px_0px_#0D0D120F] p-1 rounded-md">
                 <svg
                   width="21"
                   height="20"

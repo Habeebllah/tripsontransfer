@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 export default function page() {
   return (
     <main>
-      <section className="bg-Primary-25 bg-[url('/images/driver.png')] bg-cover bg-center bg-no-repeat py-16 text-white">
+      <section className="bg-Primary-25 bg-[url('/images/driver.png')] bg-cover bg-center bg-no-repeat text-white">
         <div className="container py-16 md:py-24">
           <div className="flex size-full items-center">
             <div className="col-start w-full max-w-[890px] gap-5">
@@ -224,7 +224,10 @@ export default function page() {
                   </span>
                   <div className="bg-Grey-300 h-[1px] w-2/4 md:w-[139px]" />
                 </div>
-                <BaseButton href="?query=auth" className="!text-Grey-900 !bg-white !font-semibold">
+                <BaseButton
+                  href="?query=auth"
+                  className="!text-Grey-900 !bg-white !font-semibold"
+                >
                   Sign up
                 </BaseButton>
               </div>
@@ -237,7 +240,7 @@ export default function page() {
         <div className="container py-12 md:py-20">
           <div className="col-center mb-12 gap-7">
             <div className="col-center w-full gap-5">
-              <h4 className="flex-center text-Aqua-300 text-sm font-medium">
+              <h4 className="flex-center text-Aqua-300 rounded-md p-1 text-sm font-medium shadow-[0px_1px_2px_0px_#0D0D120F]">
                 <svg
                   width="21"
                   height="20"
@@ -327,6 +330,30 @@ export default function page() {
           </h2>
         }
       />
+      <section className="w-full">
+        <div className="container py-12 md:py-16">
+          <div className="border-Grey-100 flex flex-col items-start justify-start gap-6 rounded-xl border p-4 md:flex-row md:items-center md:p-6">
+            <Image
+              src={"/svgs/info.svg"}
+              alt="info icon"
+              width={80}
+              height={80}
+            />
+            <p className="text-Grey-500 text-base font-normal md:text-lg">
+              <span className="text-Grey-900">DISCLAIMER: </span>
+              TripsonTransfer, together with its mobile app, operates as a
+              booking platform that connects passengers with independent
+              transport service providers. All transportation services are
+              delivered directly by these providers to clients and are
+              independent of the TripsonTransfer platform. TripsonTransfer does
+              not control or dictate the terms and conditions under which
+              transport services are offered. Our role is solely that of an
+              intermediary — facilitating the booking process, not delivering
+              the transport services themselves.
+            </p>
+          </div>
+        </div>
+      </section>
     </main>
   );
 }

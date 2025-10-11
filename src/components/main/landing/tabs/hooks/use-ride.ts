@@ -13,9 +13,13 @@ export default function useRide() {
         pickup: undefined,
         time: "",
         return: [],
-        passenger: 1,
+        adult: 1,
+        children: undefined,
+        luggage: 1,
       },
     });
+
+    
 
   const onSubmit = async (data: RideSchemaType) => {
     console.log("🚀 ~ onSubmit ~ data:", data);

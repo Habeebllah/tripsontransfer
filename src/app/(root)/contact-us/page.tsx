@@ -79,7 +79,7 @@ export default function page() {
                 </div>
               </div>
             </div>
-            <div className="w-full rounded-xl bg-Grey-10 px-4 py-6 md:py-10 md:px-6 lg:px-10">
+            <div className="w-full rounded-xl border border-Grey-50 px-4 py-6 md:py-10 md:px-6 lg:px-10">
               <ContactUsForm />
             </div>
           </div>

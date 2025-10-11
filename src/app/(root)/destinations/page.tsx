@@ -47,7 +47,7 @@ export default function Page(props: {
 
   return (
     <main>
-      <section className="bg-Primary-25 bg-[url('/images/agent.png')] bg-cover bg-center bg-no-repeat py-16 text-white">
+      <section className="bg-Primary-25 bg-[url('/images/agent.png')] bg-cover bg-no-repeat text-white">
         <div className="container py-16 md:py-24">
           <div className="flex size-full flex-col items-center justify-center gap-6 lg:flex-row lg:items-start lg:justify-between lg:gap-0">
             <div className="col-start w-full max-w-[690px] gap-5">

@@ -44,7 +44,7 @@ const faqQuestions = [
 export default function page() {
   return (
     <main>
-      <section className="bg-Primary-25 bg-[url('/images/agent.png')] bg-cover bg-center bg-no-repeat py-16 text-white">
+      <section className="bg-Primary-25 bg-[url('/images/agent.png')] bg-cover bg-center bg-no-repeat text-white">
         <div className="container py-16 md:py-24">
           <div className="flex size-full flex-col items-center justify-center gap-6 lg:flex-row lg:items-start lg:justify-between lg:gap-0">
             <div className="col-start w-full max-w-[690px] gap-5">
@@ -58,7 +58,7 @@ export default function page() {
               </p>
             </div>
             <div className="w-full max-w-[480px]">
-              <div className="col-start w-full gap-5 rounded-2xl border bg-[#DDDDDD3D] pt-5 shadow-[2px_4px_8px_0px_#00000014] backdrop-blur-[6px] md:p-5">
+              <div className="col-start w-full gap-5 rounded-2xl border bg-[#DDDDDD3D] py-5 px-2 shadow-[2px_4px_8px_0px_#00000014] backdrop-blur-[6px] md:p-5">
                 <div className="col-start gap-1 px-4 lg:px-0">
                   <h2 className="text-lg font-bold md:text-xl lg:text-2xl">
                     Join Us
@@ -80,7 +80,7 @@ export default function page() {
         <div className="container py-12 md:py-20">
           <div className="col-center mb-12 gap-7">
             <div className="col-center w-full gap-5">
-              <h4 className="flex-center text-Aqua-300 text-sm font-medium">
+              <h4 className="flex-center text-Aqua-300 text-sm font-medium shadow-[0px_1px_2px_0px_#0D0D120F] p-1 rounded-md">
                 <svg
                   width="21"
                   height="20"

@@ -1,3 +1,4 @@
+"use client";
 import Link from "next/link";
 import USAFlag from "/public/svgs/flags/usa.svg";
 import Image from "next/image";

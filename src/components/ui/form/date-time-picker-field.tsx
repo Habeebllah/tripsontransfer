@@ -69,13 +69,13 @@ export default function DateTimePickerField({
           )}
         </label>
       )}
-      <div className="flex flex-col md:flex-row w-full gap-2">
+      <div className="flex w-full flex-col gap-2 md:flex-row">
         <Popover>
           <PopoverTrigger asChild>
             <Button
               variant={"outline"}
               className={cn(
-                "h-12 w-full md:w-[68%] justify-start text-left font-normal",
+                "border-Grey-100 bg-Grey-10 h-12 w-full justify-start text-left font-normal md:w-[68%]",
                 !date && "text-muted-foreground",
                 errorMessage ? "border-Red-100 focus:border-Red-100" : "",
                 inputClassName,
@@ -98,7 +98,7 @@ export default function DateTimePickerField({
         <Select onValueChange={onTimeChange} value={time}>
           <SelectTrigger
             className={cn(
-              "min-h-12 w-full",
+              "min-h-12 w-full  border-Grey-100 bg-Grey-10",
               errorMessage ? "border-Red-100 focus:border-Red-100" : "",
               inputClassName,
             )}

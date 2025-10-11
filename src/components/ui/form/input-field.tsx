@@ -9,6 +9,7 @@ type InputFieldProps = InputHTMLAttributes<HTMLInputElement> & {
   register?: UseFormRegisterReturn<string>;
   errorMessage?: FieldError;
   inputClassName?: string;
+  containerClassName?: string;
   className?: string;
   showLabel?: boolean;
   required?: boolean;
@@ -23,6 +24,7 @@ export default function InputField({
   register,
   errorMessage,
   type,
+  containerClassName,
   inputClassName,
   className,
   showLabel = true,
@@ -43,7 +45,7 @@ export default function InputField({
           )}
         </label>
       )}
-      <div className="relative h-12">
+      <div className={cn("relative h-12", containerClassName)}>
         {showIcon && (
           <Image
             src={icon}

@@ -13,9 +13,13 @@ export const RideSchema = z.object({
       }),
     )
     .optional(),
-  passenger: z
+  adult: z.number().positive({ message: "Adult must be a positive number" }),
+  children: z
     .number()
-    .positive({ message: "Passenger must be a positive number" }),
+    .positive({ message: "Children must be a positive number" }),
+  luggage: z
+    .number()
+    .positive({ message: "Luggage must be a positive number" }),
 });
 
 export type RideSchemaType = z.infer<typeof RideSchema>;

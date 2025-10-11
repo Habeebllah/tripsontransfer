@@ -19,7 +19,7 @@ export default function Flight() {
       <div className="container py-12">
         <div className="col-center gap-8">
           <h2 className="text-center text-4xl font-bold lg:text-5xl">
-            Our Flight
+            Our fleet of vehicle types
           </h2>
           <div className="mt-5 grid w-full grid-cols-2 gap-8 md:grid-cols-4 lg:grid-cols-5">
             {flightCars.map((car, idx) => (
