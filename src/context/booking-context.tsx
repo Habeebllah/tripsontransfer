@@ -18,6 +18,11 @@ interface BookingContextType {
   luggage: number;
   pickupDate: string;
   pickupTime: string;
+  rideEndsDate: string;
+  rideEndsTime: string;
+  duration: string;
+  deliveryType: string;
+  comment: string;
   setFrom: (from: string) => void;
   setTo: (to: string) => void;
   setVehicleCategory: (category: string) => void;
@@ -27,6 +32,11 @@ interface BookingContextType {
   setLuggage: (luggage: number) => void;
   setPickupDate: (date: string) => void;
   setPickupTime: (time: string) => void;
+  setRideEndsDate: (date: string) => void;
+  setRideEndsTime: (time: string) => void;
+  setDuration: (duration: string) => void;
+  setDeliveryType: (type: string) => void;
+  setComment: (comment: string) => void;
 }
 
 const BookingContext = createContext<BookingContextType | undefined>(undefined);
@@ -45,6 +55,11 @@ export const BookingProvider = ({ children }: { children: ReactNode }) => {
   const [luggage, setLuggage] = useState(0);
   const [pickupDate, setPickupDate] = useState("");
   const [pickupTime, setPickupTime] = useState("");
+  const [rideEndsDate, setRideEndsDate] = useState("");
+  const [rideEndsTime, setRideEndsTime] = useState("");
+  const [duration, setDuration] = useState("");
+  const [deliveryType, setDeliveryType] = useState("");
+  const [comment, setComment] = useState("");
 
   return (
     <BookingContext.Provider
@@ -58,6 +73,11 @@ export const BookingProvider = ({ children }: { children: ReactNode }) => {
         luggage,
         pickupDate,
         pickupTime,
+        rideEndsDate,
+        rideEndsTime,
+        duration,
+        deliveryType,
+        comment,
         setFrom,
         setTo,
         setVehicleCategory,
@@ -67,6 +87,11 @@ export const BookingProvider = ({ children }: { children: ReactNode }) => {
         setLuggage,
         setPickupDate,
         setPickupTime,
+        setRideEndsDate,
+        setRideEndsTime,
+        setDuration,
+        setDeliveryType,
+        setComment,
       }}
     >
       {children}

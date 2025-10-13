@@ -61,8 +61,48 @@ export default function RideTab() {
           errorMessage={errors.to}
           inputClassName="!pr-0"
         />
+        {/* { Mobile } */}
+        <div className="flex size-full items-start gap-5 overflow-x-auto whitespace-nowrap md:hidden">
+          {vehicleCategories.map((category) => (
+            <div
+              key={category.name}
+              className={cn(
+                "col-start bg-Grey-10 min-w-[120px] cursor-pointer gap-2 rounded-lg border py-2",
+                vehicleCategory === category.name
+                  ? "border-Primary-800 ring-Primary-800 ring-1"
+                  : "border-Grey-10",
+              )}
+              onClick={() => handleVehicleSelect(category)}
+            >
+              <div className="col-center w-full gap-3 px-3">
+                <Image
+                  src={category.image}
+                  alt={category.name}
+                  width={80}
+                  height={50}
+                  objectFit="contain"
+                />
+                <div className="col-start text-Grey-900 gap-1 text-sm">
+                  <p className="font-medium">{category.name}</p>
+                  <div className="flex items-center gap-1">
+                    <Image src={User} alt="passengers" />
+                    <span>x {category.passengers}</span>
+                    <Image src={BriefCase} alt="icon" />
+                    <span>x {category.luggageCapacity}</span>
+                  </div>
+                </div>
+              </div>
+              <div className="flex-between w-full border-t px-4 pt-1">
+                <p className="text-Grey-400 text-xs font-normal">From</p>
+                <p className="text-Primary-800 text-sm font-semibold">
+                  ${category.basePrice}
+                </p>
+              </div>
+            </div>
+          ))}
+        </div>
 
-        <div className="grid grid-cols-2 gap-3">
+        <div className="hidden grid-cols-2 gap-3 md:grid">
           {vehicleCategories.map((category) => (
             <div
               key={category.name}
@@ -156,7 +196,7 @@ export default function RideTab() {
             Add Return
           </Button>
         )}
-        <div className="grid grid-cols-3 gap-4">
+        <div className="grid gap-4 md:grid-cols-3">
           <div className="flex flex-col gap-y-1.5">
             <label htmlFor="adult" className="text-sm font-medium">
               Adult

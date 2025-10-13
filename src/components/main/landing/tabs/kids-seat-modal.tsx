@@ -13,6 +13,9 @@ import { Minus, Plus } from "lucide-react";
 import Image from "next/image";
 import { useBooking } from "@/context/booking-context";
 import BaseButton from "@/components/ui/buttons/base-button";
+import Infant from "/public/svgs/infant.svg";
+import Convertable from "/public/svgs/convertable.svg";
+import Booster from "/public/svgs/booster.svg";
 
 interface KidsSeatModalProps {
   children: React.ReactNode;
@@ -50,10 +53,9 @@ export default function KidsSeatModal({ children }: KidsSeatModalProps) {
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
               <Image
-                src="/images/cars/car1.png"
+                className="hidden sm:inline-block"
+                src={Infant}
                 alt="Infant carrier"
-                width={40}
-                height={40}
               />
               <div>
                 <p className="font-medium">Infant carrier</p>
@@ -70,7 +72,9 @@ export default function KidsSeatModal({ children }: KidsSeatModalProps) {
               >
                 <Minus />
               </Button>
-              <span className="w-8 text-center">{infant}</span>
+              <span className="flex-center bg-Grey-10 border-Grey-100 size-12 rounded-lg border text-center">
+                {infant}
+              </span>
               <Button
                 type="button"
                 variant="ghost"
@@ -85,10 +89,9 @@ export default function KidsSeatModal({ children }: KidsSeatModalProps) {
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
               <Image
-                src="/images/cars/car2.png" // Placeholder image
+                className="hidden sm:inline-block"
+                src={Convertable}
                 alt="Convertible seat"
-                width={40}
-                height={40}
               />
               <div>
                 <p className="font-medium">Convertible seat</p>
@@ -105,7 +108,9 @@ export default function KidsSeatModal({ children }: KidsSeatModalProps) {
               >
                 <Minus />
               </Button>
-              <span className="w-8 text-center">{convertible}</span>
+              <span className="flex-center bg-Grey-10 border-Grey-100 size-12 rounded-lg border text-center">
+                {convertible}
+              </span>
               <Button
                 type="button"
                 variant="ghost"
@@ -120,10 +125,9 @@ export default function KidsSeatModal({ children }: KidsSeatModalProps) {
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
               <Image
-                src="/images/cars/car3.png" // Placeholder image
+                className="hidden sm:inline-block"
+                src={Booster}
                 alt="Booster seat"
-                width={40}
-                height={40}
               />
               <div>
                 <p className="font-medium">Booster seat</p>
@@ -140,7 +144,9 @@ export default function KidsSeatModal({ children }: KidsSeatModalProps) {
               >
                 <Minus />
               </Button>
-              <span className="w-8 text-center">{booster}</span>
+              <span className="flex-center bg-Grey-10 border-Grey-100 size-12 rounded-lg border text-center">
+                {booster}
+              </span>
               <Button
                 type="button"
                 variant="ghost"
