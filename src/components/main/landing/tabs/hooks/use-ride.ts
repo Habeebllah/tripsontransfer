@@ -119,7 +119,7 @@ export default function useRide() {
 
   // Update context when form values change
   useEffect(() => {
-    const subscription = watch((value, { name, type }) => {
+    const subscription = watch((value, { name }) => {
       if (name === "from") setFrom(value.from || "");
       if (name === "to") setTo(value.to || "");
       if (name === "adult") setAdults(value.adult || 1);

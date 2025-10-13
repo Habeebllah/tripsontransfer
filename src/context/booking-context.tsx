@@ -20,8 +20,6 @@ interface BookingContextType {
   pickupTime: string;
   rideEndsDate: string;
   rideEndsTime: string;
-  duration: string;
-  deliveryType: string;
   comment: string;
   setFrom: (from: string) => void;
   setTo: (to: string) => void;
@@ -34,8 +32,6 @@ interface BookingContextType {
   setPickupTime: (time: string) => void;
   setRideEndsDate: (date: string) => void;
   setRideEndsTime: (time: string) => void;
-  setDuration: (duration: string) => void;
-  setDeliveryType: (type: string) => void;
   setComment: (comment: string) => void;
 }
 
@@ -52,13 +48,11 @@ export const BookingProvider = ({ children }: { children: ReactNode }) => {
     convertible: 0,
     booster: 0,
   });
-  const [luggage, setLuggage] = useState(0);
+  const [luggage, setLuggage] = useState(1);
   const [pickupDate, setPickupDate] = useState("");
   const [pickupTime, setPickupTime] = useState("");
   const [rideEndsDate, setRideEndsDate] = useState("");
   const [rideEndsTime, setRideEndsTime] = useState("");
-  const [duration, setDuration] = useState("");
-  const [deliveryType, setDeliveryType] = useState("");
   const [comment, setComment] = useState("");
 
   return (
@@ -75,8 +69,6 @@ export const BookingProvider = ({ children }: { children: ReactNode }) => {
         pickupTime,
         rideEndsDate,
         rideEndsTime,
-        duration,
-        deliveryType,
         comment,
         setFrom,
         setTo,
@@ -89,8 +81,6 @@ export const BookingProvider = ({ children }: { children: ReactNode }) => {
         setPickupTime,
         setRideEndsDate,
         setRideEndsTime,
-        setDuration,
-        setDeliveryType,
         setComment,
       }}
     >

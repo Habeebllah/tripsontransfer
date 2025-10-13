@@ -5,6 +5,8 @@ import { useRouter, useSearchParams } from "next/navigation";
 import RideTab from "./tabs/ride-tab";
 import HourTab from "./tabs/hour-tab";
 import DeliveryTab from "./tabs/delivery-tab";
+import { useBooking } from "@/context/booking-context";
+import { MapDisplay } from "./tabs/map-display";
 
 const heroTabs = [
   { tab: "ride", text: "Ride/Km" },
@@ -16,6 +18,9 @@ export default function Hero() {
   const { push } = useRouter();
   const searchParams = useSearchParams();
   const currentTab = searchParams.get("tab") || "ride";
+
+  const { from, to } = useBooking();
+  const isValid = from.length > 0 || to.length > 0;
 
   const renderTabContent = () => {
     switch (currentTab) {
@@ -45,7 +50,7 @@ export default function Hero() {
                   key={idx}
                   onClick={() => push(`?tab=${tab.tab}`)}
                   className={cn(
-                    "rounded-full px-6 py-2 text-xs sm:w-[30%] sm:text-sm md:text-base",
+                    "rounded-full px-4 py-2 text-xs sm:w-[30%] sm:text-sm md:px-6 md:text-base",
                     tab.tab === currentTab
                       ? "bg-Secondary-900 text-white"
                       : "text-Grey-700 bg-transparent",
@@ -57,35 +62,9 @@ export default function Hero() {
             </div>
             <div className="w-full">{renderTabContent()}</div>
           </div>
-          {/* {currentTab === "ride" && <MapDisplay />} */}
+          {isValid && <MapDisplay />}
         </div>
       </div>
     </section>
   );
 }
-
-// function MapDisplay() {
-//   const { from, to } = useBooking();
-
-//   return (
-//     <div className="relative hidden h-[500px] w-full max-w-[600px] rounded-2xl border bg-gray-200 md:block">
-//       <div className="flex-center absolute inset-0 flex-col gap-2 p-4 text-center text-gray-600">
-//         <p className="text-lg font-semibold">Google Map Placeholder</p>
-//         {from && <p>From: {from}</p>}
-//         {to && <p>To: {to}</p>}
-//         {!from && !to && (
-//           <p>
-//             Enter &apos;From&apos; and &apos;To&apos; locations to see them
-//             here.
-//           </p>
-//         )}
-//         <p className="text-sm text-gray-500">
-//           (Full Google Maps integration requires an API key and a dedicated map
-//           library.)
-//         </p>
-//       </div>
-//       {/* Here you would integrate an actual Google Maps component */}
-//       {/* Example: <GoogleMapComponent from={from} to={to} /> */}
-//     </div>
-//   );
-// }

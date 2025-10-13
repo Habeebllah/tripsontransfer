@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { showToast } from "@/lib/toast";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -6,19 +6,20 @@ import { HourSchema, HourSchemaType } from "../schemas";
 import { useBooking } from "@/context/booking-context";
 
 export default function useHour() {
+  const [showEndLocation, setShowEndLocation] = useState(false);
   const { register, handleSubmit, formState, reset, control, setValue, watch } =
     useForm<HourSchemaType>({
       resolver: zodResolver(HourSchema),
       defaultValues: {
         from: "",
+        to: "",
         pickup: undefined,
         time: "",
         rideEndsDate: undefined,
         rideEndsTime: "",
-        duration: "",
         adult: 1,
-        kids: 0,
-        luggage: 0,
+        kids: undefined,
+        luggage: 1,
       },
     });
 
@@ -38,8 +39,9 @@ export default function useHour() {
     setRideEndsDate,
     rideEndsTime,
     setRideEndsTime,
-    duration,
-    setDuration,
+    vehicleCategory,
+    setVehicleCategory,
+    setPrice,
   } = useBooking();
 
   // Sync form values with context
@@ -51,7 +53,6 @@ export default function useHour() {
     setValue("time", pickupTime);
     if (rideEndsDate) setValue("rideEndsDate", new Date(rideEndsDate));
     setValue("rideEndsTime", rideEndsTime);
-    setValue("duration", duration);
     setValue("kids", kids.infant + kids.convertible + kids.booster);
   }, [
     from,
@@ -61,14 +62,13 @@ export default function useHour() {
     pickupTime,
     rideEndsDate,
     rideEndsTime,
-    duration,
     kids,
     setValue,
   ]);
 
   // Update context when form values change
   useEffect(() => {
-    const subscription = watch((value, { name, type }) => {
+    const subscription = watch((value, { name }) => {
       if (name === "from") setFrom(value.from || "");
       if (name === "adult") setAdults(value.adult || 1);
       if (name === "luggage") setLuggage(value.luggage || 0);
@@ -77,7 +77,6 @@ export default function useHour() {
       if (name === "rideEndsDate")
         setRideEndsDate(value.rideEndsDate?.toISOString() || "");
       if (name === "rideEndsTime") setRideEndsTime(value.rideEndsTime || "");
-      if (name === "duration") setDuration(value.duration || "");
     });
     return () => subscription.unsubscribe();
   }, [
@@ -89,8 +88,87 @@ export default function useHour() {
     setPickupTime,
     setRideEndsDate,
     setRideEndsTime,
-    setDuration,
   ]);
+
+  const vehicleCategories = [
+    {
+      name: "Economy",
+      passengers: 3,
+      luggageCapacity: 3,
+      basePrice: 12,
+      image: "/images/cars/car1.png",
+    },
+    {
+      name: "VIP",
+      passengers: 3,
+      luggageCapacity: 3,
+      basePrice: 24,
+      image: "/images/cars/car2.png",
+    },
+    {
+      name: "Comfort",
+      passengers: 4,
+      luggageCapacity: 4,
+      basePrice: 35,
+      image: "/images/cars/car3.png",
+    },
+    {
+      name: "SUV",
+      passengers: 4,
+      luggageCapacity: 4,
+      basePrice: 40,
+      image: "/images/cars/car6.png",
+    },
+    {
+      name: "Business",
+      passengers: 3,
+      luggageCapacity: 3,
+      basePrice: 50,
+      image: "/images/cars/car5.png",
+    },
+    {
+      name: "Van",
+      passengers: 8,
+      luggageCapacity: 6,
+      basePrice: 60,
+      image: "/images/cars/car7.png",
+    },
+    {
+      name: "Premium",
+      passengers: 3,
+      luggageCapacity: 3,
+      basePrice: 150,
+      image: "/images/cars/car4.png",
+    },
+    {
+      name: "Minibus",
+      passengers: 16,
+      luggageCapacity: 16,
+      basePrice: 100,
+      image: "/images/cars/car8.png",
+    },
+    {
+      name: "Bus",
+      passengers: 50,
+      luggageCapacity: 50,
+      basePrice: 150,
+      image: "/images/cars/car9.png",
+    },
+  ];
+
+  const handleDurationSelect = (minutes: number) => {
+    if (pickupTime) {
+      const [hours, mins] = pickupTime.split(":").map(Number);
+      const pickupDateTime = new Date();
+      pickupDateTime.setHours(hours, mins, 0, 0);
+
+      pickupDateTime.setMinutes(pickupDateTime.getMinutes() + minutes);
+
+      const newHours = pickupDateTime.getHours().toString().padStart(2, "0");
+      const newMins = pickupDateTime.getMinutes().toString().padStart(2, "0");
+      setValue("rideEndsTime", `${newHours}:${newMins}`);
+    }
+  };
 
   const handleAdultChange = (change: number) => {
     const newAdults = Math.max(1, adults + change);
@@ -102,6 +180,11 @@ export default function useHour() {
     const newLuggage = Math.max(0, luggage + change);
     setLuggage(newLuggage);
     setValue("luggage", newLuggage);
+  };
+
+  const handleVehicleSelect = (category: (typeof vehicleCategories)[0]) => {
+    setVehicleCategory(category.name);
+    setPrice(category.basePrice);
   };
 
   const totalKidsSeats = kids.infant + kids.convertible + kids.booster;
@@ -120,7 +203,6 @@ export default function useHour() {
       setPickupTime(data.time);
       setRideEndsDate(data.rideEndsDate?.toISOString() || "");
       setRideEndsTime(data.rideEndsTime);
-      setDuration(data.duration);
 
       showToast("Successfully!");
     } catch (error: unknown) {
@@ -150,6 +232,11 @@ export default function useHour() {
     pickupTime,
     rideEndsDate,
     rideEndsTime,
-    duration,
+    vehicleCategories,
+    vehicleCategory,
+    handleVehicleSelect,
+    handleDurationSelect,
+    setShowEndLocation,
+    showEndLocation
   };
 }

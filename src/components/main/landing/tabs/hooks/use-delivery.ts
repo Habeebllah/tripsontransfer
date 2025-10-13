@@ -15,7 +15,6 @@ export default function useDelivery() {
         pickup: undefined,
         time: "",
         comment: "",
-        deliveryType: "",
       },
     });
 
@@ -30,8 +29,6 @@ export default function useDelivery() {
     setPickupTime,
     comment,
     setComment,
-    deliveryType,
-    setDeliveryType,
   } = useBooking();
 
   // Sync form values with context
@@ -41,29 +38,19 @@ export default function useDelivery() {
     if (pickupDate) setValue("pickup", new Date(pickupDate));
     setValue("time", pickupTime);
     setValue("comment", comment);
-    setValue("deliveryType", deliveryType);
-  }, [from, to, pickupDate, pickupTime, comment, deliveryType, setValue]);
+  }, [from, to, pickupDate, pickupTime, comment, setValue]);
 
   // Update context when form values change
   useEffect(() => {
-    const subscription = watch((value, { name, type }) => {
+    const subscription = watch((value, { name }) => {
       if (name === "from") setFrom(value.from || "");
       if (name === "to") setTo(value.to || "");
       if (name === "pickup") setPickupDate(value.pickup?.toISOString() || "");
       if (name === "time") setPickupTime(value.time || "");
       if (name === "comment") setComment(value.comment || "");
-      if (name === "deliveryType") setDeliveryType(value.deliveryType || "");
     });
     return () => subscription.unsubscribe();
-  }, [
-    watch,
-    setFrom,
-    setTo,
-    setPickupDate,
-    setPickupTime,
-    setComment,
-    setDeliveryType,
-  ]);
+  }, [watch, setFrom, setTo, setPickupDate, setPickupTime, setComment]);
 
   const onSubmit = async (data: DeliverySchemaType) => {
     console.log("🚀 ~ onSubmit ~ data:", data);
@@ -73,9 +60,9 @@ export default function useDelivery() {
       setPickupDate(data.pickup?.toISOString() || "");
       setPickupTime(data.time);
       setComment(data.comment || "");
-      setDeliveryType(data.deliveryType);
 
       showToast("Successfully!");
+      reset();
     } catch (error: unknown) {
       let errorMessage = "Something went wrong";
       if (error instanceof Error) {
@@ -98,6 +85,5 @@ export default function useDelivery() {
     pickupDate,
     pickupTime,
     comment,
-    deliveryType,
   };
 }

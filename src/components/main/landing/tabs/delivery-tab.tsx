@@ -16,19 +16,17 @@ export default function DeliveryTab() {
     pickupDate,
     pickupTime,
     comment,
-    deliveryType,
   } = useDelivery();
   const { errors, isSubmitting } = formState;
 
-  const deliveryTypes = [
-    "Document",
-    "Box 10 kg",
-    "Cargo delivery",
-    "Food",
-  ];
+  const deliveryTypes = ["Document", "Box 10 kg", "Cargo delivery", "Food"];
 
   const handleDeliveryTypeSelect = (selectedType: string) => {
-    setValue("deliveryType", selectedType);
+    const currentComment = comment || "";
+    const newComment = currentComment
+      ? `${currentComment}, ${selectedType}`
+      : selectedType;
+    setValue("comment", newComment);
   };
 
   return (
@@ -67,7 +65,7 @@ export default function DeliveryTab() {
         />
 
         <InputField
-          icon={"/svgs/info.svg"}
+          icon={"/svgs/chat.svg"}
           showIcon={true}
           label="Comment"
           placeholder="Please specify weight, dimensions and contents of your deliv..."
@@ -77,33 +75,21 @@ export default function DeliveryTab() {
           inputClassName="!pr-0"
         />
 
-        <div className="flex flex-col gap-y-1.5">
-          <label htmlFor="deliveryType" className="text-sm font-medium">
-            Delivery Type
-          </label>
-          <div className="flex flex-wrap gap-2">
-            {deliveryTypes.map((type) => (
-              <Button
-                key={type}
-                type="button"
-                variant={deliveryType === type ? "default" : "outline"}
-                onClick={() => handleDeliveryTypeSelect(type)}
-                className={cn(
-                  "flex-grow",
-                  deliveryType === type
-                    ? "bg-Primary-800 text-white"
-                    : "border-Grey-100 bg-Grey-10 text-Grey-900",
-                )}
-              >
-                {type}
-              </Button>
-            ))}
-          </div>
-          {errors.deliveryType && (
-            <p className="text-Red-100 text-xs md:text-sm">
-              {errors.deliveryType.message}
-            </p>
-          )}
+        <div className="flex flex-wrap gap-2">
+          {deliveryTypes.map((type) => (
+            <Button
+              key={type}
+              type="button"
+              variant="outline"
+              onClick={() => handleDeliveryTypeSelect(type)}
+              className={cn(
+                "bg-Grey-10 text-Grey-900 rounded-full",
+                comment === type ? "border-Primary-800" : "border-Grey-100",
+              )}
+            >
+              {type}
+            </Button>
+          ))}
         </div>
 
         <SubmitButton isSubmitting={isSubmitting}>Get Offer</SubmitButton>

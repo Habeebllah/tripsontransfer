@@ -1,6 +1,5 @@
 "use client";
 
-import { useFieldArray } from "react-hook-form";
 import useHour from "./hooks/use-hour";
 import InputField from "@/components/ui/form/input-field";
 import SubmitButton from "@/components/ui/buttons/submit-button";
@@ -18,9 +17,7 @@ export default function HourTab() {
     register,
     onSubmit,
     formState,
-    control,
     setValue,
-    watch,
     handleAdultChange,
     handleLuggageChange,
     totalKidsSeats,
@@ -30,79 +27,15 @@ export default function HourTab() {
     pickupTime,
     rideEndsDate,
     rideEndsTime,
-    duration,
+    vehicleCategory,
+    handleVehicleSelect,
+    handleDurationSelect,
+    vehicleCategories,
+    showEndLocation,
+    setShowEndLocation,
   } = useHour();
   const { errors, isSubmitting } = formState;
-
-  const vehicleCategories = [
-    {
-      name: "Economy",
-      passengers: 3,
-      luggageCapacity: 3,
-      basePrice: 12,
-      image: "/images/cars/car1.png",
-    },
-    {
-      name: "VIP",
-      passengers: 3,
-      luggageCapacity: 3,
-      basePrice: 24,
-      image: "/images/cars/car2.png",
-    },
-    {
-      name: "Comfort",
-      passengers: 4,
-      luggageCapacity: 4,
-      basePrice: 35,
-      image: "/images/cars/car3.png",
-    },
-    {
-      name: "SUV",
-      passengers: 4,
-      luggageCapacity: 4,
-      basePrice: 40,
-      image: "/images/cars/car6.png",
-    },
-    {
-      name: "Business",
-      passengers: 3,
-      luggageCapacity: 3,
-      basePrice: 50,
-      image: "/images/cars/car5.png",
-    },
-    {
-      name: "Van",
-      passengers: 8,
-      luggageCapacity: 6,
-      basePrice: 60,
-      image: "/images/cars/car7.png",
-    },
-    {
-      name: "Premium",
-      passengers: 3,
-      luggageCapacity: 3,
-      basePrice: 150,
-      image: "/images/cars/car4.png",
-    },
-    {
-      name: "Minibus",
-      passengers: 16,
-      luggageCapacity: 16,
-      basePrice: 100,
-      image: "/images/cars/car8.png",
-    },
-    {
-      name: "Bus",
-      passengers: 50,
-      luggageCapacity: 50,
-      basePrice: 150,
-      image: "/images/cars/car9.png",
-    },
-  ];
-
-  const handleDurationSelect = (selectedDuration: string) => {
-    setValue("duration", selectedDuration);
-  };
+  console.log("🚀 ~ HourTab ~ errors:", errors)
 
   return (
     <div className="col-start w-full gap-5 rounded-xl bg-white p-4">
@@ -117,6 +50,40 @@ export default function HourTab() {
           errorMessage={errors.from}
           inputClassName="!pr-0"
         />
+        {showEndLocation && (
+          <div className="flex w-full flex-col items-end justify-end gap-2">
+            <InputField
+              icon={"/svgs/location.svg"}
+              showIcon={true}
+              label="To"
+              placeholder="Address, airport, hotel"
+              type="text"
+              {...register("to")}
+              errorMessage={errors.to}
+              inputClassName="!pr-0"
+              className="w-full"
+            />
+            <Button
+              type="button"
+              variant="outline"
+              onClick={() => setShowEndLocation(false)}
+              className="h-12 w-12 p-0"
+            >
+              X
+            </Button>
+          </div>
+        )}
+
+        {!showEndLocation && (
+          <Button
+            type="button"
+            variant="outline"
+            onClick={() => setShowEndLocation(true)}
+            className="h-12 w-full border-dashed"
+          >
+            End at another location
+          </Button>
+        )}
 
         <div className="flex size-full items-start gap-5 overflow-x-auto whitespace-nowrap md:hidden">
           {vehicleCategories.map((category) => (
@@ -124,11 +91,11 @@ export default function HourTab() {
               key={category.name}
               className={cn(
                 "col-start bg-Grey-10 min-w-[120px] cursor-pointer gap-2 rounded-lg border py-2",
-                // Assuming there's a way to track selected vehicle in useHour, similar to useRide
-                // For now, no active selection state is managed in useHour
-                "border-Grey-10",
+                vehicleCategory === category.name
+                  ? "border-Primary-800 ring-Primary-800 ring-1"
+                  : "border-Grey-10",
               )}
-              // onClick={() => handleVehicleSelect(category)} // No vehicle selection in useHour yet
+              onClick={() => handleVehicleSelect(category)}
             >
               <div className="col-center w-full gap-3 px-3">
                 <Image
@@ -164,10 +131,11 @@ export default function HourTab() {
               key={category.name}
               className={cn(
                 "col-start bg-Grey-10 cursor-pointer gap-2 rounded-lg border py-2",
-                // Assuming there's a way to track selected vehicle in useHour, similar to useRide
-                "border-Grey-10",
+                vehicleCategory === category.name
+                  ? "border-Primary-800 ring-Primary-800 ring-1"
+                  : "border-Grey-10",
               )}
-              // onClick={() => handleVehicleSelect(category)} // No vehicle selection in useHour yet
+              onClick={() => handleVehicleSelect(category)}
             >
               <div className="flex-start w-full gap-3 px-3">
                 <Image
@@ -219,35 +187,23 @@ export default function HourTab() {
           required={false}
         />
 
-        <div className="flex flex-col gap-y-1.5">
-          <label htmlFor="duration" className="text-sm font-medium">
-            Duration
-          </label>
-          <div className="flex gap-2">
-            {["for 30mins", "for 1hour", "for 2hours", "for 3hours"].map(
-              (d) => (
-                <Button
-                  key={d}
-                  type="button"
-                  variant={duration === d ? "default" : "outline"}
-                  onClick={() => handleDurationSelect(d)}
-                  className={cn(
-                    "flex-grow",
-                    duration === d
-                      ? "bg-Primary-800 text-white"
-                      : "border-Grey-100 bg-Grey-10 text-Grey-900",
-                  )}
-                >
-                  {d}
-                </Button>
-              ),
-            )}
-          </div>
-          {errors.duration && (
-            <p className="text-Red-100 text-xs md:text-sm">
-              {errors.duration.message}
-            </p>
-          )}
+        <div className="flex flex-wrap gap-2">
+          {[
+            { label: "for 30mins", value: 30 },
+            { label: "for 1hour", value: 60 },
+            { label: "for 2hours", value: 120 },
+            { label: "for 3hours", value: 180 },
+          ].map((d) => (
+            <Button
+              key={d.label}
+              type="button"
+              variant="outline"
+              onClick={() => handleDurationSelect(d.value)}
+              className="border-Grey-100 bg-Grey-10 text-Grey-900 rounded-full"
+            >
+              {d.label}
+            </Button>
+          ))}
         </div>
 
         <div className="grid gap-4 md:grid-cols-3">
