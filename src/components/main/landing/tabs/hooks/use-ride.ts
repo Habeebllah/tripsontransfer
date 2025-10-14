@@ -1,5 +1,6 @@
 import { useEffect } from "react";
 import { showToast } from "@/lib/toast";
+import { useRouter } from "next/navigation";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { RideSchema, RideSchemaType } from "../schemas";
@@ -162,6 +163,8 @@ export default function useRide() {
     setValue("kids", totalKidsSeats);
   }, [totalKidsSeats, setValue]);
 
+  const { push } = useRouter();
+
   const onSubmit = async (data: RideSchemaType) => {
     console.log("🚀 ~ onSubmit ~ data:", data);
     try {
@@ -175,6 +178,7 @@ export default function useRide() {
       // vehicleCategory and price are already updated by handleVehicleSelect
 
       showToast("Successfully!");
+      push("/my-booking");
       // reset(); // Do not reset form immediately if data is needed for preview
     } catch (error: unknown) {
       let errorMessage = "Something went wrong";

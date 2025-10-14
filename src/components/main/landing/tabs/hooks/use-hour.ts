@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { showToast } from "@/lib/toast";
+import { useRouter } from "next/navigation";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { HourSchema, HourSchemaType } from "../schemas";
@@ -193,6 +194,8 @@ export default function useHour() {
     setValue("kids", totalKidsSeats);
   }, [totalKidsSeats, setValue]);
 
+  const { push } = useRouter();
+
   const onSubmit = async (data: HourSchemaType) => {
     console.log("🚀 ~ onSubmit ~ data:", data);
     try {
@@ -205,6 +208,7 @@ export default function useHour() {
       setRideEndsTime(data.rideEndsTime);
 
       showToast("Successfully!");
+      push("/my-booking");
     } catch (error: unknown) {
       let errorMessage = "Something went wrong";
       if (error instanceof Error) {

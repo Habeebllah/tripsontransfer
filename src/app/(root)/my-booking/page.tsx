@@ -1,0 +1,19 @@
+import AdditionalInfo from "@/components/main/users/my-orders/additional-info";
+import BookingInfo from "@/components/main/users/my-orders/booking-info";
+import { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "My Booking",
+};
+
+export default function page() {
+  return (
+    <main className="container py-8">
+      <section className="grid grid-cols-1 gap-8 lg:grid-cols-2">
+        <BookingInfo />
+
+        <AdditionalInfo />
+      </section>
+    </main>
+  );
+}

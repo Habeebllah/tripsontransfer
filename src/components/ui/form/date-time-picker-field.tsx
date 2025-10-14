@@ -91,6 +91,9 @@ export default function DateTimePickerField({
               selected={date}
               onSelect={onDateChange}
               initialFocus
+              disabled={(date) =>
+                date < new Date(new Date().setHours(0, 0, 0, 0))
+              }
             />
           </PopoverContent>
         </Popover>
@@ -98,7 +101,7 @@ export default function DateTimePickerField({
         <Select onValueChange={onTimeChange} value={time}>
           <SelectTrigger
             className={cn(
-              "min-h-12 w-full  border-Grey-100 bg-Grey-10",
+              "border-Grey-100 bg-Grey-10 min-h-12 w-full",
               errorMessage ? "border-Red-100 focus:border-Red-100" : "",
               inputClassName,
             )}
