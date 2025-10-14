@@ -4,6 +4,7 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { AdditionalInfoSchema, AdditionalInfoSchemaType } from "../schemas";
 import { useBooking } from "@/context/booking-context";
+import { useRouter, useSearchParams } from "next/navigation";
 
 export default function useAdditionalInfo() {
   const { register, handleSubmit, formState, reset, control, setValue, watch } =
@@ -15,6 +16,10 @@ export default function useAdditionalInfo() {
         additionalComment: "",
       },
     });
+
+  const { push } = useRouter();
+  const searchParams = useSearchParams();
+  const AUTHENTICATED = searchParams.get("authenticated");
 
   const {
     flightNumber,
@@ -45,6 +50,12 @@ export default function useAdditionalInfo() {
 
   const onSubmit = async (data: AdditionalInfoSchemaType) => {
     console.log("🚀 ~ onSubmit ~ data:", data);
+
+    if (AUTHENTICATED === "true") {
+      push("/user/offers");
+      return;
+    }
+
     try {
       setFlightNumber(data.flightNumber || "");
       setNameOnSign(data.nameOnSign || "");
