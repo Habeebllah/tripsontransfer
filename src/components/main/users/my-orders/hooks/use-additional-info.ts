@@ -51,8 +51,8 @@ export default function useAdditionalInfo() {
   const onSubmit = async (data: AdditionalInfoSchemaType) => {
     console.log("🚀 ~ onSubmit ~ data:", data);
 
-    if (AUTHENTICATED === "true") {
-      push("/user/offers");
+    if (AUTHENTICATED !== "true") {
+      push("?query=auth");
       return;
     }
 
@@ -62,6 +62,7 @@ export default function useAdditionalInfo() {
       setAdditionalComment(data.additionalComment || "");
 
       showToast("Additional Information Saved Successfully!");
+      push("/user/offers");
     } catch (error: unknown) {
       let errorMessage = "Something went wrong";
       if (error instanceof Error) {
