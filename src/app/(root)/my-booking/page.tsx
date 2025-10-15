@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 export default function page() {
   return (
     <main className="container py-8">
-      <section className="grid grid-cols-1 gap-8 lg:grid-cols-2">
+      <section className="grid grid-cols-1 gap-8 lg:grid-cols-[380px_1fr]">
         <BookingInfo />
 
         <AdditionalInfo />

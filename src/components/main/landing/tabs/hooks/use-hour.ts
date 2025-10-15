@@ -91,7 +91,7 @@ export default function useHour() {
     setRideEndsTime,
   ]);
 
-  const vehicleCategories = [
+  const vehicleCategories: VehicleType[] = [
     {
       name: "Economy",
       passengers: 3,
@@ -241,6 +241,6 @@ export default function useHour() {
     handleVehicleSelect,
     handleDurationSelect,
     setShowEndLocation,
-    showEndLocation
+    showEndLocation,
   };
 }

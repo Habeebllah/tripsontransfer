@@ -18,7 +18,7 @@ const allLanguages: Language[] = [
   { code: "de", name: "Deutsch", flag: "/svgs/flags/germany.svg" },
   { code: "fr", name: "Français", flag: "/svgs/flags/france.svg" },
   { code: "it", name: "Italiano", flag: "/svgs/flags/italy.svg" },
-  { code: "es", name: "Español", flag: "/svgs/flags/portugal.svg" },
+  { code: "es", name: "Español", flag: "/svgs/flags/spain.svg" },
   { code: "pt", name: "Português", flag: "/svgs/flags/portugal.svg" },
 ];
 

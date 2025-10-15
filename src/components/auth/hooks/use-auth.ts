@@ -23,7 +23,7 @@ export default function useAuth() {
     console.log("🚀 ~ useAuth ~ data:", data);
 
     try {
-      handleSuccess("Registered Successfully", push, "/?authenticated=true");
+      handleSuccess("Registered Successfully", push, "?authenticated=true");
       setStep("choose");
     } catch (error) {
       console.log("Something went wrong", error);

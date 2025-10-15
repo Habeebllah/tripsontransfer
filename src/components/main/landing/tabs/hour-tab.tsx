@@ -35,7 +35,7 @@ export default function HourTab() {
     setShowEndLocation,
   } = useHour();
   const { errors, isSubmitting } = formState;
-  console.log("🚀 ~ HourTab ~ errors:", errors)
+  console.log("🚀 ~ HourTab ~ errors:", errors);
 
   return (
     <div className="col-start w-full gap-5 rounded-xl bg-white p-4">
@@ -187,7 +187,7 @@ export default function HourTab() {
           required={false}
         />
 
-        <div className="flex flex-wrap gap-2">
+        <div className="flex flex-wrap gap-5">
           {[
             { label: "for 30mins", value: 30 },
             { label: "for 1hour", value: 60 },

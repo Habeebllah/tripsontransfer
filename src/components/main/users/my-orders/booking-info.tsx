@@ -41,22 +41,22 @@ export default function BookingInfo() {
     : "N/A";
 
   return (
-    <div className="col-start border-Grey-50 w-full gap-5 rounded-xl border bg-white p-4 shadow-md">
-      <div className="border-Grey-50 flex-between w-full border-b pb-2">
-        <h2 className="text-Grey-900 mb-4 text-base font-semibold">
+    <div className="col-start border-Grey-50 w-full gap-5 rounded-xl border bg-white shadow-md">
+      <div className="border-Grey-50 flex-between w-full border-b py-2 px-4">
+        <h2 className="text-Grey-900 text-base font-semibold">
           Your Booking
         </h2>
         <button onClick={() => back()} type="button">
           <Image src={Edit} alt="edit" />
         </button>
       </div>
-      <div className="w-full space-y-4">
+      <div className="w-full space-y-4 p-4">
         <div className="flex-start gap-3">
           <div className="bg-Grey-900 size-4 rounded-full" />
           <div className="flex items-center gap-3">
             <div className="col-start gap-1">
               <span className="text-Grey-400 text-sm">Pickup</span>
-              <p className="md:text-base">{from || "N/A"}</p>
+              <p className="md:text-base max-w-[300px]">{from || "N/A"}</p>
             </div>
           </div>
         </div>
@@ -99,13 +99,13 @@ export default function BookingInfo() {
         )}
 
         <div className="col-start text-Grey-900 w-full gap-2 text-sm font-medium">
-          <div className="flex-start gap-1">
+          <div className="flex-start gap-3">
             <Calendar className="text-Grey-400 size-5" />
             <p>
               {formattedPickupDate} {pickupTime}
             </p>
           </div>
-          <div className="flex-start gap-1">
+          <div className="flex-start gap-3">
             <svg
               width="20"
               height="20"
@@ -143,7 +143,7 @@ export default function BookingInfo() {
               )}
             </p>
           </div>
-          <div className="flex-start gap-1">
+          <div className="flex-start gap-3">
             <svg
               width="20"
               height="20"
@@ -162,12 +162,12 @@ export default function BookingInfo() {
 
             <p>Distance 35 km / 22 Miles</p>
           </div>
-          <div className="flex-start gap-1">
+          <div className="flex-start gap-3">
             <Users className="text-Grey-400 size-5" />
 
             <p>Adult {adults}</p>
           </div>
-          <div className="flex-start gap-1">
+          <div className="flex-start gap-3">
             <Luggage className="text-Grey-400 size-5" />
 
             <p>Luggage {luggage}</p>

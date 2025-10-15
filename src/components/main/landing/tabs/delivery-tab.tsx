@@ -75,7 +75,7 @@ export default function DeliveryTab() {
           inputClassName="!pr-0"
         />
 
-        <div className="flex flex-wrap gap-2">
+        <div className="flex flex-wrap gap-5">
           {deliveryTypes.map((type) => (
             <Button
               key={type}

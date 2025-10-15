@@ -16,7 +16,7 @@ export default function Header() {
           <div className="flex items-center justify-end gap-5">
             <CurrencyModal />
             <DistanceModal />
-             <LanguageModal />
+            <LanguageModal />
             <Suspense
               fallback={
                 <div className="bg-Grey-100 size-12 animate-pulse rounded-full" />

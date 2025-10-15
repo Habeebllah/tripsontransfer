@@ -62,7 +62,7 @@ export default function useAdditionalInfo() {
       setAdditionalComment(data.additionalComment || "");
 
       showToast("Additional Information Saved Successfully!");
-      push("/user/offers");
+      push("/user/offers?authenticated=true");
     } catch (error: unknown) {
       let errorMessage = "Something went wrong";
       if (error instanceof Error) {
