@@ -67,7 +67,7 @@ const UserAvatar: React.FC<UserData> = ({ fullName, email }) => {
               strokeLinejoin="round"
             />
           </svg>
-          My Orders
+          My Rides
         </Link>
         <Link
           href="/user/profile?authenticated=true"

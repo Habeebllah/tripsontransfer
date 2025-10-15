@@ -4,8 +4,10 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { DeliverySchema, DeliverySchemaType } from "../schemas";
 import { useBooking } from "@/context/booking-context";
+import { useRouter } from "next/navigation";
 
 export default function useDelivery() {
+  const { push } = useRouter();
   const { register, handleSubmit, formState, reset, control, setValue, watch } =
     useForm<DeliverySchemaType>({
       resolver: zodResolver(DeliverySchema),
@@ -62,6 +64,7 @@ export default function useDelivery() {
       setComment(data.comment || "");
 
       showToast("Successfully!");
+       push("/my-booking");
       reset();
     } catch (error: unknown) {
       let errorMessage = "Something went wrong";
