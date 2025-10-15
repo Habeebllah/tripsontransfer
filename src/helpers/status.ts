@@ -17,3 +17,10 @@ export const handleSuccess = (
 export const handleError = (message: string) => {
   showToast(message, "error");
 };
+
+export const StatusColorsMap = {
+  cancelled: "bg-Red-0 border border-Red-0 text-Red-100",
+  confirmed: "bg-[#DBEAFE] border border-[#DBEAFE] text-[#1447E6]",
+  "in-progress": "bg-Yellow-0 border border-Yellow-50 text-Yellow-200",
+  completed: "bg-Primary-0 border border-Primary-300 text-Primary-900",
+};

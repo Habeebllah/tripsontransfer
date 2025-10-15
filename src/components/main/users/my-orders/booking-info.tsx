@@ -6,7 +6,7 @@ import User from "/public/svgs/user.svg";
 import BriefCase from "/public/svgs/briefcase.svg";
 import { format } from "date-fns";
 import Edit from "/public/svgs/edit.svg";
-import { Calendar, Luggage, Users } from "lucide-react";
+import { Calendar, Luggage, MoveDown, Users } from "lucide-react";
 import { useRouter } from "next/navigation";
 
 export default function BookingInfo() {
@@ -42,37 +42,38 @@ export default function BookingInfo() {
 
   return (
     <div className="col-start border-Grey-50 w-full gap-5 rounded-xl border bg-white shadow-md">
-      <div className="border-Grey-50 flex-between w-full border-b py-2 px-4">
-        <h2 className="text-Grey-900 text-base font-semibold">
-          Your Booking
-        </h2>
+      <div className="border-Grey-50 flex-between w-full border-b px-4 py-2">
+        <h2 className="text-Grey-900 text-base font-semibold">Your Booking</h2>
         <button onClick={() => back()} type="button">
           <Image src={Edit} alt="edit" />
         </button>
       </div>
       <div className="w-full space-y-4 p-4">
-        <div className="flex-start gap-3">
-          <div className="bg-Grey-900 size-4 rounded-full" />
-          <div className="flex items-center gap-3">
-            <div className="col-start gap-1">
-              <span className="text-Grey-400 text-sm">Pickup</span>
-              <p className="md:text-base max-w-[300px]">{from || "N/A"}</p>
-            </div>
-          </div>
-        </div>
-        {to && (
+        <div className="relative w-full">
           <div className="flex-start gap-3">
-            <div className="col-start gap-2">
-              <div className="bg-Primary-900 size-4 rounded-full" />
-            </div>
+            <div className="bg-Grey-900 size-4 rounded-full" />
             <div className="flex items-center gap-3">
               <div className="col-start gap-1">
-                <span className="text-Grey-400 text-sm">Drop-off</span>
-                <p className="md:text-base">{to || "N/A"}</p>
+                <span className="text-Grey-400 text-sm">Pickup</span>
+                <p className="max-w-[300px] md:text-base">{from || "N/A"}</p>
               </div>
             </div>
           </div>
-        )}
+          <MoveDown className="size-8 absolute top-[35%] -left-2" />
+          {to && (
+            <div className="flex-start gap-3 mt-5">
+              <div className="col-start gap-2">
+                <div className="bg-Primary-900 size-4 rounded-full" />
+              </div>
+              <div className="flex items-center gap-3">
+                <div className="col-start gap-1">
+                  <span className="text-Grey-400 text-sm">Drop-off</span>
+                  <p className="md:text-base">{to || "N/A"}</p>
+                </div>
+              </div>
+            </div>
+          )}
+        </div>
 
         {vehicleCategory && (
           <div className="flex-start bg-Grey-10 w-full gap-3 rounded-lg p-3">
