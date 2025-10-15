@@ -8,8 +8,8 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <main>
-      <section className="w-full py-16">
-        <div className="col-start container mx-auto px-4 py-16 md:py-20">
+      <section className="bg-Grey-10 w-full">
+        <div className="col-start container py-16">
           <h1 className="text-Grey-900 text-3xl font-medium md:text-4xl">
             My Trips
           </h1>

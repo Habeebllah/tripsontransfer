@@ -148,7 +148,7 @@ export default function BookAction() {
             </div>
             <div className="grid w-full grid-cols-2">
               <p className="text-Grey-500 text-base font-medium md:text-lg">
-                Clolor
+                Color
               </p>
               <p className="text-Grey-900 text-base font-bold md:text-lg">
                 Black

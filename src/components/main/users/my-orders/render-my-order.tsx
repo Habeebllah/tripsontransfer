@@ -4,6 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import BaseButton from "@/components/ui/buttons/base-button";
 import { StatusColorsMap } from "@/helpers/status";
 import { cn } from "@/lib/utils";
+import { orders } from "@/mocks/offers";
 import {
   Calendar,
   Car,
@@ -15,56 +16,6 @@ import {
 } from "lucide-react";
 import { useState } from "react";
 
-export const orders = [
-  {
-    id: "BK-2025-001231",
-    status: "Requesting offers",
-    from: "Los Angeles International Airport (LAX)",
-    to: "Union Square Cafe, East 19th Street, New York, NY, USA",
-    date: "1 May 2025, 08:00",
-    passengers: 2,
-    offers: 0,
-  },
-  {
-    id: "BK-2025-001232",
-    status: "Cancelled",
-    from: "New York Marriott Marquis, Broadway",
-    to: "Union Square Cafe, East 19th Street",
-    date: "1 May 2025, 08:00",
-    passengers: 2,
-    offers: 2,
-  },
-  {
-    id: "BK-2025-001233",
-    status: "Confirmed",
-    from: "Los Angeles International Airport (LAX)",
-    to: "316 Golden Beach Drive",
-    date: "1 May 2025, 08:00",
-    passengers: 2,
-    offers: 2,
-    price: 85,
-  },
-  {
-    id: "BK-2025-001234",
-    status: "In-progress",
-    from: "Los Angeles International Airport (LAX)",
-    to: "316 Golden Beach Drive",
-    date: "1 May 2025, 08:00",
-    passengers: 2,
-    offers: 2,
-    price: 85,
-  },
-  {
-    id: "BK-2025-001235",
-    status: "Completed",
-    from: "Los Angeles International Airport (LAX)",
-    to: "316 Golden Beach Drive",
-    date: "1 May 2025, 08:00",
-    passengers: 2,
-    offers: 2,
-    price: 85,
-  },
-];
 
 export default function RenderMyOrder() {
   const [activeTab, setActiveTab] = useState("all");
@@ -80,7 +31,7 @@ export default function RenderMyOrder() {
                 "rounded-xl px-5 py-2 font-normal capitalize md:px-12",
                 activeTab === action
                   ? "bg-Secondary-800 text-white"
-                  : "border-Grey-50 text-Grey-600 border",
+                  : "border-Grey-50 text-Grey-600 border bg-white",
               )}
               onClick={() => setActiveTab(action)}
             >
@@ -98,7 +49,7 @@ export default function RenderMyOrder() {
           >
             <div className="border-Grey-100 flex-between rounded-t-lg border-b px-4 py-3">
               <h6 className="text-Grey-900 flex-start gap-2 text-sm font-normal md:text-base">
-                <span>{order.id}</span>{" "}
+                <span className="w-[120px] truncate sm:w-fit">{order.id}</span>{" "}
                 {order.status.toLocaleLowerCase() !== "requesting offers" && (
                   <Badge
                     className={cn(
@@ -113,14 +64,14 @@ export default function RenderMyOrder() {
                 )}
               </h6>
               {order.status.toLocaleLowerCase() !== "requesting offers" ? (
-                <h3 className="text-Grey-900 text-base font-semibold">
+                <h3 className="text-Grey-900 text-sm font-semibold md:text-base">
                   {order.status.toLocaleLowerCase() === "cancelled" ? "" : "$"}
                   {order.price?.toFixed(2)}
                 </h3>
               ) : (
                 <div className="flex items-center gap-1">
-                  <Clock4 className="text-Aqua-200 size-5" />
-                  <h3 className="text-Grey-900 text-sm font-medium">
+                  <Clock4 className="text-Aqua-200 size-3 sm:size-5" />
+                  <h3 className="text-Grey-900 text-xs font-medium md:text-sm">
                     {order.status}
                   </h3>
                 </div>
@@ -154,7 +105,7 @@ export default function RenderMyOrder() {
                   </div>
                 )}
               </div>
-              <div className="text-Grey-900 flex items-center justify-between text-sm font-medium">
+              <div className="text-Grey-900 mt-4 flex flex-col gap-5 text-sm font-medium md:mt-0 md:flex-row md:items-center md:justify-between">
                 <div className="flex-start gap-5">
                   <div className="flex items-center gap-2">
                     <Calendar className="text-Grey-400 size-4" />
@@ -166,8 +117,8 @@ export default function RenderMyOrder() {
                   </div>
                 </div>
                 <BaseButton
-                  href={`/my-orders/${order.id}?authenticated=true`}
-                  className="!bg-Aqua-200 !w-fit px-4 py-2 text-sm md:px-8"
+                  href={`/user/my-orders/${order.id}?authenticated=true`}
+                  className="!bg-Aqua-200 px-4 py-2 text-sm md:!w-fit md:px-8"
                 >
                   View All Offers {order.offers > 0 && `(${order.offers})`}
                 </BaseButton>
