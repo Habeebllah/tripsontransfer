@@ -14,7 +14,7 @@ export const RideSchema = z.object({
     )
     .optional(),
   adult: z.number().positive({ message: "Adult must be a positive number" }),
-  kids: z.number().positive({ message: "kids must be a positive number" }),
+  kids: z.number().optional(),
   luggage: z
     .number()
     .positive({ message: "Luggage must be a positive number" }),
@@ -28,8 +28,10 @@ export const HourSchema = z.object({
   rideEndsDate: z.date({ required_error: "Ride ends date required" }),
   rideEndsTime: z.string().min(1, { message: "Ride ends time required" }),
   adult: z.number().min(1, { message: "Adult must be at least 1" }),
-  kids: z.number().positive({ message: "kids must be a positive number" }),
-  luggage: z.number().min(1, { message: "Luggage must be a positive number" }),
+  kids: z
+    .number()
+    .optional(),
+  luggage: z.number().min(1, { message: "Luggage must be at least 1" }),
 });
 
 export const DeliverySchema = z.object({
