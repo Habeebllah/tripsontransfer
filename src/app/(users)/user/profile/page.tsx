@@ -1,45 +1,27 @@
-import ProfileTab from "@/components/main/users/profile/profile-tab";
-import AboutMeTab from "@/components/main/users/profile/tabs/about-me/about-me-tab";
-import DeleteAccountTab from "@/components/main/users/profile/tabs/delete-account/delete-account-tab";
-import PaymentTab from "@/components/main/users/profile/tabs/payment/payment-tab";
+import AccountInfo from "@/components/main/users/profile/tabs/account-info/account-info";
+import CarrierNotification from "@/components/main/users/profile/tabs/carrier-notification";
+import DeleteAccount from "@/components/main/users/profile/tabs/delete-account";
+import PassengerNotification from "@/components/main/users/profile/tabs/passenger-notification";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Profile",
+  title: "Profile Settings",
 };
 
-export default async function page({
-  searchParams,
-}: {
-  searchParams: Promise<{ tab?: string }>;
-}) {
-  const params = await searchParams;
-  const currentTab = params.tab || "about-me";
-
-  const renderTabContent = () => {
-    switch (currentTab) {
-      case "about-me":
-        return <AboutMeTab />;
-      case "payment":
-        return <PaymentTab />;
-      case "delete-account":
-        return <DeleteAccountTab />;
-      default:
-        return <AboutMeTab />;
-    }
-  };
-
+export default function page() {
   return (
     <main>
-      <section className="w-full py-16">
-        <div className="col-start container gap-6 py-16 md:py-24">
+      <section className="bg-Grey-10 w-full">
+        <div className="col-start container gap-6 py-12">
           <h1 className="text-Grey-900 text-3xl font-medium md:text-4xl">
-            Profile
+            Settings
           </h1>
-          <div className="grid size-full gap-6 overflow-hidden lg:grid-cols-[283px_1fr] lg:gap-0">
-            <ProfileTab currentTab={currentTab} />
-            <div className="h-full w-full overflow-hidden px-4 pb-8 hover:overflow-x-hidden hover:overflow-y-auto">
-              {renderTabContent()}
+          <div className="grid w-full grid-cols-1 md:grid-cols-2 gap-8">
+            <AccountInfo />
+            <div className="col-start w-full gap-5">
+              <PassengerNotification />
+              <CarrierNotification />
+              <DeleteAccount />
             </div>
           </div>
         </div>

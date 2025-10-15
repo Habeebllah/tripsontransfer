@@ -1,0 +1,27 @@
+import { showToast } from "@/lib/toast";
+import { useForm } from "react-hook-form";
+import { zodResolver } from "@hookform/resolvers/zod";
+import { AccountInfoSchema, AccountInfoSchemaType } from "../../schemas";
+
+export default function useAccountInfo() {
+  const { register, handleSubmit, formState } = useForm<AccountInfoSchemaType>({
+    resolver: zodResolver(AccountInfoSchema),
+    defaultValues: {
+      fullName: "John Doe",
+      email: "johndoe@gmail.com",
+      phoneNumber: "",
+    },
+  });
+
+  const onSubmit = async (data: AccountInfoSchemaType) => {
+    console.log(data);
+    await new Promise((resolve) => setTimeout(resolve, 1000));
+    showToast("User details updated successfully!");
+  };
+
+  return {
+    register,
+    onSubmit: handleSubmit(onSubmit),
+    formState,
+  };
+}
