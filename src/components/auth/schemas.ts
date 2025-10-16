@@ -1,7 +1,9 @@
 import { z } from "zod/v3";
 
-export const EnterOTPSchema = z.object({
-  email: z.string().email({ message: "Invalid email address" }),
+export const AuthSchema = z.object({
+  countryCode: z.string().optional(),
+  email: z.string().optional(),
+  phoneNumber: z.string().optional(),
   otp: z
     .string()
     .nonempty("OTP is required")
@@ -9,4 +11,4 @@ export const EnterOTPSchema = z.object({
     .max(6, "OTP must be 6 digits"),
 });
 
-export type EnterOTPSchemaType = z.infer<typeof EnterOTPSchema>;
+export type AuthSchemaType = z.infer<typeof AuthSchema>;

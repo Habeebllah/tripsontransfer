@@ -1,8 +1,16 @@
 "use client";
 
-import { createContext, use, useState, ReactNode } from "react";
+import { createContext, use, useState, ReactNode, useEffect } from "react";
 
 export type DistanceUnit = "km" | "mi";
+
+interface UserInfo {
+  ip: string;
+  country: string;
+  region: string;
+  city: string;
+}
+
 export type Currency = {
   code: string;
   symbol: string;
@@ -12,7 +20,7 @@ export type Currency = {
 export type Language = {
   code: string;
   name: string;
-  flag: string; // Path to the flag SVG or image
+  flag: string;
 };
 
 interface ApplicationContextType {
@@ -22,6 +30,8 @@ interface ApplicationContextType {
   setCurrency: (currency: Currency) => void;
   language: Language;
   setLanguage: (language: Language) => void;
+  userInfo: UserInfo | null;
+  setUserInfo: (userInfo: UserInfo) => void;
 }
 
 const ApplicationContext = createContext<ApplicationContextType | undefined>(
@@ -38,8 +48,25 @@ export function ApplicationProvider({ children }: { children: ReactNode }) {
   const [language, setLanguage] = useState<Language>({
     code: "en",
     name: "English",
-    flag: "/svgs/flags/usa.svg", // Default to English (USA flag)
+    flag: "/svgs/flags/usa.svg",
   });
+
+  const [userInfo, setUserInfo] = useState<UserInfo | null>(null);
+
+  useEffect(() => {
+    // Fetch user's IP address and location details
+    fetch("https://ipinfo.io/json")
+      .then((response) => response.json())
+      .then((data) => {
+        setUserInfo({
+          ip: data.ip,
+          country: data.country,
+          region: data.region,
+          city: data.city,
+        });
+      })
+      .catch((error) => console.error("Error fetching IP info:", error));
+  }, []);
 
   return (
     <ApplicationContext.Provider
@@ -50,6 +77,8 @@ export function ApplicationProvider({ children }: { children: ReactNode }) {
         setCurrency,
         language,
         setLanguage,
+        userInfo,
+        setUserInfo,
       }}
     >
       {children}

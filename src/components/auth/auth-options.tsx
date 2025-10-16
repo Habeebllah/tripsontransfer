@@ -9,12 +9,12 @@ import { handleSuccess } from "@/helpers/status";
 import { useRouter } from "next/navigation";
 
 interface AuthOptionsProps {
-  setStep: React.Dispatch<React.SetStateAction<"choose" | "verify">>;
+  setStep: React.Dispatch<React.SetStateAction<AuthOption>>;
 }
 
 export default function AuthOptions({ setStep }: AuthOptionsProps) {
   const { push } = useRouter();
-  
+
   return (
     <div className="col-start w-full gap-5">
       <Button
@@ -58,9 +58,7 @@ export default function AuthOptions({ setStep }: AuthOptionsProps) {
       </Button>
       <Button
         className="!border-Grey-100 flex-center !text-Grey-900 relative min-h-12 w-full border !bg-white text-sm font-semibold shadow-[0px_1px_2px_0px_#0D0D120F] disabled:cursor-not-allowed disabled:opacity-90 md:text-base"
-        onClick={() =>
-          handleSuccess("Registered Successfully", push, "?authenticated=true")
-        }
+        onClick={() => setStep("email")}
       >
         <Image
           src={Mail}
@@ -71,7 +69,7 @@ export default function AuthOptions({ setStep }: AuthOptionsProps) {
       </Button>
       <Button
         className="!border-Grey-100 flex-center !text-Grey-900 relative min-h-12 w-full border !bg-white text-sm font-semibold shadow-[0px_1px_2px_0px_#0D0D120F] disabled:cursor-not-allowed disabled:opacity-90 md:text-base"
-        onClick={() => setStep("verify")}
+        onClick={() => setStep("phone")}
       >
         <Image
           src={Phone}

@@ -5,6 +5,7 @@ import { inter } from "../../public/fonts";
 import { Toaster } from "sonner";
 import { Suspense } from "react";
 import AuthModal from "@/components/auth/auth-modal";
+import { ApplicationProvider } from "@/context/application-context";
 
 export const metadata: Metadata = {
   title: {
@@ -22,11 +23,13 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={cn("font-inter antialiased", inter.variable)}>
-        {children}
-        <Suspense>
-          <AuthModal />
-        </Suspense>
-        <Toaster position="top-right" />
+        <ApplicationProvider>
+          {children}
+          <Suspense>
+            <AuthModal />
+          </Suspense>
+          <Toaster position="top-right" />
+        </ApplicationProvider>
       </body>
     </html>
   );

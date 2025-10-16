@@ -9,6 +9,7 @@ type VerifyEmailAddressProps = {
   onSubmit: () => void;
   errors: FieldError | undefined;
   email: string;
+  phoneNumber: string;
 };
 
 export default function VerifyEmailAddress({
@@ -16,6 +17,7 @@ export default function VerifyEmailAddress({
   onSubmit,
   errors,
   email,
+  phoneNumber,
 }: VerifyEmailAddressProps) {
   return (
     <div className="relative z-10 w-full space-y-8">
@@ -24,12 +26,13 @@ export default function VerifyEmailAddress({
           OTP Verification
         </h2>
         <p className="text-Grey-500 max-w-[420px] text-sm font-normal md:text-base">
-          We’ve sent the code to your email, please check it and input the code
+          We’ve sent the code to your {!email ? "Phone number" : "email"},
+          please check it and input the code
         </p>
       </div>
       <form onSubmit={onSubmit} className="space-y-2">
         <InputOTPs register={register} errorMessage={errors} />
-        <ResendCode email={email} />
+        <ResendCode email={email} phoneNumber={phoneNumber} />
       </form>
     </div>
   );

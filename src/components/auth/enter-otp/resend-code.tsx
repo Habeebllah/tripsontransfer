@@ -2,7 +2,7 @@ import { useState } from "react";
 import { showToast } from "@/lib/toast";
 import useTimeLeft from "@/hooks/use-time-left";
 
-export default function ResendCode({}: { email: string }) {
+export default function ResendCode({}: { email: string; phoneNumber: string }) {
   const { timeLeft, setTimeLeft, formatTime } = useTimeLeft(120);
   const [isLoading, setIsLoading] = useState(false);
 

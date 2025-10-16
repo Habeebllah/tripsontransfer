@@ -11,12 +11,24 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { ChevronLeft } from "lucide-react";
 import AuthOptions from "./auth-options";
 import VerifyEmailAddress from "./verify-email-address";
+import SignUpEmail from "./sign-up-email";
+import SignUpPhone from "./sign-up-phone";
 
 export default function AuthModal() {
   const searchParams = useSearchParams();
   const query = searchParams.get("query");
   const { back } = useRouter();
-  const { setStep, step, register, onSubmit, formState, email } = useAuth();
+  const {
+    setStep,
+    step,
+    register,
+    onSubmit,
+    formState,
+    email,
+    phoneNumber,
+    reset,
+    control
+  } = useAuth();
 
   const title =
     step === "choose" ? (
@@ -46,8 +58,27 @@ export default function AuthModal() {
           Login or sign up
         </h3>
       </div>
+    ) : step === "email" || step === "phone" ? (
+      <div className="flex-start gap-3">
+        <button
+          onClick={() => {
+            setStep("choose");
+            reset();
+          }}
+        >
+          <ChevronLeft />
+          <h2 className="text-Grey-900 text-xl font-medium md:text-2xl">
+            Log in or sign up
+          </h2>
+        </button>
+      </div>
     ) : (
-      <button onClick={() => setStep("choose")}>
+      <button
+        onClick={() => {
+          setStep("choose");
+          reset();
+        }}
+      >
         <ChevronLeft />
       </button>
     );
@@ -69,12 +100,32 @@ export default function AuthModal() {
         <div className="w-full">
           {step === "choose" ? (
             <AuthOptions setStep={setStep} />
+          ) : step === "email" ? (
+            <SignUpEmail
+              register={register}
+              onSubmit={() => {
+                setStep("verify");
+              }}
+              errors={formState.errors.email}
+              email={email!}
+            />
+          ) : step === "phone" ? (
+            <SignUpPhone
+              register={register}
+              onSubmit={() => {
+                setStep("verify");
+              }}
+              errors={formState.errors.email}
+              phoneNumber={phoneNumber!}
+              control={control}
+            />
           ) : (
             <VerifyEmailAddress
               register={register("otp")}
               onSubmit={onSubmit}
               errors={formState.errors.otp}
-              email={email}
+              email={email!}
+              phoneNumber={phoneNumber!}
             />
           )}
         </div>
