@@ -6,10 +6,13 @@ import User from "/public/svgs/user.svg";
 import BriefCase from "/public/svgs/briefcase.svg";
 import { format } from "date-fns";
 import Edit from "/public/svgs/edit.svg";
-import { Calendar, Luggage, MoveDown, Users } from "lucide-react";
+import { Baby, Calendar, Luggage, MoveDown, Users } from "lucide-react";
 import { useRouter } from "next/navigation";
 import GuageIcon from "../../icons/guage-icon";
 import DistanceIcon from "../../icons/distance-icon";
+import Infant from "/public/svgs/infant.svg";
+import Convertable from "/public/svgs/convertable.svg";
+import Booster from "/public/svgs/booster.svg";
 
 export default function BookingInfo() {
   const { back } = useRouter();
@@ -24,6 +27,7 @@ export default function BookingInfo() {
     pickupTime,
     rideEndsDate,
     rideEndsTime,
+    kids,
   } = useBooking();
 
   // Placeholder for vehicle image and details - ideally these would come from context or a lookup
@@ -129,6 +133,36 @@ export default function BookingInfo() {
 
             <p>Adult {adults}</p>
           </div>
+          <div className="flex-start gap-3">
+            <Baby className="text-Grey-400 size-5" />
+
+            <p>Kids {kids.infant + kids.convertible + kids.booster}</p>
+          </div>
+          {kids.infant > 0 && (
+            <div className="flex-start gap-3">
+              <Image className="size-5" src={Infant} alt="Infant seat" />
+
+              <p>infant {kids.infant}</p>
+            </div>
+          )}
+          {kids.convertible > 0 && (
+            <div className="flex-start gap-3">
+              <Image
+                className="size-5"
+                src={Convertable}
+                alt="Convertible seat"
+              />
+
+              <p>Convertible {kids.convertible}</p>
+            </div>
+          )}
+          {kids.booster > 0 && (
+            <div className="flex-start gap-3">
+              <Image className="size-5" src={Booster} alt="Infant seat" />
+
+              <p>Booster {kids.booster}</p>
+            </div>
+          )}
           <div className="flex-start gap-3">
             <Luggage className="text-Grey-400 size-5" />
 

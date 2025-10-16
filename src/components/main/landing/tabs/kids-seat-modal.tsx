@@ -39,8 +39,8 @@ export default function KidsSeatModal({ children }: KidsSeatModalProps) {
     setOpen(false);
   };
 
-  const totalKids = infant + convertible + booster;
-  console.log("🚀 ~ KidsSeatModal ~ totalKids:", totalKids);
+  // const totalKids = infant + convertible + booster;
+  // console.log("🚀 ~ KidsSeatModal ~ totalKids:", totalKids);
 
   return (
     <Dialog open={open} onOpenChange={setOpen}>

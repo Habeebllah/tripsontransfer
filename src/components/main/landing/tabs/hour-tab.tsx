@@ -35,7 +35,6 @@ export default function HourTab() {
     setShowEndLocation,
   } = useHour();
   const { errors, isSubmitting } = formState;
-  console.log("🚀 ~ HourTab ~ errors:", errors);
 
   return (
     <div className="col-start w-full gap-5 rounded-xl bg-white p-4">
@@ -165,16 +164,35 @@ export default function HourTab() {
           ))}
         </div>
 
-        <DateTimePickerField
-          name="pickup"
-          label="When to pick up"
-          date={pickupDate ? new Date(pickupDate) : undefined}
-          onDateChange={(date) => setValue("pickup", date as Date)}
-          time={pickupTime}
-          onTimeChange={(time) => setValue("time", time)}
-          errorMessage={errors.pickup || errors.time}
-          required={false}
-        />
+        <div className="relative w-full">
+          <DateTimePickerField
+            name="pickup"
+            label="When to pick up"
+            date={pickupDate ? new Date(pickupDate) : undefined}
+            onDateChange={(date) => setValue("pickup", date as Date)}
+            time={pickupTime}
+            onTimeChange={(time) => setValue("time", time)}
+            errorMessage={errors.pickup || errors.time}
+            required={false}
+          />
+          <Button
+            type="button"
+            variant="outline"
+            className="bg-Grey-25 absolute top-[68%] right-[35%] hidden -translate-y-1/2 md:inline-block"
+            onClick={() => {
+              const now = new Date();
+              const formattedTime = now.toLocaleTimeString("en-US", {
+                hour: "2-digit",
+                minute: "2-digit",
+                hour12: true,
+              });
+              setValue("pickup", now);
+              setValue("time", formattedTime);
+            }}
+          >
+            Now
+          </Button>
+        </div>
 
         <DateTimePickerField
           name="rideEndsDate"

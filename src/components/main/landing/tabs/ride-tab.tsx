@@ -141,17 +141,35 @@ export default function RideTab() {
             </div>
           ))}
         </div>
-
-        <DateTimePickerField
-          name="pickup"
-          label="Pick Up"
-          date={pickupDate ? new Date(pickupDate) : undefined}
-          onDateChange={(date) => setValue("pickup", date as Date)}
-          time={pickupTime}
-          onTimeChange={(time) => setValue("time", time)}
-          errorMessage={errors.pickup || errors.time}
-          required={false}
-        />
+        <div className="relative w-full">
+          <DateTimePickerField
+            name="pickup"
+            label="Pick Up"
+            date={pickupDate ? new Date(pickupDate) : undefined}
+            onDateChange={(date) => setValue("pickup", date as Date)}
+            time={pickupTime}
+            onTimeChange={(time) => setValue("time", time)}
+            errorMessage={errors.pickup || errors.time}
+            required={false}
+          />
+          <Button
+            type="button"
+            variant="outline"
+            className="bg-Grey-25 absolute top-[68%] right-[35%] hidden -translate-y-1/2 md:inline-block"
+            onClick={() => {
+              const now = new Date();
+              const formattedTime = now.toLocaleTimeString("en-US", {
+                hour: "2-digit",
+                minute: "2-digit",
+                hour12: true,
+              });
+              setValue("pickup", now);
+              setValue("time", formattedTime);
+            }}
+          >
+            Now
+          </Button>
+        </div>
 
         {fields.slice(0, 1).map((field, index) => (
           <div
