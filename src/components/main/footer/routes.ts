@@ -72,11 +72,11 @@ export const footerLinks = [
     links: [
       {
         href: "#",
-        text: "1-467-468-9581",
+        text: "+1-431-334-2841",
       },
       {
         href: "#",
-        text: "7882 Rempel Pine, West Jasenmouth 06117-5220",
+        text: "635 St. James Street, Polo Park, Winnipeg, MB R3G 3R4, Canada.",
       },
     ],
   },
