@@ -44,7 +44,7 @@ const generateTimeOptions = () => {
   return times;
 };
 
-const timeOptions = generateTimeOptions();
+export const timeOptions = generateTimeOptions();
 
 export default function DateTimePickerField({
   label,

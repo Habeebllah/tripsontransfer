@@ -5,8 +5,10 @@ import Image from "next/image";
 import User from "/public/svgs/user.svg";
 import BriefCase from "/public/svgs/briefcase.svg";
 import { format } from "date-fns";
+import Chat from "/public/svgs/chat.svg";
 import Edit from "/public/svgs/edit.svg";
-import { Baby, Calendar, Luggage, MoveDown, Users } from "lucide-react";
+import KidSeat from "/public/svgs/kid-seat.svg";
+import { Calendar, Luggage, MoveDown, Users } from "lucide-react";
 import { useRouter } from "next/navigation";
 import GuageIcon from "../../icons/guage-icon";
 import DistanceIcon from "../../icons/distance-icon";
@@ -28,6 +30,7 @@ export default function BookingInfo() {
     rideEndsDate,
     rideEndsTime,
     kids,
+    comment,
   } = useBooking();
 
   // Placeholder for vehicle image and details - ideally these would come from context or a lookup
@@ -134,7 +137,7 @@ export default function BookingInfo() {
             <p>Adult {adults}</p>
           </div>
           <div className="flex-start gap-3">
-            <Baby className="text-Grey-400 size-5" />
+            <Image src={KidSeat} alt="kid-seat icon" />
 
             <p>Kids {kids.infant + kids.convertible + kids.booster}</p>
           </div>
@@ -167,6 +170,11 @@ export default function BookingInfo() {
             <Luggage className="text-Grey-400 size-5" />
 
             <p>Luggage {luggage}</p>
+          </div>
+          <div className="flex-start gap-3">
+            <Image className="size-5" src={Chat} alt="chat seat" />
+
+            <p>{comment || "-"}</p>
           </div>
         </div>
       </div>

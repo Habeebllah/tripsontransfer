@@ -3,7 +3,7 @@
 import useHour from "./hooks/use-hour";
 import InputField from "@/components/ui/form/input-field";
 import SubmitButton from "@/components/ui/buttons/submit-button";
-import DateTimePickerField from "@/components/ui/form/date-time-picker-field";
+import DateTimePickerField, { timeOptions } from "@/components/ui/form/date-time-picker-field";
 import { Button } from "@/components/ui/button";
 import { Minus, Plus } from "lucide-react";
 import Image from "next/image";
@@ -181,13 +181,35 @@ export default function HourTab() {
             className="bg-Grey-25 absolute top-[68%] right-[35%] hidden -translate-y-1/2 md:inline-block"
             onClick={() => {
               const now = new Date();
-              const formattedTime = now.toLocaleTimeString("en-US", {
-                hour: "2-digit",
-                minute: "2-digit",
-                hour12: true,
-              });
+              const currentHour = now.getHours();
+              const currentMinute = now.getMinutes();
+
+              // Find the closest time option
+              let closestTime = timeOptions[0];
+              let minDiff = Infinity;
+
+              for (const option of timeOptions) {
+                const [hourStr, minuteStr] = option.split(":");
+                const optionHour = parseInt(hourStr);
+                const optionMinute = parseInt(minuteStr);
+
+                const diffHour = optionHour - currentHour;
+                const diffMinute = optionMinute - currentMinute;
+
+                // Calculate total minutes difference
+                const totalDiff = diffHour * 60 + diffMinute;
+
+                // We want the closest time, so we take the absolute difference
+                const absTotalDiff = Math.abs(totalDiff);
+
+                if (absTotalDiff < minDiff) {
+                  minDiff = absTotalDiff;
+                  closestTime = option;
+                }
+              }
+
               setValue("pickup", now);
-              setValue("time", formattedTime);
+              setValue("time", closestTime);
             }}
           >
             Now
