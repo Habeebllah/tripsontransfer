@@ -67,17 +67,18 @@ export default function MenuDrawer() {
           <Image src={AppleStore} alt="applestore" />
           <Image src={PlayStore} alt="playstore" />
 
-          <div className="col-start gap-3 px-4 md:px-6">
+          <nav className="col-start gap-3 px-4 md:px-6">
             {menuDrawerLinks.map((link) => (
-              <Link
-                key={link.text}
-                href={link.href}
-                className="hover:text-primary-500 text-base font-medium text-gray-700"
-              >
-                {link.text}
-              </Link>
+              <DrawerClose key={link.text}>
+                <Link
+                  href={link.href}
+                  className="hover:text-primary-500 text-base font-medium text-gray-700"
+                >
+                  {link.text}
+                </Link>
+              </DrawerClose>
             ))}
-          </div>
+          </nav>
         </div>
       </DrawerContent>
     </Drawer>
