@@ -1,6 +1,6 @@
-# Tripson Transfer
+# GetTranzport
 
-Tripson Transfer is a modern web application built with Next.js, designed to provide seamless ride-sharing and delivery services. This platform aims to connect users with reliable drivers for efficient transportation and package delivery.
+GetTranzport is a modern web application built with Next.js, designed to provide seamless ride-sharing and delivery services. This platform aims to connect users with reliable drivers for efficient transportation and package delivery.
 
 ## Features
 

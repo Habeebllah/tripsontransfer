@@ -5,11 +5,11 @@ import Image from "next/image";
 import { JSX } from "react";
 
 const testimonials = [
-  "TripsonTransfer has been a game changer for my frequent business trips. Reliable drivers and transparent pricing every time.",
-  "Booking with TripsonTransfer was seamless. My driver was waiting at JFK, friendly, and the ride into Manhattan was smooth.",
+  "GetTranzport has been a game changer for my frequent business trips. Reliable drivers and transparent pricing every time.",
+  "Booking with GetTranzport was seamless. My driver was waiting at JFK, friendly, and the ride into Manhattan was smooth.",
   "I booked a luxury van for my family vacation. The ride was smooth, on time, and extremely comfortable.",
-  "TripsonTransfer has been a game changer for my frequent business trips. Reliable drivers and transparent pricing every time.",
-  "Booking with TripsonTransfer was seamless. My driver was waiting at JFK, friendly, and the ride into Manhattan was smooth.",
+  "GetTranzport has been a game changer for my frequent business trips. Reliable drivers and transparent pricing every time.",
+  "Booking with GetTranzport was seamless. My driver was waiting at JFK, friendly, and the ride into Manhattan was smooth.",
   "I booked a luxury van for my family vacation. The ride was smooth, on time, and extremely comfortable.",
 ];
 

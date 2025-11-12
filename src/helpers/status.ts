@@ -21,6 +21,7 @@ export const handleError = (message: string) => {
 export const StatusColorsMap = {
   cancelled: "bg-Red-0 border border-Red-0 text-Red-100",
   confirmed: "bg-[#DBEAFE] border border-[#DBEAFE] text-[#1447E6]",
-  "in-progress": "bg-Yellow-0 border border-Yellow-50 text-Yellow-200",
+  "in-progress": "bg-Yellow-0 border border-Yellow-50 text-Yellow-100",
+  pending: "bg-Yellow-0 border border-Yellow-50 text-Yellow-100",
   completed: "bg-Primary-0 border border-Primary-300 text-Primary-900",
 };

@@ -24,7 +24,7 @@ export const menuDrawerLinks = [
     text: "Bus Rental",
   },
   {
-    href: "/car-rental",
+    href: "/drivers",
     text: "Car Rental",
   },
   {
@@ -40,11 +40,11 @@ export const menuDrawerLinks = [
     text: "Privacy Policy",
   },
   {
-    href: "#",
+    href: "/privacy-policy",
     text: "Service Agreement",
   },
   {
-    href: "#",
+    href: "/privacy-policy",
     text: "Terms & Condition",
   },
 ];

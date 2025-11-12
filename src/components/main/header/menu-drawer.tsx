@@ -69,7 +69,7 @@ export default function MenuDrawer() {
 
           <nav className="col-start gap-3 px-4 md:px-6">
             {menuDrawerLinks.map((link) => (
-              <DrawerClose key={link.text}>
+              <DrawerClose key={link.text} asChild>
                 <Link
                   href={link.href}
                   className="hover:text-primary-500 text-base font-medium text-gray-700"

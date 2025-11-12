@@ -9,7 +9,7 @@ export default function BackButton() {
     <button
       onClick={() => back()}
       type="button"
-      className="flex-center size-12 rounded-lg bg-white"
+      className="flex-center size-12 rounded-lg bg-white border border-Grey-10"
     >
       <svg
         width="24"

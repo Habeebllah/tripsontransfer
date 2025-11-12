@@ -294,7 +294,7 @@ export default function Page(props: {
                     strokeLinejoin="round"
                   />
                 </svg>
-                Why Tripsontransfer
+                Why GetTranzport
               </h4>
               <h2 className="max-w-[445px] text-center text-3xl font-bold md:text-4xl lg:text-5xl">
                 Why Choose <br className="hidden lg:block" /> Our Bus Rental
@@ -384,11 +384,11 @@ export default function Page(props: {
             />
             <p className="text-Grey-500 text-base font-normal md:text-lg">
               <span className="text-Grey-900">DISCLAIMER: </span>{" "}
-              TripsonTransfer, together with its mobile app, operates as a
+              GetTranzport, together with its mobile app, operates as a
               booking platform that connects passengers with independent
               transport service providers. All transportation services are
               delivered directly by these providers to clients and are
-              independent of the TripsonTransfer platform. TripsonTransfer does
+              independent of the GetTranzport platform. GetTranzport does
               not control or dictate the terms and conditions under which
               transport services are offered. Our role is solely that of an
               intermediary — facilitating the booking process, not delivering

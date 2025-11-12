@@ -59,11 +59,11 @@ export const footerLinks = [
       },
       {
         text: "Service Agreement",
-        href: "#",
+        href: "/privacy-policy",
       },
       {
         text: "Terms & Conditions",
-        href: "#",
+        href: "/privacy-policy",
       },
     ],
   },

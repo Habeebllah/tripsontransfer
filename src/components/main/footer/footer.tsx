@@ -61,7 +61,7 @@ export default function Footer() {
             ))}
           </div>
           <p className="text-Grey-600 text-xs font-medium md:text-sm">
-            © Tripsontransfer 2025. - owned by 2-Nice Rideshare & Carpooling
+            © GetTranzport 2025. - owned by 2-Nice Rideshare & Carpooling
             Transport Services Inc.
           </p>
         </div>

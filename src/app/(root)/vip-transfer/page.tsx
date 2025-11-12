@@ -53,7 +53,7 @@ export default function Page(props: {
 
   return (
     <main>
-      <section className="bg-Primary-25 bg-[url('/images/vip.png')] bg-cover bg-no-repeat text-white">
+      <section className="bg-Primary-25 bg-[url('/images/vip.png')] bg-cover bg-no-repeat bg-center text-white">
         <div className="container py-16 md:py-24">
           <div className="flex size-full flex-col items-center justify-center gap-6 lg:flex-row lg:items-start lg:justify-between lg:gap-0">
             <div className="col-start text-Grey-900 w-full max-w-[480px] gap-5 rounded-2xl border bg-[#DDDDDD3D] pt-5 shadow-[2px_4px_8px_0px_#00000014] backdrop-blur-[6px] md:p-5">
@@ -63,7 +63,7 @@ export default function Page(props: {
             <div className="col-start w-full max-w-[670px] gap-5">
               <h1 className="text-4xl font-semibold md:text-5xl lg:text-6xl xl:text-7xl">
                 Travel Like a <br className="hidden lg:block" /> VIP with
-                TripsonTransfer
+                GetTranzport
               </h1>
               <p className="text-lg font-normal md:text-xl">
                 First-class vehicles. Discreet chauffeur service. Unmatched{" "}
@@ -297,7 +297,7 @@ export default function Page(props: {
                     strokeLinejoin="round"
                   />
                 </svg>
-                Why Tripsontransfer
+                Why GetTranzport
               </h4>
               <h2 className="max-w-[445px] text-center text-3xl font-bold md:text-4xl lg:text-5xl">
                 Why Choose <br className="hidden lg:block" /> Our VIP Transfer
@@ -388,11 +388,11 @@ export default function Page(props: {
             />
             <p className="text-Grey-500 text-base font-normal md:text-lg">
               <span className="text-Grey-900">DISCLAIMER: </span>{" "}
-              TripsonTransfer, together with its mobile app, operates as a
+              GetTranzport, together with its mobile app, operates as a
               booking platform that connects passengers with independent
               transport service providers. All transportation services are
               delivered directly by these providers to clients and are
-              independent of the TripsonTransfer platform. TripsonTransfer does
+              independent of the GetTranzport platform. GetTranzport does
               not control or dictate the terms and conditions under which
               transport services are offered. Our role is solely that of an
               intermediary — facilitating the booking process, not delivering

@@ -27,7 +27,7 @@ export default function Why() {
                   strokeLinejoin="round"
                 />
               </svg>
-              Why Tripsontransfer
+              Why GetTranzport
             </h4>
             <h2 className="max-w-[405px] text-center text-3xl font-bold md:text-4xl lg:text-5xl">
               Travel Made Simple & Reliable
