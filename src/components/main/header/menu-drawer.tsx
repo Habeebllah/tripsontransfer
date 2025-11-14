@@ -1,3 +1,4 @@
+"use client"
 import {
   Drawer,
   DrawerClose,
@@ -11,9 +12,13 @@ import AppleStore from "/public/svgs/apple-store.svg";
 import PlayStore from "/public/svgs/google-play.svg";
 import Image from "next/image";
 import Link from "next/link";
-import { menuDrawerLinks } from "./routes";
+import { useTranslation } from "react-i18next";
+import { getMenuDrawerLinks } from "./routes";
 
 export default function MenuDrawer() {
+  const { t } = useTranslation();
+  const menuDrawerLinks = getMenuDrawerLinks(t);
+  
   return (
     <Drawer direction="right">
       <DrawerTrigger>

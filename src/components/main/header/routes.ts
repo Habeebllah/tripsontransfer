@@ -1,50 +1,53 @@
-export const menuDrawerLinks = [
+import { TFunction } from "i18next";
+
+export const getMenuDrawerLinks = (t: TFunction) => [
   {
     href: "/destinations",
-    text: "Our destinations",
+    text: t("link_our_destinations"),
   },
   {
     href: "/business",
-    text: "For business",
+    text: t("link_for_business"),
   },
   {
     href: "/agents",
-    text: "For Agent",
+    text: t("link_for_agent"),
   },
   {
     href: "/airport-transfer",
-    text: "Airport Transfer",
+    text: t("link_airport_transfer"),
   },
   {
     href: "/vip-transfer",
-    text: "VIP Transfer",
+    text: t("link_vip_transfer"),
   },
   {
     href: "/bus-rental",
-    text: "Bus Rental",
+    text: t("link_bus_rental"),
   },
   {
     href: "/drivers",
-    text: "Car Rental",
+    text: t("link_car_rental"),
   },
   {
     href: "/faqs",
-    text: "FAQS",
+    text: t("link_faqs"),
   },
   {
     href: "/contact-us",
-    text: "Support",
+    text: t("link_contact_support"),
   },
   {
     href: "/privacy-policy",
-    text: "Privacy Policy",
+    text: t("link_privacy_policy"),
   },
   {
     href: "/privacy-policy",
-    text: "Service Agreement",
+    text: t("link_service_agreement"),
   },
   {
     href: "/privacy-policy",
-    text: "Terms & Condition",
+    text: t("link_terms_and_condition"),
   },
 ];
+

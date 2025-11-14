@@ -10,42 +10,91 @@ import {
 } from "@/components/ui/dialog";
 import Image from "next/image";
 import { useState, useEffect } from "react";
-import { useApplication, Language } from "@/context/application-context";
 import { Search, Check } from "lucide-react";
+import { useTranslation } from "react-i18next";
+import { useRouter, usePathname } from "next/navigation";
+import i18nConfig from "@/i18nConfig";
+import languagesData from "@/utils/languages.json";
+import languageToCountryCodeMap from "@/utils/language-country-map";
 
-const allLanguages: Language[] = [
-  { code: "en", name: "English", flag: "/svgs/flags/usa.svg" },
-  { code: "de", name: "Deutsch", flag: "/svgs/flags/germany.svg" },
-  { code: "fr", name: "Français", flag: "/svgs/flags/france.svg" },
-  { code: "it", name: "Italiano", flag: "/svgs/flags/italy.svg" },
-  { code: "es", name: "Español", flag: "/svgs/flags/spain.svg" },
-  { code: "pt", name: "Português", flag: "/svgs/flags/portugal.svg" },
-];
+interface Language {
+  code: string;
+  name: string;
+}
+
+const allLanguages: Language[] = Object.entries(languagesData).map(
+  ([code, name]) => ({
+    code,
+    name,
+  }),
+);
 
 export default function LanguageModal() {
-  const { language, setLanguage } = useApplication();
+  const { i18n } = useTranslation();
+  const currentLocale = i18n.language;
+  const router = useRouter();
+  const currentPathname = usePathname();
   const [searchTerm, setSearchTerm] = useState("");
-  const [filteredLanguages, setFilteredLanguages] =
-    useState<Language[]>(allLanguages);
+  const initialLanguagesToShow = 10;
+  const [filteredLanguages, setFilteredLanguages] = useState<Language[]>(
+    allLanguages.slice(0, initialLanguagesToShow),
+  );
 
   useEffect(() => {
-    setFilteredLanguages(
-      allLanguages.filter(
-        (l) =>
-          l.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
-          l.code.toLowerCase().includes(searchTerm.toLowerCase()),
-      ),
-    );
+    if (searchTerm) {
+      setFilteredLanguages(
+        allLanguages.filter(
+          (l) =>
+            l.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
+            l.code.toLowerCase().includes(searchTerm.toLowerCase()),
+        ),
+      );
+    } else {
+      setFilteredLanguages(allLanguages.slice(0, initialLanguagesToShow));
+    }
   }, [searchTerm]);
 
-  const handleLanguageChange = (selectedLanguage: Language) => {
-    setLanguage(selectedLanguage);
+  const handleChange = (newLocale: string) => {
+    const days = 30;
+    const date = new Date();
+    date.setTime(date.getTime() + days * 24 * 60 * 60 * 1000);
+    const expires = "; expires=" + date.toUTCString();
+    document.cookie = `NEXT_LOCALE=${newLocale};expires=${expires};path=/`;
+
+    if (
+      currentLocale === i18nConfig.defaultLocale &&
+      !i18nConfig.prefixDefault
+    ) {
+      router.push("/" + newLocale + currentPathname);
+    } else {
+      router.push(
+        currentPathname.replace(`/${currentLocale}`, `/${newLocale}`),
+      );
+    }
+
+    router.refresh();
   };
 
   return (
     <Dialog>
       <DialogTrigger className="hidden text-base font-semibold md:inline-block">
-        <Image src={language.flag} alt="country flag" width={24} height={24} />
+        {currentLocale && (
+          <Image
+            src={`https://purecatamphetamine.github.io/country-flag-icons/3x2/${
+              languageToCountryCodeMap[currentLocale] ||
+              currentLocale.toUpperCase()
+            }.svg`}
+            alt={`${currentLocale} flag`}
+            width={24}
+            height={24}
+            onError={(e) => {
+              e.currentTarget.style.display = "none";
+            }}
+          />
+        )}
+        {!currentLocale && (
+          <span className="text-primary">{currentLocale.toUpperCase()}</span>
+        )}
       </DialogTrigger>
       <DialogContent
         aria-describedby={undefined}
@@ -67,24 +116,40 @@ export default function LanguageModal() {
           />
         </div>
         <div className="w-full p-5 pt-0">
-          {filteredLanguages.map((l) => (
-            <DialogClose
-              key={l.code}
-              className="flex-between w-full cursor-pointer rounded-lg p-2"
-              onClick={() => handleLanguageChange(l)}
-            >
-              <div className="flex items-center gap-2">
-                <Image
-                  src={l.flag}
-                  alt={`${l.name} flag`}
-                  width={24}
-                  height={24}
-                />
-                <span>{l.name}</span>
-              </div>
-              {language.code === l.code && <Check className="size-4" />}
-            </DialogClose>
-          ))}
+          {filteredLanguages.length === 0
+            ? "No result found"
+            : filteredLanguages.map((l) => (
+                <DialogClose
+                  key={l.code}
+                  className="flex-between w-full cursor-pointer rounded-lg p-2"
+                  onClick={() => handleChange(l.code)}
+                >
+                  <div className="flex items-center gap-2">
+                    <Image
+                      src={`https://purecatamphetamine.github.io/country-flag-icons/3x2/${
+                        languageToCountryCodeMap[l.code] || l.code.toUpperCase()
+                      }.svg`}
+                      alt={`${l.name} flag`}
+                      width={24}
+                      height={24}
+                      onError={(e) => {
+                        e.currentTarget.style.display = "none";
+                        const parentDiv = e.currentTarget
+                          .parentNode as HTMLElement;
+                        const textSpan = document.createElement("span");
+                        textSpan.innerText = l.name;
+                        textSpan.style.color = "hsl(var(--primary))";
+                        parentDiv.insertBefore(
+                          textSpan,
+                          e.currentTarget.nextSibling,
+                        );
+                      }}
+                    />
+                    <span>{l.name}</span>
+                  </div>
+                  {currentLocale === l.code && <Check className="size-4" />}
+                </DialogClose>
+              ))}
         </div>
       </DialogContent>
     </Dialog>

@@ -1,4 +1,5 @@
 "use client";
+
 import {
   Dialog,
   DialogTrigger,
@@ -10,6 +11,7 @@ import {
 import { useState, useEffect } from "react";
 import { useApplication, Currency } from "@/context/application-context";
 import { Search, Check } from "lucide-react";
+import { useTranslation } from "react-i18next";
 
 const allCurrencies: Currency[] = [
   { code: "GBP", symbol: "£", name: "Pound Sterling" },
@@ -20,6 +22,7 @@ const allCurrencies: Currency[] = [
 ];
 
 export default function CurrencyModal() {
+  const { t } = useTranslation();
   const { currency, setCurrency } = useApplication();
   const [searchTerm, setSearchTerm] = useState("");
   const [filteredCurrencies, setFilteredCurrencies] =
@@ -49,7 +52,7 @@ export default function CurrencyModal() {
         className="max-h-[98vh] overflow-x-hidden overflow-y-auto !p-0"
       >
         <DialogHeader className="border-Grey-50 border-b p-5">
-          <DialogTitle className="!text-start">Currency</DialogTitle>
+          <DialogTitle className="!text-start">{t("header_currency_title")}</DialogTitle>
         </DialogHeader>
         <div className="relative w-full p-5">
           <Search className="text-muted-foreground absolute top-8 left-8 h-4 w-4" />

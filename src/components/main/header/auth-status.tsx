@@ -2,8 +2,10 @@
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import UserAvatar from "./user-avatar";
+import { useTranslation } from "react-i18next";
 
 export default function AuthStatus() {
+  const { t } = useTranslation();
   const searchParams = useSearchParams();
   const AUTHENTICATED = searchParams.get("authenticated");
 
@@ -13,7 +15,7 @@ export default function AuthStatus() {
         href={"?query=auth"}
         className="truncate text-xs font-semibold md:text-base"
       >
-        Login / Sign up
+        {t("header_auth_title")}
       </Link>
     );
   }
