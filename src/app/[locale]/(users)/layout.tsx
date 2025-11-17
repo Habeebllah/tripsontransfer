@@ -8,10 +8,10 @@ export default function UserLayout({
   children: React.ReactNode;
 }) {
   return (
-      <BookingProvider>
-        <Header />
-        {children}
-        <Footer />
-      </BookingProvider>
+    <BookingProvider>
+      <Header />
+      {children}
+      <Footer />
+    </BookingProvider>
   );
 }

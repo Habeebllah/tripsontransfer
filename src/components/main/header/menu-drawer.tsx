@@ -1,4 +1,4 @@
-"use client"
+"use client";
 import {
   Drawer,
   DrawerClose,
@@ -14,11 +14,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { useTranslation } from "react-i18next";
 import { getMenuDrawerLinks } from "./routes";
+import CarrierLinks from "./carrier/carrier-links";
 
 export default function MenuDrawer() {
   const { t } = useTranslation();
   const menuDrawerLinks = getMenuDrawerLinks(t);
-  
+
   return (
     <Drawer direction="right">
       <DrawerTrigger>
@@ -69,6 +70,7 @@ export default function MenuDrawer() {
           </DrawerTitle>
         </DrawerHeader>
         <div className="col-start h-[90vh] gap-4 overflow-y-auto p-3">
+          <CarrierLinks />
           <Image src={AppleStore} alt="applestore" />
           <Image src={PlayStore} alt="playstore" />
 
@@ -77,7 +79,7 @@ export default function MenuDrawer() {
               <DrawerClose key={link.text} asChild>
                 <Link
                   href={link.href}
-                  className="hover:text-primary-500 text-base font-medium text-gray-700"
+                  className="hover:text-Aqua-300 text-base font-medium text-gray-700"
                 >
                   {link.text}
                 </Link>
