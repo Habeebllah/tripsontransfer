@@ -1,0 +1,119 @@
+import DownIcon from "@/components/icons/down-icon";
+import { Badge } from "@/components/ui/badge";
+import BaseButton from "@/components/ui/buttons/base-button";
+import { StatusColorsMap } from "@/helpers/status";
+import { cn } from "@/lib/utils";
+import { Calendar, Clock4, Luggage, Phone, User, Users } from "lucide-react";
+import React from "react";
+import ChatIcon from "../sidebar/icons/chat-icon";
+
+const RideCard: React.FC<RideCardType> = ({
+  id,
+  status,
+  date,
+  pickupLocation,
+  dropoffLocation,
+}) => {
+  return (
+    <div className="border-Grey-100 rounded-lg border bg-white">
+      <div className="border-Grey-100 flex-between rounded-t-lg border-b px-4 py-3">
+        <h6 className="text-Grey-900 flex-start gap-2 text-sm font-normal md:text-base">
+          <span className="w-[120px] truncate sm:w-fit">{id}</span>{" "}
+          {status.toLocaleLowerCase() !== "requesting offers" && (
+            <Badge
+              className={cn(
+                "rounded-lg px-2 py-1 text-xs font-semibold capitalize",
+                StatusColorsMap[
+                  status.toLowerCase() as keyof typeof StatusColorsMap
+                ],
+              )}
+            >
+              {status}
+            </Badge>
+          )}
+        </h6>
+        {status.toLocaleLowerCase() !== "requesting offers" ? (
+          <h3 className="text-Grey-900 text-sm font-semibold md:text-base">
+            {status.toLocaleLowerCase() === "cancelled" ? "" : "$"}
+            85.00
+          </h3>
+        ) : (
+          <div className="flex items-center gap-1">
+            <Clock4 className="text-Aqua-200 size-3 sm:size-5" />
+            <h3 className="text-Grey-900 text-xs font-medium md:text-sm">
+              {status}
+            </h3>
+          </div>
+        )}
+      </div>
+      <div className="flex-start gap-4 px-5 py-5">
+        <div className="flex flex-col items-center">
+          <div className="flex-center bg-Aqua-300 size-6 rounded-full text-xs font-bold text-white">
+            A
+          </div>
+          <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
+            <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
+          </div>
+          <div className="flex-center bg-Aqua-300 size-6 rounded-full text-xs font-bold text-white">
+            B
+          </div>
+        </div>
+        <div className="col-start flex-1 gap-6">
+          <div>
+            <p className="text-Grey-400 text-sm font-medium">Pickup</p>
+            <p className="text-sm font-normal md:text-base">{pickupLocation}</p>
+          </div>
+          <div className="text-Aqua-300 flex items-center gap-4 text-sm font-semibold" />
+          <div>
+            <p className="text-Grey-400 text-sm font-medium">Drop-off</p>
+            <p className="text-sm font-normal md:text-base">
+              {dropoffLocation}
+            </p>
+          </div>
+        </div>
+      </div>
+      <div className="flex-start gap-5 px-5 py-5 text-sm font-medium">
+        <div className="flex items-center gap-2">
+          <Calendar className="text-Grey-400 size-4" />
+          <span>{date}</span>
+        </div>
+        <div className="flex items-center gap-2">
+          <Users className="text-Grey-400 size-4" />
+          <span>2</span>
+        </div>
+        <div className="flex items-center gap-2">
+          <Luggage className="text-Grey-400 size-4" />
+          <span>Luggage 2</span>
+        </div>
+      </div>
+      <div className="px-5">
+        <BaseButton className="!bg-Grey-900 hover:!bg-Grey-90">
+          View Details
+        </BaseButton>
+      </div>
+      <div className="px-5 py-4">
+        <div className="bg-Grey-10 border-Grey-50 mt-6 flex w-full flex-col items-start justify-start gap-2 rounded-lg border p-4 md:flex-row md:items-center md:justify-between">
+          <div className="flex-start gap-1.5">
+            <User className="text-Grey-400 size-4" />
+            <span className="col-start">
+              <span className="text-Grey-400 text-xs font-medium">
+                Full Name
+              </span>
+              <span className="text-sm font-medium">John Martinez</span>
+            </span>
+          </div>
+          <div className="flex items-center gap-5">
+            <button className="flex-center border-Aqua-25 text-Aqua-300 size-10 rounded-full border bg-white">
+              <Phone className="size-5" />
+            </button>
+            <button className="flex-center border-Grey-100 bg-Aqua-300 size-10 rounded-full border text-white">
+              <ChatIcon />
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default RideCard;

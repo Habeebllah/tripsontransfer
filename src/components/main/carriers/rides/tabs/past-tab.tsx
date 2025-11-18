@@ -1,13 +1,19 @@
 import EmptyUI from "@/components/ui/empty-ui/empty-ui";
+import { pastRideCards } from "@/mocks/offers";
+import RideCard from "../ride-card";
 
 export default function PastTab() {
   return (
-    <div className="col-center min-h-[500px] w-full">
-      <EmptyUI
-        iconSource="/svgs/no-ride.svg"
-        content="No trips yet"
-        className="text-Grey-400 max-w-[170px]"
-      />
+    <div className="space-y-6">
+      {pastRideCards.length === 0 ? (
+        <EmptyUI
+          iconSource="/svgs/no-ride.svg"
+          content="No trips yet"
+          className="text-Grey-400 max-w-[170px]"
+        />
+      ) : (
+        pastRideCards.map((ride, idx) => <RideCard {...ride} key={idx} />)
+      )}
     </div>
   );
 }

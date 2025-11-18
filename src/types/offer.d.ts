@@ -11,3 +11,11 @@ type RequestCardProps = {
   isReturnTrip: boolean;
   newOffer: boolean;
 };
+
+type RideCardType = {
+  id: string;
+  status: string;
+  date: string;
+  pickupLocation: string;
+  dropoffLocation: string;
+};
