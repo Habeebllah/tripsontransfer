@@ -10,15 +10,15 @@ export default function CarrierLayout({
 }) {
   return (
     <SidebarProvider>
-      <div className="h-screen overflow-hidden">
+      <main className="flex flex-col lg:h-screen">
         <Header />
-        <main className="bg-Grey-10 text-grey-900 grid h-full overflow-auto lg:grid-cols-[320px_1fr]">
+        <main className="bg-Grey-10 text-grey-900 grid flex-1 grid-cols-1 lg:grid-cols-[320px_1fr] lg:overflow-hidden">
           <Sidebar />
-          <section className="h-full w-full flex-1 overflow-y-auto pb-20">
+          <section className="h-full w-full flex-1 overflow-y-auto">
             {children}
           </section>
         </main>
-      </div>
+      </main>
       <NewRequestOfferAction />
     </SidebarProvider>
   );

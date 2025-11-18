@@ -1,20 +1,42 @@
-import EmptyUI from "@/components/ui/empty-ui/empty-ui";
 import { Metadata } from "next";
+import ChatList from "@/components/main/carriers/chat/chat-list";
+import ChatWindow from "@/components/main/carriers/chat/chat-window";
+import EmptyUI from "@/components/ui/empty-ui/empty-ui";
+import { use } from "react";
+import { dummyConversations } from "@/mocks/chat";
 
 export const metadata: Metadata = {
   title: "Carrier - Chat",
 };
 
-export default function page() {
+export default function Page(props: {
+  searchParams: Promise<{ chat?: string }>;
+}) {
+  const { chat } = use(props.searchParams);
+  
+  const selectedConversation = dummyConversations.find(
+    (conv) => conv.id === chat,
+  );
+
   return (
-    <section className="bg-white">
-      <div className="col-center h-dvh w-full">
-        <EmptyUI
-          iconSource="/svgs/no-chat.svg"
-          content="No chat history"
-          className="text-Grey-400"
+    <section className="flex w-full bg-white">
+      <ChatList />
+      {selectedConversation ? (
+        <ChatWindow
+          conversationId={selectedConversation.id}
+          chatName={selectedConversation.name}
+          chatDetails={selectedConversation.chatDetails}
+          avatar={selectedConversation.avatar}
         />
-      </div>
+      ) : (
+        <div className="col-center h-full w-2/3">
+          <EmptyUI
+            iconSource="/svgs/no-chat.svg"
+            content="No chat selected"
+            className="text-Grey-400"
+          />
+        </div>
+      )}
     </section>
   );
 }
