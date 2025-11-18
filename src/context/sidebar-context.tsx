@@ -33,7 +33,7 @@ export default function SidebarProvider({
     { name: "Request", href: "/carrier/request", icon: RequestIcon },
     { name: "Rides", href: "/carrier/rides", icon: RideIcon },
     { name: "Chat", href: "/carrier/chat", icon: ChatIcon },
-    { name: "Settings", href: "/user/settings", icon: SettingIcon },
+    { name: "Settings", href: "/user/profile", icon: SettingIcon },
   ];
 
   const [collapsed, setCollapsed] = useState(false);
