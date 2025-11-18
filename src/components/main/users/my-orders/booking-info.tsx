@@ -12,9 +12,9 @@ import { Calendar, Luggage, MoveDown, Users } from "lucide-react";
 import { useRouter } from "next/navigation";
 import GuageIcon from "../../icons/guage-icon";
 import DistanceIcon from "../../icons/distance-icon";
-import Infant from "/public/svgs/infant.svg";
-import Convertable from "/public/svgs/convertable.svg";
-import Booster from "/public/svgs/booster.svg";
+// import Infant from "/public/svgs/infant.svg";
+// import Convertable from "/public/svgs/convertable.svg";
+// import Booster from "/public/svgs/booster.svg";
 
 export default function BookingInfo() {
   const { back } = useRouter();
@@ -141,7 +141,7 @@ export default function BookingInfo() {
 
             <p>Kids {kids.infant + kids.convertible + kids.booster}</p>
           </div>
-          {kids.infant > 0 && (
+          {/* {kids.infant > 0 && (
             <div className="flex-start gap-3">
               <Image className="size-5" src={Infant} alt="Infant seat" />
 
@@ -165,7 +165,7 @@ export default function BookingInfo() {
 
               <p>Booster {kids.booster}</p>
             </div>
-          )}
+          )} */}
           <div className="flex-start gap-3">
             <Luggage className="text-Grey-400 size-5" />
 

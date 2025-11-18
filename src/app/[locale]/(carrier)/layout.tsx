@@ -1,3 +1,4 @@
+import NewRequestOfferAction from "@/components/main/carriers/request/actions/new-request-offer-action";
 import Sidebar from "@/components/main/carriers/sidebar/sidebar";
 import Header from "@/components/main/header/header";
 import SidebarProvider from "@/context/sidebar-context";
@@ -9,13 +10,16 @@ export default function CarrierLayout({
 }) {
   return (
     <SidebarProvider>
-      <Header />
-      <main className="bg-Grey-10 text-grey-900 grid lg:h-screen lg:grid-cols-[320px_1fr]">
-        <Sidebar />
-        <section className="h-full w-full flex-1 overflow-y-auto">
-          {children}
-        </section>
-      </main>
+      <div className="h-screen overflow-hidden">
+        <Header />
+        <main className="bg-Grey-10 text-grey-900 grid h-full overflow-auto lg:grid-cols-[320px_1fr]">
+          <Sidebar />
+          <section className="h-full w-full flex-1 overflow-y-auto pb-20">
+            {children}
+          </section>
+        </main>
+      </div>
+      <NewRequestOfferAction />
     </SidebarProvider>
   );
 }

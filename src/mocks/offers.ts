@@ -94,3 +94,61 @@ export const offers = [
   "/svgs/offers/booster-seat.svg",
   "/svgs/offers/protected-glass.svg",
 ];
+
+export const newRequestData: RequestCardProps[] = [
+  {
+    requestId: "#86HGF5570",
+    date: "Sun 28 Sep",
+    time: "4:41 PM",
+    pickupLocation: "94648 Murphy Wells, Jonstad 15893,Nayasharak Point",
+    dropoffLocation: "94648 Murphy Wells, Jonstad 15893,Nayasharak Point",
+    distance: "41km",
+    duration: "~ 52 Mins",
+    vehicleType: "Economy",
+    passengers: 1,
+    isReturnTrip: false,
+    newOffer: true,
+  },
+  {
+    requestId: "#86HGF5570",
+    date: "Sun 28 Sep",
+    time: "4:41 PM",
+    pickupLocation: "94648 Murphy Wells, Jonstad 15893,Nayasharak Point",
+    dropoffLocation: "94648 Murphy Wells, Jonstad 15893,Nayasharak Point",
+    distance: "41km",
+    duration: "~ 52 Mins",
+    vehicleType: "Comfort",
+    passengers: 1,
+    isReturnTrip: true,
+    newOffer: true,
+  },
+];
+
+export const requestWithMyOfferData: RequestCardProps[] = [
+  {
+    requestId: "#86HGF5570",
+    date: "Sun 28 Sep",
+    time: "4:41 PM",
+    pickupLocation: "94648 Murphy Wells, Jonstad 15893,Nayasharak Point",
+    dropoffLocation: "94648 Murphy Wells, Jonstad 15893,Nayasharak Point",
+    distance: "41km",
+    duration: "~ 52 Mins",
+    vehicleType: "Economy",
+    passengers: 1,
+    isReturnTrip: false,
+    newOffer: false,
+  },
+  {
+    requestId: "#86HGF5570",
+    date: "Sun 28 Sep",
+    time: "4:41 PM",
+    pickupLocation: "94648 Murphy Wells, Jonstad 15893,Nayasharak Point",
+    dropoffLocation: "94648 Murphy Wells, Jonstad 15893,Nayasharak Point",
+    distance: "41km",
+    duration: "~ 52 Mins",
+    vehicleType: "Comfort",
+    passengers: 1,
+    isReturnTrip: true,
+    newOffer: true,
+  },
+];

@@ -1,15 +1,23 @@
 "use client";
 
+import { cn } from "@/lib/utils";
 import { useRouter } from "next/navigation";
 
-export default function BackButton() {
+type BackButtonProps = {
+  className?: string;
+};
+
+export default function BackButton({ className }: BackButtonProps) {
   const { back } = useRouter();
 
   return (
     <button
       onClick={() => back()}
       type="button"
-      className="flex-center size-12 rounded-lg bg-white border border-Grey-10"
+      className={cn(
+        "flex-center border-Grey-10 size-12 rounded-lg border bg-white",
+        className,
+      )}
     >
       <svg
         width="24"
