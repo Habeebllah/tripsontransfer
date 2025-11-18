@@ -9,16 +9,16 @@ export const metadata: Metadata = {
 };
 
 export default function Page(props: {
-  searchParams: Promise<{ tab: "scheduled" | "past" }>;
+  searchParams: Promise<{ tab: "scheduled-rides" | "past-rides" }>;
 }) {
   const { tab } = use(props.searchParams);
-  const currentTab = tab || "scheduled";
+  const currentTab = tab || "scheduled-rides";
 
   const renderUi = () => {
     switch (currentTab) {
-      case "scheduled":
+      case "scheduled-rides":
         return <ScheduledTab />;
-      case "past":
+      case "past-rides":
         return <PastTab />;
       default:
         return <div>Not a valid tab option</div>;

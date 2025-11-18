@@ -14,7 +14,7 @@ const requestsTab = [
   },
   {
     path: "my-request-offer",
-    text: "With my offer",
+    text: "My Offers",
   },
 ];
 

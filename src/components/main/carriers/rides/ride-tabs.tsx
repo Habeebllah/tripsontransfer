@@ -4,17 +4,17 @@ import { cn } from "@/lib/utils";
 import { useRouter } from "next/navigation";
 
 type RideTabsProps = {
-  currentTab: "scheduled" | "past";
+  currentTab: "scheduled-rides" | "past-rides";
 };
 
 const ridesTab = [
   {
-    path: "scheduled",
-    text: "Scheduled",
+    path: "scheduled-rides",
+    text: "Scheduled rides",
   },
   {
-    path: "past",
-    text: "Past",
+    path: "past-rides",
+    text: "Past rides",
   },
 ];
 

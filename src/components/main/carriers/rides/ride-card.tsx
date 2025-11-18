@@ -6,6 +6,7 @@ import { cn } from "@/lib/utils";
 import { Calendar, Clock4, Luggage, Phone, User, Users } from "lucide-react";
 import React from "react";
 import ChatIcon from "../sidebar/icons/chat-icon";
+import Link from "next/link";
 
 const RideCard: React.FC<RideCardType> = ({
   id,
@@ -72,7 +73,7 @@ const RideCard: React.FC<RideCardType> = ({
           </div>
         </div>
       </div>
-      <div className="flex-start gap-5 px-5 py-5 text-sm font-medium">
+      <div className="flex-start gap-3 px-5 py-5 text-sm font-medium">
         <div className="flex items-center gap-2">
           <Calendar className="text-Grey-400 size-4" />
           <span>{date}</span>
@@ -87,9 +88,11 @@ const RideCard: React.FC<RideCardType> = ({
         </div>
       </div>
       <div className="px-5">
-        <BaseButton className="!bg-Grey-900 hover:!bg-Grey-90">
-          View Details
-        </BaseButton>
+        <Link href={`/carrier/rides/${112233444433}`}>
+          <BaseButton className="!bg-Grey-900 hover:!bg-Grey-90">
+            View Details
+          </BaseButton>
+        </Link>
       </div>
       <div className="px-5 py-4">
         <div className="bg-Grey-10 border-Grey-50 mt-6 flex w-full flex-col items-start justify-start gap-2 rounded-lg border p-4 md:flex-row md:items-center md:justify-between">

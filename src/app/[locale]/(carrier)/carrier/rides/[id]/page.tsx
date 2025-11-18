@@ -1,5 +1,25 @@
+import DownIcon from "@/components/icons/down-icon";
+import DistanceIcon from "@/components/main/icons/distance-icon";
+import GuageIcon from "@/components/main/icons/guage-icon";
+import { Badge } from "@/components/ui/badge";
 import BackButton from "@/components/ui/buttons/back-button";
+import BaseButton from "@/components/ui/buttons/base-button";
+import { StatusColorsMap } from "@/helpers/status";
+import { cn } from "@/lib/utils";
+import {
+  Calendar,
+  Luggage,
+  Phone,
+  TriangleAlert,
+  User,
+  Users,
+} from "lucide-react";
 import { Metadata } from "next";
+import Image from "next/image";
+import KidSeat from "/public/svgs/kid-seat.svg";
+import Chat from "/public/svgs/chat.svg";
+import ChatIcon from "@/components/main/carriers/sidebar/icons/chat-icon";
+import CancelTripAction from "@/components/main/users/my-orders/modals/cancel-trip-action";
 
 export const metadata: Metadata = {
   title: "Carrier - Ride Details",
@@ -13,8 +33,204 @@ export default function page() {
         <h1 className="text-lg font-semibold md:text-xl">Ride Details</h1>
       </nav>
       <div className="grid w-full grid-cols-1 items-start justify-start gap-5 px-5 pb-8 md:grid-cols-2">
-        <div className="md:border-Grey-100 col-start size-full gap-5 pt-6 pr-4 md:border-r"></div>
-        <div className="size-full py-5"></div>
+        <div className="md:border-Grey-100 col-start size-full gap-5 pt-6 pr-4 md:border-r">
+          <div className="flex-between w-full gap-2">
+            <h4 className="text-Grey-900 text-sm font-normal md:text-base">
+              BK-2025-001234
+            </h4>
+            <Badge
+              className={cn(
+                "rounded-lg px-2 py-1 text-xs font-semibold capitalize",
+                StatusColorsMap["confirmed"],
+              )}
+            >
+              confirmed
+            </Badge>
+          </div>
+          <span className="flex-start gap-2 text-sm font-semibold">
+            <span>Sun 28 Sep</span>
+            <span className="bg-Grey-900 size-1 rounded-full" />
+            <span>4:41 PM</span>
+          </span>
+          <div className="col-start border-Grey-100 w-full gap-5 rounded-xl border bg-white p-3">
+            <div className="flex-start gap-4">
+              <div className="flex flex-col items-center">
+                <div className="flex-center bg-Aqua-300 size-6 rounded-full text-xs font-bold text-white">
+                  A
+                </div>
+                <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
+                  <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
+                </div>
+                <div className="flex-center bg-Aqua-300 size-6 rounded-full text-xs font-bold text-white">
+                  B
+                </div>
+              </div>
+              <div className="col-start flex-1 gap-6">
+                <div>
+                  <p className="text-Grey-400 text-sm font-medium">Pickup</p>
+                  <p className="text-sm font-normal md:text-base">
+                    94648 Murphy Wells, Jonstad 15893,Nayasharak Point
+                  </p>
+                </div>
+                <div className="text-Aqua-300 flex items-center gap-4 text-sm font-semibold" />
+                <div>
+                  <p className="text-Grey-400 text-sm font-medium">Drop-off</p>
+                  <p className="text-sm font-normal md:text-base">
+                    94648 Murphy Wells, Jonstad 15893,Nayasharak Point
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div className="col-start text-Grey-900 w-full gap-4 text-sm font-medium">
+              <div className="flex-start gap-3">
+                <Calendar className="text-Grey-400 size-5" />
+                <p>1 May 2025, 08:00</p>
+              </div>
+              <div className="flex-start gap-3">
+                <GuageIcon />
+
+                <p>
+                  Estimated arrival <span>01:12 pm (32m)</span>
+                </p>
+              </div>
+              <div className="flex-start gap-3">
+                <DistanceIcon />
+                <p>Distance 35 km / 22 Miles</p>
+              </div>
+              <div className="flex-start gap-3">
+                <Users className="text-Grey-400 size-5" />
+
+                <p>Adult {2}</p>
+              </div>
+              <div className="flex-start gap-3">
+                <Image src={KidSeat} alt="kid-seat icon" />
+
+                <p>Kids {2}</p>
+              </div>
+              <div className="flex-start gap-3">
+                <Luggage className="text-Grey-400 size-5" />
+
+                <p>Luggage {2}</p>
+              </div>
+              <div className="flex-start gap-3">
+                <Image className="size-5" src={Chat} alt="chat seat" />
+
+                <p>Lorum Ipsum</p>
+              </div>
+            </div>
+            <div className="bg-Grey-10 border-Grey-50 mt-6 flex w-full flex-col items-start justify-start gap-2 rounded-lg border p-4 md:flex-row md:items-center md:justify-between">
+              <div className="flex-start gap-1.5">
+                <User className="text-Grey-400 size-4" />
+                <span className="col-start">
+                  <span className="text-Grey-400 text-xs font-medium">
+                    Full Name
+                  </span>
+                  <span className="text-sm font-medium">John Martinez</span>
+                </span>
+              </div>
+              <div className="flex items-center gap-3">
+                <button className="flex-center border-Aqua-25 text-Aqua-300 size-10 rounded-full border bg-white">
+                  <Phone className="size-5" />
+                </button>
+                <button className="flex-center border-Grey-100 bg-Aqua-300 size-10 rounded-full border text-white">
+                  <ChatIcon />
+                </button>
+              </div>
+            </div>
+            <CancelTripAction id="1122332" />
+          </div>
+        </div>
+        <div className="col-start size-full gap-5 py-5">
+          <div className="col-start border-Grey-100 w-full gap-5 rounded-xl border bg-white">
+            <div className="border-Grey-50 w-full border-b px-4 py-2">
+              <h2 className="text-Grey-900 text-base font-semibold">Status</h2>
+            </div>
+            <div className="w-full px-4 pb-5">
+              <div className="flex-start h-[200px] gap-5">
+                <div className="flex h-full flex-col items-center justify-between">
+                  <div
+                    className={cn(
+                      "bg-Primary-300 size-4 rounded-full md:size-6",
+                      // order.status.toLocaleLowerCase() === "cancelled" &&
+                      //   "bg-Red-100",
+                    )}
+                  />
+                  <div
+                    className={cn(
+                      "bg-Grey-100 w-0.5 flex-grow",
+                      // order.status.toLocaleLowerCase() === "in-progress" &&
+                      //   "bg-Primary-300",
+                      // order.status.toLocaleLowerCase() === "cancelled" &&
+                      //   "bg-Red-100",
+                    )}
+                  />
+                  <div
+                    className={cn(
+                      "border-Grey-100 size-4 rounded-full border md:size-6",
+                      // order.status.toLocaleLowerCase() === "in-progress" &&
+                      //   "border-Primary-300",
+                      // order.status.toLocaleLowerCase() === "cancelled" &&
+                      //   "border-Red-100 bg-Red-100",
+                    )}
+                  />
+                  <div className="bg-Grey-100 w-0.5 flex-grow" />
+                  <div className="border-Grey-100 size-4 rounded-full border md:size-6" />
+                </div>
+                <div className="flex h-full flex-col items-start justify-between">
+                  <div className="col-start text-Grey-90 gap-1">
+                    <h4 className="text-sm md:text-base">Paid & Confirmed</h4>
+                    <p className="text-Grey-400 text-xs md:text-sm">
+                      02 Jan 2025, 08:00
+                    </p>
+                  </div>
+                  <div className="col-start text-Grey-400 gap-1 font-medium">
+                    <h4 className="text-sm md:text-base">In progress</h4>
+                    <p className="text-xs md:text-sm">-</p>
+                  </div>
+                  <div className="col-start text-Grey-400 gap-1 font-medium">
+                    <h4 className="text-sm md:text-base">Completed</h4>
+                    <p className="text-xs md:text-sm">-</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div className="col-start border-Grey-100 w-full gap-5 rounded-xl border bg-white">
+            <div className="border-Grey-50 flex-start w-full border-b px-4 py-2">
+              <h2 className="text-Grey-900 text-base font-semibold">Earning</h2>
+            </div>
+            <div className="col-start w-full gap-2 px-2 pb-3">
+              <div className="flex-between text-Grey-700 w-full text-sm md:text-base">
+                <h6 className="font-medium">Ride cost</h6>
+                <h3 className="font-semibold">$120</h3>
+              </div>
+              <div className="flex-between text-Grey-700 w-full text-sm md:text-base">
+                <h6 className="font-medium">GetTranszport fee</h6>
+                <h3 className="text-Red-100 font-semibold">(-10%) $12</h3>
+              </div>
+              <div className="flex-between text-Grey-700 border-Grey-100 mt-2 w-full border-t py-2 text-sm md:text-base">
+                <h6 className="font-medium">Total</h6>
+                <h3 className="text-xl font-semibold">$108</h3>
+              </div>
+            </div>
+          </div>
+          <div className="col-start border-Grey-100 w-full gap-5 rounded-xl border bg-white">
+            <div className="border-Grey-50 flex-start w-full border-b px-4 py-2">
+              <h2 className="text-Grey-900 text-base font-semibold">
+                Contact Support
+              </h2>
+            </div>
+            <div className="col-start w-full gap-4 px-4 pb-5">
+              <p className="text-Grey-400 text-sm font-normal">
+                Don&apos;t panic, you can contact the available contacts to get
+                help
+              </p>
+              <BaseButton className="!bg-Red-100 hover:!bg-Red-100/60 flex-center h-10 gap-2">
+                <TriangleAlert /> Get help
+              </BaseButton>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );
