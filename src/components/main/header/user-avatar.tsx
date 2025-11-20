@@ -99,7 +99,7 @@ const UserAvatar: React.FC<UserData> = ({ fullName, email }) => {
           Passenger account
         </Link>
         <Link
-          href="/carrier/request?authenticated=true&query=profile-setup"
+          href="/carrier/request?authenticated=true"
           onClick={() => setIsOpen(false)}
           className="text-Grey-600 hover:text-Secondary-900 flex-start gap-2 px-4 py-3 text-sm font-normal md:text-base"
         >
