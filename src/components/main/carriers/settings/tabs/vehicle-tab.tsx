@@ -1,13 +1,15 @@
 import BaseButton from "@/components/ui/buttons/base-button";
 import Image from "next/image";
+import Link from "next/link";
 
 export default function VehicleTab() {
   return (
     <div className="col-center gap-5">
       <h2 className="text-xl font-semibold text-black">Vehicles</h2>
       {[0, 1].map((_, idx) => (
-        <div
+        <Link
           key={idx}
+          href={"/carrier/settings/vehicle/edit"}
           className="border-Grey-100 flex-start relative w-full gap-6 rounded-lg border p-4"
         >
           <div className="flex-center bg-Grey-50 size-[100px] rounded-lg">
@@ -62,9 +64,12 @@ export default function VehicleTab() {
               </div>
             </div>
           </div>
-        </div>
+        </Link>
       ))}
-      <BaseButton className="!bg-Grey-900 hover:!bg-Grey-90 w-full">
+      <BaseButton
+        href="/carrier/settings/vehicle/add"
+        className="!bg-Grey-900 hover:!bg-Grey-90 w-full"
+      >
         Add Vehicle
       </BaseButton>
     </div>
