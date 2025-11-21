@@ -2,6 +2,7 @@ import SettingsTab from "@/components/main/carriers/settings/settings-tab";
 import CarrierProfileTab from "@/components/main/carriers/settings/tabs/carrier-profile-tab";
 import DocumentsTab from "@/components/main/carriers/settings/tabs/documents-tab";
 import NotificationTab from "@/components/main/carriers/settings/tabs/notification-tab";
+import PreferredPickupAreasTab from "@/components/main/carriers/settings/tabs/preferred-pickup-areas-tab";
 import ReviewsTab from "@/components/main/carriers/settings/tabs/reviews-tab";
 import SupportTab from "@/components/main/carriers/settings/tabs/support-tab";
 import UsersTab from "@/components/main/carriers/settings/tabs/users-tab";
@@ -33,7 +34,7 @@ export default function Page(props: {
       case "carrier-profile":
         return <CarrierProfileTab />;
       case "preferred-pickup-areas":
-        return <CarrierProfileTab />;
+        return <PreferredPickupAreasTab />;
       case "documents":
         return <DocumentsTab />;
       case "support":
