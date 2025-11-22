@@ -3,7 +3,6 @@
 import BaseButton from "@/components/ui/buttons/base-button";
 import {
   Dialog,
-  DialogClose,
   DialogContent,
   DialogHeader,
   DialogTitle,
@@ -14,6 +13,10 @@ import TextareaField from "@/components/ui/form/textarea-field";
 import SubmitButton from "@/components/ui/buttons/submit-button";
 import useShareExperienceForm from "../hooks/use-share-experience-form";
 import { Controller } from "react-hook-form";
+import GetUserName from "@/components/main/header/get-user-name";
+import ConfirmFinalStopStep from "./steps/confirm-final-stop-step";
+import TipStep from "./steps/tip-step";
+import SuccessTripStep from "./steps/success-trip-step";
 
 export default function InProgressModal({ id }: { id: string }) {
   const {
@@ -23,8 +26,62 @@ export default function InProgressModal({ id }: { id: string }) {
     register,
     setIsModalOpen,
     control,
+    step,
+    setStep,
   } = useShareExperienceForm({ id });
   const { isSubmitting } = formState;
+
+  const renderSteps = () => {
+    switch (step) {
+      case "confirm":
+        return <ConfirmFinalStopStep setStep={setStep} />;
+      case "rate":
+        return (
+          <form onSubmit={onSubmit} className="col-center w-full gap-6 text-sm">
+            <div className="col-center gap-4">
+              <GetUserName
+                fullName="John Doe"
+                className="!bg-Aqua-25 size-20 text-2xl"
+              />
+              <h2 className="text-Grey-800 text-center text-xl font-bold md:text-2xl">
+                How is your trip?
+              </h2>
+              <p className="text-Grey-300 text-center text-sm md:text-base">
+                Your feedback will help improve driving experience
+              </p>
+            </div>
+            <Controller
+              control={control}
+              name="rating"
+              render={({ field }) => (
+                <StarRatingField
+                  label=""
+                  value={field.value}
+                  onChange={field.onChange}
+                />
+              )}
+            />
+            <TextareaField
+              label=""
+              placeholder="Add your comments (optional)..."
+              inputClassName="h-[100px] bg-white"
+              className="w-full"
+              {...register("comments")}
+            />
+            <SubmitButton
+              isSubmitting={isSubmitting}
+              className="!bg-Secondary-900 !min-h-10 !py-3 !text-white"
+            >
+              Submit Review
+            </SubmitButton>
+          </form>
+        );
+      case "tip":
+        return <TipStep setStep={setStep} />;
+      case "success":
+        return <SuccessTripStep />;
+    }
+  };
 
   return (
     <Dialog open={isModalOpen} onOpenChange={setIsModalOpen}>
@@ -48,42 +105,10 @@ export default function InProgressModal({ id }: { id: string }) {
       >
         <DialogHeader className="border-Grey-50 w-full border-b p-2">
           <DialogTitle className="text-Grey-900 text-start text-xl font-semibold md:text-2xl">
-            Confirm final stop
+            {step === "confirm" && "Confirm final stop"}
           </DialogTitle>
         </DialogHeader>
-        <form
-          onSubmit={onSubmit}
-          className="w-full space-y-4 px-4 pb-4 text-sm"
-        >
-          <Controller
-            control={control}
-            name="rating"
-            render={({ field }) => (
-              <StarRatingField
-                label="Share your experience"
-                value={field.value}
-                onChange={field.onChange}
-              />
-            )}
-          />
-          <TextareaField
-            label=""
-            placeholder="Add your comments (optional)..."
-            inputClassName="h-[100px] bg-white"
-            {...register("comments")}
-          />
-          <div className="flex-between w-full gap-4">
-            <DialogClose className="border-Grey-100 text-Grey-900 w-full rounded-xl border py-3 text-sm font-medium">
-              No, Dispute
-            </DialogClose>
-            <SubmitButton
-              isSubmitting={isSubmitting}
-              className="!bg-Blue-600 !min-h-10 !py-3 !text-white"
-            >
-              Yes, Confirm
-            </SubmitButton>
-          </div>
-        </form>
+        <div className="w-full px-4 pb-4">{renderSteps()}</div>
       </DialogContent>
     </Dialog>
   );

@@ -1,3 +1,4 @@
+import ChatIcon from "@/components/main/carriers/sidebar/icons/chat-icon";
 import CarImageIcon from "@/components/main/icons/car-image-icon";
 import DistanceIcon from "@/components/main/icons/distance-icon";
 import GuageIcon from "@/components/main/icons/guage-icon";
@@ -244,6 +245,13 @@ export default async function page({
                   >
                     <Phone className="text-Grey-400 size-5" />
                     081234567890
+                  </button>
+                  <button
+                    type="button"
+                    className="flex-center border-Grey-100 text-Grey-900 gap-2 rounded-full border px-3 py-2 text-sm font-medium md:text-base"
+                  >
+                    <ChatIcon />
+                    Chat Driver
                   </button>
                 </div>
               </div>

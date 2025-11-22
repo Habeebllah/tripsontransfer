@@ -1,14 +1,14 @@
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useForm } from "react-hook-form";
-import {
-  ShareExperienceSchema,
-  ShareExperienceSchemaType,
-} from "../schemas";
+import { ShareExperienceSchema, ShareExperienceSchemaType } from "../schemas";
 import { useState } from "react";
 import { showToast } from "@/lib/toast";
 
 export default function useShareExperienceForm({ id }: { id: string }) {
   const [isModalOpen, setIsModalOpen] = useState(false);
+  const [step, setStep] = useState<"confirm" | "rate" | "tip" | "success">(
+    "confirm",
+  );
 
   const { register, handleSubmit, formState, reset, control } =
     useForm<ShareExperienceSchemaType>({
@@ -27,8 +27,8 @@ export default function useShareExperienceForm({ id }: { id: string }) {
     }
 
     try {
-      showToast("Updated successfully!");
-      setIsModalOpen(false);
+      showToast("Thanks for the Review!");
+      setStep("tip");
     } catch (error) {
       console.log("🚀 ~ onSubmit ~ error:", error);
       showToast("Something went wrong", "error");
@@ -43,5 +43,7 @@ export default function useShareExperienceForm({ id }: { id: string }) {
     control,
     isModalOpen,
     setIsModalOpen,
+    setStep,
+    step,
   };
 }
