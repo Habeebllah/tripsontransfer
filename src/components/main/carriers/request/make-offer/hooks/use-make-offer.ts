@@ -46,7 +46,7 @@ export default function useMakeOffer({ id }: { id: string }) {
     }
 
     try {
-      showToast("Cancelled successfully!");
+      showToast("Offer sent successfully!");
       setSuccessModalOpen(true);
       reset();
     } catch (error) {

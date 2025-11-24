@@ -1,15 +1,55 @@
+import SettingsTab from "@/components/main/carriers/settings/settings-tab";
+import CarrierProfileTab from "@/components/main/carriers/settings/tabs/carrier-profile-tab";
+import DocumentsTab from "@/components/main/carriers/settings/tabs/documents-tab";
+import NotificationTab from "@/components/main/carriers/settings/tabs/notification-tab";
+import PreferredPickupAreasTab from "@/components/main/carriers/settings/tabs/preferred-pickup-areas-tab";
+import ReviewsTab from "@/components/main/carriers/settings/tabs/reviews-tab";
+import SupportTab from "@/components/main/carriers/settings/tabs/support-tab";
+import UsersTab from "@/components/main/carriers/settings/tabs/users-tab";
+import VehicleTab from "@/components/main/carriers/settings/tabs/vehicle-tab";
 import { Metadata } from "next";
+import { use } from "react";
 
 export const metadata: Metadata = {
   title: "Carrier - Setting",
 };
 
-export default function page() {
+export default function Page(props: {
+  searchParams: Promise<{ tab?: string }>;
+}) {
+  const { tab } = use(props.searchParams);
+
+  const currentTab = tab || "notification";
+
+  const renderTabContent = () => {
+    switch (currentTab) {
+      case "notification":
+        return <NotificationTab />;
+      case "vehicle":
+        return <VehicleTab />;
+      case "users":
+        return <UsersTab />;
+      case "reviews":
+        return <ReviewsTab />;
+      case "carrier-profile":
+        return <CarrierProfileTab />;
+      case "preferred-pickup-areas":
+        return <PreferredPickupAreasTab />;
+      case "documents":
+        return <DocumentsTab />;
+      case "support":
+        return <SupportTab />;
+      default:
+        return <div>Not a valid tab</div>;
+    }
+  };
+
   return (
-    <main>
-      <h1 className="text-Grey-900 px-5 pt-4 pb-5 text-3xl font-medium md:text-4xl">
-        Settings
-      </h1>
+    <main className="grid size-full gap-6 overflow-hidden bg-white px-4 py-8 lg:grid-cols-[283px_1fr]">
+      <SettingsTab currentTab={currentTab} />
+      <section className="border-Grey-50 h-full w-full overflow-hidden rounded-xl border px-4 py-8 hover:overflow-x-hidden hover:overflow-y-auto">
+        {renderTabContent()}
+      </section>
     </main>
   );
 }
