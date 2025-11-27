@@ -22,6 +22,7 @@
     "i18next": "^25.6.2",
     "i18next-resources-to-backend": "^1.2.1",
     "i18nexus": "^2.11.1",
+    "i18nexus-cli": "^3.8.2",
     "input-otp": "^1.4.2",
     "leaflet": "^1.9.4",
     "lucide-react": "^0.544.0",
