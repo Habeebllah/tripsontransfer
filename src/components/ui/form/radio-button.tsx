@@ -3,14 +3,19 @@ import { cn } from "@/lib/utils";
 interface RadioButtonProps {
   selected: boolean;
   className?: string;
+  selectedClassName?: string;
 }
 
-const RadioButton: React.FC<RadioButtonProps> = ({ selected, className }) => {
+const RadioButton: React.FC<RadioButtonProps> = ({
+  selected,
+  className,
+  selectedClassName = "bg-Primary-300",
+}) => {
   return (
     <div
       className={cn(
         "flex-center border-Grey-100 size-7 rounded-full border",
-        selected ? "bg-Primary-300" : "bg-white",
+        selected ? selectedClassName : "bg-white",
         className,
       )}
     >
