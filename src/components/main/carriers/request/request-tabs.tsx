@@ -10,7 +10,7 @@ type RequestTabsProps = {
 const requestsTab = [
   {
     path: "new-request",
-    text: "New Request",
+    text: "New Requests",
   },
   {
     path: "my-request-offer",

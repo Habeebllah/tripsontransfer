@@ -8,6 +8,7 @@ export default function NotificationTab() {
   const [notification, setNotification] = useState({
     newRideRequest: true,
     newRideViaEmail: true,
+    newRideViaSms: true,
     nearbyRequest: false,
     rideStart: false,
     allowNotifications: false,
@@ -33,6 +34,7 @@ export default function NotificationTab() {
               allowNotifications,
               newRideRequest: allowNotifications,
               newRideViaEmail: allowNotifications,
+              newRideViaSms: allowNotifications,
               nearbyRequest: allowNotifications,
               rideStart: allowNotifications,
             };
@@ -91,6 +93,19 @@ export default function NotificationTab() {
             <CustomizeSwitch
               isOn={notification.newRideViaEmail}
               onToggle={() => handleToggle("newRideViaEmail")}
+            />
+          </div>
+        </div>
+        <div className="border-Grey-100 flex w-full items-center justify-between rounded-lg border px-4 py-6">
+          <div>
+            <h5 className="text-Grey-600 text-sm font-medium md:text-base">
+              Receive notifications about new ride requests by SMS
+            </h5>
+          </div>
+          <div className="flex items-center gap-2">
+            <CustomizeSwitch
+              isOn={notification.newRideViaSms}
+              onToggle={() => handleToggle("newRideViaSms")}
             />
           </div>
         </div>

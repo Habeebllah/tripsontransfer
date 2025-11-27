@@ -45,7 +45,7 @@ const IndividualCarrierForm: React.FC = () => {
         render={({ field }) => (
           <SelectField
             {...field}
-            label="Languages you speak (For Individuals)."
+            label="Languages you speak and understand."
             placeholder="Select language"
             options={languageOptions}
             className="bg-Grey-10 border-Grey-100 w-full min-h-12"

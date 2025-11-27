@@ -49,8 +49,8 @@ export default function RenderingAvailableOffers() {
 
           <div className="flex h-full w-full flex-col gap-6 px-4 pb-6 md:flex-row md:items-center md:justify-between md:pb-0">
             <div className="flex-start gap-2">
-              <Image src={USA} alt="flag icon" />
-              <Image src={Spain} alt="flag icon" />
+              {/* <Image src={USA} alt="flag icon" />
+              <Image src={Spain} alt="flag icon" /> */}
             </div>
             <div className="flex w-full items-center justify-between gap-2 md:w-2/4 md:pr-6">
               <h4 className="text-Grey-90 text-base font-bold">

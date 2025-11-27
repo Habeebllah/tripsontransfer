@@ -35,9 +35,11 @@ export default function ReviewsTab() {
                         fill={`${index <= 1 ? "#ffbe4c" : "#F8F9FB"}`}
                         color={`${index <= 1 ? "#ffbe4c" : "#EEEFF2"}`}
                       />
+                      
                     </div>
                   );
                 })}
+                <span className="text-xs font-normal text-yellow-800">Ratings</span>
               </div>
               <span className="text-xs font-normal">01-06-2021</span>
             </div>
