@@ -1,1 +1,17 @@
-{"header_auth_title":"Prijava / Registracija","header_currency_title":"Valuta","header_distance_title":"Jedinična udaljenost","link_airport_transfer":"Prijevoz do zračne luke","link_bus_rental":"Najam autobusa","link_car_rental":"Najam automobila","link_contact_support":"Podrška","link_faqs":"ČESTO POSTAVLJANA PITANJA","link_for_agent":"Za agenta","link_for_business":"Za posao","link_our_destinations":"Naše destinacije","link_privacy_policy":"Politika privatnosti","link_service_agreement":"Ugovor o uslugama","link_terms_and_condition":"Uvjeti i odredbe","link_vip_transfer":"VIP Transfer"}
+{
+  "header_auth_title": "Prijava / Registracija",
+  "header_currency_title": "Valuta",
+  "header_distance_title": "Jedinična udaljenost",
+  "link_airport_transfer": "Prijevoz do zračne luke",
+  "link_bus_rental": "Najam autobusa",
+  "link_car_rental": "Najam automobila",
+  "link_contact_support": "Podrška",
+  "link_faqs": "ČESTO POSTAVLJANA PITANJA",
+  "link_for_agent": "Za agenta",
+  "link_for_business": "Za posao",
+  "link_our_destinations": "Naše destinacije",
+  "link_privacy_policy": "Politika privatnosti",
+  "link_service_agreement": "Ugovor o uslugama",
+  "link_terms_and_condition": "Uvjeti i odredbe",
+  "link_vip_transfer": "VIP Transfer"
+}

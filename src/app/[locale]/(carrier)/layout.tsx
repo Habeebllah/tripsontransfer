@@ -1,4 +1,5 @@
 import NewRequestOfferAction from "@/components/main/carriers/request/actions/new-request-offer-action";
+import MobileMenu from "@/components/main/carriers/sidebar/mobile-menu";
 import Sidebar from "@/components/main/carriers/sidebar/sidebar";
 import Header from "@/components/main/header/header";
 import SidebarProvider from "@/context/sidebar-context";
@@ -18,6 +19,7 @@ export default function CarrierLayout({
             {children}
           </section>
         </main>
+        <MobileMenu />
       </main>
       <NewRequestOfferAction />
     </SidebarProvider>

@@ -1,1 +1,17 @@
-{"header_auth_title":"Login / Sign up","header_currency_title":"Currency","header_distance_title":"Distance unit","link_airport_transfer":"Airport Transfer","link_bus_rental":"Bus Rental","link_car_rental":"Car Rental","link_contact_support":"Support","link_faqs":"FAQS","link_for_agent":"For Agent","link_for_business":"For business","link_our_destinations":"Our destinations","link_privacy_policy":"Privacy Policy","link_service_agreement":"Service Agreement","link_terms_and_condition":"Terms & Condition","link_vip_transfer":"VIP Transfer"}
+{
+  "header_auth_title": "Login / Sign up",
+  "header_currency_title": "Currency",
+  "header_distance_title": "Distance unit",
+  "link_airport_transfer": "Airport Transfer",
+  "link_bus_rental": "Bus Rental",
+  "link_car_rental": "Car Rental",
+  "link_contact_support": "Support",
+  "link_faqs": "FAQS",
+  "link_for_agent": "For Agent",
+  "link_for_business": "For business",
+  "link_our_destinations": "Our destinations",
+  "link_privacy_policy": "Privacy Policy",
+  "link_service_agreement": "Service Agreement",
+  "link_terms_and_condition": "Terms & Condition",
+  "link_vip_transfer": "VIP Transfer"
+}

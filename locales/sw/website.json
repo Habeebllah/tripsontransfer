@@ -1,1 +1,17 @@
-{"header_auth_title":"Ingia / Jisajili","header_currency_title":"Sarafu","header_distance_title":"Kitengo cha umbali","link_airport_transfer":"Usafiri wa Uwanja wa Ndege","link_bus_rental":"Kodi ya Basi","link_car_rental":"Kukodisha Gari","link_contact_support":"Msaada","link_faqs":"Maswali Yanayoulizwa Mara kwa Mara","link_for_agent":"Kwa Wakala","link_for_business":"Kwa biashara","link_our_destinations":"Mikoa yetu","link_privacy_policy":"Sera ya Faragha","link_service_agreement":"Makubaliano ya Huduma","link_terms_and_condition":"Masharti na Masharti","link_vip_transfer":"Uhamisho wa VIP"}
+{
+  "header_auth_title": "Ingia / Jisajili",
+  "header_currency_title": "Sarafu",
+  "header_distance_title": "Kitengo cha umbali",
+  "link_airport_transfer": "Usafiri wa Uwanja wa Ndege",
+  "link_bus_rental": "Kodi ya Basi",
+  "link_car_rental": "Kukodisha Gari",
+  "link_contact_support": "Msaada",
+  "link_faqs": "Maswali Yanayoulizwa Mara kwa Mara",
+  "link_for_agent": "Kwa Wakala",
+  "link_for_business": "Kwa biashara",
+  "link_our_destinations": "Mikoa yetu",
+  "link_privacy_policy": "Sera ya Faragha",
+  "link_service_agreement": "Makubaliano ya Huduma",
+  "link_terms_and_condition": "Masharti na Masharti",
+  "link_vip_transfer": "Uhamisho wa VIP"
+}

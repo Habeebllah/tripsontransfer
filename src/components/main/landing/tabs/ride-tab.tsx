@@ -146,6 +146,50 @@ export default function RideTab() {
           <DateTimePickerField
             name="pickup"
             label="Pick Up"
+            showRenderLabel={true}
+            renderLabel={
+              <Button
+                type="button"
+                variant="outline"
+                className={cn(
+                  "bg-Secondary-900 hover:bg-Secondary-800 px-3 !py-1 text-xs text-white hover:text-white md:mr-3",
+                )}
+                onClick={() => {
+                  const now = new Date();
+                  const currentHour = now.getHours();
+                  const currentMinute = now.getMinutes();
+
+                  // Find the closest time option
+                  let closestTime = timeOptions[0];
+                  let minDiff = Infinity;
+
+                  for (const option of timeOptions) {
+                    const [hourStr, minuteStr] = option.split(":");
+                    const optionHour = parseInt(hourStr);
+                    const optionMinute = parseInt(minuteStr);
+
+                    const diffHour = optionHour - currentHour;
+                    const diffMinute = optionMinute - currentMinute;
+
+                    // Calculate total minutes difference
+                    const totalDiff = diffHour * 60 + diffMinute;
+
+                    // We want the closest time, so we take the absolute difference
+                    const absTotalDiff = Math.abs(totalDiff);
+
+                    if (absTotalDiff < minDiff) {
+                      minDiff = absTotalDiff;
+                      closestTime = option;
+                    }
+                  }
+
+                  setValue("pickup", now);
+                  setValue("time", closestTime);
+                }}
+              >
+                Instant Ride
+              </Button>
+            }
             date={pickupDate ? new Date(pickupDate) : undefined}
             onDateChange={(date) => setValue("pickup", date as Date)}
             time={pickupTime}
@@ -153,45 +197,6 @@ export default function RideTab() {
             errorMessage={errors.pickup || errors.time}
             required={false}
           />
-          <Button
-            type="button"
-            variant="outline"
-            className="bg-Grey-25 absolute top-[68%] right-[35%] hidden -translate-y-1/2 md:inline-block"
-            onClick={() => {
-              const now = new Date();
-              const currentHour = now.getHours();
-              const currentMinute = now.getMinutes();
-
-              // Find the closest time option
-              let closestTime = timeOptions[0];
-              let minDiff = Infinity;
-
-              for (const option of timeOptions) {
-                const [hourStr, minuteStr] = option.split(":");
-                const optionHour = parseInt(hourStr);
-                const optionMinute = parseInt(minuteStr);
-
-                const diffHour = optionHour - currentHour;
-                const diffMinute = optionMinute - currentMinute;
-
-                // Calculate total minutes difference
-                const totalDiff = diffHour * 60 + diffMinute;
-
-                // We want the closest time, so we take the absolute difference
-                const absTotalDiff = Math.abs(totalDiff);
-
-                if (absTotalDiff < minDiff) {
-                  minDiff = absTotalDiff;
-                  closestTime = option;
-                }
-              }
-
-              setValue("pickup", now);
-              setValue("time", closestTime);
-            }}
-          >
-            Now
-          </Button>
         </div>
 
         {fields.slice(0, 1).map((field, index) => (

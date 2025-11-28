@@ -14,7 +14,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { useTranslation } from "react-i18next";
 import { getMenuDrawerLinks } from "./routes";
-import CarrierLinks from "./carrier/carrier-links";
 
 export default function MenuDrawer() {
   const { t } = useTranslation();
@@ -70,7 +69,6 @@ export default function MenuDrawer() {
           </DrawerTitle>
         </DrawerHeader>
         <div className="col-start h-[90vh] gap-4 overflow-y-auto p-3">
-          <CarrierLinks />
           <Image src={AppleStore} alt="applestore" />
           <Image src={PlayStore} alt="playstore" />
 

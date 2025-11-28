@@ -10,7 +10,7 @@ export default function VehicleTab() {
         <Link
           key={idx}
           href={"/carrier/settings/vehicle/edit"}
-          className="border-Grey-100 flex-start relative w-full gap-6 rounded-lg border p-4"
+          className="border-Grey-100 relative flex w-full flex-wrap gap-6 rounded-lg border p-4"
         >
           <div className="flex-center bg-Grey-50 size-[100px] rounded-lg">
             <span className="text-xs font-semibold">No image</span>

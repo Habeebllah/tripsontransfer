@@ -1,1 +1,17 @@
-{"header_auth_title":"Hyni / Regjistrohu","header_currency_title":"Monedha","header_distance_title":"Njësia e distancës","link_airport_transfer":"Transferi në aeroport","link_bus_rental":"Qira Autobusësh","link_car_rental":"Qira makine","link_contact_support":"Mbështetje","link_faqs":"FAQS","link_for_agent":"Për Agjentin","link_for_business":"Për biznesin","link_our_destinations":"Destinacionet tona","link_privacy_policy":"Politika e Privatësisë","link_service_agreement":"Marrëveshja e Shërbimit","link_terms_and_condition":"Kushtet dhe Kushtet","link_vip_transfer":"Transfer VIP"}
+{
+  "header_auth_title": "Hyni / Regjistrohu",
+  "header_currency_title": "Monedha",
+  "header_distance_title": "Njësia e distancës",
+  "link_airport_transfer": "Transferi në aeroport",
+  "link_bus_rental": "Qira Autobusësh",
+  "link_car_rental": "Qira makine",
+  "link_contact_support": "Mbështetje",
+  "link_faqs": "FAQS",
+  "link_for_agent": "Për Agjentin",
+  "link_for_business": "Për biznesin",
+  "link_our_destinations": "Destinacionet tona",
+  "link_privacy_policy": "Politika e Privatësisë",
+  "link_service_agreement": "Marrëveshja e Shërbimit",
+  "link_terms_and_condition": "Kushtet dhe Kushtet",
+  "link_vip_transfer": "Transfer VIP"
+}

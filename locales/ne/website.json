@@ -1,1 +1,17 @@
-{"header_auth_title":"लगइन / साइन अप","header_currency_title":"मुद्रा","header_distance_title":"दूरी एकाइ","link_airport_transfer":"विमानस्थल स्थानान्तरण","link_bus_rental":"बस भाडामा","link_car_rental":"गाडी भाडामा","link_contact_support":"समर्थन","link_faqs":"प्रश्नोत्तर","link_for_agent":"एजेन्टको लागि","link_for_business":"व्यवसायको लागि","link_our_destinations":"हाम्रो गन्तव्यहरू","link_privacy_policy":"गोपनीयता नीति","link_service_agreement":"सेवा सम्झौता","link_terms_and_condition":"शर्तहरू र अवस्था","link_vip_transfer":"VIP स्थानान्तरण"}
+{
+  "header_auth_title": "लगइन / साइन अप",
+  "header_currency_title": "मुद्रा",
+  "header_distance_title": "दूरी एकाइ",
+  "link_airport_transfer": "विमानस्थल स्थानान्तरण",
+  "link_bus_rental": "बस भाडामा",
+  "link_car_rental": "गाडी भाडामा",
+  "link_contact_support": "समर्थन",
+  "link_faqs": "प्रश्नोत्तर",
+  "link_for_agent": "एजेन्टको लागि",
+  "link_for_business": "व्यवसायको लागि",
+  "link_our_destinations": "हाम्रो गन्तव्यहरू",
+  "link_privacy_policy": "गोपनीयता नीति",
+  "link_service_agreement": "सेवा सम्झौता",
+  "link_terms_and_condition": "शर्तहरू र अवस्था",
+  "link_vip_transfer": "VIP स्थानान्तरण"
+}

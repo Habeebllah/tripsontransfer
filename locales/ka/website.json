@@ -1,1 +1,17 @@
-{"header_auth_title":"შესვლა / რეგისტრაცია","header_currency_title":"ვალუტა","header_distance_title":"სიშორე ერთეული","link_airport_transfer":"აეროპორტის ტრანსფერი","link_bus_rental":"ავტობუსის გაქირავება","link_car_rental":"მანქანის გაქირავება","link_contact_support":"მხარდაჭერა","link_faqs":"ხშირად დასმული კითხვები","link_for_agent":"აგენტისათვის","link_for_business":"ბიზნესისთვის","link_our_destinations":"ჩვენი დანიშნულებები","link_privacy_policy":"კონფიდენციალურობის პოლიტიკა","link_service_agreement":"მომსახურების შეთანხმება","link_terms_and_condition":"წესები და პირობები","link_vip_transfer":"VIP ტრანსფერი"}
+{
+  "header_auth_title": "შესვლა / რეგისტრაცია",
+  "header_currency_title": "ვალუტა",
+  "header_distance_title": "სიშორე ერთეული",
+  "link_airport_transfer": "აეროპორტის ტრანსფერი",
+  "link_bus_rental": "ავტობუსის გაქირავება",
+  "link_car_rental": "მანქანის გაქირავება",
+  "link_contact_support": "მხარდაჭერა",
+  "link_faqs": "ხშირად დასმული კითხვები",
+  "link_for_agent": "აგენტისათვის",
+  "link_for_business": "ბიზნესისთვის",
+  "link_our_destinations": "ჩვენი დანიშნულებები",
+  "link_privacy_policy": "კონფიდენციალურობის პოლიტიკა",
+  "link_service_agreement": "მომსახურების შეთანხმება",
+  "link_terms_and_condition": "წესები და პირობები",
+  "link_vip_transfer": "VIP ტრანსფერი"
+}

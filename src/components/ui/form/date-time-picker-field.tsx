@@ -1,4 +1,4 @@
-import { type InputHTMLAttributes } from "react";
+import { JSX, type InputHTMLAttributes } from "react";
 import { cn } from "@/lib/utils";
 import { CalendarIcon } from "lucide-react";
 import type { FieldError } from "react-hook-form";
@@ -24,6 +24,8 @@ type DateTimePickerFieldProps = InputHTMLAttributes<HTMLInputElement> & {
   inputClassName?: string;
   className?: string;
   showLabel?: boolean;
+  showRenderLabel?: boolean;
+  renderLabel?: JSX.Element;
   required?: boolean;
   date: Date | undefined;
   onDateChange: (date: Date | undefined) => void;
@@ -58,15 +60,23 @@ export default function DateTimePickerField({
   onDateChange,
   time,
   onTimeChange,
+  showRenderLabel = false,
+  renderLabel,
 }: DateTimePickerFieldProps) {
   return (
     <div className={cn("flex flex-col gap-y-1.5", className)}>
       {showLabel && (
-        <label htmlFor={name} className="text-sm font-medium">
-          {label}{" "}
-          {required && (
-            <span className="text-xs text-red-500 md:text-sm">*</span>
-          )}
+        <label
+          htmlFor={name}
+          className="flex-between w-full text-sm font-medium"
+        >
+          <span>
+            {label}{" "}
+            {required && (
+              <span className="text-xs text-red-500 md:text-sm">*</span>
+            )}
+          </span>
+          {showRenderLabel && renderLabel}
         </label>
       )}
       <div className="flex w-full gap-2">

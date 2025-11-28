@@ -1,1 +1,17 @@
-{"header_auth_title":"Iniciar sessão / Inscrever-se","header_currency_title":"Moeda","header_distance_title":"Unidade de distância","link_airport_transfer":"Transfer do aeroporto","link_bus_rental":"Aluguer de autocarros","link_car_rental":"Aluguer de automóveis","link_contact_support":"Apoio","link_faqs":"FAQS","link_for_agent":"Para o agente","link_for_business":"Para empresas","link_our_destinations":"Os nossos destinos","link_privacy_policy":"Política de privacidade","link_service_agreement":"Contrato de serviço","link_terms_and_condition":"Termos e condições","link_vip_transfer":"Transferência VIP"}
+{
+  "header_auth_title": "Iniciar sessão / Inscrever-se",
+  "header_currency_title": "Moeda",
+  "header_distance_title": "Unidade de distância",
+  "link_airport_transfer": "Transfer do aeroporto",
+  "link_bus_rental": "Aluguer de autocarros",
+  "link_car_rental": "Aluguer de automóveis",
+  "link_contact_support": "Apoio",
+  "link_faqs": "FAQS",
+  "link_for_agent": "Para o agente",
+  "link_for_business": "Para empresas",
+  "link_our_destinations": "Os nossos destinos",
+  "link_privacy_policy": "Política de privacidade",
+  "link_service_agreement": "Contrato de serviço",
+  "link_terms_and_condition": "Termos e condições",
+  "link_vip_transfer": "Transferência VIP"
+}

@@ -11,7 +11,7 @@ export default function Why() {
       <div className="container py-12 md:py-20">
         <div className="col-center mb-12 gap-7">
           <div className="col-center w-full gap-5">
-            <h4 className="flex-center text-Aqua-300 text-sm font-medium shadow-[0px_1px_2px_0px_#0D0D120F] p-1 rounded-md">
+            <h4 className="flex-center text-Aqua-300 rounded-md p-1 text-sm font-medium shadow-[0px_1px_2px_0px_#0D0D120F]">
               <svg
                 width="21"
                 height="20"
@@ -32,6 +32,14 @@ export default function Why() {
             <h2 className="max-w-[405px] text-center text-3xl font-bold md:text-4xl lg:text-5xl">
               Travel Made Simple & Reliable
             </h2>
+            <p className="text-Grey-500 max-w-[960px] text-center text-sm font-normal md:text-base">
+              At GetTranzport.com, our mission is to redefine long-distance
+              travel by making every journey easier, safer, and more transparent
+              for both passengers and drivers. We operate in all cities and all
+              countries of the world — speaking every language and transacting
+              in every currency — to give you a reliable ride-hiring experience
+              anywhere you go.
+            </p>
           </div>
         </div>
         <div className="grid w-full gap-6 lg:grid-cols-3">

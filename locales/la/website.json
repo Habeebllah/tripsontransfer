@@ -1,1 +1,17 @@
-{"header_auth_title":"Intra / Signa","header_currency_title":"Moneta","header_distance_title":"Unitas distantiae","link_airport_transfer":"Translatio Aeriportus","link_bus_rental":"Conlocatio Bus","link_car_rental":"Locatio Curruum","link_contact_support":"Sustentatio","link_faqs":"FAQS","link_for_agent":"Pro Agente","link_for_business":"Pro negotio","link_our_destinations":"Nostrae destinationes","link_privacy_policy":"Politica Privacy","link_service_agreement":"Pactum Servitii","link_terms_and_condition":"Termini et Conditio","link_vip_transfer":"Translatio VIP"}
+{
+  "header_auth_title": "Intra / Signa",
+  "header_currency_title": "Moneta",
+  "header_distance_title": "Unitas distantiae",
+  "link_airport_transfer": "Translatio Aeriportus",
+  "link_bus_rental": "Conlocatio Bus",
+  "link_car_rental": "Locatio Curruum",
+  "link_contact_support": "Sustentatio",
+  "link_faqs": "FAQS",
+  "link_for_agent": "Pro Agente",
+  "link_for_business": "Pro negotio",
+  "link_our_destinations": "Nostrae destinationes",
+  "link_privacy_policy": "Politica Privacy",
+  "link_service_agreement": "Pactum Servitii",
+  "link_terms_and_condition": "Termini et Conditio",
+  "link_vip_transfer": "Translatio VIP"
+}

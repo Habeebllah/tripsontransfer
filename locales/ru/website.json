@@ -1,1 +1,17 @@
-{"header_auth_title":"Войти / Зарегистрироваться","header_currency_title":"Валюта","header_distance_title":"Единица измерения расстояния","link_airport_transfer":"Трансфер из аэропорта","link_bus_rental":"Аренда автобусов","link_car_rental":"Прокат автомобилей","link_contact_support":"Поддерживать","link_faqs":"Часто задаваемые вопросы","link_for_agent":"Для агента","link_for_business":"Для бизнеса","link_our_destinations":"Наши направления","link_privacy_policy":"политика конфиденциальности","link_service_agreement":"Соглашение об обслуживании","link_terms_and_condition":"Условия и положения","link_vip_transfer":"VIP-трансфер"}
+{
+  "header_auth_title": "Войти / Зарегистрироваться",
+  "header_currency_title": "Валюта",
+  "header_distance_title": "Единица измерения расстояния",
+  "link_airport_transfer": "Трансфер из аэропорта",
+  "link_bus_rental": "Аренда автобусов",
+  "link_car_rental": "Прокат автомобилей",
+  "link_contact_support": "Поддерживать",
+  "link_faqs": "Часто задаваемые вопросы",
+  "link_for_agent": "Для агента",
+  "link_for_business": "Для бизнеса",
+  "link_our_destinations": "Наши направления",
+  "link_privacy_policy": "политика конфиденциальности",
+  "link_service_agreement": "Соглашение об обслуживании",
+  "link_terms_and_condition": "Условия и положения",
+  "link_vip_transfer": "VIP-трансфер"
+}

@@ -1,1 +1,17 @@
-{"header_auth_title":"Iniciar sesión / Registrarse","header_currency_title":"Divisa","header_distance_title":"Unidad de distancia","link_airport_transfer":"Traslado al aeropuerto","link_bus_rental":"Alquiler de autobuses","link_car_rental":"Alquiler de coches","link_contact_support":"Apoyo","link_faqs":"Preguntas frecuentes","link_for_agent":"Para agente","link_for_business":"Para empresas","link_our_destinations":"Nuestros destinos","link_privacy_policy":"política de privacidad","link_service_agreement":"Acuerdo de servicio","link_terms_and_condition":"Términos y condiciones","link_vip_transfer":"Traslado VIP"}
+{
+  "header_auth_title": "Iniciar sesión / Registrarse",
+  "header_currency_title": "Divisa",
+  "header_distance_title": "Unidad de distancia",
+  "link_airport_transfer": "Traslado al aeropuerto",
+  "link_bus_rental": "Alquiler de autobuses",
+  "link_car_rental": "Alquiler de coches",
+  "link_contact_support": "Apoyo",
+  "link_faqs": "Preguntas frecuentes",
+  "link_for_agent": "Para agente",
+  "link_for_business": "Para empresas",
+  "link_our_destinations": "Nuestros destinos",
+  "link_privacy_policy": "política de privacidad",
+  "link_service_agreement": "Acuerdo de servicio",
+  "link_terms_and_condition": "Términos y condiciones",
+  "link_vip_transfer": "Traslado VIP"
+}

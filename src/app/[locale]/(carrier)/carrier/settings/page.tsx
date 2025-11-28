@@ -45,7 +45,7 @@ export default function Page(props: {
   };
 
   return (
-    <main className="grid size-full gap-6 overflow-hidden bg-white px-4 py-8 lg:grid-cols-[283px_1fr]">
+    <main className="grid size-full gap-6 overflow-hidden bg-white px-4 py-8 pb-20 lg:grid-cols-[283px_1fr] lg:pb-8">
       <SettingsTab currentTab={currentTab} />
       <section className="border-Grey-50 h-full w-full overflow-hidden rounded-xl border px-4 py-8 hover:overflow-x-hidden hover:overflow-y-auto">
         {renderTabContent()}

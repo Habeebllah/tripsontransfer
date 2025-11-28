@@ -26,7 +26,7 @@ export default function Page(props: {
   };
 
   return (
-    <section className="col-start w-full gap-6 pt-4 pb-5 md:px-6">
+    <section className="col-start w-full gap-6 pt-4 px-4 pb-5 md:px-6">
       <RequestTabs currentTab={currentTab} />
       <div className="w-full">{renderUi()}</div>
     </section>

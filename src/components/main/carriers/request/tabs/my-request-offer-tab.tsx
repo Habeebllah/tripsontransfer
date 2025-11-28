@@ -4,7 +4,7 @@ import RequestCard from "../request-card";
 
 export default function MyRequestOfferTab() {
   return (
-    <div className="space-y-6">
+    <div className="space-y-6 pb-20 lg:pb-5">
       {requestWithMyOfferData.length === 0 ? (
         <EmptyUI
           content="No request is available currently"

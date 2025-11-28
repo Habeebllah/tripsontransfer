@@ -1,1 +1,17 @@
-{"header_auth_title":"Teken in / Registreer","header_currency_title":"Geldeenheid","header_distance_title":"Afstandseenheid","link_airport_transfer":"Lughawe Oordrag","link_bus_rental":"Bus Huur","link_car_rental":"Motorhuurgeld","link_contact_support":"Ondersteuning","link_faqs":"VRAE","link_for_agent":"Vir Agent","link_for_business":"Vir besigheid","link_our_destinations":"Ons bestemmings","link_privacy_policy":"Privaatheidsbeleid","link_service_agreement":"Diensooreenkoms","link_terms_and_condition":"Voorwaardes & Voorwaarde","link_vip_transfer":"VIP Oordrag"}
+{
+  "header_auth_title": "Teken in / Registreer",
+  "header_currency_title": "Geldeenheid",
+  "header_distance_title": "Afstandseenheid",
+  "link_airport_transfer": "Lughawe Oordrag",
+  "link_bus_rental": "Bus Huur",
+  "link_car_rental": "Motorhuurgeld",
+  "link_contact_support": "Ondersteuning",
+  "link_faqs": "VRAE",
+  "link_for_agent": "Vir Agent",
+  "link_for_business": "Vir besigheid",
+  "link_our_destinations": "Ons bestemmings",
+  "link_privacy_policy": "Privaatheidsbeleid",
+  "link_service_agreement": "Diensooreenkoms",
+  "link_terms_and_condition": "Voorwaardes & Voorwaarde",
+  "link_vip_transfer": "VIP Oordrag"
+}

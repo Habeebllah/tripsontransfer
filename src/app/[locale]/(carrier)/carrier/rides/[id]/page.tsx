@@ -20,31 +20,50 @@ import KidSeat from "/public/svgs/kid-seat.svg";
 import Chat from "/public/svgs/chat.svg";
 import ChatIcon from "@/components/main/carriers/sidebar/icons/chat-icon";
 import CancelTripAction from "@/components/main/users/my-orders/modals/cancel-trip-action";
+import { rideCards } from "@/mocks/offers";
+import { redirect } from "next/navigation";
+import ConfirmedModal from "@/components/main/carriers/rides/modals/confirmed-modal";
+import InProgressModal from "@/components/main/carriers/rides/modals/in-progress-modal";
+import CompletedModal from "@/components/main/carriers/rides/modals/completed-modal";
 
 export const metadata: Metadata = {
   title: "Carrier - Ride Details",
 };
 
-export default function page() {
+export default async function page({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}) {
+  const { id } = await params;
+
+  const ride = rideCards.find((ride) => {
+    return ride.id === id;
+  });
+
+  if (!ride) return redirect("/carrier/rides");
+
   return (
-    <section className="col-start w-full bg-white">
+    <section className="col-start w-full bg-white pb-20 lg:pb-0">
       <nav className="border-Grey-50 flex-start w-full gap-5 border-b px-4 py-8">
         <BackButton className="rounded-full" />
         <h1 className="text-lg font-semibold md:text-xl">Ride Details</h1>
       </nav>
       <div className="grid w-full grid-cols-1 items-start justify-start gap-5 px-5 pb-8 md:grid-cols-2">
-        <div className="md:border-Grey-100 col-start size-full gap-5 pt-6 pr-4 md:border-r">
+        <div className="md:border-Grey-100 col-start size-full gap-5 pt-6 md:border-r md:pr-4">
           <div className="flex-between w-full gap-2">
             <h4 className="text-Grey-900 text-sm font-normal md:text-base">
-              BK-2025-001234
+              {id}
             </h4>
             <Badge
               className={cn(
                 "rounded-lg px-2 py-1 text-xs font-semibold capitalize",
-                StatusColorsMap["confirmed"],
+                StatusColorsMap[
+                  ride.status.toLowerCase() as keyof typeof StatusColorsMap
+                ],
               )}
             >
-              confirmed
+              {ride.status}
             </Badge>
           </div>
           <span className="flex-start gap-2 text-sm font-semibold">
@@ -52,6 +71,15 @@ export default function page() {
             <span className="bg-Grey-900 size-1 rounded-full" />
             <span>4:41 PM</span>
           </span>
+          {["upcoming", "confirmed"].includes(
+            ride.status.toLocaleLowerCase(),
+          ) && <ConfirmedModal id={ride.id} />}
+          {ride.status.toLocaleLowerCase() === "in-progress" && (
+            <InProgressModal id={ride.id} />
+          )}
+          {ride.status.toLocaleLowerCase() === "completed" && (
+            <CompletedModal id={ride.id} />
+          )}
           <div className="col-start border-Grey-100 w-full gap-5 rounded-xl border bg-white p-3">
             <div className="flex-start gap-4">
               <div className="flex flex-col items-center">
@@ -69,14 +97,14 @@ export default function page() {
                 <div>
                   <p className="text-Grey-400 text-sm font-medium">Pickup</p>
                   <p className="text-sm font-normal md:text-base">
-                    94648 Murphy Wells, Jonstad 15893,Nayasharak Point
+                    {ride.pickupLocation}
                   </p>
                 </div>
                 <div className="text-Aqua-300 flex items-center gap-4 text-sm font-semibold" />
                 <div>
                   <p className="text-Grey-400 text-sm font-medium">Drop-off</p>
                   <p className="text-sm font-normal md:text-base">
-                    94648 Murphy Wells, Jonstad 15893,Nayasharak Point
+                    {ride.dropoffLocation}
                   </p>
                 </div>
               </div>
@@ -84,7 +112,7 @@ export default function page() {
             <div className="col-start text-Grey-900 w-full gap-4 text-sm font-medium">
               <div className="flex-start gap-3">
                 <Calendar className="text-Grey-400 size-5" />
-                <p>1 May 2025, 08:00</p>
+                <p>{ride.date}</p>
               </div>
               <div className="flex-start gap-3">
                 <GuageIcon />
@@ -151,30 +179,44 @@ export default function page() {
                   <div
                     className={cn(
                       "bg-Primary-300 size-4 rounded-full md:size-6",
-                      // order.status.toLocaleLowerCase() === "cancelled" &&
-                      //   "bg-Red-100",
+                      ride.status.toLocaleLowerCase() === "cancelled" &&
+                        "bg-Red-100",
                     )}
                   />
                   <div
                     className={cn(
                       "bg-Grey-100 w-0.5 flex-grow",
-                      // order.status.toLocaleLowerCase() === "in-progress" &&
-                      //   "bg-Primary-300",
-                      // order.status.toLocaleLowerCase() === "cancelled" &&
-                      //   "bg-Red-100",
+                      ["in-progress", "completed"].includes(
+                        ride.status.toLocaleLowerCase(),
+                      ) && "bg-Primary-300",
+                      ride.status.toLocaleLowerCase() === "cancelled" &&
+                        "bg-Red-100",
                     )}
                   />
                   <div
                     className={cn(
                       "border-Grey-100 size-4 rounded-full border md:size-6",
-                      // order.status.toLocaleLowerCase() === "in-progress" &&
-                      //   "border-Primary-300",
-                      // order.status.toLocaleLowerCase() === "cancelled" &&
-                      //   "border-Red-100 bg-Red-100",
+                      ["in-progress", "completed"].includes(
+                        ride.status.toLocaleLowerCase(),
+                      ) && "border-Primary-300 bg-Primary-300",
+                      ride.status.toLocaleLowerCase() === "cancelled" &&
+                        "border-Red-100 bg-Red-100",
                     )}
                   />
-                  <div className="bg-Grey-100 w-0.5 flex-grow" />
-                  <div className="border-Grey-100 size-4 rounded-full border md:size-6" />
+                  <div
+                    className={cn(
+                      "bg-Grey-100 w-0.5 flex-grow",
+                      ride.status.toLocaleLowerCase() === "completed" &&
+                        "bg-Primary-300",
+                    )}
+                  />
+                  <div
+                    className={cn(
+                      "border-Grey-100 size-4 rounded-full border md:size-6",
+                      ride.status.toLocaleLowerCase() === "completed" &&
+                        "border-Primary-300 bg-Primary-300",
+                    )}
+                  />
                 </div>
                 <div className="flex h-full flex-col items-start justify-between">
                   <div className="col-start text-Grey-90 gap-1">

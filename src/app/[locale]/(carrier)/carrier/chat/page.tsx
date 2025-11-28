@@ -13,13 +13,13 @@ export default function Page(props: {
   searchParams: Promise<{ chat?: string }>;
 }) {
   const { chat } = use(props.searchParams);
-  
+
   const selectedConversation = dummyConversations.find(
     (conv) => conv.id === chat,
   );
 
   return (
-    <section className="flex w-full bg-white">
+    <section className="flex size-full bg-white pb-20 lg:pb-0">
       <ChatList />
       {selectedConversation ? (
         <ChatWindow
@@ -29,7 +29,7 @@ export default function Page(props: {
           avatar={selectedConversation.avatar}
         />
       ) : (
-        <div className="col-center h-full w-2/3">
+        <div className="col-center h-full w-full md:w-2/3">
           <EmptyUI
             iconSource="/svgs/no-chat.svg"
             content="No chat selected"

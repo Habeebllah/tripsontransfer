@@ -162,8 +162,22 @@ export const rideCards: RideCardType[] = [
     date: "1 May 2025, 08:00",
   },
   {
+    id: "BK-2025-001243",
+    status: "Upcoming",
+    pickupLocation: "Los Angeles International Airport (LAX)",
+    dropoffLocation: "316 Golden Beach Drive",
+    date: "1 May 2025, 08:00",
+  },
+  {
     id: "BK-2025-001234",
     status: "In-progress",
+    pickupLocation: "Los Angeles International Airport (LAX)",
+    dropoffLocation: "316 Golden Beach Drive",
+    date: "1 May 2025, 08:00",
+  },
+  {
+    id: "BK-2025-001246",
+    status: "Completed",
     pickupLocation: "Los Angeles International Airport (LAX)",
     dropoffLocation: "316 Golden Beach Drive",
     date: "1 May 2025, 08:00",

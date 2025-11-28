@@ -1,1 +1,17 @@
-{"header_auth_title":"ログイン / サインアップ","header_currency_title":"通貨","header_distance_title":"距離単位","link_airport_transfer":"空港送迎","link_bus_rental":"バスレンタル","link_car_rental":"レンタカー","link_contact_support":"サポート","link_faqs":"よくある質問","link_for_agent":"エージェント用","link_for_business":"ビジネス用","link_our_destinations":"私たちの目的地","link_privacy_policy":"プライバシーポリシー","link_service_agreement":"サービス契約","link_terms_and_condition":"利用規約","link_vip_transfer":"VIPトランスファー"}
+{
+  "header_auth_title": "ログイン / サインアップ",
+  "header_currency_title": "通貨",
+  "header_distance_title": "距離単位",
+  "link_airport_transfer": "空港送迎",
+  "link_bus_rental": "バスレンタル",
+  "link_car_rental": "レンタカー",
+  "link_contact_support": "サポート",
+  "link_faqs": "よくある質問",
+  "link_for_agent": "エージェント用",
+  "link_for_business": "ビジネス用",
+  "link_our_destinations": "私たちの目的地",
+  "link_privacy_policy": "プライバシーポリシー",
+  "link_service_agreement": "サービス契約",
+  "link_terms_and_condition": "利用規約",
+  "link_vip_transfer": "VIPトランスファー"
+}

@@ -16,14 +16,14 @@ const RideCard: React.FC<RideCardType> = ({
   dropoffLocation,
 }) => {
   return (
-    <div className="border-Grey-100 rounded-lg border bg-white">
-      <div className="border-Grey-100 flex-between rounded-t-lg border-b px-4 py-3">
-        <h6 className="text-Grey-900 flex-start gap-2 text-sm font-normal md:text-base">
-          <span className="w-[120px] truncate sm:w-fit">{id}</span>{" "}
+    <div className="border-Grey-100 w-full rounded-lg border bg-white">
+      <div className="border-Grey-100 flex-between w-full rounded-t-lg border-b px-4 py-3">
+        <h6 className="text-Grey-900 flex-start gap-2 text-xs font-normal sm:text-sm md:text-base">
+          <span className="truncate sm:w-fit">{id}</span>{" "}
           {status.toLocaleLowerCase() !== "requesting offers" && (
             <Badge
               className={cn(
-                "rounded-lg px-2 py-1 text-xs font-semibold capitalize",
+                "rounded-lg px-1 py-1 text-xs font-semibold capitalize sm:px-2",
                 StatusColorsMap[
                   status.toLowerCase() as keyof typeof StatusColorsMap
                 ],
@@ -73,7 +73,7 @@ const RideCard: React.FC<RideCardType> = ({
           </div>
         </div>
       </div>
-      <div className="flex-start gap-3 px-5 py-5 text-sm font-medium">
+      <div className="flex-start flex-wrap gap-3 px-5 py-5 font-medium text-sm">
         <div className="flex items-center gap-2">
           <Calendar className="text-Grey-400 size-4" />
           <span>{date}</span>
@@ -88,15 +88,15 @@ const RideCard: React.FC<RideCardType> = ({
         </div>
       </div>
       <div className="px-5">
-        <Link href={`/carrier/rides/${112233444433}`}>
+        <Link href={`/carrier/rides/${id}`}>
           <BaseButton className="!bg-Grey-900 hover:!bg-Grey-90">
             View Details
           </BaseButton>
         </Link>
       </div>
-      <div className="px-5 py-4">
-        <div className="bg-Grey-10 border-Grey-50 mt-6 flex w-full flex-col items-start justify-start gap-2 rounded-lg border p-4 md:flex-row md:items-center md:justify-between">
-          <div className="flex-start gap-1.5">
+      <div className="w-full px-5 py-4">
+        <div className="bg-Grey-10 border-Grey-50 mt-6 flex w-full items-center justify-between rounded-lg border p-4">
+          <div className="flex flex-col items-start gap-1.5 sm:flex-row">
             <User className="text-Grey-400 size-4" />
             <span className="col-start">
               <span className="text-Grey-400 text-xs font-medium">
@@ -105,7 +105,7 @@ const RideCard: React.FC<RideCardType> = ({
               <span className="text-sm font-medium">John Martinez</span>
             </span>
           </div>
-          <div className="flex items-center gap-5">
+          <div className="flex items-center gap-2 sm:gap-5">
             <button className="flex-center border-Aqua-25 text-Aqua-300 size-10 rounded-full border bg-white">
               <Phone className="size-5" />
             </button>

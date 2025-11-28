@@ -13,7 +13,7 @@ export default function page() {
   const isReturnTrip = false;
 
   return (
-    <section className="col-start w-full bg-white">
+    <section className="col-start w-full bg-white pb-20 lg:pb-0">
       <nav className="border-Grey-50 flex-start w-full gap-5 border-b px-4 py-8">
         <BackButton className="rounded-full" />
         <h2 className="text-lg font-semibold md:text-xl">
@@ -22,7 +22,7 @@ export default function page() {
         </h2>
       </nav>
       <div className="grid w-full grid-cols-1 items-start justify-start gap-5 px-5 pb-8 md:grid-cols-2">
-        <div className="md:border-Grey-100 col-start size-full gap-5 pt-6 md:border-r pr-4">
+        <div className="md:border-Grey-100 col-start size-full gap-5 pt-6 pr-4 md:border-r">
           <span className="text-sm font-semibold">
             Sun 28 Sep &bull; 4:41 PM
           </span>

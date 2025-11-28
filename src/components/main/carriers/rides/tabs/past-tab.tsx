@@ -4,7 +4,7 @@ import RideCard from "../ride-card";
 
 export default function PastTab() {
   return (
-    <div className="space-y-6">
+    <div className="space-y-6 pb-20 lg:pb-5">
       {pastRideCards.length === 0 ? (
         <EmptyUI
           iconSource="/svgs/no-ride.svg"

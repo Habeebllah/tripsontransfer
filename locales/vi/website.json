@@ -1,1 +1,17 @@
-{"header_auth_title":"Đăng nhập / Đăng ký","header_currency_title":"Tiền tệ","header_distance_title":"Đơn vị khoảng cách","link_airport_transfer":"Chuyển sân bay","link_bus_rental":"Cho thuê xe buýt","link_car_rental":"Thuê xe","link_contact_support":"Hỗ trợ","link_faqs":"Câu hỏi thường gặp","link_for_agent":"Dành cho Đại lý","link_for_business":"Dành cho doanh nghiệp","link_our_destinations":"Các điểm đến của chúng tôi","link_privacy_policy":"Chính sách bảo mật","link_service_agreement":"Hợp đồng dịch vụ","link_terms_and_condition":"Điều khoản & Điều kiện","link_vip_transfer":"Chuyển nhượng VIP"}
+{
+  "header_auth_title": "Đăng nhập / Đăng ký",
+  "header_currency_title": "Tiền tệ",
+  "header_distance_title": "Đơn vị khoảng cách",
+  "link_airport_transfer": "Chuyển sân bay",
+  "link_bus_rental": "Cho thuê xe buýt",
+  "link_car_rental": "Thuê xe",
+  "link_contact_support": "Hỗ trợ",
+  "link_faqs": "Câu hỏi thường gặp",
+  "link_for_agent": "Dành cho Đại lý",
+  "link_for_business": "Dành cho doanh nghiệp",
+  "link_our_destinations": "Các điểm đến của chúng tôi",
+  "link_privacy_policy": "Chính sách bảo mật",
+  "link_service_agreement": "Hợp đồng dịch vụ",
+  "link_terms_and_condition": "Điều khoản & Điều kiện",
+  "link_vip_transfer": "Chuyển nhượng VIP"
+}

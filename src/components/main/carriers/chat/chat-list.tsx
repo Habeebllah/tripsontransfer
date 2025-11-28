@@ -55,7 +55,7 @@ export default function ChatList() {
   };
 
   return (
-    <div className="w-1/3 border-r border-gray-200">
+    <div className="border-r border-gray-200 md:w-1/3">
       <div className="border-b border-gray-200 p-4">
         <h2 className="text-xl font-semibold">Chat</h2>
       </div>

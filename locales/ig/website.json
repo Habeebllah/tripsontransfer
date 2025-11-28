@@ -1,1 +1,17 @@
-{"header_auth_title":"Nbanye / debanye aha","header_currency_title":"Ego","header_distance_title":"Nkeji anya","link_airport_transfer":"Nyefee ọdụ ụgbọ elu","link_bus_rental":"Mgbazinye ụgbọ ala","link_car_rental":"Mgbazinye ụgbọ ala","link_contact_support":"Nkwado","link_faqs":"FAQS","link_for_agent":"Maka onye nnọchi anya","link_for_business":"Maka azụmahịa","link_our_destinations":"Ebe anyị na-aga","link_privacy_policy":"amụma nzuzo","link_service_agreement":"Nkwekọrịta ọrụ","link_terms_and_condition":"Usoro & Ọnọdụ","link_vip_transfer":"Nyefee VIP"}
+{
+  "header_auth_title": "Nbanye / debanye aha",
+  "header_currency_title": "Ego",
+  "header_distance_title": "Nkeji anya",
+  "link_airport_transfer": "Nyefee ọdụ ụgbọ elu",
+  "link_bus_rental": "Mgbazinye ụgbọ ala",
+  "link_car_rental": "Mgbazinye ụgbọ ala",
+  "link_contact_support": "Nkwado",
+  "link_faqs": "FAQS",
+  "link_for_agent": "Maka onye nnọchi anya",
+  "link_for_business": "Maka azụmahịa",
+  "link_our_destinations": "Ebe anyị na-aga",
+  "link_privacy_policy": "amụma nzuzo",
+  "link_service_agreement": "Nkwekọrịta ọrụ",
+  "link_terms_and_condition": "Usoro & Ọnọdụ",
+  "link_vip_transfer": "Nyefee VIP"
+}

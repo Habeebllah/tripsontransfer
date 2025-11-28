@@ -1,1 +1,17 @@
-{"header_auth_title":"Log Masuk / Daftar","header_currency_title":"Mata wang","header_distance_title":"Unit jarak","link_airport_transfer":"Penghantaran Lapangan Terbang","link_bus_rental":"Sewa Bas","link_car_rental":"Sewa Kereta","link_contact_support":"Sokongan","link_faqs":"Soalan Lazim","link_for_agent":"Untuk Ejen","link_for_business":"Untuk perniagaan","link_our_destinations":"Destinasi kami","link_privacy_policy":"Dasar Privasi","link_service_agreement":"Perjanjian Perkhidmatan","link_terms_and_condition":"Terma & Syarat","link_vip_transfer":"Pemindahan VIP"}
+{
+  "header_auth_title": "Log Masuk / Daftar",
+  "header_currency_title": "Mata wang",
+  "header_distance_title": "Unit jarak",
+  "link_airport_transfer": "Penghantaran Lapangan Terbang",
+  "link_bus_rental": "Sewa Bas",
+  "link_car_rental": "Sewa Kereta",
+  "link_contact_support": "Sokongan",
+  "link_faqs": "Soalan Lazim",
+  "link_for_agent": "Untuk Ejen",
+  "link_for_business": "Untuk perniagaan",
+  "link_our_destinations": "Destinasi kami",
+  "link_privacy_policy": "Dasar Privasi",
+  "link_service_agreement": "Perjanjian Perkhidmatan",
+  "link_terms_and_condition": "Terma & Syarat",
+  "link_vip_transfer": "Pemindahan VIP"
+}

@@ -1,1 +1,17 @@
-{"header_auth_title":"Ensaluti / Registriĝi","header_currency_title":"Valuto","header_distance_title":"Distancunuo","link_airport_transfer":"Flughavena Translokigo","link_bus_rental":"Busa Luado","link_car_rental":"Aŭtoluigo","link_contact_support":"Subteno","link_faqs":"Oftaj Demandoj","link_for_agent":"Por Agento","link_for_business":"Por komerco","link_our_destinations":"Niaj cellokoj","link_privacy_policy":"Regularo pri Privateco","link_service_agreement":"Servo-interkonsento","link_terms_and_condition":"Kondiĉoj kaj Regularoj","link_vip_transfer":"VIP-Translokigo"}
+{
+  "header_auth_title": "Ensaluti / Registriĝi",
+  "header_currency_title": "Valuto",
+  "header_distance_title": "Distancunuo",
+  "link_airport_transfer": "Flughavena Translokigo",
+  "link_bus_rental": "Busa Luado",
+  "link_car_rental": "Aŭtoluigo",
+  "link_contact_support": "Subteno",
+  "link_faqs": "Oftaj Demandoj",
+  "link_for_agent": "Por Agento",
+  "link_for_business": "Por komerco",
+  "link_our_destinations": "Niaj cellokoj",
+  "link_privacy_policy": "Regularo pri Privateco",
+  "link_service_agreement": "Servo-interkonsento",
+  "link_terms_and_condition": "Kondiĉoj kaj Regularoj",
+  "link_vip_transfer": "VIP-Translokigo"
+}

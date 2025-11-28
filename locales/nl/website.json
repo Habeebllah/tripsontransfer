@@ -1,1 +1,17 @@
-{"header_auth_title":"Inloggen / Registreren","header_currency_title":"Munteenheid","header_distance_title":"Afstandseenheid","link_airport_transfer":"Luchthaventransfer","link_bus_rental":"Busverhuur","link_car_rental":"Autoverhuur","link_contact_support":"Steun","link_faqs":"Veelgestelde vragen","link_for_agent":"Voor Agent","link_for_business":"Voor zaken","link_our_destinations":"Onze bestemmingen","link_privacy_policy":"Privacybeleid","link_service_agreement":"Serviceovereenkomst","link_terms_and_condition":"Algemene voorwaarden","link_vip_transfer":"VIP-overdracht"}
+{
+  "header_auth_title": "Inloggen / Registreren",
+  "header_currency_title": "Munteenheid",
+  "header_distance_title": "Afstandseenheid",
+  "link_airport_transfer": "Luchthaventransfer",
+  "link_bus_rental": "Busverhuur",
+  "link_car_rental": "Autoverhuur",
+  "link_contact_support": "Steun",
+  "link_faqs": "Veelgestelde vragen",
+  "link_for_agent": "Voor Agent",
+  "link_for_business": "Voor zaken",
+  "link_our_destinations": "Onze bestemmingen",
+  "link_privacy_policy": "Privacybeleid",
+  "link_service_agreement": "Serviceovereenkomst",
+  "link_terms_and_condition": "Algemene voorwaarden",
+  "link_vip_transfer": "VIP-overdracht"
+}
