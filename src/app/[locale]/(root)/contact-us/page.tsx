@@ -46,7 +46,7 @@ export default function page() {
                       Contact with customer services.
                     </p>
                   </div>
-                  <BaseButton className="!bg-Grey-50 !text-Grey-900 mt-1 w-full !font-semibold">
+                  <BaseButton className="bg-Grey-50! text-Grey-900! mt-1 w-full font-semibold!">
                     Contact
                   </BaseButton>
                 </div>
@@ -73,7 +73,7 @@ export default function page() {
                       Ready 24/7 (office hour only).
                     </p>
                   </div>
-                  <BaseButton className="!bg-Grey-50 !text-Grey-900 mt-1 w-full !font-semibold">
+                  <BaseButton className="bg-Grey-50! text-Grey-900! mt-1 w-full font-semibold!">
                     Schedule
                   </BaseButton>
                 </div>

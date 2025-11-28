@@ -85,7 +85,7 @@ const RequestCard: React.FC<RequestCardProps> = ({
       {newOffer ? (
         <BaseButton
           onClick={() => push(`/carrier/request/offer/${21720651}`)}
-          className="!bg-Grey-900 hover:!bg-Grey-90"
+          className="bg-Grey-900! hover:bg-Grey-90!"
         >
           Offer Price
         </BaseButton>

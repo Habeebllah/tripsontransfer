@@ -75,7 +75,7 @@ export default function Page(props: {
                   Get The App
                 </h3>
                 <div className="flex-start gap-3">
-                  <BaseButton href="#" className="!bg-transparent !px-0">
+                  <BaseButton href="#" className="bg-transparent! px-0!">
                     <svg
                       className="h-12 w-[120px] md:w-[164px]"
                       viewBox="0 0 164 48"
@@ -186,7 +186,7 @@ export default function Page(props: {
                     </svg>
                   </BaseButton>
 
-                  <BaseButton href="#" className="!bg-transparent !px-0">
+                  <BaseButton href="#" className="bg-transparent! px-0!">
                     <svg
                       className="h-12 w-[120px] md:w-[164px]"
                       viewBox="0 0 164 48"
@@ -260,13 +260,13 @@ export default function Page(props: {
                   </BaseButton>
                 </div>
                 <div className="flex-between w-full gap-x-6 py-6">
-                  <div className="bg-Grey-300 h-[1px] w-2/4 md:w-[139px]" />
+                  <div className="bg-Grey-300 h-px w-2/4 md:w-[139px]" />
                   <span className="text-Grey-25 text-sm font-medium uppercase">
                     or
                   </span>
-                  <div className="bg-Grey-300 h-[1px] w-2/4 md:w-[139px]" />
+                  <div className="bg-Grey-300 h-px w-2/4 md:w-[139px]" />
                 </div>
-                <BaseButton href="?query=auth" className="!text-Grey-900 !bg-white !font-semibold">
+                <BaseButton href="?query=auth" className="text-Grey-900! bg-white! font-semibold!">
                   Sign up
                 </BaseButton>
               </div>

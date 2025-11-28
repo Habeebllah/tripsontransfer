@@ -173,7 +173,7 @@ export default async function page({
                       />
                       <div
                         className={cn(
-                          "bg-Grey-100 w-0.5 flex-grow",
+                          "bg-Grey-100 w-0.5 grow",
                           order.status.toLocaleLowerCase() === "in-progress" &&
                             "bg-Primary-300",
                           order.status.toLocaleLowerCase() === "cancelled" &&
@@ -189,7 +189,7 @@ export default async function page({
                             "border-Red-100 bg-Red-100",
                         )}
                       />
-                      <div className="bg-Grey-100 w-0.5 flex-grow" />
+                      <div className="bg-Grey-100 w-0.5 grow" />
                       <div className="border-Grey-100 size-4 rounded-full border md:size-6" />
                     </div>
                     <div className="flex h-full flex-col items-start justify-between">
@@ -389,7 +389,7 @@ export default async function page({
                       <h5>Total</h5>
                       <h4 className="text-lg font-semibold md:text-xl">$108</h4>
                     </div>
-                    <BaseButton className="border-Grey-100 flex-center !text-Grey-900 gap-2 border !bg-white">
+                    <BaseButton className="border-Grey-100 flex-center text-Grey-900! gap-2 border bg-white!">
                       <Download className="size-5" />
                       <span>Download Receipt</span>
                     </BaseButton>
@@ -412,7 +412,7 @@ export default async function page({
                         Don&apos;t panic, you can contact the available contacts
                         to get help
                       </p>
-                      <BaseButton className="!bg-Red-100 hover:!bg-Red-100/60 flex-center gap-2">
+                      <BaseButton className="bg-Red-100! hover:bg-Red-100/60! flex-center gap-2">
                         <TriangleAlert /> Get help
                       </BaseButton>
                     </div>

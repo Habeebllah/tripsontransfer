@@ -53,7 +53,7 @@ export default function Page(props: {
 
   return (
     <main>
-      <section className="bg-Primary-25 bg-[url('/images/vip.png')] bg-cover bg-no-repeat bg-center text-white">
+      <section className="bg-Primary-25 bg-[url('/images/vip.png')] bg-cover bg-center bg-no-repeat text-white">
         <div className="container py-16 md:py-24">
           <div className="flex size-full flex-col items-center justify-center gap-6 lg:flex-row lg:items-start lg:justify-between lg:gap-0">
             <div className="col-start text-Grey-900 w-full max-w-[480px] gap-5 rounded-2xl border bg-[#DDDDDD3D] pt-5 shadow-[2px_4px_8px_0px_#00000014] backdrop-blur-[6px] md:p-5">
@@ -75,7 +75,7 @@ export default function Page(props: {
                   Get The App
                 </h3>
                 <div className="flex-start gap-3">
-                  <BaseButton href="#" className="!bg-transparent !px-0">
+                  <BaseButton href="#" className="bg-transparent! px-0!">
                     <svg
                       className="h-12 w-[120px] md:w-[164px]"
                       viewBox="0 0 164 48"
@@ -186,7 +186,7 @@ export default function Page(props: {
                     </svg>
                   </BaseButton>
 
-                  <BaseButton href="#" className="!bg-transparent !px-0">
+                  <BaseButton href="#" className="bg-transparent! px-0!">
                     <svg
                       className="h-12 w-[120px] md:w-[164px]"
                       viewBox="0 0 164 48"
@@ -260,15 +260,15 @@ export default function Page(props: {
                   </BaseButton>
                 </div>
                 <div className="flex-between w-full gap-x-6 py-6">
-                  <div className="bg-Grey-300 h-[1px] w-2/4 md:w-[139px]" />
+                  <div className="bg-Grey-300 h-px w-2/4 md:w-[139px]" />
                   <span className="text-Grey-25 text-sm font-medium uppercase">
                     or
                   </span>
-                  <div className="bg-Grey-300 h-[1px] w-2/4 md:w-[139px]" />
+                  <div className="bg-Grey-300 h-px w-2/4 md:w-[139px]" />
                 </div>
                 <BaseButton
                   href="?query=auth"
-                  className="!text-Grey-900 !bg-white !font-semibold"
+                  className="text-Grey-900! bg-white! font-semibold!"
                 >
                   Sign up
                 </BaseButton>
@@ -281,7 +281,7 @@ export default function Page(props: {
         <div className="container py-12 md:py-20">
           <div className="col-center mb-12 gap-7">
             <div className="col-center w-full gap-5">
-              <h4 className="flex-center text-Aqua-300 text-sm font-medium shadow-[0px_1px_2px_0px_#0D0D120F] p-1 rounded-md">
+              <h4 className="flex-center text-Aqua-300 rounded-md p-1 text-sm font-medium shadow-[0px_1px_2px_0px_#0D0D120F]">
                 <svg
                   width="21"
                   height="20"
@@ -387,16 +387,15 @@ export default function Page(props: {
               height={80}
             />
             <p className="text-Grey-500 text-base font-normal md:text-lg">
-              <span className="text-Grey-900">DISCLAIMER: </span>{" "}
-              GetTranzport, together with its mobile app, operates as a
-              booking platform that connects passengers with independent
-              transport service providers. All transportation services are
-              delivered directly by these providers to clients and are
-              independent of the GetTranzport platform. GetTranzport does
-              not control or dictate the terms and conditions under which
-              transport services are offered. Our role is solely that of an
-              intermediary — facilitating the booking process, not delivering
-              the transport services themselves.
+              <span className="text-Grey-900">DISCLAIMER: </span> GetTranzport,
+              together with its mobile app, operates as a booking platform that
+              connects passengers with independent transport service providers.
+              All transportation services are delivered directly by these
+              providers to clients and are independent of the GetTranzport
+              platform. GetTranzport does not control or dictate the terms and
+              conditions under which transport services are offered. Our role is
+              solely that of an intermediary — facilitating the booking process,
+              not delivering the transport services themselves.
             </p>
           </div>
         </div>

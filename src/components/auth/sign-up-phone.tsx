@@ -40,7 +40,7 @@ export default function SignUpPhone({
                 <CountryChanger
                   value={field.value}
                   onChange={field.onChange}
-                  className="ml-4 !size-14 gap-0"
+                  className="ml-4 size-14! gap-0"
                 />
               )}
             />
