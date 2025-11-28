@@ -111,7 +111,7 @@ export default function DateTimePickerField({
         <Select onValueChange={onTimeChange} value={time}>
           <SelectTrigger
             className={cn(
-              "border-Grey-100 bg-Grey-10 min-h-12 !w-[28%]",
+              "border-Grey-100 bg-Grey-10 min-h-12 w-[28%]!",
               errorMessage ? "border-Red-100 focus:border-Red-100" : "",
               inputClassName,
             )}
