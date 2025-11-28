@@ -3,7 +3,7 @@ import DirectionMap from "@/components/main/carriers/rides/direction-map";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Carrier - Ride Details",
+  title: "Carrier - Ride Pickup Direction",
 };
 
 export default async function page({

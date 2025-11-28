@@ -185,7 +185,7 @@ export default async function page({
                   />
                   <div
                     className={cn(
-                      "bg-Grey-100 w-0.5 flex-grow",
+                      "bg-Grey-100 w-0.5 grow",
                       ["in-progress", "completed"].includes(
                         ride.status.toLocaleLowerCase(),
                       ) && "bg-Primary-300",
@@ -205,7 +205,7 @@ export default async function page({
                   />
                   <div
                     className={cn(
-                      "bg-Grey-100 w-0.5 flex-grow",
+                      "bg-Grey-100 w-0.5 grow",
                       ride.status.toLocaleLowerCase() === "completed" &&
                         "bg-Primary-300",
                     )}
@@ -267,7 +267,7 @@ export default async function page({
                 Don&apos;t panic, you can contact the available contacts to get
                 help
               </p>
-              <BaseButton className="!bg-Red-100 hover:!bg-Red-100/60 flex-center h-10 gap-2">
+              <BaseButton className="bg-Red-100! hover:bg-Red-100/60! flex-center h-10 gap-2">
                 <TriangleAlert /> Get help
               </BaseButton>
             </div>

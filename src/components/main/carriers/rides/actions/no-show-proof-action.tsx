@@ -23,14 +23,13 @@ export default function NoShowProofAction({}: { id: string }) {
     showModal,
     setShowModal,
   } = usePassengerNoShowProofForm();
-  console.log("🚀 ~ NoShowProofAction ~ errors:", errors);
 
   return (
     <Dialog open={showModal} onOpenChange={setShowModal}>
       <DialogTrigger asChild>
         <BaseButton
           onClick={() => setShowModal(true)}
-          className="!text-Red-100 border-Red-50 border !bg-white"
+          className="text-Red-100! border-Red-50 border bg-white!"
         >
           Passenger no-show
         </BaseButton>
@@ -88,7 +87,7 @@ export default function NoShowProofAction({}: { id: string }) {
           )}
           <SubmitButton
             isSubmitting={isSubmitting}
-            className="!bg-Grey-900 hover:!bg-Grey-90"
+            className="bg-Grey-900! hover:bg-Grey-90!"
           >
             Send
           </SubmitButton>

@@ -11,8 +11,7 @@ export default function ConfirmedModal({ id }: { id: string }) {
   const handleDirectionToPickup = (rideId: string) => {
     if (navigator.geolocation) {
       navigator.geolocation.getCurrentPosition(
-        (position) => {
-          console.log("Location access granted:", position.coords);
+        () => {
           router.push(`/carrier/rides/${rideId}/pickup-direction`);
         },
         (error) => {
@@ -44,12 +43,12 @@ export default function ConfirmedModal({ id }: { id: string }) {
       <div className="flex-between w-full gap-4">
         <BaseButton
           href={`/carrier/rides/${"BK-2025-001234"}`}
-          className="!bg-Grey-900 hover:!bg-Grey-900/70"
+          className="bg-Grey-900! hover:bg-Grey-900/70!"
         >
           At pickup location
         </BaseButton>
         <BaseButton
-          className="!text-Grey-900 border-Grey-100 border !bg-white"
+          className="text-Grey-900! border-Grey-100 border bg-white!"
           onClick={() => handleDirectionToPickup(id)}
         >
           Direction to pickup
