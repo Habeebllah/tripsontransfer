@@ -9,6 +9,7 @@ import { ApplicationProvider } from "@/context/application-context";
 import NextTopLoader from "nextjs-toploader";
 import initTranslations from "../i18n";
 import TranslationsProvider from "@/context/translations-provider";
+import MapProvider from "@/context/map-provider";
 
 export const metadata: Metadata = {
   title: {
@@ -41,12 +42,14 @@ export default async function RootLayout({ children, params }: LayoutProps) {
           namespaces={i18nNamespaces}
         >
           <ApplicationProvider>
-            <NextTopLoader showSpinner={false} />
-            {children}
-            <Suspense>
-              <AuthModal />
-            </Suspense>
-            <Toaster position="top-right" />
+            <MapProvider>
+              <NextTopLoader showSpinner={false} />
+              {children}
+              <Suspense>
+                <AuthModal />
+              </Suspense>
+              <Toaster position="top-right" />
+            </MapProvider>
           </ApplicationProvider>
         </TranslationsProvider>
       </body>

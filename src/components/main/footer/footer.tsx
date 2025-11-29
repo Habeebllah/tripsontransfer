@@ -9,7 +9,7 @@ import CountryChanger from "@/components/ui/options/country-changer";
 export default function Footer() {
   return (
     <footer className="text-Grey-900 bg-white px-4 py-12">
-      <div className="container !mx-0 md:!mx-auto">
+      <div className="container mx-0! md:mx-auto!">
         <div className="grid w-full grid-cols-2 gap-5 pb-14 md:grid-cols-3 lg:grid-cols-6">
           <div className="col-span-2 flex w-full flex-col items-start justify-start gap-4 md:col-span-1">
             <h3 className="text-sm font-semibold md:text-lg">Get The App</h3>
