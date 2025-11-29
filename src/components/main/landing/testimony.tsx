@@ -49,7 +49,7 @@ export default function Testimony({
         <DynamicSwiper
           data={testimonials}
           slidesPerView={3}
-          className="!mx-0 size-full max-w-full"
+          className="mx-0! size-full max-w-full"
           showPagination={false}
           showNavigation={false}
           showCustomPaginationPagination={true}
@@ -66,7 +66,7 @@ export default function Testimony({
                       alt="avatar"
                       width={20}
                       height={20}
-                      className="!size-full rounded-full"
+                      className="size-full! rounded-full"
                     />
                   </div>
                   <div className="col-start">

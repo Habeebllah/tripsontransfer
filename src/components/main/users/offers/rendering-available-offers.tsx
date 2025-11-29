@@ -2,8 +2,6 @@ import { AvailableOffers } from "@/mocks/offers";
 import Image from "next/image";
 import BriefCase from "/public/svgs/briefcase.svg";
 import User from "/public/svgs/user.svg";
-import USA from "/public/svgs/flags/usa.svg";
-import Spain from "/public/svgs/flags/spain.svg";
 import BookAction from "./actions/book-action";
 
 export default function RenderingAvailableOffers() {
@@ -21,7 +19,7 @@ export default function RenderingAvailableOffers() {
                 alt="car image"
                 width={120}
                 height={120}
-                className="!h-auto !w-[80%]"
+                className="h-auto! w-[80%]!"
               />
             </div>
             <div className="col-start gap-2 px-4 py-4 md:px-0">

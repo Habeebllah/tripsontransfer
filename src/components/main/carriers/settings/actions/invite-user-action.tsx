@@ -42,7 +42,7 @@ export default function InviteUserAction() {
   return (
     <Dialog open={showModal} onOpenChange={setShowModal}>
       <DialogTrigger asChild>
-        <BaseButton className="!bg-Grey-900 hover:!bg-Grey-90 w-full">
+        <BaseButton className="bg-Grey-900! hover:bg-Grey-90! w-full">
           Add New User
         </BaseButton>
       </DialogTrigger>
@@ -103,7 +103,7 @@ export default function InviteUserAction() {
           <SubmitButton
             disabled={isSubmitting}
             isSubmitting={isSubmitting}
-            className="!bg-Grey-900 hover:!bg-Grey-90 w-full"
+            className="bg-Grey-900! hover:bg-Grey-90! w-full"
           >
             Send Invite
           </SubmitButton>

@@ -72,10 +72,10 @@ export default function AddVehicleForm() {
               </DialogTrigger>
               <DialogContent
                 aria-describedby={undefined}
-                className="max-h-[98vh] overflow-x-hidden overflow-y-auto !p-0 sm:max-w-[425px]"
+                className="max-h-[98vh] overflow-x-hidden overflow-y-auto p-0! sm:max-w-[425px]"
               >
                 <DialogHeader className="border-Grey-100 border-b px-4 py-4">
-                  <DialogTitle className="flex-start gap-2 !text-start">
+                  <DialogTitle className="flex-start gap-2 text-start!">
                     <span>Brand Search</span> <RequestBrandModelModal />
                   </DialogTitle>
                 </DialogHeader>
@@ -152,10 +152,10 @@ export default function AddVehicleForm() {
               </DialogTrigger>
               <DialogContent
                 aria-describedby={undefined}
-                className="max-h-[98vh] overflow-x-hidden overflow-y-auto !p-0 sm:max-w-[425px]"
+                className="max-h-[98vh] overflow-x-hidden overflow-y-auto p-0! sm:max-w-[425px]"
               >
                 <DialogHeader className="border-Grey-100 border-b px-4 py-4">
-                  <DialogTitle className="flex-start gap-2 !text-start">
+                  <DialogTitle className="flex-start gap-2 text-start!">
                     <span>Model Search</span>{" "}
                     <RequestBrandModelModal title="Model" />
                   </DialogTitle>
@@ -249,10 +249,10 @@ export default function AddVehicleForm() {
               </DialogTrigger>
               <DialogContent
                 aria-describedby={undefined}
-                className="max-h-[98vh] overflow-x-hidden overflow-y-auto !p-0 sm:max-w-[425px]"
+                className="max-h-[98vh] overflow-x-hidden overflow-y-auto p-0! sm:max-w-[425px]"
               >
                 <DialogHeader className="border-Grey-100 border-b px-4 py-4">
-                  <DialogTitle className="flex-start gap-2 !text-start">
+                  <DialogTitle className="flex-start gap-2 text-start!">
                     Select Color
                   </DialogTitle>
                 </DialogHeader>
@@ -338,7 +338,7 @@ export default function AddVehicleForm() {
       />
       <SubmitButton
         isSubmitting={isSubmitting}
-        className="!bg-Grey-900 hover:!bg-Grey-90 w-full"
+        className="bg-Grey-900! hover:bg-Grey-90! w-full"
       >
         Save And Continue
       </SubmitButton>

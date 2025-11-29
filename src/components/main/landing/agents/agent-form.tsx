@@ -21,7 +21,7 @@ export default function AgentForm() {
           type="text"
           {...register("companyName")}
           errorMessage={errors.companyName}
-          inputClassName="!pr-0"
+          inputClassName="pr-0!"
         />
 
         <div className="flex flex-col gap-y-1.5">

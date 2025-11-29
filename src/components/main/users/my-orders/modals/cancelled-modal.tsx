@@ -12,7 +12,7 @@ export default function CancelledModal() {
           Your refund process will be processed within 1-3 working days
         </p>
       </div>
-      <BaseButton className="flex-center !text-Aqua-200 !bg-Aqua-0 gap-2 px-6 !py-3 md:!w-fit">
+      <BaseButton className="flex-center text-Aqua-200! bg-Aqua-0! gap-2 px-6 py-3! md:w-fit!">
         <Clock4 className="size-5" /> Processing
       </BaseButton>
     </div>

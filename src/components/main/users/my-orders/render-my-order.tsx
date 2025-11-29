@@ -118,7 +118,7 @@ export default function RenderMyOrder() {
                 </div>
                 <BaseButton
                   href={`/user/my-orders/${order.id}?authenticated=true`}
-                  className="!bg-Aqua-200 px-4 py-2 text-sm md:!w-fit md:px-8"
+                  className="bg-Aqua-200! px-4 py-2 text-sm md:w-fit! md:px-8"
                 >
                   View All Offers {order.offers > 0 && `(${order.offers})`}
                 </BaseButton>

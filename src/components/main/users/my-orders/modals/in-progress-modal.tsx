@@ -41,7 +41,7 @@ export default function InProgressModal({ id }: { id: string }) {
             <div className="col-center gap-4">
               <GetUserName
                 fullName="John Doe"
-                className="!bg-Aqua-25 size-20 text-2xl"
+                className="bg-Aqua-25! size-20 text-2xl"
               />
               <h2 className="text-Grey-800 text-center text-xl font-bold md:text-2xl">
                 How is your trip?
@@ -70,7 +70,7 @@ export default function InProgressModal({ id }: { id: string }) {
             />
             <SubmitButton
               isSubmitting={isSubmitting}
-              className="!bg-Secondary-900 !min-h-10 !py-3 !text-white"
+              className="bg-Secondary-900! min-h-10! py-3! text-white!"
             >
               Submit Review
             </SubmitButton>
@@ -96,7 +96,7 @@ export default function InProgressModal({ id }: { id: string }) {
           </p>
         </div>
         <DialogTrigger asChild>
-          <BaseButton className="px-6 !py-3 md:!w-fit">Confirm</BaseButton>
+          <BaseButton className="px-6 py-3! md:w-fit!">Confirm</BaseButton>
         </DialogTrigger>
       </div>
       <DialogContent

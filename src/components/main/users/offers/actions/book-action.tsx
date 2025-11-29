@@ -30,7 +30,7 @@ export default function BookAction() {
   return (
     <Drawer direction="right">
       <DrawerTrigger asChild>
-        <BaseButton className="!w-fit px-6 !py-2">Book</BaseButton>
+        <BaseButton className="w-fit! px-6 py-2!">Book</BaseButton>
       </DrawerTrigger>
       <DrawerContent
         aria-describedby={undefined}
@@ -54,7 +54,7 @@ export default function BookAction() {
                   alt="Car image"
                   width={500}
                   height={500}
-                  className="!mx-auto !h-auto !w-2/4 rounded-lg !object-contain"
+                  className="mx-auto! h-auto! w-2/4! rounded-lg object-contain!"
                 />
               )}
               showNavigation={true}
@@ -158,7 +158,7 @@ export default function BookAction() {
         </div>
         <div className="border-Grey-100 flex-between w-full border-t px-4 py-4">
           <h3 className="text-2xl font-bold md:text-4xl">$120</h3>
-          <BaseButton href="/user/my-orders" className="!w-fit px-8 !py-3">
+          <BaseButton href="/user/my-orders" className="w-fit! px-8 py-3!">
             Book
           </BaseButton>
         </div>

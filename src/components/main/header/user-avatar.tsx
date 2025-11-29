@@ -25,7 +25,7 @@ const UserAvatar: React.FC<UserData> = ({ fullName, email }) => {
           <GetUserName fullName={fullName} className="size-10" />
         </div>
       </PopoverTrigger>
-      <PopoverContent className="w-[273px] rounded-2xl !px-0 py-3">
+      <PopoverContent className="w-[273px] rounded-2xl px-0! py-3">
         <div className="flex w-full flex-wrap items-start gap-3 px-4 py-3">
           <div className="flex flex-col items-start justify-start gap-0.5 text-sm font-normal">
             <h4 className="text-base font-semibold md:text-lg">{fullName}</h4>

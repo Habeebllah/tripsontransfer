@@ -47,7 +47,7 @@ export default function KidsSeatModal({ children }: KidsSeatModalProps) {
       <DialogTrigger asChild>{children}</DialogTrigger>
       <DialogContent className="sm:max-w-[425px]">
         <DialogHeader>
-          <DialogTitle className="!text-start">Kids</DialogTitle>
+          <DialogTitle className="text-start!">Kids</DialogTitle>
         </DialogHeader>
         <div className="grid gap-4 py-4">
           <div className="flex items-center justify-between">

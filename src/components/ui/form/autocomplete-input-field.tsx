@@ -4,24 +4,25 @@ import React, { useState, useRef, useEffect } from "react";
 import InputField from "./input-field";
 import { useDebounce } from "@/hooks/use-debounce";
 import { useMapAutocomplete } from "@/hooks/use-map-autocomplete";
-import { UseFormRegisterReturn, FieldError, UseFormSetValue, UseFormWatch } from "react-hook-form";
+import { UseFormRegisterReturn, FieldError, UseFormSetValue, UseFormWatch, FieldValues, Path, PathValue } from "react-hook-form";
 import { StaticImageData } from "next/image";
 import { useMemo } from "react";
-import { RideSchemaType } from "@/components/main/landing/tabs/schemas";
+import { cn } from "@/lib/utils";
 
-type AutocompleteInputFieldProps = {
+type AutocompleteInputFieldProps<TFieldValues extends FieldValues = FieldValues> = {
   label: string;
   placeholder: string;
   icon: string | StaticImageData;
   errorMessage?: FieldError;
   register: UseFormRegisterReturn;
-  setValue: UseFormSetValue<RideSchemaType>;
-  watch: UseFormWatch<RideSchemaType>;
-  name: "from" | "to"; // Restrict to string fields "from" or "to"
+  setValue: UseFormSetValue<TFieldValues>;
+  watch: UseFormWatch<TFieldValues>;
+  name: Path<TFieldValues>;
   inputClassName?: string;
+  className?: string; // Add className to props
 };
 
-export default function AutocompleteInputField({
+export default function AutocompleteInputField<TFieldValues extends FieldValues = FieldValues>({
   label,
   placeholder,
   icon,
@@ -31,8 +32,9 @@ export default function AutocompleteInputField({
   watch,
   name,
   inputClassName,
-}: AutocompleteInputFieldProps) {
-  const inputValue = watch(name) || "";
+  className
+}: AutocompleteInputFieldProps<TFieldValues>) {
+  const inputValue = watch(name) as string || "";
   const debouncedInputValue = useDebounce(inputValue, 500);
 
   const [showSuggestionsList, setShowSuggestionsList] = useState(false);
@@ -58,19 +60,19 @@ export default function AutocompleteInputField({
     if (!placesLib) return;
     if (!suggestion.placePrediction) return;
 
-    setValue(name, suggestion.placePrediction?.text.text);
+    setValue(name, suggestion.placePrediction?.text.text as PathValue<TFieldValues, Path<TFieldValues>>);
     setSuggestions([]); // Clear suggestions
     resetSession(); // Reset session token
     setShowSuggestionsList(false); // Close suggestion list
   };
 
   const handleInputChange = useMemo(() => (e: React.ChangeEvent<HTMLInputElement>) => {
-    setValue(name, e.target.value);
+    setValue(name, e.target.value as PathValue<TFieldValues, Path<TFieldValues>>);
     setShowSuggestionsList(true); 
   }, [setValue, name]);
 
   return (
-    <div className="relative" ref={componentRef}>
+    <div className={cn("relative", className)} ref={componentRef}>
       <InputField
         icon={icon}
         showIcon={true}

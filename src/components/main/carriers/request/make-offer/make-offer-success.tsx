@@ -24,7 +24,7 @@ export default function MakeOfferSuccess({
         className="max-h-[98vh] overflow-x-hidden overflow-y-auto sm:max-w-[460px]"
       >
         <DialogHeader>
-          <DialogTitle className="!text-start"></DialogTitle>
+          <DialogTitle className="text-start"></DialogTitle>
         </DialogHeader>
         <div className="col-center gap-8 md:gap-10">
           <Image
@@ -41,7 +41,7 @@ export default function MakeOfferSuccess({
             </p>
           </div>
           <DialogClose asChild>
-            <BaseButton className="!bg-Grey-900 hover:!bg-Grey-90">
+            <BaseButton className="bg-Grey-900! hover:bg-Grey-90!">
               Done
             </BaseButton>
           </DialogClose>

@@ -23,7 +23,7 @@ export default function ConfirmFinalStopStep({
         </DialogClose>
         <BaseButton
           onClick={() => setStep("rate")}
-          className="!bg-Secondary-900 !min-h-10 !py-3 !text-white"
+          className="bg-Secondary-900! min-h-10! py-3! text-white!"
         >
           Yes, Confirm
         </BaseButton>

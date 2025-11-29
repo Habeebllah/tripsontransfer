@@ -173,7 +173,7 @@ export default function EditVehicleForm() {
                 />
                 {defaultOptions.includes(feature.value) && (
                   <div className="absolute top-1 right-1 size-4 items-center justify-center rounded-full">
-                    <RadioButton selected={true} className="!size-4" />
+                    <RadioButton selected={true} className="size-4!" />
                   </div>
                 )}
               </div>
@@ -270,7 +270,7 @@ export default function EditVehicleForm() {
       </div>
       <SubmitButton
         isSubmitting={isSubmitting}
-        className="!bg-Grey-900 hover:!bg-Grey-90"
+        className="bg-Grey-900! hover:bg-Grey-90!"
       >
         Save
       </SubmitButton>

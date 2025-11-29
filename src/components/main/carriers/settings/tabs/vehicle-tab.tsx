@@ -68,7 +68,7 @@ export default function VehicleTab() {
       ))}
       <BaseButton
         href="/carrier/settings/vehicle/add"
-        className="!bg-Grey-900 hover:!bg-Grey-90 w-full"
+        className="bg-Grey-900! hover:bg-Grey-90! w-full"
       >
         Add Vehicle
       </BaseButton>

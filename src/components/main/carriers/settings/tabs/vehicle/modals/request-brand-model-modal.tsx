@@ -30,10 +30,10 @@ export default function RequestBrandModelModal({
       </DialogTrigger>
       <DialogContent
         aria-describedby={undefined}
-        className="max-h-[98vh] overflow-x-hidden overflow-y-auto !p-0 sm:max-w-[425px]"
+        className="max-h-[98vh] overflow-x-hidden overflow-y-auto p-0! sm:max-w-[425px]"
       >
         <DialogHeader className="border-Grey-100 border-b px-4 py-4">
-          <DialogTitle className="!text-start">
+          <DialogTitle className="text-start!">
             Request to add brand and model
           </DialogTitle>
         </DialogHeader>
@@ -65,7 +65,7 @@ export default function RequestBrandModelModal({
           </p>
           <SubmitButton
             isSubmitting={isSubmitting}
-            className="!bg-Grey-900 hover:!bg-Grey-90 mt-6 px-6"
+            className="bg-Grey-900! hover:bg-Grey-90! mt-6 px-6"
           >
             Submit
           </SubmitButton>

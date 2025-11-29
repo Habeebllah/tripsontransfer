@@ -17,7 +17,7 @@ export default function SuccessTripStep() {
         safe travels on your next ride.
       </p>
       <DialogClose asChild>
-        <BaseButton className="!bg-Secondary-900 !min-h-10 !py-3 !text-white">
+        <BaseButton className="bg-Secondary-900! min-h-10! py-3! text-white!">
           Done
         </BaseButton>
       </DialogClose>

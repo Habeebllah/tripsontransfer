@@ -8,6 +8,8 @@ import DateTimePickerField, {
 } from "@/components/ui/form/date-time-picker-field";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import AutocompleteInputField from "@/components/ui/form/autocomplete-input-field";
+
 
 export default function DeliveryTab() {
   const {
@@ -18,6 +20,7 @@ export default function DeliveryTab() {
     pickupDate,
     pickupTime,
     comment,
+    watch
   } = useDelivery();
   const { errors, isSubmitting } = formState;
 
@@ -34,23 +37,26 @@ export default function DeliveryTab() {
   return (
     <div className="col-start w-full gap-5 rounded-xl bg-white p-4">
       <form onSubmit={onSubmit} className="w-full space-y-3">
-        <InputField
+
+        <AutocompleteInputField
           icon={"/svgs/location.svg"}
-          showIcon={true}
           label="From"
           placeholder="New York Marriott Marquis, Broadway, New York, NY, USA"
-          type="text"
-          {...register("from")}
+          name="from"
+          register={register("from")}
+          setValue={setValue}
+          watch={watch}
           errorMessage={errors.from}
           inputClassName="!pr-0"
         />
-        <InputField
+        <AutocompleteInputField
           icon={"/svgs/location.svg"}
-          showIcon={true}
           label="To"
           placeholder="Union Square Cafe, East 19th Street, New York, NY, USA"
-          type="text"
-          {...register("to")}
+          name="to"
+          register={register("to")}
+          setValue={setValue}
+          watch={watch}
           errorMessage={errors.to}
           inputClassName="!pr-0"
         />
@@ -65,7 +71,7 @@ export default function DeliveryTab() {
                 type="button"
                 variant="outline"
                 className={cn(
-                  "bg-Secondary-900 hover:bg-Secondary-800 px-3 !py-1 text-xs text-white hover:text-white md:mr-3",
+                  "bg-Secondary-900 hover:bg-Secondary-800 px-3 py-1! text-xs text-white hover:text-white md:mr-3",
                 )}
                 onClick={() => {
                   const now = new Date();

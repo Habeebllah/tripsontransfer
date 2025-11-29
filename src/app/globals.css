@@ -234,6 +234,6 @@
     @apply absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2;
   }
   .container {
-    @apply !w-[90%] mx-auto;
+    @apply w-[90%]! mx-auto;
   }
 }

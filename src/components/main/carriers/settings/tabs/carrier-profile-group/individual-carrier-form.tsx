@@ -65,7 +65,7 @@ const IndividualCarrierForm: React.FC = () => {
         required
       />
       <SubmitButton
-        className="!bg-Grey-900 hover:!bg-Grey-90 w-full"
+        className="bg-Grey-900! hover:bg-Grey-90! w-full"
         disabled={isSubmitting}
         isSubmitting={isSubmitting}
       >

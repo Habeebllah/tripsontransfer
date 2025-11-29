@@ -82,7 +82,7 @@ const Logout: React.FC = () => {
       </DialogTrigger>
       <DialogContent
         aria-describedby={undefined}
-        className="max-h-[98vh] overflow-auto md:!min-w-[573px]"
+        className="max-h-[98vh] overflow-auto md:min-w-[573px]!"
       >
         <DialogHeader className="pb-2">
           <DialogTitle className="flex-start gap-3">

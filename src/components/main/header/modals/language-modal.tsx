@@ -98,10 +98,10 @@ export default function LanguageModal() {
       </DialogTrigger>
       <DialogContent
         aria-describedby={undefined}
-        className="max-h-[98vh] overflow-x-hidden overflow-y-auto !p-0"
+        className="max-h-[98vh] overflow-x-hidden overflow-y-auto p-0!"
       >
         <DialogHeader className="border-Grey-50 border-b p-5">
-          <DialogTitle className="!text-start">Language</DialogTitle>
+          <DialogTitle className="text-start!">Language</DialogTitle>
         </DialogHeader>
         <div className="relative w-full p-5">
           <Search className="text-muted-foreground absolute top-8 left-8 h-4 w-4" />

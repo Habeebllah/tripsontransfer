@@ -23,7 +23,7 @@ export default function PickUpModal({ id }: { id: string }) {
           </p>
         </div>
         <DialogTrigger asChild>
-          <BaseButton className="px-6 !py-3 md:!w-fit">
+          <BaseButton className="px-6 py-3! md:w-fit!">
             Confirm, Pickup
           </BaseButton>
         </DialogTrigger>
@@ -52,7 +52,7 @@ export default function PickUpModal({ id }: { id: string }) {
                   console.log(id);
                   showToast("Updated Successfully");
                 }}
-                className="!bg-Blue-600 !min-h-10 !py-3 !text-white"
+                className="bg-Secondary-900! min-h-10! py-3! text-white!"
               >
                 Yes, Confirm
               </BaseButton>

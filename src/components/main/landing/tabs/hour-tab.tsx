@@ -1,11 +1,9 @@
 "use client";
 
 import useHour from "./hooks/use-hour";
-import InputField from "@/components/ui/form/input-field";
 import SubmitButton from "@/components/ui/buttons/submit-button";
-import DateTimePickerField, {
-  timeOptions,
-} from "@/components/ui/form/date-time-picker-field";
+import DateTimePickerField, { timeOptions } from "@/components/ui/form/date-time-picker-field";
+import AutocompleteInputField from "@/components/ui/form/autocomplete-input-field";
 import { Button } from "@/components/ui/button";
 import { Minus, Plus } from "lucide-react";
 import Image from "next/image";
@@ -35,31 +33,34 @@ export default function HourTab() {
     vehicleCategories,
     showEndLocation,
     setShowEndLocation,
+    watch
   } = useHour();
   const { errors, isSubmitting } = formState;
 
   return (
     <div className="col-start w-full gap-5 rounded-xl bg-white p-4">
       <form onSubmit={onSubmit} className="w-full space-y-3">
-        <InputField
+        <AutocompleteInputField
           icon={"/svgs/location.svg"}
-          showIcon={true}
           label="From"
           placeholder="Address, airport, hotel"
-          type="text"
-          {...register("from")}
+          name="from"
+          register={register("from")}
+          setValue={setValue}
+          watch={watch}
           errorMessage={errors.from}
           inputClassName="!pr-0"
         />
         {showEndLocation && (
           <div className="flex w-full flex-col items-end justify-end gap-2">
-            <InputField
+            <AutocompleteInputField
               icon={"/svgs/location.svg"}
-              showIcon={true}
               label="To"
               placeholder="Address, airport, hotel"
-              type="text"
-              {...register("to")}
+              name="to"
+              register={register("to")}
+              setValue={setValue}
+              watch={watch}
               errorMessage={errors.to}
               inputClassName="!pr-0"
               className="w-full"
@@ -176,7 +177,7 @@ export default function HourTab() {
                 type="button"
                 variant="outline"
                 className={cn(
-                  "bg-Secondary-900 hover:bg-Secondary-800 px-3 !py-1 text-xs text-white hover:text-white md:mr-3",
+                  "bg-Secondary-900 hover:bg-Secondary-800 px-3 py-1! text-xs text-white hover:text-white md:mr-3",
                 )}
                 onClick={() => {
                   const now = new Date();

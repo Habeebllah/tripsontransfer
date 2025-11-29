@@ -21,7 +21,7 @@ export default function BusinessForm() {
           type="text"
           {...register("businessName")}
           errorMessage={errors.businessName}
-          inputClassName="!pr-0"
+          inputClassName="pr-0!"
         />
 
         <div className="flex flex-col gap-y-1.5">

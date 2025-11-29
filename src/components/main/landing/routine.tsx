@@ -58,7 +58,7 @@ export default function Routine() {
                       alt="route icon"
                       width={80}
                       height={80}
-                      className="!size-14"
+                      className="size-14!"
                     />
                   )}
                   <div className="col-start">

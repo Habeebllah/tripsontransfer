@@ -42,7 +42,7 @@ export default function CancelTripAction({ id }: { id: string }) {
             render={({ field }) => (
               <SelectField
                 label="Reason for cancellation"
-                className="!text-Grey-900 bg-Grey-10 border-Grey-100 mt-2 !h-10 w-full rounded-lg border px-4"
+                className="text-Grey-900! bg-Grey-10 border-Grey-100 mt-2 h-10! w-full rounded-lg border px-4"
                 placeholder="Select"
                 options={[
                   { name: "Testing the app", value: "Testing the app" },
@@ -64,7 +64,7 @@ export default function CancelTripAction({ id }: { id: string }) {
             </DialogClose>
             <SubmitButton
               isSubmitting={isSubmitting}
-              className="!min-h-10 !py-3"
+              className="min-h-10! py-3!"
             >
               Yes, Cancel
             </SubmitButton>

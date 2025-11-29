@@ -36,7 +36,7 @@ export default function ViewRequestDetailAction() {
   return (
     <Drawer direction="right">
       <DrawerTrigger asChild>
-        <BaseButton className="!bg-Grey-900 hover:!bg-Grey-90">
+        <BaseButton className="bg-Grey-900! hover:bg-Grey-90!">
           View Details
         </BaseButton>
       </DrawerTrigger>

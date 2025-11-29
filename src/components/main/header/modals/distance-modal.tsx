@@ -27,10 +27,10 @@ export default function DistanceModal() {
       </DialogTrigger>
       <DialogContent
         aria-describedby={undefined}
-        className="max-h-[98vh] overflow-x-hidden overflow-y-auto !p-0"
+        className="max-h-[98vh] overflow-x-hidden overflow-y-auto p-0!"
       >
         <DialogHeader className="border-Grey-50 border-b p-5">
-          <DialogTitle className="!text-start">{t("header_distance_title")}</DialogTitle>
+          <DialogTitle className="text-start!">{t("header_distance_title")}</DialogTitle>
         </DialogHeader>
         <div className="col-start w-full gap-6 p-5">
           {["km", "mi"].map((unit, idx) => (

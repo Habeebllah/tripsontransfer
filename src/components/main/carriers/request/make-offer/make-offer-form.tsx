@@ -81,10 +81,10 @@ export default function MakeOfferForm() {
               </DialogTrigger>
               <DialogContent
                 aria-describedby={undefined}
-                className="max-h-[98vh] overflow-x-hidden overflow-y-auto !p-0 sm:max-w-[425px]"
+                className="max-h-[98vh] overflow-x-hidden overflow-y-auto p-0! sm:max-w-[425px]"
               >
                 <DialogHeader className="border-Grey-100 border-b px-4 py-4">
-                  <DialogTitle className="!text-start">
+                  <DialogTitle className="text-start!">
                     Limited time offer
                   </DialogTitle>
                 </DialogHeader>
@@ -142,10 +142,10 @@ export default function MakeOfferForm() {
               </DialogTrigger>
               <DialogContent
                 aria-describedby={undefined}
-                className="max-h-[98vh] overflow-x-hidden overflow-y-auto !p-0 sm:max-w-[425px]"
+                className="max-h-[98vh] overflow-x-hidden overflow-y-auto p-0! sm:max-w-[425px]"
               >
                 <DialogHeader className="border-Grey-100 border-b px-4 py-4">
-                  <DialogTitle className="!text-start">
+                  <DialogTitle className="text-start!">
                     Select Vehicle
                   </DialogTitle>
                 </DialogHeader>
@@ -238,10 +238,10 @@ export default function MakeOfferForm() {
               </DialogTrigger>
               <DialogContent
                 aria-describedby={undefined}
-                className="max-h-[98vh] overflow-x-hidden overflow-y-auto !p-0 sm:max-w-[425px]"
+                className="max-h-[98vh] overflow-x-hidden overflow-y-auto p-0! sm:max-w-[425px]"
               >
                 <DialogHeader className="border-Grey-100 border-b px-4 py-4">
-                  <DialogTitle className="!text-start">
+                  <DialogTitle className="text-start!">
                     Select driver
                   </DialogTitle>
                 </DialogHeader>
@@ -311,7 +311,7 @@ export default function MakeOfferForm() {
               />
               {defaultOptions.includes(feature.value) && (
                 <div className="absolute top-1 right-1 size-4 items-center justify-center rounded-full">
-                  <RadioButton selected={true} className="!size-4" />
+                  <RadioButton selected={true} className="size-4!" />
                 </div>
               )}
             </div>
@@ -395,7 +395,7 @@ export default function MakeOfferForm() {
 
       <SubmitButton
         isSubmitting={isSubmitting}
-        className="!bg-Grey-900 hover:!bg-Grey-90 mt-6 px-6"
+        className="bg-Grey-900! hover:bg-Grey-90! mt-6 px-6"
       >
         Offer
       </SubmitButton>

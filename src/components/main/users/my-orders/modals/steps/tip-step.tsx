@@ -33,7 +33,7 @@ export default function TipStep({ setStep }: StepProps) {
       <div className="col-center gap-4">
         <GetUserName
           fullName="John Doe"
-          className="!bg-Aqua-25 size-20 text-2xl"
+          className="bg-Aqua-25! size-20 text-2xl"
         />
         <h2 className="text-Grey-800 text-center text-xl font-bold md:text-2xl">
           A 5 star <br /> ! Wanna add tip for Gregory?
@@ -66,7 +66,7 @@ export default function TipStep({ setStep }: StepProps) {
           <DialogTrigger asChild>
             <BaseButton
               disabled={!tipAmount}
-              className="!bg-Secondary-900 !min-h-10 !max-w-[366px] !py-3 !text-white"
+              className="!bg-Secondary-900! min-h-10! max-w-[366px]! py-3! text-white!"
             >
               Proceed
             </BaseButton>
@@ -130,7 +130,7 @@ export default function TipStep({ setStep }: StepProps) {
               <BaseButton
                 disabled={!tipAmount}
                 onClick={handleTip}
-                className="!bg-Aqua-300 !min-h-10 mt-5"
+                className="bg-Aqua-300! min-h-10! mt-5"
               >
                 Proceed
               </BaseButton>
