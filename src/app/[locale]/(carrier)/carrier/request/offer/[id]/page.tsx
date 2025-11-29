@@ -118,7 +118,7 @@ export default function page() {
               Economy
             </span>
           </div>
-          <MapDisplay />
+          <MapDisplay from="1535 Broadway, New York, NY 10036, United States" to="175 8th Ave, New York, NY 10011, United States" />
         </div>
         <div className="size-full py-5">
           <div className="flex-between w-full">

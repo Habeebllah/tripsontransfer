@@ -1,3 +1,5 @@
+"use client"
+
 import { cn } from "@/lib/utils";
 import { INITIAL_CAMERA } from "@/mocks/constants";
 import { Map, useMapsLibrary, useMap, MapCameraProps, MapCameraChangedEvent } from "@vis.gl/react-google-maps";
