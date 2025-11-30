@@ -1,41 +1,49 @@
 "use client"
+import { useState } from "react";
 import { ChevronRight } from "lucide-react";
 import { useDocuments } from "./useDocuments";
+import { DocumentDisplay } from "./document-schema";
+import PendingDocumentModal from "./modals/pending-document-modal";
+import SubmittedDocumentModal from "./modals/submitted-document-modal";
+import RejectedDocumentModal from "./modals/rejected-document-modal"; // Import RejectedDocumentModal
+import DocumentStatusBadge from "./document-status-badge";
+import ApprovedDocumentModal from "./modals/approved-document-modal";
 
-const DocumentStatusBadge = ({ status }: { status: "Pending" | "Submitted" | "Verified" | "Rejected" }) => {
-  let bgColor = "bg-gray-200";
-  let textColor = "text-gray-800";
-
-  switch (status) {
-    case "Pending":
-      bgColor = "bg-gray-200";
-      textColor = "text-gray-800";
-      break;
-    case "Submitted":
-      bgColor = "bg-yellow-100";
-      textColor = "text-yellow-800";
-      break;
-    case "Verified":
-      bgColor = "bg-green-100";
-      textColor = "text-green-800";
-      break;
-    case "Rejected":
-      bgColor = "bg-red-100";
-      textColor = "text-red-800";
-      break;
-    default:
-      break;
-  }
-
-  return (
-    <span className={`px-2 py-1 rounded-full text-xs font-medium ${bgColor} ${textColor}`}>
-      {status}
-    </span>
-  );
-};
 
 export default function DocumentsTab() {
-  const { documents, loading, error } = useDocuments();
+  const { documents, loading, error, updateDocumentStatus } = useDocuments();
+  const [isPendingModalOpen, setIsPendingModalOpen] = useState(false);
+  const [isSubmittedModalOpen, setIsSubmittedModalOpen] = useState(false);
+  const [isApprovedModalOpen, setIsApprovedModalOpen] = useState(false);
+  const [isRejectedModalOpen, setIsRejectedModalOpen] = useState(false); 
+  const [selectedDocument, setSelectedDocument] = useState<DocumentDisplay | null>(null);
+
+  const handleDocumentClick = (doc: DocumentDisplay) => {
+    setSelectedDocument(doc);
+    if (doc.status === "Pending") {
+      setIsPendingModalOpen(true);
+    } else if (doc.status === "Submitted") {
+      setIsSubmittedModalOpen(true);
+    } else if (doc.status === "Verified") { 
+      setIsApprovedModalOpen(true);
+    } else if (doc.status === "Rejected") { 
+      setIsRejectedModalOpen(true);
+    }
+  };
+
+  const handleDocumentUpload = (documentId: string, file: File | null) => {
+    // In a real application, you would send the file to an API here
+    console.log(`Uploading file for document ${documentId}:`, file);
+    // Simulate updating the document status to "Submitted" after upload
+    updateDocumentStatus(documentId, "Submitted");
+  };
+
+  const handleDocumentReupload = (documentId: string, file: File | null) => {
+    // In a real application, you would send the new file to an API here
+    console.log(`Re-uploading file for document ${documentId}:`, file);
+    // Simulate updating the document status to "Submitted" after re-upload
+    updateDocumentStatus(documentId, "Submitted");
+  };
 
   if (loading) {
     return (
@@ -60,15 +68,44 @@ export default function DocumentsTab() {
       <h2 className="text-xl font-semibold text-black mb-4">Documents</h2>
       <div className="w-full space-y-3">
         {documents.map((doc) => (
-          <div key={doc.id} className="flex items-center justify-between px-4 py-5 bg-white rounded-lg border border-Grey-50">
+          <div
+            key={doc.id}
+            className={`flex items-center justify-between px-4 py-5 bg-white rounded-lg border border-Grey-50 ${
+              doc.status === "Pending" ? "cursor-pointer hover:bg-gray-50" : ""
+            }`}
+            onClick={() => handleDocumentClick(doc)}
+          >
             <p className="text-sm font-medium text-gray-900">{doc.name}</p>
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-2 cursor-pointer">
               <DocumentStatusBadge status={doc.status} />
-             <ChevronRight className="size-4 text-Grey-500" />
+              <ChevronRight className="size-4 text-Grey-500" />
             </div>
           </div>
         ))}
       </div>
+
+      <PendingDocumentModal
+        document={selectedDocument}
+        isOpen={isPendingModalOpen}
+        onClose={() => setIsPendingModalOpen(false)}
+        onDocumentUpload={handleDocumentUpload}
+      />
+      <SubmittedDocumentModal
+        document={selectedDocument}
+        isOpen={isSubmittedModalOpen}
+        onClose={() => setIsSubmittedModalOpen(false)}
+      />
+      <ApprovedDocumentModal
+        document={selectedDocument}
+        isOpen={isApprovedModalOpen}
+        onClose={() => setIsApprovedModalOpen(false)}
+      />
+      <RejectedDocumentModal
+        document={selectedDocument}
+        isOpen={isRejectedModalOpen}
+        onClose={() => setIsRejectedModalOpen(false)}
+        onDocumentReupload={handleDocumentReupload}
+      />
     </div>
   );
 }

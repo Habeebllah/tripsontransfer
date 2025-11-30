@@ -36,5 +36,11 @@ export const useDocuments = () => {
     fetchDocuments();
   }, []);
 
-  return { documents, loading, error };
+  const updateDocumentStatus = (id: string, newStatus: DocumentDisplay["status"]) => {
+    setDocuments((prevDocuments) =>
+      prevDocuments.map((doc) => (doc.id === id ? { ...doc, status: newStatus } : doc))
+    );
+  };
+
+  return { documents, loading, error, updateDocumentStatus };
 };
