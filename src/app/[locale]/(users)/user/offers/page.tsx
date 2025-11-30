@@ -36,7 +36,7 @@ export default function page() {
       </div>
       <section className="grid grid-cols-1 gap-8 lg:grid-cols-[880px_1fr]">
         <AvailableOffers />
-        <BookingInfo />
+        <BookingInfo showOtherInfo={false} />
       </section>
     </main>
   );

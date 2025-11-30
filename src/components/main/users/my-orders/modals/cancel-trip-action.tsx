@@ -12,9 +12,11 @@ import useCancelTripAction from "../hooks/use-cancel-trip-action";
 import SubmitButton from "@/components/ui/buttons/submit-button";
 import SelectField from "@/components/ui/form/select-field";
 import { Controller } from "react-hook-form";
+import { CARRIERCANCELLATIONOPTIONS } from "@/mocks/constants";
+import RenderSelectDesciption from "@/components/ui/widgets/render-select-desciption";
 
-export default function CancelTripAction({ id }: { id: string }) {
-  const { onSubmit, formState, isModalOpen, setIsModalOpen, control } =
+export default function CancelTripAction({ id, showDescription = true }: { id: string, showDescription?: boolean }) {
+  const { onSubmit, formState, isModalOpen, setIsModalOpen, control, reset } =
     useCancelTripAction({ id });
   const { isSubmitting } = formState;
 
@@ -43,23 +45,24 @@ export default function CancelTripAction({ id }: { id: string }) {
               <SelectField
                 label="Reason for cancellation"
                 className="text-Grey-900! bg-Grey-10 border-Grey-100 mt-2 h-10! w-full rounded-lg border px-4"
+                optionClassName="!max-w-[520px]"
                 placeholder="Select"
-                options={[
-                  { name: "Testing the app", value: "Testing the app" },
-                  { name: "No suitable vehicle", value: "No suitable vehicle" },
-                  { name: "Requirement changed", value: "Requirement changed" },
-                ]}
+                options={CARRIERCANCELLATIONOPTIONS}
+                showRenderItem={true}
+                renderItem={RenderSelectDesciption}
                 {...field}
                 handleValue={field.onChange}
               />
             )}
           />
-          <p className="text-Grey-700 text-sm font-normal">
-            Your refund status will be communicated via mail. If you need
-            further assistance, contact support.
-          </p>
+          {showDescription &&
+            <p className="text-Grey-700 text-sm font-normal">
+              Your refund status will be communicated via mail. If you need
+              further assistance, contact support.
+           </p>
+          }
           <div className="flex-between w-full gap-4">
-            <DialogClose className="border-Grey-100 text-Grey-900 w-full rounded-xl border py-3 text-sm font-medium">
+            <DialogClose onClick={()=> reset()} className="border-Grey-100 text-Grey-900 w-full rounded-xl border py-3 text-sm font-medium">
               NO
             </DialogClose>
             <SubmitButton

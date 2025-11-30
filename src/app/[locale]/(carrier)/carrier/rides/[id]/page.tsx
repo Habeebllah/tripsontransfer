@@ -165,7 +165,7 @@ export default async function page({
                 </button>
               </div>
             </div>
-            <CancelTripAction id="1122332" />
+            <CancelTripAction id="1122332" showDescription={false} />
           </div>
         </div>
         <div className="col-start size-full gap-5 py-5">

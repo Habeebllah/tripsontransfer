@@ -12,11 +12,12 @@ import { Calendar, Luggage, MoveDown, Users } from "lucide-react";
 import { useRouter } from "next/navigation";
 import GuageIcon from "../../icons/guage-icon";
 import DistanceIcon from "../../icons/distance-icon";
-// import Infant from "/public/svgs/infant.svg";
-// import Convertable from "/public/svgs/convertable.svg";
-// import Booster from "/public/svgs/booster.svg";
 
-export default function BookingInfo() {
+type BookingInfoProps = {
+  showOtherInfo?: boolean
+}
+
+export default function BookingInfo({ showOtherInfo = true }: BookingInfoProps) {
   const { back } = useRouter();
   const {
     from,
@@ -33,7 +34,6 @@ export default function BookingInfo() {
     comment,
   } = useBooking();
 
-  // Placeholder for vehicle image and details - ideally these would come from context or a lookup
   const vehicleDetails = {
     name: vehicleCategory || "Economy",
     passengers: 3, // Example, should be dynamic
@@ -50,7 +50,7 @@ export default function BookingInfo() {
     : "N/A";
 
   return (
-    <div className="col-start border-Grey-50 w-full gap-5 rounded-xl border bg-white shadow-md">
+    <div className="col-start border-Grey-50 w-full h-fit  sticky top-0 gap-5 rounded-xl border bg-white shadow-md">
       <div className="border-Grey-50 flex-between w-full border-b px-4 py-2">
         <h2 className="text-Grey-900 text-base font-semibold">Your Booking</h2>
         <button onClick={() => back()} type="button">
@@ -131,6 +131,8 @@ export default function BookingInfo() {
             <DistanceIcon />
             <p>Distance 35 km / 22 Miles</p>
           </div>
+          {showOtherInfo&&
+          <>
           <div className="flex-start gap-3">
             <Users className="text-Grey-400 size-5" />
 
@@ -141,36 +143,14 @@ export default function BookingInfo() {
 
             <p>Kids {kids.infant + kids.convertible + kids.booster}</p>
           </div>
-          {/* {kids.infant > 0 && (
-            <div className="flex-start gap-3">
-              <Image className="size-5" src={Infant} alt="Infant seat" />
-
-              <p>infant {kids.infant}</p>
-            </div>
-          )}
-          {kids.convertible > 0 && (
-            <div className="flex-start gap-3">
-              <Image
-                className="size-5"
-                src={Convertable}
-                alt="Convertible seat"
-              />
-
-              <p>Convertible {kids.convertible}</p>
-            </div>
-          )}
-          {kids.booster > 0 && (
-            <div className="flex-start gap-3">
-              <Image className="size-5" src={Booster} alt="Infant seat" />
-
-              <p>Booster {kids.booster}</p>
-            </div>
-          )} */}
           <div className="flex-start gap-3">
             <Luggage className="text-Grey-400 size-5" />
 
             <p>Luggage {luggage}</p>
           </div>
+          </>
+          }
+
           <div className="flex-start gap-3">
             <Image className="size-5" src={Chat} alt="chat seat" />
 

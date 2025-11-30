@@ -5,8 +5,9 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
+import { cn } from "@/lib/utils";
 
-type Option = { name: string; value: string };
+export type Option = { name: string; value: string; desc?: string };
 
 type SelectFieldProps = {
   name: string;
@@ -15,8 +16,11 @@ type SelectFieldProps = {
   value?: string;
   handleValue?: (value: string) => void;
   className?: string;
+  optionClassName?: string;
   disabled?: boolean;
   label: string;
+  renderItem?: (item: Option) => React.ReactElement;
+  showRenderItem?: boolean;
 };
 
 export default function SelectField({
@@ -26,9 +30,14 @@ export default function SelectField({
   value,
   handleValue,
   className,
+  optionClassName,
   disabled,
   label,
+  showRenderItem = false,
+  renderItem,
 }: SelectFieldProps) {
+  const selectedOption = options.find((opt) => opt.value === value);
+
   return (
     <div className="flex w-full flex-col gap-y-1.5">
       <label htmlFor={name} className="text-sm font-medium">
@@ -42,13 +51,17 @@ export default function SelectField({
           disabled={disabled}
         >
           <SelectTrigger className={className}>
-            <SelectValue placeholder={placeholder} />
+            {showRenderItem && selectedOption && renderItem ? (
+              <span>{selectedOption.name}</span>
+            ) : (
+              <SelectValue placeholder={placeholder} />
+            )}
           </SelectTrigger>
 
-          <SelectContent>
+          <SelectContent className={cn("", optionClassName)}>
             {options?.map((option, index) => (
               <SelectItem key={index} value={option.value}>
-                {option.name}
+                {showRenderItem && renderItem ? renderItem(option) : option.name}
               </SelectItem>
             ))}
           </SelectContent>
