@@ -1,0 +1,23 @@
+import { z } from "zod";
+
+export const documentUploadSchema = z.object({
+  selfieWithDriversLicense: z.string().nullable(),
+  vehicleRegistrationCertificate: z.string().nullable(),
+  frontDriverLicenseImage: z.string().nullable(),
+  backDriverLicenseImage: z.string().nullable(),
+  insurance: z.string().nullable(),
+  transportationLicense: z.string().nullable(),
+});
+
+export type DocumentUploadFormValues = z.infer<typeof documentUploadSchema>;
+
+// For the UI rendering, we'll also need a status enum and a display schema
+export const DocumentStatusSchema = z.enum(["Pending", "Submitted", "Verified", "Rejected"]);
+
+export const DocumentDisplaySchema = z.object({
+  id: z.string(),
+  name: z.string(),
+  status: DocumentStatusSchema,
+});
+
+export type DocumentDisplay = z.infer<typeof DocumentDisplaySchema>;
