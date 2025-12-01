@@ -55,20 +55,26 @@ const RequestCard: React.FC<RequestCardProps> = ({
         </div>
         <div className="col-start flex-1 gap-6">
           <div>
-            <p className="text-Grey-400 text-sm font-medium">Pickup</p>
-            <p className="text-sm font-normal md:text-base">{pickupLocation}</p>
+            <p className="text-Grey-400 text-xs font-medium sm:text-sm">
+              Pickup
+            </p>
+            <p className="text-xs font-normal sm:text-sm md:text-base">
+              {pickupLocation}
+            </p>
           </div>
-          <div className="text-Aqua-300 flex items-center gap-4 text-sm font-semibold">
+          <div className="text-Aqua-300 flex items-center gap-4 text-xs font-semibold sm:text-sm">
             <span className="flex-start gap-1">
-              <Map className="size-4" /> {distance}
+              <Map className="size-3 sm:size-4" /> {distance}
             </span>
             <span className="flex-start gap-1">
-              <Clock4 className="size-4" /> {duration}
+              <Clock4 className="size-3 sm:size-4" /> {duration}
             </span>
           </div>
           <div>
-            <p className="text-Grey-400 text-sm font-medium">Drop-off</p>
-            <p className="text-sm font-normal md:text-base">
+            <p className="text-Grey-400 text-xs font-medium sm:text-sm">
+              Drop-off
+            </p>
+            <p className="text-xs font-normal sm:text-sm md:text-base">
               {dropoffLocation}
             </p>
           </div>
@@ -76,9 +82,9 @@ const RequestCard: React.FC<RequestCardProps> = ({
       </div>
 
       <div className="flex w-full items-center justify-between">
-        <span className="text-base font-medium">{vehicleType}</span>
+        <span className="text-sm font-medium sm:text-base">{vehicleType}</span>
         <span className="flex items-center gap-1 text-sm font-semibold">
-          <User className="size-4" /> x{passengers}
+          <User className="size-3 sm:size-4" /> x{passengers}
         </span>
       </div>
 

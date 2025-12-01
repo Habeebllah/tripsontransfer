@@ -202,11 +202,13 @@ export default function useRide() {
     handleAdultChange,
     handleLuggageChange,
     totalKidsSeats,
-    vehicleCategory, // Expose selected vehicle category
-    adults, // Expose adults from context
-    luggage, // Expose luggage from context
-    kids, // Expose kids from context
-    pickupDate, // Expose pickupDate from context
-    pickupTime, // Expose pickupTime from context
+    vehicleCategory,
+    adults,
+    luggage,
+    kids,
+    pickupDate,
+    pickupTime,
+    from,
+    to,
   };
 }

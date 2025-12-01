@@ -3,9 +3,7 @@
 import useDelivery from "./hooks/use-delivery";
 import InputField from "@/components/ui/form/input-field";
 import SubmitButton from "@/components/ui/buttons/submit-button";
-import DateTimePickerField, {
-  timeOptions,
-} from "@/components/ui/form/date-time-picker-field";
+import DateTimePickerField from "@/components/ui/form/date-time-picker-field";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import AutocompleteInputField from "@/components/ui/form/autocomplete-input-field";
@@ -76,32 +74,22 @@ export default function DeliveryTab() {
                   const currentHour = now.getHours();
                   const currentMinute = now.getMinutes();
 
-                  // Find the closest time option
-                  let closestTime = timeOptions[0];
-                  let minDiff = Infinity;
-
-                  for (const option of timeOptions) {
-                    const [hourStr, minuteStr] = option.split(":");
-                    const optionHour = parseInt(hourStr);
-                    const optionMinute = parseInt(minuteStr);
-
-                    const diffHour = optionHour - currentHour;
-                    const diffMinute = optionMinute - currentMinute;
-
-                    // Calculate total minutes difference
-                    const totalDiff = diffHour * 60 + diffMinute;
-
-                    // We want the closest time, so we take the absolute difference
-                    const absTotalDiff = Math.abs(totalDiff);
-
-                    if (absTotalDiff < minDiff) {
-                      minDiff = absTotalDiff;
-                      closestTime = option;
+                  let displayHour = currentHour;
+                  let ampm = "AM";
+                  if (currentHour >= 12) {
+                    ampm = "PM";
+                    if (currentHour > 12) {
+                      displayHour -= 12;
                     }
+                  } else if (currentHour === 0) {
+                    displayHour = 12;
                   }
 
+                  const formattedMinute = Math.round(currentMinute / 5) * 5;
+                  const formattedTime = `${displayHour.toString().padStart(2, "0")}:${formattedMinute.toString().padStart(2, "0")} ${ampm}`;
+
                   setValue("pickup", now);
-                  setValue("time", closestTime);
+                  setValue("time", formattedTime);
                 }}
               >
                 Instant Ride
