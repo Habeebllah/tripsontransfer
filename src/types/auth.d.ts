@@ -1,9 +1,32 @@
 type AuthOption = "choose" | "email" | "phone" | "verify";
 
-type SignUp = {
+type LoginGoogle = {
   email: string;
   password: string;
 };
+
+type LoginGoogleResponse = {
+  email: string;
+  password: string;
+  fullname: string;
+  tokens: {
+    refresh: string;
+    access: string;
+  };
+};
+
+type LoginRegisterEmail = {
+  email: string;
+};
+
+type LoginRegisterPhone = {
+  phone: string;
+};
+
+type VerifyUserBody = {
+  otp: string;
+};
+
 
 type EncryptData =
   | {
@@ -52,7 +75,7 @@ type VerifyOTP = {
   otp: string;
 };
 
-type VerifyOTPResponse = ApiResponse;
+type VerifyOTPResponse = ApiResponse & LoginGoogleResponse;
 
 type Login = {
   identifier: string;
@@ -61,10 +84,8 @@ type Login = {
 
 type UserData = {
   id: string;
-  fullname: string;
+  fullname?: string;
   email: string;
-  passwordResetToken: string | null;
-  passwordResetExpires: string | null;
   createdAt: string;
   updatedAt: string;
 };

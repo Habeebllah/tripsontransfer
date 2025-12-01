@@ -52,3 +52,10 @@ export const CARRIERCANCELLATIONOPTIONS: Option[] = [
     desc: "More passengers than the vehicle is licensed or insured to carry.",
   },
 ];
+
+
+export const TRAVEL_SERVICE_TABS = [
+  { tab: "ride", text: "Ride/Km" },
+  { tab: "hour", text: "Ride/Hr" },
+  { tab: "delivery", text: "Delivery/Kg" },
+];

@@ -1,17 +1,28 @@
 import { useState } from "react";
 import { showToast } from "@/lib/toast";
 import useTimeLeft from "@/hooks/use-time-left";
+import { sendOTPAction } from "@/lib/actions/auth.action";
+import { handleError, handleSuccess } from "@/helpers/status";
 
-export default function ResendCode({}: { email: string; phoneNumber: string }) {
-  const { timeLeft, setTimeLeft, formatTime } = useTimeLeft(120);
+export default function ResendCode({
+  email,
+}: {
+  email: string;
+  phoneNumber: string;
+}) {
+  const { timeLeft, setTimeLeft, formatTime } = useTimeLeft(60);
   const [isLoading, setIsLoading] = useState(false);
 
-  const handleCodeResend = async () => {
+  const handleCodeResend = async (userEmail: string) => {
     try {
-      setIsLoading(true);
-
-      setTimeLeft(120);
-      showToast("Request Successful");
+      const rsp = await sendOTPAction({ email: userEmail });
+      if (rsp?.error) {
+        handleError(rsp?.message);
+      } else {
+        handleSuccess("OTP Sent Successful");
+        setIsLoading(true);
+        setTimeLeft(60);
+      }
     } catch {
       showToast("Something went wrong", "error");
     } finally {
@@ -27,7 +38,7 @@ export default function ResendCode({}: { email: string; phoneNumber: string }) {
           <button
             type="button"
             disabled={timeLeft > 0 || isLoading}
-            onClick={handleCodeResend}
+            onClick={() => handleCodeResend(email)}
             className="text-Secondary-900 font-medium disabled:cursor-not-allowed disabled:opacity-50"
           >
             {isLoading ? "Resending..." : "Resend"}

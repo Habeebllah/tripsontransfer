@@ -6,29 +6,49 @@ import {
   DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog";
-import useAuth from "./hooks/use-auth";
-import { useRouter, useSearchParams } from "next/navigation";
 import { ChevronLeft } from "lucide-react";
 import AuthOptions from "./auth-options";
 import VerifyEmailAddress from "./verify-email-address";
 import SignUpEmail from "./sign-up-email";
 import SignUpPhone from "./sign-up-phone";
+import { useAuthentication } from "@/context/authenticaion-context";
+import useAuth from "./hooks/use-auth";
+import useSignUpEmail from "./hooks/use-sign-up-email";
+import useSignUpPhone from "./hooks/use-sign-up-phone";
+import useVerifyEmailAddress from "./hooks/use-verify-email-address";
 
 export default function AuthModal() {
-  const searchParams = useSearchParams();
-  const query = searchParams.get("query");
-  const { back } = useRouter();
+  const { closeAuthModal, isAuthModalOpen } = useAuthentication();
+  const { setStep, step, resetStep } = useAuth();
+
   const {
-    setStep,
-    step,
-    register,
-    onSubmit,
-    formState,
-    email,
-    phoneNumber,
-    reset,
-    control,
-  } = useAuth();
+    register: emailRegister,
+    handleEmailSignUp,
+    errors: emailErrors,
+    email: emailInput,
+    isSubmitting: isEmailSubmitting,
+  } = useSignUpEmail(() => setStep("verify"));
+
+  const {
+    register: phoneRegister,
+    handlePhoneSignUp,
+    errors: phoneErrors,
+    phoneNumber: phoneInput,
+    isSubmitting: isPhoneSubmitting,
+    control: phoneControl,
+  } = useSignUpPhone(() => setStep("verify"));
+
+  const {
+    register: otpRegister,
+    onOtpSubmit,
+    errors: otpErrors,
+    isSubmitting: isOtpSubmitting,
+    reset: resetOtpForm,
+  } = useVerifyEmailAddress(emailInput || "", phoneInput || "", () => {
+    setStep("choose");
+    resetOtpForm();
+    resetStep();
+  });
 
   const title =
     step === "choose" ? (
@@ -63,7 +83,7 @@ export default function AuthModal() {
         <button
           onClick={() => {
             setStep("choose");
-            reset();
+            resetStep();
           }}
         >
           <ChevronLeft />
@@ -76,7 +96,7 @@ export default function AuthModal() {
       <button
         onClick={() => {
           setStep("choose");
-          reset();
+          resetStep();
         }}
       >
         <ChevronLeft />
@@ -84,12 +104,7 @@ export default function AuthModal() {
     );
 
   return (
-    <Dialog
-      open={query === "auth"}
-      onOpenChange={() => {
-        back();
-      }}
-    >
+    <Dialog open={isAuthModalOpen} onOpenChange={closeAuthModal}>
       <DialogContent
         aria-describedby={undefined}
         className="max-h-[98vh] overflow-x-hidden overflow-y-auto"
@@ -102,30 +117,29 @@ export default function AuthModal() {
             <AuthOptions setStep={setStep} />
           ) : step === "email" ? (
             <SignUpEmail
-              register={register}
-              onSubmit={() => {
-                setStep("verify");
-              }}
-              errors={formState.errors.email}
-              email={email!}
+              register={emailRegister}
+              onSubmit={handleEmailSignUp}
+              errors={emailErrors?.email}
+              email={emailInput || ""}
+              isSubmitting={isEmailSubmitting}
             />
           ) : step === "phone" ? (
             <SignUpPhone
-              register={register}
-              onSubmit={() => {
-                setStep("verify");
-              }}
-              errors={formState.errors.email}
-              phoneNumber={phoneNumber!}
-              control={control}
+              register={phoneRegister}
+              onSubmit={handlePhoneSignUp}
+              errors={phoneErrors?.phoneNumber}
+              phoneNumber={phoneInput || ""}
+              control={phoneControl}
+              isSubmitting={isPhoneSubmitting}
             />
           ) : (
             <VerifyEmailAddress
-              register={register("otp")}
-              onSubmit={onSubmit}
-              errors={formState.errors.otp}
-              email={email!}
-              phoneNumber={phoneNumber!}
+              register={otpRegister("otp")}
+              onSubmit={onOtpSubmit}
+              errors={otpErrors?.otp}
+              email={emailInput || ""}
+              phoneNumber={phoneInput || ""}
+              isSubmitting={isOtpSubmitting}
             />
           )}
         </div>

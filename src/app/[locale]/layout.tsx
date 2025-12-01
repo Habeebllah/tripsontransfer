@@ -3,14 +3,13 @@ import "../globals.css";
 import { cn } from "@/lib/utils";
 import { inter } from "../../../public/fonts";
 import { Toaster } from "sonner";
-import { Suspense } from "react";
-import AuthModal from "@/components/auth/auth-modal";
 import { ApplicationProvider } from "@/context/application-context";
 import NextTopLoader from "nextjs-toploader";
 import initTranslations from "../i18n";
 import TranslationsProvider from "@/context/translations-provider";
 import MapProvider from "@/context/map-provider";
 import { GoogleOAuthProvider } from "@react-oauth/google";
+import { AuthProvider } from "@/context/authenticaion-context";
 
 export const metadata: Metadata = {
   title: {
@@ -46,16 +45,15 @@ export default async function RootLayout({ children, params }: LayoutProps) {
           <GoogleOAuthProvider
             clientId={process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID as string}
           >
-            <ApplicationProvider>
-              <MapProvider>
-                <NextTopLoader showSpinner={false} />
-                {children}
-                <Suspense>
-                  <AuthModal />
-                </Suspense>
-                <Toaster position="top-right" />
-              </MapProvider>
-            </ApplicationProvider>
+            <AuthProvider>
+              <ApplicationProvider>
+                <MapProvider>
+                  <NextTopLoader showSpinner={false} />
+                  {children}
+                  <Toaster position="top-right" />
+                </MapProvider>
+              </ApplicationProvider>
+            </AuthProvider>
           </GoogleOAuthProvider>
         </TranslationsProvider>
       </body>

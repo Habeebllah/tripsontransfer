@@ -5,8 +5,13 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { AdditionalInfoSchema, AdditionalInfoSchemaType } from "../schemas";
 import { useBooking } from "@/context/booking-context";
 import { useRouter, useSearchParams } from "next/navigation";
+import { useAuthentication } from "@/context/authenticaion-context";
 
 export default function useAdditionalInfo() {
+  const { openAuthModal } = useAuthentication();
+  const { push } = useRouter();
+  const searchParams = useSearchParams();
+  const AUTHENTICATED = searchParams.get("authenticated");
   const { register, handleSubmit, formState, reset, control, setValue, watch } =
     useForm<AdditionalInfoSchemaType>({
       resolver: zodResolver(AdditionalInfoSchema),
@@ -16,10 +21,6 @@ export default function useAdditionalInfo() {
         additionalComment: "",
       },
     });
-
-  const { push } = useRouter();
-  const searchParams = useSearchParams();
-  const AUTHENTICATED = searchParams.get("authenticated");
 
   const {
     flightNumber,
@@ -52,7 +53,7 @@ export default function useAdditionalInfo() {
     console.log("🚀 ~ onSubmit ~ data:", data);
 
     if (AUTHENTICATED !== "true") {
-      push("?query=auth");
+      openAuthModal();
       return;
     }
 

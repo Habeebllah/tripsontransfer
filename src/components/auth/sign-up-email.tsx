@@ -3,14 +3,15 @@
 import Link from "next/link";
 import { FieldError, UseFormRegister } from "react-hook-form";
 import InputField from "../ui/form/input-field";
-import { AuthSchemaType } from "./schemas";
+import { EmailSignUpSchemaType } from "./schemas"; // Updated import to specific schema
 import SubmitButton from "../ui/buttons/submit-button";
 
 type SignUpEmailProps = {
-  register: UseFormRegister<AuthSchemaType>;
+  register: UseFormRegister<EmailSignUpSchemaType>; // Updated type
   onSubmit: () => void;
   errors: FieldError | undefined;
-  email: string;
+  email: string | undefined;
+  isSubmitting: boolean;
 };
 
 export default function SignUpEmail({
@@ -18,6 +19,7 @@ export default function SignUpEmail({
   onSubmit,
   errors,
   email,
+  isSubmitting,
 }: SignUpEmailProps) {
   return (
     <div className="col-start gap-5">
@@ -32,7 +34,11 @@ export default function SignUpEmail({
           errorMessage={errors}
           required
         />
-        <SubmitButton disabled={!email} className="w-full">
+        <SubmitButton
+          disabled={!email}
+          isSubmitting={isSubmitting}
+          className="w-full"
+        >
           Request OTP
         </SubmitButton>
       </form>
