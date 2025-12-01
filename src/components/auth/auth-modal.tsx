@@ -27,7 +27,7 @@ export default function AuthModal() {
     email,
     phoneNumber,
     reset,
-    control
+    control,
   } = useAuth();
 
   const title =

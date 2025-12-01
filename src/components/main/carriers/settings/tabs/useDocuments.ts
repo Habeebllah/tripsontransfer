@@ -8,7 +8,11 @@ const mockDocuments: DocumentDisplay[] = [
   { id: "4", name: "Backview of your driver license", status: "Verified" },
   { id: "5", name: "Vehicle registration certificate", status: "Verified" },
   { id: "6", name: "Insurance", status: "Pending" },
-  { id: "7", name: "Transportation license (according to law and regulations in your country)", status: "Rejected" },
+  {
+    id: "7",
+    name: "Transportation license (according to law and regulations in your country)",
+    status: "Rejected",
+  },
 ];
 
 export const useDocuments = () => {
@@ -36,9 +40,14 @@ export const useDocuments = () => {
     fetchDocuments();
   }, []);
 
-  const updateDocumentStatus = (id: string, newStatus: DocumentDisplay["status"]) => {
+  const updateDocumentStatus = (
+    id: string,
+    newStatus: DocumentDisplay["status"],
+  ) => {
     setDocuments((prevDocuments) =>
-      prevDocuments.map((doc) => (doc.id === id ? { ...doc, status: newStatus } : doc))
+      prevDocuments.map((doc) =>
+        doc.id === id ? { ...doc, status: newStatus } : doc,
+      ),
     );
   };
 

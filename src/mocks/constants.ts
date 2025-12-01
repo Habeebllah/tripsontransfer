@@ -1,12 +1,11 @@
 import { Option } from "@/components/ui/form/select-field";
 
 export const INITIAL_CAMERA = {
-  center: {lat: 40.7, lng: -74},
-  zoom: 12
+  center: { lat: 40.7, lng: -74 },
+  zoom: 12,
 };
 
-export const CARRIERCANCELLATIONOPTIONS: Option[]= 
-[
+export const CARRIERCANCELLATIONOPTIONS: Option[] = [
   {
     name: "Passenger Is Not Ready After Arrival",
     value: "Passenger Is Not Ready After Arrival",
@@ -52,4 +51,4 @@ export const CARRIERCANCELLATIONOPTIONS: Option[]=
     value: "Rider Provides Wrong Passenger Count",
     desc: "More passengers than the vehicle is licensed or insured to carry.",
   },
-]
+];

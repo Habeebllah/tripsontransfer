@@ -9,8 +9,6 @@ import {
 } from "@/components/ui/drawer";
 import { X } from "lucide-react";
 import DynamicSwiper from "@/components/ui/swiper/dynamic-swiper";
-import USA from "/public/svgs/flags/usa.svg";
-import Spain from "/public/svgs/flags/spain.svg";
 import Image from "next/image";
 
 const carImages = [
@@ -81,8 +79,7 @@ export default function BookAction() {
               Languages driver speaks
             </h3>
             <div className="flex-start gap-2">
-              <Image src={USA} alt="flag icon" />
-              <Image src={Spain} alt="flag icon" />
+             English
             </div>
           </div>
           <div className="border-Grey-100 col-start w-full gap-2 rounded-xl border p-4">

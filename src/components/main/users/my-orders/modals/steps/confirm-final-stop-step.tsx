@@ -8,12 +8,10 @@ type StepProps = {
   >;
 };
 
-export default function ConfirmFinalStopStep({
-  setStep,
-}: StepProps) {
+export default function ConfirmFinalStopStep({ setStep }: StepProps) {
   return (
     <div className="col-start w-full gap-4">
-      <p className="text-sm md:text-base font-normal text-Grey-700">
+      <p className="text-Grey-700 text-sm font-normal md:text-base">
         The driver says you&apos;re at your final stop. Just tap &apos;Yes,
         confirm&apos; to complete your trip and payment.
       </p>

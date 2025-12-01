@@ -61,7 +61,9 @@ export default function SelectField({
           <SelectContent className={cn("", optionClassName)}>
             {options?.map((option, index) => (
               <SelectItem key={index} value={option.value}>
-                {showRenderItem && renderItem ? renderItem(option) : option.name}
+                {showRenderItem && renderItem
+                  ? renderItem(option)
+                  : option.name}
               </SelectItem>
             ))}
           </SelectContent>

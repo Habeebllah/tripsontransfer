@@ -19,7 +19,7 @@ export default function FaqTab({ currentTab }: { currentTab: string }) {
           key={idx}
           onClick={() => push(`/faqs?tab=${tab.tab}`)}
           className={cn(
-            "rounded-full px-6 py-2 text-sm sm:w-[30%] md:w-[40%] sm:text-base font-semibold",
+            "rounded-full px-6 py-2 text-sm font-semibold sm:w-[30%] sm:text-base md:w-[40%]",
             tab.tab === currentTab
               ? "bg-Grey-900 text-white"
               : "text-Grey-700 bg-transparent",

@@ -28,9 +28,7 @@ export const HourSchema = z.object({
   rideEndsDate: z.date({ required_error: "Ride ends date required" }),
   rideEndsTime: z.string().min(1, { message: "Ride ends time required" }),
   adult: z.number().min(1, { message: "Adult must be at least 1" }),
-  kids: z
-    .number()
-    .optional(),
+  kids: z.number().optional(),
   luggage: z.number().min(1, { message: "Luggage must be at least 1" }),
 });
 

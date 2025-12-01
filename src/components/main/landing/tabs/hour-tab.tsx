@@ -2,7 +2,9 @@
 
 import useHour from "./hooks/use-hour";
 import SubmitButton from "@/components/ui/buttons/submit-button";
-import DateTimePickerField, { timeOptions } from "@/components/ui/form/date-time-picker-field";
+import DateTimePickerField, {
+  timeOptions,
+} from "@/components/ui/form/date-time-picker-field";
 import AutocompleteInputField from "@/components/ui/form/autocomplete-input-field";
 import { Button } from "@/components/ui/button";
 import { Minus, Plus } from "lucide-react";
@@ -33,7 +35,7 @@ export default function HourTab() {
     vehicleCategories,
     showEndLocation,
     setShowEndLocation,
-    watch
+    watch,
   } = useHour();
   const { errors, isSubmitting } = formState;
 

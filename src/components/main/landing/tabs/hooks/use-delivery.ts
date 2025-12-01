@@ -64,7 +64,7 @@ export default function useDelivery() {
       setComment(data.comment || "");
 
       showToast("Successfully!");
-       push("/my-booking");
+      push("/my-booking");
       reset();
     } catch (error: unknown) {
       let errorMessage = "Something went wrong";

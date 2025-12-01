@@ -39,8 +39,6 @@ export default function RideTab() {
     name: "return",
   });
 
- 
-
   return (
     <div className="col-start w-full gap-5 rounded-xl bg-white p-4">
       <form onSubmit={onSubmit} className="w-full space-y-3">
@@ -67,7 +65,6 @@ export default function RideTab() {
           inputClassName="!pr-0"
         />
 
-        
         {/* { Mobile } */}
         <div className="flex size-full items-start gap-5 overflow-x-auto whitespace-nowrap md:hidden">
           {vehicleCategories.map((category) => (

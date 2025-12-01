@@ -61,6 +61,6 @@ export const useEditVehicleForm = (
     autocancelAfterRide,
     toggleOption,
     handlePhotoUpload,
-    handleRemovePhoto
+    handleRemovePhoto,
   };
 };

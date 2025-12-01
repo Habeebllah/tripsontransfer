@@ -266,7 +266,10 @@ export default function Page(props: {
                   </span>
                   <div className="bg-Grey-300 h-px w-2/4 md:w-[139px]" />
                 </div>
-                <BaseButton href="?query=auth" className="text-Grey-900! bg-white! font-semibold!">
+                <BaseButton
+                  href="?query=auth"
+                  className="text-Grey-900! bg-white! font-semibold!"
+                >
                   Sign up
                 </BaseButton>
               </div>
@@ -278,7 +281,7 @@ export default function Page(props: {
         <div className="container py-12 md:py-20">
           <div className="col-center mb-12 gap-7">
             <div className="col-center w-full gap-5">
-              <h4 className="flex-center text-Aqua-300 text-sm font-medium shadow-[0px_1px_2px_0px_#0D0D120F] p-1 rounded-md">
+              <h4 className="flex-center text-Aqua-300 rounded-md p-1 text-sm font-medium shadow-[0px_1px_2px_0px_#0D0D120F]">
                 <svg
                   width="21"
                   height="20"
@@ -384,16 +387,15 @@ export default function Page(props: {
               height={80}
             />
             <p className="text-Grey-500 text-base font-normal md:text-lg">
-              <span className="text-Grey-900">DISCLAIMER: </span>{" "}
-              GetTranzport, together with its mobile app, operates as a
-              booking platform that connects passengers with independent
-              transport service providers. All transportation services are
-              delivered directly by these providers to clients and are
-              independent of the GetTranzport platform. GetTranzport does
-              not control or dictate the terms and conditions under which
-              transport services are offered. Our role is solely that of an
-              intermediary — facilitating the booking process, not delivering
-              the transport services themselves.
+              <span className="text-Grey-900">DISCLAIMER: </span> GetTranzport,
+              together with its mobile app, operates as a booking platform that
+              connects passengers with independent transport service providers.
+              All transportation services are delivered directly by these
+              providers to clients and are independent of the GetTranzport
+              platform. GetTranzport does not control or dictate the terms and
+              conditions under which transport services are offered. Our role is
+              solely that of an intermediary — facilitating the booking process,
+              not delivering the transport services themselves.
             </p>
           </div>
         </div>

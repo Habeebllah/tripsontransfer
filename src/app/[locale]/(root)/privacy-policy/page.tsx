@@ -8,11 +8,11 @@ export default function page() {
   return (
     <main>
       <section className="w-full py-16">
-        <div className="col-start container py-16 md:py-24 gap-6">
+        <div className="col-start container gap-6">
           <h1 className="text-Grey-900 text-3xl font-bold md:text-4xl lg:text-5xl">
             PRIVACY AND DATA PROTECTION POLICY
           </h1>
-          <p className="text-lg md:text-xl font-normal text-Grey-500">
+          <p className="text-Grey-500 text-lg font-normal md:text-xl">
             Rutrum sapien ullamcorper consectetur magnis. Semper phasellus
             tempor nibh nisl ipsum vel velit nulla. Gravida purus et aenean
             semper et placerat. Congue nisl ut lacus ullamcorper aenean aliquam

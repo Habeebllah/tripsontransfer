@@ -1,10 +1,15 @@
-"use client"
+"use client";
 
 import { cn } from "@/lib/utils";
 import { INITIAL_CAMERA } from "@/mocks/constants";
-import { Map, useMapsLibrary, useMap, MapCameraProps, MapCameraChangedEvent } from "@vis.gl/react-google-maps";
+import {
+  Map,
+  useMapsLibrary,
+  useMap,
+  MapCameraProps,
+  MapCameraChangedEvent,
+} from "@vis.gl/react-google-maps";
 import { useCallback, useEffect, useState } from "react";
-
 
 type MapDisplayProps = {
   className?: string;
@@ -26,48 +31,52 @@ const DirectionsRendererComponent = ({
   to?: string;
 }) => {
   const [routes, setRoutes] = useState<google.maps.DirectionsRoute[]>([]);
-  console.log("🚀 ~ DirectionsRendererComponent ~ routes:", routes)
+  console.log("🚀 ~ DirectionsRendererComponent ~ routes:", routes);
   // const [routeIndex, setRouteIndex] = useState(0);
 
   useEffect(() => {
     if (!directionsService || !directionsRenderer || !map) return;
 
     if (from && to && from.trim() !== "" && to.trim() !== "") {
-      directionsService.route({
+      directionsService
+        .route({
           origin: from,
           destination: to,
           travelMode: google.maps.TravelMode.DRIVING,
           provideRouteAlternatives: true,
-        },
-      ).then((response)=>{
-        setRoutes(response.routes);
-        directionsRenderer.setMap(map);
-        directionsRenderer.setDirections(response);
-      }).catch((error)=>{
-         console.error("Directions request failed:", error);
+        })
+        .then((response) => {
+          setRoutes(response.routes);
+          directionsRenderer.setMap(map);
+          directionsRenderer.setDirections(response);
+        })
+        .catch((error) => {
+          console.error("Directions request failed:", error);
           directionsRenderer.setDirections(null);
           setRoutes([]);
-      });
+        });
     } else {
       directionsRenderer.setDirections(null);
       setRoutes([]);
     }
   }, [directionsService, directionsRenderer, map, from, to]);
 
-  return null; 
+  return null;
 };
-
 
 export function MapDisplay({ className, from, to }: MapDisplayProps) {
   const map = useMap();
-  const routesLib = useMapsLibrary('routes');
-  const [directionsService, setDirectionsService] = useState<google.maps.DirectionsService | null>(null);
-  const [directionsRenderer, setDirectionsRenderer] = useState<google.maps.DirectionsRenderer | null>(null);
+  const routesLib = useMapsLibrary("routes");
+  const [directionsService, setDirectionsService] =
+    useState<google.maps.DirectionsService | null>(null);
+  const [directionsRenderer, setDirectionsRenderer] =
+    useState<google.maps.DirectionsRenderer | null>(null);
   const [cameraProps, setCameraProps] =
     useState<MapCameraProps>(INITIAL_CAMERA);
-  const handleCameraChange = useCallback((ev: MapCameraChangedEvent) =>
-    setCameraProps(ev.detail),
-  []);
+  const handleCameraChange = useCallback(
+    (ev: MapCameraChangedEvent) => setCameraProps(ev.detail),
+    [],
+  );
 
   // Initialize DirectionsService and DirectionsRenderer
   useEffect(() => {
@@ -75,15 +84,21 @@ export function MapDisplay({ className, from, to }: MapDisplayProps) {
     setDirectionsService(new routesLib.DirectionsService());
     setDirectionsRenderer(new routesLib.DirectionsRenderer());
   }, [routesLib]);
-  
+
   return (
     <div
       className={cn(
-        "relative order-1 w-full h-full max-w-full border bg-gray-200 lg:order-2 lg:rounded-2xl",
+        "relative order-1 h-full w-full max-w-full border bg-gray-200 lg:order-2 lg:rounded-2xl",
         className,
       )}
     >
-      <Map {...cameraProps} onCameraChanged={handleCameraChange} mapId={process.env.NEXT_PUBLIC_GOOGLE_MAPS_MAPID} fullscreenControl={false} reuseMaps={true}>
+      <Map
+        {...cameraProps}
+        onCameraChanged={handleCameraChange}
+        mapId={process.env.NEXT_PUBLIC_GOOGLE_MAPS_MAPID}
+        fullscreenControl={false}
+        reuseMaps={true}
+      >
         <DirectionsRendererComponent
           directionsService={directionsService}
           directionsRenderer={directionsRenderer}

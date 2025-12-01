@@ -17,19 +17,11 @@ export type Currency = {
   name: string;
 };
 
-export type Language = {
-  code: string;
-  name: string;
-  flag: string;
-};
-
 interface ApplicationContextType {
   distanceUnit: DistanceUnit;
   setDistanceUnit: (unit: DistanceUnit) => void;
   currency: Currency;
   setCurrency: (currency: Currency) => void;
-  language: Language;
-  setLanguage: (language: Language) => void;
   userInfo: UserInfo | null;
   setUserInfo: (userInfo: UserInfo) => void;
 }
@@ -44,11 +36,6 @@ export function ApplicationProvider({ children }: { children: ReactNode }) {
     code: "USD",
     symbol: "$",
     name: "U.S. Dollar",
-  });
-  const [language, setLanguage] = useState<Language>({
-    code: "en",
-    name: "English",
-    flag: "/svgs/flags/usa.svg",
   });
 
   const [userInfo, setUserInfo] = useState<UserInfo | null>(null);
@@ -75,8 +62,6 @@ export function ApplicationProvider({ children }: { children: ReactNode }) {
         setDistanceUnit,
         currency,
         setCurrency,
-        language,
-        setLanguage,
         userInfo,
         setUserInfo,
       }}

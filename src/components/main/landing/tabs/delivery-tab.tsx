@@ -10,7 +10,6 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import AutocompleteInputField from "@/components/ui/form/autocomplete-input-field";
 
-
 export default function DeliveryTab() {
   const {
     register,
@@ -20,7 +19,7 @@ export default function DeliveryTab() {
     pickupDate,
     pickupTime,
     comment,
-    watch
+    watch,
   } = useDelivery();
   const { errors, isSubmitting } = formState;
 
@@ -37,7 +36,6 @@ export default function DeliveryTab() {
   return (
     <div className="col-start w-full gap-5 rounded-xl bg-white p-4">
       <form onSubmit={onSubmit} className="w-full space-y-3">
-
         <AutocompleteInputField
           icon={"/svgs/location.svg"}
           label="From"

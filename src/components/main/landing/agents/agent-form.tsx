@@ -11,7 +11,7 @@ export default function AgentForm() {
   const { errors, isSubmitting } = formState;
 
   return (
-    <div className="col-start w-full gap-5 rounded-xl bg-white text-Grey-900 p-4">
+    <div className="col-start text-Grey-900 w-full gap-5 rounded-xl bg-white p-4">
       <form onSubmit={onSubmit} className="w-full space-y-3">
         <InputField
           icon={""}

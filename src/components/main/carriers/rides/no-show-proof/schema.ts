@@ -6,4 +6,6 @@ export const PassengerNoShowProofSchema = z.object({
     .min(1, { message: "Upload at least one picture." }),
 });
 
-export type PassengerNoShowProofFormValues = z.infer<typeof PassengerNoShowProofSchema>;
+export type PassengerNoShowProofFormValues = z.infer<
+  typeof PassengerNoShowProofSchema
+>;

@@ -16,7 +16,7 @@ export default function useCancelTripAction({ id }: { id: string }) {
     });
 
   const onSubmit = async (data: TripActionSchemaType) => {
-    console.log("🚀 ~ onSubmit ~ data:", data)
+    console.log("🚀 ~ onSubmit ~ data:", data);
     if (!id) {
       showToast("Trip ID is missing.", "error");
       return;

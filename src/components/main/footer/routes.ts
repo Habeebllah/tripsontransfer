@@ -20,6 +20,10 @@ export const footerLinks = [
     title: "Company",
     links: [
       {
+        href: "/about",
+        text: "About Us",
+      },
+      {
         href: "/destinations",
         text: "Our Destinations",
       },
@@ -58,12 +62,20 @@ export const footerLinks = [
         href: "/privacy-policy",
       },
       {
+        text: "Cancellation Policy",
+        href: "/carrier-policy",
+      },
+      {
+        text: "Operation Article",
+        href: "/operations-articles",
+      },
+      {
         text: "Service Agreement",
-        href: "/privacy-policy",
+        href: "/service-agreement",
       },
       {
         text: "Terms & Conditions",
-        href: "/privacy-policy",
+        href: "/terms-of-use",
       },
     ],
   },
@@ -72,11 +84,19 @@ export const footerLinks = [
     links: [
       {
         href: "#",
+        text: "info@GetTranzport.com",
+      },
+      {
+        href: "#",
+        text: "support@GetTranzport.com",
+      },
+      {
+        href: "#",
         text: "+1-431-334-2841",
       },
       {
         href: "#",
-        text: "635 St. James Street, Polo Park, Winnipeg, MB R3G 3R4, Canada.",
+        text: "+1 437-871-0939",
       },
     ],
   },

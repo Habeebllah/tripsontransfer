@@ -14,10 +14,12 @@ import GuageIcon from "../../icons/guage-icon";
 import DistanceIcon from "../../icons/distance-icon";
 
 type BookingInfoProps = {
-  showOtherInfo?: boolean
-}
+  showOtherInfo?: boolean;
+};
 
-export default function BookingInfo({ showOtherInfo = true }: BookingInfoProps) {
+export default function BookingInfo({
+  showOtherInfo = true,
+}: BookingInfoProps) {
   const { back } = useRouter();
   const {
     from,
@@ -50,7 +52,7 @@ export default function BookingInfo({ showOtherInfo = true }: BookingInfoProps) 
     : "N/A";
 
   return (
-    <div className="col-start border-Grey-50 w-full h-fit  sticky top-0 gap-5 rounded-xl border bg-white shadow-md">
+    <div className="col-start border-Grey-50 sticky top-0 h-fit w-full gap-5 rounded-xl border bg-white shadow-md">
       <div className="border-Grey-50 flex-between w-full border-b px-4 py-2">
         <h2 className="text-Grey-900 text-base font-semibold">Your Booking</h2>
         <button onClick={() => back()} type="button">
@@ -131,25 +133,25 @@ export default function BookingInfo({ showOtherInfo = true }: BookingInfoProps) 
             <DistanceIcon />
             <p>Distance 35 km / 22 Miles</p>
           </div>
-          {showOtherInfo&&
-          <>
-          <div className="flex-start gap-3">
-            <Users className="text-Grey-400 size-5" />
+          {showOtherInfo && (
+            <>
+              <div className="flex-start gap-3">
+                <Users className="text-Grey-400 size-5" />
 
-            <p>Adult {adults}</p>
-          </div>
-          <div className="flex-start gap-3">
-            <Image src={KidSeat} alt="kid-seat icon" />
+                <p>Adult {adults}</p>
+              </div>
+              <div className="flex-start gap-3">
+                <Image src={KidSeat} alt="kid-seat icon" />
 
-            <p>Kids {kids.infant + kids.convertible + kids.booster}</p>
-          </div>
-          <div className="flex-start gap-3">
-            <Luggage className="text-Grey-400 size-5" />
+                <p>Kids {kids.infant + kids.convertible + kids.booster}</p>
+              </div>
+              <div className="flex-start gap-3">
+                <Luggage className="text-Grey-400 size-5" />
 
-            <p>Luggage {luggage}</p>
-          </div>
-          </>
-          }
+                <p>Luggage {luggage}</p>
+              </div>
+            </>
+          )}
 
           <div className="flex-start gap-3">
             <Image className="size-5" src={Chat} alt="chat seat" />

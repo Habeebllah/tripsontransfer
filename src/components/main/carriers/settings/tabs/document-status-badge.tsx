@@ -1,6 +1,10 @@
 import { DocumentDisplay } from "./document-schema";
 
-const DocumentStatusBadge = ({ status }: { status: DocumentDisplay["status"] }) => {
+const DocumentStatusBadge = ({
+  status,
+}: {
+  status: DocumentDisplay["status"];
+}) => {
   let bgColor = "bg-gray-200";
   let textColor = "text-gray-800";
 
@@ -26,7 +30,9 @@ const DocumentStatusBadge = ({ status }: { status: DocumentDisplay["status"] }) 
   }
 
   return (
-    <span className={`px-2 py-1 rounded-full text-xs font-medium ${bgColor} ${textColor}`}>
+    <span
+      className={`rounded-full px-2 py-1 text-xs font-medium ${bgColor} ${textColor}`}
+    >
       {status}
     </span>
   );
