@@ -10,6 +10,7 @@ import NextTopLoader from "nextjs-toploader";
 import initTranslations from "../i18n";
 import TranslationsProvider from "@/context/translations-provider";
 import MapProvider from "@/context/map-provider";
+import { GoogleOAuthProvider } from "@react-oauth/google";
 
 export const metadata: Metadata = {
   title: {
@@ -42,16 +43,20 @@ export default async function RootLayout({ children, params }: LayoutProps) {
           locale={locale}
           namespaces={i18nNamespaces}
         >
-          <ApplicationProvider>
-            <MapProvider>
-              <NextTopLoader showSpinner={false} />
-              {children}
-              <Suspense>
-                <AuthModal />
-              </Suspense>
-              <Toaster position="top-right" />
-            </MapProvider>
-          </ApplicationProvider>
+          <GoogleOAuthProvider
+            clientId={process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID as string}
+          >
+            <ApplicationProvider>
+              <MapProvider>
+                <NextTopLoader showSpinner={false} />
+                {children}
+                <Suspense>
+                  <AuthModal />
+                </Suspense>
+                <Toaster position="top-right" />
+              </MapProvider>
+            </ApplicationProvider>
+          </GoogleOAuthProvider>
         </TranslationsProvider>
       </body>
     </html>
