@@ -11,7 +11,7 @@ export default function page() {
     <main>
       <section className="w-full py-16">
         <div className="container py-16 md:py-24">
-          <div className="grid w-full gap-6 lg:gap-10 lg:grid-cols-2">
+          <div className="grid w-full gap-6 lg:grid-cols-2 lg:gap-10">
             <div className="flex w-full flex-col items-start justify-start gap-3">
               <h6 className="text-Aqua-300 text-sm font-bold uppercase">
                 customer support
@@ -79,7 +79,7 @@ export default function page() {
                 </div>
               </div>
             </div>
-            <div className="w-full rounded-xl border border-Grey-50 px-4 py-6 md:py-10 md:px-6 lg:px-10">
+            <div className="border-Grey-50 w-full rounded-xl border px-4 py-6 md:px-6 md:py-10 lg:px-10">
               <ContactUsForm />
             </div>
           </div>

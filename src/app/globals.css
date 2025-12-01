@@ -210,22 +210,22 @@
 
 @layer utilities {
   .flex-center {
-    @apply flex justify-center items-center;
+    @apply flex items-center justify-center;
   }
   .flex-start {
-    @apply flex justify-start items-center;
+    @apply flex items-center justify-start;
   }
   .flex-end {
-    @apply flex justify-center items-baseline;
+    @apply flex items-baseline justify-center;
   }
   .flex-between {
-    @apply flex justify-between items-center;
+    @apply flex items-center justify-between;
   }
   .col-center {
-    @apply flex flex-col justify-center items-center;
+    @apply flex flex-col items-center justify-center;
   }
   .col-start {
-    @apply flex flex-col justify-start items-start;
+    @apply flex flex-col items-start justify-start;
   }
   .abs-center {
     @apply absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2;
@@ -234,6 +234,6 @@
     @apply absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2;
   }
   .container {
-    @apply w-[90%]! mx-auto;
+    @apply mx-auto w-[90%]!;
   }
 }

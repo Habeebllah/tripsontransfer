@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Trash } from "lucide-react";
-import Upload from '/public/svgs/upload.svg'
+import Upload from "/public/svgs/upload.svg";
 import { DocumentDisplay } from "../document-schema";
 import {
   Dialog,
@@ -54,34 +54,67 @@ const PendingDocumentModal = ({
 
   return (
     <Dialog open={isOpen} onOpenChange={onClose}>
-      <DialogContent className="sm:max-w-[425px] p-0!">
-        <DialogHeader className="px-4 py-4 border-b border-Grey-100">
+      <DialogContent className="p-0! sm:max-w-[425px]">
+        <DialogHeader className="border-Grey-100 border-b px-4 py-4">
           <DialogTitle className="text-start!">{document.name}</DialogTitle>
         </DialogHeader>
-        <div className="grid grid-cols-1 gap-4 py-4 px-6">
+        <div className="grid grid-cols-1 gap-4 px-6 py-4">
           {!previewUrl ? (
-            <label htmlFor="file-upload" className="flex flex-col items-center justify-center p-6 cursor-pointer">
-              <Image src={Upload} alt="upload icon"  />
-              <p className="mt-2 text-base text-center md:text-lg text-Aqua-300 font-medium max-w-[175px] hover:underline"> No photo added, click here to upload</p>
-              <Input id="file-upload" type="file" className="hidden" onChange={handleFileChange} accept="image/*" />
+            <label
+              htmlFor="file-upload"
+              className="flex cursor-pointer flex-col items-center justify-center p-6"
+            >
+              <Image src={Upload} alt="upload icon" />
+              <p className="text-Aqua-300 mt-2 max-w-[175px] text-center text-base font-medium hover:underline md:text-lg">
+                {" "}
+                No photo added, click here to upload
+              </p>
+              <Input
+                id="file-upload"
+                type="file"
+                className="hidden"
+                onChange={handleFileChange}
+                accept="image/*"
+              />
             </label>
           ) : (
-            <div className="flex items-center justify-between p-3 border border-Grey-100 rounded-lg bg-white">
+            <div className="border-Grey-100 flex items-center justify-between rounded-lg border bg-white p-3">
               <div className="flex items-center gap-3">
-                <Image src={previewUrl} alt="Preview" width={48} height={48} className="h-12 w-12 object-cover rounded-md" />
+                <Image
+                  src={previewUrl}
+                  alt="Preview"
+                  width={48}
+                  height={48}
+                  className="h-12 w-12 rounded-md object-cover"
+                />
                 <div>
-                  <p className="text-sm font-medium">{selectedFile?.name || "Uploaded Image"}</p>
-                  <p className="text-xs text-Grey-500">{selectedFile ? `${(selectedFile.size / 1024).toFixed(0)} KB` : ""}</p>
+                  <p className="text-sm font-medium">
+                    {selectedFile?.name || "Uploaded Image"}
+                  </p>
+                  <p className="text-Grey-500 text-xs">
+                    {selectedFile
+                      ? `${(selectedFile.size / 1024).toFixed(0)} KB`
+                      : ""}
+                  </p>
                 </div>
               </div>
-              <Button variant="ghost" size="icon" onClick={() => setSelectedFile(null)}>
+              <Button
+                variant="ghost"
+                size="icon"
+                onClick={() => setSelectedFile(null)}
+              >
                 <Trash className="h-4 w-4 text-red-500" />
               </Button>
             </div>
           )}
-        <Button type="submit" className="w-full h-12" onClick={handleSubmit} disabled={!selectedFile}>
-          Submit
-        </Button>
+          <Button
+            type="submit"
+            className="h-12 w-full"
+            onClick={handleSubmit}
+            disabled={!selectedFile}
+          >
+            Submit
+          </Button>
         </div>
       </DialogContent>
     </Dialog>

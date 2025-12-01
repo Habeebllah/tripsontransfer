@@ -4,7 +4,6 @@ import BaseButton from "@/components/ui/buttons/base-button";
 import { showToast } from "@/lib/toast";
 import { useRouter } from "next/navigation";
 
-
 export default function ConfirmedModal({ id }: { id: string }) {
   const router = useRouter();
 
@@ -18,7 +17,7 @@ export default function ConfirmedModal({ id }: { id: string }) {
           console.error("Error getting location:", error);
           showToast(
             "Location permission denied. Please enable location services to use this feature.",
-            "error"
+            "error",
           );
         },
       );

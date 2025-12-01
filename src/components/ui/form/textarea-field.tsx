@@ -39,7 +39,7 @@ export default function TextAreaField({
         name={name}
         autoComplete={name}
         className={cn(
-          "focus:border-Primary-300 focus:ring-Primary-300 w-full rounded-lg border border-Grey-100 px-5 py-2.5 placeholder:text-Grey-300 bg-Grey-10 focus:outline-none disabled:bg-gray-600 disabled:text-gray-400",
+          "focus:border-Primary-300 focus:ring-Primary-300 border-Grey-100 placeholder:text-Grey-300 bg-Grey-10 w-full rounded-lg border px-5 py-2.5 focus:outline-none disabled:bg-gray-600 disabled:text-gray-400",
           inputClassName,
           errorMessage ? "border-Red-100 focus:border-Red-100" : "",
         )}
@@ -48,7 +48,7 @@ export default function TextAreaField({
         {...props}
       />
       {errorMessage && (
-        <p className="text-xs text-Red-100 md:text-sm">
+        <p className="text-Red-100 text-xs md:text-sm">
           {errorMessage.message}
         </p>
       )}

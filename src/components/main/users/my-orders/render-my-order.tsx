@@ -16,7 +16,6 @@ import {
 } from "lucide-react";
 import { useState } from "react";
 
-
 export default function RenderMyOrder() {
   const [activeTab, setActiveTab] = useState("all");
 
@@ -117,10 +116,16 @@ export default function RenderMyOrder() {
                   </div>
                 </div>
                 <BaseButton
-                  href={`/user/my-orders/${order.id}?authenticated=true`}
+                  href={
+                    order.status.toLocaleLowerCase() === "requesting offers"
+                      ? "/user/offers"
+                      : `/user/my-orders/${order.id}?authenticated=true`
+                  }
                   className="bg-Aqua-200! px-4 py-2 text-sm md:w-fit! md:px-8"
                 >
-                  View All Offers {order.offers > 0 && `(${order.offers})`}
+                  {order.status.toLocaleLowerCase() === "requesting offers"
+                    ? `View All Offers (${order.offers})`
+                    : "View Details"}
                 </BaseButton>
               </div>
 

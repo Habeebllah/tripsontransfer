@@ -12,7 +12,7 @@ export default async function page({
   params: Promise<{ id: string }>;
 }) {
   const { id } = await params;
-  const placeholderPickupLocation = { lat: 43.6532, lng: -79.3832 }
+  const placeholderPickupLocation = { lat: 43.6532, lng: -79.3832 };
 
   return (
     <section className="col-start relative h-dvh w-full bg-white pb-20 lg:pb-0">

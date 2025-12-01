@@ -29,6 +29,6 @@ export function useCarrierNotification() {
 
   return {
     onSubmit: handleSubmit(onSubmit),
-    control
+    control,
   };
 }

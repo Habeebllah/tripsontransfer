@@ -1,12 +1,11 @@
 import { useMapsLibrary } from "@vis.gl/react-google-maps";
 import { useEffect, useRef, useState } from "react";
 
-
 export function useMapAutocomplete(
   inputString: string,
-  requestOptions: Partial<google.maps.places.AutocompleteRequest> = {}
+  requestOptions: Partial<google.maps.places.AutocompleteRequest> = {},
 ): UseAutocompleteSuggestionsReturn {
-  const placesLib = useMapsLibrary('places');
+  const placesLib = useMapsLibrary("places");
 
   // stores the current sessionToken
   const sessionTokenRef =
@@ -25,7 +24,7 @@ export function useMapAutocomplete(
   useEffect(() => {
     if (!placesLib) return;
 
-    const {AutocompleteSessionToken, AutocompleteSuggestion} = placesLib;
+    const { AutocompleteSessionToken, AutocompleteSuggestion } = placesLib;
 
     // Create a new session if one doesn't already exist. This has to be reset
     // after `fetchFields` for one of the returned places is called by calling
@@ -37,20 +36,20 @@ export function useMapAutocomplete(
     const request: google.maps.places.AutocompleteRequest = {
       ...requestOptions,
       input: inputString,
-      sessionToken: sessionTokenRef.current
+      sessionToken: sessionTokenRef.current,
     };
 
-    if (inputString === '') {
+    if (inputString === "") {
       if (suggestions.length > 0) setSuggestions([]);
       return;
     }
 
     setIsLoading(true);
-    AutocompleteSuggestion.fetchAutocompleteSuggestions(request).then(res => {
+    AutocompleteSuggestion.fetchAutocompleteSuggestions(request).then((res) => {
       setSuggestions(res.suggestions);
       setIsLoading(false);
     });
-  // eslint-disable-next-line react-hooks/exhaustive-deps
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [placesLib, inputString, requestOptions]);
 
   return {
@@ -61,6 +60,6 @@ export function useMapAutocomplete(
     resetSession: () => {
       sessionTokenRef.current = null;
       setSuggestions([]);
-    }
+    },
   };
 }

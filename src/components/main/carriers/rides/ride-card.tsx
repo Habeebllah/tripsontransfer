@@ -73,7 +73,7 @@ const RideCard: React.FC<RideCardType> = ({
           </div>
         </div>
       </div>
-      <div className="flex-start flex-wrap gap-3 px-5 py-5 font-medium text-sm">
+      <div className="flex-start flex-wrap gap-3 px-5 py-5 text-sm font-medium">
         <div className="flex items-center gap-2">
           <Calendar className="text-Grey-400 size-4" />
           <span>{date}</span>

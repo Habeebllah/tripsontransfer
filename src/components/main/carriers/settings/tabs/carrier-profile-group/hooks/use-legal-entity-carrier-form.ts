@@ -58,6 +58,6 @@ export const useLegalEntityCarrierForm = () => {
     isSubmitting,
     onSubmit: handleSubmit(onSubmit),
     register,
-    errors
+    errors,
   };
 };

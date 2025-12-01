@@ -41,7 +41,7 @@ const i18nConfig = {
     "uk",
     "vi",
     "yo",
-    "zh"
+    "zh",
   ] as const,
   defaultLocale: "en" as const,
   prefixDefault: false,

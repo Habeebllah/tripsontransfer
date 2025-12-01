@@ -28,6 +28,6 @@ export function usePassengerNotification() {
 
   return {
     onSubmit: handleSubmit(onSubmit),
-    control
+    control,
   };
 }

@@ -162,7 +162,7 @@ const Logout: React.FC = () => {
           <DialogClose asChild>
             <Button
               type="button"
-              className="bg-white text-Grey-500 border-Grey-100 hover:bg-Grey-25 rounded border px-8 py-2"
+              className="text-Grey-500 border-Grey-100 hover:bg-Grey-25 rounded border bg-white px-8 py-2"
             >
               Cancel
             </Button>

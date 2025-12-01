@@ -1,6 +1,5 @@
 import { footerLinks, socialLinks } from "./routes";
 import Image from "next/image";
-import Qrcode from "/public/svgs/qrcode.svg";
 import AppleStore from "/public/svgs/apple-store.svg";
 import PlayStore from "/public/svgs/google-play.svg";
 import Link from "next/link";
@@ -13,7 +12,6 @@ export default function Footer() {
         <div className="grid w-full grid-cols-2 gap-5 pb-14 md:grid-cols-3 lg:grid-cols-6">
           <div className="col-span-2 flex w-full flex-col items-start justify-start gap-4 md:col-span-1">
             <h3 className="text-sm font-semibold md:text-lg">Get The App</h3>
-            <Image src={Qrcode} alt="qr code" />
             <div className="col-start gap-3">
               <Image src={AppleStore} alt="applestore" />
               <Image src={PlayStore} alt="playstore" />

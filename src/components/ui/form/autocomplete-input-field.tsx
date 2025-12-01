@@ -4,12 +4,22 @@ import React, { useState, useRef, useEffect } from "react";
 import InputField from "./input-field";
 import { useDebounce } from "@/hooks/use-debounce";
 import { useMapAutocomplete } from "@/hooks/use-map-autocomplete";
-import { UseFormRegisterReturn, FieldError, UseFormSetValue, UseFormWatch, FieldValues, Path, PathValue } from "react-hook-form";
+import {
+  UseFormRegisterReturn,
+  FieldError,
+  UseFormSetValue,
+  UseFormWatch,
+  FieldValues,
+  Path,
+  PathValue,
+} from "react-hook-form";
 import { StaticImageData } from "next/image";
 import { useMemo } from "react";
 import { cn } from "@/lib/utils";
 
-type AutocompleteInputFieldProps<TFieldValues extends FieldValues = FieldValues> = {
+type AutocompleteInputFieldProps<
+  TFieldValues extends FieldValues = FieldValues,
+> = {
   label: string;
   placeholder: string;
   icon: string | StaticImageData;
@@ -22,7 +32,9 @@ type AutocompleteInputFieldProps<TFieldValues extends FieldValues = FieldValues>
   className?: string; // Add className to props
 };
 
-export default function AutocompleteInputField<TFieldValues extends FieldValues = FieldValues>({
+export default function AutocompleteInputField<
+  TFieldValues extends FieldValues = FieldValues,
+>({
   label,
   placeholder,
   icon,
@@ -32,9 +44,9 @@ export default function AutocompleteInputField<TFieldValues extends FieldValues 
   watch,
   name,
   inputClassName,
-  className
+  className,
 }: AutocompleteInputFieldProps<TFieldValues>) {
-  const inputValue = watch(name) as string || "";
+  const inputValue = (watch(name) as string) || "";
   const debouncedInputValue = useDebounce(inputValue, 500);
 
   const [showSuggestionsList, setShowSuggestionsList] = useState(false);
@@ -45,7 +57,10 @@ export default function AutocompleteInputField<TFieldValues extends FieldValues 
 
   useEffect(() => {
     const handleClickOutside = (event: MouseEvent) => {
-      if (componentRef.current && !componentRef.current.contains(event.target as Node)) {
+      if (
+        componentRef.current &&
+        !componentRef.current.contains(event.target as Node)
+      ) {
         setShowSuggestionsList(false);
       }
     };
@@ -56,20 +71,34 @@ export default function AutocompleteInputField<TFieldValues extends FieldValues 
     };
   }, [componentRef]);
 
-  const handleSelectSuggestion = (suggestion: google.maps.places.AutocompleteSuggestion) => {
+  const handleSelectSuggestion = (
+    suggestion: google.maps.places.AutocompleteSuggestion,
+  ) => {
     if (!placesLib) return;
     if (!suggestion.placePrediction) return;
 
-    setValue(name, suggestion.placePrediction?.text.text as PathValue<TFieldValues, Path<TFieldValues>>);
+    setValue(
+      name,
+      suggestion.placePrediction?.text.text as PathValue<
+        TFieldValues,
+        Path<TFieldValues>
+      >,
+    );
     setSuggestions([]); // Clear suggestions
     resetSession(); // Reset session token
     setShowSuggestionsList(false); // Close suggestion list
   };
 
-  const handleInputChange = useMemo(() => (e: React.ChangeEvent<HTMLInputElement>) => {
-    setValue(name, e.target.value as PathValue<TFieldValues, Path<TFieldValues>>);
-    setShowSuggestionsList(true); 
-  }, [setValue, name]);
+  const handleInputChange = useMemo(
+    () => (e: React.ChangeEvent<HTMLInputElement>) => {
+      setValue(
+        name,
+        e.target.value as PathValue<TFieldValues, Path<TFieldValues>>,
+      );
+      setShowSuggestionsList(true);
+    },
+    [setValue, name],
+  );
 
   return (
     <div className={cn("relative", className)} ref={componentRef}>
@@ -85,22 +114,24 @@ export default function AutocompleteInputField<TFieldValues extends FieldValues 
         errorMessage={errorMessage}
         inputClassName={inputClassName}
       />
-      {suggestions.length > 0 && showSuggestionsList && debouncedInputValue.length > 0 && (
-        <ul className="absolute z-10 w-full bg-white border border-gray-300 rounded-lg shadow-lg mt-1 max-h-60 overflow-y-auto">
-          {suggestions.map((suggestion, index) => (
-            <li
-              key={index}
-              className="p-2 cursor-pointer hover:bg-gray-100"
-              onClick={() => handleSelectSuggestion(suggestion)}
-            >
-              {suggestion.placePrediction?.text.text}
-              <span className="text-gray-500 text-sm">
-                {suggestion.placePrediction?.secondaryText?.text}
-              </span>
-            </li>
-          ))}
-        </ul>
-      )}
+      {suggestions.length > 0 &&
+        showSuggestionsList &&
+        debouncedInputValue.length > 0 && (
+          <ul className="absolute z-10 mt-1 max-h-60 w-full overflow-y-auto rounded-lg border border-gray-300 bg-white shadow-lg">
+            {suggestions.map((suggestion, index) => (
+              <li
+                key={index}
+                className="cursor-pointer p-2 hover:bg-gray-100"
+                onClick={() => handleSelectSuggestion(suggestion)}
+              >
+                {suggestion.placePrediction?.text.text}
+                <span className="text-sm text-gray-500">
+                  {suggestion.placePrediction?.secondaryText?.text}
+                </span>
+              </li>
+            ))}
+          </ul>
+        )}
     </div>
   );
 }

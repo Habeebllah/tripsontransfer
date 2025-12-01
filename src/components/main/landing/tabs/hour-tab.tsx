@@ -2,7 +2,7 @@
 
 import useHour from "./hooks/use-hour";
 import SubmitButton from "@/components/ui/buttons/submit-button";
-import DateTimePickerField, { timeOptions } from "@/components/ui/form/date-time-picker-field";
+import DateTimePickerField from "@/components/ui/form/date-time-picker-field";
 import AutocompleteInputField from "@/components/ui/form/autocomplete-input-field";
 import { Button } from "@/components/ui/button";
 import { Minus, Plus } from "lucide-react";
@@ -33,7 +33,9 @@ export default function HourTab() {
     vehicleCategories,
     showEndLocation,
     setShowEndLocation,
-    watch
+    watch,
+    from,
+    to,
   } = useHour();
   const { errors, isSubmitting } = formState;
 
@@ -87,85 +89,93 @@ export default function HourTab() {
           </Button>
         )}
 
-        <div className="flex size-full items-start gap-5 overflow-x-auto whitespace-nowrap md:hidden">
-          {vehicleCategories.map((category) => (
-            <div
-              key={category.name}
-              className={cn(
-                "col-start bg-Grey-10 min-w-[120px] cursor-pointer gap-2 rounded-lg border py-2",
-                vehicleCategory === category.name
-                  ? "border-Primary-800 ring-Primary-800 ring-1"
-                  : "border-Grey-10",
-              )}
-              onClick={() => handleVehicleSelect(category)}
-            >
-              <div className="col-center w-full gap-3 px-3">
-                <Image
-                  src={category.image}
-                  alt={category.name}
-                  width={80}
-                  height={50}
-                  objectFit="contain"
-                />
-                <div className="col-start text-Grey-900 gap-1 text-sm">
-                  <p className="font-medium">{category.name}</p>
-                  <div className="flex items-center gap-1">
-                    <Image src={User} alt="passengers" />
-                    <span>x {category.passengers}</span>
-                    <Image src={BriefCase} alt="icon" />
-                    <span>x {category.luggageCapacity}</span>
+        {(from.length > 0 || to.length > 0) && (
+          <div className="flex size-full items-start gap-5 overflow-x-auto whitespace-nowrap md:hidden">
+            {vehicleCategories.map((category) => (
+              <div
+                key={category.name}
+                className={cn(
+                  "col-start bg-Grey-10 min-w-[120px] cursor-pointer gap-2 rounded-lg border py-2",
+                  vehicleCategory === category.name
+                    ? "border-Primary-800 ring-Primary-800 ring-1"
+                    : "border-Grey-10",
+                )}
+                onClick={() => handleVehicleSelect(category)}
+              >
+                <div className="col-center w-full gap-3 px-3">
+                  <Image
+                    src={category.image}
+                    alt={category.name}
+                    width={80}
+                    height={50}
+                    objectFit="contain"
+                  />
+                  <div className="col-start text-Grey-900 gap-1 text-sm">
+                    <p className="font-medium">{category.name}</p>
+                    <div className="flex items-center gap-1">
+                      <Image src={User} alt="passengers" />
+                      <span>x {category.passengers}</span>
+                      <Image src={BriefCase} alt="icon" />
+                      <span>x {category.luggageCapacity}</span>
+                    </div>
                   </div>
                 </div>
+                {vehicleCategory === category.name && (
+                  <div className="flex-between w-full border-t px-4 pt-1">
+                    <p className="text-Grey-400 text-xs font-normal">From</p>
+                    <p className="text-Primary-800 text-sm font-semibold">
+                      ${category.basePrice}
+                    </p>
+                  </div>
+                )}
               </div>
-              <div className="flex-between w-full border-t px-4 pt-1">
-                <p className="text-Grey-400 text-xs font-normal">From</p>
-                <p className="text-Primary-800 text-sm font-semibold">
-                  ${category.basePrice}
-                </p>
-              </div>
-            </div>
-          ))}
-        </div>
+            ))}
+          </div>
+        )}
 
-        <div className="hidden grid-cols-2 gap-3 md:grid">
-          {vehicleCategories.map((category) => (
-            <div
-              key={category.name}
-              className={cn(
-                "col-start bg-Grey-10 cursor-pointer gap-2 rounded-lg border py-2",
-                vehicleCategory === category.name
-                  ? "border-Primary-800 ring-Primary-800 ring-1"
-                  : "border-Grey-10",
-              )}
-              onClick={() => handleVehicleSelect(category)}
-            >
-              <div className="flex-start w-full gap-3 px-3">
-                <Image
-                  src={category.image}
-                  alt={category.name}
-                  width={80}
-                  height={50}
-                  objectFit="contain"
-                />
-                <div className="col-start text-Grey-900 gap-1 text-sm">
-                  <p className="font-medium">{category.name}</p>
-                  <div className="flex items-center gap-1">
-                    <Image src={User} alt="passengers" />
-                    <span>x {category.passengers}</span>
-                    <Image src={BriefCase} alt="icon" />
-                    <span>x {category.luggageCapacity}</span>
+        {(from.length > 0 || to.length > 0) && (
+          <div className="hidden grid-cols-2 gap-3 md:grid">
+            {vehicleCategories.map((category) => (
+              <div
+                key={category.name}
+                className={cn(
+                  "col-start bg-Grey-10 cursor-pointer gap-2 rounded-lg border py-2",
+                  vehicleCategory === category.name
+                    ? "border-Primary-800 ring-Primary-800 ring-1"
+                    : "border-Grey-10",
+                )}
+                onClick={() => handleVehicleSelect(category)}
+              >
+                <div className="flex-start w-full gap-3 px-3">
+                  <Image
+                    src={category.image}
+                    alt={category.name}
+                    width={80}
+                    height={50}
+                    objectFit="contain"
+                  />
+                  <div className="col-start text-Grey-900 gap-1 text-sm">
+                    <p className="font-medium">{category.name}</p>
+                    <div className="flex items-center gap-1">
+                      <Image src={User} alt="passengers" />
+                      <span>x {category.passengers}</span>
+                      <Image src={BriefCase} alt="icon" />
+                      <span>x {category.luggageCapacity}</span>
+                    </div>
                   </div>
                 </div>
+                {vehicleCategory === category.name && (
+                  <div className="flex-between w-full border-t px-4 pt-1">
+                    <p className="text-Grey-400 text-xs font-normal">From</p>
+                    <p className="text-Primary-800 text-sm font-semibold">
+                      ${category.basePrice}
+                    </p>
+                  </div>
+                )}
               </div>
-              <div className="flex-between w-full border-t px-4 pt-1">
-                <p className="text-Grey-400 text-xs font-normal">From</p>
-                <p className="text-Primary-800 text-sm font-semibold">
-                  ${category.basePrice}
-                </p>
-              </div>
-            </div>
-          ))}
-        </div>
+            ))}
+          </div>
+        )}
 
         <div className="relative w-full">
           <DateTimePickerField
@@ -184,32 +194,22 @@ export default function HourTab() {
                   const currentHour = now.getHours();
                   const currentMinute = now.getMinutes();
 
-                  // Find the closest time option
-                  let closestTime = timeOptions[0];
-                  let minDiff = Infinity;
-
-                  for (const option of timeOptions) {
-                    const [hourStr, minuteStr] = option.split(":");
-                    const optionHour = parseInt(hourStr);
-                    const optionMinute = parseInt(minuteStr);
-
-                    const diffHour = optionHour - currentHour;
-                    const diffMinute = optionMinute - currentMinute;
-
-                    // Calculate total minutes difference
-                    const totalDiff = diffHour * 60 + diffMinute;
-
-                    // We want the closest time, so we take the absolute difference
-                    const absTotalDiff = Math.abs(totalDiff);
-
-                    if (absTotalDiff < minDiff) {
-                      minDiff = absTotalDiff;
-                      closestTime = option;
+                  let displayHour = currentHour;
+                  let ampm = "AM";
+                  if (currentHour >= 12) {
+                    ampm = "PM";
+                    if (currentHour > 12) {
+                      displayHour -= 12;
                     }
+                  } else if (currentHour === 0) {
+                    displayHour = 12;
                   }
 
+                  const formattedMinute = Math.round(currentMinute / 5) * 5;
+                  const formattedTime = `${displayHour.toString().padStart(2, "0")}:${formattedMinute.toString().padStart(2, "0")} ${ampm}`;
+
                   setValue("pickup", now);
-                  setValue("time", closestTime);
+                  setValue("time", formattedTime);
                 }}
               >
                 Instant Ride

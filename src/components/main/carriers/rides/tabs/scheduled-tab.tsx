@@ -4,7 +4,7 @@ import RideCard from "../ride-card";
 
 export default function ScheduledTab() {
   return (
-    <div className="space-y-6 pb-20 ">
+    <div className="space-y-6 pb-20">
       {rideCards.length === 0 ? (
         <EmptyUI
           iconSource="/svgs/no-ride.svg"
@@ -12,9 +12,7 @@ export default function ScheduledTab() {
           className="text-Grey-400 max-w-[170px]"
         />
       ) : (
-        rideCards.map((ride, idx) => (
-          <RideCard {...ride} key={idx} />
-        ))
+        rideCards.map((ride, idx) => <RideCard {...ride} key={idx} />)
       )}
     </div>
   );

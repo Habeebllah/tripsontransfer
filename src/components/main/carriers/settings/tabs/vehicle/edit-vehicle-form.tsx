@@ -129,7 +129,7 @@ export default function EditVehicleForm() {
               />
               <button
                 type="button"
-                className="absolute top-2 right-2 size-6 flex items-center justify-center rounded-full bg-white"
+                className="absolute top-2 right-2 flex size-6 items-center justify-center rounded-full bg-white"
                 onClick={() => handleRemovePhoto(index)}
               >
                 <Trash2 size={16} color={"#DF1C41"} />

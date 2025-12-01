@@ -36,7 +36,7 @@ export default function FaqSection({ data }: FaqSectionType) {
             >
               {question.title}
             </h4>
-            <div className="flex-center size-10 border border-[#E7E8EA] rounded-full">
+            <div className="flex-center size-10 rounded-full border border-[#E7E8EA]">
               <ChevronDown
                 className={`text-base text-inherit ${
                   openFaq === idx ? "rotate-180" : "rotate-0"
@@ -46,7 +46,7 @@ export default function FaqSection({ data }: FaqSectionType) {
           </div>
           <p
             className={cn(
-              "w-full overflow-hidden rounded-xl text-sm font-medium transition-all duration-300 md:text-base lg:font-medium text-Grey-700",
+              "text-Grey-700 w-full overflow-hidden rounded-xl text-sm font-medium transition-all duration-300 md:text-base lg:font-medium",
               openFaq === idx ? "max-h-[1000px] py-3" : "max-h-0",
             )}
             dangerouslySetInnerHTML={{ __html: question.content }}

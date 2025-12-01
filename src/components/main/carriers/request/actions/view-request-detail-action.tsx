@@ -15,23 +15,12 @@ import DownIcon from "@/components/icons/down-icon";
 import Image from "next/image";
 import KidSeat from "/public/svgs/kid-seat.svg";
 import Chat from "/public/svgs/chat.svg";
-import useCountdown from "@/hooks/useCountdown";
-import { useMemo } from "react";
+import useTimeLeft from "@/hooks/use-time-left";
 
 export default function ViewRequestDetailAction() {
   const isReturnTrip = false;
-
-  const targetDate = useMemo(() => {
-    const date = new Date();
-    date.setHours(date.getHours() + 1);
-    date.setMinutes(date.getMinutes() + 15);
-    date.setSeconds(date.getSeconds() + 30);
-    return date;
-  }, []);
-
-  const { hours, minutes, seconds } = useCountdown(targetDate);
-
-  const formattedTime = `${String(hours).padStart(2, "0")}:${String(minutes).padStart(2, "0")}:${String(seconds).padStart(2, "0")}`;
+  const estimatedTimeInSeconds = 60;
+  const { timeLeft, formatTime } = useTimeLeft(estimatedTimeInSeconds);
 
   return (
     <Drawer direction="right">
@@ -144,7 +133,7 @@ export default function ViewRequestDetailAction() {
           {/* New UI element */}
           <div className="bg-Aqua-0 border-Aqua-25 w-full rounded-lg border p-3">
             <p className="text-Aqua-300 text-sm font-semibold">
-              Expires in {formattedTime}
+              Expires in {formatTime(timeLeft)}
             </p>
           </div>
 

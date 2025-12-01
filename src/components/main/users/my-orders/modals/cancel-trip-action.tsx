@@ -15,7 +15,13 @@ import { Controller } from "react-hook-form";
 import { CARRIERCANCELLATIONOPTIONS } from "@/mocks/constants";
 import RenderSelectDesciption from "@/components/ui/widgets/render-select-desciption";
 
-export default function CancelTripAction({ id, showDescription = true }: { id: string, showDescription?: boolean }) {
+export default function CancelTripAction({
+  id,
+  showDescription = true,
+}: {
+  id: string;
+  showDescription?: boolean;
+}) {
   const { onSubmit, formState, isModalOpen, setIsModalOpen, control, reset } =
     useCancelTripAction({ id });
   const { isSubmitting } = formState;
@@ -55,14 +61,17 @@ export default function CancelTripAction({ id, showDescription = true }: { id: s
               />
             )}
           />
-          {showDescription &&
+          {showDescription && (
             <p className="text-Grey-700 text-sm font-normal">
               Your refund status will be communicated via mail. If you need
               further assistance, contact support.
-           </p>
-          }
+            </p>
+          )}
           <div className="flex-between w-full gap-4">
-            <DialogClose onClick={()=> reset()} className="border-Grey-100 text-Grey-900 w-full rounded-xl border py-3 text-sm font-medium">
+            <DialogClose
+              onClick={() => reset()}
+              className="border-Grey-100 text-Grey-900 w-full rounded-xl border py-3 text-sm font-medium"
+            >
               NO
             </DialogClose>
             <SubmitButton

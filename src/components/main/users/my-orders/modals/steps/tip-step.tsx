@@ -81,7 +81,7 @@ export default function TipStep({ setStep }: StepProps) {
               </DialogTitle>
             </DialogHeader>
             <div className="w-full px-4 pb-8 md:pb-12">
-              <div className="col-start w-full gap-2 mb-5">
+              <div className="col-start mb-5 w-full gap-2">
                 <div className="flex-between w-full">
                   <h4 className="text-sm font-normal text-[#4D4D4D]">
                     Amount to tip
@@ -130,7 +130,7 @@ export default function TipStep({ setStep }: StepProps) {
               <BaseButton
                 disabled={!tipAmount}
                 onClick={handleTip}
-                className="bg-Aqua-300! min-h-10! mt-5"
+                className="bg-Aqua-300! mt-5 min-h-10!"
               >
                 Proceed
               </BaseButton>

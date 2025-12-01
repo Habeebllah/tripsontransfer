@@ -1,4 +1,4 @@
-"use client"
+"use client";
 import { useState } from "react";
 import { ChevronRight } from "lucide-react";
 import { useDocuments } from "./useDocuments";
@@ -9,14 +9,14 @@ import RejectedDocumentModal from "./modals/rejected-document-modal"; // Import 
 import DocumentStatusBadge from "./document-status-badge";
 import ApprovedDocumentModal from "./modals/approved-document-modal";
 
-
 export default function DocumentsTab() {
   const { documents, loading, error, updateDocumentStatus } = useDocuments();
   const [isPendingModalOpen, setIsPendingModalOpen] = useState(false);
   const [isSubmittedModalOpen, setIsSubmittedModalOpen] = useState(false);
   const [isApprovedModalOpen, setIsApprovedModalOpen] = useState(false);
-  const [isRejectedModalOpen, setIsRejectedModalOpen] = useState(false); 
-  const [selectedDocument, setSelectedDocument] = useState<DocumentDisplay | null>(null);
+  const [isRejectedModalOpen, setIsRejectedModalOpen] = useState(false);
+  const [selectedDocument, setSelectedDocument] =
+    useState<DocumentDisplay | null>(null);
 
   const handleDocumentClick = (doc: DocumentDisplay) => {
     setSelectedDocument(doc);
@@ -24,9 +24,9 @@ export default function DocumentsTab() {
       setIsPendingModalOpen(true);
     } else if (doc.status === "Submitted") {
       setIsSubmittedModalOpen(true);
-    } else if (doc.status === "Verified") { 
+    } else if (doc.status === "Verified") {
       setIsApprovedModalOpen(true);
-    } else if (doc.status === "Rejected") { 
+    } else if (doc.status === "Rejected") {
       setIsRejectedModalOpen(true);
     }
   };
@@ -64,21 +64,21 @@ export default function DocumentsTab() {
   }
 
   return (
-    <div className="col-center gap-5 w-full max-w-2xl mx-auto">
-      <h2 className="text-xl font-semibold text-black mb-4">Documents</h2>
+    <div className="col-center mx-auto w-full max-w-2xl gap-5">
+      <h2 className="mb-4 text-xl font-semibold text-black">Documents</h2>
       <div className="w-full space-y-3">
         {documents.map((doc) => (
           <div
             key={doc.id}
-            className={`flex items-center justify-between px-4 py-5 bg-white rounded-lg border border-Grey-50 ${
+            className={`border-Grey-50 flex items-center justify-between rounded-lg border bg-white px-4 py-5 ${
               doc.status === "Pending" ? "cursor-pointer hover:bg-gray-50" : ""
             }`}
             onClick={() => handleDocumentClick(doc)}
           >
             <p className="text-sm font-medium text-gray-900">{doc.name}</p>
-            <div className="flex items-center gap-2 cursor-pointer">
+            <div className="flex cursor-pointer items-center gap-2">
               <DocumentStatusBadge status={doc.status} />
-              <ChevronRight className="size-4 text-Grey-500" />
+              <ChevronRight className="text-Grey-500 size-4" />
             </div>
           </div>
         ))}

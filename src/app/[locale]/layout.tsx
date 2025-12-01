@@ -10,13 +10,15 @@ import NextTopLoader from "nextjs-toploader";
 import initTranslations from "../i18n";
 import TranslationsProvider from "@/context/translations-provider";
 import MapProvider from "@/context/map-provider";
+import { GoogleOAuthProvider } from "@react-oauth/google";
 
 export const metadata: Metadata = {
   title: {
     template: "%s | GetTranzport",
     default: "GetTranzport - Travel Made Simple & Reliable",
   },
-  description: "GetTranzport.com is a world-wide long-distance ride-hiring and intercity mobility platform created to transform the global transportation landscape. Registered on August 20, 2024, GetTranzport.com was founded by Mr. Adewale Raheem with a clear mission to end the era of transportation companies dictating unfair fare prices to passengers. The platform introduces a revolutionary model where professional drivers set their own fare prices, and passengers instantly receive multiple quotes to choose from. This transparent pricing method is known as a 'private-sector-driven marketplace', where GetTranzport.com acts purely as an intermediary, ensuring fairness and balance without interfering in fare decisions. ",
+  description:
+    "GetTranzport.com is a world-wide long-distance ride-hiring and intercity mobility platform created to transform the global transportation landscape. Registered on August 20, 2024, GetTranzport.com was founded by Mr. Adewale Raheem with a clear mission to end the era of transportation companies dictating unfair fare prices to passengers. The platform introduces a revolutionary model where professional drivers set their own fare prices, and passengers instantly receive multiple quotes to choose from. This transparent pricing method is known as a 'private-sector-driven marketplace', where GetTranzport.com acts purely as an intermediary, ensuring fairness and balance without interfering in fare decisions. ",
 };
 
 const i18nNamespaces = ["website"];
@@ -41,16 +43,20 @@ export default async function RootLayout({ children, params }: LayoutProps) {
           locale={locale}
           namespaces={i18nNamespaces}
         >
-          <ApplicationProvider>
-            <MapProvider>
-              <NextTopLoader showSpinner={false} />
-              {children}
-              <Suspense>
-                <AuthModal />
-              </Suspense>
-              <Toaster position="top-right" />
-            </MapProvider>
-          </ApplicationProvider>
+          <GoogleOAuthProvider
+            clientId={process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID as string}
+          >
+            <ApplicationProvider>
+              <MapProvider>
+                <NextTopLoader showSpinner={false} />
+                {children}
+                <Suspense>
+                  <AuthModal />
+                </Suspense>
+                <Toaster position="top-right" />
+              </MapProvider>
+            </ApplicationProvider>
+          </GoogleOAuthProvider>
         </TranslationsProvider>
       </body>
     </html>

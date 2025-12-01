@@ -11,11 +11,21 @@ export default function AccountInfoForm() {
   const { errors, isSubmitting } = formState;
 
   return (
-    <form onSubmit={onSubmit} className="w-full space-y-7 text-sm p-4">
-      <div className="flex flex-col md:flex-row md:items-center justify-start gap-4">
-        <GetUserName fullName="John Doe" className="size-32 bg-Secondary-200! text-2xl" />
-        <BaseButton type="button" className="md:w-fit! bg-Grey-75! px-4 text-Grey-900! py-2!">Upload</BaseButton>
-        <p className="text-sm font-normal text-Grey-300">(100X100) JPG, GIF or PNG. 1MB Max.</p>
+    <form onSubmit={onSubmit} className="w-full space-y-7 p-4 text-sm">
+      <div className="flex flex-col justify-start gap-4 md:flex-row md:items-center">
+        <GetUserName
+          fullName="John Doe"
+          className="bg-Secondary-200! size-32 text-2xl"
+        />
+        <BaseButton
+          type="button"
+          className="bg-Grey-75! text-Grey-900! px-4 py-2! md:w-fit!"
+        >
+          Upload
+        </BaseButton>
+        <p className="text-Grey-300 text-sm font-normal">
+          (100X100) JPG, GIF or PNG. 1MB Max.
+        </p>
       </div>
       <InputField
         icon={""}

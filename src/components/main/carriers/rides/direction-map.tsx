@@ -64,11 +64,15 @@ export default function DirectionMap({
     return <div>Loading map...</div>;
   }
 
-
   return (
     <div className="relative h-screen w-full">
-      <div className="w-full h-full">
-        <Map center={pickupLocation} defaultZoom={10} mapId={process.env.NEXT_PUBLIC_GOOGLE_MAPS_MAPID} fullscreenControl={false}>
+      <div className="h-full w-full">
+        <Map
+          center={pickupLocation}
+          defaultZoom={10}
+          mapId={process.env.NEXT_PUBLIC_GOOGLE_MAPS_MAPID}
+          fullscreenControl={false}
+        >
           <Direction />
         </Map>
       </div>

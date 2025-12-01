@@ -38,7 +38,7 @@ export default function InputOTPs({
           <InputOTPGroup key={index}>
             <InputOTPSlot
               index={index}
-              className="border-Grey-100 bg-Grey-10 focus:border-Aqua-100 size-8 md:size-12 rounded-xl border text-base md:text-lg leading-6 font-medium text-Grey-900 focus:shadow-[0px_2px_4px_0px_#8F81F2] lg:size-12"
+              className="border-Grey-100 bg-Grey-10 focus:border-Aqua-100 text-Grey-900 size-8 rounded-xl border text-base leading-6 font-medium focus:shadow-[0px_2px_4px_0px_#8F81F2] md:size-12 md:text-lg lg:size-12"
             />
           </InputOTPGroup>
         ))}

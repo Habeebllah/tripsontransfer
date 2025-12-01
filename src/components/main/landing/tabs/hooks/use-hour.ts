@@ -27,6 +27,8 @@ export default function useHour() {
   const {
     from,
     setFrom,
+    to,
+    setTo,
     adults,
     setAdults,
     kids,
@@ -48,6 +50,7 @@ export default function useHour() {
   // Sync form values with context
   useEffect(() => {
     setValue("from", from);
+    setValue("to", to);
     setValue("adult", adults);
     setValue("luggage", luggage);
     if (pickupDate) setValue("pickup", new Date(pickupDate));
@@ -65,12 +68,14 @@ export default function useHour() {
     rideEndsTime,
     kids,
     setValue,
+    to,
   ]);
 
   // Update context when form values change
   useEffect(() => {
     const subscription = watch((value, { name }) => {
       if (name === "from") setFrom(value.from || "");
+      if (name === "to") setTo(value.from || "");
       if (name === "adult") setAdults(value.adult || 1);
       if (name === "luggage") setLuggage(value.luggage || 0);
       if (name === "pickup") setPickupDate(value.pickup?.toISOString() || "");
@@ -83,6 +88,7 @@ export default function useHour() {
   }, [
     watch,
     setFrom,
+    setTo,
     setAdults,
     setLuggage,
     setPickupDate,
@@ -242,5 +248,7 @@ export default function useHour() {
     handleDurationSelect,
     setShowEndLocation,
     showEndLocation,
+    from,
+    to
   };
 }
