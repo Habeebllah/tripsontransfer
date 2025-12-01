@@ -13,7 +13,7 @@ export class Api {
     const userSession = await getUserSession();
 
     if (userSession?.userData) {
-      return userSession.userData.access_token;
+      return userSession.userData.tokens.access;
     }
 
     return null;
@@ -55,8 +55,7 @@ export class Api {
     ) {
       if (options.body) {
         if (options.body instanceof FormData) {
-          // Don't stringify the body, just return it
-          delete headers["Content-Type"]; // Let the browser set the correct Content-Type
+          delete headers["Content-Type"];
           return options.body;
         } else if (
           headers["Content-Type"] === "application/x-www-form-urlencoded"

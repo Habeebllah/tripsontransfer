@@ -3,16 +3,19 @@ type AuthOption = "choose" | "email" | "phone" | "verify";
 type LoginGoogle = {
   email: string;
   password: string;
+  fullname: string; 
 };
 
-type LoginGoogleResponse = {
+type LoginGoogleResponse = ApiResponse & {
   email: string;
-  password: string;
   fullname: string;
-  tokens: {
-    refresh: string;
-    access: string;
-  };
+  tokens: ApiTokens;
+  googleToken: GoogleToken; 
+};
+
+type ApiTokens = {
+  refresh: string;
+  access: string;
 };
 
 type LoginRegisterEmail = {
@@ -26,7 +29,6 @@ type LoginRegisterPhone = {
 type VerifyUserBody = {
   otp: string;
 };
-
 
 type EncryptData =
   | {
@@ -45,25 +47,10 @@ type UserSession = {
   exp: number;
 };
 
-type ResetPassword = {
-  email: string;
-  otp: string;
-  password: string;
-};
-
-type UpdatePassword = {
-  oldPassword: string;
-  newPassword: string;
-};
-
 type ApiResponse = {
   success: boolean;
   statusCode?: number;
   message: string;
-};
-
-type SendOTP = {
-  email: string;
 };
 
 type SendOTP = {
@@ -75,32 +62,17 @@ type VerifyOTP = {
   otp: string;
 };
 
-type VerifyOTPResponse = ApiResponse & LoginGoogleResponse;
+type VerifyOTPResponse = ApiResponse & LoginGoogleResponse; // Keep this as is for now
 
 type Login = {
   identifier: string;
   password: string;
 };
 
-type UserData = {
-  id: string;
-  fullname?: string;
-  email: string;
-  createdAt: string;
-  updatedAt: string;
-};
-
-type AccessToken = { accessToken: string };
-
-type AuthResponse = ApiResponse & { user: UserData } & AccessToken;
-
 type UserDataAndAccessToken = {
-  access_token: string;
-  user?: UserData;
-};
-
-type RequestPasswordReset = {
-  identifier: string;
+  tokens: ApiTokens;
+  email?: string;
+  fullname?: string;
 };
 
 type ActionFormStatus = {

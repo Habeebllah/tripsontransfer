@@ -2,7 +2,6 @@
 
 import { NextRequest, NextResponse } from "next/server";
 import { cookies } from "next/headers";
-import { redirect } from "next/navigation";
 import { SignJWT, jwtVerify } from "jose";
 
 const USER_SESSION_KEY = "gettranzport-session";
@@ -123,14 +122,14 @@ export async function getGoogleSession(): Promise<GoogleSession | null> {
   return await decrypt(session);
 }
 
-export async function getUser(): Promise<string | undefined> {
+export async function getUser(): Promise<UserDataAndAccessToken | undefined> {
   const session = await getUserSession();
   
   if (!session?.userData) {
-    return redirect("/");
+    return undefined;
   }
 
-  return session.userData?.access_token;
+  return session.userData;
 }
 
 export async function logout() {

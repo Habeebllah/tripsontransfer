@@ -4,12 +4,15 @@ import UserAvatar from "./user-avatar";
 import { useTranslation } from "react-i18next";
 import { useAuthentication } from "@/context/authenticaion-context";
 
-export default function AuthStatus() {
+interface AuthStatusProps {
+  user: UserDataAndAccessToken | undefined;
+}
+
+export default function AuthStatus({ user }: AuthStatusProps) {
   const { t } = useTranslation();
   const { openAuthModal } = useAuthentication();
-  const user = false;
 
-  if (!user) {
+  if (!user || !user.email) { 
     return (
       <button
         type="button"
@@ -21,5 +24,5 @@ export default function AuthStatus() {
     );
   }
 
-  return <UserAvatar fullName="Dummy User" email={"test@test.io"} />;
+  return <UserAvatar fullName={user.fullname || user.email} email={user.email} />;
 }

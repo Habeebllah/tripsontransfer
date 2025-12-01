@@ -30,6 +30,7 @@ export default function useVerifyEmailAddress(
       const rsp = await verifyEmailAction({ otp: data.otp });
       if (rsp?.error) {
         handleError(rsp?.message);
+        reset();
       } else {
         closeAuthModal();
         handleSuccess("Registered Successfully", push, "/");
@@ -38,6 +39,7 @@ export default function useVerifyEmailAddress(
     } catch (error) {
       console.log("Something went wrong", error);
       handleError("Something went wrong during OTP verification.");
+      reset();
     }
   });
 

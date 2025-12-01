@@ -1,12 +1,18 @@
 "use server";
 
 import {
+  loginGoogleApi,
   loginRegisterEmailApi,
   loginRegisterPhoneApi,
   resendVerifyOtpApi,
   verifyUserApi,
 } from "@/services/apis/auth.api";
-import { logout, setCookie } from "@/services/sessions";
+import {
+  clearGoogleCookie,
+  logout,
+  setCookie,
+  setGoogleCookie,
+} from "@/services/sessions";
 
 export const loginRegisterEmailAction = async (body: LoginRegisterEmail) => {
   try {
@@ -69,7 +75,47 @@ export const verifyEmailAction = async (body: VerifyUserBody) => {
       };
     }
 
-    await setCookie({ access_token: rsp?.body.tokens.access });
+    await setCookie({
+      tokens: rsp?.body.tokens,
+      email: rsp?.body.email,
+      fullname: rsp?.body.fullname,
+    });
+
+    return {
+      error: false,
+      message: rsp?.body?.message || "Account verified successfully",
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
+
+export const loginGoogleAction = async (body: LoginGoogle) => {
+  try {
+    const rsp = await loginGoogleApi(body);
+
+    if (!rsp.ok) {
+      console.log("loginGoogleAction error response:", rsp.body);
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+
+    console.log("loginGoogleAction success response:", rsp.body);
+
+    await setGoogleCookie(rsp?.body?.googleToken);
+
+    await setCookie({
+      tokens: rsp?.body?.tokens,
+      email: rsp?.body?.email,
+      fullname: rsp?.body?.fullname,
+    });
 
     return {
       error: false,
@@ -111,5 +157,5 @@ export const sendOTPAction = async (body: LoginRegisterEmail) => {
 };
 
 export const logoutAction = async () => {
-  await logout();
+  await Promise.all([logout(), clearGoogleCookie()]);
 };

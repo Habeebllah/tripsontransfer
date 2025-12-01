@@ -10,12 +10,7 @@ import {
 import GetUserName from "./get-user-name";
 import Logout from "./logout";
 
-type UserData = {
-  fullName: string;
-  email: string;
-};
-
-const UserAvatar: React.FC<UserData> = ({ fullName, email }) => {
+const UserAvatar: React.FC<AuthUserData> = ({ fullName, email }) => {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
@@ -34,7 +29,7 @@ const UserAvatar: React.FC<UserData> = ({ fullName, email }) => {
         </div>
 
         <Link
-          href="/user/my-orders?authenticated=true"
+          href="/user/my-orders"
           onClick={() => setIsOpen(false)}
           className="text-Grey-600 hover:text-Secondary-900 flex-start gap-2 px-4 py-3 text-sm font-normal md:text-base"
         >
@@ -70,7 +65,7 @@ const UserAvatar: React.FC<UserData> = ({ fullName, email }) => {
           My Rides
         </Link>
         <Link
-          href="/user/profile?authenticated=true"
+          href="/user/profile"
           onClick={() => setIsOpen(false)}
           className="text-Grey-600 hover:text-Secondary-900 flex-start gap-2 px-4 py-3 text-sm font-normal md:text-base"
         >
@@ -99,7 +94,7 @@ const UserAvatar: React.FC<UserData> = ({ fullName, email }) => {
           Passenger account
         </Link>
         <Link
-          href="/carrier/request?authenticated=true"
+          href="/carrier/request"
           onClick={() => setIsOpen(false)}
           className="text-Grey-600 hover:text-Secondary-900 flex-start gap-2 px-4 py-3 text-sm font-normal md:text-base"
         >
@@ -121,7 +116,7 @@ const UserAvatar: React.FC<UserData> = ({ fullName, email }) => {
           Carrier account
         </Link>
 
-        <Logout />
+        <Logout fullName={fullName} email={email} />
       </PopoverContent>
     </Popover>
   );

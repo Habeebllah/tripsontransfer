@@ -119,7 +119,7 @@ export default function RenderMyOrder() {
                   href={
                     order.status.toLocaleLowerCase() === "requesting offers"
                       ? "/user/offers"
-                      : `/user/my-orders/${order.id}?authenticated=true`
+                      : `/user/my-orders/${order.id}`
                   }
                   className="bg-Aqua-200! px-4 py-2 text-sm md:w-fit! md:px-8"
                 >

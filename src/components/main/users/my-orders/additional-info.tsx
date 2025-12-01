@@ -4,8 +4,12 @@ import useAdditionalInfo from "./hooks/use-additional-info";
 import InputField from "@/components/ui/form/input-field";
 import SubmitButton from "@/components/ui/buttons/submit-button";
 
-export default function AdditionalInfo() {
-  const { register, onSubmit, formState } = useAdditionalInfo();
+export default function AdditionalInfo({
+  user,
+}: {
+  user: UserDataAndAccessToken | undefined;
+}) {
+  const { register, onSubmit, formState } = useAdditionalInfo({ user });
   const { errors, isSubmitting } = formState;
 
   return (

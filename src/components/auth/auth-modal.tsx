@@ -140,6 +140,7 @@ export default function AuthModal() {
               email={emailInput || ""}
               phoneNumber={phoneInput || ""}
               isSubmitting={isOtpSubmitting}
+              resetOtpForm={resetOtpForm}
             />
           )}
         </div>

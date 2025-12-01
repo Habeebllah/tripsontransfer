@@ -6,21 +6,24 @@ import { handleError, handleSuccess } from "@/helpers/status";
 
 export default function ResendCode({
   email,
+  resetOtpForm,
 }: {
   email: string;
   phoneNumber: string;
+  resetOtpForm: () => void;
 }) {
   const { timeLeft, setTimeLeft, formatTime } = useTimeLeft(60);
   const [isLoading, setIsLoading] = useState(false);
 
   const handleCodeResend = async (userEmail: string) => {
+    resetOtpForm();
+    setIsLoading(true);
     try {
       const rsp = await sendOTPAction({ email: userEmail });
       if (rsp?.error) {
         handleError(rsp?.message);
       } else {
         handleSuccess("OTP Sent Successful");
-        setIsLoading(true);
         setTimeLeft(60);
       }
     } catch {

@@ -4,14 +4,16 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { AdditionalInfoSchema, AdditionalInfoSchemaType } from "../schemas";
 import { useBooking } from "@/context/booking-context";
-import { useRouter, useSearchParams } from "next/navigation";
+import { useRouter } from "next/navigation";
 import { useAuthentication } from "@/context/authenticaion-context";
 
-export default function useAdditionalInfo() {
+export default function useAdditionalInfo({
+  user,
+}: {
+  user: UserDataAndAccessToken | undefined;
+}) {
   const { openAuthModal } = useAuthentication();
   const { push } = useRouter();
-  const searchParams = useSearchParams();
-  const AUTHENTICATED = searchParams.get("authenticated");
   const { register, handleSubmit, formState, reset, control, setValue, watch } =
     useForm<AdditionalInfoSchemaType>({
       resolver: zodResolver(AdditionalInfoSchema),
@@ -52,7 +54,7 @@ export default function useAdditionalInfo() {
   const onSubmit = async (data: AdditionalInfoSchemaType) => {
     console.log("🚀 ~ onSubmit ~ data:", data);
 
-    if (AUTHENTICATED !== "true") {
+    if (!user || !user.email) {
       openAuthModal();
       return;
     }
@@ -63,7 +65,7 @@ export default function useAdditionalInfo() {
       setAdditionalComment(data.additionalComment || "");
 
       showToast("Additional Information Saved Successfully!");
-      push("/user/offers?authenticated=true");
+      push("/user/offers");
     } catch (error: unknown) {
       let errorMessage = "Something went wrong";
       if (error instanceof Error) {

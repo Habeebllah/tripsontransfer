@@ -13,6 +13,7 @@ type VerifyEmailAddressProps = {
   email: string;
   phoneNumber: string;
   isSubmitting: boolean;
+  resetOtpForm: () => void;
 };
 
 export default function VerifyEmailAddress({
@@ -22,8 +23,8 @@ export default function VerifyEmailAddress({
   email,
   phoneNumber,
   isSubmitting,
+  resetOtpForm
 }: VerifyEmailAddressProps) {
-  console.log("🚀 ~ VerifyEmailAddress ~ email:", email);
   return (
     <div className="relative z-10 w-full space-y-8">
       <div className="space-y-1">
@@ -47,7 +48,7 @@ export default function VerifyEmailAddress({
             <Loader2 className="text-Secondary-900 size-4 animate-spin" />
           </div>
         )}
-        <ResendCode email={email} phoneNumber={phoneNumber} />
+        <ResendCode email={email} phoneNumber={phoneNumber} resetOtpForm={resetOtpForm} />
       </form>
     </div>
   );

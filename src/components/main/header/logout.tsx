@@ -16,14 +16,14 @@ import {
 import { handleSuccess } from "@/helpers/status";
 import { logoutAction } from "@/lib/actions/auth.action";
 
-const Logout: React.FC = () => {
+const Logout: React.FC<AuthUserData> = ({fullName, email}) => {
   const { push } = useRouter();
   const [isSubmitting, setIsSubmitting] = useState(false);
 
   const handleLogout = async () => {
     try {
       setIsSubmitting(true);
-       await logoutAction();
+      await logoutAction();
       handleSuccess("Logout successful!", push, "/");
     } catch (error) {
       showToast(
@@ -121,7 +121,7 @@ const Logout: React.FC = () => {
             </div>
             <div className="col-start gap-1">
               <h3 className="text-lg font-bold md:text-xl">
-                Logout of Tripson Transfer
+                Logout of GetTranzport
               </h3>
               <p className="text-xs font-normal text-[#808EA3] md:text-sm">
                 You can sign in back anytime to access your account
@@ -133,12 +133,12 @@ const Logout: React.FC = () => {
         <div className="bg-Navsidebar border-cardbordercolor my-6 flex w-full flex-col items-start justify-start gap-6 rounded-lg border px-3 py-4 md:flex-row md:items-start md:justify-between">
           <div className="col-start gap-2">
             <h6 className="text-Grey-800 text-sm font-medium">Full name</h6>
-            <h3 className="text-Grey-500 text-base font-bold">John doe</h3>
+            <h3 className="text-Grey-500 text-base font-bold">{fullName}</h3>
           </div>
           <div className="col-start gap-2">
             <h6 className="text-Grey-800 text-sm font-medium">Signed in as</h6>
             <h3 className="text-Grey-500 text-base font-bold">
-              habeeb@techllahb.com
+              {email}
             </h3>
           </div>
         </div>
@@ -156,9 +156,6 @@ const Logout: React.FC = () => {
             />
             remember this device
           </label>
-          <span className="text-Grey-500 text-sm font-medium">
-            last activity: 2 mins ago
-          </span>
         </div>
         <div className="flex-between gap-5">
           <DialogClose asChild>
