@@ -33,7 +33,6 @@ export default async function RootLayout({ children, params }: LayoutProps) {
   const { locale } = await params;
 
   const { resources } = await initTranslations(locale, i18nNamespaces);
-  console.log("🚀 ~ RootLayout ~ locale:", locale)
 
   return (
     <html>
