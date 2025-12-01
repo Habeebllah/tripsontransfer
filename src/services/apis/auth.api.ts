@@ -1,0 +1,40 @@
+import { Api } from "./api";
+
+export const loginRegisterEmailApi = async (body: LoginRegisterEmail) => {
+  return Api.post<LoginRegisterEmail, LoginRegisterEmail>(
+    "/user/login-register-email/",
+    body,
+  );
+};
+
+export const loginRegisterPhoneApi = async (body: LoginRegisterPhone) => {
+  return Api.post<LoginRegisterPhone, LoginRegisterPhone>(
+    "/user/login-register-phone/",
+    body,
+  );
+};
+
+export const loginGoogleApi = async (body: LoginGoogle) => {
+  return Api.post<LoginGoogle, LoginGoogleResponse>(
+    "/user/login-google/",
+    body,
+  );
+};
+
+export const verifyUserApi = async (body: VerifyUserBody) => {
+  return Api.get<VerifyOTPResponse>(`/user/email-otp-verify/?otp=${body.otp}`);
+};
+
+export const resendVerifyOtpApi = async (body: LoginRegisterEmail) => {
+  return Api.get<ApiResponse>(
+    `/user/email-resend-otp-verify/?email=${body.email}`,
+  );
+};
+
+export const logoutApi = async () => {
+  return Api.post<object, { success: boolean; message: string }>(
+    "/user/logout/",
+    {},
+    true,
+  );
+};

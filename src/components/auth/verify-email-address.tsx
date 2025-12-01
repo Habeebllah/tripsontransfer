@@ -3,13 +3,16 @@
 import { FieldError, UseFormRegisterReturn } from "react-hook-form";
 import InputOTPs from "./enter-otp/input-otps";
 import ResendCode from "./enter-otp/resend-code";
+import { Loader2 } from "lucide-react";
+import { OtpVerificationSchemaType } from "./schemas"; // Added schema import
 
 type VerifyEmailAddressProps = {
-  register: UseFormRegisterReturn<string>;
+  register: UseFormRegisterReturn<keyof OtpVerificationSchemaType>; // Updated type
   onSubmit: () => void;
   errors: FieldError | undefined;
   email: string;
   phoneNumber: string;
+  isSubmitting: boolean;
 };
 
 export default function VerifyEmailAddress({
@@ -18,7 +21,9 @@ export default function VerifyEmailAddress({
   errors,
   email,
   phoneNumber,
+  isSubmitting,
 }: VerifyEmailAddressProps) {
+  console.log("🚀 ~ VerifyEmailAddress ~ email:", email);
   return (
     <div className="relative z-10 w-full space-y-8">
       <div className="space-y-1">
@@ -30,8 +35,18 @@ export default function VerifyEmailAddress({
           please check it and input the code
         </p>
       </div>
-      <form onSubmit={onSubmit} className="space-y-2">
-        <InputOTPs register={register} errorMessage={errors} />
+      <form onSubmit={onSubmit} className="relative space-y-2">
+        <InputOTPs
+          register={register}
+          errorMessage={errors}
+          onComplete={onSubmit}
+          disabled={isSubmitting}
+        />
+        {isSubmitting && (
+          <div className="flex-center w-full">
+            <Loader2 className="text-Secondary-900 size-4 animate-spin" />
+          </div>
+        )}
         <ResendCode email={email} phoneNumber={phoneNumber} />
       </form>
     </div>

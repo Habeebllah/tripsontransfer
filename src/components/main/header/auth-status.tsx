@@ -1,24 +1,25 @@
 "use client";
-import Link from "next/link";
-import { useSearchParams } from "next/navigation";
+
 import UserAvatar from "./user-avatar";
 import { useTranslation } from "react-i18next";
+import { useAuthentication } from "@/context/authenticaion-context";
 
 export default function AuthStatus() {
   const { t } = useTranslation();
-  const searchParams = useSearchParams();
-  const AUTHENTICATED = searchParams.get("authenticated");
+  const { openAuthModal } = useAuthentication();
+  const user = false;
 
-  if (AUTHENTICATED !== "true") {
+  if (!user) {
     return (
-      <Link
-        href={"?query=auth"}
+      <button
+        type="button"
+        onClick={openAuthModal}
         className="truncate text-xs font-semibold md:text-base"
       >
         {t("header_auth_title")}
-      </Link>
+      </button>
     );
   }
 
-  return <UserAvatar fullName="John Doe" email="johndoe@gmail.com" />;
+  return <UserAvatar fullName="Dummy User" email={"test@test.io"} />;
 }

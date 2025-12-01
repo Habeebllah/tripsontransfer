@@ -7,16 +7,17 @@ import {
   FieldError,
   UseFormRegister,
 } from "react-hook-form";
-import { AuthSchemaType } from "./schemas";
+import { PhoneSignUpSchemaType } from "./schemas";
 import SubmitButton from "../ui/buttons/submit-button";
 import CountryChanger from "../ui/options/country-changer";
 
 type SignUpPhoneProps = {
-  register: UseFormRegister<AuthSchemaType>;
+  register: UseFormRegister<PhoneSignUpSchemaType>;
   onSubmit: () => void;
   errors: FieldError | undefined;
-  phoneNumber: string;
-  control: Control<AuthSchemaType>;
+  phoneNumber: string | undefined;
+  control: Control<PhoneSignUpSchemaType>;
+  isSubmitting:boolean
 };
 
 export default function SignUpPhone({
@@ -24,6 +25,7 @@ export default function SignUpPhone({
   onSubmit,
   phoneNumber,
   control,
+  isSubmitting
 }: SignUpPhoneProps) {
   return (
     <div className="col-start gap-5">
@@ -53,7 +55,7 @@ export default function SignUpPhone({
           </div>
         </div>
 
-        <SubmitButton disabled={!phoneNumber} className="w-full">
+        <SubmitButton disabled={!phoneNumber} isSubmitting={isSubmitting} className="w-full">
           Request OTP
         </SubmitButton>
       </form>

@@ -14,6 +14,7 @@ import {
   DialogTrigger,
 } from "@/components/ui/dialog";
 import { handleSuccess } from "@/helpers/status";
+import { logoutAction } from "@/lib/actions/auth.action";
 
 const Logout: React.FC = () => {
   const { push } = useRouter();
@@ -22,6 +23,7 @@ const Logout: React.FC = () => {
   const handleLogout = async () => {
     try {
       setIsSubmitting(true);
+       await logoutAction();
       handleSuccess("Logout successful!", push, "/");
     } catch (error) {
       showToast(

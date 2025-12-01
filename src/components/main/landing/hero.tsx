@@ -7,12 +7,7 @@ import HourTab from "./tabs/hour-tab";
 import DeliveryTab from "./tabs/delivery-tab";
 import { useBooking } from "@/context/booking-context";
 import { MapDisplay } from "./tabs/map-display";
-
-const heroTabs = [
-  { tab: "ride", text: "Ride/Km" },
-  { tab: "hour", text: "Ride/Hr" },
-  { tab: "delivery", text: "Delivery/Kg" },
-];
+import { TRAVEL_SERVICE_TABS } from "@/mocks/constants";
 
 export default function Hero() {
   const { push } = useRouter();
@@ -46,7 +41,7 @@ export default function Hero() {
         <div className="grid size-full grid-cols-1 gap-8 lg:grid-cols-2">
           <div className="col-start order-2 size-full gap-5 overflow-hidden rounded-2xl border bg-[#DDDDDD3D] px-2 py-5 shadow-[2px_4px_8px_0px_#00000014] backdrop-blur-[6px] md:p-5 lg:order-1">
             <div className="flex-between bg-Grey-25 w-full rounded-full p-1">
-              {heroTabs.map((tab, idx) => (
+              {TRAVEL_SERVICE_TABS.map((tab, idx) => (
                 <button
                   key={idx}
                   onClick={() => push(`?tab=${tab.tab}`)}

@@ -6,10 +6,22 @@ import { redirect } from "next/navigation";
 import { SignJWT, jwtVerify } from "jose";
 
 const USER_SESSION_KEY = "gettranzport-session";
-export const GOOGLE_SESSION_KEY = "google-session";
+const GOOGLE_SESSION_KEY = "google-session";
 
 const EXPIRY_TIME =
   process.env.NODE_ENV === "development" ? 2 * 60 * 60 * 1000 : 5 * 60 * 1000;
+
+export async function getGoogleSessionKey() {
+  return GOOGLE_SESSION_KEY;
+}
+
+export async function getUserSessionKey() {
+  return USER_SESSION_KEY;
+}
+
+export async function getExpiryTime() {
+  return EXPIRY_TIME;
+}
 
 const secretKey = process.env.SECRET_KEY!;
 
@@ -19,7 +31,7 @@ export async function encrypt(payload: EncryptData) {
   return await new SignJWT(payload)
     .setProtectedHeader({ alg: "HS256" })
     .setIssuedAt()
-    .setExpirationTime(`${EXPIRY_TIME} sec from now`)
+    .setExpirationTime(`${await getExpiryTime()} sec from now`)
     .sign(key);
 }
 
@@ -40,11 +52,11 @@ export async function decrypt(input: string): Promise<any> {
 export async function setCookie(userData: UserDataAndAccessToken) {
   await clearGoogleCookie();
 
-  const expires = new Date(Date.now() + EXPIRY_TIME);
+  const expires = new Date(Date.now() + (await getExpiryTime()));
   const session = await encrypt({ userData, expires });
   const cookieStore = await cookies();
 
-  cookieStore.set(USER_SESSION_KEY, session, {
+  cookieStore.set(await getUserSessionKey(), session, {
     httpOnly: true,
     secure: process.env.NODE_ENV === "production",
     expires: expires,
@@ -54,11 +66,11 @@ export async function setCookie(userData: UserDataAndAccessToken) {
 }
 
 export async function setGoogleCookie(googleToken: GoogleToken) {
-  const expires = new Date(Date.now() + EXPIRY_TIME);
+  const expires = new Date(Date.now() + (await getExpiryTime()));
   const session = await encrypt({ googleToken, expires });
   const cookieStore = await cookies();
 
-  cookieStore.set(GOOGLE_SESSION_KEY, session, {
+  cookieStore.set(await getGoogleSessionKey(), session, {
     httpOnly: true,
     secure: process.env.NODE_ENV === "production",
     expires: expires,
@@ -72,10 +84,8 @@ export async function updateSession(request: NextRequest) {
 
   const path = request.nextUrl.pathname;
 
-  if (!user && path?.startsWith("/carrier") && path?.startsWith("/user")) {
-    return NextResponse.redirect(
-      new URL(`/login?redirect=${path}`, request.url),
-    );
+  if (!user && (path?.startsWith("/carrier") || path?.startsWith("/user"))) {
+    return NextResponse.redirect(new URL(`/?query=auth`, request.url));
   }
 
   if (!user) {
@@ -83,10 +93,10 @@ export async function updateSession(request: NextRequest) {
   }
 
   // Refresh the session so it doesn't expire
-  user.expires = new Date(Date.now() + EXPIRY_TIME);
+  user.expires = new Date(Date.now() + (await getExpiryTime()));
   const res = NextResponse.next();
   res.cookies.set({
-    name: USER_SESSION_KEY,
+    name: await getUserSessionKey(),
     value: await encrypt(user),
     httpOnly: true,
     secure: process.env.NODE_ENV === "production",
@@ -98,7 +108,7 @@ export async function updateSession(request: NextRequest) {
 export async function getUserSession(): Promise<UserSession | null> {
   const cookieStore = await cookies();
 
-  const session = cookieStore.get(USER_SESSION_KEY)?.value;
+  const session = cookieStore.get(await getUserSessionKey())?.value;
 
   if (!session) return null;
 
@@ -108,29 +118,29 @@ export async function getUserSession(): Promise<UserSession | null> {
 export async function getGoogleSession(): Promise<GoogleSession | null> {
   const cookieStore = await cookies();
 
-  const session = cookieStore.get(GOOGLE_SESSION_KEY)?.value;
+  const session = cookieStore.get(await getGoogleSessionKey())?.value;
   if (!session) return null;
   return await decrypt(session);
 }
 
-export async function getUser(): Promise<UserData | undefined> {
+export async function getUser(): Promise<string | undefined> {
   const session = await getUserSession();
-
+  
   if (!session?.userData) {
     return redirect("/");
   }
 
-  return session.userData?.user;
+  return session.userData?.access_token;
 }
 
 export async function logout() {
   const cookieStore = await cookies();
 
-  cookieStore.set(USER_SESSION_KEY, "", { expires: new Date(0) });
+  cookieStore.set(await getUserSessionKey(), "", { expires: new Date(0) });
 }
 
 export async function clearGoogleCookie() {
   const cookieStore = await cookies();
 
-  cookieStore.set(GOOGLE_SESSION_KEY, "", { expires: new Date(0) });
+  cookieStore.set(await getGoogleSessionKey(), "", { expires: new Date(0) });
 }
