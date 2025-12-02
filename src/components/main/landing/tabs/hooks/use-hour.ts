@@ -137,16 +137,41 @@ export default function useHour() {
   ]);
 
   const handleDurationSelect = (minutes: number) => {
-    if (pickupTime) {
-      const [hours, mins] = pickupTime.split(":").map(Number);
-      const pickupDateTime = new Date();
-      pickupDateTime.setHours(hours, mins, 0, 0);
+    if (pickupTime && pickupDate) {
+      // First, parse pickupTime
+      const [timePart, pickupAmpm] = pickupTime.split(" "); // Renamed ampm to pickupAmpm
+      const [initialHours, mins] = timePart.split(":").map(Number);
+      let hours = initialHours;
 
-      pickupDateTime.setMinutes(pickupDateTime.getMinutes() + minutes);
+      if (pickupAmpm === "PM" && hours !== 12) { // Use pickupAmpm here
+        hours += 12;
+      } else if (pickupAmpm === "AM" && hours === 12) { // Use pickupAmpm here
+        hours = 0; // Midnight (12 AM) is 0 hours in 24-hour format
+      }
 
-      const newHours = pickupDateTime.getHours().toString().padStart(2, "0");
-      const newMins = pickupDateTime.getMinutes().toString().padStart(2, "0");
-      setValue("rideEndsTime", `${newHours}:${newMins}`);
+      const rideEnds = new Date(pickupDate); // Start with the pickup date
+      rideEnds.setHours(hours, mins, 0, 0); // Set time based on parsed pickupTime
+      rideEnds.setMinutes(rideEnds.getMinutes() + minutes); // Add the duration
+
+      const endHours = rideEnds.getHours();
+      const endMins = rideEnds.getMinutes().toString().padStart(2, "0");
+
+      let displayEndHour = endHours;
+      let endAmpm = "AM"; // Declared a new variable endAmpm
+      if (endHours >= 12) {
+        endAmpm = "PM";
+        if (endHours > 12) {
+          displayEndHour -= 12;
+        }
+      } else if (endHours === 0) {
+        displayEndHour = 12;
+      }
+
+      const formattedEndTime = `${displayEndHour.toString().padStart(2, "0")}:${endMins} ${endAmpm}`; // Use endAmpm here
+
+      // Update the rideEndsDate and rideEndsTime in the form
+      setValue("rideEndsDate", rideEnds);
+      setValue("rideEndsTime", formattedEndTime);
     }
   };
 

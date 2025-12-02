@@ -1,8 +1,14 @@
 "use server";
 
-import { createRideDeliveryRequestApi, createRideHourlyRequestApi, createRidesRequestApi } from "@/services/apis/ride.api";
+import {
+  createRideDeliveryRequestApi,
+  createRideHourlyRequestApi,
+  createRidesRequestApi,
+} from "@/services/apis/ride.api";
 
-export const createRideDeliveryRequestAction = async (body: DeliveryRequestPayload) => {
+export const createRideDeliveryRequestAction = async (
+  body: DeliveryRequestPayload,
+) => {
   try {
     const rsp = await createRideDeliveryRequestApi(body);
 
@@ -15,7 +21,8 @@ export const createRideDeliveryRequestAction = async (body: DeliveryRequestPaylo
 
     return {
       error: false,
-      message: "Requested successfully",
+      message: "Delivery request created successfully!",
+      data: rsp.body,
     };
   } catch (error) {
     console.log(error);
@@ -27,7 +34,9 @@ export const createRideDeliveryRequestAction = async (body: DeliveryRequestPaylo
   }
 };
 
-export const createRideHourlyRequestAction = async (body: HourlyRequestPayload) => {
+export const createRideHourlyRequestAction = async (
+  body: HourlyRequestPayload,
+) => {
   try {
     const rsp = await createRideHourlyRequestApi(body);
 
@@ -40,7 +49,8 @@ export const createRideHourlyRequestAction = async (body: HourlyRequestPayload) 
 
     return {
       error: false,
-      message: "Requested successfully",
+      message: "Hourly request created successfully!",
+      data: rsp.body,
     };
   } catch (error) {
     console.log(error);
@@ -65,7 +75,8 @@ export const createRidesRequestAction = async (body: RidesRequestPayload) => {
 
     return {
       error: false,
-      message: "Requested successfully",
+      message: "Ride request created successfully!",
+      data: rsp.body,
     };
   } catch (error) {
     console.log(error);

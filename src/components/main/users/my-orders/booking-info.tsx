@@ -35,7 +35,6 @@ export default function BookingInfo({
     kids,
     comment,
   } = useBooking();
-  console.log("🚀 ~ BookingInfo ~ vehicleCategory:", vehicleCategory);
 
   const vehicleDetails = {
     name: vehicleCategory.name ?? "",
@@ -43,8 +42,8 @@ export default function BookingInfo({
     no_of_bags: vehicleCategory.no_of_bags ?? 0,
     image:
       vehicleCategory.id === -1
-        ? "/images/cars/economy.png" // Default image if no specific vehicle is selected (using ID check)
-        : `/images/cars/${vehicleCategory.name.toLocaleLowerCase()}.png`, // Use the actual category name for selected vehicle
+        ? "/images/cars/economy.png" 
+        : `/images/cars/${vehicleCategory.name.toLocaleLowerCase()}.png`, 
   };
 
   const formattedPickupDate = pickupDate
@@ -56,7 +55,7 @@ export default function BookingInfo({
     : "N/A";
 
   return (
-    <div className="col-start border-Grey-50 sticky top-0 h-fit w-full gap-5 rounded-xl border bg-white shadow-md">
+    <div className="col-start border-Grey-50 lg:sticky lg:top-0 h-fit w-full gap-5 rounded-xl border bg-white shadow-md">
       <div className="border-Grey-50 flex-between w-full border-b px-4 py-2">
         <h2 className="text-Grey-900 text-base font-semibold">Your Booking</h2>
         <button onClick={() => back()} type="button">
@@ -108,9 +107,9 @@ export default function BookingInfo({
                 <span>x {vehicleDetails.no_of_bags}</span>
               </div>
             </div>
-            {/* <p className="text-Primary-800 ml-auto text-sm font-semibold">
-              ${price}
-            </p> */}
+            <p className="text-Primary-800 ml-auto text-sm font-semibold">
+              ${vehicleCategory.min_estimated_price_per_km}
+            </p>
           </div>
         )}
 

@@ -5,9 +5,18 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { AdditionalInfoSchema, AdditionalInfoSchemaType } from "../schemas";
 import { useBooking } from "@/context/booking-context";
 import { useRouter } from "next/navigation";
-import { createRidesRequestAction } from "@/lib/actions/ride.action";
+import {
+  createRidesRequestAction,
+  createRideDeliveryRequestAction,
+  createRideHourlyRequestAction,
+} from "@/lib/actions/ride.action";
+import { useRideDuration } from "./use-ride-duration";
 
-export default function useAdditionalInfo() {
+export default function useAdditionalInfo({
+  currentTab,
+}: {
+  currentTab: RideTab;
+}) {
   const { push } = useRouter();
   const { register, handleSubmit, formState, reset, control, setValue, watch } =
     useForm<AdditionalInfoSchemaType>({
@@ -26,27 +35,32 @@ export default function useAdditionalInfo() {
     setNameOnSign,
     additionalComment,
     setAdditionalComment,
-    from, // Destructure from useBooking
-    to, // Destructure from useBooking
-    pickupDate, // Destructure from useBooking
-    pickupTime, // Destructure from useBooking
-    rideEndsDate, // Destructure from useBooking
-    rideEndsTime, // Destructure from useBooking
-    adults, // Destructure from useBooking
-    kids, // Destructure from useBooking
-    luggage, // Destructure from useBooking
-    vehicleCategoryId, // Destructure from useBooking
-    distance, // Destructure from useBooking
+    from,
+    to,
+    pickupDate,
+    pickupTime,
+    rideEndsDate,
+    rideEndsTime,
+    adults,
+    kids,
+    luggage,
+    vehicleCategoryId,
+    distance,
   } = useBooking();
 
-  // Sync form values with context
+  const durationHours = useRideDuration(
+    pickupDate,
+    pickupTime,
+    rideEndsDate,
+    rideEndsTime,
+  );
+
   useEffect(() => {
     setValue("flightNumber", flightNumber);
     setValue("nameOnSign", nameOnSign);
     setValue("additionalComment", additionalComment);
   }, [flightNumber, nameOnSign, additionalComment, setValue]);
 
-  // Update context when form values change
   useEffect(() => {
     const subscription = watch((value, { name }) => {
       if (name === "flightNumber") setFlightNumber(value.flightNumber || "");
@@ -58,50 +72,134 @@ export default function useAdditionalInfo() {
   }, [watch, setFlightNumber, setNameOnSign, setAdditionalComment]);
 
   const onSubmit = async (data: AdditionalInfoSchemaType) => {
-    console.log("🚀 ~ onSubmit ~ data:", data);
-
     try {
       setFlightNumber(data.flightNumber || "");
       setNameOnSign(data.nameOnSign || "");
       setAdditionalComment(data.additionalComment || "");
 
-      // Access context values directly since useBooking() is called at the top level
-      if (!from || !to || !pickupDate || !pickupTime || vehicleCategoryId === undefined || !distance) {
-        showToast("Missing required booking information.", "error");
-        return;
-      }
+      if (currentTab === "ride") {
+        if (
+          !from ||
+          !to ||
+          !pickupDate ||
+          !pickupTime ||
+          vehicleCategoryId === undefined ||
+          !distance
+        ) {
+          showToast("Missing required booking information.", "error");
+          return;
+        }
 
-      if (!from || !to || !pickupDate || !pickupTime || vehicleCategoryId === undefined || !distance) {
-        showToast("Missing required booking information.", "error");
-        return;
-      }
+        const ridePayload = {
+          pickup: from,
+          dropoff: to,
+          pickup_date: pickupDate,
+          pickup_time: pickupTime,
+          dropoff_date: rideEndsDate,
+          dropoff_time: rideEndsTime,
+          status: "pending",
+          is_instant: false,
+          kids: kids.infant + kids.convertible + kids.booster,
+          adults: adults,
+          luggage: luggage,
+          vehicle_category: vehicleCategoryId,
+          flight_number: data.flightNumber || "",
+          name_to_hold: data.nameOnSign || "",
+          comment: data.additionalComment || "",
+          distance: distance,
+        };
 
-      const ridePayload = {
-        pickup: from,
-        dropoff: to,
-        pickup_date: pickupDate,
-        pickup_time: pickupTime,
-        dropoff_date: rideEndsDate, // Assuming dropoff_date is rideEndsDate
-        dropoff_time: rideEndsTime, // Assuming dropoff_time is rideEndsTime
-        status: "pending", // Default status, adjust if needed
-        is_instant: false, // Adjust based on business logic
-        kids: kids.infant + kids.convertible + kids.booster,
-        adults: adults,
-        luggage: luggage,
-        vehicle_category: vehicleCategoryId,
-        flight_number: data.flightNumber || "",
-        name_to_hold: data.nameOnSign || "",
-        comment: data.additionalComment || "",
-        distance: distance,
-      };
+        const response = await createRidesRequestAction(ridePayload);
 
-      const response = await createRidesRequestAction(ridePayload);
+        if (response.error) {
+          showToast(response.message, "error");
+        } else {
+          showToast(
+            response.message || "Ride request created successfully!",
+            "success",
+          );
+          push("/user/offers");
+        }
+      } else if (currentTab === "delivery") {
+        if (!from || !to || !pickupDate || !pickupTime || !distance) {
+          showToast("Missing required booking information.", "error");
+          return;
+        }
 
-      if (response.error) {
-        showToast(response.message, "error");
+        const deliveryPayload = {
+          pickup_address: from,
+          dropoff_address: to,
+          is_instant: false,
+          date: pickupDate,
+          time: pickupTime,
+          comment: data.additionalComment || "",
+          package_type: "product",
+          status: "pending",
+        };
+
+        const response = await createRideDeliveryRequestAction(
+          deliveryPayload,
+        );
+
+        if (response.error) {
+          showToast(response.message, "error");
+        } else {
+          showToast(
+            response.message || "Delivery request created successfully!",
+            "success",
+          );
+          push("/user/offers");
+        }
+      } else if (currentTab === "hour") {
+        if (
+          !from ||
+          !to ||
+          !pickupDate ||
+          !pickupTime ||
+          !rideEndsDate ||
+          !rideEndsTime ||
+          adults === undefined ||
+          kids === undefined ||
+          luggage === undefined ||
+          vehicleCategoryId === undefined || 
+          !distance
+        ) {
+          showToast("Missing required booking information.", "error");
+          return;
+        }
+
+        const hourlyPayload = {
+          pickup_address: from,
+          dropoff_address: to,
+          is_instant: false,
+          pickup_date: pickupDate,
+          pickup_time: pickupTime,
+          dropoff_date: rideEndsDate,
+          dropoff_time: rideEndsTime,
+          duration_hours: durationHours, 
+          adults: adults,
+          kids: kids.infant + kids.convertible + kids.booster,
+          luggage: luggage,
+          vehicle_category: vehicleCategoryId,
+          flight_number: data.flightNumber || "",
+          name_to_hold: data.nameOnSign || "",
+          comment: data.additionalComment || "",
+          status: "pending",
+        };
+
+        const response = await createRideHourlyRequestAction(hourlyPayload);
+
+        if (response.error) {
+          showToast(response.message, "error");
+        } else {
+          showToast(
+            response.message || "Hourly request created successfully!",
+            "success",
+          );
+          push("/user/offers");
+        }
       } else {
-        showToast(response.message || "Ride request created successfully!", "success");
-        push("/user/offers");
+        showToast("Invalid ride tab selected.", "error");
       }
     } catch (error: unknown) {
       let errorMessage = "Something went wrong";

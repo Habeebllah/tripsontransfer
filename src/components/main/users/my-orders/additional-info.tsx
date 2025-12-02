@@ -9,8 +9,7 @@ export default function AdditionalInfo({
 }: {
   currentTab: RideTab;
 }) {
-  console.log("🚀 ~ AdditionalInfo ~ currentTab:", currentTab);
-  const { register, onSubmit, formState } = useAdditionalInfo();
+  const { register, onSubmit, formState } = useAdditionalInfo({ currentTab });
   const { errors, isSubmitting } = formState;
 
   return (
