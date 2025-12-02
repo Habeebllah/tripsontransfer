@@ -225,5 +225,6 @@ export default function useAdditionalInfo({
     flightNumber,
     nameOnSign,
     additionalComment,
+    vehicleCategoryId
   };
 }

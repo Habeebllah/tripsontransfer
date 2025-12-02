@@ -10,7 +10,8 @@ export default function AdditionalInfo({
 }: {
   currentTab: RideTab;
 }) {
-  const { register, onSubmit, formState } = useAdditionalInfo({ currentTab });
+  const { register, onSubmit, formState, vehicleCategoryId } =
+    useAdditionalInfo({ currentTab });
   const { errors, isSubmitting } = formState;
 
   return (
@@ -50,7 +51,7 @@ export default function AdditionalInfo({
           errorMessage={errors.additionalComment}
           inputClassName="!pr-0"
         />
-        <SubmitButton isSubmitting={isSubmitting}>Get Offers</SubmitButton>
+        <SubmitButton disabled={!vehicleCategoryId} isSubmitting={isSubmitting}>Get Offers</SubmitButton>
       </form>
     </div>
   );

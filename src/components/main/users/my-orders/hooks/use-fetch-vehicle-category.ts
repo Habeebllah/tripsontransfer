@@ -21,32 +21,32 @@ export function useFetchVehicleCategory() {
     string | null
   >(null);
 
-  // useEffect(() => {
-  //   const fetchVehicleCategories = async () => {
-  //     try {
-  //       setLoadingVehicleCategories(true);
-  //       const response = await getAllVehicleCategoriesApi();
-  //       if (response.ok) {
-  //         setVehicleCategories(response.body.results);
-  //       } else {
-  //         setErrorVehicleCategories(
-  //           response.body?.message || "Failed to fetch vehicle categories",
-  //         );
-  //         showToast(
-  //           response.body?.message || "Failed to fetch vehicle categories",
-  //           "error",
-  //         );
-  //       }
-  //     } catch (error) {
-  //       setErrorVehicleCategories("An unexpected error occurred");
-  //       showToast("An unexpected error occurred", "error");
-  //       console.error("Error fetching vehicle categories:", error);
-  //     } finally {
-  //       setLoadingVehicleCategories(false);
-  //     }
-  //   };
-  //   fetchVehicleCategories();
-  // }, []);
+  useEffect(() => {
+    const fetchVehicleCategories = async () => {
+      try {
+        setLoadingVehicleCategories(true);
+        const response = await getAllVehicleCategoriesApi();
+        if (response.ok) {
+          setVehicleCategories(response.body.results);
+        } else {
+          setErrorVehicleCategories(
+            response.body?.message || "Failed to fetch vehicle categories",
+          );
+          showToast(
+            response.body?.message || "Failed to fetch vehicle categories",
+            "error",
+          );
+        }
+      } catch (error) {
+        setErrorVehicleCategories("An unexpected error occurred");
+        showToast("An unexpected error occurred", "error");
+        console.error("Error fetching vehicle categories:", error);
+      } finally {
+        setLoadingVehicleCategories(false);
+      }
+    };
+    fetchVehicleCategories();
+  }, []);
 
   const handleVehicleSelect = (category: VehicleCategory) => {
     setVehicleCategory(category);
