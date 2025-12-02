@@ -7,6 +7,7 @@ import BriefCase from "/public/svgs/briefcase.svg";
 import { format } from "date-fns";
 import Chat from "/public/svgs/chat.svg";
 import Edit from "/public/svgs/edit.svg";
+import { useRideDuration } from "./hooks/use-ride-duration";
 import KidSeat from "/public/svgs/kid-seat.svg";
 import { Calendar, Luggage, MoveDown, Users } from "lucide-react";
 import { useRouter } from "next/navigation";
@@ -36,26 +37,30 @@ export default function BookingInfo({
     comment,
   } = useBooking();
 
+  const { estimatedArrival, distance: calculatedDistance } = useRideDuration(
+    pickupDate,
+    pickupTime,
+    rideEndsDate,
+    rideEndsTime,
+    Number(distance),
+  );
+
   const vehicleDetails = {
     name: vehicleCategory.name ?? "",
     no_of_passengers: vehicleCategory.no_of_passengers ?? 0,
     no_of_bags: vehicleCategory.no_of_bags ?? 0,
     image:
       vehicleCategory.id === -1
-        ? "/images/cars/economy.png" 
-        : `/images/cars/${vehicleCategory.name.toLocaleLowerCase()}.png`, 
+        ? "/images/cars/economy.png"
+        : `/images/cars/${vehicleCategory.name.toLocaleLowerCase()}.png`,
   };
 
   const formattedPickupDate = pickupDate
     ? format(new Date(pickupDate), "dd MMM yyyy")
     : "N/A";
 
-  const formattedRideEndsDate = rideEndsDate
-    ? format(new Date(rideEndsDate), "dd MMM yyyy")
-    : "N/A";
-
   return (
-    <div className="col-start border-Grey-50 lg:sticky lg:top-0 h-fit w-full gap-5 rounded-xl border bg-white shadow-md">
+    <div className="col-start border-Grey-50 h-fit w-full gap-5 rounded-xl border bg-white shadow-md lg:sticky lg:top-0">
       <div className="border-Grey-50 flex-between w-full border-b px-4 py-2">
         <h2 className="text-Grey-900 text-base font-semibold">Your Booking</h2>
         <button onClick={() => back()} type="button">
@@ -89,7 +94,7 @@ export default function BookingInfo({
           )}
         </div>
 
-        {vehicleCategory && (
+        {vehicleCategory && vehicleCategory.id !== -1 && (
           <div className="flex-start bg-Grey-10 w-full gap-3 rounded-lg p-3">
             <Image
               src={vehicleDetails.image}
@@ -108,7 +113,7 @@ export default function BookingInfo({
               </div>
             </div>
             <p className="text-Primary-800 ml-auto text-sm font-semibold">
-              ${vehicleCategory.min_estimated_price_per_km}
+              ${vehicleCategory.max_estimated_price_per_km}
             </p>
           </div>
         )}
@@ -124,12 +129,7 @@ export default function BookingInfo({
             <GuageIcon />
 
             <p>
-              Estimated arrival{" "}
-              {rideEndsDate && rideEndsTime && (
-                <span>
-                  {formattedRideEndsDate} {rideEndsTime}
-                </span>
-              )}
+              Estimated arrival {estimatedArrival} {calculatedDistance}
             </p>
           </div>
           <div className="flex-start gap-3">

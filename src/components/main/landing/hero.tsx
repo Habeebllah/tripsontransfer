@@ -13,9 +13,10 @@ export default function Hero() {
   const { push } = useRouter();
   const searchParams = useSearchParams();
   const currentTab = searchParams.get("tab") || "ride";
+  const { from, to } = useBooking();
 
-  const { from, to, vehicleCategory } = useBooking();
-  const isValid = from.length > 0 && to.length > 0 && vehicleCategory;
+  const isValid =
+    currentTab === "hour" ? from.length > 0 : from.length > 0 && to.length > 0;
 
   const renderTabContent = () => {
     switch (currentTab) {

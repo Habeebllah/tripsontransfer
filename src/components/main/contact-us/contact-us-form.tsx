@@ -18,8 +18,8 @@ export default function ContactUsForm() {
           label="Name"
           type="text"
           placeholder="Your full name"
-          {...register("fullName")}
-          errorMessage={errors.fullName}
+          {...register("name")}
+          errorMessage={errors.name}
           inputClassName="!pr-0"
         />
         <InputField

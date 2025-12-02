@@ -6,7 +6,6 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { HourSchema, HourSchemaType } from "../schemas";
 import { useBooking } from "@/context/booking-context";
 import { useAuthentication } from "@/context/authenticaion-context";
-import { getAllVehicleCategoriesApi } from "@/services/apis/ride.api";
 
 export default function useHour() {
   const { openAuthModal, isAuthenticated } = useAuthentication();
@@ -45,47 +44,7 @@ export default function useHour() {
     setRideEndsDate,
     rideEndsTime,
     setRideEndsTime,
-    vehicleCategory,
-    setVehicleCategory,
-    setPrice,
-    setVehicleCategoryId,
   } = useBooking();
-
-  const [vehicleCategories, setVehicleCategories] = useState<VehicleCategory[]>(
-    [],
-  );
-  const [loadingVehicleCategories, setLoadingVehicleCategories] =
-    useState(true);
-  const [errorVehicleCategories, setErrorVehicleCategories] = useState<
-    string | null
-  >(null);
-
-  useEffect(() => {
-    const fetchVehicleCategories = async () => {
-      try {
-        setLoadingVehicleCategories(true);
-        const response = await getAllVehicleCategoriesApi();
-        if (response.ok) {
-          setVehicleCategories(response.body.results);
-        } else {
-          setErrorVehicleCategories(
-            response.body?.message || "Failed to fetch vehicle categories",
-          );
-          showToast(
-            response.body?.message || "Failed to fetch vehicle categories",
-            "error",
-          );
-        }
-      } catch (error) {
-        setErrorVehicleCategories("An unexpected error occurred");
-        showToast("An unexpected error occurred", "error");
-        console.error("Error fetching vehicle categories:", error);
-      } finally {
-        setLoadingVehicleCategories(false);
-      }
-    };
-    fetchVehicleCategories();
-  }, []);
 
   useEffect(() => {
     setValue("from", from);
@@ -143,9 +102,11 @@ export default function useHour() {
       const [initialHours, mins] = timePart.split(":").map(Number);
       let hours = initialHours;
 
-      if (pickupAmpm === "PM" && hours !== 12) { // Use pickupAmpm here
+      if (pickupAmpm === "PM" && hours !== 12) {
+        // Use pickupAmpm here
         hours += 12;
-      } else if (pickupAmpm === "AM" && hours === 12) { // Use pickupAmpm here
+      } else if (pickupAmpm === "AM" && hours === 12) {
+        // Use pickupAmpm here
         hours = 0; // Midnight (12 AM) is 0 hours in 24-hour format
       }
 
@@ -187,12 +148,6 @@ export default function useHour() {
     setValue("luggage", newLuggage);
   };
 
-  const handleVehicleSelect = (category: VehicleCategory) => {
-    setVehicleCategory(category);
-    setVehicleCategoryId(category.id);
-    setPrice(Number(category.min_estimated_price_per_km)); 
-  };
-
   const totalKidsSeats = kids.infant + kids.convertible + kids.booster;
 
   useEffect(() => {
@@ -206,7 +161,7 @@ export default function useHour() {
       openAuthModal();
       return;
     }
-    
+
     try {
       setFrom(data.from);
       setAdults(data.adult);
@@ -244,11 +199,6 @@ export default function useHour() {
     pickupTime,
     rideEndsDate,
     rideEndsTime,
-    vehicleCategories,
-    vehicleCategory,
-    loadingVehicleCategories,
-    errorVehicleCategories,
-    handleVehicleSelect,
     handleDurationSelect,
     setShowEndLocation,
     showEndLocation,

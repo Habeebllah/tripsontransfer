@@ -56,13 +56,23 @@ interface BookingContextType {
   setAdditionalComment: (additionalComment: string) => void;
   setDistance: (distance: string) => void;
   resetBookingProvider: () => void;
+
+  vehicleCategories?: VehicleCategory[];
 }
 
 const BookingContext = createContext<BookingContextType | undefined>(undefined);
 
 const LOCAL_STORAGE_KEY = "bookingData";
 
-export const BookingProvider = ({ children }: { children: ReactNode }) => {
+type BookingProviderProps = {
+  children: ReactNode;
+  vehicleCategories?: VehicleCateoryResponse;
+};
+
+export const BookingProvider = ({
+  children,
+  vehicleCategories,
+}: BookingProviderProps) => {
   const getInitialBookingState = () => {
     if (typeof window !== "undefined") {
       const storedData = localStorage.getItem(LOCAL_STORAGE_KEY);
@@ -72,7 +82,8 @@ export const BookingProvider = ({ children }: { children: ReactNode }) => {
           return {
             from: parsedData.from || "",
             to: parsedData.to || "",
-            vehicleCategory: parsedData.vehicleCategory || DEFAULT_VEHICLE_CATEGORY,
+            vehicleCategory:
+              parsedData.vehicleCategory || DEFAULT_VEHICLE_CATEGORY,
             vehicleCategoryId: parsedData.vehicleCategoryId || undefined,
             price: parsedData.price || 0,
             adults: parsedData.adults || 1,
@@ -89,11 +100,16 @@ export const BookingProvider = ({ children }: { children: ReactNode }) => {
             distance: parsedData.distance || "",
           };
         } catch (error) {
-          console.error("Failed to parse booking data from local storage", error);
+          console.error(
+            "Failed to parse booking data from local storage",
+            error,
+          );
         }
       }
     }
-    console.log("No booking data found in localStorage or window is undefined.");
+    console.log(
+      "No booking data found in localStorage or window is undefined.",
+    );
     return {
       from: "",
       to: "",
@@ -131,19 +147,27 @@ export const BookingProvider = ({ children }: { children: ReactNode }) => {
   const [luggage, setLuggage] = useState(initialBookingState.luggage);
   const [pickupDate, setPickupDate] = useState(initialBookingState.pickupDate);
   const [pickupTime, setPickupTime] = useState(initialBookingState.pickupTime);
-  const [rideEndsDate, setRideEndsDate] = useState(initialBookingState.rideEndsDate);
-  const [rideEndsTime, setRideEndsTime] = useState(initialBookingState.rideEndsTime);
+  const [rideEndsDate, setRideEndsDate] = useState(
+    initialBookingState.rideEndsDate,
+  );
+  const [rideEndsTime, setRideEndsTime] = useState(
+    initialBookingState.rideEndsTime,
+  );
   const [comment, setComment] = useState(initialBookingState.comment);
-  const [flightNumber, setFlightNumber] = useState(initialBookingState.flightNumber);
+  const [flightNumber, setFlightNumber] = useState(
+    initialBookingState.flightNumber,
+  );
   const [nameOnSign, setNameOnSign] = useState(initialBookingState.nameOnSign);
-  const [additionalComment, setAdditionalComment] = useState(initialBookingState.additionalComment);
+  const [additionalComment, setAdditionalComment] = useState(
+    initialBookingState.additionalComment,
+  );
   const [distance, setDistance] = useState(initialBookingState.distance);
 
   const resetBookingProvider = () => {
     if (typeof window !== "undefined") {
       localStorage.removeItem(LOCAL_STORAGE_KEY);
       console.log("Booking data cleared from localStorage.");
-      const defaultState = getInitialBookingState(); 
+      const defaultState = getInitialBookingState();
       setFrom(defaultState.from);
       setTo(defaultState.to);
       setVehicleCategory(defaultState.vehicleCategory);
@@ -212,48 +236,49 @@ export const BookingProvider = ({ children }: { children: ReactNode }) => {
     distance,
   ]);
 
+  const value: BookingContextType = {
+    from,
+    to,
+    vehicleCategory,
+    vehicleCategoryId,
+    price,
+    adults,
+    kids,
+    luggage,
+    pickupDate,
+    pickupTime,
+    rideEndsDate,
+    rideEndsTime,
+    comment,
+    flightNumber,
+    nameOnSign,
+    additionalComment,
+    setFrom,
+    setTo,
+    setVehicleCategory,
+    setVehicleCategoryId,
+    setPrice,
+    setAdults,
+    setKids,
+    setLuggage,
+    setPickupDate,
+    setPickupTime,
+    setRideEndsDate,
+    setRideEndsTime,
+    setComment,
+    setFlightNumber,
+    setNameOnSign,
+    setAdditionalComment,
+    distance,
+    setDistance,
+    resetBookingProvider,
+
+
+    vehicleCategories: vehicleCategories?.results
+  };
+
   return (
-    <BookingContext.Provider
-      value={{
-        from,
-        to,
-        vehicleCategory,
-        vehicleCategoryId,
-        price,
-        adults,
-        kids,
-        luggage,
-        pickupDate,
-        pickupTime,
-        rideEndsDate,
-        rideEndsTime,
-        comment,
-        flightNumber,
-        nameOnSign,
-        additionalComment,
-        setFrom,
-        setTo,
-        setVehicleCategory,
-        setVehicleCategoryId,
-        setPrice,
-        setAdults,
-        setKids,
-        setLuggage,
-        setPickupDate,
-        setPickupTime,
-        setRideEndsDate,
-        setRideEndsTime,
-        setComment,
-        setFlightNumber,
-        setNameOnSign,
-        setAdditionalComment,
-        distance,
-        setDistance,
-        resetBookingProvider,
-      }}
-    >
-      {children}
-    </BookingContext.Provider>
+    <BookingContext.Provider value={value}>{children}</BookingContext.Provider>
   );
 };
 

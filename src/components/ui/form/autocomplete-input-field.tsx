@@ -50,10 +50,11 @@ export default function AutocompleteInputField<
   const debouncedInputValue = useDebounce(inputValue, 500);
 
   const [showSuggestionsList, setShowSuggestionsList] = useState(false);
+  const [isAddressConfirmed, setIsAddressConfirmed] = useState(false); // New state to track if an address is confirmed
   const componentRef = useRef<HTMLDivElement>(null);
 
   const { placesLib, suggestions, setSuggestions, resetSession } =
-    useMapAutocomplete(debouncedInputValue);
+    useMapAutocomplete(debouncedInputValue, isAddressConfirmed); // Pass isAddressConfirmed
 
   useEffect(() => {
     const handleClickOutside = (event: MouseEvent) => {
@@ -87,6 +88,7 @@ export default function AutocompleteInputField<
     setSuggestions([]); // Clear suggestions
     resetSession(); // Reset session token
     setShowSuggestionsList(false); // Close suggestion list
+    setIsAddressConfirmed(true); // Mark address as confirmed
   };
 
   const handleInputChange = useMemo(
@@ -96,6 +98,7 @@ export default function AutocompleteInputField<
         e.target.value as PathValue<TFieldValues, Path<TFieldValues>>,
       );
       setShowSuggestionsList(true);
+      setIsAddressConfirmed(false); // Input changed, address is no longer confirmed
     },
     [setValue, name],
   );
@@ -116,7 +119,8 @@ export default function AutocompleteInputField<
       />
       {suggestions.length > 0 &&
         showSuggestionsList &&
-        debouncedInputValue.length > 0 && (
+        debouncedInputValue.length > 0 &&
+        !isAddressConfirmed && ( 
           <ul className="absolute z-10 mt-1 max-h-60 w-full overflow-y-auto rounded-lg border border-gray-300 bg-white shadow-lg">
             {suggestions.map((suggestion, index) => (
               <li

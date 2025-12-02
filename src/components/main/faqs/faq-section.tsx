@@ -5,7 +5,7 @@ import { ChevronDown } from "lucide-react";
 import { useState } from "react";
 
 type FaqSectionType = {
-  data: { id: number; title: string; content: string }[];
+  data: { title: string; content: string }[];
 };
 
 export default function FaqSection({ data }: FaqSectionType) {

@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { showToast } from "@/lib/toast";
 import { useRouter } from "next/navigation";
 import { useForm } from "react-hook-form";
@@ -6,7 +6,6 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { RideSchema, RideSchemaType } from "../schemas";
 import { useBooking } from "@/context/booking-context";
 import { useAuthentication } from "@/context/authenticaion-context";
-import { getAllVehicleCategoriesApi } from "@/services/apis/ride.api";
 
 export default function useRide() {
   const { openAuthModal, isAuthenticated } = useAuthentication();
@@ -31,8 +30,6 @@ export default function useRide() {
     to,
     setTo,
     vehicleCategory,
-    setVehicleCategory,
-    setPrice,
     adults,
     setAdults,
     kids,
@@ -42,42 +39,7 @@ export default function useRide() {
     setPickupDate,
     pickupTime,
     setPickupTime,
-    setVehicleCategoryId,
   } = useBooking();
-
-  const [vehicleCategories, setVehicleCategories] = useState<VehicleCategory[]>([]);
-  const [loadingVehicleCategories, setLoadingVehicleCategories] =
-    useState(true);
-  const [errorVehicleCategories, setErrorVehicleCategories] = useState<
-    string | null
-  >(null);
-
-  useEffect(() => {
-    const fetchVehicleCategories = async () => {
-      try {
-        setLoadingVehicleCategories(true);
-        const response = await getAllVehicleCategoriesApi();
-        if (response.ok) {
-          setVehicleCategories(response.body.results);
-        } else {
-          setErrorVehicleCategories(
-            response.body?.message || "Failed to fetch vehicle categories",
-          );
-          showToast(
-            response.body?.message || "Failed to fetch vehicle categories",
-            "error",
-          );
-        }
-      } catch (error) {
-        setErrorVehicleCategories("An unexpected error occurred");
-        showToast("An unexpected error occurred", "error");
-        console.error("Error fetching vehicle categories:", error);
-      } finally {
-        setLoadingVehicleCategories(false);
-      }
-    };
-    fetchVehicleCategories();
-  }, []);
 
   useEffect(() => {
     setValue("from", from);
@@ -109,12 +71,6 @@ export default function useRide() {
     setPickupTime,
   ]);
 
-  const handleVehicleSelect = (category: VehicleCategory) => {
-    setVehicleCategory(category);
-    setVehicleCategoryId(category.id);
-    setPrice(Number(category.min_estimated_price_per_km)); // Ensure price is a number
-  };
-
   const handleAdultChange = (change: number) => {
     const newAdults = Math.max(1, adults + change);
     setAdults(newAdults);
@@ -124,7 +80,7 @@ export default function useRide() {
   const handleLuggageChange = (change: number) => {
     const newLuggage = Math.max(0, luggage + change);
     setLuggage(newLuggage);
-    setValue("luggage", newLuggage); 
+    setValue("luggage", newLuggage);
   };
 
   const totalKidsSeats = kids.infant + kids.convertible + kids.booster;
@@ -167,8 +123,6 @@ export default function useRide() {
     control,
     setValue,
     watch,
-    vehicleCategories,
-    handleVehicleSelect,
     handleAdultChange,
     handleLuggageChange,
     totalKidsSeats,
@@ -180,7 +134,5 @@ export default function useRide() {
     pickupTime,
     from,
     to,
-    loadingVehicleCategories,
-    errorVehicleCategories,
   };
 }

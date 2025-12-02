@@ -66,7 +66,7 @@ export const footerLinks = [
         href: "/carrier-policy",
       },
       {
-        text: "Operation Article",
+        text: "Operations Articles",
         href: "/operations-articles",
       },
       {

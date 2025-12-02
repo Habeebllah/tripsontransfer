@@ -11,6 +11,7 @@ import {
   createRideHourlyRequestAction,
 } from "@/lib/actions/ride.action";
 import { useRideDuration } from "./use-ride-duration";
+import { handleSuccess } from "@/helpers/status";
 
 export default function useAdditionalInfo({
   currentTab,
@@ -46,13 +47,15 @@ export default function useAdditionalInfo({
     luggage,
     vehicleCategoryId,
     distance,
+    resetBookingProvider,
   } = useBooking();
 
-  const durationHours = useRideDuration(
+  const { durationHours } = useRideDuration(
     pickupDate,
     pickupTime,
     rideEndsDate,
     rideEndsTime,
+    Number(distance),
   );
 
   useEffect(() => {
@@ -114,11 +117,12 @@ export default function useAdditionalInfo({
         if (response.error) {
           showToast(response.message, "error");
         } else {
-          showToast(
+          resetBookingProvider();
+          handleSuccess(
             response.message || "Ride request created successfully!",
-            "success",
+            push,
+            "/user/offers",
           );
-          push("/user/offers");
         }
       } else if (currentTab === "delivery") {
         if (!from || !to || !pickupDate || !pickupTime || !distance) {
@@ -137,18 +141,17 @@ export default function useAdditionalInfo({
           status: "pending",
         };
 
-        const response = await createRideDeliveryRequestAction(
-          deliveryPayload,
-        );
+        const response = await createRideDeliveryRequestAction(deliveryPayload);
 
         if (response.error) {
           showToast(response.message, "error");
         } else {
-          showToast(
+          resetBookingProvider();
+          handleSuccess(
             response.message || "Delivery request created successfully!",
-            "success",
+            push,
+            "/user/offers",
           );
-          push("/user/offers");
         }
       } else if (currentTab === "hour") {
         if (
@@ -161,7 +164,7 @@ export default function useAdditionalInfo({
           adults === undefined ||
           kids === undefined ||
           luggage === undefined ||
-          vehicleCategoryId === undefined || 
+          vehicleCategoryId === undefined ||
           !distance
         ) {
           showToast("Missing required booking information.", "error");
@@ -176,7 +179,7 @@ export default function useAdditionalInfo({
           pickup_time: pickupTime,
           dropoff_date: rideEndsDate,
           dropoff_time: rideEndsTime,
-          duration_hours: durationHours, 
+          duration_hours: durationHours,
           adults: adults,
           kids: kids.infant + kids.convertible + kids.booster,
           luggage: luggage,
@@ -192,11 +195,12 @@ export default function useAdditionalInfo({
         if (response.error) {
           showToast(response.message, "error");
         } else {
-          showToast(
+          resetBookingProvider();
+          handleSuccess(
             response.message || "Hourly request created successfully!",
-            "success",
+            push,
+            "/user/offers",
           );
-          push("/user/offers");
         }
       } else {
         showToast("Invalid ride tab selected.", "error");

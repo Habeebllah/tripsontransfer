@@ -3,6 +3,7 @@
 import useAdditionalInfo from "./hooks/use-additional-info";
 import InputField from "@/components/ui/form/input-field";
 import SubmitButton from "@/components/ui/buttons/submit-button";
+import VehicleCategorySelector from "./vehicle-category-selector";
 
 export default function AdditionalInfo({
   currentTab,
@@ -17,6 +18,7 @@ export default function AdditionalInfo({
       <h2 className="text-Grey-800 mb-4 text-base font-semibold">
         Additional Information
       </h2>
+      {["ride", "hour"].includes(currentTab) && <VehicleCategorySelector />}
       <form onSubmit={onSubmit} className="w-full space-y-3">
         <InputField
           icon={"/svgs/plane.svg"}

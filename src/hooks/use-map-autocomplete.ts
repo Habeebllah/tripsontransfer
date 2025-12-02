@@ -3,15 +3,14 @@ import { useEffect, useRef, useState } from "react";
 
 export function useMapAutocomplete(
   inputString: string,
+  isAddressConfirmed: boolean,
   requestOptions: Partial<google.maps.places.AutocompleteRequest> = {},
 ): UseAutocompleteSuggestionsReturn {
   const placesLib = useMapsLibrary("places");
 
-  // stores the current sessionToken
   const sessionTokenRef =
     useRef<google.maps.places.AutocompleteSessionToken>(null);
 
-  // the suggestions based on the specified input
   const [suggestions, setSuggestions] = useState<
     google.maps.places.AutocompleteSuggestion[]
   >([]);
@@ -22,7 +21,12 @@ export function useMapAutocomplete(
   // once the PlacesLibrary is loaded and whenever the input changes, a query
   // is sent to the Autocomplete Data API.
   useEffect(() => {
-    if (!placesLib) return;
+    if (!placesLib || isAddressConfirmed) {
+      if (isAddressConfirmed && suggestions.length > 0) {
+        setSuggestions([]);
+      }
+      return;
+    }
 
     const { AutocompleteSessionToken, AutocompleteSuggestion } = placesLib;
 
@@ -50,7 +54,7 @@ export function useMapAutocomplete(
       setIsLoading(false);
     });
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [placesLib, inputString, requestOptions]);
+  }, [placesLib, inputString, isAddressConfirmed]); // Add isAddressConfirmed to dependency array and remove requestOptions
 
   return {
     placesLib,

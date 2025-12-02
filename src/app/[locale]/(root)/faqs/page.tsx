@@ -1,6 +1,6 @@
 import FaqSection from "@/components/main/faqs/faq-section";
 import FaqTab from "@/components/main/faqs/faq-tab";
-import { faqQuestions } from "@/components/main/landing/faq";
+import { BUSINESS_FAQS, DRIVERS_PRICING_FAQS, GENERAL_FAQS, PERSONAL_FAQS } from "@/mocks/constants";
 import { Metadata } from "next";
 import Link from "next/link";
 import { use } from "react";
@@ -14,6 +14,17 @@ export default function Page(props: {
 }) {
   const { tab } = use(props.searchParams);
   const currentTab = tab || "general";
+
+  const data =
+    currentTab === "general"
+      ? GENERAL_FAQS
+      : currentTab === "personal"
+        ? PERSONAL_FAQS
+        : currentTab === "business"
+          ? BUSINESS_FAQS
+        : currentTab === "drivers-pricing-policy"
+          ? DRIVERS_PRICING_FAQS
+          : [];
 
   return (
     <main>
@@ -30,7 +41,7 @@ export default function Page(props: {
           </div>
           <div className="col-center mx-auto w-full max-w-[792px] gap-8">
             <FaqTab currentTab={currentTab} />
-            <FaqSection data={faqQuestions} />
+            <FaqSection data={data} />
             <div className="flex-between w-full px-4">
               <p className="text-Grey-900 text-sm font-medium">
                 Need more help?{" "}

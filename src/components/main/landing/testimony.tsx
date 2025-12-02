@@ -5,14 +5,47 @@ import Image from "next/image";
 import { JSX } from "react";
 
 const testimonials = [
-  "GetTranzport has been a game changer for my frequent business trips. Reliable drivers and transparent pricing every time.",
-  "Booking with GetTranzport was seamless. My driver was waiting at JFK, friendly, and the ride into Manhattan was smooth.",
-  "I booked a luxury van for my family vacation. The ride was smooth, on time, and extremely comfortable.",
-  "GetTranzport has been a game changer for my frequent business trips. Reliable drivers and transparent pricing every time.",
-  "Booking with GetTranzport was seamless. My driver was waiting at JFK, friendly, and the ride into Manhattan was smooth.",
-  "I booked a luxury van for my family vacation. The ride was smooth, on time, and extremely comfortable.",
+  {
+    text: "GetTranzport has been a game changer for my frequent business trips. Reliable drivers and transparent pricing every time.",
+    name: "Maria L",
+    place: "New York",
+  },
+  {
+    text: "Booking with GetTranzport was seamless. My driver was waiting at JFK, friendly, and the ride into Manhattan was smooth.",
+    name: "John S",
+    place: "London, United Kingdom",
+  },
+  {
+    text: "I booked a luxury van for my family vacation. The ride was smooth, on time, and extremely comfortable.",
+    name: "Fatima A",
+    place: "Dubai, UAE",
+  },
+  {
+    text: "Excellent service! The car was clean and the driver was punctual and professional. Highly recommend GetTranzport.",
+    name: "David K",
+    place: "Berlin, Germany",
+  },
+  {
+    text: "My airport transfer was stress-free thanks to GetTranzport. Will definitely use them again for my next trip.",
+    name: "Sophia P",
+    place: "Paris, France",
+  },
+  {
+    text: "The best transportation service I've used. Always on time, courteous drivers, and comfortable vehicles.",
+    name: "Ahmed Z",
+    place: "Cairo, Egypt",
+  },
+  {
+    text: "Traveling with GetTranzport is a pleasure. They make every journey enjoyable and reliable.",
+    name: "Elena R",
+    place: "Rome, Italy",
+  },
+  {
+    text: "Fantastic experience from booking to drop-off. GetTranzport truly understands customer service.",
+    name: "Michael B",
+    place: "Sydney, Australia",
+  },
 ];
-
 export default function Testimony({
   title = (
     <h2 className="max-w-[305px] text-center text-3xl font-bold md:text-4xl lg:text-5xl">
@@ -55,10 +88,10 @@ export default function Testimony({
           showCustomPaginationPagination={true}
           customPaginationClassName="absolute w-fit left-2/4 -translate-x-2/4 bottom-1 z-10"
           autoplay={{ delay: 4000, disableOnInteraction: false }}
-          renderSlide={(info) => {
+          renderSlide={(info: { text: string; name: string; place: string }) => {
             return (
               <div className="col-start mb-9 w-[95%] gap-6 rounded-xl border border-white bg-[#DDDDDD3D] p-5">
-                <p className="text-base font-medium">{info}</p>
+                <p className="text-base font-medium">{info.text}</p>
                 <div className="flex-start gap-6">
                   <div className="size-8 overflow-hidden rounded-full md:size-10">
                     <Image
@@ -70,8 +103,8 @@ export default function Testimony({
                     />
                   </div>
                   <div className="col-start">
-                    <h3 className="text-lg font-semibold">Maria L</h3>
-                    <p className="text-sm font-normal">New York</p>
+                    <h3 className="text-lg font-semibold">{info.name}</h3>
+                    <p className="text-sm font-normal">{info.place}</p>
                   </div>
                 </div>
               </div>

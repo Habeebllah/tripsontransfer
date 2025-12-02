@@ -1,17 +1,18 @@
 import Footer from "@/components/main/footer/footer";
 import Header from "@/components/main/header/header";
-import { BookingProvider } from "@/context/booking-context";
+import BookingWrapper from "@/providers/booking-wrapper";
+import { getAllVehicleCategoriesApi } from "@/services/apis/ride.api";
 
-export default function MainLayout({
+export default async function MainLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
   return (
-    <BookingProvider>
+    <BookingWrapper>
       <Header />
       {children}
       <Footer />
-    </BookingProvider>
+    </BookingWrapper>
   );
 }

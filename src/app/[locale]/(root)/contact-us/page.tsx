@@ -10,9 +10,9 @@ export default function page() {
   return (
     <main>
       <section className="w-full py-16">
-        <div className="container py-16 md:py-24">
+        <div className="container">
           <div className="grid w-full gap-6 lg:grid-cols-2 lg:gap-10">
-            <div className="flex w-full flex-col items-start justify-start gap-3">
+            <div className="flex w-full flex-col items-center justify-center md:items-start md:justify-start gap-3">
               <h6 className="text-Aqua-300 text-sm font-bold uppercase">
                 customer support
               </h6>

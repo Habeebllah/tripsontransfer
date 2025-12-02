@@ -6,25 +6,21 @@ import { useState } from "react";
 
 export const faqQuestions = [
   {
-    id: 1,
     title: "How do I book a transfer?",
     content:
       "Simply enter your pickup and drop-off details, select your vehicle type, review the fare, and confirm your booking in minutes.",
   },
   {
-    id: 2,
     title: "Are prices fixed or subject to change?",
     content:
       "All prices shown are upfront and fixed. There are no hidden charges — what you see is what you pay.",
   },
   {
-    id: 3,
     title: "Can I modify or cancel my booking?",
     content:
       "Yes. You can easily modify or cancel a booking through your account dashboard. Cancellation policies may vary by trip type.",
   },
   {
-    id: 4,
     title: "How are drivers selected?",
     content:
       "All drivers are verified professionals with valid licenses and well-maintained vehicles to ensure safety, reliability, and comfort.",
@@ -32,7 +28,7 @@ export const faqQuestions = [
 ];
 
 type FaqSectionType = {
-  data?: { id: number; title: string; content: string }[];
+  data?: { title: string; content: string }[];
 };
 
 export default function Faq({ data = faqQuestions }: FaqSectionType) {
@@ -86,10 +82,10 @@ export default function Faq({ data = faqQuestions }: FaqSectionType) {
             </div>
           </div>
           <div className="col-start ml-auto w-full gap-y-3 lg:max-w-[90%]">
-            {data.map((question) => (
+            {data.map((question, idx) => (
               <button
-                key={question.id}
-                onClick={() => toggleFaq(question.id)}
+                key={idx}
+                onClick={() => toggleFaq(idx)}
                 className="w-full rounded-2xl border border-[#E7E8EA] p-3 text-start outline-none"
               >
                 <div className="flex w-full items-center justify-between select-none">
@@ -98,17 +94,17 @@ export default function Faq({ data = faqQuestions }: FaqSectionType) {
                   </h4>
                   <span
                     className={cn(
-                      openFaq === question.id &&
+                      openFaq === idx &&
                         "flex-center size-9 rounded-lg bg-[#F3F3F5]",
                     )}
                   >
-                    {openFaq === question.id ? <Minus /> : <Plus />}
+                    {openFaq === idx ? <Minus /> : <Plus />}
                   </span>
                 </div>
                 <p
                   className={cn(
                     "w-full overflow-hidden text-sm font-normal transition-all duration-300 md:text-base",
-                    openFaq === question.id ? "max-h-[1000px] py-2" : "max-h-0",
+                    openFaq === idx ? "max-h-[1000px] py-2" : "max-h-0",
                   )}
                 >
                   {question.content}
