@@ -52,8 +52,8 @@ const DirectionsRendererComponent = ({
           directionsRenderer.setDirections(response);
           setDistance(response.routes[0].legs[0].distance?.text || ""); // Set distance in context
         })
-        .catch((error) => {
-          console.error("Directions request failed:", error);
+        .catch(() => {
+          // console.error("Directions request failed:", error);
           directionsRenderer.setDirections(null);
           setRoutes([]);
           setDistance(""); // Clear distance on error
