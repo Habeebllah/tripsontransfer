@@ -110,14 +110,16 @@ export default function RideTab() {
                         </div>
                       </div>
                     </div>
-                    {/* {vehicleCategory === category.name && (
-                  <div className="flex-between w-full border-t px-4 pt-1">
-                    <p className="text-Grey-400 text-xs font-normal">From</p>
-                    <p className="text-Primary-800 text-sm font-semibold">
-                      ${category.basePrice}
-                    </p>
-                  </div>
-                )} */}
+                    {vehicleCategory.name === category.name && (
+                      <div className="flex-between w-full border-t px-4 pt-1">
+                        <p className="text-Grey-400 text-xs font-normal">
+                          From
+                        </p>
+                        <p className="text-Primary-800 text-sm font-semibold">
+                          ${category.min_estimated_price_per_km}
+                        </p>
+                      </div>
+                    )}
                   </div>
                 ))}
               </div>
@@ -166,16 +168,16 @@ export default function RideTab() {
                         </div>
                       </div>
                     </div>
-                    {/* {vehicleCategory === category.name && (
+                    {vehicleCategory.name === category.name && (
                       <div className="flex-between w-full border-t px-4 pt-1">
                         <p className="text-Grey-400 text-xs font-normal">
                           From
                         </p>
                         <p className="text-Primary-800 text-sm font-semibold">
-                          ${category.basePrice}
+                          ${category.min_estimated_price_per_km}
                         </p>
                       </div>
-                    )} */}
+                    )}
                   </div>
                 ))}
               </div>
