@@ -7,14 +7,19 @@ import Mail from "/public/svgs/auth/mail.svg";
 import Phone from "/public/svgs/auth/phone.svg";
 import { handleError, handleSuccess } from "@/helpers/status";
 import { useSocialHooks } from "@/hooks/use-social-hooks";
+import { useAuthentication } from "@/context/authenticaion-context";
 
 interface AuthOptionsProps {
   setStep: React.Dispatch<React.SetStateAction<AuthOption>>;
 }
 
 export default function AuthOptions({ setStep }: AuthOptionsProps) {
+  const { closeAuthModal } = useAuthentication();
   const { loginGoogle } = useSocialHooks({
-    onSuccess: (message) => handleSuccess(message),
+    onSuccess: (message) => {
+      handleSuccess(message);
+      closeAuthModal();
+    },
     onError: (message) => handleError(message),
   });
 

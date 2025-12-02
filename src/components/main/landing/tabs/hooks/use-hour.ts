@@ -103,7 +103,7 @@ export default function useHour() {
       passengers: 3,
       luggageCapacity: 3,
       basePrice: 12,
-      image: "/images/cars/car1.png",
+      image: "/images/cars/economy.png",
     },
     {
       name: "VIP",

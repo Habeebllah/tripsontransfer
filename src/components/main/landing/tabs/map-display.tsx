@@ -10,6 +10,7 @@ import {
   MapCameraChangedEvent,
 } from "@vis.gl/react-google-maps";
 import { useCallback, useEffect, useState } from "react";
+import { useBooking } from "@/context/booking-context"; // Import useBooking
 
 type MapDisplayProps = {
   className?: string;
@@ -32,7 +33,7 @@ const DirectionsRendererComponent = ({
 }) => {
   const [routes, setRoutes] = useState<google.maps.DirectionsRoute[]>([]);
   console.log("🚀 ~ DirectionsRendererComponent ~ routes:", routes);
-  // const [routeIndex, setRouteIndex] = useState(0);
+  const { setDistance } = useBooking(); // Get setDistance from booking context
 
   useEffect(() => {
     if (!directionsService || !directionsRenderer || !map) return;
@@ -49,17 +50,20 @@ const DirectionsRendererComponent = ({
           setRoutes(response.routes);
           directionsRenderer.setMap(map);
           directionsRenderer.setDirections(response);
+          setDistance(response.routes[0].legs[0].distance?.text || ""); // Set distance in context
         })
         .catch((error) => {
           console.error("Directions request failed:", error);
           directionsRenderer.setDirections(null);
           setRoutes([]);
+          setDistance(""); // Clear distance on error
         });
     } else {
       directionsRenderer.setDirections(null);
       setRoutes([]);
+      setDistance(""); // Clear distance if origin/destination are empty
     }
-  }, [directionsService, directionsRenderer, map, from, to]);
+  }, [directionsService, directionsRenderer, map, from, to, setDistance]); // Added setDistance to dependencies
 
   return null;
 };

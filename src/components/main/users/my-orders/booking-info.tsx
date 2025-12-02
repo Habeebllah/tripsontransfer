@@ -25,7 +25,7 @@ export default function BookingInfo({
     from,
     to,
     vehicleCategory,
-    price,
+    distance,
     adults,
     luggage,
     pickupDate,
@@ -35,12 +35,16 @@ export default function BookingInfo({
     kids,
     comment,
   } = useBooking();
+  console.log("🚀 ~ BookingInfo ~ vehicleCategory:", vehicleCategory);
 
   const vehicleDetails = {
-    name: vehicleCategory || "Economy",
-    passengers: 3, // Example, should be dynamic
-    luggageCapacity: 3, // Example, should be dynamic
-    image: "/images/cars/car1.png", // Example, should be dynamic
+    name: vehicleCategory.name ?? "",
+    no_of_passengers: vehicleCategory.no_of_passengers ?? 0,
+    no_of_bags: vehicleCategory.no_of_bags ?? 0,
+    image:
+      vehicleCategory.id === -1
+        ? "/images/cars/economy.png" // Default image if no specific vehicle is selected (using ID check)
+        : `/images/cars/${vehicleCategory.name.toLocaleLowerCase()}.png`, // Use the actual category name for selected vehicle
   };
 
   const formattedPickupDate = pickupDate
@@ -66,7 +70,7 @@ export default function BookingInfo({
             <div className="flex items-center gap-3">
               <div className="col-start gap-1">
                 <span className="text-Grey-400 text-sm">Pickup</span>
-                <p className="max-w-[300px] md:text-base">{from || "N/A"}</p>
+                <p className="max-w-[300px] md:text-base">{from || "-"}</p>
               </div>
             </div>
           </div>
@@ -79,7 +83,7 @@ export default function BookingInfo({
               <div className="flex items-center gap-3">
                 <div className="col-start gap-1">
                   <span className="text-Grey-400 text-sm">Drop-off</span>
-                  <p className="md:text-base">{to || "N/A"}</p>
+                  <p className="md:text-base">{to || "-"}</p>
                 </div>
               </div>
             </div>
@@ -99,14 +103,14 @@ export default function BookingInfo({
               <p className="font-medium">{vehicleDetails.name}</p>
               <div className="flex items-center gap-1">
                 <Image src={User} alt="passengers" />
-                <span>x {vehicleDetails.passengers}</span>
+                <span>x {vehicleDetails.no_of_passengers}</span>
                 <Image src={BriefCase} alt="icon" />
-                <span>x {vehicleDetails.luggageCapacity}</span>
+                <span>x {vehicleDetails.no_of_bags}</span>
               </div>
             </div>
-            <p className="text-Primary-800 ml-auto text-sm font-semibold">
+            {/* <p className="text-Primary-800 ml-auto text-sm font-semibold">
               ${price}
-            </p>
+            </p> */}
           </div>
         )}
 
@@ -131,7 +135,7 @@ export default function BookingInfo({
           </div>
           <div className="flex-start gap-3">
             <DistanceIcon />
-            <p>Distance 35 km / 22 Miles</p>
+            <p>Distance {distance}</p>
           </div>
           {showOtherInfo && (
             <>

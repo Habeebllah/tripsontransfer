@@ -12,7 +12,6 @@ export const useSocialHooks = ({
 }: UseSocialHooksProps = {}) => {
   const loginGoogle = useGoogleLogin({
     onSuccess: async (tokenResponse) => {
-      console.log("Google Login token response:", tokenResponse);
       try {
         const res = await fetch(
           "https://www.googleapis.com/oauth2/v3/userinfo",
@@ -23,7 +22,6 @@ export const useSocialHooks = ({
           },
         );
         const userInfo = await res.json();
-        console.log("Google User Info:", userInfo);
 
         if (userInfo.email_verified === false) {
           onError?.(

@@ -1,6 +1,6 @@
 export const AvailableOffers = [
   {
-    car: "/images/cars/car1.png",
+    car: "/images/cars/economy.png",
     title: "Chevrolet Traverse, 2019",
     offers: [
       "/svgs/offers/wifi.svg",
@@ -13,7 +13,7 @@ export const AvailableOffers = [
     price: 140,
   },
   {
-    car: "/images/cars/car1.png",
+    car: "/images/cars/economy.png",
     title: "Toyota camry Hev",
     offers: [
       "/svgs/offers/wifi.svg",
@@ -23,7 +23,7 @@ export const AvailableOffers = [
     price: 100,
   },
   {
-    car: "/images/cars/car1.png",
+    car: "/images/cars/economy.png",
     title: "Chevrolet Traverse, 2019",
     offers: [
       "/svgs/offers/charge.svg",

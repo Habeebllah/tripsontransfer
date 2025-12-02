@@ -16,7 +16,7 @@ export const loginRegisterPhoneApi = async (body: LoginRegisterPhone) => {
 
 export const loginGoogleApi = async (body: LoginGoogle) => {
   return Api.post<LoginGoogle, LoginGoogleResponse>(
-    "/user/login-google/",
+    "/user/login-register-google/",
     body,
   );
 };

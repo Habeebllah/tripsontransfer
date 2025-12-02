@@ -25,7 +25,7 @@ export default function Flight() {
             {flightCars.map((car, idx) => (
               <div key={idx} className="col-center w-full gap-2">
                 <Image
-                  src={`/images/cars/car${idx + 1}.png`}
+                  src={`/images/cars/${car.toLocaleLowerCase()}.png`}
                   alt="car image"
                   width={158}
                   height={53}

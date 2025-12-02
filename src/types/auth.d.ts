@@ -3,14 +3,14 @@ type AuthOption = "choose" | "email" | "phone" | "verify";
 type LoginGoogle = {
   email: string;
   password: string;
-  fullname: string; 
+  fullname: string;
 };
 
 type LoginGoogleResponse = ApiResponse & {
   email: string;
   fullname: string;
   tokens: ApiTokens;
-  googleToken: GoogleToken; 
+  googleToken: GoogleToken;
 };
 
 type ApiTokens = {
@@ -62,7 +62,7 @@ type VerifyOTP = {
   otp: string;
 };
 
-type VerifyOTPResponse = ApiResponse & LoginGoogleResponse; // Keep this as is for now
+type VerifyOTPResponse = ApiResponse & LoginGoogleResponse;
 
 type Login = {
   identifier: string;

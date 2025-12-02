@@ -100,14 +100,11 @@ export const loginGoogleAction = async (body: LoginGoogle) => {
     const rsp = await loginGoogleApi(body);
 
     if (!rsp.ok) {
-      console.log("loginGoogleAction error response:", rsp.body);
       return {
         error: true,
         message: rsp?.body?.message || "Something went wrong",
       };
     }
-
-    console.log("loginGoogleAction success response:", rsp.body);
 
     await setGoogleCookie(rsp?.body?.googleToken);
 

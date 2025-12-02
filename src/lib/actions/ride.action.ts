@@ -1,0 +1,78 @@
+"use server";
+
+import { createRideDeliveryRequestApi, createRideHourlyRequestApi, createRidesRequestApi } from "@/services/apis/ride.api";
+
+export const createRideDeliveryRequestAction = async (body: DeliveryRequestPayload) => {
+  try {
+    const rsp = await createRideDeliveryRequestApi(body);
+
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+
+    return {
+      error: false,
+      message: "Requested successfully",
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
+
+export const createRideHourlyRequestAction = async (body: HourlyRequestPayload) => {
+  try {
+    const rsp = await createRideHourlyRequestApi(body);
+
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+
+    return {
+      error: false,
+      message: "Requested successfully",
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
+
+export const createRidesRequestAction = async (body: RidesRequestPayload) => {
+  try {
+    const rsp = await createRidesRequestApi(body);
+
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+
+    return {
+      error: false,
+      message: "Requested successfully",
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};

@@ -5,11 +5,12 @@ import InputField from "@/components/ui/form/input-field";
 import SubmitButton from "@/components/ui/buttons/submit-button";
 
 export default function AdditionalInfo({
-  user,
+  currentTab,
 }: {
-  user: UserDataAndAccessToken | undefined;
+  currentTab: RideTab;
 }) {
-  const { register, onSubmit, formState } = useAdditionalInfo({ user });
+  console.log("🚀 ~ AdditionalInfo ~ currentTab:", currentTab);
+  const { register, onSubmit, formState } = useAdditionalInfo();
   const { errors, isSubmitting } = formState;
 
   return (

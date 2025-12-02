@@ -1,12 +1,15 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { showToast } from "@/lib/toast";
 import { useRouter } from "next/navigation";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { RideSchema, RideSchemaType } from "../schemas";
 import { useBooking } from "@/context/booking-context";
+import { useAuthentication } from "@/context/authenticaion-context";
+import { getAllVehicleCategoriesApi } from "@/services/apis/ride.api";
 
 export default function useRide() {
+  const { openAuthModal, isAuthenticated } = useAuthentication();
   const { register, handleSubmit, formState, reset, control, setValue, watch } =
     useForm<RideSchemaType>({
       resolver: zodResolver(RideSchema),
@@ -39,75 +42,43 @@ export default function useRide() {
     setPickupDate,
     pickupTime,
     setPickupTime,
+    setVehicleCategoryId,
   } = useBooking();
 
-  const vehicleCategories = [
-    {
-      name: "Economy",
-      passengers: 3,
-      luggageCapacity: 3,
-      basePrice: 12,
-      image: "/images/cars/car1.png",
-    },
-    {
-      name: "VIP",
-      passengers: 3,
-      luggageCapacity: 3,
-      basePrice: 24,
-      image: "/images/cars/car2.png",
-    },
-    {
-      name: "Comfort",
-      passengers: 4,
-      luggageCapacity: 4,
-      basePrice: 35,
-      image: "/images/cars/car3.png",
-    },
-    {
-      name: "SUV",
-      passengers: 4,
-      luggageCapacity: 4,
-      basePrice: 40,
-      image: "/images/cars/car6.png",
-    },
-    {
-      name: "Business",
-      passengers: 3,
-      luggageCapacity: 3,
-      basePrice: 50,
-      image: "/images/cars/car5.png",
-    },
-    {
-      name: "Van",
-      passengers: 8,
-      luggageCapacity: 6,
-      basePrice: 60,
-      image: "/images/cars/car7.png",
-    },
-    {
-      name: "Premium",
-      passengers: 3,
-      luggageCapacity: 3,
-      basePrice: 150,
-      image: "/images/cars/car4.png",
-    },
-    {
-      name: "Minibus",
-      passengers: 16,
-      luggageCapacity: 16,
-      basePrice: 100,
-      image: "/images/cars/car8.png",
-    },
-    {
-      name: "Bus",
-      passengers: 50,
-      luggageCapacity: 50,
-      basePrice: 150,
-      image: "/images/cars/car9.png",
-    },
-  ];
+  const [vehicleCategories, setVehicleCategories] = useState<VehicleCategory[]>([]);
+  const [loadingVehicleCategories, setLoadingVehicleCategories] =
+    useState(true);
+  const [errorVehicleCategories, setErrorVehicleCategories] = useState<
+    string | null
+  >(null);
 
-  // Sync form values with context
+  useEffect(() => {
+    const fetchVehicleCategories = async () => {
+      try {
+        setLoadingVehicleCategories(true);
+        const response = await getAllVehicleCategoriesApi();
+        if (response.ok) {
+          setVehicleCategories(response.body.results);
+        } else {
+          setErrorVehicleCategories(
+            response.body?.message || "Failed to fetch vehicle categories",
+          );
+          showToast(
+            response.body?.message || "Failed to fetch vehicle categories",
+            "error",
+          );
+        }
+      } catch (error) {
+        setErrorVehicleCategories("An unexpected error occurred");
+        showToast("An unexpected error occurred", "error");
+        console.error("Error fetching vehicle categories:", error);
+      } finally {
+        setLoadingVehicleCategories(false);
+      }
+    };
+    fetchVehicleCategories();
+  }, []);
+
   useEffect(() => {
     setValue("from", from);
     setValue("to", to);
@@ -118,7 +89,6 @@ export default function useRide() {
     setValue("kids", kids.infant + kids.convertible + kids.booster);
   }, [from, to, adults, luggage, pickupDate, pickupTime, kids, setValue]);
 
-  // Update context when form values change
   useEffect(() => {
     const subscription = watch((value, { name }) => {
       if (name === "from") setFrom(value.from || "");
@@ -139,26 +109,26 @@ export default function useRide() {
     setPickupTime,
   ]);
 
-  const handleVehicleSelect = (category: (typeof vehicleCategories)[0]) => {
-    setVehicleCategory(category.name);
-    setPrice(category.basePrice);
+  const handleVehicleSelect = (category: VehicleCategory) => {
+    setVehicleCategory(category);
+    setVehicleCategoryId(category.id);
+    setPrice(Number(category.min_estimated_price_per_km)); // Ensure price is a number
   };
 
   const handleAdultChange = (change: number) => {
     const newAdults = Math.max(1, adults + change);
     setAdults(newAdults);
-    setValue("adult", newAdults); // Update react-hook-form
+    setValue("adult", newAdults);
   };
 
   const handleLuggageChange = (change: number) => {
     const newLuggage = Math.max(0, luggage + change);
     setLuggage(newLuggage);
-    setValue("luggage", newLuggage); // Update react-hook-form
+    setValue("luggage", newLuggage); 
   };
 
   const totalKidsSeats = kids.infant + kids.convertible + kids.booster;
 
-  // Update react-hook-form's kids field when totalKidsSeats changes
   useEffect(() => {
     setValue("kids", totalKidsSeats);
   }, [totalKidsSeats, setValue]);
@@ -166,20 +136,20 @@ export default function useRide() {
   const { push } = useRouter();
 
   const onSubmit = async (data: RideSchemaType) => {
-    console.log("🚀 ~ onSubmit ~ data:", data);
+    if (!isAuthenticated) {
+      openAuthModal();
+      return;
+    }
+
     try {
-      // Update booking context with validated form data
       setFrom(data.from);
       setTo(data.to);
       setAdults(data.adult);
       setLuggage(data.luggage);
       setPickupDate(data.pickup?.toISOString() || "");
       setPickupTime(data.time);
-      // vehicleCategory and price are already updated by handleVehicleSelect
 
-      showToast("Successfully!");
-      push("/my-booking");
-      // reset(); // Do not reset form immediately if data is needed for preview
+      push("/my-booking?tab=ride");
     } catch (error: unknown) {
       let errorMessage = "Something went wrong";
       if (error instanceof Error) {
@@ -210,5 +180,7 @@ export default function useRide() {
     pickupTime,
     from,
     to,
+    loadingVehicleCategories,
+    errorVehicleCategories,
   };
 }

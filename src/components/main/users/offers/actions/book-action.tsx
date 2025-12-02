@@ -12,16 +12,11 @@ import DynamicSwiper from "@/components/ui/swiper/dynamic-swiper";
 import Image from "next/image";
 
 const carImages = [
-  "/images/cars/car1.png",
-  "/images/cars/car2.png",
-  "/images/cars/car3.png",
-  "/images/cars/car4.png",
-  "/images/cars/car5.png",
-  "/images/cars/car6.png",
-  "/images/cars/car7.png",
-  "/images/cars/car8.png",
-  "/images/cars/car9.png",
-  "/images/cars/car10.png",
+  "/images/cars/economy.png",
+  "/images/cars/economy.png",
+  "/images/cars/economy.png",
+  "/images/cars/economy.png",
+  "/images/cars/economy.png",
 ];
 
 export default function BookAction() {

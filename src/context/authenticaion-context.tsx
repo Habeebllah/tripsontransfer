@@ -4,25 +4,35 @@ import React, {
   createContext,
   useContext,
   useState,
+  useEffect,
   ReactNode,
 } from "react";
 import AuthModal from "@/components/auth/auth-modal";
 
-interface AuthendticationContextType {
+interface AuthenticationContextType {
   isAuthModalOpen: boolean;
   openAuthModal: () => void;
   closeAuthModal: () => void;
+  user: UserDataAndAccessToken | null;
+  isAuthenticated: boolean;
 }
 
-const AuthContext = createContext<AuthendticationContextType | undefined>(undefined);
+const AuthContext = createContext<AuthenticationContextType | undefined>(undefined);
 
 interface AuthProviderProps {
   children: ReactNode;
+  initialUser: UserDataAndAccessToken | null;
 }
 
-export const AuthProvider: React.FC<AuthProviderProps> = ({ children }) => {
+export const AuthProvider: React.FC<AuthProviderProps> = ({ children, initialUser }) => {
   const [isAuthModalOpen, setIsAuthModalOpen] = useState<boolean>(false);
+  const [user, setUser] = useState<UserDataAndAccessToken | null>(initialUser);
+  const [isAuthenticated, setIsAuthenticated] = useState<boolean>(!!initialUser);
 
+  useEffect(() => {
+    setUser(initialUser);
+    setIsAuthenticated(!!initialUser);
+  }, [initialUser]);
 
   const openAuthModal = () => {
     setIsAuthModalOpen(true);
@@ -38,6 +48,8 @@ export const AuthProvider: React.FC<AuthProviderProps> = ({ children }) => {
         isAuthModalOpen,
         openAuthModal,
         closeAuthModal,
+        user,
+        isAuthenticated,
       }}
     >
       {children}

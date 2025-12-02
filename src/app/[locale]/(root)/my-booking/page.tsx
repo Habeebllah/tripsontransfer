@@ -1,21 +1,24 @@
 import AdditionalInfo from "@/components/main/users/my-orders/additional-info";
 import BookingInfo from "@/components/main/users/my-orders/booking-info";
-import { getUser } from "@/services/sessions";
 import { Metadata } from "next";
+import { use } from "react";
 
 export const metadata: Metadata = {
   title: "My Booking",
 };
 
-export default async function page() {
-  const user = await getUser();
+export default function Page(props: {
+  searchParams: Promise<{ tab: RideTab }>;
+}) {
+  const { tab } = use(props.searchParams);
+  const currentTab = tab || "ride";
 
   return (
     <main className="container py-8">
       <section className="grid grid-cols-1 gap-8 lg:grid-cols-[380px_1fr]">
         <BookingInfo />
 
-        <AdditionalInfo user={user} />
+        <AdditionalInfo currentTab={currentTab} />
       </section>
     </main>
   );

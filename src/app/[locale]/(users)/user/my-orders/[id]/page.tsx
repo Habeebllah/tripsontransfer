@@ -264,13 +264,6 @@ export default async function page({
                 <div className="grid w-full grid-cols-1 gap-4 px-4 pb-5 md:grid-cols-[327px_1fr]">
                   <div className="col-start w-full gap-4">
                     <div className="bg-Grey-25 flex-center min-h-[200px] w-full rounded-lg">
-                      {/* <Image
-                      src={"/images/cars/car1.png"}
-                      alt="car photo"
-                      width={320}
-                      height={200}
-                      className="!h-auto !w-full"
-                    /> */}
                       <CarImageIcon />
                     </div>
                     <h3 className="text-Grey-500 flex-start gap-5 text-base font-medium md:text-lg">
