@@ -29,7 +29,7 @@ type AutocompleteInputFieldProps<
   watch: UseFormWatch<TFieldValues>;
   name: Path<TFieldValues>;
   inputClassName?: string;
-  className?: string; // Add className to props
+  className?: string;
 };
 
 export default function AutocompleteInputField<
@@ -50,11 +50,11 @@ export default function AutocompleteInputField<
   const debouncedInputValue = useDebounce(inputValue, 500);
 
   const [showSuggestionsList, setShowSuggestionsList] = useState(false);
-  const [isAddressConfirmed, setIsAddressConfirmed] = useState(false); // New state to track if an address is confirmed
+  const [isAddressConfirmed, setIsAddressConfirmed] = useState(false);
   const componentRef = useRef<HTMLDivElement>(null);
 
-  const { placesLib, suggestions, setSuggestions, resetSession } =
-    useMapAutocomplete(debouncedInputValue, isAddressConfirmed); // Pass isAddressConfirmed
+  const { placesLib, suggestions, setSuggestions } =
+    useMapAutocomplete(debouncedInputValue, isAddressConfirmed);
 
   useEffect(() => {
     const handleClickOutside = (event: MouseEvent) => {
@@ -85,10 +85,9 @@ export default function AutocompleteInputField<
         Path<TFieldValues>
       >,
     );
-    setSuggestions([]); // Clear suggestions
-    resetSession(); // Reset session token
-    setShowSuggestionsList(false); // Close suggestion list
-    setIsAddressConfirmed(true); // Mark address as confirmed
+    setSuggestions([]); 
+    setShowSuggestionsList(false); 
+    setIsAddressConfirmed(true);
   };
 
   const handleInputChange = useMemo(
@@ -98,7 +97,8 @@ export default function AutocompleteInputField<
         e.target.value as PathValue<TFieldValues, Path<TFieldValues>>,
       );
       setShowSuggestionsList(true);
-      setIsAddressConfirmed(false); // Input changed, address is no longer confirmed
+      setIsAddressConfirmed(false);
+      // resetSession();
     },
     [setValue, name],
   );

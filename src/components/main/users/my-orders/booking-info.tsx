@@ -9,13 +9,12 @@ import Chat from "/public/svgs/chat.svg";
 import Edit from "/public/svgs/edit.svg";
 import { useRideDuration } from "./hooks/use-ride-duration";
 import { useDistanceConversion } from "./hooks/use-distance-conversion"; // New import
+import { usePriceCalculation } from "./hooks/use-price-calculation"; // Added import
 import KidSeat from "/public/svgs/kid-seat.svg";
 import { Calendar, Luggage, MoveDown, Users } from "lucide-react";
 import { useRouter } from "next/navigation";
 import GuageIcon from "../../icons/guage-icon";
 import DistanceIcon from "../../icons/distance-icon";
-import { DUMMYDISTANCE } from "@/mocks/constants";
-// Removed DUMMYDISTANCE import
 
 type BookingInfoProps = {
   showOtherInfo?: boolean;
@@ -29,7 +28,7 @@ export default function BookingInfo({
     from,
     to,
     vehicleCategory,
-    // distance, 
+    distance,
     adults,
     luggage,
     pickupDate,
@@ -40,15 +39,24 @@ export default function BookingInfo({
     comment,
   } = useBooking();
 
+  // Updated to use estimatedMinutes and pass distance as string
   const { estimatedArrival, estimatedMinutes } = useRideDuration(
     pickupDate,
     pickupTime,
     rideEndsDate,
     rideEndsTime,
-    DUMMYDISTANCE,
+    distance, // Use actual distance
   );
 
-  const { kilometers, miles, feet, unit, value } = useDistanceConversion(DUMMYDISTANCE);
+  // Use the new distance conversion hook
+  const { kilometers, miles, feet, unit, value } =
+    useDistanceConversion(distance);
+
+  // Calculate the estimated price
+  const estimatedPrice = usePriceCalculation(
+    Number(vehicleCategory.max_estimated_price_per_km),
+    kilometers,
+  );
 
   const vehicleDetails = {
     name: vehicleCategory.name ?? "",
@@ -118,7 +126,7 @@ export default function BookingInfo({
               </div>
             </div>
             <p className="text-Primary-800 ml-auto text-sm font-semibold">
-              ${vehicleCategory.max_estimated_price_per_km}
+              ${estimatedPrice !== null ? estimatedPrice.toFixed(2) : "N/A"}
             </p>
           </div>
         )}
@@ -133,19 +141,22 @@ export default function BookingInfo({
           <div className="flex-start gap-3">
             <GuageIcon />
             <p>
-              Estimated arrival {estimatedArrival}{estimatedArrival && estimatedMinutes !== null ? ` (${estimatedMinutes} minutes)` : ""}
+              Estimated arrival {estimatedArrival}
+              {estimatedArrival && estimatedMinutes !== null
+                ? ` (${estimatedMinutes} minutes)`
+                : ""}
             </p>
           </div>
           <div className="flex-start gap-3">
             <DistanceIcon />
             <p>
               Distance:{" "}
-           
+              {/* Conditional rendering for distance based on original unit and value */}
               {unit === "ft" && value !== null
                 ? `${feet} ft`
                 : kilometers !== null
-                ? `${kilometers.toFixed(2)} km`
-                : "N/A"}
+                  ? `${kilometers.toFixed(2)} km`
+                  : "N/A"}
               {miles !== null && unit !== "ft"
                 ? ` (${miles.toFixed(2)} miles)`
                 : ""}

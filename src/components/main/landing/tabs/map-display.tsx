@@ -10,7 +10,7 @@ import {
   MapCameraChangedEvent,
 } from "@vis.gl/react-google-maps";
 import { useCallback, useEffect, useState } from "react";
-import { useBooking } from "@/context/booking-context"; // Import useBooking
+import { useBooking } from "@/context/booking-context"; 
 
 type MapDisplayProps = {
   className?: string;

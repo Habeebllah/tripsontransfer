@@ -1,6 +1,6 @@
 import { Option } from "@/components/ui/form/select-field";
 
-export const DUMMYDISTANCE = "12ft";
+export const DUMMYDISTANCE = "";
 
 export const INITIAL_CAMERA = {
   center: { lat: 40.7, lng: -74 },
