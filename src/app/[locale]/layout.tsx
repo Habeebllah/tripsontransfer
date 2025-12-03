@@ -46,15 +46,15 @@ export default async function RootLayout({ children, params }: LayoutProps) {
           <GoogleOAuthProvider
             clientId={process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID as string}
           >
-            <AuthProvider initialUser={user!}>
-              <ApplicationProvider>
+            <ApplicationProvider>
+              <AuthProvider initialUser={user!}>
                 <MapProvider>
                   <NextTopLoader showSpinner={false} />
                   {children}
                   <Toaster position="top-right" />
                 </MapProvider>
-              </ApplicationProvider>
-            </AuthProvider>
+              </AuthProvider>
+            </ApplicationProvider>
           </GoogleOAuthProvider>
         </TranslationsProvider>
       </body>

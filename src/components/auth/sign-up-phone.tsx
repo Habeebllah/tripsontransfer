@@ -10,6 +10,7 @@ import {
 import { PhoneSignUpSchemaType } from "./schemas";
 import SubmitButton from "../ui/buttons/submit-button";
 import CountryChanger from "../ui/options/country-changer";
+import { DialogClose } from "../ui/dialog";
 
 type SignUpPhoneProps = {
   register: UseFormRegister<PhoneSignUpSchemaType>;
@@ -17,7 +18,7 @@ type SignUpPhoneProps = {
   errors: FieldError | undefined;
   phoneNumber: string | undefined;
   control: Control<PhoneSignUpSchemaType>;
-  isSubmitting:boolean
+  isSubmitting: boolean;
 };
 
 export default function SignUpPhone({
@@ -25,7 +26,7 @@ export default function SignUpPhone({
   onSubmit,
   phoneNumber,
   control,
-  isSubmitting
+  isSubmitting,
 }: SignUpPhoneProps) {
   return (
     <div className="col-start gap-5">
@@ -55,19 +56,33 @@ export default function SignUpPhone({
           </div>
         </div>
 
-        <SubmitButton disabled={!phoneNumber} isSubmitting={isSubmitting} className="w-full">
+        <SubmitButton
+          disabled={!phoneNumber}
+          isSubmitting={isSubmitting}
+          className="w-full"
+        >
           Request OTP
         </SubmitButton>
       </form>
       <p className="mx-auto max-w-[400px] text-center text-sm font-normal md:text-base">
         By registering, you agree to our{" "}
-        <Link href={"/privacy-policy"} className="text-Aqua-300 font-semibold">
-          Privacy Policy
-        </Link>
+        <DialogClose asChild>
+          <Link
+            href={"/privacy-policy"}
+            className="text-Aqua-300 font-semibold"
+          >
+            Privacy Policy
+          </Link>
+        </DialogClose>
         , as well as the{" "}
-        <Link href={"/privacy-policy"} className="text-Aqua-300 font-semibold">
-          Service Agreement
-        </Link>
+        <DialogClose asChild>
+          <Link
+            href={"/service-agreement"}
+            className="text-Aqua-300 font-semibold"
+          >
+            Service Agreement
+          </Link>
+        </DialogClose>
       </p>
     </div>
   );

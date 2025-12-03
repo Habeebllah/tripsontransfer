@@ -5,9 +5,10 @@ import { FieldError, UseFormRegister } from "react-hook-form";
 import InputField from "../ui/form/input-field";
 import { EmailSignUpSchemaType } from "./schemas"; // Updated import to specific schema
 import SubmitButton from "../ui/buttons/submit-button";
+import { DialogClose } from "../ui/dialog";
 
 type SignUpEmailProps = {
-  register: UseFormRegister<EmailSignUpSchemaType>; // Updated type
+  register: UseFormRegister<EmailSignUpSchemaType>;
   onSubmit: () => void;
   errors: FieldError | undefined;
   email: string | undefined;
@@ -44,13 +45,23 @@ export default function SignUpEmail({
       </form>
       <p className="mx-auto max-w-[400px] text-center text-sm font-normal md:text-base">
         By registering, you agree to our{" "}
-        <Link href={"/privacy-policy"} className="text-Aqua-300 font-semibold">
-          Privacy Policy
-        </Link>
+        <DialogClose asChild>
+          <Link
+            href={"/privacy-policy"}
+            className="text-Aqua-300 font-semibold"
+          >
+            Privacy Policy
+          </Link>
+        </DialogClose>
         , as well as the{" "}
-        <Link href={"/privacy-policy"} className="text-Aqua-300 font-semibold">
-          Service Agreement
-        </Link>
+        <DialogClose asChild>
+          <Link
+            href={"/service-agreement"}
+            className="text-Aqua-300 font-semibold"
+          >
+            Service Agreement
+          </Link>
+        </DialogClose>
       </p>
     </div>
   );

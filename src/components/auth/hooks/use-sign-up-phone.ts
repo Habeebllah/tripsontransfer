@@ -21,15 +21,19 @@ export default function useSignUpPhone(onSuccess: () => void) {
   const phoneNumber = watch("phoneNumber");
 
   const handlePhoneSignUp = handleSubmit(async (data) => {
-    
-    const rsp = await loginRegisterPhoneAction({ phone: data.phoneNumber ?? "" });
-    if (rsp?.error) {
-      handleError(rsp?.message);
-    } else {
-      onSuccess();
+    try {
+      const rsp = await loginRegisterPhoneAction({
+        phone: data.phoneNumber ?? "",
+      });
+      if (rsp?.error) {
+        handleError(rsp?.message);
+      } else {
+        onSuccess();
+      }
+    } catch (error) {
+      console.error("Error during email sign up:", error);
+      handleError("Something went wrong during email sign up.");
     }
-    console.log("Phone sign up data:", data);
-    onSuccess();
   });
 
   return {

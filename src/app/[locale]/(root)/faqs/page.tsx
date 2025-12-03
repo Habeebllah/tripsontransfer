@@ -1,6 +1,11 @@
 import FaqSection from "@/components/main/faqs/faq-section";
 import FaqTab from "@/components/main/faqs/faq-tab";
-import { BUSINESS_FAQS, DRIVERS_PRICING_FAQS, GENERAL_FAQS, PERSONAL_FAQS } from "@/mocks/constants";
+import {
+  BUSINESS_FAQS,
+  DRIVERS_PRICING_FAQS,
+  GENERAL_FAQS,
+  PERSONAL_FAQS,
+} from "@/mocks/constants";
 import { Metadata } from "next";
 import Link from "next/link";
 import { use } from "react";
@@ -22,9 +27,9 @@ export default function Page(props: {
         ? PERSONAL_FAQS
         : currentTab === "business"
           ? BUSINESS_FAQS
-        : currentTab === "drivers-pricing-policy"
-          ? DRIVERS_PRICING_FAQS
-          : [];
+          : currentTab === "drivers-pricing-policy"
+            ? DRIVERS_PRICING_FAQS
+            : [];
 
   return (
     <main>
@@ -35,9 +40,6 @@ export default function Page(props: {
             <h2 className="text-center text-4xl font-bold lg:max-w-[400px] lg:text-5xl">
               Frequently Asked Questions
             </h2>
-            <p className="text-Grey-700 text-center text-base font-medium md:text-lg">
-              Majin is a premium (SAAS) web template with fast and easy{" "}
-            </p>
           </div>
           <div className="col-center mx-auto w-full max-w-[792px] gap-8">
             <FaqTab currentTab={currentTab} />
