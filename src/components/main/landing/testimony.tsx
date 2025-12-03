@@ -1,8 +1,8 @@
 "use client";
 
 import DynamicSwiper from "@/components/ui/swiper/dynamic-swiper";
-import Image from "next/image";
 import { JSX } from "react";
+import GetUserName from "../header/get-user-name";
 
 const testimonials = [
   {
@@ -88,20 +88,16 @@ export default function Testimony({
           showCustomPaginationPagination={true}
           customPaginationClassName="absolute w-fit left-2/4 -translate-x-2/4 bottom-1 z-10"
           autoplay={{ delay: 4000, disableOnInteraction: false }}
-          renderSlide={(info: { text: string; name: string; place: string }) => {
+          renderSlide={(info: {
+            text: string;
+            name: string;
+            place: string;
+          }) => {
             return (
               <div className="col-start mb-9 w-[95%] gap-6 rounded-xl border border-white bg-[#DDDDDD3D] p-5">
                 <p className="text-base font-medium">{info.text}</p>
-                <div className="flex-start gap-6">
-                  <div className="size-8 overflow-hidden rounded-full md:size-10">
-                    <Image
-                      src={"/images/avatar.png"}
-                      alt="avatar"
-                      width={20}
-                      height={20}
-                      className="size-full! rounded-full"
-                    />
-                  </div>
+                <div className="flex-start gap-4">
+                  <GetUserName fullName={info.name} className="size-10" />
                   <div className="col-start">
                     <h3 className="text-lg font-semibold">{info.name}</h3>
                     <p className="text-sm font-normal">{info.place}</p>

@@ -1,6 +1,6 @@
 export const footerLinks = [
   {
-    title: "Service",
+    title: "Core Services",
     links: [
       {
         href: "/airport-transfer",
@@ -9,6 +9,26 @@ export const footerLinks = [
       {
         href: "/vip-transfer",
         text: "VIP Transfer",
+      },
+      {
+        href: "#",
+        text: "Long-Distance Ride-Hire",
+      },
+      {
+        href: "#",
+        text: "City-to-City Ride-Hire",
+      },
+      {
+        href: "#",
+        text: "Airport Pick-Up & Drop-Off",
+      },
+      {
+        href: "#",
+        text: "Passenger Transfer",
+      },
+      {
+        href: "#",
+        text: "Item Delivery",
       },
       {
         href: "/bus-rental",
@@ -25,7 +45,7 @@ export const footerLinks = [
       },
       {
         href: "/destinations",
-        text: "Our Destinations",
+        text: "Countries of operations",
       },
       {
         href: "/drivers",
@@ -63,7 +83,7 @@ export const footerLinks = [
       },
       {
         text: "Cancellation Policy",
-        href: "/carrier-policy",
+        href: "/cancellation-policy",
       },
       {
         text: "Operations Articles",
@@ -114,5 +134,9 @@ export const socialLinks = [
   {
     href: "#",
     icon: "/svgs/instagram.svg",
+  },
+  {
+    href: "https://www.linkedin.com/company/2-nice-rideshare-carpooling-transport-services-inc/",
+    icon: "/svgs/linkedin.svg",
   },
 ];

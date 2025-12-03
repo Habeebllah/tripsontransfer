@@ -12,7 +12,7 @@ export default function ResendCode({
   phoneNumber: string;
   resetOtpForm: () => void;
 }) {
-  const { timeLeft, setTimeLeft, formatTime } = useTimeLeft(60);
+  const { timeLeft, setTimeLeft, formatTime } = useTimeLeft(120);
   const [isLoading, setIsLoading] = useState(false);
 
   const handleCodeResend = async (userEmail: string) => {
@@ -24,7 +24,7 @@ export default function ResendCode({
         handleError(rsp?.message);
       } else {
         handleSuccess("OTP Sent Successful");
-        setTimeLeft(60);
+        setTimeLeft(120);
       }
     } catch {
       showToast("Something went wrong", "error");

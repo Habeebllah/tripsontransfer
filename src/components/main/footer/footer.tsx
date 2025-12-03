@@ -28,7 +28,7 @@ export default function Footer() {
                   <li key={link.text}>
                     <Link
                       href={link.href}
-                      className="hover:text-Secondary-900 cursor-pointer text-xs font-normal transition-all hover:underline md:text-base"
+                      className="hover:text-Secondary-900 cursor-pointer text-xs font-normal transition-all hover:underline md:text-sm"
                     >
                       {link.text}
                     </Link>
@@ -47,6 +47,8 @@ export default function Footer() {
               <Link
                 href={social.href}
                 key={idx}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="flex-center border-Grey-100 hover:bg-Grey-25 size-10 rounded-lg border bg-white shadow-[0px_1px_2px_0px_#0D0D120A] transition-all duration-200"
               >
                 <Image

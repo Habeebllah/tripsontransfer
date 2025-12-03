@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Operations Articles",
+  title: "Cancellation Policy",
 };
 
 export default function page() {
