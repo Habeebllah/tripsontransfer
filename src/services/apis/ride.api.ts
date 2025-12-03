@@ -55,3 +55,47 @@ export const createRidesRequestApi = async (body: RidesRequestPayload) => {
 export const getAllVehicleCategoriesApi = async () => {
   return Api.get<VehicleCateoryResponse>("/ride/vehicle-categories/", true);
 };
+
+export const getAllAvailableRidesApi = async () => {
+  return Api.get<RideDriverAvailableRideResponse>(
+    "/ride/driver/available-rides/",
+    true,
+  );
+};
+
+export const getAllDriverRideOffersApi = async () => {
+  return Api.get<RideDriverMyOfferResponse>("/ride/driver/my-offers/", true);
+};
+
+export const createRideOfferRequestApi = async (
+  body: RideOfferRequestPayload,
+) => {
+  return Api.post<RideOfferRequestPayload, RideOfferDetail>(
+    "/ride/driver/offers/create/",
+    body,
+    true,
+  );
+};
+
+export const getSingleRideOfferApi = async (id: string) => {
+  return Api.get<RidesRequest>(`/ride/driver/offers/${id}/`, true);
+};
+
+export const updateRideOfferRequestApi = async (
+  rideId: string,
+  body: RideOfferRequestPayload,
+) => {
+  return Api.patch<RideOfferRequestPayload, RideOfferDetail>(
+    `/ride/driver/offers/${rideId}/`,
+    body,
+    true,
+  );
+};
+
+export const deleteRideOfferRequestApi = async (rideId: string) => {
+  return Api.delete<{ rideId: string }, ApiResponse>(
+    `/ride/driver/offers/${rideId}/`,
+    { rideId },
+    true,
+  );
+};

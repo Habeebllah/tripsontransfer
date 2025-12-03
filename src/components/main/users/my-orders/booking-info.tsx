@@ -8,11 +8,14 @@ import { format } from "date-fns";
 import Chat from "/public/svgs/chat.svg";
 import Edit from "/public/svgs/edit.svg";
 import { useRideDuration } from "./hooks/use-ride-duration";
+import { useDistanceConversion } from "./hooks/use-distance-conversion"; // New import
 import KidSeat from "/public/svgs/kid-seat.svg";
 import { Calendar, Luggage, MoveDown, Users } from "lucide-react";
 import { useRouter } from "next/navigation";
 import GuageIcon from "../../icons/guage-icon";
 import DistanceIcon from "../../icons/distance-icon";
+import { DUMMYDISTANCE } from "@/mocks/constants";
+// Removed DUMMYDISTANCE import
 
 type BookingInfoProps = {
   showOtherInfo?: boolean;
@@ -26,7 +29,7 @@ export default function BookingInfo({
     from,
     to,
     vehicleCategory,
-    distance,
+    // distance, 
     adults,
     luggage,
     pickupDate,
@@ -37,13 +40,15 @@ export default function BookingInfo({
     comment,
   } = useBooking();
 
-  const { estimatedArrival, distance: calculatedDistance } = useRideDuration(
+  const { estimatedArrival, estimatedMinutes } = useRideDuration(
     pickupDate,
     pickupTime,
     rideEndsDate,
     rideEndsTime,
-    Number(distance),
+    DUMMYDISTANCE,
   );
+
+  const { kilometers, miles, feet, unit, value } = useDistanceConversion(DUMMYDISTANCE);
 
   const vehicleDetails = {
     name: vehicleCategory.name ?? "",
@@ -127,14 +132,24 @@ export default function BookingInfo({
           </div>
           <div className="flex-start gap-3">
             <GuageIcon />
-
             <p>
-              Estimated arrival {estimatedArrival} {calculatedDistance}
+              Estimated arrival {estimatedArrival}{estimatedArrival && estimatedMinutes !== null ? ` (${estimatedMinutes} minutes)` : ""}
             </p>
           </div>
           <div className="flex-start gap-3">
             <DistanceIcon />
-            <p>Distance {distance}</p>
+            <p>
+              Distance:{" "}
+           
+              {unit === "ft" && value !== null
+                ? `${feet} ft`
+                : kilometers !== null
+                ? `${kilometers.toFixed(2)} km`
+                : "N/A"}
+              {miles !== null && unit !== "ft"
+                ? ` (${miles.toFixed(2)} miles)`
+                : ""}
+            </p>
           </div>
           {showOtherInfo && (
             <>

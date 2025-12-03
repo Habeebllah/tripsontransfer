@@ -1,5 +1,7 @@
 import { Option } from "@/components/ui/form/select-field";
 
+export const DUMMYDISTANCE = "12ft";
+
 export const INITIAL_CAMERA = {
   center: { lat: 40.7, lng: -74 },
   zoom: 12,
@@ -177,18 +179,22 @@ export const DRIVERS_PRICING_FAQS = [
   },
   {
     title: "Do drivers pay commissions?",
-    content: "Yes. A small marketplace service fee is deducted per completed ride to support platform operations.",
+    content:
+      "Yes. A small marketplace service fee is deducted per completed ride to support platform operations.",
   },
   {
     title: "Can drivers cancel rides?",
-    content: "Yes, but only for valid reasons such as vehicle issues, emergencies, incorrect passenger details, or safety concerns. Frequent cancellations may attract penalties.",
+    content:
+      "Yes, but only for valid reasons such as vehicle issues, emergencies, incorrect passenger details, or safety concerns. Frequent cancellations may attract penalties.",
   },
   {
     title: "How quickly do drivers get paid?",
-    content: "Payments are processed securely and transferred to the driver’s preferred payout method based on their country’s payout policy.",
+    content:
+      "Payments are processed securely and transferred to the driver’s preferred payout method based on their country’s payout policy.",
   },
   {
     title: "Are pricing changes allowed?",
-    content: "Drivers can adjust their fare prices anytime before the passenger selects an offer. Once accepted, the price becomes final.",
+    content:
+      "Drivers can adjust their fare prices anytime before the passenger selects an offer. Once accepted, the price becomes final.",
   },
 ];

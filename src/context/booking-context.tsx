@@ -1,5 +1,6 @@
 "use client";
 
+import { DUMMYDISTANCE } from "@/mocks/constants";
 import { createContext, use, useState, ReactNode, useEffect } from "react";
 
 interface KidsSeats {
@@ -127,7 +128,7 @@ export const BookingProvider = ({
       flightNumber: "",
       nameOnSign: "",
       additionalComment: "",
-      distance: "",
+      distance: DUMMYDISTANCE,
     };
   };
 

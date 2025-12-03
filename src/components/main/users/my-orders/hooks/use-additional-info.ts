@@ -55,7 +55,7 @@ export default function useAdditionalInfo({
     pickupTime,
     rideEndsDate,
     rideEndsTime,
-    Number(distance),
+    distance,
   );
 
   useEffect(() => {
@@ -86,8 +86,7 @@ export default function useAdditionalInfo({
           !to ||
           !pickupDate ||
           !pickupTime ||
-          vehicleCategoryId === undefined ||
-          !distance
+          vehicleCategoryId === undefined 
         ) {
           showToast("Missing required booking information.", "error");
           return;
@@ -125,7 +124,7 @@ export default function useAdditionalInfo({
           );
         }
       } else if (currentTab === "delivery") {
-        if (!from || !to || !pickupDate || !pickupTime || !distance) {
+        if (!from || !to || !pickupDate || !pickupTime) {
           showToast("Missing required booking information.", "error");
           return;
         }
@@ -164,8 +163,7 @@ export default function useAdditionalInfo({
           adults === undefined ||
           kids === undefined ||
           luggage === undefined ||
-          vehicleCategoryId === undefined ||
-          !distance
+          vehicleCategoryId === undefined
         ) {
           showToast("Missing required booking information.", "error");
           return;
@@ -225,6 +223,6 @@ export default function useAdditionalInfo({
     flightNumber,
     nameOnSign,
     additionalComment,
-    vehicleCategoryId
+    vehicleCategoryId,
   };
 }

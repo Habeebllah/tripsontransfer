@@ -6,24 +6,28 @@ import {
   format,
   addMinutes,
 } from "date-fns";
+import { useDistanceConversion } from "./use-distance-conversion"; 
 
 export function useRideDuration(
   pickupDate: string | undefined,
   pickupTime: string | undefined,
   rideEndsDate: string | undefined,
   rideEndsTime: string | undefined,
-  estimatedDistanceInMinutes: number | undefined,
+  distanceString: string | undefined,
 ) {
   const [durationHours, setDurationHours] = useState("0");
   const [estimatedArrival, setEstimatedArrival] = useState<string | null>(null);
-  const [distance, setDistance] = useState<string | null>(null);
+  const [estimatedMinutes, setEstimatedMinutes] = useState<number | null>(null); // New state for minutes
+
+  // Use the new distance conversion hook
+  const { kilometers } = useDistanceConversion(distanceString);
 
   useEffect(() => {
     if (
       pickupDate &&
       pickupTime &&
       (rideEndsDate || rideEndsTime) &&
-      estimatedDistanceInMinutes !== undefined
+      kilometers !== null // Check for kilometers instead of estimatedDistanceInMinutes
     ) {
       try {
         // Combine date and time strings for parsing
@@ -46,19 +50,23 @@ export function useRideDuration(
           const duration = differenceInHours(rideEndsDateTime, pickupDateTime);
           setDurationHours(duration.toString());
 
-          // Calculate estimated arrival time
+          // --- New logic for estimated arrival time based on distance ---
+          const averageSpeedKmPerHour = 30; // Assuming an average speed of 30 km/h
+          const estimatedTravelTimeHours = kilometers / averageSpeedKmPerHour;
+          const estimatedTravelTimeMinutes = Math.round(estimatedTravelTimeHours * 60);
+
           const arrivalDateTime = addMinutes(
             pickupDateTime,
-            estimatedDistanceInMinutes,
+            estimatedTravelTimeMinutes,
           );
           setEstimatedArrival(format(arrivalDateTime, "hh:mm a"));
+          setEstimatedMinutes(estimatedTravelTimeMinutes); // Set estimated minutes
+          // --- End of new logic ---
 
-          // Set distance (assuming estimatedDistanceInMinutes represents distance in minutes, e.g., 32m)
-          setDistance(`(${estimatedDistanceInMinutes}m)`);
         } else {
           setDurationHours("0");
           setEstimatedArrival(null);
-          setDistance(null);
+          setEstimatedMinutes(null); // Reset minutes
         }
       } catch (error) {
         console.error(
@@ -67,20 +75,20 @@ export function useRideDuration(
         );
         setDurationHours("0");
         setEstimatedArrival(null);
-        setDistance(null);
+        setEstimatedMinutes(null); // Reset minutes
       }
     } else {
       setDurationHours("0");
       setEstimatedArrival(null);
-      setDistance(null);
+      setEstimatedMinutes(null); // Reset minutes
     }
   }, [
     pickupDate,
     pickupTime,
     rideEndsDate,
     rideEndsTime,
-    estimatedDistanceInMinutes,
+    kilometers, // Changed dependency
   ]);
 
-  return { durationHours, estimatedArrival, distance };
+  return { durationHours, estimatedArrival, estimatedMinutes }; // Updated return object
 }
