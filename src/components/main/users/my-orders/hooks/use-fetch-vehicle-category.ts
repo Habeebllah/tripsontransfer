@@ -1,7 +1,4 @@
 import { useBooking } from "@/context/booking-context";
-import { showToast } from "@/lib/toast";
-import { getAllVehicleCategoriesApi } from "@/services/apis/ride.api";
-import { useEffect, useState } from "react";
 
 export function useFetchVehicleCategory() {
   const {
@@ -12,41 +9,6 @@ export function useFetchVehicleCategory() {
     to,
     vehicleCategory,
   } = useBooking();
-  const [vehicleCategories, setVehicleCategories] = useState<VehicleCategory[]>(
-    [],
-  );
-  const [loadingVehicleCategories, setLoadingVehicleCategories] =
-    useState(true);
-  const [errorVehicleCategories, setErrorVehicleCategories] = useState<
-    string | null
-  >(null);
-
-  useEffect(() => {
-    const fetchVehicleCategories = async () => {
-      try {
-        setLoadingVehicleCategories(true);
-        const response = await getAllVehicleCategoriesApi();
-        if (response.ok) {
-          setVehicleCategories(response.body.results);
-        } else {
-          setErrorVehicleCategories(
-            response.body?.message || "Failed to fetch vehicle categories",
-          );
-          showToast(
-            response.body?.message || "Failed to fetch vehicle categories",
-            "error",
-          );
-        }
-      } catch (error) {
-        setErrorVehicleCategories("An unexpected error occurred");
-        showToast("An unexpected error occurred", "error");
-        console.error("Error fetching vehicle categories:", error);
-      } finally {
-        setLoadingVehicleCategories(false);
-      }
-    };
-    fetchVehicleCategories();
-  }, []);
 
   const handleVehicleSelect = (category: VehicleCategory) => {
     setVehicleCategory(category);
@@ -55,12 +17,9 @@ export function useFetchVehicleCategory() {
   };
 
   return {
-    vehicleCategories,
-    loadingVehicleCategories,
-    errorVehicleCategories,
     handleVehicleSelect,
     from,
     to,
-    vehicleCategory
+    vehicleCategory,
   };
 }

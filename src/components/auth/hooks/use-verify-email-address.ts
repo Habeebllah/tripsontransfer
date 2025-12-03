@@ -33,12 +33,12 @@ export default function useVerifyEmailAddress(
         reset();
       } else {
         closeAuthModal();
-        handleSuccess("Registered Successfully", push, "/");
+        handleSuccess(rsp.message, push, "/");
         onSuccess();
       }
     } catch (error) {
       console.log("Something went wrong", error);
-      handleError("Something went wrong during OTP verification.");
+      handleError("Something went wrong");
       reset();
     }
   });

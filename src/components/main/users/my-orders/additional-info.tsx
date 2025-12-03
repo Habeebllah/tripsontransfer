@@ -7,8 +7,10 @@ import VehicleCategorySelector from "./vehicle-category-selector";
 
 export default function AdditionalInfo({
   currentTab,
+  vehicleCategories,
 }: {
   currentTab: RideTab;
+  vehicleCategories: VehicleCategory[];
 }) {
   const { register, onSubmit, formState, vehicleCategoryId } =
     useAdditionalInfo({ currentTab });
@@ -19,7 +21,9 @@ export default function AdditionalInfo({
       <h2 className="text-Grey-800 mb-4 text-base font-semibold">
         Additional Information
       </h2>
-      {["ride", "hour"].includes(currentTab) && <VehicleCategorySelector />}
+      {["ride", "hour"].includes(currentTab) && (
+        <VehicleCategorySelector vehicleCategories={vehicleCategories} />
+      )}
       <form onSubmit={onSubmit} className="w-full space-y-3">
         <InputField
           icon={"/svgs/plane.svg"}
@@ -51,7 +55,9 @@ export default function AdditionalInfo({
           errorMessage={errors.additionalComment}
           inputClassName="!pr-0"
         />
-        <SubmitButton disabled={!vehicleCategoryId} isSubmitting={isSubmitting}>Get Offers</SubmitButton>
+        <SubmitButton disabled={!vehicleCategoryId} isSubmitting={isSubmitting}>
+          Get Offers
+        </SubmitButton>
       </form>
     </div>
   );

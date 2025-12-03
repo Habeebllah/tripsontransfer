@@ -39,8 +39,7 @@ export const useSocialHooks = ({
         if (result.error) {
           onError?.(result.message);
         } else {
-          onSuccess?.("Registered Successfully");
-          console.log("Google login successful:", result.message);
+          onSuccess?.(result.message);
         }
       } catch (error) {
         console.error(

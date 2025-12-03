@@ -3,37 +3,17 @@ import BriefCase from "/public/svgs/briefcase.svg";
 import User from "/public/svgs/user.svg";
 import { cn } from "@/lib/utils";
 import { useFetchVehicleCategory } from "./hooks/use-fetch-vehicle-category";
-import { Loader2 } from "lucide-react";
 
-export default function VehicleCategorySelector() {
-  const {
-    vehicleCategories,
-    loadingVehicleCategories,
-    errorVehicleCategories,
-    handleVehicleSelect,
-    from,
-    to,
-    vehicleCategory,
-  } = useFetchVehicleCategory();
+export default function VehicleCategorySelector({
+  vehicleCategories,
+}: {
+  vehicleCategories: VehicleCategory[];
+}) {
+  const { handleVehicleSelect, from, to, vehicleCategory } =
+    useFetchVehicleCategory();
 
   if (from.length === 0 || to.length === 0) {
     return null;
-  }
-
-  if (loadingVehicleCategories) {
-    return (
-      <div className="flex-center w-full">
-        <Loader2 className="text-Secondary-900 size-4 animate-spin" />
-      </div>
-    );
-  }
-
-  if (errorVehicleCategories) {
-    return (
-      <span className="text-Red-100 text-sm">
-        Error : {errorVehicleCategories}
-      </span>
-    );
   }
 
   return (
