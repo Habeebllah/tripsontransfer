@@ -1,5 +1,7 @@
 type RideTab = "ride" | "hour" | "delivery";
 
+type RideStatus = "requesting_offers" | "cancelled"|"confirmed"|"completed";
+
 type DeliveryRequest = {
   id: string;
   passenger: number;
@@ -10,7 +12,7 @@ type DeliveryRequest = {
   time: string;
   comment: string;
   package_type: string;
-  status: string;
+  status: RideStatus;
   created_at: string;
   updated_at: string;
 };
@@ -30,7 +32,6 @@ type DeliveryRequestPayload = {
   time: string;
   comment: string;
   package_type: string;
-  status: string;
 };
 
 type RideHourlyRequestResponse = ApiResponse & {
@@ -59,7 +60,7 @@ type HourlyRequest = {
   comment: string;
   vehicle_category: number;
   vehicle_category_name: string;
-  status: string;
+  status: RideStatus;
   created_at: string;
   updated_at: string;
 };
@@ -80,7 +81,6 @@ type HourlyRequestPayload = {
   name_to_hold: string;
   comment: string;
   vehicle_category: number;
-  status: string;
 };
 
 type RidesRequest = {
@@ -92,7 +92,7 @@ type RidesRequest = {
   pickup_time: string;
   dropoff_date: string;
   dropoff_time: string;
-  status: string;
+  status: RideStatus;
   is_instant: boolean;
   adults: number;
   kids: number;
@@ -121,7 +121,6 @@ type RidesRequestPayload = {
   pickup_time: string;
   dropoff_date: string;
   dropoff_time: string;
-  status: string;
   is_instant: boolean;
   kids: number;
   adults: number;
@@ -161,7 +160,7 @@ type RideDriverAvailableRide = {
   pickup_time: string;
   dropoff_date: string;
   dropoff_time: string;
-  status: string;
+  status: RideStatus;
   is_instant: boolean;
   kids: number;
   adults: number;
@@ -203,7 +202,7 @@ type RideOfferDetail = {
   has_armored: boolean;
   has_water: boolean;
   has_disabled: boolean;
-  status: string;
+  status: RideStatus;
   created_at: string;
   updated_at: string;
 };
@@ -227,5 +226,4 @@ type RideOfferRequestPayload = {
   has_armored: boolean;
   has_water: boolean;
   has_disabled: boolean;
-  status: string;
 };

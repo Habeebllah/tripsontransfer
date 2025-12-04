@@ -17,7 +17,8 @@ export default function VehicleCategorySelector({
   }
 
   return (
-    <>
+    <div className="col-start w-full">
+      <label htmlFor="select_vehicle_type" className="text-sm md:text-base font-semibold">Select Vehicle type</label>
       {/* { Mobile } */}
       <div className="w-full md:hidden">
         <div className="flex size-full items-start gap-5 overflow-x-auto whitespace-nowrap md:hidden">
@@ -65,7 +66,7 @@ export default function VehicleCategorySelector({
 
       {/* { Desktop } */}
       <div className="hidden w-full md:block">
-        <div className="hidden grid-cols-2 gap-3 md:grid">
+        <div className="hidden grid-cols-2 xl:grid-cols-3 gap-3 md:grid">
           {vehicleCategories.map((category) => (
             <div
               key={category.id}
@@ -107,6 +108,6 @@ export default function VehicleCategorySelector({
           ))}
         </div>
       </div>
-    </>
+    </div>
   );
 }

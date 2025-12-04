@@ -4,6 +4,7 @@ export const AccountInfoSchema = z.object({
   fullName: z.string().min(1, "Full name is required"),
   email: z.string().email({ message: "Invalid email address" }),
   phoneNumber: z.string().min(1, "Phone number is required"),
+  
 });
 
 export const PassengerNotificationSchema = z.object({

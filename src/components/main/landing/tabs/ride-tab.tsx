@@ -5,12 +5,14 @@ import useRide from "./hooks/use-ride";
 import SubmitButton from "@/components/ui/buttons/submit-button";
 import DateTimePickerField from "@/components/ui/form/date-time-picker-field";
 import { Button } from "@/components/ui/button";
-import { Minus, Plus } from "lucide-react";
+import { Minus, Plus, X } from "lucide-react";
 import KidsSeatModal from "./kids-seat-modal";
 import { cn } from "@/lib/utils";
 import AutocompleteInputField from "@/components/ui/form/autocomplete-input-field";
+import { useTranslation } from "react-i18next";
 
 export default function RideTab() {
+  const { t } = useTranslation();
   const {
     register,
     onSubmit,
@@ -25,6 +27,7 @@ export default function RideTab() {
     luggage,
     pickupDate,
     pickupTime,
+    setIsInstant,
   } = useRide();
   const { errors, isSubmitting } = formState;
   const { fields, append, remove } = useFieldArray({
@@ -37,8 +40,8 @@ export default function RideTab() {
       <form onSubmit={onSubmit} className="w-full space-y-3">
         <AutocompleteInputField
           icon={"/svgs/location.svg"}
-          label="From"
-          placeholder="Address, airport, hotel"
+          label={t("ride_from_text")}
+          placeholder={t("ride_from_placeholder")}
           name="from"
           register={register("from")}
           setValue={setValue}
@@ -48,8 +51,8 @@ export default function RideTab() {
         />
         <AutocompleteInputField
           icon={"/svgs/location.svg"}
-          label="To"
-          placeholder="Address, airport, hotel"
+          label={t("ride_to_text")}
+          placeholder={t("ride_from_placeholder")}
           name="to"
           register={register("to")}
           setValue={setValue}
@@ -61,7 +64,7 @@ export default function RideTab() {
         <div className="relative w-full">
           <DateTimePickerField
             name="pickup"
-            label="Pick Up"
+            label={t("ride_pick_up")}
             showRenderLabel={true}
             renderLabel={
               <Button
@@ -89,11 +92,12 @@ export default function RideTab() {
                   const formattedMinute = Math.round(currentMinute / 5) * 5;
                   const formattedTime = `${displayHour.toString().padStart(2, "0")}:${formattedMinute.toString().padStart(2, "0")} ${ampm}`;
 
+                  setIsInstant(true);
                   setValue("pickup", now);
                   setValue("time", formattedTime);
                 }}
               >
-                Instant Ride
+                {t("ride_instant_text")}
               </Button>
             }
             date={pickupDate ? new Date(pickupDate) : undefined}
@@ -113,7 +117,7 @@ export default function RideTab() {
             <div className="w-full">
               <DateTimePickerField
                 name={`return.${index}.date`}
-                label={`Return`}
+                label={t("tab_return")}
                 date={watch(`return.${index}.date`)}
                 onDateChange={(date) =>
                   setValue(`return.${index}.date`, date as Date)
@@ -133,7 +137,7 @@ export default function RideTab() {
               onClick={() => remove(index)}
               className="h-12 w-12 p-0"
             >
-              X
+              <X className="size-4" />
             </Button>
           </div>
         ))}
@@ -145,13 +149,13 @@ export default function RideTab() {
             onClick={() => append({ date: undefined, time: "" })}
             className="h-12 w-full border-dashed"
           >
-            Add Return
+            {t("tab_add_return_text")}
           </Button>
         )}
         <div className="grid gap-4 md:grid-cols-3">
           <div className="flex flex-col gap-y-1.5">
             <label htmlFor="adult" className="text-sm font-medium">
-              Adult
+              {t("tab_adult_text")}
             </label>
             <div className="border-Grey-100 bg-Grey-10 flex items-center justify-between rounded-lg border px-2.5 py-2">
               <Button
@@ -177,7 +181,7 @@ export default function RideTab() {
 
           <div className="flex flex-col gap-y-1.5">
             <label htmlFor="kids" className="text-sm font-medium">
-              Kids
+              {t("tab_kids_text")}
             </label>
             <KidsSeatModal>
               <Button
@@ -188,16 +192,11 @@ export default function RideTab() {
                 <span className="text-center">{totalKidsSeats}</span>
               </Button>
             </KidsSeatModal>
-            {errors.kids && (
-              <p className="text-Red-100 text-xs md:text-sm">
-                {errors.kids.message}
-              </p>
-            )}
           </div>
 
           <div className="flex flex-col gap-y-1.5">
             <label htmlFor="luggage" className="text-sm font-medium">
-              Luggage
+              {t("tab_luggage_text")}
             </label>
             <div className="border-Grey-100 bg-Grey-10 flex items-center justify-between rounded-lg border px-2.5 py-2">
               <Button
@@ -222,7 +221,9 @@ export default function RideTab() {
           </div>
         </div>
 
-        <SubmitButton isSubmitting={isSubmitting}>Get Offer</SubmitButton>
+        <SubmitButton isSubmitting={isSubmitting}>
+          {t("get_offer_text")}
+        </SubmitButton>
       </form>
     </div>
   );

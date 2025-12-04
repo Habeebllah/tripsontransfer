@@ -18,12 +18,12 @@ export default function AdditionalInfo({
 
   return (
     <div className="col-start border-Grey-50 w-full gap-5 rounded-xl border bg-white p-4 shadow-md">
-      <h2 className="text-Grey-800 mb-4 text-base font-semibold">
-        Additional Information
-      </h2>
       {["ride", "hour"].includes(currentTab) && (
         <VehicleCategorySelector vehicleCategories={vehicleCategories} />
       )}
+      <h2 className="text-Grey-800 mb-4 text-base font-semibold">
+        Additional Information
+      </h2>
       <form onSubmit={onSubmit} className="w-full space-y-3">
         <InputField
           icon={"/svgs/plane.svg"}

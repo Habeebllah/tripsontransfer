@@ -9,7 +9,8 @@ import {
 } from "react-hook-form";
 import { PhoneSignUpSchemaType } from "./schemas";
 import SubmitButton from "../ui/buttons/submit-button";
-import CountryChanger from "../ui/options/country-changer";
+import { PhoneInput } from 'react-international-phone';
+import 'react-international-phone/style.css';
 import { DialogClose } from "../ui/dialog";
 
 type SignUpPhoneProps = {
@@ -22,7 +23,6 @@ type SignUpPhoneProps = {
 };
 
 export default function SignUpPhone({
-  register,
   onSubmit,
   phoneNumber,
   control,
@@ -35,23 +35,23 @@ export default function SignUpPhone({
           <label className="text-Grey-900 text-sm font-medium">
             Phone Number
           </label>
-          <div className="border-Grey-100 bg-Grey-10 has-[input:focus]:border-Primary-500 flex w-full items-center rounded-lg border pr-4">
+          <div className="border-Grey-100 bg-Grey-10 has-[input:focus]:border-Primary-500 flex w-full items-center rounded-lg overflow-hidden!">
             <Controller
-              name="countryCode"
+              name="phoneNumber"
               control={control}
               render={({ field }) => (
-                <CountryChanger
+                <PhoneInput
+                  defaultCountry="ua"
                   value={field.value}
+                  countrySelectorStyleProps={{
+                    className:"h-12!",
+                    buttonClassName:"h-full!"
+                  }}
                   onChange={field.onChange}
-                  className="ml-4 size-14! gap-0"
+                  className="w-full!"
+                  inputClassName="h-12! grow"
                 />
               )}
-            />
-            <input
-              type="tel"
-              className="text-Grey-900 placeholder:text-Grey-400 h-12 w-full border-none bg-transparent p-0 text-sm focus-visible:ring-0 focus-visible:outline-none disabled:cursor-not-allowed disabled:opacity-50"
-              placeholder="Enter your phone number"
-              {...register("phoneNumber")}
             />
           </div>
         </div>

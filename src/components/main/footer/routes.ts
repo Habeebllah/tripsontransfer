@@ -103,19 +103,19 @@ export const footerLinks = [
     title: "Contact",
     links: [
       {
-        href: "#",
+        href: "mailto:info@GetTranzport.com",
         text: "info@GetTranzport.com",
       },
       {
-        href: "#",
+        href: "mailto:support@GetTranzport.com",
         text: "support@GetTranzport.com",
       },
       {
-        href: "#",
+        href: "tel:+14313342841",
         text: "+1-431-334-2841",
       },
       {
-        href: "#",
+        href: "tel:+14378710939",
         text: "+1 437-871-0939",
       },
     ],
@@ -124,15 +124,15 @@ export const footerLinks = [
 
 export const socialLinks = [
   {
-    href: "#",
+    href: "http://x.com/gettranzport",
     icon: "/svgs/twitter.svg",
   },
   {
-    href: "#",
+    href: "https://www.instagram.com/gettranzport?igsh=b3Zsbm90OTNnM2F4",
     icon: "/svgs/facebook.svg",
   },
   {
-    href: "#",
+    href: "http://web.facebook.com/profile.php?id=61583328250111",
     icon: "/svgs/instagram.svg",
   },
   {

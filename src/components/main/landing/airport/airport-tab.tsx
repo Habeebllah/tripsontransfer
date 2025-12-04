@@ -3,13 +3,16 @@
 import { cn } from "@/lib/utils";
 import { TRAVEL_SERVICE_TABS } from "@/mocks/constants";
 import { useRouter } from "next/navigation";
+import { useTranslation } from "react-i18next";
 
 export default function AirportTab({ currentTab }: { currentTab: string }) {
   const { push } = useRouter();
+  const { t } = useTranslation();
+  const tabLinks = TRAVEL_SERVICE_TABS(t);
 
   return (
     <div className="flex-between bg-Grey-25 w-full rounded-full p-1">
-      {TRAVEL_SERVICE_TABS.map((tab, idx) => (
+      {tabLinks.map((tab, idx) => (
         <button
           key={idx}
           onClick={() => push(`?tab=${tab.tab}`)}

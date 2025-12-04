@@ -44,6 +44,7 @@ export default function useHour() {
     setRideEndsDate,
     rideEndsTime,
     setRideEndsTime,
+    setIsInstant
   } = useBooking();
 
   useEffect(() => {
@@ -204,5 +205,6 @@ export default function useHour() {
     showEndLocation,
     from,
     to,
+    setIsInstant
   };
 }

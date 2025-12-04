@@ -12,7 +12,7 @@ export default function page() {
       <section className="w-full py-16">
         <div className="container">
           <div className="grid w-full gap-6 lg:grid-cols-2 lg:gap-10">
-            <div className="flex w-full flex-col items-center justify-center md:items-start md:justify-start gap-3">
+            <div className="flex w-full flex-col items-center justify-center gap-3 md:items-start md:justify-start">
               <h6 className="text-Aqua-300 text-sm font-bold uppercase">
                 customer support
               </h6>
@@ -37,7 +37,7 @@ export default function page() {
                   </div>
                   <div className="col-start mt-5 gap-1">
                     <h5 className="text-Grey-900 text-base font-bold">
-                      Live Chat{" "}
+                      24/7 Live Chat{" "}
                       <span className="bg-Primary-300/10 text-Primary-900 rounded-full px-2 py-1 text-sm">
                         ONLINE
                       </span>
@@ -70,7 +70,7 @@ export default function page() {
                       Schedule a Call
                     </h5>
                     <p className="text-Grey-700 text-sm font-normal">
-                      Ready 24/7 (office hour only).
+                      Available always (office hours only).
                     </p>
                   </div>
                   <BaseButton className="bg-Grey-50! text-Grey-900! mt-1 w-full font-semibold!">

@@ -33,26 +33,23 @@ export default function BookingInfo({
     luggage,
     pickupDate,
     pickupTime,
-    rideEndsDate,
-    rideEndsTime,
     kids,
     comment,
+    rideEndsDate,
+    rideEndsTime,
   } = useBooking();
 
-  // Updated to use estimatedMinutes and pass distance as string
   const { estimatedArrival, estimatedMinutes } = useRideDuration(
     pickupDate,
     pickupTime,
+    distance,
     rideEndsDate,
     rideEndsTime,
-    distance, // Use actual distance
   );
 
-  // Use the new distance conversion hook
   const { kilometers, miles, feet, unit, value } =
     useDistanceConversion(distance);
 
-  // Calculate the estimated price
   const estimatedPrice = usePriceCalculation(
     Number(vehicleCategory.max_estimated_price_per_km),
     kilometers,

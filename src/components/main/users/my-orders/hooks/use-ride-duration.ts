@@ -1,94 +1,102 @@
-import { useState, useEffect } from "react";
-import {
-  parse,
-  differenceInHours,
-  isValid,
-  format,
-  addMinutes,
-} from "date-fns";
-import { useDistanceConversion } from "./use-distance-conversion"; 
+import { useEffect, useState } from "react";
+import { isValid, format, addMinutes, differenceInMinutes } from "date-fns";
+import { useDistanceConversion } from "./use-distance-conversion";
 
 export function useRideDuration(
-  pickupDate: string | undefined,
-  pickupTime: string | undefined,
-  rideEndsDate: string | undefined,
-  rideEndsTime: string | undefined,
+  pickupDate: string,
+  pickupTime: string,
   distanceString: string | undefined,
+  rideEndsDate?: string,
+  rideEndsTime?: string,
 ) {
   const [durationHours, setDurationHours] = useState("0");
   const [estimatedArrival, setEstimatedArrival] = useState<string | null>(null);
-  const [estimatedMinutes, setEstimatedMinutes] = useState<number | null>(null); // New state for minutes
+  const [estimatedMinutes, setEstimatedMinutes] = useState<number | null>(null);
 
-  // Use the new distance conversion hook
   const { kilometers } = useDistanceConversion(distanceString);
 
+  const parseTimeTo24h = (time: string) => {
+    const [clock, modifier] = time.split(" ");
+    // eslint-disable-next-line prefer-const
+    let [hrs, mins] = clock.split(":").map(Number);
+
+    if (modifier === "PM" && hrs !== 12) hrs += 12;
+    if (modifier === "AM" && hrs === 12) hrs = 0;
+
+    return { hrs, mins };
+  };
+
   useEffect(() => {
-    if (
-      pickupDate &&
-      pickupTime &&
-      (rideEndsDate || rideEndsTime) &&
-      kilometers !== null // Check for kilometers instead of estimatedDistanceInMinutes
-    ) {
-      try {
-        // Combine date and time strings for parsing
-        const pickupDateTimeString = `${pickupDate} ${pickupTime}`;
-        const rideEndsDateTimeString = `${rideEndsDate} ${rideEndsTime}`;
-
-        // Parse date-time strings into Date objects
-        const pickupDateTime = parse(
-          pickupDateTimeString,
-          "yyyy-MM-dd HH:mm",
-          new Date(),
-        );
-        const rideEndsDateTime = parse(
-          rideEndsDateTimeString,
-          "yyyy-MM-dd HH:mm",
-          new Date(),
-        );
-
-        if (isValid(pickupDateTime) && isValid(rideEndsDateTime)) {
-          const duration = differenceInHours(rideEndsDateTime, pickupDateTime);
-          setDurationHours(duration.toString());
-
-          // --- New logic for estimated arrival time based on distance ---
-          const averageSpeedKmPerHour = 30; // Assuming an average speed of 30 km/h
-          const estimatedTravelTimeHours = kilometers / averageSpeedKmPerHour;
-          const estimatedTravelTimeMinutes = Math.round(estimatedTravelTimeHours * 60);
-
-          const arrivalDateTime = addMinutes(
-            pickupDateTime,
-            estimatedTravelTimeMinutes,
-          );
-          setEstimatedArrival(format(arrivalDateTime, "hh:mm a"));
-          setEstimatedMinutes(estimatedTravelTimeMinutes); // Set estimated minutes
-          // --- End of new logic ---
-
-        } else {
-          setDurationHours("0");
-          setEstimatedArrival(null);
-          setEstimatedMinutes(null); // Reset minutes
-        }
-      } catch (error) {
-        console.error(
-          "Error calculating ride duration or estimated arrival:",
-          error,
-        );
-        setDurationHours("0");
-        setEstimatedArrival(null);
-        setEstimatedMinutes(null); // Reset minutes
-      }
-    } else {
+    // Reset if no pickup
+    if (!pickupDate || !pickupTime) {
       setDurationHours("0");
       setEstimatedArrival(null);
-      setEstimatedMinutes(null); // Reset minutes
+      setEstimatedMinutes(null);
+      return;
     }
-  }, [
-    pickupDate,
-    pickupTime,
-    rideEndsDate,
-    rideEndsTime,
-    kilometers, // Changed dependency
-  ]);
 
-  return { durationHours, estimatedArrival, estimatedMinutes }; // Updated return object
+    try {
+      //
+      // --------------------------------------------------
+      // 1️⃣ BUILD PICKUP DATETIME
+      // --------------------------------------------------
+      //
+      const pickup = new Date(pickupDate);
+
+      const { hrs: pH, mins: pM } = parseTimeTo24h(pickupTime);
+      pickup.setHours(pH, pM, 0, 0);
+
+      if (!isValid(pickup)) {
+        setDurationHours("0");
+        setEstimatedArrival(null);
+        setEstimatedMinutes(null);
+        return;
+      }
+
+      //
+      // ----------------------------------------------------------------
+      // 2️⃣ CHECK FOR RIDE-END MODE — overrides normal distance mode
+      // ----------------------------------------------------------------
+      //
+      if (rideEndsDate && rideEndsTime) {
+        const rideEnd = new Date(rideEndsDate);
+
+        const { hrs: rH, mins: rM } = parseTimeTo24h(rideEndsTime);
+        rideEnd.setHours(rH, rM, 0, 0);
+
+        if (isValid(rideEnd)) {
+          const diffMin = differenceInMinutes(rideEnd, pickup);
+
+          const hours = (diffMin / 60).toFixed(2);
+
+          setDurationHours(hours);
+          setEstimatedMinutes(diffMin);
+          setEstimatedArrival(format(rideEnd, "hh:mm a"));
+          return; // END LOGIC HERE (ride end overrides everything)
+        }
+      }
+
+      //
+      // --------------------------------------------------
+      // 3️⃣ NORMAL MODE — CALCULATE BASED ON DISTANCE
+      // --------------------------------------------------
+      //
+      if (kilometers != null) {
+        const avgSpeed = 30;
+        const totalMinutes = Math.round((kilometers / avgSpeed) * 60);
+        const arrival = addMinutes(pickup, totalMinutes);
+
+        setEstimatedMinutes(totalMinutes);
+        setEstimatedArrival(format(arrival, "hh:mm a"));
+        setDurationHours((totalMinutes / 60).toFixed(2));
+      }
+    } catch (err) {
+      console.log("🚀 ~ useRideDuration ~ err:", err)
+      setDurationHours("0");
+      setEstimatedArrival(null);
+      setEstimatedMinutes(null);
+    }
+  }, [pickupDate, pickupTime, kilometers, rideEndsDate, rideEndsTime]);
+  
+  return { durationHours, estimatedArrival, estimatedMinutes };
 }

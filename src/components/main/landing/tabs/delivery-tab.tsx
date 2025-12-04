@@ -7,8 +7,10 @@ import DateTimePickerField from "@/components/ui/form/date-time-picker-field";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import AutocompleteInputField from "@/components/ui/form/autocomplete-input-field";
+import { useTranslation } from "react-i18next";
 
 export default function DeliveryTab() {
+  const { t } = useTranslation();
   const {
     register,
     onSubmit,
@@ -18,10 +20,16 @@ export default function DeliveryTab() {
     pickupTime,
     comment,
     watch,
+    setIsInstant,
   } = useDelivery();
   const { errors, isSubmitting } = formState;
 
-  const deliveryTypes = ["Document", "Box 10 kg", "Cargo delivery", "Food"];
+  const deliveryTypes = [
+    t("package_type_1"),
+    t("package_type_2"),
+    t("package_type_3"),
+    t("package_type_4"),
+  ];
 
   const handleDeliveryTypeSelect = (selectedType: string) => {
     const currentComment = comment || "";
@@ -36,8 +44,8 @@ export default function DeliveryTab() {
       <form onSubmit={onSubmit} className="w-full space-y-3">
         <AutocompleteInputField
           icon={"/svgs/location.svg"}
-          label="From"
-          placeholder="New York Marriott Marquis, Broadway, New York, NY, USA"
+          label={t("ride_from_text")}
+          placeholder={t("ride_from_placeholder")}
           name="from"
           register={register("from")}
           setValue={setValue}
@@ -47,8 +55,8 @@ export default function DeliveryTab() {
         />
         <AutocompleteInputField
           icon={"/svgs/location.svg"}
-          label="To"
-          placeholder="Union Square Cafe, East 19th Street, New York, NY, USA"
+          label={t("ride_to_text")}
+          placeholder={t("ride_from_placeholder")}
           name="to"
           register={register("to")}
           setValue={setValue}
@@ -60,7 +68,7 @@ export default function DeliveryTab() {
         <div className="relative w-full">
           <DateTimePickerField
             name="pickup"
-            label="Pick Up"
+            label={t("ride_pick_up")}
             showRenderLabel={true}
             renderLabel={
               <Button
@@ -88,11 +96,12 @@ export default function DeliveryTab() {
                   const formattedMinute = Math.round(currentMinute / 5) * 5;
                   const formattedTime = `${displayHour.toString().padStart(2, "0")}:${formattedMinute.toString().padStart(2, "0")} ${ampm}`;
 
+                  setIsInstant(true);
                   setValue("pickup", now);
                   setValue("time", formattedTime);
                 }}
               >
-                Instant Ride
+                {t("ride_instant_text")}
               </Button>
             }
             date={pickupDate ? new Date(pickupDate) : undefined}
@@ -107,8 +116,8 @@ export default function DeliveryTab() {
         <InputField
           icon={"/svgs/chat.svg"}
           showIcon={true}
-          label="Comment"
-          placeholder="Please specify weight, dimensions and contents of your deliv..."
+          label={t("tab_comment_text")}
+          placeholder={t("tab_comment_placeholder")}
           type="text"
           {...register("comment")}
           errorMessage={errors.comment}

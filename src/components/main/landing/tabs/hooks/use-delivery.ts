@@ -31,6 +31,7 @@ export default function useDelivery() {
     setPickupTime,
     comment,
     setComment,
+    setIsInstant
   } = useBooking();
 
   // Sync form values with context
@@ -64,8 +65,7 @@ export default function useDelivery() {
       setComment(data.comment || "");
 
       showToast("Successfully!");
-      push("/my-booking");
-      reset();
+      push("/my-booking?tab=delievery");
     } catch (error: unknown) {
       let errorMessage = "Something went wrong";
       if (error instanceof Error) {
@@ -88,5 +88,6 @@ export default function useDelivery() {
     pickupDate,
     pickupTime,
     comment,
+    setIsInstant
   };
 }

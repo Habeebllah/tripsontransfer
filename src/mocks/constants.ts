@@ -1,4 +1,5 @@
 import { Option } from "@/components/ui/form/select-field";
+import { TFunction } from "i18next";
 
 export const DUMMYDISTANCE = "";
 
@@ -55,10 +56,10 @@ export const CARRIERCANCELLATIONOPTIONS: Option[] = [
   },
 ];
 
-export const TRAVEL_SERVICE_TABS = [
-  { tab: "ride", text: "Ride/Km" },
-  { tab: "hour", text: "Ride/Hr" },
-  { tab: "delivery", text: "Delivery/Kg" },
+export const TRAVEL_SERVICE_TABS = (t: TFunction) => [
+  { tab: "ride", text: t("ride_km") },
+  { tab: "hour", text: t("ride_hr") },
+  { tab: "delivery", text: t("delivery_kg") },
 ];
 
 export const GENERAL_FAQS = [

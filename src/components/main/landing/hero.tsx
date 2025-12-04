@@ -8,12 +8,15 @@ import DeliveryTab from "./tabs/delivery-tab";
 import { useBooking } from "@/context/booking-context";
 import { MapDisplay } from "./tabs/map-display";
 import { TRAVEL_SERVICE_TABS } from "@/mocks/constants";
+import { useTranslation } from "react-i18next";
 
 export default function Hero() {
   const { push } = useRouter();
   const searchParams = useSearchParams();
   const currentTab = searchParams.get("tab") || "ride";
   const { from, to } = useBooking();
+  const { t } = useTranslation();
+  const tabLinks = TRAVEL_SERVICE_TABS(t);
 
   const isValid =
     currentTab === "hour" ? from.length > 0 : from.length > 0 && to.length > 0;
@@ -29,7 +32,7 @@ export default function Hero() {
       default:
         return (
           <div className="col-start w-full gap-5 rounded-xl bg-white p-4">
-            No Tab Selected
+            {t("not_tab_info")}
           </div>
         );
     }
@@ -41,7 +44,7 @@ export default function Hero() {
         <div className="grid size-full grid-cols-1 gap-8 lg:grid-cols-2">
           <div className="col-start order-2 size-full gap-5 overflow-hidden rounded-2xl border bg-[#DDDDDD3D] px-2 py-5 shadow-[2px_4px_8px_0px_#00000014] backdrop-blur-[6px] md:p-5 lg:order-1">
             <div className="flex-between bg-Grey-25 w-full rounded-full p-1">
-              {TRAVEL_SERVICE_TABS.map((tab, idx) => (
+              {tabLinks.map((tab, idx) => (
                 <button
                   key={idx}
                   onClick={() => push(`?tab=${tab.tab}`)}

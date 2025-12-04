@@ -39,6 +39,7 @@ interface BookingContextType {
   nameOnSign: string;
   additionalComment: string;
   distance: string;
+  isInstant: boolean;
   setFrom: (from: string) => void;
   setTo: (to: string) => void;
   setVehicleCategory: (category: VehicleCategory) => void;
@@ -56,6 +57,7 @@ interface BookingContextType {
   setNameOnSign: (nameOnSign: string) => void;
   setAdditionalComment: (additionalComment: string) => void;
   setDistance: (distance: string) => void;
+  setIsInstant: (state: boolean) => void;
   resetBookingProvider: () => void;
 
   vehicleCategories?: VehicleCategory[];
@@ -129,6 +131,7 @@ export const BookingProvider = ({
       nameOnSign: "",
       additionalComment: "",
       distance: DUMMYDISTANCE,
+      isInstant: false,
     };
   };
 
@@ -163,6 +166,7 @@ export const BookingProvider = ({
     initialBookingState.additionalComment,
   );
   const [distance, setDistance] = useState(initialBookingState.distance);
+  const [isInstant, setIsInstant] = useState(false);
 
   const resetBookingProvider = () => {
     if (typeof window !== "undefined") {
@@ -209,7 +213,7 @@ export const BookingProvider = ({
           flightNumber,
           nameOnSign,
           additionalComment,
-          distance,
+          distance
         };
         localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(dataToStore));
         console.log("Booking data saved to localStorage:", dataToStore);
@@ -234,7 +238,7 @@ export const BookingProvider = ({
     flightNumber,
     nameOnSign,
     additionalComment,
-    distance,
+    distance
   ]);
 
   const value: BookingContextType = {
@@ -273,9 +277,10 @@ export const BookingProvider = ({
     distance,
     setDistance,
     resetBookingProvider,
+    isInstant,
+    setIsInstant,
 
-
-    vehicleCategories: vehicleCategories?.results
+    vehicleCategories: vehicleCategories?.results,
   };
 
   return (

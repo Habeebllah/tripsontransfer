@@ -7,14 +7,15 @@ import { useAuthentication } from "@/context/authenticaion-context";
 export default function useAccountInfo() {
   const { user } = useAuthentication();
 
-  const { register, handleSubmit, formState } = useForm<AccountInfoSchemaType>({
-    resolver: zodResolver(AccountInfoSchema),
-    defaultValues: {
-      fullName: (user && user.fullname) ?? "",
-      email: (user && user.email) ??"",
-      phoneNumber: "",
-    },
-  });
+  const { register, handleSubmit, formState, control } =
+    useForm<AccountInfoSchemaType>({
+      resolver: zodResolver(AccountInfoSchema),
+      defaultValues: {
+        fullName: (user && user.fullname) ?? "",
+        email: (user && user.email) ?? "",
+        phoneNumber: "",
+      },
+    });
 
   const onSubmit = async (data: AccountInfoSchemaType) => {
     console.log(data);
@@ -26,5 +27,6 @@ export default function useAccountInfo() {
     register,
     onSubmit: handleSubmit(onSubmit),
     formState,
+    control
   };
 }

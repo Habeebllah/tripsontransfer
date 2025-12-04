@@ -3,7 +3,7 @@ import { TFunction } from "i18next";
 export const getMenuDrawerLinks = (t: TFunction) => [
   {
     href: "/about",
-    text: "About",
+    text: t("link_about_us"),
   },
   {
     href: "/destinations",
