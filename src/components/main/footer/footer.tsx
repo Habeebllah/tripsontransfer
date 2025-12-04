@@ -67,7 +67,7 @@ export default function Footer() {
               </div>
             </nav>
           </div>
-          <p className="text-Grey-600 flex flex-wrap items-start gap-1 text-xs font-medium md:items-center md:text-sm">
+          <p className="text-Grey-600 flex flex-wrap items-start gap-1 text-xs font-medium md:items-center">
             <span>© GetTranzport 2025. -</span>{" "}
             <Image
               src="/images/carpooling.jpg"
@@ -77,7 +77,7 @@ export default function Footer() {
               className="object-contain"
             />{" "}
             <span>
-              Owned by 2-Nice Rideshare & Carpooling Transport Services Inc.
+              Owned & controlled by 2-Nice Rideshare & Carpooling Transport Services Inc.
             </span>
           </p>
         </div>

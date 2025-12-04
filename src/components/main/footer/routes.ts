@@ -128,11 +128,11 @@ export const socialLinks = [
     icon: "/svgs/twitter.svg",
   },
   {
-    href: "https://www.instagram.com/gettranzport?igsh=b3Zsbm90OTNnM2F4",
+    href: "http://web.facebook.com/profile.php?id=61583328250111",
     icon: "/svgs/facebook.svg",
   },
   {
-    href: "http://web.facebook.com/profile.php?id=61583328250111",
+    href: "https://www.instagram.com/gettranzport?igsh=b3Zsbm90OTNnM2F4",
     icon: "/svgs/instagram.svg",
   },
   {
