@@ -44,7 +44,7 @@ export default function useHour() {
     setRideEndsDate,
     rideEndsTime,
     setRideEndsTime,
-    setIsInstant
+    setIsInstant,
   } = useBooking();
 
   useEffect(() => {
@@ -74,7 +74,7 @@ export default function useHour() {
   useEffect(() => {
     const subscription = watch((value, { name }) => {
       if (name === "from") setFrom(value.from || "");
-      if (name === "to") setTo(value.from || "");
+      if (name === "to") setTo(value.to || "");
       if (name === "adult") setAdults(value.adult || 1);
       if (name === "luggage") setLuggage(value.luggage || 0);
       if (name === "pickup") setPickupDate(value.pickup?.toISOString() || "");
@@ -165,6 +165,7 @@ export default function useHour() {
 
     try {
       setFrom(data.from);
+      setTo(data.to ?? "");
       setAdults(data.adult);
       setLuggage(data.luggage);
       setPickupDate(data.pickup?.toISOString() || "");
@@ -205,6 +206,6 @@ export default function useHour() {
     showEndLocation,
     from,
     to,
-    setIsInstant
+    setIsInstant,
   };
 }

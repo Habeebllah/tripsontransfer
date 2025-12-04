@@ -4,10 +4,8 @@ import CurrencyModal from "./modals/currency-modal";
 import DistanceModal from "./modals/distance-modal";
 import LanguageModal from "./modals/language-modal";
 import MenuDrawer from "./menu-drawer";
-import { getUser } from "@/services/sessions";
 
 export default async function Header() {
-  const user = await getUser();
 
   return (
     <header className="bg-Secondary-900 sticky top-0 z-40 w-full text-white transition-all duration-300">
@@ -21,7 +19,7 @@ export default async function Header() {
             <DistanceModal />
             <LanguageModal />
 
-            <AuthStatus user={user} />
+            <AuthStatus />
 
             <MenuDrawer />
           </div>

@@ -38,3 +38,11 @@ export const logoutApi = async () => {
     true,
   );
 };
+
+export const getUserApi = async () => {
+  return Api.get<UserProfile>("/user/profile/", true);
+};
+
+export const updateUserApi = async (body: FormData) => {
+  return Api.patch<FormData, LoginGoogle>("/user/profile/", body, true);
+};

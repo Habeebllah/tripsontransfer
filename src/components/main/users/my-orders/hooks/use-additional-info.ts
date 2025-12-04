@@ -117,7 +117,7 @@ export default function useAdditionalInfo({
         };
 
         const response = await createRidesRequestAction(ridePayload);
-
+        
         if (response.error) {
           showToast(response.message, "error");
         } else {

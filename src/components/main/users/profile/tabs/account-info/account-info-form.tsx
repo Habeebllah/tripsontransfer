@@ -7,21 +7,69 @@ import GetUserName from "@/components/main/header/get-user-name";
 import BaseButton from "@/components/ui/buttons/base-button";
 import { Controller } from "react-hook-form";
 import { PhoneInput } from "react-international-phone";
+import { useAuthentication } from "@/context/authenticaion-context";
+import { useRef, useState } from "react";
+import Image from "next/image";
 
 export default function AccountInfoForm() {
-  const { register, onSubmit, formState, control } = useAccountInfo();
+  const { user } = useAuthentication();
+  const { register, onSubmit, formState, control, setValue } = useAccountInfo({
+    user,
+  });
   const { errors, isSubmitting } = formState;
+  const fileInputRef = useRef<HTMLInputElement>(null);
+  const [selectedImage, setSelectedImage] = useState<string | null>(
+    user?.profile_picture || null,
+  );
+
+  const handleFileChange = (event: React.ChangeEvent<HTMLInputElement>) => {
+    if (event.target.files && event.target.files[0]) {
+      const file = event.target.files[0];
+      setSelectedImage(URL.createObjectURL(file));
+      setValue("profile_picture", file, { shouldValidate: true });
+    } else {
+      setSelectedImage(user?.profile_picture || null);
+    }
+  };
+
+  const handleButtonClick = () => {
+    fileInputRef.current?.click();
+  };
 
   return (
-    <form onSubmit={onSubmit} className="w-full space-y-7 p-4 text-sm">
+    <form
+      onSubmit={onSubmit}
+      encType="multipart/form-data"
+      className="w-full space-y-7 p-4 text-sm"
+    >
       <div className="flex flex-col justify-start gap-4 md:flex-row md:items-center">
-        <GetUserName
-          fullName="John Doe"
-          className="bg-Secondary-200! size-32 text-2xl"
-        />
+        <div className="relative">
+          {selectedImage ? (
+            <Image
+              src={selectedImage}
+              alt="Profile"
+              width={128}
+              height={128}
+              className="bg-Secondary-200! size-32 rounded-full object-cover"
+            />
+          ) : (
+            <GetUserName
+              fullName={user?.fullname || ""}
+              className="bg-Secondary-200! size-32 text-2xl"
+            />
+          )}
+          <input
+            type="file"
+            accept="image/*"
+            ref={fileInputRef}
+            onChange={handleFileChange}
+            className="hidden"
+          />
+        </div>
         <BaseButton
           type="button"
-          className="bg-Grey-75! text-Grey-900! px-4 py-2! md:w-fit! text-sm!"
+          className="bg-Grey-75! text-Grey-900! px-4 py-2! text-sm! md:w-fit!"
+          onClick={handleButtonClick}
         >
           Upload profile picture
         </BaseButton>
@@ -55,7 +103,7 @@ export default function AccountInfoForm() {
         </label>
         <div className="border-Grey-100 bg-Grey-10 has-[input:focus]:border-Primary-500 flex w-full items-center rounded-lg">
           <Controller
-            name="phoneNumber"
+            name="phone"
             control={control}
             render={({ field }) => (
               <PhoneInput
@@ -64,7 +112,6 @@ export default function AccountInfoForm() {
                 countrySelectorStyleProps={{
                   className: "h-12!",
                   buttonClassName: "h-full!",
-                  
                 }}
                 onChange={field.onChange}
                 className="w-full!"

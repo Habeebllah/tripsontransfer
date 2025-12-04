@@ -3,8 +3,8 @@ import { z } from "zod/v3";
 export const AccountInfoSchema = z.object({
   fullName: z.string().min(1, "Full name is required"),
   email: z.string().email({ message: "Invalid email address" }),
-  phoneNumber: z.string().min(1, "Phone number is required"),
-  
+  phone: z.string().min(1, "Phone number is required"),
+  profile_picture: z.any().optional(),
 });
 
 export const PassengerNotificationSchema = z.object({

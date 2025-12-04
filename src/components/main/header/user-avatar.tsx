@@ -9,16 +9,31 @@ import {
 } from "@/components/ui/popover";
 import GetUserName from "./get-user-name";
 import Logout from "./logout";
+import Image from "next/image";
 
-const UserAvatar: React.FC<AuthUserData> = ({ fullName, email }) => {
+const UserAvatar: React.FC<AuthUserData> = ({
+  fullName,
+  email,
+  profilePicture,
+}) => {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
     <Popover open={isOpen} onOpenChange={setIsOpen}>
       <PopoverTrigger asChild>
-        <div className="flex cursor-pointer items-center gap-2">
-          <GetUserName fullName={fullName} className="size-10" />
-        </div>
+        {!profilePicture ? (
+          <div className="flex cursor-pointer items-center gap-2">
+            <GetUserName fullName={fullName} className="size-10" />
+          </div>
+        ) : (
+          <Image
+            src={profilePicture}
+            alt="profile picture"
+            width={30}
+            height={30}
+            className="rounded-full object-cover"
+          />
+        )}
       </PopoverTrigger>
       <PopoverContent className="w-[273px] rounded-2xl px-0! py-3">
         <div className="flex w-full flex-wrap items-start gap-3 px-4 py-3">

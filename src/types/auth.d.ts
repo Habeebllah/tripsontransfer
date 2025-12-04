@@ -73,6 +73,7 @@ type UserDataAndAccessToken = {
   tokens: ApiTokens;
   email?: string;
   fullname?: string;
+  profile_picture?: string;
 };
 
 type ActionFormStatus = {
@@ -94,4 +95,19 @@ type GoogleToken = {
   token_type: string;
   id_token: string;
   expires_date: number;
+};
+
+type UserProfile =  {
+  id: number;
+  email: string;
+  fullname: string;
+  phone: string;
+  profile_picture?: string | null;
+  emailverified: boolean;
+  phoneverification: boolean;
+  is_driver: boolean;
+  is_passenger: boolean;
+  is_business: boolean;
+  is_agent: boolean;
+  created_at: string;
 };

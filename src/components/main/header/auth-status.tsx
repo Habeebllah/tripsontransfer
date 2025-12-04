@@ -4,13 +4,9 @@ import UserAvatar from "./user-avatar";
 import { useTranslation } from "react-i18next";
 import { useAuthentication } from "@/context/authenticaion-context";
 
-interface AuthStatusProps {
-  user: UserDataAndAccessToken | undefined;
-}
-
-export default function AuthStatus({ user }: AuthStatusProps) {
+export default function AuthStatus() {
   const { t } = useTranslation();
-  const { openAuthModal } = useAuthentication();
+  const { openAuthModal, user } = useAuthentication();
 
   if (!user || !user.email) { 
     return (
@@ -24,5 +20,5 @@ export default function AuthStatus({ user }: AuthStatusProps) {
     );
   }
 
-  return <UserAvatar fullName={user.fullname || user.email} email={user.email} />;
+  return <UserAvatar fullName={user.fullname || user.email} email={user.email} profilePicture={user.profile_picture} />;
 }

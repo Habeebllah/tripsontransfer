@@ -5,6 +5,7 @@ import {
   loginRegisterEmailApi,
   loginRegisterPhoneApi,
   resendVerifyOtpApi,
+  updateUserApi,
   verifyUserApi,
 } from "@/services/apis/auth.api";
 import {
@@ -155,4 +156,26 @@ export const sendOTPAction = async (body: LoginRegisterEmail) => {
 
 export const logoutAction = async () => {
   await Promise.all([logout(), clearGoogleCookie()]);
+};
+
+export const updateUserInfoAction = async (payload: FormData) => {
+  try {
+    const response = await updateUserApi(payload);
+
+    if (!response.ok) {
+      return {
+        error: true,
+        message: response.body.message,
+      };
+    }
+    return {
+      error: false,
+      message: "Updated Successfully",
+    };
+  } catch {
+    return {
+      error: true,
+      message: "Internal server error",
+    };
+  }
 };

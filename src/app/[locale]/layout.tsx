@@ -10,7 +10,7 @@ import TranslationsProvider from "@/context/translations-provider";
 import MapProvider from "@/context/map-provider";
 import { GoogleOAuthProvider } from "@react-oauth/google";
 import { AuthProvider } from "@/context/authenticaion-context";
-import { getUser } from "@/services/sessions";
+import { getUserApi } from "@/services/apis/auth.api";
 
 export const metadata: Metadata = {
   title: {
@@ -33,7 +33,7 @@ interface LayoutProps {
 export default async function RootLayout({ children, params }: LayoutProps) {
   const { locale } = await params;
   const { resources } = await initTranslations(locale, i18nNamespaces);
-  const user = await getUser();
+  const user = await getUserApi();
 
   return (
     <html>
@@ -47,7 +47,7 @@ export default async function RootLayout({ children, params }: LayoutProps) {
             clientId={process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID as string}
           >
             <ApplicationProvider>
-              <AuthProvider initialUser={user!}>
+              <AuthProvider initialUser={user.body as UserProfile}>
                 <MapProvider>
                   <NextTopLoader showSpinner={false} />
                   {children}

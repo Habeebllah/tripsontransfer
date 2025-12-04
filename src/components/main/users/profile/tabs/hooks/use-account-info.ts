@@ -2,31 +2,53 @@ import { showToast } from "@/lib/toast";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { AccountInfoSchema, AccountInfoSchemaType } from "../../schemas";
-import { useAuthentication } from "@/context/authenticaion-context";
+import { handleError } from "@/helpers/status";
+import { updateUserInfoAction } from "@/lib/actions/auth.action";
+import { useRouter } from "next/navigation";
 
-export default function useAccountInfo() {
-  const { user } = useAuthentication();
-
-  const { register, handleSubmit, formState, control } =
+export default function useAccountInfo({ user }: { user: UserProfile | null }) {
+  const { refresh } = useRouter();
+  const { register, handleSubmit, formState, control, setValue } =
     useForm<AccountInfoSchemaType>({
       resolver: zodResolver(AccountInfoSchema),
       defaultValues: {
         fullName: (user && user.fullname) ?? "",
         email: (user && user.email) ?? "",
-        phoneNumber: "",
+        phone: (user && user.phone) ?? "",
+        profile_picture: undefined,
       },
     });
 
   const onSubmit = async (data: AccountInfoSchemaType) => {
-    console.log(data);
-    await new Promise((resolve) => setTimeout(resolve, 1000));
-    showToast("User details updated successfully!");
+    const formData = new FormData();
+    formData.append("fullname", data.fullName);
+    formData.append("email", data.email);
+    formData.append("phone", data.phone);
+
+    if (data.profile_picture) {
+      formData.append("profile_picture", data.profile_picture);
+    }
+
+    try {
+      const rsp = await updateUserInfoAction(formData);
+
+      if (rsp.error) {
+        showToast(rsp.message, "error");
+      } else {
+        showToast(rsp.message, "success");
+        refresh();
+      }
+    } catch (error) {
+      console.log("Something went wrong", error);
+      handleError("Something went wrong");
+    }
   };
 
   return {
     register,
     onSubmit: handleSubmit(onSubmit),
     formState,
-    control
+    control,
+    setValue,
   };
 }
