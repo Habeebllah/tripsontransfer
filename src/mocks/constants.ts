@@ -208,3 +208,24 @@ export const VEHICLES_OFFERS = [
   "/svgs/offers/booster-seat.svg",
   "/svgs/offers/protected-glass.svg",
 ];
+
+export const PACKAGE_TYPES_OPTIONS = [
+  { name: "Food", value: "Food" },
+  { name: "Groceries", value: "Groceries" },
+  { name: "Documents", value: "Documents" },
+  { name: "Electronics", value: "Electronics" },
+  { name: "Clothing & Accessories", value: "Clothing & Accessories" },
+  { name: "Medicines / Pharmacy", value: "Medicines / Pharmacy" },
+  { name: "Fragile Items", value: "Fragile Items" },
+  { name: "Small Parcel", value: "Small Parcel" },
+  { name: "Medium Parcel", value: "Medium Parcel" },
+  { name: "Large Parcel", value: "Large Parcel" },
+  { name: "Furniture / Bulky Item", value: "Furniture / Bulky Item" },
+  { name: "Flowers & Gifts", value: "Flowers & Gifts" },
+  { name: "Pet Supplies", value: "Pet Supplies" },
+  { name: "Personal Items", value: "Personal Items" },
+  {
+    name: "Stationery / Office Supplies",
+    value: "Stationery / Office Supplies",
+  },
+];

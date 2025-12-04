@@ -51,6 +51,7 @@ export default function useAdditionalInfo({
     resetBookingProvider,
     isInstant,
     comment,
+    packageType
   } = useBooking();
 
   const { estimatedArrival, estimatedMinutes } = useRideDuration(
@@ -140,7 +141,7 @@ export default function useAdditionalInfo({
           date: pickupDate,
           time: pickupTime,
           comment: comment || "",
-          package_type: comment || "product",
+          package_type: packageType,
         };
 
         const response = await createRideDeliveryRequestAction(deliveryPayload);

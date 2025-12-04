@@ -43,7 +43,7 @@ export default function Footer() {
             <div className="w-full md:w-fit">
               <CountryChanger />
             </div>
-            <nav className="col-start gap-2">
+            <nav className="col-start gap-2 mt-4 md:mt-0">
               <h6 className="text-xs font-medium md:hidden">
                 Connect with us on our social
               </h6>
@@ -68,16 +68,17 @@ export default function Footer() {
             </nav>
           </div>
           <p className="text-Grey-600 flex flex-wrap items-start gap-1 text-xs font-medium md:items-center">
-            <span>© GetTranzport 2025. -</span>{" "}
-            <Image
-              src="/images/carpooling.jpg"
-              alt="company icon"
-              width={40}
-              height={40}
-              className="object-contain"
-            />{" "}
-            <span>
-              Owned & controlled by 2-Nice Rideshare & Carpooling Transport Services Inc.
+            © GetTranzport 2025. {" "}
+            <span className="flex flex-wrap items-center gap-1">
+              Owned & controlled by :{" "}
+              <Image
+                src="/images/carpooling.jpg"
+                alt="company icon"
+                width={40}
+                height={40}
+                className="object-contain"
+              />{" "}
+              2-Nice Rideshare & Carpooling Transport Services Inc.
             </span>
           </p>
         </div>

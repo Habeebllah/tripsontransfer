@@ -5,8 +5,10 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { DeliverySchema, DeliverySchemaType } from "../schemas";
 import { useBooking } from "@/context/booking-context";
 import { useRouter } from "next/navigation";
+import { useAuthentication } from "@/context/authenticaion-context";
 
 export default function useDelivery() {
+  const { openAuthModal, isAuthenticated } = useAuthentication();
   const { push } = useRouter();
   const { register, handleSubmit, formState, reset, control, setValue, watch } =
     useForm<DeliverySchemaType>({
@@ -16,6 +18,7 @@ export default function useDelivery() {
         to: "",
         pickup: undefined,
         time: "",
+        packageType: "",
         comment: "",
       },
     });
@@ -30,8 +33,10 @@ export default function useDelivery() {
     pickupTime,
     setPickupTime,
     comment,
+    packageType,
     setComment,
-    setIsInstant
+    setIsInstant,
+    setPackageType,
   } = useBooking();
 
   // Sync form values with context
@@ -40,8 +45,8 @@ export default function useDelivery() {
     setValue("to", to);
     if (pickupDate) setValue("pickup", new Date(pickupDate));
     setValue("time", pickupTime);
-    setValue("comment", comment);
-  }, [from, to, pickupDate, pickupTime, comment, setValue]);
+    setValue("packageType", packageType);
+  }, [from, to, pickupDate, pickupTime, setValue, packageType]);
 
   // Update context when form values change
   useEffect(() => {
@@ -51,21 +56,34 @@ export default function useDelivery() {
       if (name === "pickup") setPickupDate(value.pickup?.toISOString() || "");
       if (name === "time") setPickupTime(value.time || "");
       if (name === "comment") setComment(value.comment || "");
+      if (name === "packageType") setPackageType(value.packageType || "");
     });
     return () => subscription.unsubscribe();
-  }, [watch, setFrom, setTo, setPickupDate, setPickupTime, setComment]);
+  }, [
+    watch,
+    setFrom,
+    setTo,
+    setPickupDate,
+    setPickupTime,
+    setComment,
+    setPackageType,
+  ]);
 
   const onSubmit = async (data: DeliverySchemaType) => {
-    console.log("🚀 ~ onSubmit ~ data:", data);
+    if (!isAuthenticated) {
+      openAuthModal();
+      return;
+    }
+    
     try {
       setFrom(data.from);
       setTo(data.to);
       setPickupDate(data.pickup?.toISOString() || "");
       setPickupTime(data.time);
       setComment(data.comment || "");
+      setPackageType(data.packageType);
 
-      showToast("Successfully!");
-      push("/my-booking?tab=delievery");
+      push("/my-booking?tab=delivery");
     } catch (error: unknown) {
       let errorMessage = "Something went wrong";
       if (error instanceof Error) {
@@ -88,6 +106,6 @@ export default function useDelivery() {
     pickupDate,
     pickupTime,
     comment,
-    setIsInstant
+    setIsInstant,
   };
 }

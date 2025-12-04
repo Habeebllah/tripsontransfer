@@ -55,7 +55,12 @@ export default function AdditionalInfo({
           errorMessage={errors.additionalComment}
           inputClassName="!pr-0"
         />
-        <SubmitButton disabled={!vehicleCategoryId} isSubmitting={isSubmitting}>
+        <SubmitButton
+          disabled={
+            ["ride", "hour"].includes(currentTab) ? !vehicleCategoryId : false
+          }
+          isSubmitting={isSubmitting}
+        >
           Get Offers
         </SubmitButton>
       </form>

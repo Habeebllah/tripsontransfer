@@ -8,6 +8,9 @@ import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import AutocompleteInputField from "@/components/ui/form/autocomplete-input-field";
 import { useTranslation } from "react-i18next";
+import { Controller } from "react-hook-form";
+import SelectField from "@/components/ui/form/select-field";
+import { PACKAGE_TYPES_OPTIONS } from "@/mocks/constants";
 
 export default function DeliveryTab() {
   const { t } = useTranslation();
@@ -18,26 +21,11 @@ export default function DeliveryTab() {
     setValue,
     pickupDate,
     pickupTime,
-    comment,
     watch,
     setIsInstant,
+    control,
   } = useDelivery();
   const { errors, isSubmitting } = formState;
-
-  const deliveryTypes = [
-    t("package_type_1"),
-    t("package_type_2"),
-    t("package_type_3"),
-    t("package_type_4"),
-  ];
-
-  const handleDeliveryTypeSelect = (selectedType: string) => {
-    const currentComment = comment || "";
-    const newComment = currentComment
-      ? `${currentComment}, ${selectedType}`
-      : selectedType;
-    setValue("comment", newComment);
-  };
 
   return (
     <div className="col-start w-full gap-5 rounded-xl bg-white p-4">
@@ -113,6 +101,24 @@ export default function DeliveryTab() {
           />
         </div>
 
+        <Controller
+          name="packageType"
+          control={control}
+          render={({ field }) => (
+            <SelectField
+              label="Package Type"
+              className={cn(
+                "text-Grey-900! bg-Grey-10 border-Grey-100 mt-2 min-h-12 w-full rounded-lg border px-4",
+                errors.packageType && "border-Red-100",
+              )}
+              placeholder="Select"
+              options={PACKAGE_TYPES_OPTIONS}
+              {...field}
+              handleValue={field.onChange}
+            />
+          )}
+        />
+
         <InputField
           icon={"/svgs/chat.svg"}
           showIcon={true}
@@ -120,26 +126,8 @@ export default function DeliveryTab() {
           placeholder={t("tab_comment_placeholder")}
           type="text"
           {...register("comment")}
-          errorMessage={errors.comment}
-          inputClassName="!pr-0"
+          disabled={false}
         />
-
-        <div className="flex flex-wrap gap-5">
-          {deliveryTypes.map((type) => (
-            <Button
-              key={type}
-              type="button"
-              variant="outline"
-              onClick={() => handleDeliveryTypeSelect(type)}
-              className={cn(
-                "bg-Grey-10 text-Grey-900 rounded-full",
-                comment === type ? "border-Primary-800" : "border-Grey-100",
-              )}
-            >
-              {type}
-            </Button>
-          ))}
-        </div>
 
         <SubmitButton isSubmitting={isSubmitting}>Get Offer</SubmitButton>
       </form>

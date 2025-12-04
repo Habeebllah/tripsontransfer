@@ -37,6 +37,7 @@ export const DeliverySchema = z.object({
   to: z.string().min(1, { message: "Address, airport, hotel required" }),
   pickup: z.date(),
   time: z.string().min(1, { message: "pickup time required" }),
+  packageType: z.string().min(1, { message: "Package Type required" }),
   comment: z.string().optional(),
 });
 

@@ -35,6 +35,7 @@ interface BookingContextType {
   rideEndsDate: string;
   rideEndsTime: string;
   comment: string;
+  packageType: string;
   flightNumber: string;
   nameOnSign: string;
   additionalComment: string;
@@ -53,6 +54,7 @@ interface BookingContextType {
   setRideEndsDate: (date: string) => void;
   setRideEndsTime: (time: string) => void;
   setComment: (comment: string) => void;
+  setPackageType: (packageType: string) => void;
   setFlightNumber: (flightNumber: string) => void;
   setNameOnSign: (nameOnSign: string) => void;
   setAdditionalComment: (additionalComment: string) => void;
@@ -97,6 +99,7 @@ export const BookingProvider = ({
             rideEndsDate: parsedData.rideEndsDate || "",
             rideEndsTime: parsedData.rideEndsTime || "",
             comment: parsedData.comment || "",
+            packageType: parsedData.packageType || "",
             flightNumber: parsedData.flightNumber || "",
             nameOnSign: parsedData.nameOnSign || "",
             additionalComment: parsedData.additionalComment || "",
@@ -127,6 +130,7 @@ export const BookingProvider = ({
       rideEndsDate: "",
       rideEndsTime: "",
       comment: "",
+      packageType: "",
       flightNumber: "",
       nameOnSign: "",
       additionalComment: "",
@@ -158,6 +162,7 @@ export const BookingProvider = ({
     initialBookingState.rideEndsTime,
   );
   const [comment, setComment] = useState(initialBookingState.comment);
+  const [packageType, setPackageType] = useState(initialBookingState.packageType);
   const [flightNumber, setFlightNumber] = useState(
     initialBookingState.flightNumber,
   );
@@ -186,6 +191,7 @@ export const BookingProvider = ({
       setRideEndsDate(defaultState.rideEndsDate);
       setRideEndsTime(defaultState.rideEndsTime);
       setComment(defaultState.comment);
+      setPackageType(defaultState.packageType);
       setFlightNumber(defaultState.flightNumber);
       setNameOnSign(defaultState.nameOnSign);
       setAdditionalComment(defaultState.additionalComment);
@@ -210,6 +216,7 @@ export const BookingProvider = ({
           rideEndsDate,
           rideEndsTime,
           comment,
+          packageType,
           flightNumber,
           nameOnSign,
           additionalComment,
@@ -235,6 +242,7 @@ export const BookingProvider = ({
     rideEndsDate,
     rideEndsTime,
     comment,
+    packageType,
     flightNumber,
     nameOnSign,
     additionalComment,
@@ -255,6 +263,7 @@ export const BookingProvider = ({
     rideEndsDate,
     rideEndsTime,
     comment,
+    packageType,
     flightNumber,
     nameOnSign,
     additionalComment,
@@ -271,6 +280,7 @@ export const BookingProvider = ({
     setRideEndsDate,
     setRideEndsTime,
     setComment,
+    setPackageType,
     setFlightNumber,
     setNameOnSign,
     setAdditionalComment,
