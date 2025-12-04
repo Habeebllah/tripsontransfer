@@ -33,6 +33,7 @@
   "ride_instant_text": "ತಕ್ಷಣದ ಓಡಾಟ",
   "ride_km": "ಊರ/ಕಿಮೀ",
   "ride_pick_up": "ಎತ್ತಿಕೊಳ್ಳಿ",
+  "ride_to_text": "ಗೆ",
   "tab_add_return_text": "ಮರುಹೊಂದಿಸಿ",
   "tab_adult_text": "ಮಹಿಳಾ",
   "tab_another_location_text": "ಇನ್ನೊಂದು ಸ್ಥಳದಲ್ಲಿ ಕೊನೆಗೊಳ್ಳಿ",
@@ -41,6 +42,5 @@
   "tab_kids_text": "ಮಕ್ಕಳು",
   "tab_luggage_text": "ಬಾಗೇಜ್",
   "tab_return": "ಮರುಕಳಿಸಿ",
-  "tab_when_pickup_text": "ಎಂದುವರೆಗೆ ತೆಗೆದುಕೊಳ್ಳಬೇಕು",
-  "To": "ಸವಾರಿಗೆ_ಪಠ್ಯ"
+  "tab_when_pickup_text": "ಎಂದುವರೆಗೆ ತೆಗೆದುಕೊಳ್ಳಬೇಕು"
 }

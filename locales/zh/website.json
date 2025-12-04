@@ -33,6 +33,7 @@
   "ride_instant_text": "即时乘车",
   "ride_km": "骑行/公里",
   "ride_pick_up": "取件",
+  "ride_to_text": "到",
   "tab_add_return_text": "添加返回",
   "tab_adult_text": "成人",
   "tab_another_location_text": "在另一个地点结束",
@@ -41,6 +42,5 @@
   "tab_kids_text": "孩子们",
   "tab_luggage_text": "行李",
   "tab_return": "返回",
-  "tab_when_pickup_text": "何时取件",
-  "To": "骑行到文本"
+  "tab_when_pickup_text": "何时取件"
 }

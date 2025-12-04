@@ -33,6 +33,7 @@
   "ride_instant_text": "ਤੁਰੰਤ ਸਵਾਰੀ",
   "ride_km": "ਸਫਰ/ਕਿਮੀ",
   "ride_pick_up": "ਉਠਾਉਣਾ",
+  "ride_to_text": "ਤੱਕ",
   "tab_add_return_text": "ਵਾਪਸੀ ਸ਼ਾਮਲ ਕਰੋ",
   "tab_adult_text": "ਵੱਡਾ",
   "tab_another_location_text": "ਕਿਸੇ ਹੋਰ ਸਥਾਨ 'ਤੇ ਖਤਮ ਕਰੋ",
@@ -41,6 +42,5 @@
   "tab_kids_text": "ਬੱਚੇ",
   "tab_luggage_text": "ਸਾਮਾਨ",
   "tab_return": "ਵਾਪਸ",
-  "tab_when_pickup_text": "ਕਦੋਂ ਚੁੱਕਣਾ ਹੈ",
-  "To": "ਸਵਾਰੀ ਕਰਨ ਲਈ ਲਿਖੋ"
+  "tab_when_pickup_text": "ਕਦੋਂ ਚੁੱਕਣਾ ਹੈ"
 }

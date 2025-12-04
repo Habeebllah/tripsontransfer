@@ -33,6 +33,7 @@
   "ride_instant_text": "Taisteal Láithreach",
   "ride_km": "Tiomáint/Km",
   "ride_pick_up": "Tóg",
+  "ride_to_text": "Chun",
   "tab_add_return_text": "Cuir ar ais",
   "tab_adult_text": "Duine fásta",
   "tab_another_location_text": "Críochnaigh ag áit eile",
@@ -41,6 +42,5 @@
   "tab_kids_text": "Páistí",
   "tab_luggage_text": "Conradh",
   "tab_return": "Aisíoc",
-  "tab_when_pickup_text": "Cathain le pioc suas",
-  "To": "tiomáint_go_text"
+  "tab_when_pickup_text": "Cathain le pioc suas"
 }

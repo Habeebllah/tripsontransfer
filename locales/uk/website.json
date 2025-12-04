@@ -33,6 +33,7 @@
   "ride_instant_text": "Миттєва поїздка",
   "ride_km": "Поїздка/км",
   "ride_pick_up": "Забрати",
+  "ride_to_text": "До",
   "tab_add_return_text": "Додати повернення",
   "tab_adult_text": "Дорослий",
   "tab_another_location_text": "Закінчити в іншому місці",
@@ -41,6 +42,5 @@
   "tab_kids_text": "Діти",
   "tab_luggage_text": "Багаж",
   "tab_return": "Повернення",
-  "tab_when_pickup_text": "Коли забрати",
-  "To": "ride_to_text"
+  "tab_when_pickup_text": "Коли забрати"
 }

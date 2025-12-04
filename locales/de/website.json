@@ -33,6 +33,7 @@
   "ride_instant_text": "Sofortige Fahrt",
   "ride_km": "Fahrt/Km",
   "ride_pick_up": "Abholen",
+  "ride_to_text": "Zu",
   "tab_add_return_text": "Rückgabe hinzufügen",
   "tab_adult_text": "Erwachsene",
   "tab_another_location_text": "An einem anderen Ort enden",
@@ -41,6 +42,5 @@
   "tab_kids_text": "Kinder",
   "tab_luggage_text": "Gepäck",
   "tab_return": "Zurückkehren",
-  "tab_when_pickup_text": "Wann abholen?",
-  "To": "ride_to_text"
+  "tab_when_pickup_text": "Wann abholen?"
 }

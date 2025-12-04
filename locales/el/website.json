@@ -33,6 +33,7 @@
   "ride_instant_text": "Άμεση βόλτα",
   "ride_km": "Διαδρομή/Km",
   "ride_pick_up": "Σήκωσε",
+  "ride_to_text": "Προς",
   "tab_add_return_text": "Προσθήκη επιστροφής",
   "tab_adult_text": "Ενηλίκων",
   "tab_another_location_text": "Τερματισμός σε άλλη τοποθεσία",
@@ -41,6 +42,5 @@
   "tab_kids_text": "Παιδιά",
   "tab_luggage_text": "Αποσκευές",
   "tab_return": "Επιστροφή",
-  "tab_when_pickup_text": "Πότε να παραλάβετε",
-  "To": "ride_to_text"
+  "tab_when_pickup_text": "Πότε να παραλάβετε"
 }

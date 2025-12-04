@@ -33,6 +33,7 @@
   "ride_instant_text": "Okamžitá jízda",
   "ride_km": "Jízda/Km",
   "ride_pick_up": "Vyzvednutí",
+  "ride_to_text": "Na",
   "tab_add_return_text": "Přidat návrat",
   "tab_adult_text": "Dospělí",
   "tab_another_location_text": "Konec na jiném místě",
@@ -41,6 +42,5 @@
   "tab_kids_text": "Děti",
   "tab_luggage_text": "Zavazadla",
   "tab_return": "Návrat na",
-  "tab_when_pickup_text": "Kdy vyzvednout",
-  "To": "ride_to_text"
+  "tab_when_pickup_text": "Kdy vyzvednout"
 }

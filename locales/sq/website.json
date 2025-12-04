@@ -33,6 +33,7 @@
   "ride_instant_text": "Ngasje e Menjëhershme",
   "ride_km": "Ngasja/Km",
   "ride_pick_up": "Merrni",
+  "ride_to_text": "Për",
   "tab_add_return_text": "Shto Kthimin",
   "tab_adult_text": "Të rritur",
   "tab_another_location_text": "Mbaroni në një vend tjetër",
@@ -41,6 +42,5 @@
   "tab_kids_text": "Fëmijët",
   "tab_luggage_text": "Bagazhi",
   "tab_return": "Kthehu",
-  "tab_when_pickup_text": "Kur të marrim",
-  "To": "teksti_ride_to"
+  "tab_when_pickup_text": "Kur të marrim"
 }

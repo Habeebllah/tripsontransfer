@@ -43,24 +43,31 @@ export default function Footer() {
             <div className="w-full md:w-fit">
               <CountryChanger />
             </div>
-            {socialLinks.map((social, idx) => (
-              <Link
-                href={social.href}
-                key={idx}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex-center border-Grey-100 hover:bg-Grey-25 size-10 rounded-lg border bg-white shadow-[0px_1px_2px_0px_#0D0D120A] transition-all duration-200"
-              >
-                <Image
-                  src={social.icon}
-                  alt="social icon"
-                  width={18}
-                  height={18}
-                />
-              </Link>
-            ))}
+            <nav className="col-start gap-2">
+              <h6 className="text-xs font-medium md:hidden">
+                Connect with us on our social
+              </h6>
+              <div className="flex flex-wrap gap-2">
+                {socialLinks.map((social, idx) => (
+                  <Link
+                    href={social.href}
+                    key={idx}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex-center border-Grey-100 hover:bg-Grey-25 size-10 rounded-lg border bg-white shadow-[0px_1px_2px_0px_#0D0D120A] transition-all duration-200"
+                  >
+                    <Image
+                      src={social.icon}
+                      alt="social icon"
+                      width={18}
+                      height={18}
+                    />
+                  </Link>
+                ))}
+              </div>
+            </nav>
           </div>
-          <p className="text-Grey-600 flex flex-wrap items-start md:items-center gap-1 text-xs font-medium md:text-sm">
+          <p className="text-Grey-600 flex flex-wrap items-start gap-1 text-xs font-medium md:items-center md:text-sm">
             <span>© GetTranzport 2025. -</span>{" "}
             <Image
               src="/images/carpooling.jpg"
@@ -69,7 +76,9 @@ export default function Footer() {
               height={40}
               className="object-contain"
             />{" "}
-            <span>Owned by 2-Nice Rideshare & Carpooling Transport Services Inc.</span>
+            <span>
+              Owned by 2-Nice Rideshare & Carpooling Transport Services Inc.
+            </span>
           </p>
         </div>
       </div>

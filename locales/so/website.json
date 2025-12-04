@@ -33,6 +33,7 @@
   "ride_instant_text": "Raadinta Degdegga ah",
   "ride_km": "Raac/Km",
   "ride_pick_up": "Qaado",
+  "ride_to_text": "In",
   "tab_add_return_text": "Ku dar Soo Celin",
   "tab_adult_text": "Qof weyn",
   "tab_another_location_text": "Ku dhammee meel kale",
@@ -41,6 +42,5 @@
   "tab_kids_text": "Carruurta",
   "tab_luggage_text": "Baggage",
   "tab_return": "Dib u soo celi",
-  "tab_when_pickup_text": "Goorma la qaadanayo",
-  "To": "safar_ku_qaad"
+  "tab_when_pickup_text": "Goorma la qaadanayo"
 }

@@ -33,6 +33,7 @@
   "ride_instant_text": "インスタントライド",
   "ride_km": "走行距離/Km",
   "ride_pick_up": "ピックアップ",
+  "ride_to_text": "に",
   "tab_add_return_text": "戻すを追加",
   "tab_adult_text": "成人",
   "tab_another_location_text": "別の場所で終了する",
@@ -41,6 +42,5 @@
   "tab_kids_text": "子供",
   "tab_luggage_text": "荷物",
   "tab_return": "戻る",
-  "tab_when_pickup_text": "いつ受け取るか",
-  "To": "乗るためのテキスト"
+  "tab_when_pickup_text": "いつ受け取るか"
 }

@@ -33,6 +33,7 @@
   "ride_instant_text": "Tafiya kai tsaye",
   "ride_km": "Tafiya/km",
   "ride_pick_up": "Dauka",
+  "ride_to_text": "Zuwa",
   "tab_add_return_text": "Ƙara Komawa",
   "tab_adult_text": "Manya",
   "tab_another_location_text": "Ƙare a wani wuri",
@@ -41,6 +42,5 @@
   "tab_kids_text": "Yara",
   "tab_luggage_text": "Kayan kaya",
   "tab_return": "Komawa",
-  "tab_when_pickup_text": "Lokacin karba",
-  "To": "hau_zuwa_rubutu"
+  "tab_when_pickup_text": "Lokacin karba"
 }

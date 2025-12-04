@@ -33,6 +33,7 @@
   "ride_instant_text": "Corsa Istantanea",
   "ride_km": "Corsa/Km",
   "ride_pick_up": "Ritira",
+  "ride_to_text": "A",
   "tab_add_return_text": "Aggiungi Restituzione",
   "tab_adult_text": "Adulto",
   "tab_another_location_text": "Termina in un'altra posizione",
@@ -41,6 +42,5 @@
   "tab_kids_text": "Bambini",
   "tab_luggage_text": "Bagagli",
   "tab_return": "Restituisci",
-  "tab_when_pickup_text": "Quando ritirare",
-  "To": "cavalcare_al_testo"
+  "tab_when_pickup_text": "Quando ritirare"
 }

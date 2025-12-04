@@ -33,6 +33,7 @@
   "ride_instant_text": "Natychmiastowa przejażdżka",
   "ride_km": "Przejazd/Km",
   "ride_pick_up": "Odbierz",
+  "ride_to_text": "Do",
   "tab_add_return_text": "Dodaj zwrot",
   "tab_adult_text": "Dorosły",
   "tab_another_location_text": "Zakończ w innym miejscu",
@@ -41,6 +42,5 @@
   "tab_kids_text": "Dzieci",
   "tab_luggage_text": "Bagaż",
   "tab_return": "Zwróć",
-  "tab_when_pickup_text": "Kiedy odebrać",
-  "To": "jedź_do_tekstu"
+  "tab_when_pickup_text": "Kiedy odebrać"
 }

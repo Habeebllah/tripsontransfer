@@ -33,6 +33,7 @@
   "ride_instant_text": "Мгновенная поездка",
   "ride_km": "Поездка/км",
   "ride_pick_up": "Подобрать",
+  "ride_to_text": "К",
   "tab_add_return_text": "Добавить возврат",
   "tab_adult_text": "Взрослый",
   "tab_another_location_text": "Конец в другом месте",
@@ -41,6 +42,5 @@
   "tab_kids_text": "Дети",
   "tab_luggage_text": "Багаж",
   "tab_return": "Возвращаться",
-  "tab_when_pickup_text": "Когда забирать",
-  "To": "поездка_в_текст"
+  "tab_when_pickup_text": "Когда забирать"
 }

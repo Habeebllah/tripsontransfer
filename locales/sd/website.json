@@ -33,6 +33,7 @@
   "ride_instant_text": "فوري سواري",
   "ride_km": "سفر/ڪلو ميٽر",
   "ride_pick_up": "اُٿڻ",
+  "ride_to_text": "تُو",
   "tab_add_return_text": "واپسي شامل ڪريو",
   "tab_adult_text": "بالغ",
   "tab_another_location_text": "ٻي هنڌ ختم ڪريو",
@@ -41,6 +42,5 @@
   "tab_kids_text": "بچڙا",
   "tab_luggage_text": "سامان",
   "tab_return": "موٽڻ",
-  "tab_when_pickup_text": "کڏهن کڻڻ لاءِ",
-  "To": "سفر ڪرڻ جو متن"
+  "tab_when_pickup_text": "کڏهن کڻڻ لاءِ"
 }

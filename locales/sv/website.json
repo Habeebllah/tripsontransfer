@@ -33,6 +33,7 @@
   "ride_instant_text": "Omedelbar resa",
   "ride_km": "Cykeltur/km",
   "ride_pick_up": "Plocka upp",
+  "ride_to_text": "Till",
   "tab_add_return_text": "Lägg till retur",
   "tab_adult_text": "Vuxen",
   "tab_another_location_text": "Slut på en annan plats",
@@ -41,6 +42,5 @@
   "tab_kids_text": "Barn",
   "tab_luggage_text": "Bagage",
   "tab_return": "Återvända",
-  "tab_when_pickup_text": "När man ska hämta",
-  "To": "åk_till_text"
+  "tab_when_pickup_text": "När man ska hämta"
 }

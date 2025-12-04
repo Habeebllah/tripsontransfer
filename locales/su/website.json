@@ -33,6 +33,7 @@
   "ride_instant_text": "ركوب فوري",
   "ride_km": "ركوب/كم",
   "ride_pick_up": "إلتقاط",
+  "ride_to_text": "إلى",
   "tab_add_return_text": "أضف إرجاع",
   "tab_adult_text": "بالغ",
   "tab_another_location_text": "إنهاء في موقع آخر",
@@ -41,6 +42,5 @@
   "tab_kids_text": "أطفال",
   "tab_luggage_text": "أمتعة",
   "tab_return": "ارجع",
-  "tab_when_pickup_text": "متى يجب أن تأخذ",
-  "To": "ركوب إلى النص"
+  "tab_when_pickup_text": "متى يجب أن تأخذ"
 }

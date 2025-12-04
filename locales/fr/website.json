@@ -33,6 +33,7 @@
   "ride_instant_text": "La balade instantanée",
   "ride_km": "Trajet/Km",
   "ride_pick_up": "Ramassage",
+  "ride_to_text": "Pour",
   "tab_add_return_text": "Ajouter un retour",
   "tab_adult_text": "Adulte",
   "tab_another_location_text": "Terminer à un autre endroit",
@@ -41,6 +42,5 @@
   "tab_kids_text": "Les enfants",
   "tab_luggage_text": "Bagages",
   "tab_return": "Retour",
-  "tab_when_pickup_text": "Quand venir chercher",
-  "To": "ride_to_text"
+  "tab_when_pickup_text": "Quand venir chercher"
 }

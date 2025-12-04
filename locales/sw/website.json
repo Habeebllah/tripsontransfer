@@ -33,6 +33,7 @@
   "ride_instant_text": "Safari ya Haraka",
   "ride_km": "Safari/Km",
   "ride_pick_up": "Chukua",
+  "ride_to_text": "Kwa",
   "tab_add_return_text": "Ongeza Kurudi",
   "tab_adult_text": "Watu wazima",
   "tab_another_location_text": "Maliza katika eneo lingine",
@@ -41,6 +42,5 @@
   "tab_kids_text": "Watoto",
   "tab_luggage_text": "Mizigo",
   "tab_return": "Rudisha",
-  "tab_when_pickup_text": "Lini ya kuchukua",
-  "To": "panda_kuandikia"
+  "tab_when_pickup_text": "Lini ya kuchukua"
 }

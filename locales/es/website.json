@@ -33,6 +33,7 @@
   "ride_instant_text": "Viaje instantáneo",
   "ride_km": "Recorrido/Km",
   "ride_pick_up": "Levantar",
+  "ride_to_text": "A",
   "tab_add_return_text": "Agregar devolución",
   "tab_adult_text": "Adulto",
   "tab_another_location_text": "Terminar en otra ubicación",
@@ -41,6 +42,5 @@
   "tab_kids_text": "Niños",
   "tab_luggage_text": "Equipaje",
   "tab_return": "Devolver",
-  "tab_when_pickup_text": "Cuándo recogerlo",
-  "To": "viaje_al_texto"
+  "tab_when_pickup_text": "Cuándo recogerlo"
 }

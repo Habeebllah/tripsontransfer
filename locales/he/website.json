@@ -33,6 +33,7 @@
   "ride_instant_text": "נסיעה מיידית",
   "ride_km": "נסיעה/ק\"מ",
   "ride_pick_up": "איסוף",
+  "ride_to_text": "אל",
   "tab_add_return_text": "הוסף החזרה",
   "tab_adult_text": "מבוגר",
   "tab_another_location_text": "סיים במקום אחר",
@@ -41,6 +42,5 @@
   "tab_kids_text": "ילדים",
   "tab_luggage_text": "מזוודה",
   "tab_return": "החזר",
-  "tab_when_pickup_text": "מתי לאסוף",
-  "To": "רכיבה לטקסט"
+  "tab_when_pickup_text": "מתי לאסוף"
 }

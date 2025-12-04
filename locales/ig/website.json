@@ -33,6 +33,7 @@
   "ride_instant_text": "Ịnya ngwa ngwa",
   "ride_km": "Ịgbaa/km",
   "ride_pick_up": "Tụtụlite",
+  "ride_to_text": "Iji",
   "tab_add_return_text": "Tinye nloghachi",
   "tab_adult_text": "Okenye",
   "tab_another_location_text": "Kwụsị n'ebe ọzọ",
@@ -41,6 +42,5 @@
   "tab_kids_text": "Ụmụaka",
   "tab_luggage_text": "Akpa",
   "tab_return": "laghachi",
-  "tab_when_pickup_text": "Mgbe ị ga-ebuli",
-  "To": "gbagoro_na_ederede"
+  "tab_when_pickup_text": "Mgbe ị ga-ebuli"
 }

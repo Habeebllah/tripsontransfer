@@ -33,6 +33,7 @@
   "ride_instant_text": "Statim Iter",
   "ride_km": "Currere/Km",
   "ride_pick_up": "Sume",
+  "ride_to_text": "Ad",
   "tab_add_return_text": "Add Redde",
   "tab_adult_text": "Adultus",
   "tab_another_location_text": "Finis ad aliam locum",
@@ -41,6 +42,5 @@
   "tab_kids_text": "Pueri",
   "tab_luggage_text": "Baga",
   "tab_return": "Redde",
-  "tab_when_pickup_text": "Quando tollere",
-  "To": "ride_ad_textum"
+  "tab_when_pickup_text": "Quando tollere"
 }

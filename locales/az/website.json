@@ -33,6 +33,7 @@
   "ride_instant_text": "Ani Səyahət",
   "ride_km": "Sürüş/Km",
   "ride_pick_up": "Qaldır",
+  "ride_to_text": "To",
   "tab_add_return_text": "Qayıt əlavə et",
   "tab_adult_text": "Yetkin",
   "tab_another_location_text": "Başqa bir yerdə bitirin",
@@ -41,6 +42,5 @@
   "tab_kids_text": "Uşaqlar",
   "tab_luggage_text": "Bağaj",
   "tab_return": "Qayıt",
-  "tab_when_pickup_text": "Nə vaxt götürmək lazımdır",
-  "To": "səfərə_getmək"
+  "tab_when_pickup_text": "Nə vaxt götürmək lazımdır"
 }

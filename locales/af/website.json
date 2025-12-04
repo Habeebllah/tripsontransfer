@@ -33,6 +33,7 @@
   "ride_instant_text": "Instant Rit",
   "ride_km": "Ry/Km",
   "ride_pick_up": "Haal op",
+  "ride_to_text": "Om",
   "tab_add_return_text": "Voeg Terug By",
   "tab_adult_text": "Volwassene",
   "tab_another_location_text": "Eindig by 'n ander plek",
@@ -41,6 +42,5 @@
   "tab_kids_text": "Kinders",
   "tab_luggage_text": "Bagasie",
   "tab_return": "Terug",
-  "tab_when_pickup_text": "Wanneer om op te tel",
-  "To": "ry_na_tekst"
+  "tab_when_pickup_text": "Wanneer om op te tel"
 }

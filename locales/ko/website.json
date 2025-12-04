@@ -33,6 +33,7 @@
   "ride_instant_text": "즉시 탑승",
   "ride_km": "라이드/Km",
   "ride_pick_up": "픽업",
+  "ride_to_text": "To",
   "tab_add_return_text": "반품 추가",
   "tab_adult_text": "성인",
   "tab_another_location_text": "다른 위치에서 종료",
@@ -41,6 +42,5 @@
   "tab_kids_text": "어린이",
   "tab_luggage_text": "수하물",
   "tab_return": "반환",
-  "tab_when_pickup_text": "수령 시기",
-  "To": "라이드_투_텍스트"
+  "tab_when_pickup_text": "수령 시기"
 }

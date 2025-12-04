@@ -33,6 +33,7 @@
   "ride_instant_text": "तत्काल सवारी",
   "ride_km": "सवारी/किमी",
   "ride_pick_up": "उठाउनुहोस्",
+  "ride_to_text": "लाई",
   "tab_add_return_text": "फिर्ता थप्नुहोस्",
   "tab_adult_text": "वयस्क",
   "tab_another_location_text": "अर्को स्थानमा समाप्त गर्नुहोस्",
@@ -41,6 +42,5 @@
   "tab_kids_text": "बालबालिका",
   "tab_luggage_text": "सामान",
   "tab_return": "फिर्ता",
-  "tab_when_pickup_text": "कहिले उठाउने",
-  "To": "सवारीमा जानुहोस्"
+  "tab_when_pickup_text": "कहिले उठाउने"
 }

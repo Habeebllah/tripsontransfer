@@ -33,6 +33,7 @@
   "ride_instant_text": "Perjalanan Segera",
   "ride_km": "Tunggang/Km",
   "ride_pick_up": "Ambil",
+  "ride_to_text": "Untuk",
   "tab_add_return_text": "Tambah Pulangan",
   "tab_adult_text": "Dewasa",
   "tab_another_location_text": "Tamat di lokasi lain",
@@ -41,6 +42,5 @@
   "tab_kids_text": "Kanak-kanak",
   "tab_luggage_text": "Bagasi",
   "tab_return": "Kembali",
-  "tab_when_pickup_text": "Bila untuk mengambil",
-  "To": "naik_ke_teks"
+  "tab_when_pickup_text": "Bila untuk mengambil"
 }

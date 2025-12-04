@@ -33,6 +33,7 @@
   "ride_instant_text": "Chuyến đi ngay lập tức",
   "ride_km": "Đi/Km",
   "ride_pick_up": "Nhặt lên",
+  "ride_to_text": "Đến",
   "tab_add_return_text": "Thêm Trả lại",
   "tab_adult_text": "Người lớn",
   "tab_another_location_text": "Kết thúc tại một địa điểm khác",
@@ -41,6 +42,5 @@
   "tab_kids_text": "Trẻ em",
   "tab_luggage_text": "Hành lý",
   "tab_return": "Trở lại",
-  "tab_when_pickup_text": "Khi nào để lấy",
-  "To": "đi xe đến văn bản"
+  "tab_when_pickup_text": "Khi nào để lấy"
 }

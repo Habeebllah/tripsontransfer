@@ -33,6 +33,7 @@
   "ride_instant_text": "Tuja Veturo",
   "ride_km": "Veturo/Km",
   "ride_pick_up": "Prenu",
+  "ride_to_text": "Al",
   "tab_add_return_text": "Aldoni Revenon",
   "tab_adult_text": "Plenkreskulo",
   "tab_another_location_text": "Finu ĉe alia loko",
@@ -41,6 +42,5 @@
   "tab_kids_text": "Infanoj",
   "tab_luggage_text": "Bagaĝo",
   "tab_return": "Reveno",
-  "tab_when_pickup_text": "Kiam repreni",
-  "To": "veturo_al_teksto"
+  "tab_when_pickup_text": "Kiam repreni"
 }

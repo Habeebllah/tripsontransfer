@@ -33,6 +33,7 @@
   "ride_instant_text": "Lẹsẹkẹsẹ Gigun",
   "ride_km": "Gigun / km",
   "ride_pick_up": "Gbe soke",
+  "ride_to_text": "Si",
   "tab_add_return_text": "Fi Pada",
   "tab_adult_text": "Agbalagba",
   "tab_another_location_text": "Pari ni ipo miiran",
@@ -41,6 +42,5 @@
   "tab_kids_text": "Awọn ọmọ wẹwẹ",
   "tab_luggage_text": "Ẹru",
   "tab_return": "Pada",
-  "tab_when_pickup_text": "Nigbati lati gbe soke",
-  "To": "gun_to_text"
+  "tab_when_pickup_text": "Nigbati lati gbe soke"
 }

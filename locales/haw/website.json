@@ -33,6 +33,7 @@
   "ride_instant_text": "Holo Kākou",
   "ride_km": "Kipa/Km",
   "ride_pick_up": "E koho",
+  "ride_to_text": "I ke",
   "tab_add_return_text": "E hoʻoikaika i ka hoʻihoʻi",
   "tab_adult_text": "Kāne",
   "tab_another_location_text": "E pau i kahi ʻē aʻe",
@@ -41,6 +42,5 @@
   "tab_kids_text": "Nā keiki",
   "tab_luggage_text": "Lūʻau",
   "tab_return": "Hoʻokuʻu",
-  "tab_when_pickup_text": "Ke koho ʻana i ka mea e lawe aku",
-  "To": "e noho ana i ka mokulele"
+  "tab_when_pickup_text": "Ke koho ʻana i ka mea e lawe aku"
 }

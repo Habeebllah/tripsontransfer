@@ -33,6 +33,7 @@
   "ride_instant_text": "Directe rit",
   "ride_km": "Rit/Km",
   "ride_pick_up": "Ophalen",
+  "ride_to_text": "Naar",
   "tab_add_return_text": "Retour toevoegen",
   "tab_adult_text": "Volwassen",
   "tab_another_location_text": "Eindigen op een andere locatie",
@@ -41,6 +42,5 @@
   "tab_kids_text": "Kinderen",
   "tab_luggage_text": "Bagage",
   "tab_return": "Opbrengst",
-  "tab_when_pickup_text": "Wanneer ophalen",
-  "To": "rit_naar_tekst"
+  "tab_when_pickup_text": "Wanneer ophalen"
 }

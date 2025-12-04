@@ -33,6 +33,7 @@
   "ride_instant_text": "მყისიერი მგზავრობა",
   "ride_km": "გადასვლა/კმ",
   "ride_pick_up": "აიღე",
+  "ride_to_text": "კი",
   "tab_add_return_text": "დააბრუნე",
   "tab_adult_text": "ზრდასრული",
   "tab_another_location_text": "დაასრულეთ სხვა ადგილას",
@@ -41,6 +42,5 @@
   "tab_kids_text": "ბავშვები",
   "tab_luggage_text": "ბარგი",
   "tab_return": "დააბრუნე",
-  "tab_when_pickup_text": "როდის უნდა აიღო",
-  "To": "გადასვლა ტექსტზე"
+  "tab_when_pickup_text": "როდის უნდა აიღო"
 }

@@ -33,6 +33,7 @@
   "ride_instant_text": "Instantna vožnja",
   "ride_km": "Vožnja/Km",
   "ride_pick_up": "Preuzmi",
+  "ride_to_text": "Да",
   "tab_add_return_text": "Dodaj povratak",
   "tab_adult_text": "Odrasla osoba",
   "tab_another_location_text": "Završite na drugoj lokaciji",
@@ -41,6 +42,5 @@
   "tab_kids_text": "Deca",
   "tab_luggage_text": "Prtljag",
   "tab_return": "Vrati",
-  "tab_when_pickup_text": "Kada pokupiti",
-  "To": "vožnja_do_teksta"
+  "tab_when_pickup_text": "Kada pokupiti"
 }
