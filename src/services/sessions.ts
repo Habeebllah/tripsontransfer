@@ -8,7 +8,7 @@ const USER_SESSION_KEY = "gettranzport-session";
 const GOOGLE_SESSION_KEY = "google-session";
 
 const EXPIRY_TIME =
-  process.env.NODE_ENV === "development" ? 2 * 60 * 60 * 1000 : 5 * 60 * 1000;
+  process.env.NODE_ENV === "development" ? 2 * 60 * 60 * 1000 : 6 * 60 * 60 * 1000;
 
 export async function getGoogleSessionKey() {
   return GOOGLE_SESSION_KEY;
