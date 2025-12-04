@@ -31,7 +31,7 @@ const UserAvatar: React.FC<AuthUserData> = ({
             alt="profile picture"
             width={30}
             height={30}
-            className="rounded-full object-cover"
+            className="rounded-full object-cover cursor-pointer"
           />
         )}
       </PopoverTrigger>
