@@ -12,6 +12,7 @@ import {
 } from "@/lib/actions/ride.action";
 import { useRideDuration } from "./use-ride-duration";
 import { handleSuccess } from "@/helpers/status";
+import { getDistanceUnit } from "./use-distance-conversion";
 
 export default function useAdditionalInfo({
   currentTab,
@@ -52,7 +53,7 @@ export default function useAdditionalInfo({
     comment,
   } = useBooking();
 
-  const { durationHours } = useRideDuration(
+  const { estimatedArrival, estimatedMinutes } = useRideDuration(
     pickupDate,
     pickupTime,
     distance,
@@ -110,6 +111,8 @@ export default function useAdditionalInfo({
           name_to_hold: data.nameOnSign || "",
           comment: data.additionalComment || "",
           distance: distance,
+          estimated_time: `${estimatedArrival} (${estimatedMinutes}m)`,
+          distance_unit: getDistanceUnit(distance),
         };
 
         const response = await createRidesRequestAction(ridePayload);
@@ -176,7 +179,7 @@ export default function useAdditionalInfo({
           pickup_time: pickupTime,
           dropoff_date: rideEndsDate,
           dropoff_time: rideEndsTime,
-          duration_hours: durationHours,
+          duration_hours: `${estimatedArrival} (${estimatedMinutes}m)`,
           adults: adults,
           kids: kids.infant + kids.convertible + kids.booster,
           luggage: luggage,

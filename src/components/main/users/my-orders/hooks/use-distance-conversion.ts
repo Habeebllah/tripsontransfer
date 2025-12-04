@@ -73,3 +73,13 @@ export function useDistanceConversion(distanceString: string | undefined) {
 
   return convertedDistances;
 }
+
+export function getDistanceUnit(distance: string): string | null {
+  // Trim whitespace
+  const trimmed = distance.trim();
+
+  // Match any number followed by a unit
+  const match = trimmed.match(/^[\d.]+\s*([a-zA-Z]+)$/);
+
+  return match ? match[1].toLowerCase() : null;
+}

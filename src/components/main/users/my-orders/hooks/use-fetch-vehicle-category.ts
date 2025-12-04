@@ -1,4 +1,6 @@
 import { useBooking } from "@/context/booking-context";
+import { useDistanceConversion } from "./use-distance-conversion";
+import { usePriceCalculation } from "./use-price-calculation";
 
 export function useFetchVehicleCategory() {
   const {
@@ -8,12 +10,20 @@ export function useFetchVehicleCategory() {
     from,
     to,
     vehicleCategory,
+    distance,
   } = useBooking();
+
+  const { kilometers } = useDistanceConversion(distance);
+
+  const estimatedPrice = usePriceCalculation(
+    Number(vehicleCategory.max_estimated_price_per_km),
+    kilometers,
+  );
 
   const handleVehicleSelect = (category: VehicleCategory) => {
     setVehicleCategory(category);
     setVehicleCategoryId(category.id);
-    setPrice(Number(category.max_estimated_price_per_km));
+    setPrice(estimatedPrice!);
   };
 
   return {

@@ -1,5 +1,4 @@
 import RenderMyOrder from "@/components/main/users/my-orders/render-my-order";
-import { getAllRidesRequestsApi } from "@/services/apis/ride.api";
 import { Metadata } from "next";
 import { use } from "react";
 
@@ -7,9 +6,10 @@ export const metadata: Metadata = {
   title: "My Order",
 };
 
-export default function Page() {
-  const rsp = use(getAllRidesRequestsApi());
-  console.log("🚀 ~ Page ~ rsp:", rsp)
+export default function Page(props: {
+  searchParams: Promise<{ status: "all" | "active" | "history" }>;
+}) {
+  const { status } = use(props.searchParams);
 
   return (
     <main>
@@ -19,7 +19,7 @@ export default function Page() {
             My Trips
           </h1>
 
-          <RenderMyOrder />
+          <RenderMyOrder status={status} />
         </div>
       </section>
     </main>

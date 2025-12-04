@@ -1,6 +1,6 @@
 type RideTab = "ride" | "hour" | "delivery";
 
-type RideStatus = "requesting_offers" | "cancelled"|"confirmed"|"completed";
+type RideStatus = "requesting_offers" | "cancelled" | "confirmed" | "completed";
 
 type DeliveryRequest = {
   id: string;
@@ -103,7 +103,9 @@ type RidesRequest = {
   comment: string;
   vehicle_category: number;
   vehicle_category_name: string;
+  recommended_price: string;
   distance: string;
+  estimated_time: string;
   created_at: string;
   updated_at: string;
 };

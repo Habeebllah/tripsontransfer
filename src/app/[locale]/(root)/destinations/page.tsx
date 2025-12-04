@@ -15,7 +15,7 @@ const faqQuestions = [
     id: 1,
     title: "How often do I get paid?",
     content:
-      "Payments are processed monthly (or more often, depending on region) once your earnings reach a minimum threshold.",
+      "Payments are processed weekly (or more often, depending on region) once your earnings reach a minimum threshold.",
   },
   {
     id: 2,

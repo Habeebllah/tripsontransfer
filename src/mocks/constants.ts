@@ -199,3 +199,12 @@ export const DRIVERS_PRICING_FAQS = [
       "Drivers can adjust their fare prices anytime before the passenger selects an offer. Once accepted, the price becomes final.",
   },
 ];
+
+export const VEHICLES_OFFERS = [
+  "/svgs/offers/wifi.svg",
+  "/svgs/offers/charge.svg",
+  "/svgs/offers/drinks.svg",
+  "/svgs/offers/ac.svg",
+  "/svgs/offers/booster-seat.svg",
+  "/svgs/offers/protected-glass.svg",
+];

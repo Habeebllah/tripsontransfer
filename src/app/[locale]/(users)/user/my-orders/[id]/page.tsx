@@ -2,6 +2,7 @@ import ChatIcon from "@/components/main/carriers/sidebar/icons/chat-icon";
 import CarImageIcon from "@/components/main/icons/car-image-icon";
 import DistanceIcon from "@/components/main/icons/distance-icon";
 import GuageIcon from "@/components/main/icons/guage-icon";
+import DistanceFormatUI from "@/components/main/users/my-orders/distance-format-ui";
 import CancelTripAction from "@/components/main/users/my-orders/modals/cancel-trip-action";
 import CancelledModal from "@/components/main/users/my-orders/modals/cancelled-modal";
 import InProgressModal from "@/components/main/users/my-orders/modals/in-progress-modal";
@@ -9,9 +10,11 @@ import PickUpModal from "@/components/main/users/my-orders/modals/pickup-modal";
 import { Badge } from "@/components/ui/badge";
 import BackButton from "@/components/ui/buttons/back-button";
 import BaseButton from "@/components/ui/buttons/base-button";
+import ErrorUI from "@/components/ui/error-ui/error-ui";
+import { formatDate } from "@/helpers/date";
 import { StatusColorsMap } from "@/helpers/status";
 import { cn } from "@/lib/utils";
-import { offers, orders } from "@/mocks/offers";
+import { getSingleRidesRequestsApi } from "@/services/apis/ride.api";
 import {
   Calendar,
   Download,
@@ -26,24 +29,60 @@ import {
 } from "lucide-react";
 import { Metadata } from "next";
 import Image from "next/image";
-import { redirect } from "next/navigation";
+import { use } from "react";
 
 export const metadata: Metadata = {
   title: "Order Details",
 };
 
-export default async function page({
-  params,
-}: {
-  params: Promise<{ id: string }>;
-}) {
-  const { id } = await params;
+export default function Page(props: { params: Promise<{ id: string }> }) {
+  const { id } = use(props.params);
+  const rsp = use(getSingleRidesRequestsApi(id));
 
-  const order = orders.find((order) => {
-    return order.id === id;
-  });
+  if (!rsp.ok) {
+    const code = rsp.body.code;
+    const message = rsp.body.message;
+    const description = rsp.body.message;
 
-  if (!order) return redirect("/user/my-orders");
+    const errorDetails = {
+      code,
+      message,
+      description,
+    };
+
+    return (
+      <div className="col-start container gap-6 py-14">
+        <div className="flex-between w-full">
+          <div className="flex flex-wrap gap-2">
+            <BackButton />
+            <h1 className="text-Grey-700 text-lg font-medium sm:text-3xl">
+              Order detail
+            </h1>
+          </div>
+          <div className="w-full flex-1 space-y-6 bg-white group-has-data-pending/pending:animate-pulse">
+            <ErrorUI {...errorDetails} />
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  const {
+    book_id,
+    pickup,
+    dropoff,
+    pickup_date,
+    status,
+    adults,
+    luggage,
+    flight_number,
+    name_to_hold,
+    comment,
+    vehicle_category_name,
+    passenger,
+    distance,
+    estimated_time,
+  } = rsp.body;
 
   return (
     <main>
@@ -58,17 +97,17 @@ export default async function page({
             </div>
             <div className="flex flex-wrap items-center justify-end gap-2">
               <h4 className="text-Grey-900 text-sm font-normal md:text-base">
-                {id}
+                {book_id}
               </h4>
               <Badge
                 className={cn(
                   "rounded-lg px-2 py-1 text-xs font-semibold capitalize",
                   StatusColorsMap[
-                    order.status.toLowerCase() as keyof typeof StatusColorsMap
+                    status.toLowerCase() as keyof typeof StatusColorsMap
                   ],
                 )}
               >
-                {order.status}
+                {status}
               </Badge>
             </div>
           </div>
@@ -88,13 +127,13 @@ export default async function page({
                         <div className="col-start gap-1">
                           <span className="text-Grey-400 text-sm">Pickup</span>
                           <p className="max-w-[300px] md:text-base">
-                            {order.from || "N/A"}
+                            {pickup || "N/A"}
                           </p>
                         </div>
                       </div>
                     </div>
                     <MoveDown className="absolute top-[35%] -left-2 size-8" />
-                    {order.to && (
+                    {dropoff && (
                       <div className="flex-start mt-5 gap-3">
                         <div className="col-start gap-2">
                           <div className="bg-Primary-900 size-4 rounded-full" />
@@ -104,7 +143,7 @@ export default async function page({
                             <span className="text-Grey-400 text-sm">
                               Drop-off
                             </span>
-                            <p className="md:text-base">{order.to || "N/A"}</p>
+                            <p className="md:text-base">{dropoff || "N/A"}</p>
                           </div>
                         </div>
                       </div>
@@ -113,31 +152,33 @@ export default async function page({
                   <ul className="col-start text-Grey-900 gap-2 text-sm font-medium md:text-base">
                     <li className="flex items-center gap-2">
                       <Calendar className="text-Grey-400 size-4" />
-                      <span>{order.date}</span>
+                      <span>{formatDate(pickup_date)}</span>
                     </li>
                     <li className="flex items-center gap-2">
                       <GuageIcon />
-                      <span>Estimated arrival 01:12 pm (32m)</span>
+                      <span>Estimated arrival {estimated_time}</span>
                     </li>
                     <li className="flex items-center gap-2">
                       <DistanceIcon />
-                      <span>Distance 35 km / 22 Miles</span>
+                      <span>
+                        Distance <DistanceFormatUI distance={distance} />
+                      </span>
                     </li>
                     <li className="flex items-center gap-2">
                       <Users className="text-Grey-400 size-4" />
-                      <span>{order.passengers} Adults</span>
+                      <span>{adults} Adults</span>
                     </li>
                     <li className="flex items-center gap-2">
                       <Luggage className="text-Grey-400 size-4" />
-                      <span>3</span>
+                      <span>{luggage}</span>
                     </li>
                     <li className="flex items-center gap-2">
                       <PlaneLanding className="text-Grey-400 size-4" />
-                      <span>AX29CD</span>
+                      <span>{flight_number}</span>
                     </li>
                     <li className="flex items-center gap-2">
                       <IdCard className="text-Grey-400 size-4" />
-                      <span>John Doe</span>
+                      <span>{name_to_hold}</span>
                     </li>
                     <li className="flex items-center gap-2">
                       <Image
@@ -147,10 +188,10 @@ export default async function page({
                         height={18}
                         className="size-4"
                       />
-                      <span>Lorum Ipsum</span>
+                      <span>{comment}</span>
                     </li>
                   </ul>
-                  {order.status.toLocaleLowerCase() !== "cancelled" && (
+                  {status.toLocaleLowerCase() !== "cancelled" && (
                     <CancelTripAction id={id} />
                   )}
                 </div>
@@ -167,25 +208,25 @@ export default async function page({
                       <div
                         className={cn(
                           "bg-Primary-300 size-4 rounded-full md:size-6",
-                          order.status.toLocaleLowerCase() === "cancelled" &&
+                          status.toLocaleLowerCase() === "cancelled" &&
                             "bg-Red-100",
                         )}
                       />
                       <div
                         className={cn(
                           "bg-Grey-100 w-0.5 grow",
-                          order.status.toLocaleLowerCase() === "in-progress" &&
+                          status.toLocaleLowerCase() === "in-progress" &&
                             "bg-Primary-300",
-                          order.status.toLocaleLowerCase() === "cancelled" &&
+                          status.toLocaleLowerCase() === "cancelled" &&
                             "bg-Red-100",
                         )}
                       />
                       <div
                         className={cn(
                           "border-Grey-100 size-4 rounded-full border md:size-6",
-                          order.status.toLocaleLowerCase() === "in-progress" &&
+                          status.toLocaleLowerCase() === "in-progress" &&
                             "border-Primary-300",
-                          order.status.toLocaleLowerCase() === "cancelled" &&
+                          status.toLocaleLowerCase() === "cancelled" &&
                             "border-Red-100 bg-Red-100",
                         )}
                       />
@@ -198,7 +239,7 @@ export default async function page({
                           Paid & Confirmed
                         </h4>
                         <p className="text-Grey-400 text-xs md:text-sm">
-                          {order.date}
+                          {formatDate(pickup_date)}
                         </p>
                       </div>
                       <div className="col-start text-Grey-400 gap-1 font-medium">
@@ -216,13 +257,11 @@ export default async function page({
             </div>
             {/* DRIVER INFO */}
             <div className="col-start w-full gap-5">
-              {order.status.toLocaleLowerCase() === "cancelled" && (
-                <CancelledModal />
-              )}
-              {order.status.toLocaleLowerCase() === "confirmed" && (
+              {status.toLocaleLowerCase() === "cancelled" && <CancelledModal />}
+              {status.toLocaleLowerCase() === "confirmed" && (
                 <PickUpModal id={id} />
               )}
-              {order.status.toLocaleLowerCase() === "in-progress" && (
+              {status.toLocaleLowerCase() === "in-progress" && (
                 <InProgressModal id={id} />
               )}
               <div className="col-start border-Grey-100 w-full gap-5 rounded-xl border bg-white">
@@ -269,7 +308,7 @@ export default async function page({
                     <h3 className="text-Grey-500 flex-start gap-5 text-base font-medium md:text-lg">
                       <span>License Plate</span>{" "}
                       <span className="text-Grey-900 text-lg font-bold md:text-xl">
-                        689 8YG 88
+                        -
                       </span>
                     </h3>
                   </div>
@@ -280,7 +319,7 @@ export default async function page({
                         Brand
                       </p>
                       <p className="text-Grey-900 text-base font-bold md:text-lg">
-                        Ford
+                        -
                       </p>
                     </div>
                     <div className="grid w-full grid-cols-2">
@@ -288,7 +327,7 @@ export default async function page({
                         Model
                       </p>
                       <p className="text-Grey-900 text-base font-bold md:text-lg">
-                        Expedition
+                        -
                       </p>
                     </div>
                     <div className="grid w-full grid-cols-2">
@@ -296,7 +335,7 @@ export default async function page({
                         Class
                       </p>
                       <p className="text-Grey-900 text-base font-bold md:text-lg">
-                        SUV
+                        {vehicle_category_name}
                       </p>
                     </div>
                     <div className="grid w-full grid-cols-2">
@@ -304,7 +343,7 @@ export default async function page({
                         Passengers
                       </p>
                       <p className="text-Grey-900 text-base font-bold md:text-lg">
-                        6
+                        {passenger}
                       </p>
                     </div>
                     <div className="grid w-full grid-cols-2">
@@ -312,7 +351,7 @@ export default async function page({
                         Baggage
                       </p>
                       <p className="text-Grey-900 text-base font-bold md:text-lg">
-                        5
+                        {luggage}
                       </p>
                     </div>
                     <div className="grid w-full grid-cols-2">
@@ -320,7 +359,7 @@ export default async function page({
                         Year
                       </p>
                       <p className="text-Grey-900 text-base font-bold md:text-lg">
-                        2024
+                        -
                       </p>
                     </div>
                     <div className="grid w-full grid-cols-2">
@@ -328,7 +367,7 @@ export default async function page({
                         Color
                       </p>
                       <p className="text-Grey-900 text-base font-bold md:text-lg">
-                        Black
+                        -
                       </p>
                     </div>
                     <div className="grid w-full grid-cols-2">
@@ -336,7 +375,8 @@ export default async function page({
                         Amenity
                       </p>
                       <div className="flex flex-wrap gap-3">
-                        {offers.map((item, idx) => (
+                        -
+                        {/* {offers.map((item, idx) => (
                           <Image
                             key={idx}
                             src={item}
@@ -344,7 +384,7 @@ export default async function page({
                             width={20}
                             height={20}
                           />
-                        ))}
+                        ))} */}
                       </div>
                     </div>
                   </div>
@@ -353,7 +393,7 @@ export default async function page({
               <div
                 className={cn(
                   "grid w-full grid-cols-1 gap-5",
-                  order.status.toLocaleLowerCase() === "cancelled"
+                  status.toLocaleLowerCase() === "cancelled"
                     ? ""
                     : "md:grid-cols-2",
                 )}
@@ -370,17 +410,15 @@ export default async function page({
                   <div className="col-start w-full gap-4 px-4 pb-5">
                     <div className="flex-between text-Grey-700 w-full text-sm md:text-base">
                       <h5>Price</h5>
-                      <h4 className="font-semibold">${order.price}</h4>
+                      <h4 className="font-semibold">{/* PRICE COMES IN */}-</h4>
                     </div>
                     <div className="flex-between text-Grey-700 w-full text-sm md:text-base">
                       <h5>Discount</h5>
-                      <h4 className="text-Green-400 font-semibold">
-                        (-10%) $12
-                      </h4>
+                      <h4 className="text-Green-400 font-semibold">0</h4>
                     </div>
                     <div className="flex-between text-Grey-700 border-Grey-100 mt-3 w-full border-t pt-4 text-sm md:text-base">
                       <h5>Total</h5>
-                      <h4 className="text-lg font-semibold md:text-xl">$108</h4>
+                      <h4 className="text-lg font-semibold md:text-xl">$0</h4>
                     </div>
                     <BaseButton className="border-Grey-100 flex-center text-Grey-900! gap-2 border bg-white!">
                       <Download className="size-5" />
@@ -389,7 +427,7 @@ export default async function page({
                   </div>
                 </div>
                 {["confirmed", "in-progress", "completed"].includes(
-                  order.status.toLocaleLowerCase(),
+                  status.toLocaleLowerCase(),
                 ) && (
                   <div className="col-start border-Grey-100 w-full gap-5 rounded-xl border bg-white">
                     <div className="border-Grey-50 flex-between w-full border-b px-4 py-2">

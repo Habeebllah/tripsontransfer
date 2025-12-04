@@ -15,6 +15,7 @@ import { Calendar, Luggage, MoveDown, Users } from "lucide-react";
 import { useRouter } from "next/navigation";
 import GuageIcon from "../../icons/guage-icon";
 import DistanceIcon from "../../icons/distance-icon";
+import DistanceFormatUI from "./distance-format-ui";
 
 type BookingInfoProps = {
   showOtherInfo?: boolean;
@@ -47,8 +48,7 @@ export default function BookingInfo({
     rideEndsTime,
   );
 
-  const { kilometers, miles, feet, unit, value } =
-    useDistanceConversion(distance);
+  const { kilometers } = useDistanceConversion(distance);
 
   const estimatedPrice = usePriceCalculation(
     Number(vehicleCategory.max_estimated_price_per_km),
@@ -147,16 +147,7 @@ export default function BookingInfo({
           <div className="flex-start gap-3">
             <DistanceIcon />
             <p>
-              Distance:{" "}
-              {/* Conditional rendering for distance based on original unit and value */}
-              {unit === "ft" && value !== null
-                ? `${feet} ft`
-                : kilometers !== null
-                  ? `${kilometers.toFixed(2)} km`
-                  : "N/A"}
-              {miles !== null && unit !== "ft"
-                ? ` (${miles.toFixed(2)} miles)`
-                : ""}
+              Distance: <DistanceFormatUI distance={distance} />
             </p>
           </div>
           {showOtherInfo && (
