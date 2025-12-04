@@ -69,7 +69,7 @@ export default function Footer() {
               height={40}
               className="object-contain"
             />{" "}
-            <span>owned by 2-Nice Rideshare & Carpooling Transport Services Inc.</span>
+            <span>Owned by 2-Nice Rideshare & Carpooling Transport Services Inc.</span>
           </p>
         </div>
       </div>

@@ -21,11 +21,11 @@ export default function AccountInfoForm() {
         />
         <BaseButton
           type="button"
-          className="bg-Grey-75! text-Grey-900! px-4 py-2! md:w-fit!"
+          className="bg-Grey-75! text-Grey-900! px-4 py-2! md:w-fit! text-sm!"
         >
           Upload profile picture
         </BaseButton>
-        <p className="text-Grey-300 text-sm font-normal">
+        <p className="text-Grey-300 text-xs font-normal">
           (100X100) JPG, GIF or PNG. 1MB Max.
         </p>
       </div>
@@ -53,7 +53,7 @@ export default function AccountInfoForm() {
         <label className="text-Grey-900 text-sm font-medium">
           Phone Number
         </label>
-        <div className="border-Grey-100 bg-Grey-10 has-[input:focus]:border-Primary-500 flex w-full items-center overflow-hidden! rounded-lg">
+        <div className="border-Grey-100 bg-Grey-10 has-[input:focus]:border-Primary-500 flex w-full items-center rounded-lg">
           <Controller
             name="phoneNumber"
             control={control}
@@ -64,6 +64,7 @@ export default function AccountInfoForm() {
                 countrySelectorStyleProps={{
                   className: "h-12!",
                   buttonClassName: "h-full!",
+                  
                 }}
                 onChange={field.onChange}
                 className="w-full!"

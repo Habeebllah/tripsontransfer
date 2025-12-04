@@ -35,7 +35,7 @@ export default function SignUpPhone({
           <label className="text-Grey-900 text-sm font-medium">
             Phone Number
           </label>
-          <div className="border-Grey-100 bg-Grey-10 has-[input:focus]:border-Primary-500 flex w-full items-center rounded-lg overflow-hidden!">
+          <div className="border-Grey-100 bg-Grey-10 has-[input:focus]:border-Primary-500 flex w-full items-center rounded-lg">
             <Controller
               name="phoneNumber"
               control={control}

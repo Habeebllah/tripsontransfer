@@ -84,7 +84,8 @@ type HourlyRequestPayload = {
 };
 
 type RidesRequest = {
-  id: string;
+  id: number;
+  book_id: number;
   passenger: number;
   pickup: string;
   dropoff: string;
