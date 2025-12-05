@@ -3,16 +3,16 @@
 import Image from "next/image";
 import { useEditVehicleForm } from "./hooks/use-edit-vehicle-form";
 import SubmitButton from "@/components/ui/buttons/submit-button";
-import { Minus, PlusIcon, Trash2 } from "lucide-react";
+import { Minus, PlusIcon } from "lucide-react";
 import RadioButton from "@/components/ui/form/radio-button";
 import { cn } from "@/lib/utils";
 import { VEHICLES_OFFERS } from "@/mocks/constants";
 import DeleteVehicleModal from "./modals/delete-vehicle-modal";
 import { Controller } from "react-hook-form";
 import UploadVehiclePhotoModal from "./modals/upload-vehicle-photo-modal";
+import DeleteVehiclePictureModal from "./modals/delete-vehicle-picture-modal";
 
 export default function EditVehicleForm({
-  primary_picture,
   brand,
   id,
   model,
@@ -30,6 +30,8 @@ export default function EditVehicleForm({
   color,
   status,
 }: SingleCarrierVehicleList) {
+  const photo = pictures.find((p) => p.is_primary === true);
+
   const vehicle = {
     brand,
     model,
@@ -73,7 +75,7 @@ export default function EditVehicleForm({
     <form onSubmit={onSubmit} className="col-start w-full gap-5">
       <div className="border-Grey-100 flex-start relative w-full gap-6 rounded-lg border p-4">
         <Image
-          src={primary_picture ? primary_picture : "/svgs/no-ride.svg"}
+          src={photo ? photo.picture : "/svgs/no-ride.svg"}
           alt={`${brand} Vehicle image`}
           width={100}
           height={100}
@@ -126,7 +128,7 @@ export default function EditVehicleForm({
               Upload atleast 1 Picture
             </p>
           </div>
-          <UploadVehiclePhotoModal />
+          <UploadVehiclePhotoModal id={id} />
         </div>
         <div className="mt-2 flex gap-3 overflow-x-auto">
           {pictures.map((photo) => (
@@ -140,13 +142,7 @@ export default function EditVehicleForm({
                 className="h-full w-full object-cover"
                 fill
               />
-              <button
-                type="button"
-                className="absolute top-2 right-2 flex size-6 items-center justify-center rounded-full bg-white"
-                // onClick={() => handleRemovePhoto(index)}
-              >
-                <Trash2 size={16} color={"#DF1C41"} />
-              </button>
+              <DeleteVehiclePictureModal id={photo.id} />
             </div>
           ))}
         </div>

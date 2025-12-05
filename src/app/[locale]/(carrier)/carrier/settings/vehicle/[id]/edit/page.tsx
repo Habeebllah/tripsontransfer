@@ -38,7 +38,6 @@ export default function Page(props: { params: Promise<{ id: string }> }) {
   }
 
   const vehicle = rsp.body;
-  console.log("🚀 ~ Page ~ vehicle:", vehicle);
 
   return (
     <section className="col-start border-Grey-50 roundex-xl gap-4 border bg-white p-5 pb-20 md:p-6 md:pb-40 lg:pb-8">

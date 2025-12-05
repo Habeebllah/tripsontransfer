@@ -39,7 +39,7 @@ export default function useRide() {
     setPickupDate,
     pickupTime,
     setPickupTime,
-    setIsInstant
+    setIsInstant,
   } = useBooking();
 
   useEffect(() => {
@@ -135,6 +135,6 @@ export default function useRide() {
     pickupTime,
     from,
     to,
-    setIsInstant
+    setIsInstant,
   };
 }

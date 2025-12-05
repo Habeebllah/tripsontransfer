@@ -33,20 +33,7 @@ export const useEditVehicleForm = ({
   const { wifi, ac, charger, armored, water, disabled } = watch();
   const autocancelBeforeRide = watch("autocancelBeforeRide");
   const autocancelAfterRide = watch("autocancelAfterRide");
-
-  // const handlePhotoUpload = (event: React.ChangeEvent<HTMLInputElement>) => {
-  //   if (event.target.files) {
-  //     const filesArray = Array.from(event.target.files);
-  //     const newPhotos = filesArray.map((file) => URL.createObjectURL(file));
-  //     setValue("carPhotos", [...carPhotos, ...newPhotos]);
-  //   }
-  // };
-
-  // const handleRemovePhoto = (index: number) => {
-  //   const newPhotos = carPhotos.filter((_, i) => i !== index);
-  //   setValue("carPhotos", newPhotos);
-  // };
-
+  
   const onSubmit = async (data: AdditionalInfoFormValues) => {
     const payload: CarrierVehiclePayload = {
       brand: vehicle.brand,

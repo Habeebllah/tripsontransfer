@@ -47,7 +47,7 @@ export default async function RootLayout({ children, params }: LayoutProps) {
             clientId={process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID as string}
           >
             <ApplicationProvider>
-              <AuthProvider initialUser={user.body as UserProfile}>
+              <AuthProvider initialUser={user.body as UserProfile} authenticated={user.ok}>
                 <MapProvider>
                   <NextTopLoader showSpinner={false} />
                   {children}

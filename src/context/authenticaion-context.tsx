@@ -17,22 +17,30 @@ interface AuthenticationContextType {
   isAuthenticated: boolean;
 }
 
-const AuthContext = createContext<AuthenticationContextType | undefined>(undefined);
+const AuthContext = createContext<AuthenticationContextType | undefined>(
+  undefined,
+);
 
 interface AuthProviderProps {
   children: ReactNode;
   initialUser: UserProfile | null;
+  authenticated: boolean;
 }
 
-export const AuthProvider: React.FC<AuthProviderProps> = ({ children, initialUser }) => {
+export const AuthProvider: React.FC<AuthProviderProps> = ({
+  children,
+  initialUser,
+  authenticated,
+}) => {
   const [isAuthModalOpen, setIsAuthModalOpen] = useState<boolean>(false);
   const [user, setUser] = useState<UserProfile | null>(initialUser);
-  const [isAuthenticated, setIsAuthenticated] = useState<boolean>(!!initialUser);
+  const [isAuthenticated, setIsAuthenticated] =
+    useState<boolean>(authenticated);
 
   useEffect(() => {
     setUser(initialUser);
-    setIsAuthenticated(!!initialUser);
-  }, [initialUser]);
+    setIsAuthenticated(authenticated);
+  }, [initialUser, authenticated]);
 
   const openAuthModal = () => {
     setIsAuthModalOpen(true);
