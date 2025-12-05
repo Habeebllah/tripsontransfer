@@ -9,6 +9,7 @@ import { cn } from "@/lib/utils";
 import { VEHICLES_OFFERS } from "@/mocks/constants";
 import DeleteVehicleModal from "./modals/delete-vehicle-modal";
 import { Controller } from "react-hook-form";
+import UploadVehiclePhotoModal from "./modals/upload-vehicle-photo-modal";
 
 export default function EditVehicleForm({
   primary_picture,
@@ -125,18 +126,7 @@ export default function EditVehicleForm({
               Upload atleast 1 Picture
             </p>
           </div>
-          <label htmlFor="carPhotoUpload" className="cursor-pointer">
-            <span className="bg-Grey-50 inline-flex items-center gap-1 rounded-full px-3 py-1.5 text-xs font-medium">
-              <PlusIcon /> Add
-            </span>
-            <input
-              id="carPhotoUpload"
-              type="file"
-              multiple
-              className="hidden"
-              // onChange={handlePhotoUpload}
-            />
-          </label>
+          <UploadVehiclePhotoModal />
         </div>
         <div className="mt-2 flex gap-3 overflow-x-auto">
           {pictures.map((photo) => (

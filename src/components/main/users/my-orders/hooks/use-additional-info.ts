@@ -16,12 +16,14 @@ import {
   getDistanceUnit,
   useDistanceConversion,
 } from "./use-distance-conversion";
+import { useAuthentication } from "@/context/authenticaion-context";
 
 export default function useAdditionalInfo({
   currentTab,
 }: {
   currentTab: RideTab;
 }) {
+  const { openAuthModal, isAuthenticated } = useAuthentication();
   const { push } = useRouter();
   const { register, handleSubmit, formState, reset, control, setValue, watch } =
     useForm<AdditionalInfoSchemaType>({
@@ -84,6 +86,11 @@ export default function useAdditionalInfo({
   const { kilometers } = useDistanceConversion(distance);
 
   const onSubmit = async (data: AdditionalInfoSchemaType) => {
+    if (!isAuthenticated) {
+      openAuthModal();
+      return;
+    }
+    
     try {
       setFlightNumber(data.flightNumber || "");
       setNameOnSign(data.nameOnSign || "");

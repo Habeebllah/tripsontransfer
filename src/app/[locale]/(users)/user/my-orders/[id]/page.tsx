@@ -29,15 +29,18 @@ import {
 } from "lucide-react";
 import { Metadata } from "next";
 import Image from "next/image";
-import { use } from "react";
 
 export const metadata: Metadata = {
   title: "Order Details",
 };
 
-export default function Page(props: { params: Promise<{ id: string }> }) {
-  const { id } = use(props.params);
-  const rsp = use(getSingleRidesRequestsApi(id));
+export default async function page({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}) {
+  const { id } = await params;
+  const rsp = await getSingleRidesRequestsApi(id);
 
   if (!rsp.ok) {
     const code = rsp.body.code;

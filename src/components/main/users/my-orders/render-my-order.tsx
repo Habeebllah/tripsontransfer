@@ -14,17 +14,16 @@ import {
 } from "lucide-react";
 import FilterActions from "./actions/filter-actions";
 import { formatDate } from "@/helpers/date";
-import { use } from "react";
 import { getAllRidesRequestsApi } from "@/services/apis/ride.api";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
 import EmptyUI from "@/components/ui/empty-ui/empty-ui";
 
-export default function RenderMyOrder({
+export default async function RenderMyOrder({
   status = "all",
 }: {
   status: "all" | "active" | "history";
 }) {
-  const rsp = use(getAllRidesRequestsApi());
+  const rsp = await getAllRidesRequestsApi();
 
   if (!rsp.ok) {
     const code = rsp.body.code;
@@ -67,7 +66,7 @@ export default function RenderMyOrder({
 
       <div className="w-full space-y-6">
         {filteredOrders.length === 0 ? (
-          <div className="w-full bg-white rounded-lg">
+          <div className="w-full rounded-lg bg-white">
             <EmptyUI />
           </div>
         ) : (

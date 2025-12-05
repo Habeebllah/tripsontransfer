@@ -14,7 +14,6 @@ import VerifyPhoneNumber from "./actions/verify-phone-number";
 
 export default function AccountInfoForm() {
   const { user } = useAuthentication();
-  console.log("🚀 ~ AccountInfoForm ~ user:", user);
   const { register, onSubmit, formState, control, setValue } = useAccountInfo({
     user,
   });

@@ -3,12 +3,11 @@ import EmptyUI from "@/components/ui/empty-ui/empty-ui";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
 import { getAllVehiclesApi } from "@/services/apis/carrier.api";
 import Image from "next/image";
-import { use } from "react";
 import DeleteVehicleModal from "./vehicle/modals/delete-vehicle-modal";
 import Link from "next/link";
 
-export default function VehicleTab() {
-  const rsp = use(getAllVehiclesApi());
+export default async function VehicleTab() {
+  const rsp = await getAllVehiclesApi();
 
   if (!rsp.ok) {
     const code = rsp.body.code;
