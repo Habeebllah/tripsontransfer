@@ -56,7 +56,7 @@ export const createVehicleApi = async (body: CarrierVehiclePayload) => {
 };
 
 export const deleteVehicleApi = async (id: string) => {
-  return Api.delete<{ id: string }, ApiResponse>(
+  return Api.delete<{ id: string }, { message: "Deleted Successfully" }>(
     `/carrier/vehicles/${id}/delete/`,
     { id },
     true,
