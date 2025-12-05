@@ -201,12 +201,24 @@ export const DRIVERS_PRICING_FAQS = [
 ];
 
 export const VEHICLES_OFFERS = [
-  "/svgs/offers/wifi.svg",
-  "/svgs/offers/charge.svg",
-  "/svgs/offers/drinks.svg",
-  "/svgs/offers/ac.svg",
-  "/svgs/offers/booster-seat.svg",
-  "/svgs/offers/protected-glass.svg",
+  { name: "Wifi", icon: "/svgs/offers/wifi.svg", value: "wifi" },
+  { name: "Water", icon: "/svgs/offers/drinks.svg", value: "water" },
+  { name: "Charger", icon: "/svgs/offers/charge.svg", value: "charger" },
+  {
+    name: "Disabled",
+    icon: "/svgs/offers/booster-seat.svg",
+    value: "disabled",
+  },
+  {
+    name: "Armored",
+    icon: "/svgs/offers/protected-glass.svg",
+    value: "armored",
+  },
+  {
+    name: "Air conditioner",
+    icon: "/svgs/offers/ac.svg",
+    value: "ac",
+  },
 ];
 
 export const PACKAGE_TYPES_OPTIONS = [
@@ -228,4 +240,19 @@ export const PACKAGE_TYPES_OPTIONS = [
     name: "Stationery / Office Supplies",
     value: "Stationery / Office Supplies",
   },
+];
+
+export const COLOR_OPTIONS = [
+  { label: "Beige", value: "beige" },
+  { label: "Black", value: "black" },
+  { label: "Blue", value: "blue" },
+  { label: "Brown", value: "brown" },
+  { label: "Gold", value: "gold" },
+  { label: "Grey", value: "grey" },
+  { label: "Orange", value: "orange" },
+  { label: "Purple", value: "purple" },
+  { label: "Red", value: "red" },
+  { label: "Silver", value: "silver" },
+  { label: "White", value: "white" },
+  { label: "Yellow", value: "yellow" },
 ];

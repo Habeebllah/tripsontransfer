@@ -7,6 +7,15 @@ export const AccountInfoSchema = z.object({
   profile_picture: z.any().optional(),
 });
 
+export const VerifyPhoneSchema = z.object({
+  phone: z.string().min(1, "Phone number is required"),
+   otp: z
+      .string()
+      .nonempty("OTP is required")
+      .min(6, "OTP must be 6 digits")
+      .max(6, "OTP must be 6 digits"),
+});
+
 export const PassengerNotificationSchema = z.object({
   newOfferFromCarriers: z.boolean(),
   newAndSpecial: z.boolean(),
@@ -19,6 +28,7 @@ export const CarrierNotificationSchema = z.object({
 });
 
 export type AccountInfoSchemaType = z.infer<typeof AccountInfoSchema>;
+export type VerifyPhoneSchemaType = z.infer<typeof VerifyPhoneSchema>;
 export type CarrierNotificationSchemaType = z.infer<
   typeof CarrierNotificationSchema
 >;

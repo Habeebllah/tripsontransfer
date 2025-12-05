@@ -1,3 +1,11 @@
+type VEHICLE_OFFERS =
+  | "wifi"
+  | "ac"
+  | "charger"
+  | "armored"
+  | "water"
+  | "disabled";
+
 type CarrierVehicleList = {
   id: string;
   carrier: number;
@@ -76,12 +84,12 @@ type CarrierVehiclePayload = {
   plate_number: string;
   no_of_passengers: number;
   no_of_luggage: number;
-  wifi: boolean;
-  ac: boolean;
-  charger: boolean;
-  armored: boolean;
-  water: boolean;
-  disabled: boolean;
+  wifi?: boolean;
+  ac?: boolean;
+  charger?: boolean;
+  armored?: boolean;
+  water?: boolean;
+  disabled?: boolean;
   status: string;
 };
 

@@ -25,7 +25,7 @@ export const updateDriverVehicleApi = async (
 
 export const deleteDriverVehicleApi = async (id: string) => {
   return Api.delete<{ id: string }, ApiResponse>(
-    `/carrier/drivers/${id}/delete`,
+    `/carrier/drivers/${id}/delete/`,
     { id },
     true,
   );
@@ -33,7 +33,7 @@ export const deleteDriverVehicleApi = async (id: string) => {
 
 export const deleteDriverPictureApi = async (id: string) => {
   return Api.delete<{ id: string }, ApiResponse>(
-    `/carrier/pictures/${id}/delete`,
+    `/carrier/pictures/${id}/delete/`,
     { id },
     true,
   );
@@ -57,7 +57,7 @@ export const createVehicleApi = async (body: CarrierVehiclePayload) => {
 
 export const deleteVehicleApi = async (id: string) => {
   return Api.delete<{ id: string }, ApiResponse>(
-    `/carrier/vehicles/${id}/delete`,
+    `/carrier/vehicles/${id}/delete/`,
     { id },
     true,
   );

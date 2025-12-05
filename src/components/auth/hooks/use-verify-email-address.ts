@@ -37,7 +37,7 @@ export default function useVerifyEmailAddress(
         onSuccess();
       }
     } catch (error) {
-      console.log("Something went wrong", error);
+      console.error("🚀 ~ useVerifyEmailAddress ~ error:", error)
       handleError("Something went wrong");
       reset();
     }

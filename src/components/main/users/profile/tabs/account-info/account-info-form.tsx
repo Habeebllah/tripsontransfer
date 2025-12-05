@@ -10,9 +10,11 @@ import { PhoneInput } from "react-international-phone";
 import { useAuthentication } from "@/context/authenticaion-context";
 import { useRef, useState } from "react";
 import Image from "next/image";
+import VerifyPhoneNumber from "./actions/verify-phone-number";
 
 export default function AccountInfoForm() {
   const { user } = useAuthentication();
+  console.log("🚀 ~ AccountInfoForm ~ user:", user);
   const { register, onSubmit, formState, control, setValue } = useAccountInfo({
     user,
   });
@@ -101,7 +103,11 @@ export default function AccountInfoForm() {
         <label className="text-Grey-900 text-sm font-medium">
           Phone Number
         </label>
-        <div className="border-Grey-100 bg-Grey-10 has-[input:focus]:border-Primary-500 flex w-full items-center rounded-lg">
+        <div className="border-Grey-100 bg-Grey-10 has-[input:focus]:border-Primary-500 flex w-full items-center rounded-lg relative">
+          <VerifyPhoneNumber
+            isVerified={user ? user.phoneverification : false}
+            phone={user ? user.phone : ""}
+          />
           <Controller
             name="phone"
             control={control}

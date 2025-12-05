@@ -3,15 +3,24 @@ import { z } from "zod/v3";
 export const addVehicleFormSchema = z.object({
   brand: z.string().min(1, "Brand is required"),
   model: z.string().min(1, "Model is required"),
-  manufactureYear: z.string().min(1, "Manufacture year is required"),
+  year: z.string().min(1, "Manufacture year is required"),
   color: z.string().min(1, "Color is required"),
-  licensePlateNumber: z.string().min(1, "License plate number is required"),
-  numberOfPassengerSeats: z
-    .string()
+  status: z.string().min(1, "Status is required"),
+  plate_number: z.string().min(1, "License plate number is required"),
+  no_of_passengers: z
+    .number()
+    .positive()
     .min(1, "Number of passenger seats is required"),
-  numberOfLuggagePlaces: z
-    .string()
+  no_of_luggage: z
+    .number()
+    .positive()
     .min(1, "Number of luggage places is required"),
+  wifi: z.boolean().optional(),
+  ac: z.boolean().optional(),
+  charger: z.boolean().optional(),
+  armored: z.boolean().optional(),
+  water: z.boolean().optional(),
+  disabled: z.boolean().optional(),
 });
 
 export const requestBrandModelSchema = z.object({
@@ -24,9 +33,18 @@ export type RequestBrandModelFormValues = z.infer<
   typeof requestBrandModelSchema
 >;
 
+export const carrierVehiclePictureSchema = z.object({
+  picture: z.any().optional(),
+  is_primary: z.boolean(),
+});
+
 export const additionalInfoFormSchema = z.object({
-  carPhotos: z.array(z.string()).min(1, "At least one car photo is required"),
-  defaultOptions: z.array(z.string()),
+  wifi: z.boolean().optional(),
+  ac: z.boolean().optional(),
+  charger: z.boolean().optional(),
+  armored: z.boolean().optional(),
+  water: z.boolean().optional(),
+  disabled: z.boolean().optional(),
   autocancelBeforeRide: z
     .number()
     .min(0, "Value must be a non-negative number"),
@@ -34,3 +52,6 @@ export const additionalInfoFormSchema = z.object({
 });
 
 export type AdditionalInfoFormValues = z.infer<typeof additionalInfoFormSchema>;
+export type CarrierVehiclePictureSchemaType = z.infer<
+  typeof carrierVehiclePictureSchema
+>;

@@ -26,7 +26,7 @@ export default function ErrorUI({
           <h3 className="text-lg font-semibold">
             {message ? message : errMsg}
           </h3>
-          <p className="text-grey-600 text-sm">
+          <p className="text-Grey-600 text-sm">
             {code === 500 || code === 502
               ? errDesc
               : description

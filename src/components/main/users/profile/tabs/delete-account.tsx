@@ -12,7 +12,7 @@ export default function DeleteAccount() {
           erased from our systems.
         </p>
       </div>
-      <BaseButton className="flex-center bg-Red-100! gap-2 px-6 py-3! md:w-fit!">
+      <BaseButton disabled className="flex-center bg-Red-100! gap-2 px-6 py-3! md:w-fit!">
         Delete Account
       </BaseButton>
     </div>

@@ -16,25 +16,20 @@ import RequestBrandModelModal from "./modals/request-brand-model-modal";
 import { cn } from "@/lib/utils";
 import InputField from "@/components/ui/form/input-field";
 import SelectField from "@/components/ui/form/select-field";
-
-const colorOptions = [
-  { label: "Beige", value: "beige" },
-  { label: "Black", value: "black" },
-  { label: "Blue", value: "blue" },
-  { label: "Brown", value: "brown" },
-  { label: "Gold", value: "gold" },
-  { label: "Grey", value: "grey" },
-  { label: "Orange", value: "orange" },
-  { label: "Purple", value: "purple" },
-  { label: "Red", value: "red" },
-  { label: "Silver", value: "silver" },
-  { label: "White", value: "white" },
-  { label: "Yellow", value: "yellow" },
-];
+import { COLOR_OPTIONS, VEHICLES_OFFERS } from "@/mocks/constants";
+import vehiclesData from "@/utils/vehicles.json";
+import { useMemo, useState } from "react";
+import Image from "next/image";
+import RadioButton from "@/components/ui/form/radio-button";
 
 export default function AddVehicleForm() {
-  const { control, onSubmit, formState, register } = useAddVehicleForm();
+  const { control, onSubmit, formState, register, watch, setValue } =
+    useAddVehicleForm();
   const { isSubmitting, errors } = formState;
+  const [brandSearchTerm, setBrandSearchTerm] = useState("");
+  const [modelSearchTerm, setModelSearchTerm] = useState("");
+
+  const selectedBrand = watch("brand");
 
   const currentYear = new Date().getFullYear();
   const years = Array.from({ length: 20 }, (_, i) =>
@@ -44,6 +39,23 @@ export default function AddVehicleForm() {
     name: year,
     value: year,
   }));
+
+  const filteredBrands = useMemo(() => {
+    return vehiclesData.filter((item) =>
+      item.brand.toLowerCase().includes(brandSearchTerm.toLowerCase()),
+    );
+  }, [brandSearchTerm]);
+
+  const availableModels = useMemo(() => {
+    const brand = vehiclesData.find((b) => b.brand === selectedBrand);
+    return brand ? brand.models : [];
+  }, [selectedBrand]);
+
+  const filteredModels = useMemo(() => {
+    return availableModels.filter((model) =>
+      model.toLowerCase().includes(modelSearchTerm.toLowerCase()),
+    );
+  }, [modelSearchTerm, availableModels]);
 
   return (
     <form onSubmit={onSubmit} className="col-start w-full gap-6">
@@ -86,45 +98,30 @@ export default function AddVehicleForm() {
                       type="text"
                       placeholder="Search brand name"
                       className="border-input bg-Grey-10 ring-offset-Grey-100 placeholder:text-Grey-300 focus-visible:ring-ring flex h-10 w-full rounded-md border px-3 py-2 pl-8 text-sm file:border-0 file:bg-transparent file:text-sm file:font-medium focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:outline-none disabled:cursor-not-allowed disabled:opacity-50"
-                      // value={searchTerm}
-                      // onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
-                      //   setSearchTerm(e.target.value)
-                      // }
+                      value={brandSearchTerm}
+                      onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
+                        setBrandSearchTerm(e.target.value)
+                      }
                     />
                   </div>
-                  {["Toyota", "Honda", "Ford"].map((brand) => (
+                  {filteredBrands.map((brand) => (
                     <DialogClose
-                      key={brand}
+                      key={brand.brand}
                       className="flex-between w-full cursor-pointer p-2 hover:bg-gray-100"
                       onClick={() => {
-                        field.onChange(brand);
+                        field.onChange(brand.brand);
+                        setValue("model", "");
+                        setBrandSearchTerm("");
                       }}
                     >
-                      <span>{brand}</span>
-                      {field.value === brand && <Check />}
+                      <span>{brand.brand}</span>
+                      {field.value === brand.brand && <Check />}
                     </DialogClose>
                   ))}
                 </div>
               </DialogContent>
             </Dialog>
           </div>
-        )}
-      />
-      <Controller
-        name="manufactureYear"
-        control={control}
-        render={({ field }) => (
-          <SelectField
-            {...field}
-            label="Manufacture year"
-            placeholder="Select year"
-            options={manufactureYearOptions}
-            className={cn(
-              "bg-Grey-10 border-Grey-100 min-h-12 w-full",
-              errors.manufactureYear && "border-red-500",
-            )}
-            handleValue={field.onChange}
-          />
         )}
       />
       <Controller
@@ -136,7 +133,7 @@ export default function AddVehicleForm() {
               Model
             </label>
             <Dialog>
-              <DialogTrigger asChild>
+              <DialogTrigger asChild disabled={selectedBrand.length === 0}>
                 <button
                   className={cn(
                     "bg-Grey-10 border-Grey-100 flex-between h-12 w-full rounded-lg border px-4",
@@ -167,18 +164,20 @@ export default function AddVehicleForm() {
                       type="text"
                       placeholder="Search model name"
                       className="border-input bg-Grey-10 ring-offset-Grey-100 placeholder:text-Grey-300 focus-visible:ring-ring flex h-10 w-full rounded-md border px-3 py-2 pl-8 text-sm file:border-0 file:bg-transparent file:text-sm file:font-medium focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:outline-none disabled:cursor-not-allowed disabled:opacity-50"
-                      // value={searchTerm}
-                      // onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
-                      //   setSearchTerm(e.target.value)
-                      // }
+                      value={modelSearchTerm}
+                      onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
+                        setModelSearchTerm(e.target.value)
+                      }
+                      disabled={!selectedBrand}
                     />
                   </div>
-                  {["ELS", "XSE", "XLE"].map((model) => (
+                  {filteredModels.map((model) => (
                     <DialogClose
                       key={model}
                       className="flex-between w-full cursor-pointer p-2 hover:bg-gray-100"
                       onClick={() => {
                         field.onChange(model);
+                        setModelSearchTerm("");
                       }}
                     >
                       <span>{model}</span>
@@ -189,6 +188,23 @@ export default function AddVehicleForm() {
               </DialogContent>
             </Dialog>
           </div>
+        )}
+      />
+      <Controller
+        name="year"
+        control={control}
+        render={({ field }) => (
+          <SelectField
+            {...field}
+            label="Manufacture year"
+            placeholder="Select year"
+            options={manufactureYearOptions}
+            className={cn(
+              "bg-Grey-10 border-Grey-100 min-h-12 w-full",
+              errors.year && "border-red-500",
+            )}
+            handleValue={field.onChange}
+          />
         )}
       />
       <Controller
@@ -257,7 +273,7 @@ export default function AddVehicleForm() {
                   </DialogTitle>
                 </DialogHeader>
                 <div className="w-full space-y-2 px-4 pb-10">
-                  {colorOptions.map((color) => (
+                  {COLOR_OPTIONS.map((color) => (
                     <DialogClose
                       key={color.label}
                       className="flex-between w-full cursor-pointer p-2 hover:bg-gray-100"
@@ -310,8 +326,8 @@ export default function AddVehicleForm() {
         label="License plate number"
         placeholder="Enter your license plate number"
         type="text"
-        {...register("licensePlateNumber")}
-        errorMessage={errors.licensePlateNumber}
+        {...register("plate_number")}
+        errorMessage={errors.plate_number}
         className="w-full"
       />
       <InputField
@@ -319,23 +335,72 @@ export default function AddVehicleForm() {
         showIcon={false}
         label="Number of passenger seats"
         placeholder="00"
-        type="text"
-        {...register("numberOfPassengerSeats")}
-        errorMessage={errors.numberOfPassengerSeats}
+        type="number"
+        {...register("no_of_passengers", { valueAsNumber: true })}
+        errorMessage={errors.no_of_passengers}
         className="w-full"
         inputMode="numeric"
+        min="0"
       />
       <InputField
         icon={""}
         showIcon={false}
         label="Number of lugguage places"
         placeholder="00"
-        type="text"
-        {...register("numberOfLuggagePlaces")}
-        errorMessage={errors.numberOfLuggagePlaces}
+        type="number"
+        {...register("no_of_luggage", { valueAsNumber: true })}
+        errorMessage={errors.no_of_luggage}
         className="w-full"
         inputMode="numeric"
+        min="0"
       />
+      <div className="border-Grey-100 col-start relative w-full gap-4 rounded-lg border p-4">
+        <label className="text-sm font-semibold">
+          Default options{" "}
+          <span className="text-Grey-500 text-xs">
+            (select the items u can offers)
+          </span>
+        </label>
+        <div className="mt-4 grid grid-cols-3 gap-2 sm:grid-cols-6 sm:gap-4">
+          {VEHICLES_OFFERS.map((feature) => (
+            <Controller
+              key={feature.value}
+              name={feature.value as VEHICLE_OFFERS}
+              control={control}
+              render={({ field }) => (
+                <button
+                  type="button"
+                  onClick={() => field.onChange(!field.value)}
+                  className="col-center gap-2"
+                >
+                  <div
+                    className={cn(
+                      "flex-center relative size-16 rounded-lg border",
+                      field.value ? "border-Primary-300" : "border-Grey-100",
+                    )}
+                  >
+                    <Image
+                      src={feature.icon}
+                      alt="icons"
+                      width={24}
+                      height={24}
+                      className="size-6"
+                    />
+                    {field.value && (
+                      <div className="absolute top-1 right-1 size-4 items-center justify-center rounded-full">
+                        <RadioButton selected={true} className="size-4!" />
+                      </div>
+                    )}
+                  </div>
+                  <span className="mt-1 truncate text-center text-xs font-medium">
+                    {feature.name}
+                  </span>
+                </button>
+              )}
+            />
+          ))}
+        </div>
+      </div>
       <SubmitButton
         isSubmitting={isSubmitting}
         className="bg-Grey-900! hover:bg-Grey-90! w-full"
