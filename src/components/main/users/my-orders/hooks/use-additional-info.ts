@@ -12,7 +12,10 @@ import {
 } from "@/lib/actions/ride.action";
 import { useRideDuration } from "./use-ride-duration";
 import { handleSuccess } from "@/helpers/status";
-import { getDistanceUnit } from "./use-distance-conversion";
+import {
+  getDistanceUnit,
+  useDistanceConversion,
+} from "./use-distance-conversion";
 
 export default function useAdditionalInfo({
   currentTab,
@@ -51,7 +54,7 @@ export default function useAdditionalInfo({
     resetBookingProvider,
     isInstant,
     comment,
-    packageType
+    packageType,
   } = useBooking();
 
   const { estimatedArrival, estimatedMinutes } = useRideDuration(
@@ -77,6 +80,8 @@ export default function useAdditionalInfo({
     });
     return () => subscription.unsubscribe();
   }, [watch, setFlightNumber, setNameOnSign, setAdditionalComment]);
+
+  const { kilometers } = useDistanceConversion(distance);
 
   const onSubmit = async (data: AdditionalInfoSchemaType) => {
     try {
@@ -111,13 +116,13 @@ export default function useAdditionalInfo({
           flight_number: data.flightNumber || "",
           name_to_hold: data.nameOnSign || "",
           comment: data.additionalComment || "",
-          distance: distance,
+          distance: kilometers || 0,
           estimated_time: `${estimatedArrival} (${estimatedMinutes}m)`,
-          distance_unit: getDistanceUnit(distance),
+          distance_unit: getDistanceUnit(distance) || "km",
         };
 
         const response = await createRidesRequestAction(ridePayload);
-        
+
         if (response.error) {
           showToast(response.message, "error");
         } else {

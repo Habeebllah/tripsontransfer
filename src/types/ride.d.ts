@@ -132,7 +132,9 @@ type RidesRequestPayload = {
   flight_number: string;
   name_to_hold: string;
   comment: string;
-  distance: string;
+  distance: number;
+  estimated_time: string;
+  distance_unit: string;
 };
 
 type VehicleCategory = {
