@@ -31,7 +31,7 @@ export class Api {
     if (customHeader !== "multipart/form-data") {
       headers["Content-Type"] = customHeader;
     }
-    headers["Accept"] = "application/json"; 
+    headers["Accept"] = "application/json";
 
     if (auth) {
       const token = await this.getToken();
@@ -76,10 +76,22 @@ export class Api {
     response: Response,
   ): Promise<ApiResponseType<R>> {
     if (response.ok) {
+      const contentType = response.headers.get("Content-Type");
+
+      let body: R | null = null;
+
+      if (contentType?.includes("application/json")) {
+        try {
+          body = await response.json();
+        } catch {
+          body = null;
+        }
+      }
+
       return {
         ok: true,
         status: response.status,
-        body: (await response.json()) as R,
+        body: body as R,
       };
     } else {
       let errorMessage =
