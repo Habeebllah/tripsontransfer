@@ -35,12 +35,11 @@ export const createVehicleAction = async (body: CarrierVehiclePayload) => {
 export const deleteVehicleAction = async (id: string) => {
   try {
     const rsp = await deleteVehicleApi(id);
-    console.log("🚀 ~ deleteVehicleAction ~ rsp:", rsp);
 
     if (!rsp.ok) {
       return {
         error: true,
-        message: rsp.body || "Something went wrong",
+        message: "Something went wrong",
       };
     }
 

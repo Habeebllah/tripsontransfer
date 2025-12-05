@@ -28,9 +28,9 @@ export const useDeleteVehicle = ({ id }: { id: string }) => {
     try {
       const rsp = await deleteVehicleAction(data.vehicleId);
       if (rsp?.error) {
-        handleError(rsp?.message);
+        handleError("Something when wrong");
       } else {
-        handleSuccess(rsp.message, push, "/carrier/settings?tab=vehicle");
+        handleSuccess("Deleted Successfully", push, "/carrier/settings?tab=vehicle");
         setOpenModal(false);
       }
     } catch (error) {
