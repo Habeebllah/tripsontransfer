@@ -1,219 +1,239 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "For Privacy Policy",
+  title: "GetTranzport.com – Global Privacy Policy",
 };
 
-export default function page() {
+export default function Page() {
   return (
     <main>
       <section className="w-full py-16">
         <div className="col-start container gap-6">
           <h1 className="text-Grey-900 text-3xl font-bold md:text-4xl lg:text-5xl">
-            GetTranzport.com – Driver Data Privacy Agreement.
+            GetTranzport.com – Global Privacy Policy
           </h1>
           <h5 className="text-base font-bold">Last Updated: December 2025</h5>
 
+          {/* 1. INTRODUCTION */}
           <div className="col-start gap-2">
             <h3 className="text-lg font-bold">1. Introduction</h3>
-            <p className="text-sm font-normal md:text-base">
-              This agreement explains how GetTranzport.com collects, stores, processes, and protects personal and professional data belonging to registered drivers.
+            <p className="text-sm md:text-base">
+              GetTranzport.com (“we”, “our”, “the Platform”) is a global
+              long-distance transportation and ride-hiring marketplace. This
+              Privacy Policy explains how we collect, use, share, store, and
+              protect personal information for passengers, drivers, and users
+              accessing our website, mobile applications, and support channels.
             </p>
           </div>
 
+          {/* 2. SCOPE */}
           <div className="col-start gap-2">
-            <h3 className="text-lg font-bold">2. Purpose of Data Collection</h3>
-            <p className="text-sm font-normal md:text-base">
-              Driver data is collected to:
-            </p>
-            <ul className="text-sm font-normal md:text-base list-disc list-inside ml-4">
-              <li>Verify driver identity</li>
-              <li>Ensure safety and trust</li>
-              <li>Match drivers with passenger ride requests</li>
-              <li>Maintain compliance with global regulations</li>
-              <li>Prevent fraud or misuse</li>
+            <h3 className="text-lg font-bold">2. Scope of Policy</h3>
+            <ul className="ml-4 list-inside list-disc text-sm md:text-base">
+              <li>Passengers booking or using the platform.</li>
+              <li>
+                Drivers offering professional long-distance transportation.
+              </li>
+              <li>
+                Users accessing our website, mobile apps, or customer support.
+              </li>
+              <li>All global regions where GetTranzport.com operates.</li>
             </ul>
           </div>
 
-          <div className="col-start gap-2">
-            <h3 className="text-lg font-bold">3. Data We Collect from Drivers</h3>
-            <p className="text-sm font-normal md:text-base">
-              A. Personal Identification
+          {/* 3. INFORMATION WE COLLECT */}
+          <div className="col-start gap-4">
+            <h3 className="text-lg font-bold">3. Information We Collect</h3>
+
+            <p className="text-sm font-semibold md:text-base">
+              A. Information Provided by Users
             </p>
-            <ul className="text-sm font-normal md:text-base list-disc list-inside ml-4">
+            <ul className="ml-4 list-inside list-disc text-sm md:text-base">
               <li>Full name</li>
-              <li>Date of birth</li>
-              <li>Phone number</li>
               <li>Email address</li>
-              <li>Government-issued ID</li>
+              <li>Phone number</li>
+              <li>Pickup and drop-off details</li>
+              <li>Travel dates and preferences</li>
+              <li>Payment details (via secure third-party processors)</li>
+              <li>Identification documents (drivers)</li>
+              <li>Vehicle and insurance information (drivers)</li>
             </ul>
-            <p className="text-sm font-normal md:text-base">
-              B. Professional Information
+
+            <p className="text-sm font-semibold md:text-base">
+              B. Automatically Collected Data
             </p>
-            <ul className="text-sm font-normal md:text-base list-disc list-inside ml-4">
-              <li>Driver&apos;s license details</li>
-              <li>Vehicle registration documents</li>
-              <li>Insurance records</li>
-              <li>Background check verification</li>
-              <li>Driving experience</li>
+            <ul className="ml-4 list-inside list-disc text-sm md:text-base">
+              <li>Device type, OS, browser</li>
+              <li>IP address & geolocation (where allowed)</li>
+              <li>Usage analytics and app activity</li>
+              <li>Cookies and tracking technologies</li>
             </ul>
-            <p className="text-sm font-normal md:text-base">
-              C. Platform Usage Data
+
+            <p className="text-sm font-semibold md:text-base">
+              C. Driver-Specific Information
             </p>
-            <ul className="text-sm font-normal md:text-base list-disc list-inside ml-4">
-              <li>Trip history</li>
-              <li>Earnings data</li>
-              <li>Ratings and reviews</li>
-              <li>Cancellation patterns</li>
-              <li>Support communication logs</li>
-            </ul>
-            <p className="text-sm font-normal md:text-base">
-              D. Technical Data
-            </p>
-            <ul className="text-sm font-normal md:text-base list-disc list-inside ml-4">
-              <li>Device information</li>
-              <li>IP address</li>
-              <li>Geolocation (for ride accuracy)</li>
-              <li>App activity and analytics</li>
+            <ul className="ml-4 list-inside list-disc text-sm md:text-base">
+              <li>Driver’s license & government IDs</li>
+              <li>Background screening (where required)</li>
+              <li>Vehicle registration & inspection data</li>
+              <li>Driving experience and operational compliance</li>
             </ul>
           </div>
 
+          {/* 4. HOW WE USE DATA */}
           <div className="col-start gap-2">
-            <h3 className="text-lg font-bold">4. How Driver Data Is Used</h3>
-            <p className="text-sm font-normal md:text-base">
-              We use data to:
-            </p>
-            <ul className="text-sm font-normal md:text-base list-disc list-inside ml-4">
-              <li>Verify identity and vehicle eligibility</li>
-              <li>Connect drivers with passenger bookings</li>
-              <li>Process earnings and payments</li>
-              <li>Resolve disputes</li>
-              <li>Ensure policy compliance</li>
-              <li>Improve platform safety</li>
+            <h3 className="text-lg font-bold">
+              4. How We Use Personal Information
+            </h3>
+            <ul className="ml-4 list-inside list-disc text-sm md:text-base">
+              <li>Enable ride bookings and service fulfillment</li>
+              <li>Match passengers with drivers</li>
+              <li>Verify identity and enhance safety</li>
+              <li>Process payments and earnings</li>
+              <li>Deliver notifications and communication</li>
+              <li>Improve performance and global operations</li>
+              <li>Comply with legal and regulatory requirements</li>
             </ul>
           </div>
 
+          {/* 5. LEGAL BASIS */}
           <div className="col-start gap-2">
-            <h3 className="text-lg font-bold">5. Data Sharing</h3>
-            <p className="text-sm font-normal md:text-base">
-              We share driver data ONLY with:
-            </p>
-            <ul className="text-sm font-normal md:text-base list-disc list-inside ml-4">
-              <li>Passengers (limited information)</li>
+            <h3 className="text-lg font-bold">5. Legal Basis for Processing</h3>
+            <ul className="ml-4 list-inside list-disc text-sm md:text-base">
+              <li>User consent</li>
+              <li>Contractual necessity</li>
+              <li>Legitimate business interests</li>
+              <li>Compliance with global privacy laws</li>
+            </ul>
+          </div>
+
+          {/* 6. SHARING */}
+          <div className="col-start gap-2">
+            <h3 className="text-lg font-bold">6. Sharing and Disclosure</h3>
+            <p className="text-sm md:text-base">We share data only with:</p>
+            <ul className="ml-4 list-inside list-disc text-sm md:text-base">
+              <li>Matched drivers and passengers</li>
               <li>Payment processors</li>
               <li>Customer support teams</li>
-              <li>Legal authorities (when required)</li>
-              <li>Verified operational partners</li>
+              <li>Verified global partners</li>
+              <li>Law enforcement (when required)</li>
             </ul>
-            <p className="text-sm font-normal md:text-base">
-              We do not sell driver data.
+            <p className="text-sm font-semibold md:text-base">
+              We do not sell personal data.
             </p>
           </div>
 
+          {/* 7. INTERNATIONAL TRANSFERS */}
           <div className="col-start gap-2">
-            <h3 className="text-lg font-bold">6. Information Visible to Passengers</h3>
-            <p className="text-sm font-normal md:text-base">
-              Passengers may see:
+            <h3 className="text-lg font-bold">
+              7. International Data Transfers
+            </h3>
+            <p className="text-sm md:text-base">
+              Data may be transferred globally with safeguards including:
             </p>
-            <ul className="text-sm font-normal md:text-base list-disc list-inside ml-4">
-              <li>Driver name</li>
-              <li>Vehicle type and license plate</li>
-              <li>Driver rating</li>
-              <li>Profile photo (optional)</li>
-            </ul>
-            <p className="text-sm font-normal md:text-base">
-              Passengers will NOT see:
-            </p>
-            <ul className="text-sm font-normal md:text-base list-disc list-inside ml-4">
-              <li>ID numbers</li>
-              <li>Insurance documents</li>
-              <li>Personal background data</li>
+            <ul className="ml-4 list-inside list-disc text-sm md:text-base">
+              <li>Standard Contractual Clauses (SCCs)</li>
+              <li>Encrypted transfer protocols</li>
+              <li>Compliance with GDPR, CCPA, NDPR, PIPEDA, and more</li>
             </ul>
           </div>
 
+          {/* 8. SECURITY */}
           <div className="col-start gap-2">
-            <h3 className="text-lg font-bold">7. Data Security Measures</h3>
-            <p className="text-sm font-normal md:text-base">
-              We use:
-            </p>
-            <ul className="text-sm font-normal md:text-base list-disc list-inside ml-4">
-              <li>Data encryption</li>
-              <li>Secure cloud hosting</li>
-              <li>Multi-layer access controls</li>
-              <li>Continuous security monitoring</li>
+            <h3 className="text-lg font-bold">8. Data Security</h3>
+            <ul className="ml-4 list-inside list-disc text-sm md:text-base">
+              <li>Encryption of sensitive data</li>
+              <li>Secure cloud infrastructure</li>
+              <li>Multi-layer authentication</li>
+              <li>Security audits and monitoring</li>
             </ul>
           </div>
 
+          {/* 9. RETENTION */}
           <div className="col-start gap-2">
-            <h3 className="text-lg font-bold">8. Data Retention</h3>
-            <p className="text-sm font-normal md:text-base">
-              Driver data is retained for:
-            </p>
-            <ul className="text-sm font-normal md:text-base list-disc list-inside ml-4">
+            <h3 className="text-lg font-bold">9. Data Retention</h3>
+            <p className="text-sm md:text-base">We retain data for:</p>
+            <ul className="ml-4 list-inside list-disc text-sm md:text-base">
               <li>Account lifetime</li>
               <li>Fraud prevention</li>
-              <li>Legal compliance periods</li>
+              <li>Legal and regulatory compliance</li>
             </ul>
-            <p className="text-sm font-normal md:text-base">
-              Deletion requests may be honored where permitted by law.
+            <p className="text-sm md:text-base">
+              Users may request deletion where permitted by law.
             </p>
           </div>
 
+          {/* 10. USER RIGHTS */}
           <div className="col-start gap-2">
-            <h3 className="text-lg font-bold">9. Driver Rights</h3>
-            <p className="text-sm font-normal md:text-base">
-              Drivers may request:
-            </p>
-            <ul className="text-sm font-normal md:text-base list-disc list-inside ml-4">
-              <li>Data access</li>
-              <li>Data correction</li>
-              <li>Data deletion</li>
-              <li>Data portability</li>
-              <li>Consent withdrawal</li>
+            <h3 className="text-lg font-bold">10. User Rights</h3>
+            <ul className="ml-4 list-inside list-disc text-sm md:text-base">
+              <li>Request access to personal data</li>
+              <li>Request correction of inaccurate data</li>
+              <li>Request deletion</li>
+              <li>Withdraw consent</li>
+              <li>Request data portability</li>
+              <li>Object to certain processing</li>
             </ul>
-            <p className="text-sm font-normal md:text-base">
-              Email requests to: privacy@GetTranzport.com
+            <p className="text-sm md:text-base">
+              Email: privacy@GetTranzport.com
             </p>
           </div>
 
+          {/* 11. COOKIES */}
           <div className="col-start gap-2">
-            <h3 className="text-lg font-bold">10. International Data Transfers</h3>
-            <p className="text-sm font-normal md:text-base">
-              We comply with:
+            <h3 className="text-lg font-bold">11. Cookies and Tracking</h3>
+            <p className="text-sm md:text-base">
+              We use cookies to enhance performance, store preferences, and
+              analyze usage. Users may manage cookie preferences through browser
+              settings.
             </p>
-            <ul className="text-sm font-normal md:text-base list-disc list-inside ml-4">
-              <li>GDPR</li>
-              <li>CCPA</li>
-              <li>NDPR</li>
-              <li>PIPEDA</li>
-              <li>International privacy frameworks</li>
-            </ul>
           </div>
 
+          {/* 12. DRIVER PRIVACY */}
           <div className="col-start gap-2">
-            <h3 className="text-lg font-bold">11. Confidentiality Obligations</h3>
-            <p className="text-sm font-normal md:text-base">
-              Drivers agree to:
-            </p>
-            <ul className="text-sm font-normal md:text-base list-disc list-inside ml-4">
-              <li>Keep passenger data confidential</li>
-              <li>Use information solely for trip-related purposes</li>
-              <li>Avoid sharing or storing passenger data outside the platform</li>
+            <h3 className="text-lg font-bold">12. Driver Privacy Protection</h3>
+            <ul className="ml-4 list-inside list-disc text-sm md:text-base">
+              <li>Only necessary data is shared with passengers</li>
+              <li>Driver documents remain encrypted and confidential</li>
+              <li>Earnings and pricing preferences stay private</li>
             </ul>
           </div>
 
+          {/* 13. CHILDREN */}
           <div className="col-start gap-2">
-            <h3 className="text-lg font-bold">12. Policy Updates</h3>
-            <p className="text-sm font-normal md:text-base">
-              We may update this document periodically.
+            <h3 className="text-lg font-bold">13. Children’s Privacy</h3>
+            <p className="text-sm md:text-base">
+              GetTranzport.com is not intended for users under 18. We do not
+              knowingly collect children’s personal data.
             </p>
           </div>
 
+          {/* 14. THIRD-PARTY LINKS */}
           <div className="col-start gap-2">
-            <h3 className="text-lg font-bold">13. Contact Information</h3>
-            <ul className="text-sm font-normal md:text-base list-disc list-inside ml-4">
+            <h3 className="text-lg font-bold">14. Third-Party Links</h3>
+            <p className="text-sm md:text-base">
+              External links are not controlled by us. We recommend reviewing
+              third-party privacy policies separately.
+            </p>
+          </div>
+
+          {/* 15. UPDATES */}
+          <div className="col-start gap-2">
+            <h3 className="text-lg font-bold">15. Updates to This Policy</h3>
+            <p className="text-sm md:text-base">
+              We may update this Privacy Policy to reflect changes in
+              regulations, technology, or platform features. Users will be
+              notified of major updates.
+            </p>
+          </div>
+
+          {/* 16. CONTACT */}
+          <div className="col-start gap-2">
+            <h3 className="text-lg font-bold">16. Contact Us</h3>
+            <ul className="ml-4 list-inside list-disc text-sm md:text-base">
               <li>Email: privacy@GetTranzport.com</li>
               <li>Website: www.GetTranzport.com</li>
+              <li>Headquarters: Winnipeg, MB, Canada</li>
             </ul>
           </div>
         </div>

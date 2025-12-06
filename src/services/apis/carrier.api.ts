@@ -23,6 +23,13 @@ export const getAllAvailableRequestsApi = async () => {
   );
 };
 
+export const getAllCarrierAvailableRidesApi = async () => {
+  return Api.get<AllAvailableRidesResponse>(
+    "/carrier/requests/rides/",
+    true,
+  );
+};
+
 export const getSingleVehicleApi = async (id: string) => {
   return Api.get<SingleCarrierVehicleList>(`/carrier/vehicles/${id}/`, true);
 };

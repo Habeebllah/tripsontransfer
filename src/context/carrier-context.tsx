@@ -17,6 +17,7 @@ export const CarrierProvider = ({
   children,
   vehicles,
 }: CarrierProviderProps) => {
+  
   const value: CarrierContextType = {
     vehicles: vehicles?.results,
   };

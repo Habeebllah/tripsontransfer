@@ -1,18 +1,45 @@
 import EmptyUI from "@/components/ui/empty-ui/empty-ui";
-import { pastRideCards } from "@/mocks/offers";
 import RideCard from "../ride-card";
+import { getAllCarrierAvailableRidesApi } from "@/services/apis/carrier.api";
+import ErrorUI from "@/components/ui/error-ui/error-ui";
 
-export default function PastTab() {
+export default async function PastTab() {
+  const rsp = await getAllCarrierAvailableRidesApi();
+
+  if (!rsp.ok) {
+    const code = rsp.body.code;
+    const message = rsp.body.message;
+    const description = rsp.body.message;
+
+    const errorDetails = {
+      code,
+      message,
+      description,
+    };
+
+    return (
+      <div className="w-full flex-1 space-y-6 bg-white group-has-data-pending/pending:animate-pulse">
+        <ErrorUI {...errorDetails} />
+      </div>
+    );
+  }
+
+  const rideScheduledData = rsp.body.results;
+
+  const completedOrders = rideScheduledData.filter(
+    (ride) => ride.status?.toLowerCase() === "completed",
+  );
+
   return (
     <div className="space-y-6 pb-20 lg:pb-5">
-      {pastRideCards.length === 0 ? (
+      {completedOrders.length === 0 ? (
         <EmptyUI
           iconSource="/svgs/no-ride.svg"
-          content="No trips yet"
+          content="No Completed trips yet"
           className="text-Grey-400 max-w-[170px]"
         />
       ) : (
-        pastRideCards.map((ride, idx) => <RideCard {...ride} key={idx} />)
+        completedOrders.map((ride) => <RideCard ride={ride} key={ride.id} />)
       )}
     </div>
   );
