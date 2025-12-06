@@ -27,7 +27,8 @@ export default function useMakeOffer({ id }: { id: number }) {
       has_disabled: false,
     },
   });
-  const { register, handleSubmit, formState, reset, control } = form;
+  const { register, handleSubmit, formState, reset, control, watch } = form;
+  const selectedVehicleId = watch("carrier_vehicle");
 
   const onSubmit = (data: MakeOfferSchemaType) => {
     console.log(data);
@@ -57,5 +58,6 @@ export default function useMakeOffer({ id }: { id: number }) {
     isLimitedTimeOfferModalOpen,
     setIsLimitedTimeOfferModalOpen,
     form,
+    selectedVehicleId
   };
 }

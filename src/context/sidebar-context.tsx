@@ -30,7 +30,7 @@ export default function SidebarProvider({
   children: React.ReactNode;
 }) {
   const navigation: NavigationItem[] = [
-    { name: "Request", href: "/carrier/request", icon: RequestIcon },
+    { name: "Requests", href: "/carrier/request", icon: RequestIcon },
     { name: "Rides", href: "/carrier/rides", icon: RideIcon },
     { name: "Chat", href: "/carrier/chat", icon: ChatIcon },
     { name: "Settings", href: "/carrier/settings", icon: SettingIcon },

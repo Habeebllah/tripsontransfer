@@ -17,6 +17,7 @@ import { formatDate } from "@/helpers/date";
 import { getAllRidesRequestsApi } from "@/services/apis/ride.api";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
 import EmptyUI from "@/components/ui/empty-ui/empty-ui";
+import { formatLabel } from "@/helpers/string";
 
 export default async function RenderMyOrder({
   status = "all",
@@ -103,7 +104,7 @@ export default async function RenderMyOrder({
                   <div className="flex items-center gap-1">
                     <Clock4 className="text-Aqua-200 size-3 sm:size-5" />
                     <h3 className="text-Grey-900 text-xs font-medium md:text-sm">
-                      {order.status}
+                      {formatLabel(order.status)}
                     </h3>
                   </div>
                 )}

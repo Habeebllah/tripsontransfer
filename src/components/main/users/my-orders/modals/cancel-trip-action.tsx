@@ -12,8 +12,6 @@ import useCancelTripAction from "../hooks/use-cancel-trip-action";
 import SubmitButton from "@/components/ui/buttons/submit-button";
 import SelectField from "@/components/ui/form/select-field";
 import { Controller } from "react-hook-form";
-import { CARRIERCANCELLATIONOPTIONS } from "@/mocks/constants";
-import RenderSelectDesciption from "@/components/ui/widgets/render-select-desciption";
 
 export default function CancelTripAction({
   id,
@@ -53,9 +51,7 @@ export default function CancelTripAction({
                 className="text-Grey-900! bg-Grey-10 border-Grey-100 mt-2 h-10! w-full rounded-lg border px-4"
                 optionClassName="!max-w-[520px]"
                 placeholder="Select"
-                options={CARRIERCANCELLATIONOPTIONS}
-                showRenderItem={true}
-                renderItem={RenderSelectDesciption}
+                options={[{ name: "Testing the app", value: "testing" }]}
                 {...field}
                 handleValue={field.onChange}
               />

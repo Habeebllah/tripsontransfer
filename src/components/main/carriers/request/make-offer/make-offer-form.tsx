@@ -11,7 +11,7 @@ import {
 import useMakeOffer from "./hooks/use-make-offer";
 import { Controller } from "react-hook-form";
 import HourIcon from "@/components/icons/hour-icon";
-import { Check, ChevronDown, Luggage, Search, User, Users } from "lucide-react";
+import { Check, ChevronDown, Luggage, User, Users } from "lucide-react";
 import SubmitButton from "@/components/ui/buttons/submit-button";
 import VehicleIcon from "@/components/icons/vehicle-icon";
 import { cn } from "@/lib/utils";
@@ -19,6 +19,9 @@ import Image from "next/image";
 import RadioButton from "@/components/ui/form/radio-button";
 import MakeOfferSuccess from "./make-offer-success";
 import { LIMITED_TIME_OFFERS, VEHICLES_OFFERS } from "@/mocks/constants";
+import { useCarrier } from "@/context/carrier-context";
+import EmptyUI from "@/components/ui/empty-ui/empty-ui";
+import React from "react";
 
 type MakeOfferFormProps = {
   id: number;
@@ -41,8 +44,18 @@ export default function MakeOfferForm({
     setIsDriverModalOpen,
     isLimitedTimeOfferModalOpen,
     setIsLimitedTimeOfferModalOpen,
+    selectedVehicleId,
   } = useMakeOffer({ id });
   const { isSubmitting } = formState;
+  const { vehicles } = useCarrier();
+
+  const selectedVehicle = React.useMemo(() => {
+    return vehicles?.find((v) => v.id === selectedVehicleId);
+  }, [vehicles, selectedVehicleId]);
+
+  const selectedVehicleLabel = selectedVehicle
+    ? `${selectedVehicle.brand ?? "Unknown"} ${selectedVehicle.model ?? ""}`.trim()
+    : "Select vehicle";
 
   return (
     <form onSubmit={onSubmit} className="space-y-4 p-4">
@@ -97,7 +110,7 @@ export default function MakeOfferForm({
 
       <Controller
         control={control}
-        name="carrier_vehicle_driver"
+        name="carrier_vehicle"
         render={({ field }) => (
           <div>
             <label className="text-sm font-medium">Select vehicle</label>
@@ -110,7 +123,7 @@ export default function MakeOfferForm({
                   <button className="bg-Grey-10 border-Grey-100 flex-between h-12 w-full rounded-lg border px-4">
                     <div className="flex-start gap-2">
                       <VehicleIcon />
-                      {field.value ? field.value : "Select vehicle"}
+                      {selectedVehicleLabel}
                     </div>
                     <ChevronDown />
                   </button>
@@ -126,63 +139,76 @@ export default function MakeOfferForm({
                   </DialogTitle>
                 </DialogHeader>
                 <div className="w-full px-4 py-3">
-                  <div className="relative w-full py-3">
-                    <Search className="text-muted-foreground absolute top-[40%] left-[2%] h-4 w-4" />
-                    <input
-                      type="text"
-                      placeholder="Search"
-                      className="border-input bg-Grey-10 ring-offset-Grey-100 placeholder:text-Grey-300 focus-visible:ring-ring flex h-10 w-full rounded-md border px-3 py-2 pl-8 text-sm file:border-0 file:bg-transparent file:text-sm file:font-medium focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:outline-none disabled:cursor-not-allowed disabled:opacity-50"
-                      // value={searchTerm}
-                      // onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
-                      //   setSearchTerm(e.target.value)
-                      // }
-                    />
-                  </div>
-
-                  <button
-                    type="button"
-                    onClick={() => {
-                      field.onChange("Toyota Avalon IKE4340");
-                      setIsVehicleModalOpen(false);
-                    }}
-                    className="border-Grey-100 relative w-full rounded-lg border p-4"
-                  >
-                    <div className="flex items-center gap-4">
-                      <div className="bg-Grey-50 size-[100px] rounded-md"></div>
-                      <div className="col-start gap-3">
-                        <h5 className="text-Grey-900 text-lg font-semibold">
-                          Toyota Avalon
-                        </h5>
-                        <div className="flex-start gap-2">
-                          <p className="text-Grey-600 text-sm font-medium md:text-base">
-                            2020
-                          </p>
-                          <span className="bg-Green-300 size-2 rounded-full" />
-                          <span className="bg-Grey-50 text-Grey-600 rounded px-3 py-1.5 text-xs font-medium">
-                            IKE4340
-                          </span>
-                        </div>
-                        <div className="flex-start gap-3">
-                          <p className="text-sm font-semibold md:text-base">
-                            Comfort
-                          </p>
-                          <div className="flex-start gap-1">
-                            <Users className="size-4" fill="#000" />
-                            <p className="text-sm font-medium">X 6</p>
-                          </div>
-                          <div className="flex-start gap-1">
-                            <Luggage className="size-4" fill="#000" />
-                            <p className="text-sm font-semibold md:text-base">
-                              X 6
-                            </p>
-                          </div>
-                        </div>
-                      </div>
+                  {vehicles && vehicles.length === 0 ? (
+                    <div className="w-full rounded-lg bg-white">
+                      <EmptyUI
+                        iconSource="/svgs/no-ride.svg"
+                        content="No Vehicles"
+                        descripton="All Vehicle will be shown here."
+                      />
                     </div>
-                    {field.value === "Toyota Avalon IKE4340" && (
-                      <Check className="absolute top-2 right-4" />
-                    )}
-                  </button>
+                  ) : (
+                    vehicles &&
+                    vehicles?.map((vehicle) => (
+                      <button
+                        key={vehicle.id}
+                        type="button"
+                        onClick={() => {
+                          field.onChange(vehicle.id);
+                          setIsVehicleModalOpen(false);
+                        }}
+                        className="border-Grey-100 relative w-full rounded-lg border p-4"
+                      >
+                        <div className="flex items-center gap-4">
+                          <Image
+                            src={
+                              vehicle.primary_picture
+                                ? vehicle.primary_picture
+                                : "/svgs/no-ride.svg"
+                            }
+                            alt={`${vehicle.brand} Vehicle image`}
+                            width={100}
+                            height={100}
+                            className="rounded object-cover"
+                          />
+                          <div className="col-start gap-3">
+                            <h5 className="text-Grey-900 text-lg font-semibold">
+                              {vehicle.brand} {vehicle.model}
+                            </h5>
+                            <div className="flex-start gap-2">
+                              <p className="text-Grey-600 text-sm font-medium md:text-base">
+                                {vehicle.year}
+                              </p>
+                              <span className="bg-Green-300 size-2 rounded-full" />
+                              <span className="bg-Grey-50 text-Grey-600 rounded px-3 py-1.5 text-xs font-medium">
+                                {vehicle.plate_number}
+                              </span>
+                            </div>
+                            <div className="flex-start gap-3">
+                              <p className="text-sm font-semibold md:text-base">
+                                Comfort
+                              </p>
+                              <div className="flex-start gap-1">
+                                <Users className="size-4" fill="#000" />
+                                <p className="text-sm font-medium">
+                                  X {vehicle.no_of_passengers}
+                                </p>
+                              </div>
+                              <div className="flex-start gap-1">
+                                <Luggage className="size-4" fill="#000" />
+                                <p className="text-sm font-semibold md:text-base">
+                                  X {vehicle.no_of_luggage}
+                                </p>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                        {field.value === vehicle.id && (
+                          <Check className="absolute top-2 right-4" />
+                        )}
+                      </button>
+                    ))
+                  )}
                 </div>
               </DialogContent>
             </Dialog>
@@ -222,18 +248,6 @@ export default function MakeOfferForm({
                   </DialogTitle>
                 </DialogHeader>
                 <div className="w-full space-y-3 px-4">
-                  <div className="relative w-full py-3">
-                    <Search className="text-muted-foreground absolute top-[40%] left-[2%] h-4 w-4" />
-                    <input
-                      type="text"
-                      placeholder="Search driver"
-                      className="border-input bg-Grey-10 ring-offset-Grey-100 placeholder:text-Grey-300 focus-visible:ring-ring flex h-10 w-full rounded-md border px-3 py-2 pl-8 text-sm file:border-0 file:bg-transparent file:text-sm file:font-medium focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:outline-none disabled:cursor-not-allowed disabled:opacity-50"
-                      // value={searchTerm}
-                      // onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
-                      //   setSearchTerm(e.target.value)
-                      // }
-                    />
-                  </div>
                   <div className="w-full pb-6">
                     <div className="border-Grey-100 space-y-2 rounded-lg border px-5 py-4">
                       <p className="text-Aqua-300 bg-Aqua-0 border-Aqua-300 w-fit rounded border px-3 py-1.5 text-sm">
@@ -310,16 +324,28 @@ export default function MakeOfferForm({
       <Controller
         control={control}
         name="offer_price"
-        render={({ field }) => (
+        rules={{
+          max: {
+            value: recommededPrice,
+            message: `Price cannot exceed $${recommededPrice}`,
+          },
+        }}
+        render={({ field, fieldState }) => (
           <div className="flex-1">
             <label className="text-sm font-medium">Price</label>
             <Input
               type="number"
-              placeholder="$ 50"
+              placeholder={`$ ${recommededPrice}`}
               className="bg-Grey-10 border-Grey-100 h-12"
               min={1}
+              max={recommededPrice}
               {...field}
             />
+            {fieldState.error && (
+              <p className="mt-1 text-sm text-red-500">
+                {fieldState.error.message}
+              </p>
+            )}
           </div>
         )}
       />

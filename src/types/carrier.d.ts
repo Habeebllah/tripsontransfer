@@ -154,7 +154,7 @@ interface RideOffer {
   pickup_time: string;
   dropoff_date: string | null;
   dropoff_time: string | null;
-  status: string;
+  status: RideStatus;
   is_instant: boolean;
   kids: number;
   adults: number;
@@ -183,3 +183,10 @@ interface AllAvailableRequestsResponse {
   deliveries_count: number;
   hourly_rides_count: number;
 }
+
+type AllAvailableRidesResponse = ApiResponse & {
+  count: number;
+  next: number | null;
+  previous: number | null;
+  results: RideOffer[];
+};

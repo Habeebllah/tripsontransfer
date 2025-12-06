@@ -57,7 +57,7 @@ export default function MenuDrawer() {
                 <X />
               </DrawerClose>
             </h3>
-            <nav className="border-Grey-50 col-start w-full gap-4 rounded-lg border bg-white px-4 py-3 md:gap-6">
+            <nav className="border-Grey-50 col-start w-full gap-2 rounded-lg border bg-white px-4 py-3 md:gap-6">
               {serviceLinks.map((link) => (
                 <DrawerClose key={link.text} asChild>
                   <Link
@@ -82,7 +82,7 @@ export default function MenuDrawer() {
           <div className="bg-Grey-25 flex flex-col items-start justify-start gap-12 rounded-lg py-4 md:h-full md:justify-between md:overflow-hidden md:px-2 md:hover:overflow-x-hidden md:hover:overflow-y-auto">
             <div className="col-start gap-3">
               <h3 className="text-base font-semibold md:text-lg">Company</h3>
-              <nav className="col-start gap-2">
+              <nav className="col-start gap-4">
                 {companyLinks.map((link) => (
                   <DrawerClose key={link.text} asChild>
                     <Link
@@ -97,7 +97,7 @@ export default function MenuDrawer() {
             </div>
             <div className="col-start gap-3">
               <h3 className="text-base font-semibold md:text-lg">Support</h3>
-              <nav className="col-start gap-2">
+              <nav className="col-start gap-4">
                 {supportLinks.map((link) => (
                   <DrawerClose key={link.text} asChild>
                     <Link
@@ -111,14 +111,9 @@ export default function MenuDrawer() {
               </nav>
             </div>
             <div className="col-start gap-3">
-              <div className="col-start">
-                <h3 className="text-base font-semibold md:text-lg">
-                  Get The App
-                </h3>
-                <p className="text-xs font-normal">
-                  Modern minimalism web template
-                </p>
-              </div>
+              <h3 className="text-base font-semibold md:text-lg">
+                Get The App
+              </h3>
               <Image src={AppleStore} alt="applestore" />
               <Image src={PlayStore} alt="playstore" />
             </div>

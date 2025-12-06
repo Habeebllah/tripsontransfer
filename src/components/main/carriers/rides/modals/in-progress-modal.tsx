@@ -18,7 +18,7 @@ export default function InProgressModal({ id }: { id: string }) {
           href={`/carrier/rides/${id}/destination-direction`}
           className="bg-Grey-900! hover:bg-Grey-900/70!"
         >
-          Client in Car
+          Passenger in Car
         </BaseButton>
         <NoShowProofAction id={id} />
       </div>

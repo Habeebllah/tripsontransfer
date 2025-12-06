@@ -258,13 +258,13 @@ export const COLOR_OPTIONS = [
 ];
 
 export const LIMITED_TIME_OFFERS = [
-  { name: "30min", value: 1800 },
-  { name: "1h", value: 3600 },
-  { name: "2h", value: 7200 },
-  { name: "8h", value: 28800 },
-  { name: "12h", value: 43200 },
-  { name: "1d", value: 86400 },
-  { name: "2d", value: 172800 },
-  { name: "4d", value: 345600 },
-  { name: "6d", value: 518400 },
+  { name: "30 minutes", value: "30 minutes" },
+  { name: "1h", value: "1 hour" },
+  { name: "2h", value: "2 hours" },
+  { name: "8h", value: "8 hours" },
+  { name: "12h", value: "12 hours" },
+  { name: "1d", value: "1 day" },
+  { name: "2d", value: "2 days" },
+  { name: "4d", value: "4 days" },
+  { name: "6d", value: "6 days" },
 ];

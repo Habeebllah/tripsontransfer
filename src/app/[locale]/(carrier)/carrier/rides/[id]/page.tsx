@@ -247,12 +247,12 @@ export default async function page({
                 <h3 className="font-semibold">$120</h3>
               </div>
               <div className="flex-between text-Grey-700 w-full text-sm md:text-base">
-                <h6 className="font-medium">GetTranszport fee</h6>
-                <h3 className="text-Red-100 font-semibold">(-10%) $12</h3>
+                <h6 className="font-medium">Booking fee</h6>
+                <h3 className="text-Red-100 font-semibold">(0%) $0</h3>
               </div>
               <div className="flex-between text-Grey-700 border-Grey-100 mt-2 w-full border-t py-2 text-sm md:text-base">
                 <h6 className="font-medium">Total</h6>
-                <h3 className="text-xl font-semibold">$108</h3>
+                <h3 className="text-xl font-semibold">$120</h3>
               </div>
             </div>
           </div>
@@ -264,8 +264,7 @@ export default async function page({
             </div>
             <div className="col-start w-full gap-4 px-4 pb-5">
               <p className="text-Grey-400 text-sm font-normal">
-                Don&apos;t panic, you can contact the available contacts to get
-                help
+                Don&apos;t panic, you can contact support team to get help
               </p>
               <BaseButton className="bg-Red-100! hover:bg-Red-100/60! flex-center h-10 gap-2">
                 <TriangleAlert /> Get help
