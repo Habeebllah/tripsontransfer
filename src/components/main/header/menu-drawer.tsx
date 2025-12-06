@@ -44,7 +44,7 @@ export default function MenuDrawer() {
       </DrawerTrigger>
       <DrawerContent
         aria-describedby={undefined}
-        className="max-h-screen min-w-[310px] overflow-x-hidden overflow-y-auto rounded-lg p-0 md:right-8! md:my-auto md:max-h-[90vh] md:min-w-[644px]"
+        className="max-h-screen min-w-[90%] overflow-x-hidden overflow-y-auto rounded-lg p-0 md:right-8! md:my-auto md:max-h-[90vh] md:min-w-[644px]"
       >
         <DrawerHeader className="w-full p-0!">
           <DrawerTitle className="flex-between w-full"></DrawerTitle>
@@ -62,9 +62,9 @@ export default function MenuDrawer() {
                 <DrawerClose key={link.text} asChild>
                   <Link
                     href={link.href}
-                    className="hover:text-Aqua-300 text-Grey-900 flex items-center justify-start gap-2 text-sm font-medium md:text-base"
+                    className="hover:text-Aqua-300 text-Grey-900 flex items-center justify-start gap-2 text-xs sm:text-sm font-medium md:text-base"
                   >
-                    <div className="flex-center size-12 rounded-lg border-[#F3F3F5] bg-[#F9F9FA]">
+                    <div className="flex-center size-10 sm:size-12 rounded-lg border-[#F3F3F5] bg-[#F9F9FA]">
                       <link.icon />
                     </div>
                     <span>{link.text}</span>
@@ -79,7 +79,7 @@ export default function MenuDrawer() {
               ))}
             </nav>
           </div>
-          <div className="bg-Grey-25 flex flex-col items-start justify-start gap-12 rounded-lg py-4 md:h-full md:justify-between md:overflow-hidden md:px-2 md:hover:overflow-x-hidden md:hover:overflow-y-auto">
+          <div className="bg-Grey-25 flex flex-col items-start justify-start gap-12 rounded-lg py-4 md:h-full md:justify-between md:overflow-hidden px-2 md:hover:overflow-x-hidden md:hover:overflow-y-auto">
             <div className="col-start gap-3">
               <h3 className="text-base font-semibold md:text-lg">Company</h3>
               <nav className="col-start gap-4">
