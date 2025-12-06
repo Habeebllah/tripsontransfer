@@ -26,19 +26,16 @@ export default async function PastTab() {
 
   const rideScheduledData = rsp.body.results;
 
-  const completedOrders = rideScheduledData.filter((ride) => {
-    if (ride.status === "completed") {
-      return ["completed"].includes(ride.status.toLowerCase());
-    }
-    return true;
-  });
+  const completedOrders = rideScheduledData.filter(
+    (ride) => ride.status?.toLowerCase() === "completed",
+  );
 
   return (
     <div className="space-y-6 pb-20 lg:pb-5">
       {completedOrders.length === 0 ? (
         <EmptyUI
           iconSource="/svgs/no-ride.svg"
-          content="No trips yet"
+          content="No Completed trips yet"
           className="text-Grey-400 max-w-[170px]"
         />
       ) : (
