@@ -15,12 +15,45 @@ import DownIcon from "@/components/icons/down-icon";
 import Image from "next/image";
 import KidSeat from "/public/svgs/kid-seat.svg";
 import Chat from "/public/svgs/chat.svg";
+import { formattedShortDate, formatTime } from "@/helpers/date";
 import useTimeLeft from "@/hooks/use-time-left";
 
-export default function ViewRequestDetailAction() {
-  const isReturnTrip = false;
-  const estimatedTimeInSeconds = 60;
-  const { timeLeft, formatTime } = useTimeLeft(estimatedTimeInSeconds);
+export default function ViewRequestDetailAction({
+  data,
+}: {
+  data: RideOfferDetail;
+}) {
+  const {
+    ride_offer_request,
+    carrier_vehicle_name,
+    carrier_vehicle_email,
+    carrier_vehicle_phone,
+    offer_price,
+    offer_validity,
+    created_at,
+  } = data;
+
+  const { timeLeft, formatTime: formatCountDownTime } = useTimeLeft(
+    Number(offer_validity),
+  );
+
+  const {
+    book_id,
+    passenger,
+    pickup,
+    dropoff,
+    pickup_date,
+    pickup_time,
+    dropoff_time,
+    distance,
+    estimated_time,
+    distance_unit,
+    luggage,
+    flight_number,
+    adults,
+    kids,
+    comment,
+  } = ride_offer_request;
 
   return (
     <Drawer direction="right">
@@ -36,9 +69,9 @@ export default function ViewRequestDetailAction() {
         <DrawerHeader className="border-Grey-50 w-full border-b px-4">
           <DrawerTitle className="text-Grey-900 flex items-center justify-between text-start text-xl font-semibold md:text-2xl">
             <span>
-              21720651{" "}
+              {book_id}{" "}
               <span className="text-Grey-400 block text-sm font-semibold">
-                a day ago
+                {formatTime(created_at)}
               </span>
             </span>
             <DrawerClose>
@@ -48,14 +81,14 @@ export default function ViewRequestDetailAction() {
         </DrawerHeader>
         <div className="col-start h-[90vh] gap-5 overflow-y-auto px-4 py-5">
           <span className="text-sm font-semibold">
-            Sun 28 Sep &bull; 4:41 PM
+            {formattedShortDate(pickup_date)} &bull; {pickup_time}
           </span>
           <div className="flex-start gap-4">
             <div className="flex flex-col items-center">
               <div className="flex-center bg-Aqua-300 size-6 rounded-full text-xs font-bold text-white">
                 A
               </div>
-              {isReturnTrip ? (
+              {dropoff_time && dropoff_time.length > 0 ? (
                 <div className="flex-start gap-3">
                   <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
                     <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
@@ -76,23 +109,20 @@ export default function ViewRequestDetailAction() {
             <div className="col-start flex-1 gap-6">
               <div>
                 <p className="text-Grey-400 text-sm font-medium">Pickup</p>
-                <p className="text-sm font-normal md:text-base">
-                  94648 Murphy Wells, Jonstad 15893,Nayasharak Point
-                </p>
+                <p className="text-sm font-normal md:text-base">{pickup}</p>
               </div>
               <div className="text-Aqua-300 flex items-center gap-4 text-sm font-semibold">
                 <span className="flex-start gap-1">
-                  <Map className="size-4" /> {"41km"}
+                  <Map className="size-4" /> {distance}
+                  {distance_unit}
                 </span>
                 <span className="flex-start gap-1">
-                  <Clock4 className="size-4" /> {"~ 52 Mins"}
+                  <Clock4 className="size-4" /> {estimated_time}
                 </span>
               </div>
               <div>
                 <p className="text-Grey-400 text-sm font-medium">Drop-off</p>
-                <p className="text-sm font-normal md:text-base">
-                  94648 Murphy Wells, Jonstad 15893,Nayasharak Point
-                </p>
+                <p className="text-sm font-normal md:text-base">{dropoff}</p>
               </div>
             </div>
           </div>
@@ -101,67 +131,69 @@ export default function ViewRequestDetailAction() {
               Transport types
             </h4>
             <span className="bg-Aqua-0 border-Aqua-25 rounded-full border px-4 py-2 text-xs font-semibold">
-              Economy
+              {carrier_vehicle_name}
             </span>
           </div>
           <div className="flex-start gap-3">
             <Users className="text-Grey-400 size-5" />
 
-            <p>Adult {2}</p>
+            <p>Adult {adults}</p>
           </div>
           <div className="flex-start gap-3">
             <Image src={KidSeat} alt="kid-seat icon" />
 
-            <p>Kids {0}</p>
+            <p>Kids {kids}</p>
           </div>
           <div className="flex-start gap-3">
             <Luggage className="text-Grey-400 size-5" />
 
-            <p>Luggage {2}</p>
+            <p>Luggage {luggage}</p>
           </div>
           <div className="flex-start gap-3">
             <PlaneLanding className="text-Grey-400 size-5" />
 
-            <p>AX29CD</p>
+            <p>{flight_number}</p>
           </div>
           <div className="flex-start gap-3">
             <Image className="size-5" src={Chat} alt="chat seat" />
 
-            <p>Lorum Ipsum</p>
+            <p>{comment}</p>
           </div>
 
           {/* New UI element */}
           <div className="bg-Aqua-0 border-Aqua-25 w-full rounded-lg border p-3">
             <p className="text-Aqua-300 text-sm font-semibold">
-              Expires in {formatTime(timeLeft)}
+              Expires in {formatCountDownTime(timeLeft)}
             </p>
           </div>
 
           <div className="border-Grey-100 w-full rounded-lg border p-4">
             <div className="flex items-center gap-4">
-              <div className="bg-Grey-50 size-[100px] rounded-md"></div>
+              {/* <div className="bg-Grey-50 size-[100px] rounded-md"></div> */}
               <div className="col-start gap-3">
                 <h5 className="text-Grey-900 text-lg font-semibold">
-                  Toyota Avalon
+                  {carrier_vehicle_name}
                 </h5>
                 <div className="flex-start gap-2">
-                  <p className="text-Grey-600 text-sm font-medium md:text-base">
-                    2020
+                  <p className="text-Grey-600 text-sm font-medium">
+                    {carrier_vehicle_email}
                   </p>
                   <span className="bg-Green-300 size-2 rounded-full" />
                   <span className="bg-Grey-50 text-Grey-600 rounded px-3 py-1.5 text-xs font-medium">
-                    IKE4340
+                    {carrier_vehicle_phone}
                   </span>
                 </div>
                 <div className="flex-start gap-3">
                   <p className="text-sm font-semibold md:text-base">Comfort</p>
                   <div className="flex-start gap-1">
                     <Users className="size-4" fill="#000" />
-                    <p className="text-sm font-medium">X 6</p>
+                    <p className="text-sm font-medium">X {passenger}</p>
                   </div>
                   <div className="flex-start gap-1">
                     <Luggage className="size-4" fill="#000" />
-                    <p className="text-sm font-semibold md:text-base">X 6</p>
+                    <p className="text-sm font-semibold md:text-base">
+                      X {luggage}
+                    </p>
                   </div>
                 </div>
               </div>
@@ -171,9 +203,9 @@ export default function ViewRequestDetailAction() {
         <div className="border-Grey-100 flex-between w-full border-t px-6 py-4">
           <div className="col-start gap-1">
             <h6 className="text-Grey-600 text-xs font-medium">Offered price</h6>
-            <h3 className="text-2xl font-bold md:text-4xl">$120</h3>
+            <h3 className="text-2xl font-bold md:text-4xl">${offer_price}</h3>
           </div>
-          <CancelOfferAction id="john" />
+          <CancelOfferAction id={String(data.id)} />
         </div>
       </DrawerContent>
     </Drawer>

@@ -8,50 +8,6 @@ export const getSingleRideDeliveryRequestsApi = async (id: string) => {
   return Api.get<DeliveryRequest>(`/ride/delivery-requests/${id}/`, true);
 };
 
-export const createRideDeliveryRequestApi = async (
-  body: DeliveryRequestPayload,
-) => {
-  return Api.post<DeliveryRequestPayload, DeliveryRequest>(
-    "/ride/delivery-requests/create/",
-    body,
-    true,
-  );
-};
-
-export const getAllRideHourlyRequestsApi = async () => {
-  return Api.get<RideHourlyRequestResponse>("/ride/hourly-requests/", true);
-};
-
-export const getSingleRideHourlyRequestsApi = async (id: string) => {
-  return Api.get<HourlyRequest>(`/ride/hourly-requests/${id}/`, true);
-};
-
-export const createRideHourlyRequestApi = async (
-  body: HourlyRequestPayload,
-) => {
-  return Api.post<HourlyRequestPayload, HourlyRequest>(
-    "/ride/hourly-requests/create/",
-    body,
-    true,
-  );
-};
-
-export const getAllRidesRequestsApi = async () => {
-  return Api.get<RidesRequestResponse>("/ride/ride-requests/", true);
-};
-
-export const getSingleRidesRequestsApi = async (id: string) => {
-  return Api.get<RidesRequest>(`/ride/ride-requests/${id}/`, true);
-};
-
-export const createRidesRequestApi = async (body: RidesRequestPayload) => {
-  return Api.post<RidesRequestPayload, RidesRequest>(
-    "/ride/ride-requests/create/",
-    body,
-    true,
-  );
-};
-
 export const getAllVehicleCategoriesApi = async () => {
   return Api.get<VehicleCateoryResponse>("/ride/vehicle-categories/", true);
 };
@@ -67,6 +23,54 @@ export const getAllDriverRideOffersApi = async () => {
   return Api.get<RideDriverMyOfferResponse>("/ride/driver/my-offers/", true);
 };
 
+export const getAllRideHourlyRequestsApi = async () => {
+  return Api.get<RideHourlyRequestResponse>("/ride/hourly-requests/", true);
+};
+
+export const getSingleRideHourlyRequestsApi = async (id: string) => {
+  return Api.get<HourlyRequest>(`/ride/hourly-requests/${id}/`, true);
+};
+
+export const getAllRidesRequestsApi = async () => {
+  return Api.get<RidesRequestResponse>("/ride/ride-requests/", true);
+};
+
+export const getSingleRidesRequestsApi = async (id: string) => {
+  return Api.get<RidesRequest>(`/ride/ride-requests/${id}/`, true);
+};
+
+export const getSingleRideOfferApi = async (id: string) => {
+  return Api.get<RidesRequest>(`/ride/driver/offers/${id}/`, true);
+};
+
+export const createRideDeliveryRequestApi = async (
+  body: DeliveryRequestPayload,
+) => {
+  return Api.post<DeliveryRequestPayload, DeliveryRequest>(
+    "/ride/delivery-requests/create/",
+    body,
+    true,
+  );
+};
+
+export const createRideHourlyRequestApi = async (
+  body: HourlyRequestPayload,
+) => {
+  return Api.post<HourlyRequestPayload, HourlyRequest>(
+    "/ride/hourly-requests/create/",
+    body,
+    true,
+  );
+};
+
+export const createRidesRequestApi = async (body: RidesRequestPayload) => {
+  return Api.post<RidesRequestPayload, RidesRequest>(
+    "/ride/ride-requests/create/",
+    body,
+    true,
+  );
+};
+
 export const createRideOfferRequestApi = async (
   body: RideOfferRequestPayload,
 ) => {
@@ -75,10 +79,6 @@ export const createRideOfferRequestApi = async (
     body,
     true,
   );
-};
-
-export const getSingleRideOfferApi = async (id: string) => {
-  return Api.get<RidesRequest>(`/ride/driver/offers/${id}/`, true);
 };
 
 export const updateRideOfferRequestApi = async (

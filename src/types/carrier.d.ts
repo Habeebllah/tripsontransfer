@@ -5,6 +5,13 @@ type VEHICLE_OFFERS =
   | "armored"
   | "water"
   | "disabled";
+type MAKE_VEHICLE_OFFERS =
+  | "has_wifi"
+  | "has_ac"
+  | "has_charger"
+  | "has_armored"
+  | "has_water"
+  | "has_disabled";
 
 type CarrierVehicleList = {
   id: string;
@@ -121,3 +128,58 @@ type CarrierVehiclePicturePayload = {
   picture: string;
   is_primary: boolean;
 };
+
+interface PassengerInfo {
+  id: number;
+  fullname: string;
+}
+
+interface VehicleCategoryInfo {
+  id: number;
+  name: string;
+  no_of_passengers: number;
+  no_of_bags: number;
+  min_estimated_price_per_km: string;
+  max_estimated_price_per_km: string;
+  description: string;
+}
+
+interface RideOffer {
+  id: number;
+  book_id: string;
+  passenger_info: PassengerInfo;
+  pickup: string;
+  dropoff: string;
+  pickup_date: string;
+  pickup_time: string;
+  dropoff_date: string | null;
+  dropoff_time: string | null;
+  status: string;
+  is_instant: boolean;
+  kids: number;
+  adults: number;
+  luggage: number;
+  vehicle_category: number;
+  vehicle_category_name: string;
+  vehicle_category_info: VehicleCategoryInfo;
+  recommended_price: string;
+  flight_number: string | null;
+  name_to_hold: string | null;
+  comment: string;
+  distance: string;
+  estimated_time: string;
+  distance_unit: string;
+  request_type: string;
+  created_at: string;
+  updated_at: string;
+}
+
+interface AllAvailableRequestsResponse {
+  ride_offers: RideOffer[];
+  deliveries: [];
+  hourly_rides: [];
+  total_count: number;
+  ride_offers_count: number;
+  deliveries_count: number;
+  hourly_rides_count: number;
+}

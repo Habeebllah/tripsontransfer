@@ -19,3 +19,10 @@ export const getColor = (name: string) => {
 export const generateRandomId = () => {
   return "id-" + Math.random().toString(36).substring(2, 11);
 };
+
+export function formatLabel(text: string): string {
+  return text
+    .split("_") // ["ride", "offer"]
+    .map((word) => word.charAt(0).toUpperCase() + word.slice(1).toLowerCase()) // ["Ride", "Offer"]
+    .join(" "); // "Ride Offer"
+}

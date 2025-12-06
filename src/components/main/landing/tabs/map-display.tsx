@@ -33,7 +33,7 @@ const DirectionsRendererComponent = ({
 }) => {
   const [routes, setRoutes] = useState<google.maps.DirectionsRoute[]>([]);
   console.log("🚀 ~ DirectionsRendererComponent ~ routes:", routes);
-  const { setDistance } = useBooking(); // Get setDistance from booking context
+  const { setDistance } = useBooking();
 
   useEffect(() => {
     if (!directionsService || !directionsRenderer || !map) return;

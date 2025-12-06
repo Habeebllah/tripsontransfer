@@ -12,3 +12,63 @@ export const formatDate = (dateString: string): string => {
 
   return date.toLocaleDateString("en-US", options).replace(",", " ");
 };
+
+export function formatTime(isoString: string): string {
+  const date = new Date(isoString);
+  const now = new Date();
+
+  const diffMs = now.getTime() - date.getTime();
+  const seconds = Math.floor(diffMs / 1000);
+  const minutes = Math.floor(seconds / 60);
+  const hours = Math.floor(minutes / 60);
+  const days = Math.floor(hours / 24);
+
+  // Relative times
+  if (seconds < 10) return "Just now";
+  if (seconds < 60) return `${seconds} seconds ago`;
+  if (minutes === 1) return "a minute ago";
+  if (minutes < 60) return `${minutes} minutes ago`;
+  if (hours === 1) return "an hour ago";
+  if (hours < 24) return `${hours} hours ago`;
+  if (days === 1) return "a day ago";
+  if (days < 7) return `${days} days ago`;
+
+  // --- Fallback → formatted date ---
+  const datePart = date
+    .toLocaleDateString("en-GB", {
+      day: "2-digit",
+      month: "short",
+      year: "numeric",
+    })
+    .replace(",", ""); // Example: "31 Oct 2025"
+
+  // Format time
+  const hours24 = date.getHours();
+  const hours12 = hours24 % 12 || 12;
+  const minutesStr = String(date.getMinutes()).padStart(2, "0");
+  const ampm = hours24 >= 12 ? "pm" : "am";
+
+  const timePart = `${hours12}.${minutesStr} ${ampm}`;
+
+  return `${datePart} ${timePart}`;
+}
+
+export function formattedShortDate(isoString: string): string {
+  const date = new Date(isoString);
+
+  const dayName = date.toLocaleDateString("en-US", {
+    weekday: "short",
+  });
+
+  const day = date.getDate().toString().padStart(2, "0");
+
+  const month = date.toLocaleDateString("en-US", {
+    month: "short",
+  });
+
+  return `${dayName} ${day} ${month}`;
+}
+
+export function isoToSeconds(isoString: string): number {
+  return Math.floor(new Date(isoString).getTime() / 1000);
+}

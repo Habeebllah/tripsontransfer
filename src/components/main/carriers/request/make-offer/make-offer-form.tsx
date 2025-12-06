@@ -18,8 +18,17 @@ import { cn } from "@/lib/utils";
 import Image from "next/image";
 import RadioButton from "@/components/ui/form/radio-button";
 import MakeOfferSuccess from "./make-offer-success";
+import { LIMITED_TIME_OFFERS, VEHICLES_OFFERS } from "@/mocks/constants";
 
-export default function MakeOfferForm() {
+type MakeOfferFormProps = {
+  id: number;
+  recommededPrice: string;
+};
+
+export default function MakeOfferForm({
+  id,
+  recommededPrice,
+}: MakeOfferFormProps) {
   const {
     onSubmit,
     formState,
@@ -32,37 +41,14 @@ export default function MakeOfferForm() {
     setIsDriverModalOpen,
     isLimitedTimeOfferModalOpen,
     setIsLimitedTimeOfferModalOpen,
-    handleToggleOption,
-    defaultOptions,
-  } = useMakeOffer({ id: "121212" });
+  } = useMakeOffer({ id });
   const { isSubmitting } = formState;
-
-  const features = [
-    { name: "Wifi", icon: "/svgs/offers/wifi.svg", value: "wifi" },
-    { name: "Water", icon: "/svgs/offers/drinks.svg", value: "water" },
-    { name: "Charger", icon: "/svgs/offers/charge.svg", value: "charger" },
-    {
-      name: "Disabled",
-      icon: "/svgs/offers/booster-seat.svg",
-      value: "disabled",
-    },
-    {
-      name: "Armored",
-      icon: "/svgs/offers/protected-glass.svg",
-      value: "armored",
-    },
-    {
-      name: "Air conditioner",
-      icon: "/svgs/offers/ac.svg",
-      value: "airConditioner",
-    },
-  ];
 
   return (
     <form onSubmit={onSubmit} className="space-y-4 p-4">
       <Controller
         control={control}
-        name="validFor"
+        name="offer_validity"
         render={({ field }) => (
           <div className="col-start gap-2">
             <label className="text-sm font-medium">Valid for</label>
@@ -89,27 +75,17 @@ export default function MakeOfferForm() {
                   </DialogTitle>
                 </DialogHeader>
                 <div className="space-y-2 px-4 pb-10">
-                  {[
-                    "30min",
-                    "1h",
-                    "2h",
-                    "8h",
-                    "12h",
-                    "1d",
-                    "2d",
-                    "4d",
-                    "6d",
-                  ].map((time) => (
+                  {LIMITED_TIME_OFFERS.map((time) => (
                     <div
-                      key={time}
+                      key={time.value}
                       className="flex-between cursor-pointer p-2 hover:bg-gray-100"
                       onClick={() => {
-                        field.onChange(time);
+                        field.onChange(time.value);
                         setIsLimitedTimeOfferModalOpen(false);
                       }}
                     >
-                      <span>{time}</span>
-                      {field.value === time && <Check />}
+                      <span>{time.name}</span>
+                      {field.value === String(time.value) && <Check />}
                     </div>
                   ))}
                 </div>
@@ -121,7 +97,7 @@ export default function MakeOfferForm() {
 
       <Controller
         control={control}
-        name="selectedVehicle"
+        name="carrier_vehicle_driver"
         render={({ field }) => (
           <div>
             <label className="text-sm font-medium">Select vehicle</label>
@@ -216,7 +192,7 @@ export default function MakeOfferForm() {
 
       <Controller
         control={control}
-        name="selectedDriver"
+        name="carrier_vehicle_driver"
         render={({ field }) => (
           <div>
             <label className="text-sm font-medium">Select driver</label>
@@ -287,38 +263,42 @@ export default function MakeOfferForm() {
         )}
       />
       <div className="mt-4 grid grid-cols-3 gap-2 md:grid-cols-6">
-        {features.map((feature) => (
-          <button
-            type="button"
-            onClick={() => handleToggleOption(feature.value)}
-            className="col-center gap-2"
-            key={feature.name}
-          >
-            <div
-              className={cn(
-                "flex-center relative size-16 rounded-lg border",
-                defaultOptions.includes(feature.value)
-                  ? "border-Primary-300"
-                  : "border-Grey-100",
-              )}
-            >
-              <Image
-                src={feature.icon}
-                alt="icons"
-                width={24}
-                height={24}
-                className="size-6"
-              />
-              {defaultOptions.includes(feature.value) && (
-                <div className="absolute top-1 right-1 size-4 items-center justify-center rounded-full">
-                  <RadioButton selected={true} className="size-4!" />
+        {VEHICLES_OFFERS.map((feature) => (
+          <Controller
+            key={feature.value}
+            name={feature.value as MAKE_VEHICLE_OFFERS}
+            control={control}
+            render={({ field }) => (
+              <button
+                type="button"
+                onClick={() => field.onChange(!field.value)}
+                className="col-center gap-2"
+              >
+                <div
+                  className={cn(
+                    "flex-center relative size-16 rounded-lg border",
+                    field.value ? "border-Primary-300" : "border-Grey-100",
+                  )}
+                >
+                  <Image
+                    src={feature.icon}
+                    alt="icons"
+                    width={24}
+                    height={24}
+                    className="size-6"
+                  />
+                  {field.value && (
+                    <div className="absolute top-1 right-1 size-4 items-center justify-center rounded-full">
+                      <RadioButton selected={true} className="size-4!" />
+                    </div>
+                  )}
                 </div>
-              )}
-            </div>
-            <span className="mt-1 truncate text-center text-xs font-medium">
-              {feature.name}
-            </span>
-          </button>
+                <span className="mt-1 truncate text-center text-xs font-medium">
+                  {feature.name}
+                </span>
+              </button>
+            )}
+          />
         ))}
       </div>
 
@@ -329,7 +309,7 @@ export default function MakeOfferForm() {
 
       <Controller
         control={control}
-        name="price"
+        name="offer_price"
         render={({ field }) => (
           <div className="flex-1">
             <label className="text-sm font-medium">Price</label>
@@ -390,7 +370,7 @@ export default function MakeOfferForm() {
         />
       </div> */}
       <p className="text-Grey-700 text-sm font-medium">
-        Recommended: <span className="font-bold">$100</span>
+        Recommended: <span className="font-bold">${recommededPrice}</span>
       </p>
 
       <SubmitButton

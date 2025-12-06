@@ -1,6 +1,11 @@
 type RideTab = "ride" | "hour" | "delivery";
 
-type RideStatus = "requesting_offers" | "cancelled" | "confirmed" | "completed";
+type RideStatus =
+  | "requesting_offers"
+  | "cancelled"
+  | "confirmed"
+  | "completed"
+  | "pending";
 
 type DeliveryRequest = {
   id: string;
@@ -158,6 +163,7 @@ type VehicleCateoryResponse = ApiResponse & {
 
 type RideDriverAvailableRide = {
   id: number;
+  book_id: string;
   passenger: number;
   pickup: string;
   dropoff: string;

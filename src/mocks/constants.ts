@@ -256,3 +256,15 @@ export const COLOR_OPTIONS = [
   { label: "White", value: "white" },
   { label: "Yellow", value: "yellow" },
 ];
+
+export const LIMITED_TIME_OFFERS = [
+  { name: "30min", value: 1800 },
+  { name: "1h", value: 3600 },
+  { name: "2h", value: 7200 },
+  { name: "8h", value: 28800 },
+  { name: "12h", value: 43200 },
+  { name: "1d", value: 86400 },
+  { name: "2d", value: 172800 },
+  { name: "4d", value: 345600 },
+  { name: "6d", value: 518400 },
+];

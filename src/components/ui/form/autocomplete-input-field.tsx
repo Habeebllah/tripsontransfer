@@ -16,6 +16,7 @@ import {
 import { StaticImageData } from "next/image";
 import { useMemo } from "react";
 import { cn } from "@/lib/utils";
+import { X } from "lucide-react";
 
 type AutocompleteInputFieldProps<
   TFieldValues extends FieldValues = FieldValues,
@@ -53,8 +54,10 @@ export default function AutocompleteInputField<
   const [isAddressConfirmed, setIsAddressConfirmed] = useState(false);
   const componentRef = useRef<HTMLDivElement>(null);
 
-  const { placesLib, suggestions, setSuggestions } =
-    useMapAutocomplete(debouncedInputValue, isAddressConfirmed);
+  const { placesLib, suggestions, setSuggestions } = useMapAutocomplete(
+    debouncedInputValue,
+    isAddressConfirmed,
+  );
 
   useEffect(() => {
     const handleClickOutside = (event: MouseEvent) => {
@@ -85,8 +88,8 @@ export default function AutocompleteInputField<
         Path<TFieldValues>
       >,
     );
-    setSuggestions([]); 
-    setShowSuggestionsList(false); 
+    setSuggestions([]);
+    setShowSuggestionsList(false);
     setIsAddressConfirmed(true);
   };
 
@@ -117,10 +120,24 @@ export default function AutocompleteInputField<
         errorMessage={errorMessage}
         inputClassName={inputClassName}
       />
+      {inputValue.length > 0 && (
+        <button
+          type="button"
+          onClick={() => {
+            setValue(name, "" as PathValue<TFieldValues, Path<TFieldValues>>);
+            setSuggestions([]);
+            setShowSuggestionsList(false);
+            setIsAddressConfirmed(false);
+          }}
+          className="absolute top-[50px] right-3 -translate-y-1/2 text-Grey-700 hover:text-Grey-900"
+        >
+          <X className="size-4 md:size-6" />
+        </button>
+      )}
       {suggestions.length > 0 &&
         showSuggestionsList &&
         debouncedInputValue.length > 0 &&
-        !isAddressConfirmed && ( 
+        !isAddressConfirmed && (
           <ul className="absolute z-10 mt-1 max-h-60 w-full overflow-y-auto rounded-lg border border-gray-300 bg-white shadow-lg">
             {suggestions.map((suggestion, index) => (
               <li

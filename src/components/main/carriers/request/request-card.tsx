@@ -1,33 +1,62 @@
-"use client";
 import DownIcon from "@/components/icons/down-icon";
 import { Clock4, Map, User } from "lucide-react";
 import React from "react";
-import ViewRequestDetailAction from "./actions/view-request-detail-action";
 import BaseButton from "@/components/ui/buttons/base-button";
-import { useRouter } from "next/navigation";
+import { formattedShortDate } from "@/helpers/date";
 
-const RequestCard: React.FC<RequestCardProps> = ({
-  date,
-  time,
-  requestId,
-  pickupLocation,
-  dropoffLocation,
-  distance,
-  duration,
-  vehicleType,
-  passengers,
-  isReturnTrip,
-  newOffer,
-}) => {
-  const { push } = useRouter();
+const RequestCard: React.FC<{
+  data: RideOffer;
+}> = ({ data }) => {
+  const {
+    id,
+    book_id,
+    pickup,
+    dropoff,
+    pickup_date,
+    pickup_time,
+    dropoff_date,
+    dropoff_time,
+    kids,
+    adults,
+    luggage,
+    vehicle_category_name,
+    vehicle_category_info,
+    recommended_price,
+    distance,
+    estimated_time,
+    distance_unit,
+    created_at,
+    request_type,
+  } = data;
+
+  const query = new URLSearchParams({
+    pickup,
+    dropoff,
+    dropoff_date: dropoff_date ?? "",
+    dropoff_time: dropoff_time ?? "",
+    distance: distance.toString(),
+    distance_unit: distance_unit ?? "",
+    estimated_time: estimated_time ?? "",
+    adults: adults.toString(),
+    kids: kids.toString() ?? "",
+    luggage: luggage.toString() ?? "",
+    vehicle_category_name,
+    created_at,
+    pickup_date,
+    pickup_time,
+    book_id,
+    recommended_price,
+    request_type,
+  }).toString();
 
   return (
     <div className="text-Grey-900 col-start gap-6 rounded-lg bg-white p-4 shadow-md">
       <div className="col-start">
         <span className="text-sm font-semibold sm:text-base">
-          {date} &bull; <span className="font-medium">{time}</span>
+          {formattedShortDate(pickup_date)} &bull;{" "}
+          <span className="font-medium">{pickup_time}</span>
         </span>
-        <span className="text-Grey-500 text-xs font-normal">{requestId}</span>
+        <span className="text-Grey-500 text-xs font-normal">{book_id}</span>
       </div>
 
       <div className="flex-start gap-4">
@@ -35,7 +64,7 @@ const RequestCard: React.FC<RequestCardProps> = ({
           <div className="flex-center bg-Aqua-300 size-6 rounded-full text-xs font-bold text-white">
             A
           </div>
-          {isReturnTrip ? (
+          {dropoff_time && dropoff_time.length > 0 ? (
             <div className="flex-start gap-3">
               <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
                 <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
@@ -59,15 +88,15 @@ const RequestCard: React.FC<RequestCardProps> = ({
               Pickup
             </p>
             <p className="text-xs font-normal sm:text-sm md:text-base">
-              {pickupLocation}
+              {pickup}
             </p>
           </div>
           <div className="text-Aqua-300 flex items-center gap-4 text-xs font-semibold sm:text-sm">
             <span className="flex-start gap-1">
-              <Map className="size-3 sm:size-4" /> {distance}
+              <Map className="size-3 sm:size-4" /> {distance} {distance_unit}
             </span>
             <span className="flex-start gap-1">
-              <Clock4 className="size-3 sm:size-4" /> {duration}
+              <Clock4 className="size-3 sm:size-4" /> {estimated_time}
             </span>
           </div>
           <div>
@@ -75,29 +104,28 @@ const RequestCard: React.FC<RequestCardProps> = ({
               Drop-off
             </p>
             <p className="text-xs font-normal sm:text-sm md:text-base">
-              {dropoffLocation}
+              {dropoff}
             </p>
           </div>
         </div>
       </div>
 
       <div className="flex w-full items-center justify-between">
-        <span className="text-sm font-medium sm:text-base">{vehicleType}</span>
+        <span className="text-sm font-medium sm:text-base">
+          {vehicle_category_info.name}
+        </span>
         <span className="flex items-center gap-1 text-sm font-semibold">
-          <User className="size-3 sm:size-4" /> x{passengers}
+          <User className="size-3 sm:size-4" /> x
+          {vehicle_category_info.no_of_passengers}
         </span>
       </div>
 
-      {newOffer ? (
-        <BaseButton
-          onClick={() => push(`/carrier/request/offer/${21720651}`)}
-          className="bg-Grey-900! hover:bg-Grey-90!"
-        >
-          Offer Price
-        </BaseButton>
-      ) : (
-        <ViewRequestDetailAction />
-      )}
+      <BaseButton
+        href={`/carrier/request/offer/${id}?${query}`}
+        className="bg-Grey-900! hover:bg-Grey-90!"
+      >
+        Offer Price
+      </BaseButton>
     </div>
   );
 };

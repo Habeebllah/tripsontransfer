@@ -3,6 +3,7 @@
 import {
   createRideDeliveryRequestApi,
   createRideHourlyRequestApi,
+  createRideOfferRequestApi,
   createRidesRequestApi,
 } from "@/services/apis/ride.api";
 
@@ -76,6 +77,32 @@ export const createRidesRequestAction = async (body: RidesRequestPayload) => {
     return {
       error: false,
       message: "Ride request created successfully!",
+      data: rsp.body,
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
+
+export const createRideOfferRequestAction = async (body: RideOfferRequestPayload) => {
+  try {
+    const rsp = await createRideOfferRequestApi(body);
+
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+
+    return {
+      error: false,
+      message: "Offer made successfully!",
       data: rsp.body,
     };
   } catch (error) {

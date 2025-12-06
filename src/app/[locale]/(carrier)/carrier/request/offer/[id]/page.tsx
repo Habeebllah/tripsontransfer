@@ -1,7 +1,9 @@
 import DownIcon from "@/components/icons/down-icon";
 import MakeOfferForm from "@/components/main/carriers/request/make-offer/make-offer-form";
-import { MapDisplay } from "@/components/main/landing/tabs/map-display";
+import { RequestMapDisplay } from "@/components/main/carriers/request/request-map-display";
 import BackButton from "@/components/ui/buttons/back-button";
+import { formattedShortDate, formatTime } from "@/helpers/date";
+import { formatLabel } from "@/helpers/string";
 import { Clock4, Luggage, Map } from "lucide-react";
 import { Metadata } from "next";
 
@@ -9,29 +11,76 @@ export const metadata: Metadata = {
   title: "Carrier - Offer",
 };
 
-export default function page() {
-  const isReturnTrip = false;
+type PageParams = {
+  params: Promise<{
+    id: string;
+  }>;
+  searchParams: Promise<{
+    pickup: string;
+    dropoff: string;
+    dropoff_time: string;
+    dropoff_date: string;
+    distance: string;
+    distance_unit: string;
+    estimated_time: string;
+    adults: string;
+    kids: string;
+    luggage: string;
+    vehicle_category_name: string;
+    created_at: string;
+    pickup_date: string;
+    pickup_time: string;
+    book_id: string;
+    recommended_price: string;
+    request_type: string;
+  }>;
+};
+
+export default async function page({ params, searchParams }: PageParams) {
+  const { id } = await params;
+  const {
+    pickup,
+    dropoff,
+    dropoff_time,
+    dropoff_date,
+    distance,
+    distance_unit,
+    estimated_time,
+    adults,
+    kids,
+    luggage,
+    vehicle_category_name,
+    created_at,
+    pickup_date,
+    pickup_time,
+    book_id,
+    recommended_price,
+    request_type,
+  } = await searchParams;
 
   return (
     <section className="col-start w-full bg-white pb-20 lg:pb-0">
       <nav className="border-Grey-50 flex-start w-full gap-5 border-b px-4 py-8">
         <BackButton className="rounded-full" />
         <h2 className="text-lg font-semibold md:text-xl">
-          21720651{" "}
-          <span className="text-Grey-400 block text-sm">a day ago</span>
+          {book_id}{" "}
+          <span className="text-Grey-400 block text-sm">
+            {" "}
+            {formatTime(created_at)}
+          </span>
         </h2>
       </nav>
       <div className="grid w-full grid-cols-1 items-start justify-start gap-5 px-5 pb-8 md:grid-cols-2">
         <div className="md:border-Grey-100 col-start size-full gap-5 pt-6 pr-4 md:border-r">
           <span className="text-sm font-semibold">
-            Sun 28 Sep &bull; 4:41 PM
+            {formattedShortDate(pickup_date)} &bull; {pickup_time}
           </span>
           <div className="flex-start gap-4">
             <div className="flex flex-col items-center">
               <div className="flex-center bg-Aqua-300 size-6 rounded-full text-xs font-bold text-white">
                 A
               </div>
-              {isReturnTrip ? (
+              {dropoff_time.length > 0 && dropoff_date.length > 0 ? (
                 <div className="flex-start gap-3">
                   <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
                     <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
@@ -52,23 +101,20 @@ export default function page() {
             <div className="col-start flex-1 gap-6">
               <div>
                 <p className="text-Grey-400 text-sm font-medium">Pickup</p>
-                <p className="text-sm font-normal md:text-base">
-                  94648 Murphy Wells, Jonstad 15893,Nayasharak Point
-                </p>
+                <p className="text-sm font-normal md:text-base">{pickup}</p>
               </div>
               <div className="text-Aqua-300 flex items-center gap-4 text-sm font-semibold">
                 <span className="flex-start gap-1">
-                  <Map className="size-4" /> {"41km"}
+                  <Map className="size-4" /> {distance}
+                  {distance_unit}
                 </span>
                 <span className="flex-start gap-1">
-                  <Clock4 className="size-4" /> {"~ 52 Mins"}
+                  <Clock4 className="size-4" /> {estimated_time}
                 </span>
               </div>
               <div>
                 <p className="text-Grey-400 text-sm font-medium">Drop-off</p>
-                <p className="text-sm font-normal md:text-base">
-                  94648 Murphy Wells, Jonstad 15893,Nayasharak Point
-                </p>
+                <p className="text-sm font-normal md:text-base">{dropoff}</p>
               </div>
             </div>
           </div>
@@ -76,7 +122,7 @@ export default function page() {
             <h4 className="text-Grey-900 text-sm font-medium">Passenger</h4>
             <div className="flex flex-wrap gap-3">
               <span className="bg-Aqua-0 border-Aqua-25 rounded-full border px-4 py-2 text-xs font-semibold">
-                Adults x 1
+                Adults x {adults}
               </span>
               <span className="bg-Aqua-0 border-Aqua-25 flex-center gap-1 rounded-full border px-4 py-2 text-xs font-semibold">
                 <svg
@@ -103,10 +149,10 @@ export default function page() {
                     fill="#0D0D12"
                   />
                 </svg>
-                x 1
+                x {kids}
               </span>
               <span className="bg-Aqua-0 border-Aqua-25 flex-center gap-1 rounded-full border px-4 py-2 text-xs font-semibold">
-                <Luggage className="size-4" fill="#000" /> x 1
+                <Luggage className="size-4" fill="#000" /> x {luggage}
               </span>
             </div>
           </div>
@@ -115,22 +161,19 @@ export default function page() {
               Transport types
             </h4>
             <span className="bg-Aqua-0 border-Aqua-25 rounded-full border px-4 py-2 text-xs font-semibold">
-              Economy
+              {vehicle_category_name}
             </span>
           </div>
-          <MapDisplay
-            from="1535 Broadway, New York, NY 10036, United States"
-            to="175 8th Ave, New York, NY 10011, United States"
-          />
+          <RequestMapDisplay from={pickup} to={dropoff} />
         </div>
         <div className="size-full py-5">
           <div className="flex-between w-full">
             <h3 className="text-base font-semibold md:text-lg">Your Offer</h3>
             <span className="bg-Grey-50 text-Grey-600 rounded px-4 py-2 text-sm font-medium">
-              <strong className="text-Grey-900">29.5%</strong> commission
+              {formatLabel(request_type)}
             </span>
           </div>
-          <MakeOfferForm />
+          <MakeOfferForm recommededPrice={recommended_price} id={Number(id)}  />
         </div>
       </div>
     </section>

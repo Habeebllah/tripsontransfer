@@ -4,7 +4,7 @@ import { useForm } from "react-hook-form";
 import { MakeOfferSchema, MakeOfferSchemaType } from "../schema";
 import { showToast } from "@/lib/toast";
 
-export default function useMakeOffer({ id }: { id: string }) {
+export default function useMakeOffer({ id }: { id: number }) {
   const [isVehicleModalOpen, setIsVehicleModalOpen] = useState(false);
   const [isDriverModalOpen, setIsDriverModalOpen] = useState(false);
   const [isLimitedTimeOfferModalOpen, setIsLimitedTimeOfferModalOpen] =
@@ -14,36 +14,23 @@ export default function useMakeOffer({ id }: { id: string }) {
   const form = useForm<MakeOfferSchemaType>({
     resolver: zodResolver(MakeOfferSchema),
     defaultValues: {
-      validFor: "",
-      selectedVehicle: "",
-      selectedDriver: "",
-      price: "",
-      price2: "",
-      features: [],
+      ride_offer_request: id,
+      offer_validity: "",
+      carrier_vehicle: "",
+      carrier_vehicle_driver: "",
+      offer_price: "",
+      has_wifi: false,
+      has_ac: false,
+      has_charger: false,
+      has_armored: false,
+      has_water: false,
+      has_disabled: false,
     },
   });
-  const { register, handleSubmit, formState, reset, control, watch, setValue } =
-    form;
-
-  const defaultOptions = watch("features");
-
-  const handleToggleOption = (option: string) => {
-    if (defaultOptions.includes(option)) {
-      setValue(
-        "features",
-        defaultOptions.filter((item) => item !== option),
-      );
-    } else {
-      setValue("features", [...defaultOptions, option]);
-    }
-  };
+  const { register, handleSubmit, formState, reset, control } = form;
 
   const onSubmit = (data: MakeOfferSchemaType) => {
     console.log(data);
-    if (!id) {
-      showToast("Offer ID is missing.", "error");
-      return;
-    }
 
     try {
       showToast("Offer sent successfully!");
@@ -70,7 +57,5 @@ export default function useMakeOffer({ id }: { id: string }) {
     isLimitedTimeOfferModalOpen,
     setIsLimitedTimeOfferModalOpen,
     form,
-    handleToggleOption,
-    defaultOptions,
   };
 }

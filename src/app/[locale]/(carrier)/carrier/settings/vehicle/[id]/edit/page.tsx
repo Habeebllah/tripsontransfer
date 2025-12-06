@@ -3,15 +3,18 @@ import BackButton from "@/components/ui/buttons/back-button";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
 import { getSingleVehicleApi } from "@/services/apis/carrier.api";
 import { Metadata } from "next";
-import { use } from "react";
 
 export const metadata: Metadata = {
   title: "Carrier - Edit Vehicle",
 };
 
-export default function Page(props: { params: Promise<{ id: string }> }) {
-  const { id } = use(props.params);
-  const rsp = use(getSingleVehicleApi(id));
+export default async function page({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}) {
+  const { id } = await params;
+  const rsp = await getSingleVehicleApi(id);
 
   if (!rsp.ok) {
     const code = rsp.body.code;

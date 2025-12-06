@@ -12,6 +12,8 @@ import SubmitButton from "@/components/ui/buttons/submit-button";
 import SelectField from "@/components/ui/form/select-field";
 import { Controller } from "react-hook-form";
 import useCancelOfferAction from "./hooks/use-cancel-offer";
+import { CARRIERCANCELLATIONOPTIONS } from "@/mocks/constants";
+import RenderSelectDesciption from "@/components/ui/widgets/render-select-desciption";
 
 export default function CancelOfferAction({ id }: { id: string }) {
   const { onSubmit, formState, isModalOpen, setIsModalOpen, control } =
@@ -43,12 +45,11 @@ export default function CancelOfferAction({ id }: { id: string }) {
               <SelectField
                 label="Reason for cancellation"
                 className="text-Grey-900! bg-Grey-10 border-Grey-100 mt-2 h-10! w-full rounded-lg border px-4"
+                optionClassName="!max-w-[520px]"
                 placeholder="Select"
-                options={[
-                  { name: "Testing the app", value: "Testing the app" },
-                  { name: "No suitable vehicle", value: "No suitable vehicle" },
-                  { name: "Requirement changed", value: "Requirement changed" },
-                ]}
+                options={CARRIERCANCELLATIONOPTIONS}
+                showRenderItem={true}
+                renderItem={RenderSelectDesciption}
                 {...field}
                 handleValue={field.onChange}
               />

@@ -16,6 +16,13 @@ export const getAllVehiclesApi = async () => {
   return Api.get<CarrierBrowseVehicleResponse>("/carrier/vehicles/", true);
 };
 
+export const getAllAvailableRequestsApi = async () => {
+  return Api.get<AllAvailableRequestsResponse>(
+    "/carrier/requests/available/",
+    true,
+  );
+};
+
 export const getSingleVehicleApi = async (id: string) => {
   return Api.get<SingleCarrierVehicleList>(`/carrier/vehicles/${id}/`, true);
 };
