@@ -28,20 +28,7 @@ export const getCompanyMenuDrawerLinks = (t: TFunction) => [
   {
     href: "/agents",
     text: t("link_for_agent"),
-  },
-
-  // {
-  //   href: "/privacy-policy",
-  //   text: t("link_privacy_policy"),
-  // },
-  // {
-  //   href: "/privacy-policy",
-  //   text: t("link_service_agreement"),
-  // },
-  // {
-  //   href: "/privacy-policy",
-  //   text: t("link_terms_and_condition"),
-  // },
+  }
 ];
 
 export const getSupportMenuDrawerLinks = (t: TFunction) => [
@@ -57,49 +44,49 @@ export const getSupportMenuDrawerLinks = (t: TFunction) => [
 
 export const getServiceMenuDrawerLinks = (t: TFunction) => [
   {
-    href: "/airport-transfer",
+    href: "?query=airport_transfer",
     text: t("link_airport_transfer"),
     isNew: false,
     icon: AirportIcon,
   },
   {
-    href: "/vip-transfer",
+    href: "?query=vip_transfer",
     text: t("link_vip_transfer"),
     isNew: false,
     icon: VipIcon,
   },
   {
-    href: "#",
+    href: "?query=long_distance_ride_hire",
     text: "Long-Distance Ride-Hire",
     isNew: true,
     icon: LongDistanceIcon,
   },
   {
-    href: "#",
+    href: "?query=city_to_city_ride_hire",
     text: "City-to-City Ride-Hire",
     isNew: true,
     icon: CityIcon,
   },
   {
-    href: "#",
+    href: "?query=airport_pickup_dropoff",
     text: "Airport Pick-Up & Drop-Off",
     isNew: true,
     icon: PlaneLandingIcon,
   },
   {
-    href: "#",
+    href: "?query=passenger_transfer",
     text: "Passenger Transfer",
     isNew: true,
     icon: PassengerIcon,
   },
   {
-    href: "#",
+    href: "?query=item_delivery",
     text: "Item Delivery",
     isNew: true,
     icon: ItemDeliveryIcon,
   },
   {
-    href: "/bus-rental",
+    href: "?query=bus_rental",
     text: t("link_bus_rental"),
     isNew: false,
     icon: BusRentalIcon,

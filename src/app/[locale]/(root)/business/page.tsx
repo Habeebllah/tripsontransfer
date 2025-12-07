@@ -1,4 +1,3 @@
-import BusinessForm from "@/components/main/landing/business/business-form";
 import Faq from "@/components/main/landing/faq";
 import Testimony from "@/components/main/landing/testimony";
 import { Metadata } from "next";
@@ -44,7 +43,7 @@ export default function page() {
         <div className="container py-16 md:py-24">
           <div className="flex size-full flex-col items-center justify-center gap-6 lg:flex-row lg:items-start lg:justify-between lg:gap-0">
             <BusinessHero />
-            <div className="w-full max-w-[480px]">
+            {/* <div className="w-full max-w-[480px]">
               <div className="col-start w-full gap-5 rounded-2xl border bg-[#DDDDDD3D] px-2 py-5 shadow-[2px_4px_8px_0px_#00000014] backdrop-blur-[6px] md:p-5">
                 <div className="col-start gap-1 px-4 lg:px-0">
                   <h2 className="text-lg font-bold md:text-xl lg:text-2xl">
@@ -59,7 +58,7 @@ export default function page() {
                   <BusinessForm />
                 </div>
               </div>
-            </div>
+            </div> */}
           </div>
         </div>
       </section>

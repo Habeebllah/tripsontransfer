@@ -268,3 +268,18 @@ export const LIMITED_TIME_OFFERS = [
   { name: "4d", value: "4 days" },
   { name: "6d", value: "6 days" },
 ];
+
+export const CARRIER_TAB_FILTERS = [
+  {
+    tab: "new-request",
+    text: "Rides",
+  },
+  {
+    tab: "hourly-request",
+    text: "Hourly",
+  },
+  {
+    tab: "delivery-request",
+    text: "Delivery",
+  },
+];

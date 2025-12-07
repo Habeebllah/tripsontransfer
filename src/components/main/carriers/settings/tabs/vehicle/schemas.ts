@@ -5,7 +5,6 @@ export const addVehicleFormSchema = z.object({
   model: z.string().min(1, "Model is required"),
   year: z.string().min(1, "Manufacture year is required"),
   color: z.string().min(1, "Color is required"),
-  status: z.string().min(1, "Status is required"),
   plate_number: z.string().min(1, "License plate number is required"),
   no_of_passengers: z
     .number()

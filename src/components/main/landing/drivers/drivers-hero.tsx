@@ -4,8 +4,8 @@ import BaseButton from "@/components/ui/buttons/base-button";
 import { useAuthentication } from "@/context/authenticaion-context";
 
 export default function DriversHero() {
-  const { openAuthModal } = useAuthentication();
-  
+  const { openAuthModal, isAuthenticated } = useAuthentication();
+
   return (
     <section className="bg-Primary-25 bg-[url('/images/driver.png')] bg-cover bg-center bg-no-repeat text-white">
       <div className="container py-16 md:py-24">
@@ -207,19 +207,23 @@ export default function DriversHero() {
                   </svg>
                 </BaseButton>
               </div>
-              <div className="flex-between w-full gap-x-6 py-6">
-                <div className="bg-Grey-300 h-px w-2/4 md:w-[139px]" />
-                <span className="text-Grey-25 text-sm font-medium uppercase">
-                  or
-                </span>
-                <div className="bg-Grey-300 h-px w-2/4 md:w-[139px]" />
-              </div>
-              <BaseButton
-                onClick={openAuthModal}
-                className="text-Grey-900! bg-white! font-semibold!"
-              >
-                Sign up
-              </BaseButton>
+              {!isAuthenticated && (
+                <>
+                  <div className="flex-between w-full gap-x-6 py-6">
+                    <div className="bg-Grey-300 h-px w-2/4 md:w-[139px]" />
+                    <span className="text-Grey-25 text-sm font-medium uppercase">
+                      or
+                    </span>
+                    <div className="bg-Grey-300 h-px w-2/4 md:w-[139px]" />
+                  </div>
+                  <BaseButton
+                    onClick={openAuthModal}
+                    className="text-Grey-900! bg-white! font-semibold!"
+                  >
+                    Sign up
+                  </BaseButton>
+                </>
+              )}
             </div>
           </div>
         </div>

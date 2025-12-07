@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";
 import { useRouter } from "next/navigation";
 
 type RequestTabsProps = {
-  currentTab: "new-request" | "my-request-offer";
+  currentTab: RequestParamsType;
 };
 
 const requestsTab = [

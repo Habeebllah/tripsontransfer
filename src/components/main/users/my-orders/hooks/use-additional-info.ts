@@ -7,7 +7,6 @@ import { useBooking } from "@/context/booking-context";
 import { useRouter } from "next/navigation";
 import {
   createRidesRequestAction,
-  createRideDeliveryRequestAction,
   createRideHourlyRequestAction,
 } from "@/lib/actions/ride.action";
 import { useRideDuration } from "./use-ride-duration";
@@ -55,8 +54,6 @@ export default function useAdditionalInfo({
     distance,
     resetBookingProvider,
     isInstant,
-    comment,
-    packageType,
   } = useBooking();
 
   const { estimatedArrival, estimatedMinutes } = useRideDuration(
@@ -136,34 +133,6 @@ export default function useAdditionalInfo({
           resetBookingProvider();
           handleSuccess(
             response.message || "Ride request created successfully!",
-            push,
-            "/user/my-orders",
-          );
-        }
-      } else if (currentTab === "delivery") {
-        if (!from || !to || !pickupDate || !pickupTime) {
-          showToast("Missing required booking information.", "error");
-          return;
-        }
-
-        const deliveryPayload = {
-          pickup_address: from,
-          dropoff_address: to,
-          is_instant: isInstant,
-          date: pickupDate,
-          time: pickupTime,
-          comment: comment || "",
-          package_type: packageType,
-        };
-
-        const response = await createRideDeliveryRequestAction(deliveryPayload);
-
-        if (response.error) {
-          showToast(response.message, "error");
-        } else {
-          resetBookingProvider();
-          handleSuccess(
-            response.message || "Delivery request created successfully!",
             push,
             "/user/my-orders",
           );

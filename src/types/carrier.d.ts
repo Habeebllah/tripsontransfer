@@ -13,6 +13,14 @@ type MAKE_VEHICLE_OFFERS =
   | "has_water"
   | "has_disabled";
 
+type RequestType = "ride_offer" | "hourly_ride" | "delivery";
+
+type RequestParamsType =
+  | "new-request"
+  | "my-request-offer"
+  | "hourly-request"
+  | "delivery-request";
+
 type CarrierVehicleList = {
   id: string;
   carrier: number;
@@ -97,7 +105,6 @@ type CarrierVehiclePayload = {
   armored?: boolean;
   water?: boolean;
   disabled?: boolean;
-  status: string;
 };
 
 type CarrierVehicleForDriverPayload = {
@@ -169,15 +176,67 @@ interface RideOffer {
   distance: string;
   estimated_time: string;
   distance_unit: string;
-  request_type: string;
+  request_type: RequestType;
+  created_at: string;
+  updated_at: string;
+}
+
+interface DeliveryOffer {
+  id: number;
+  book_id: string;
+  passenger_info: PassengerInfo;
+  pickup_address: string;
+  dropoff_address: string;
+  is_instant: boolean;
+  date: string;
+  time: string;
+  comment: string;
+  package_type: string;
+  distance: string;
+  status: RideStatus;
+  estimated_time: string;
+  distance_unit: string;
+  recommended_price: string;
+  request_type: RequestType;
+  created_at: string;
+  updated_at: string;
+}
+
+interface HourlyRequestOffer {
+  id: number;
+  book_id: string;
+  passenger_info: PassengerInfo;
+  pickup_address: string;
+  dropoff_address: string;
+  is_instant: boolean;
+  pickup_date: string;
+  pickup_time: string;
+  dropoff_date: string | null;
+  dropoff_time: string | null;
+  duration_hours: string;
+  adults: number;
+  kids: number;
+  luggage: number;
+  flight_number: string | null;
+  name_to_hold: string | null;
+  comment: string | null;
+  vehicle_category: number | null;
+  vehicle_category_name: string;
+  vehicle_category_info: VehicleCategoryInfo;
+  status: RideStatus;
+  request_type: RequestType;
+  recommended_price: string;
+  estimated_time: string;
+  distance_unit: string;
+  distance: string;
   created_at: string;
   updated_at: string;
 }
 
 interface AllAvailableRequestsResponse {
   ride_offers: RideOffer[];
-  deliveries: [];
-  hourly_rides: [];
+  deliveries: DeliveryOffer[];
+  hourly_rides: HourlyRequestOffer[];
   total_count: number;
   ride_offers_count: number;
   deliveries_count: number;

@@ -12,7 +12,7 @@ export default function VipTransferHero({
 }: {
   currentTab: string;
 }) {
-  const { openAuthModal } = useAuthentication();
+  const { openAuthModal, isAuthenticated } = useAuthentication();
 
   const renderTabContent = () => {
     switch (currentTab) {
@@ -236,19 +236,23 @@ export default function VipTransferHero({
                   </svg>
                 </BaseButton>
               </div>
-              <div className="flex-between w-full gap-x-6 py-6">
-                <div className="bg-Grey-300 h-px w-2/4 md:w-[139px]" />
-                <span className="text-Grey-25 text-sm font-medium uppercase">
-                  or
-                </span>
-                <div className="bg-Grey-300 h-px w-2/4 md:w-[139px]" />
-              </div>
-              <BaseButton
-                onClick={openAuthModal}
-                className="text-Grey-900! bg-white! font-semibold!"
-              >
-                Sign up
-              </BaseButton>
+              {!isAuthenticated && (
+                <>
+                  <div className="flex-between w-full gap-x-6 py-6">
+                    <div className="bg-Grey-300 h-px w-2/4 md:w-[139px]" />
+                    <span className="text-Grey-25 text-sm font-medium uppercase">
+                      or
+                    </span>
+                    <div className="bg-Grey-300 h-px w-2/4 md:w-[139px]" />
+                  </div>
+                  <BaseButton
+                    onClick={openAuthModal}
+                    className="text-Grey-900! bg-white! font-semibold!"
+                  >
+                    Sign up
+                  </BaseButton>
+                </>
+              )}
             </div>
           </div>
         </div>

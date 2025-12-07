@@ -43,7 +43,6 @@ export const useEditVehicleForm = ({
       plate_number: vehicle.plate_number,
       no_of_passengers: vehicle.no_of_passengers,
       no_of_luggage: vehicle.no_of_luggage,
-      status: vehicle.status,
       wifi: data.wifi,
       ac: data.ac,
       charger: data.charger,

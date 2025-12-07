@@ -22,16 +22,20 @@ export default function SupportTab() {
           </li>
         </ul>
         <nav className="text-Aqua-300 flex w-full flex-wrap items-center justify-start gap-4">
-          <Link href={"#"}>
+          <Link
+            href={"http://web.facebook.com/profile.php?id=61583328250111"}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <Facebook />
           </Link>
-          <Link href={"#"}>
+          <Link href={"http://x.com/gettranzport"} target="_blank" rel="noopener noreferrer">
             <Twitter />
           </Link>
-          <Link href={"#"}>
+          <Link href={"https://www.instagram.com/gettranzport?igsh=b3Zsbm90OTNnM2F4"} target="_blank" rel="noopener noreferrer">
             <Instagram />
           </Link>
-          <Link href={"#"}>
+          <Link href={"https://www.linkedin.com/company/2-nice-rideshare-carpooling-transport-services-inc/"} target="_blank" rel="noopener noreferrer">
             <Linkedin />
           </Link>
         </nav>
