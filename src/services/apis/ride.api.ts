@@ -32,11 +32,11 @@ export const getSingleRideHourlyRequestsApi = async (id: string) => {
 };
 
 export const getAllRidesRequestsApi = async () => {
-  return Api.get<RidesRequestResponse>("/ride/ride-requests/", true);
+  return Api.get<RidesRequestResponse>("/ride/passenger/offers/", true);
 };
 
 export const getSingleRidesRequestsApi = async (id: string) => {
-  return Api.get<RidesRequest>(`/ride/ride-requests/${id}/`, true);
+  return Api.get<RidesRequest>(`/ride/passenger/offers/${id}/`, true);
 };
 
 export const getSingleRideOfferApi = async (id: string) => {

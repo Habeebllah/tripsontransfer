@@ -18,7 +18,6 @@ export const useAddVehicleForm = () => {
         plate_number: "",
         no_of_passengers: undefined,
         no_of_luggage: undefined,
-        status: "pending",
         wifi: false,
         ac: false,
         charger: false,

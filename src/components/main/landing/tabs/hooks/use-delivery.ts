@@ -6,6 +6,13 @@ import { DeliverySchema, DeliverySchemaType } from "../schemas";
 import { useBooking } from "@/context/booking-context";
 import { useRouter } from "next/navigation";
 import { useAuthentication } from "@/context/authenticaion-context";
+import { createRideDeliveryRequestAction } from "@/lib/actions/ride.action";
+import { handleSuccess } from "@/helpers/status";
+import { useRideDuration } from "@/components/main/users/my-orders/hooks/use-ride-duration";
+import {
+  getDistanceUnit,
+  useDistanceConversion,
+} from "@/components/main/users/my-orders/hooks/use-distance-conversion";
 
 export default function useDelivery() {
   const { openAuthModal, isAuthenticated } = useAuthentication();
@@ -35,8 +42,13 @@ export default function useDelivery() {
     comment,
     packageType,
     setComment,
+    isInstant,
     setIsInstant,
     setPackageType,
+    resetBookingProvider,
+    distance,
+    rideEndsDate,
+    rideEndsTime,
   } = useBooking();
 
   // Sync form values with context
@@ -69,21 +81,48 @@ export default function useDelivery() {
     setPackageType,
   ]);
 
+  const { estimatedArrival, estimatedMinutes } = useRideDuration(
+    pickupDate,
+    pickupTime,
+    distance,
+    rideEndsDate,
+    rideEndsTime,
+  );
+
+  const { kilometers } = useDistanceConversion(distance);
+
   const onSubmit = async (data: DeliverySchemaType) => {
     if (!isAuthenticated) {
       openAuthModal();
       return;
     }
-    
-    try {
-      setFrom(data.from);
-      setTo(data.to);
-      setPickupDate(data.pickup?.toISOString() || "");
-      setPickupTime(data.time);
-      setComment(data.comment || "");
-      setPackageType(data.packageType);
 
-      push("/my-booking?tab=delivery");
+    try {
+      const deliveryPayload = {
+        pickup_address: data.from,
+        dropoff_address: data.to,
+        is_instant: isInstant,
+        date: pickupDate,
+        time: pickupTime,
+        comment: data.comment ?? "",
+        package_type: data.packageType,
+        distance: String(kilometers) || "",
+        estimated_time: `${estimatedArrival} (${estimatedMinutes}m)`,
+        distance_unit: getDistanceUnit(distance) || "km",
+      };
+
+      const response = await createRideDeliveryRequestAction(deliveryPayload);
+
+      if (response.error) {
+        showToast(response.message, "error");
+      } else {
+        resetBookingProvider();
+        handleSuccess(
+          response.message || "Delivery request created successfully!",
+          push,
+          "/user/my-orders",
+        );
+      }
     } catch (error: unknown) {
       let errorMessage = "Something went wrong";
       if (error instanceof Error) {

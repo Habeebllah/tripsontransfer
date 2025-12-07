@@ -24,7 +24,7 @@ export default async function ScheduledTab() {
     );
   }
 
-  const rideScheduledData = rsp.body.results;
+  const rideScheduledData = [] as RideOffer[];
 
   return (
     <div className="space-y-6 pb-20">

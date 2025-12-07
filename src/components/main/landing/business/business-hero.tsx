@@ -4,7 +4,7 @@ import BaseButton from "@/components/ui/buttons/base-button";
 import { useAuthentication } from "@/context/authenticaion-context";
 
 export default function BusinessHero() {
-  const { openAuthModal } = useAuthentication();
+  const { openAuthModal, isAuthenticated } = useAuthentication();
 
   return (
     <div className="col-start w-full max-w-[690px] gap-5">
@@ -203,17 +203,23 @@ export default function BusinessHero() {
             </svg>
           </BaseButton>
         </div>
-        <div className="flex-between w-full gap-x-6 py-6">
-          <div className="bg-Grey-300 h-px w-2/4 md:w-[139px]" />
-          <span className="text-Grey-25 text-sm font-medium uppercase">or</span>
-          <div className="bg-Grey-300 h-px w-2/4 md:w-[139px]" />
-        </div>
-        <BaseButton
-          onClick={openAuthModal}
-          className="text-Grey-900! bg-white! font-semibold!"
-        >
-          Sign up
-        </BaseButton>
+        {!isAuthenticated && (
+          <>
+            <div className="flex-between w-full gap-x-6 py-6">
+              <div className="bg-Grey-300 h-px w-2/4 md:w-[139px]" />
+              <span className="text-Grey-25 text-sm font-medium uppercase">
+                or
+              </span>
+              <div className="bg-Grey-300 h-px w-2/4 md:w-[139px]" />
+            </div>
+            <BaseButton
+              onClick={openAuthModal}
+              className="text-Grey-900! bg-white! font-semibold!"
+            >
+              Sign up
+            </BaseButton>
+          </>
+        )}
       </div>
     </div>
   );

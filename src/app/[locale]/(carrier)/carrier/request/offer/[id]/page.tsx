@@ -33,6 +33,8 @@ type PageParams = {
     book_id: string;
     recommended_price: string;
     request_type: string;
+    package_type: string;
+    comment: string;
   }>;
 };
 
@@ -56,6 +58,8 @@ export default async function page({ params, searchParams }: PageParams) {
     book_id,
     recommended_price,
     request_type,
+    package_type,
+    comment,
   } = await searchParams;
 
   return (
@@ -118,52 +122,76 @@ export default async function page({ params, searchParams }: PageParams) {
               </div>
             </div>
           </div>
-          <div className="col-start gap-2">
-            <h4 className="text-Grey-900 text-sm font-medium">Passenger</h4>
-            <div className="flex flex-wrap gap-3">
+          {["ride_offer", "hourly_ride"].includes(request_type) && (
+            <div className="col-start gap-2">
+              <h4 className="text-Grey-900 text-sm font-medium">Passenger</h4>
+              <div className="flex flex-wrap gap-3">
+                <span className="bg-Aqua-0 border-Aqua-25 rounded-full border px-4 py-2 text-xs font-semibold">
+                  Adults x {adults}
+                </span>
+                <span className="bg-Aqua-0 border-Aqua-25 flex-center gap-1 rounded-full border px-4 py-2 text-xs font-semibold">
+                  <svg
+                    width="15"
+                    height="16"
+                    viewBox="0 0 15 16"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M13.0904 7.80362L10.2094 7.3718C9.73837 7.3012 9.2742 7.5361 9.0521 7.95745L8.75 8.53057C9.36078 8.37737 9.92961 8.27772 10.4335 8.27772C11.6003 8.27772 12.3848 8.82705 12.5627 9.99051L12.7581 10.0198C13.3703 10.1116 13.9406 9.68976 14.0323 9.0778C14.1241 8.46583 13.7023 7.89538 13.0904 7.80362Z"
+                      fill="#0D0D12"
+                    />
+                    <path
+                      d="M4.49491 5.32126C4.31778 5.41541 4.16316 5.53514 4.03223 5.67298C4.38353 6.43637 4.67481 7.45956 4.90929 8.27136C5.00864 8.61535 5.24749 8.90961 5.5646 9.07876C5.75764 9.18172 5.97527 9.23616 6.19397 9.23616C6.33201 9.23616 6.46867 9.21487 6.60016 9.17284C7.1967 8.98222 7.76767 8.79837 8.31081 8.64649L7.27857 6.70449L9.64663 4.94346C10.1432 4.5742 10.2464 3.87229 9.87709 3.37572C9.50786 2.87916 8.80588 2.776 8.30935 3.14527L5.63568 5.13356C5.25841 5.07159 4.85859 5.12794 4.49491 5.32126Z"
+                      fill="#0D0D12"
+                    />
+                    <path
+                      d="M10.4335 9.10699C9.5039 9.10699 8.18957 9.53663 6.85263 9.9637C6.63757 10.0324 6.41533 10.0664 6.19382 10.0664C5.84137 10.0664 5.49073 9.98038 5.17379 9.8113C4.65764 9.536 4.27388 9.06375 4.11156 8.50175C3.57331 6.63819 3.00848 4.68485 2.01168 4.93362C0.379819 5.34089 -0.421268 7.76173 0.22239 10.3408C0.562112 11.702 1.23642 12.835 2.03741 13.5418C2.12181 13.6309 2.2136 13.7154 2.31156 13.7958C2.28035 14.0227 2.08571 15.4383 2.05419 15.6673C2.03002 15.8431 2.16678 15.9996 2.34391 15.9996H8.55558C8.73294 15.9996 8.86943 15.8428 8.84529 15.6673C8.82147 15.4942 8.65423 14.2779 8.63204 14.1165C10.769 13.1953 12.0907 11.4688 11.6998 9.90253C11.5548 9.32143 11.0901 9.10699 10.4335 9.10699Z"
+                      fill="#0D0D12"
+                    />
+                    <path
+                      d="M3.12317 4.41195C4.91114 4.69788 6.29738 2.80648 5.4319 1.17826C4.85659 0.0958122 3.51265 -0.315238 2.4302 0.260107C1.34775 0.835453 0.936703 2.17939 1.51208 3.26184C1.84626 3.89052 2.44983 4.30428 3.12317 4.41195Z"
+                      fill="#0D0D12"
+                    />
+                  </svg>
+                  x {kids}
+                </span>
+                <span className="bg-Aqua-0 border-Aqua-25 flex-center gap-1 rounded-full border px-4 py-2 text-xs font-semibold">
+                  <Luggage className="size-4" fill="#000" /> x {luggage}
+                </span>
+              </div>
+            </div>
+          )}
+
+          {["ride_offer", "hourly_ride"].includes(request_type) && (
+            <div className="col-start gap-2">
+              <h4 className="text-Grey-900 text-sm font-medium">
+                Transport types
+              </h4>
               <span className="bg-Aqua-0 border-Aqua-25 rounded-full border px-4 py-2 text-xs font-semibold">
-                Adults x {adults}
-              </span>
-              <span className="bg-Aqua-0 border-Aqua-25 flex-center gap-1 rounded-full border px-4 py-2 text-xs font-semibold">
-                <svg
-                  width="15"
-                  height="16"
-                  viewBox="0 0 15 16"
-                  fill="none"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <path
-                    d="M13.0904 7.80362L10.2094 7.3718C9.73837 7.3012 9.2742 7.5361 9.0521 7.95745L8.75 8.53057C9.36078 8.37737 9.92961 8.27772 10.4335 8.27772C11.6003 8.27772 12.3848 8.82705 12.5627 9.99051L12.7581 10.0198C13.3703 10.1116 13.9406 9.68976 14.0323 9.0778C14.1241 8.46583 13.7023 7.89538 13.0904 7.80362Z"
-                    fill="#0D0D12"
-                  />
-                  <path
-                    d="M4.49491 5.32126C4.31778 5.41541 4.16316 5.53514 4.03223 5.67298C4.38353 6.43637 4.67481 7.45956 4.90929 8.27136C5.00864 8.61535 5.24749 8.90961 5.5646 9.07876C5.75764 9.18172 5.97527 9.23616 6.19397 9.23616C6.33201 9.23616 6.46867 9.21487 6.60016 9.17284C7.1967 8.98222 7.76767 8.79837 8.31081 8.64649L7.27857 6.70449L9.64663 4.94346C10.1432 4.5742 10.2464 3.87229 9.87709 3.37572C9.50786 2.87916 8.80588 2.776 8.30935 3.14527L5.63568 5.13356C5.25841 5.07159 4.85859 5.12794 4.49491 5.32126Z"
-                    fill="#0D0D12"
-                  />
-                  <path
-                    d="M10.4335 9.10699C9.5039 9.10699 8.18957 9.53663 6.85263 9.9637C6.63757 10.0324 6.41533 10.0664 6.19382 10.0664C5.84137 10.0664 5.49073 9.98038 5.17379 9.8113C4.65764 9.536 4.27388 9.06375 4.11156 8.50175C3.57331 6.63819 3.00848 4.68485 2.01168 4.93362C0.379819 5.34089 -0.421268 7.76173 0.22239 10.3408C0.562112 11.702 1.23642 12.835 2.03741 13.5418C2.12181 13.6309 2.2136 13.7154 2.31156 13.7958C2.28035 14.0227 2.08571 15.4383 2.05419 15.6673C2.03002 15.8431 2.16678 15.9996 2.34391 15.9996H8.55558C8.73294 15.9996 8.86943 15.8428 8.84529 15.6673C8.82147 15.4942 8.65423 14.2779 8.63204 14.1165C10.769 13.1953 12.0907 11.4688 11.6998 9.90253C11.5548 9.32143 11.0901 9.10699 10.4335 9.10699Z"
-                    fill="#0D0D12"
-                  />
-                  <path
-                    d="M3.12317 4.41195C4.91114 4.69788 6.29738 2.80648 5.4319 1.17826C4.85659 0.0958122 3.51265 -0.315238 2.4302 0.260107C1.34775 0.835453 0.936703 2.17939 1.51208 3.26184C1.84626 3.89052 2.44983 4.30428 3.12317 4.41195Z"
-                    fill="#0D0D12"
-                  />
-                </svg>
-                x {kids}
-              </span>
-              <span className="bg-Aqua-0 border-Aqua-25 flex-center gap-1 rounded-full border px-4 py-2 text-xs font-semibold">
-                <Luggage className="size-4" fill="#000" /> x {luggage}
+                {vehicle_category_name}
               </span>
             </div>
-          </div>
-          <div className="col-start gap-2">
-            <h4 className="text-Grey-900 text-sm font-medium">
-              Transport types
-            </h4>
-            <span className="bg-Aqua-0 border-Aqua-25 rounded-full border px-4 py-2 text-xs font-semibold">
-              {vehicle_category_name}
-            </span>
-          </div>
+          )}
+
+          {request_type === "delivery" && (
+            <div className="col-start w-full gap-5">
+              <div className="col-start gap-2">
+                <h4 className="text-Grey-900 text-sm font-medium">
+                  Package types
+                </h4>
+                <span className="bg-Aqua-0 border-Aqua-25 rounded-full border px-4 py-2 text-xs font-semibold">
+                  {package_type}
+                </span>
+              </div>
+              <div className="col-start gap-2">
+                <h4 className="text-Grey-900 text-sm font-medium">Comment</h4>
+                <span className="bg-Aqua-0 border-Aqua-25 rounded-full border px-4 py-2 text-xs font-semibold">
+                  {comment}
+                </span>
+              </div>
+            </div>
+          )}
           <RequestMapDisplay from={pickup} to={dropoff} />
         </div>
         <div className="size-full py-5">
@@ -173,7 +201,7 @@ export default async function page({ params, searchParams }: PageParams) {
               {formatLabel(request_type)}
             </span>
           </div>
-          <MakeOfferForm recommededPrice={recommended_price} id={Number(id)}  />
+          <MakeOfferForm recommededPrice={recommended_price} id={Number(id)} />
         </div>
       </div>
     </section>

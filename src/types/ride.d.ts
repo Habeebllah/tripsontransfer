@@ -37,6 +37,9 @@ type DeliveryRequestPayload = {
   time: string;
   comment: string;
   package_type: string;
+  distance: string;
+  estimated_time: string;
+  distance_unit: string;
 };
 
 type RideHourlyRequestResponse = ApiResponse & {

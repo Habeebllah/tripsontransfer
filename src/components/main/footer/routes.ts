@@ -3,35 +3,35 @@ export const footerLinks = [
     title: "Core Services",
     links: [
       {
-        href: "/airport-transfer",
+        href: "?query=airport_transfer",
         text: "Airport Transfer",
       },
       {
-        href: "/vip-transfer",
+        href: "?query=vip_transfer",
         text: "VIP Transfer",
       },
       {
-        href: "#",
+        href: "?query=long_distance_ride_hire",
         text: "Long-Distance Ride-Hire",
       },
       {
-        href: "#",
+        href: "?query=city_to_city_ride_hire",
         text: "City-to-City Ride-Hire",
       },
       {
-        href: "#",
+        href: "?query=airport_pickup_dropoff",
         text: "Airport Pick-Up & Drop-Off",
       },
       {
-        href: "#",
+        href: "?query=passenger_transfer",
         text: "Passenger Transfer",
       },
       {
-        href: "#",
+        href: "?query=item_delivery",
         text: "Item Delivery",
       },
       {
-        href: "/bus-rental",
+        href: "?query=bus_rental",
         text: "Bus Rental",
       },
     ],
@@ -138,5 +138,13 @@ export const socialLinks = [
   {
     href: "https://www.linkedin.com/company/2-nice-rideshare-carpooling-transport-services-inc/",
     icon: "/svgs/linkedin.svg",
+  },
+  {
+    href: "https://youtube.com/@gettranzportdotcom?si=-oc8NB6gr17cINDt",
+    icon: "/svgs/youtube.svg",
+  },
+  {
+    href: "https://www.tiktok.com/@getranzport.com?_r=1&_t=ZS-91zP7YfH1nT",
+    icon: "/svgs/tiktok.svg",
   },
 ];

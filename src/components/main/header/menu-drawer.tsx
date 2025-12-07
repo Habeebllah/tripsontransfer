@@ -1,4 +1,5 @@
 "use client";
+
 import {
   Drawer,
   DrawerClose,
@@ -17,7 +18,8 @@ import {
   getServiceMenuDrawerLinks,
   getSupportMenuDrawerLinks,
 } from "./routes";
-import { ChevronRight, X } from "lucide-react";
+import { X } from "lucide-react";
+import InfoModal from "./modals/info-modal";
 
 export default function MenuDrawer() {
   const { t } = useTranslation();
@@ -57,29 +59,29 @@ export default function MenuDrawer() {
                 <X />
               </DrawerClose>
             </h3>
-            <nav className="border-Grey-50 col-start w-full gap-2 rounded-lg border bg-white px-4 py-3 md:gap-6">
+            <nav className="border-Grey-50 col-start w-full gap-2 rounded-lg border bg-white px-4 py-3">
               {serviceLinks.map((link) => (
                 <DrawerClose key={link.text} asChild>
                   <Link
                     href={link.href}
-                    className="hover:text-Aqua-300 text-Grey-900 flex items-center justify-start gap-2 text-xs sm:text-sm font-medium md:text-base"
+                    className="hover:text-Aqua-300 text-Grey-900 flex items-center justify-start gap-2 text-xs font-medium sm:text-sm md:text-base"
                   >
-                    <div className="flex-center size-10 sm:size-12 rounded-lg border-[#F3F3F5] bg-[#F9F9FA]">
+                    <div className="flex-center size-10 rounded-lg border-[#F3F3F5] bg-[#F9F9FA] sm:size-12">
                       <link.icon />
                     </div>
                     <span>{link.text}</span>
-                    {link.isNew && (
+                    {/* {link.isNew && (
                       <span className="bg-Primary-0 border-Primary-25 flex-center text-Primary-300 gap-1 rounded-full px-1.5 py-0.5 text-xs font-bold uppercase">
                         <span>New</span>
                         <ChevronRight className="size-4" />
                       </span>
-                    )}
+                    )} */}
                   </Link>
                 </DrawerClose>
               ))}
             </nav>
           </div>
-          <div className="bg-Grey-25 flex flex-col items-start justify-start gap-12 rounded-lg py-4 md:h-full md:justify-between md:overflow-hidden px-2 md:hover:overflow-x-hidden md:hover:overflow-y-auto">
+          <div className="bg-Grey-25 flex flex-col items-start justify-start gap-12 rounded-lg px-2 py-4 md:h-full md:justify-between md:overflow-hidden md:hover:overflow-x-hidden md:hover:overflow-y-auto">
             <div className="col-start gap-3">
               <h3 className="text-base font-semibold md:text-lg">Company</h3>
               <nav className="col-start gap-4">
@@ -120,6 +122,7 @@ export default function MenuDrawer() {
           </div>
         </div>
       </DrawerContent>
+      <InfoModal />
     </Drawer>
   );
 }

@@ -1,34 +1,30 @@
 "use client";
 import { useAuthentication } from "@/context/authenticaion-context";
-import RideTab from "../tabs/ride-tab";
-import HourTab from "../tabs/hour-tab";
-import DeliveryTab from "../tabs/delivery-tab";
-import AirportTab from "../airport/airport-tab";
+// import RideTab from "../tabs/ride-tab";
+// import HourTab from "../tabs/hour-tab";
+// import DeliveryTab from "../tabs/delivery-tab";
+// import AirportTab from "../airport/airport-tab";
 import BaseButton from "@/components/ui/buttons/base-button";
 
-export default function DestinationsHero({
-  currentTab,
-}: {
-  currentTab: string;
-}) {
-  const { openAuthModal } = useAuthentication();
+export default function DestinationsHero({}: { currentTab: string }) {
+  const { openAuthModal, isAuthenticated } = useAuthentication();
 
-  const renderTabContent = () => {
-    switch (currentTab) {
-      case "ride":
-        return <RideTab />;
-      case "hour":
-        return <HourTab />;
-      case "delivery":
-        return <DeliveryTab />;
-      default:
-        return (
-          <div className="col-start w-full gap-5 rounded-xl bg-white p-4">
-            No Tab Selected
-          </div>
-        );
-    }
-  };
+  // const renderTabContent = () => {
+  //   switch (currentTab) {
+  //     case "ride":
+  //       return <RideTab />;
+  //     case "hour":
+  //       return <HourTab />;
+  //     case "delivery":
+  //       return <DeliveryTab />;
+  //     default:
+  //       return (
+  //         <div className="col-start w-full gap-5 rounded-xl bg-white p-4">
+  //           No Tab Selected
+  //         </div>
+  //       );
+  //   }
+  // };
 
   return (
     <section className="bg-Primary-25 bg-[url('/images/agent.png')] bg-cover bg-no-repeat text-white">
@@ -232,25 +228,29 @@ export default function DestinationsHero({
                   </svg>
                 </BaseButton>
               </div>
-              <div className="flex-between w-full gap-x-6 py-6">
-                <div className="bg-Grey-300 h-px w-2/4 md:w-[139px]" />
-                <span className="text-Grey-25 text-sm font-medium uppercase">
-                  or
-                </span>
-                <div className="bg-Grey-300 h-px w-2/4 md:w-[139px]" />
-              </div>
-              <BaseButton
-                onClick={openAuthModal}
-                className="text-Grey-900! bg-white! font-semibold!"
-              >
-                Sign up
-              </BaseButton>
+              {!isAuthenticated && (
+                <>
+                  <div className="flex-between w-full gap-x-6 py-6">
+                    <div className="bg-Grey-300 h-px w-2/4 md:w-[139px]" />
+                    <span className="text-Grey-25 text-sm font-medium uppercase">
+                      or
+                    </span>
+                    <div className="bg-Grey-300 h-px w-2/4 md:w-[139px]" />
+                  </div>
+                  <BaseButton
+                    onClick={openAuthModal}
+                    className="text-Grey-900! bg-white! font-semibold!"
+                  >
+                    Sign up
+                  </BaseButton>
+                </>
+              )}
             </div>
           </div>
-          <div className="col-start text-Grey-900 w-full max-w-[480px] gap-5 rounded-2xl border bg-[#DDDDDD3D] pt-5 shadow-[2px_4px_8px_0px_#00000014] backdrop-blur-[6px] md:p-5">
+          {/* <div className="col-start text-Grey-900 w-full max-w-[480px] gap-5 rounded-2xl border bg-[#DDDDDD3D] pt-5 shadow-[2px_4px_8px_0px_#00000014] backdrop-blur-[6px] md:p-5">
             <AirportTab currentTab={currentTab} />
             <div className="w-full">{renderTabContent()}</div>
-          </div>
+          </div> */}
         </div>
       </div>
     </section>

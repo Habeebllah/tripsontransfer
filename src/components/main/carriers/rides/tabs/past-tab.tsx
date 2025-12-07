@@ -24,7 +24,7 @@ export default async function PastTab() {
     );
   }
 
-  const rideScheduledData = rsp.body.results;
+  const rideScheduledData = [] as RideOffer[];
 
   const completedOrders = rideScheduledData.filter(
     (ride) => ride.status?.toLowerCase() === "completed",

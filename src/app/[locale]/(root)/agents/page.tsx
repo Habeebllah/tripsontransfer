@@ -1,4 +1,3 @@
-import AgentForm from "@/components/main/landing/agents/agent-form";
 import Faq from "@/components/main/landing/faq";
 import Testimony from "@/components/main/landing/testimony";
 import { Metadata } from "next";
@@ -45,7 +44,7 @@ const faqQuestions = [
 export default function page() {
   return (
     <main>
-      <section className="bg-Primary-25 bg-[url('/images/agent.png')] bg-cover bg-center bg-no-repeat text-white">
+      <section className="bg-Primary-25 min-h-dvh bg-[url('/images/agent.png')] bg-cover bg-center bg-no-repeat text-white">
         <div className="container py-16 md:py-24">
           <div className="flex size-full flex-col items-center justify-center gap-6 lg:flex-row lg:items-start lg:justify-between lg:gap-0">
             <div className="col-start w-full max-w-[690px] gap-5">
@@ -58,7 +57,7 @@ export default function page() {
                 global markets.
               </p>
             </div>
-            <div className="w-full max-w-[480px]">
+            {/* <div className="w-full max-w-[480px]">
               <div className="col-start w-full gap-5 rounded-2xl border bg-[#DDDDDD3D] px-2 py-5 shadow-[2px_4px_8px_0px_#00000014] backdrop-blur-[6px] md:p-5">
                 <div className="col-start gap-1 px-4 lg:px-0">
                   <h2 className="text-lg font-bold md:text-xl lg:text-2xl">
@@ -73,7 +72,7 @@ export default function page() {
                   <AgentForm />
                 </div>
               </div>
-            </div>
+            </div> */}
           </div>
         </div>
       </section>

@@ -25,10 +25,7 @@ export default async function MyRequestOfferTab() {
   }
 
   const requestWithMyOfferData = rsp.body.results;
-  console.log(
-    "🚀 ~ MyRequestOfferTab ~ requestWithMyOfferData:",
-    requestWithMyOfferData,
-  );
+  console.log("🚀 ~ MyRequestOfferTab ~ requestWithMyOfferData:", requestWithMyOfferData)
 
   return (
     <div className="space-y-6 pb-20 lg:pb-5">
