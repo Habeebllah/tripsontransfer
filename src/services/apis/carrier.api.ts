@@ -24,10 +24,11 @@ export const getAllAvailableRequestsApi = async () => {
 };
 
 export const getAllCarrierAvailableRidesApi = async () => {
-  return Api.get<AllAvailableRidesResponse>(
-    "/carrier/requests/rides/",
-    true,
-  );
+  return Api.get<AllAvailableRidesResponse>("/carrier/requests/rides/", true);
+};
+
+export const getSingleRideRequestApi = async (id: string) => {
+  return Api.get<RideOffer>(`/carrier/requests/rides/${id}/`, true);
 };
 
 export const getSingleVehicleApi = async (id: string) => {

@@ -159,7 +159,7 @@ export default async function page({
                     </li>
                     <li className="flex items-center gap-2">
                       <GuageIcon />
-                      <span>Estimated arrival {estimated_time}</span>
+                      <span>Estimated arrival {estimated_time ?? ""}</span>
                     </li>
                     <li className="flex items-center gap-2">
                       <DistanceIcon />

@@ -20,11 +20,13 @@ import KidSeat from "/public/svgs/kid-seat.svg";
 import Chat from "/public/svgs/chat.svg";
 import ChatIcon from "@/components/main/carriers/sidebar/icons/chat-icon";
 import CancelTripAction from "@/components/main/users/my-orders/modals/cancel-trip-action";
-import { rideCards } from "@/mocks/offers";
-import { redirect } from "next/navigation";
 import ConfirmedModal from "@/components/main/carriers/rides/modals/confirmed-modal";
 import InProgressModal from "@/components/main/carriers/rides/modals/in-progress-modal";
 import CompletedModal from "@/components/main/carriers/rides/modals/completed-modal";
+import ErrorUI from "@/components/ui/error-ui/error-ui";
+import { getSingleRideRequestApi } from "@/services/apis/carrier.api";
+import { formatDate } from "@/helpers/date";
+import { formatLabel } from "@/helpers/string";
 
 export const metadata: Metadata = {
   title: "Carrier - Ride Details",
@@ -36,12 +38,51 @@ export default async function page({
   params: Promise<{ id: string }>;
 }) {
   const { id } = await params;
+  const rsp = await getSingleRideRequestApi(id);
 
-  const ride = rideCards.find((ride) => {
-    return ride.id === id;
-  });
+  if (!rsp.ok) {
+    const code = rsp.body.code;
+    const message = rsp.body.message;
+    const description = rsp.body.message;
 
-  if (!ride) return redirect("/carrier/rides");
+    const errorDetails = {
+      code,
+      message,
+      description,
+    };
+
+    return (
+      <div className="col-start container gap-6 py-14">
+        <div className="flex-between w-full">
+          <div className="flex flex-wrap gap-2">
+            <BackButton />
+            <h1 className="text-Grey-700 text-lg font-medium sm:text-3xl">
+              Ride Details
+            </h1>
+          </div>
+          <div className="w-full flex-1 space-y-6 bg-white group-has-data-pending/pending:animate-pulse">
+            <ErrorUI {...errorDetails} />
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  const {
+    book_id,
+    passenger_info,
+    pickup,
+    dropoff,
+    status,
+    kids,
+    adults,
+    luggage,
+    comment,
+    distance,
+    estimated_time,
+    distance_unit,
+    created_at,
+  } = rsp.body;
 
   return (
     <section className="col-start w-full bg-white pb-20 lg:pb-0">
@@ -53,17 +94,17 @@ export default async function page({
         <div className="md:border-Grey-100 col-start size-full gap-5 pt-6 md:border-r md:pr-4">
           <div className="flex-between w-full gap-2">
             <h4 className="text-Grey-900 text-sm font-normal md:text-base">
-              {id}
+              {book_id}
             </h4>
             <Badge
               className={cn(
                 "rounded-lg px-2 py-1 text-xs font-semibold capitalize",
                 StatusColorsMap[
-                  ride.status.toLowerCase() as keyof typeof StatusColorsMap
+                  status.toLowerCase() as keyof typeof StatusColorsMap
                 ],
               )}
             >
-              {ride.status}
+              {formatLabel(status)}
             </Badge>
           </div>
           <span className="flex-start gap-2 text-sm font-semibold">
@@ -71,14 +112,14 @@ export default async function page({
             <span className="bg-Grey-900 size-1 rounded-full" />
             <span>4:41 PM</span>
           </span>
-          {["upcoming", "confirmed"].includes(
-            ride.status.toLocaleLowerCase(),
-          ) && <ConfirmedModal id={ride.id} />}
-          {ride.status.toLocaleLowerCase() === "in-progress" && (
-            <InProgressModal id={ride.id} />
+          {["upcoming", "confirmed"].includes(status.toLocaleLowerCase()) && (
+            <ConfirmedModal id={id} />
           )}
-          {ride.status.toLocaleLowerCase() === "completed" && (
-            <CompletedModal id={ride.id} />
+          {status.toLocaleLowerCase() === "in-progress" && (
+            <InProgressModal id={id} />
+          )}
+          {status.toLocaleLowerCase() === "completed" && (
+            <CompletedModal id={id} />
           )}
           <div className="col-start border-Grey-100 w-full gap-5 rounded-xl border bg-white p-3">
             <div className="flex-start gap-4">
@@ -96,54 +137,52 @@ export default async function page({
               <div className="col-start flex-1 gap-6">
                 <div>
                   <p className="text-Grey-400 text-sm font-medium">Pickup</p>
-                  <p className="text-sm font-normal md:text-base">
-                    {ride.pickupLocation}
-                  </p>
+                  <p className="text-sm font-normal md:text-base">{pickup}</p>
                 </div>
                 <div className="text-Aqua-300 flex items-center gap-4 text-sm font-semibold" />
                 <div>
                   <p className="text-Grey-400 text-sm font-medium">Drop-off</p>
-                  <p className="text-sm font-normal md:text-base">
-                    {ride.dropoffLocation}
-                  </p>
+                  <p className="text-sm font-normal md:text-base">{dropoff}</p>
                 </div>
               </div>
             </div>
             <div className="col-start text-Grey-900 w-full gap-4 text-sm font-medium">
               <div className="flex-start gap-3">
                 <Calendar className="text-Grey-400 size-5" />
-                <p>{ride.date}</p>
+                <p>{formatDate(created_at)}</p>
               </div>
               <div className="flex-start gap-3">
                 <GuageIcon />
 
                 <p>
-                  Estimated arrival <span>01:12 pm (32m)</span>
+                  Estimated arrival <span>{estimated_time ?? ""}</span>
                 </p>
               </div>
               <div className="flex-start gap-3">
                 <DistanceIcon />
-                <p>Distance 35 km / 22 Miles</p>
+                <p>
+                  Distance {distance} {distance_unit}
+                </p>
               </div>
               <div className="flex-start gap-3">
                 <Users className="text-Grey-400 size-5" />
 
-                <p>Adult {2}</p>
+                <p>Adult {adults}</p>
               </div>
               <div className="flex-start gap-3">
                 <Image src={KidSeat} alt="kid-seat icon" />
 
-                <p>Kids {2}</p>
+                <p>Kids {kids}</p>
               </div>
               <div className="flex-start gap-3">
                 <Luggage className="text-Grey-400 size-5" />
 
-                <p>Luggage {2}</p>
+                <p>Luggage {luggage}</p>
               </div>
               <div className="flex-start gap-3">
                 <Image className="size-5" src={Chat} alt="chat seat" />
 
-                <p>Lorum Ipsum</p>
+                <p>{comment}</p>
               </div>
             </div>
             <div className="bg-Grey-10 border-Grey-50 mt-6 flex w-full flex-col items-start justify-start gap-2 rounded-lg border p-4 md:flex-row md:items-center md:justify-between">
@@ -153,7 +192,9 @@ export default async function page({
                   <span className="text-Grey-400 text-xs font-medium">
                     Full Name
                   </span>
-                  <span className="text-sm font-medium">John Martinez</span>
+                  <span className="text-sm font-medium">
+                    {passenger_info.fullname}
+                  </span>
                 </span>
               </div>
               <div className="flex items-center gap-3">
@@ -165,7 +206,7 @@ export default async function page({
                 </button>
               </div>
             </div>
-            <CancelTripAction id="1122332" showDescription={false} />
+            <CancelTripAction id={String(id)} showDescription={false} />
           </div>
         </div>
         <div className="col-start size-full gap-5 py-5">
@@ -179,7 +220,7 @@ export default async function page({
                   <div
                     className={cn(
                       "bg-Primary-300 size-4 rounded-full md:size-6",
-                      ride.status.toLocaleLowerCase() === "cancelled" &&
+                      status.toLocaleLowerCase() === "cancelled" &&
                         "bg-Red-100",
                     )}
                   />
@@ -187,9 +228,9 @@ export default async function page({
                     className={cn(
                       "bg-Grey-100 w-0.5 grow",
                       ["in-progress", "completed"].includes(
-                        ride.status.toLocaleLowerCase(),
+                        status.toLocaleLowerCase(),
                       ) && "bg-Primary-300",
-                      ride.status.toLocaleLowerCase() === "cancelled" &&
+                      status.toLocaleLowerCase() === "cancelled" &&
                         "bg-Red-100",
                     )}
                   />
@@ -197,23 +238,23 @@ export default async function page({
                     className={cn(
                       "border-Grey-100 size-4 rounded-full border md:size-6",
                       ["in-progress", "completed"].includes(
-                        ride.status.toLocaleLowerCase(),
+                        status.toLocaleLowerCase(),
                       ) && "border-Primary-300 bg-Primary-300",
-                      ride.status.toLocaleLowerCase() === "cancelled" &&
+                      status.toLocaleLowerCase() === "cancelled" &&
                         "border-Red-100 bg-Red-100",
                     )}
                   />
                   <div
                     className={cn(
                       "bg-Grey-100 w-0.5 grow",
-                      ride.status.toLocaleLowerCase() === "completed" &&
+                      status.toLocaleLowerCase() === "completed" &&
                         "bg-Primary-300",
                     )}
                   />
                   <div
                     className={cn(
                       "border-Grey-100 size-4 rounded-full border md:size-6",
-                      ride.status.toLocaleLowerCase() === "completed" &&
+                      status.toLocaleLowerCase() === "completed" &&
                         "border-Primary-300 bg-Primary-300",
                     )}
                   />
@@ -222,7 +263,7 @@ export default async function page({
                   <div className="col-start text-Grey-90 gap-1">
                     <h4 className="text-sm md:text-base">Paid & Confirmed</h4>
                     <p className="text-Grey-400 text-xs md:text-sm">
-                      02 Jan 2025, 08:00
+                      {formatDate(created_at)}
                     </p>
                   </div>
                   <div className="col-start text-Grey-400 gap-1 font-medium">
