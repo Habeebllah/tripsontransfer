@@ -25,6 +25,7 @@ export default async function RenderMyOrder({
   status: "all" | "active" | "history";
 }) {
   const rsp = await getAllRidesRequestsApi();
+  console.log("🚀 ~ RenderMyOrder ~ rsp:", rsp);
 
   if (!rsp.ok) {
     const code = rsp.body.code;
