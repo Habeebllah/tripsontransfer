@@ -23,7 +23,7 @@ export default function SupportTab() {
         </ul>
         <nav className="text-Aqua-300 flex w-full flex-wrap items-center justify-start gap-4">
           <Link
-            href={"http://web.facebook.com/profile.php?id=61583328250111"}
+            href={"https://www.facebook.com/share/1Cs7Jr4j9L/"}
             target="_blank"
             rel="noopener noreferrer"
           >

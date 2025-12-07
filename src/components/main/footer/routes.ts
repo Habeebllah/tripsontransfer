@@ -128,7 +128,7 @@ export const socialLinks = [
     icon: "/svgs/twitter.svg",
   },
   {
-    href: "http://web.facebook.com/profile.php?id=61583328250111",
+    href: "https://www.facebook.com/share/1Cs7Jr4j9L/",
     icon: "/svgs/facebook.svg",
   },
   {
@@ -140,11 +140,11 @@ export const socialLinks = [
     icon: "/svgs/linkedin.svg",
   },
   {
-    href: "https://youtube.com/@gettranzportdotcom?si=-oc8NB6gr17cINDt",
+    href: "https://youtube.com/@gettranzportdotcom?si=pmwMVAhnXvBl7tT7",
     icon: "/svgs/youtube.svg",
   },
   {
-    href: "https://www.tiktok.com/@getranzport.com?_r=1&_t=ZS-91zP7YfH1nT",
+    href: "https://www.tiktok.com/@getranzport.com?_r=1&_t=ZS-921QL9CkZs2",
     icon: "/svgs/tiktok.svg",
   },
 ];
