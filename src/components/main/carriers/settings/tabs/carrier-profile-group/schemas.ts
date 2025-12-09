@@ -1,27 +1,28 @@
 import { z } from "zod/v3";
 
 export const CarrierProfileFormSchema = z.object({
-  country: z.string().nonempty("Country is required"),
   entityType: z.enum(["individual", "legalEntity"], {
     errorMap: () => ({ message: "Entity type is required" }),
   }),
 });
 
 export const IndividualCarrierFormSchema = z.object({
+  country: z.string().min(1, "Country is required"),
+  state: z.string().min(1, "State is required"),
+  city: z.string().min(1, "City is required"),
   fullName: z.string().nonempty("Full name is required"),
-  taxIdentificationNumber: z
-    .string()
-    .nonempty("Tax identification number is required"),
+  taxIdentificationNumber: z.string().optional(),
   language: z.string().nonempty("Language is required"),
   residentialAddress: z.string().nonempty("Residential address is required"),
 });
 
 export const LegalEntityCarrierFormSchema = z.object({
+  country: z.string().min(1, "Country is required"),
+  state: z.string().min(1, "State is required"),
+  city: z.string().min(1, "City is required"),
   fullName: z.string().nonempty("Full name is required"),
   registrationNumber: z.string().nonempty("Registration number is required"),
-  taxIdentificationNumber: z
-    .string()
-    .nonempty("Tax identification number is required"),
+  taxIdentificationNumber: z.string().optional(),
   language: z.string().nonempty("Language is required"),
   residentialAddress: z.string().nonempty("Residential address is required"),
 });

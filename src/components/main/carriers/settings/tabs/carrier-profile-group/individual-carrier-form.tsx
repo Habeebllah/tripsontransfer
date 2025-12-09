@@ -6,10 +6,23 @@ import InputField from "@/components/ui/form/input-field";
 import languageData from "@/utils/languages.json";
 import { Controller } from "react-hook-form";
 import AutocompleteInputField from "@/components/ui/form/autocomplete-input-field";
+import { cn } from "@/lib/utils";
 
 const IndividualCarrierForm: React.FC = () => {
-  const { control, onSubmit, isSubmitting, register, errors, setValue, watch } =
-    useIndividualCarrierForm();
+  const {
+    control,
+    onSubmit,
+    isSubmitting,
+    register,
+    errors,
+    setValue,
+    watch,
+    countryOptions,
+    stateOptions,
+    cityOptions,
+    selectedCountry,
+    selectedState,
+  } = useIndividualCarrierForm();
 
   const languageOptions = Object.entries(languageData).map(([code, name]) => ({
     name: name,
@@ -18,6 +31,59 @@ const IndividualCarrierForm: React.FC = () => {
 
   return (
     <form onSubmit={onSubmit} className="col-start w-full gap-6">
+      <Controller
+        name="country"
+        control={control}
+        render={({ field }) => (
+          <SelectField
+            {...field}
+            label="Country/Region of residence"
+            placeholder="Select country"
+            options={countryOptions}
+            handleValue={field.onChange}
+            className="bg-Grey-10 border-Grey-100 min-h-12 w-full"
+          />
+        )}
+      />
+      <Controller
+        name="state"
+        control={control}
+        render={({ field }) => (
+          <SelectField
+            {...field}
+            label="State/Province of residence"
+            placeholder="Select state/province"
+            options={stateOptions}
+            disabled={!selectedCountry}
+            className={cn(
+              "bg-Grey-10 border-Grey-100 min-h-12 w-full",
+              errors.state && "border-red-500",
+            )}
+            handleValue={field.onChange}
+          />
+        )}
+      />
+
+      {/* CITY */}
+      <Controller
+        name="city"
+        control={control}
+        render={({ field }) => (
+          <SelectField
+            name={"city"}
+            label="City of residence "
+            placeholder="Select city"
+            options={cityOptions}
+            disabled={!selectedState}
+            className={cn(
+              "bg-Grey-10 border-Grey-100 min-h-12 w-full",
+              errors.city && "border-red-500",
+            )}
+            handleValue={field.onChange}
+          />
+        )}
+      />
+
       <InputField
         icon={""}
         showIcon={false}

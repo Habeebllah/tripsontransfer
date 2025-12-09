@@ -1,12 +1,10 @@
 "use client";
 
-import countriesData from "@/utils/country.json";
-import SelectField from "@/components/ui/form/select-field";
+
 import RadioButton from "@/components/ui/form/radio-button";
 import { useCarrierProfile } from "./hooks/use-carrier-profile";
 import IndividualCarrierForm from "./individual-carrier-form";
 import LegalEntityCarrierForm from "./legal-entity-carrier-form";
-import { Controller } from "react-hook-form";
 import { cn } from "@/lib/utils";
 
 const ENTITYTYPES: {
@@ -27,12 +25,7 @@ const ENTITYTYPES: {
 ];
 
 export default function CarrierProfileForm() {
-  const { control, setValue, entityType } = useCarrierProfile();
-
-  const countryOptions = Object.entries(countriesData).map(([code, name]) => ({
-    name: name,
-    value: code,
-  }));
+  const { setValue, entityType } = useCarrierProfile();
 
   const renderSetupStep = () => {
     switch (entityType) {
@@ -47,20 +40,6 @@ export default function CarrierProfileForm() {
 
   return (
     <div className="col-start w-full gap-6">
-      <Controller
-        name="country"
-        control={control}
-        render={({ field }) => (
-          <SelectField
-            {...field}
-            label="Country/Region of residence"
-            placeholder="Select country"
-            options={countryOptions}
-            handleValue={field.onChange}
-            className="bg-Grey-10 border-Grey-100 min-h-12 w-full"
-          />
-        )}
-      />
       <div className="col-start w-full gap-2">
         {ENTITYTYPES.map((type, idx) => (
           <button

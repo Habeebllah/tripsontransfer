@@ -1,22 +1,31 @@
+/* eslint-disable react-hooks/exhaustive-deps */
 import { useApplication } from "@/context/application-context";
 import { showToast } from "@/lib/toast";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { Country, IState, State } from "country-state-city";
+import {
+  Country,
+  State,
+  City,
+  IState,
+  ICity,
+} from "country-state-city";
 import { useState, useEffect } from "react";
 import { useForm } from "react-hook-form";
 import * as z from "zod/v3";
 
 const preferredPickupAreasSchema = z.object({
-  country: z.string().min(1, "Country of operation is required"),
-  states: z.array(z.string()).optional(),
+  country: z.string().min(1, "Country is required"),
+  state: z.string().min(1, "State is required"),
+  cities: z.array(z.string()).optional(),
 });
 
 type PreferredPickupAreasFormValues = z.infer<
   typeof preferredPickupAreasSchema
 >;
 
-export default function usePerferredArea() {
+export default function usePreferredArea() {
   const { userInfo } = useApplication();
+
   const {
     control,
     handleSubmit,
@@ -27,69 +36,110 @@ export default function usePerferredArea() {
     resolver: zodResolver(preferredPickupAreasSchema),
     defaultValues: {
       country: userInfo?.country ?? "",
-      states: [],
+      state: "",
+      cities: [],
     },
   });
 
-  const selectedCountryIsoCode = watch("country");
-  const selectedStates = watch("states");
-  const [availableStates, setAvailableStates] = useState<IState[]>([]);
+  // watched values
+  const selectedCountry = watch("country");
+  const selectedState = watch("state");
+  const selectedCities = watch("cities");
 
+  // typed lists
+  const [availableStates, setAvailableStates] = useState<IState[]>([]);
+  const [availableCities, setAvailableCities] = useState<ICity[]>([]);
+
+  /** LOAD STATES BASED ON COUNTRY */
   useEffect(() => {
-    if (!selectedCountryIsoCode) {
+    if (!selectedCountry) {
       setAvailableStates([]);
-      setValue("states", []);
+      setValue("state", "");
+      setValue("cities", []);
       return;
     }
 
-    const states = State.getStatesOfCountry(selectedCountryIsoCode).sort(
-      (a: IState, b: IState) => a.name.localeCompare(b.name),
+    const states: IState[] = State.getStatesOfCountry(selectedCountry).sort(
+      (a, b) => a.name.localeCompare(b.name)
     );
 
     setAvailableStates(states);
+    setValue("state", "");
+    setValue("cities", []);
+  }, [selectedCountry]);
 
+  /** LOAD CITIES BASED ON STATE */
+  useEffect(() => {
+    if (!selectedCountry || !selectedState) {
+      setAvailableCities([]);
+      setValue("cities", []);
+      return;
+    }
+
+    const cities: ICity[] = City.getCitiesOfState(
+      selectedCountry,
+      selectedState
+    ).sort((a, b) => a.name.localeCompare(b.name));
+
+    setAvailableCities(cities);
+
+    // keep only valid cities
     setValue(
-      "states",
-      (selectedStates || []).filter((s) => states.some((st) => st.name === s)),
+      "cities",
+      (selectedCities || []).filter((c) =>
+        cities.some((ct) => ct.name === c)
+      )
     );
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [selectedCountryIsoCode]);
+  }, [selectedCountry, selectedState]);
 
-  const handleRemoveState = (stateToRemove: string) => {
+  /** REMOVE A CITY */
+  const handleRemoveCity = (cityToRemove: string) => {
     setValue(
-      "states",
-      selectedStates?.filter((s) => s !== stateToRemove),
+      "cities",
+      selectedCities?.filter((c) => c !== cityToRemove)
     );
   };
 
-  const allCountries = Country.getAllCountries().sort(
-    (a: { name: string }, b: { name: string }) => a.name.localeCompare(b.name),
-  );
+  /** COUNTRY OPTIONS */
+  const countryOptions = Country.getAllCountries()
+    .sort((a, b) => a.name.localeCompare(b.name))
+    .map((country) => ({
+      name: country.name,
+      value: country.isoCode,
+    }));
 
-  const countryOptions = allCountries.map((country) => ({
-    name: country.name,
-    value: country.isoCode,
-  }));
-
+  /** STATE OPTIONS */
   const stateOptions = availableStates.map((state) => ({
     name: state.name,
-    value: state.name,
+    value: state.isoCode,
   }));
 
+  /** CITY OPTIONS */
+  const cityOptions = availableCities.map((city) => ({
+    name: city.name,
+    value: city.name,
+  }));
+
+  /** SUBMIT HANDLER */
   const onSubmit = (data: PreferredPickupAreasFormValues) => {
     showToast("Submitted!");
-    console.log(data);
+    console.log("Form Data:", data);
   };
 
   return {
     onSubmit: handleSubmit(onSubmit),
     control,
-    countryOptions,
     errors,
-    selectedCountryIsoCode,
-    selectedStates,
-    handleRemoveState,
     isSubmitting,
+
+    selectedCountry,
+    selectedState,
+    selectedCities,
+
+    countryOptions,
     stateOptions,
+    cityOptions,
+
+    handleRemoveCity,
   };
 }
