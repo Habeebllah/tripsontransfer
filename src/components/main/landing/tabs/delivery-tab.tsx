@@ -89,7 +89,7 @@ export default function DeliveryTab() {
                   setValue("time", formattedTime);
                 }}
               >
-                Instant Pick
+                Instant Delivery
               </Button>
             }
             date={pickupDate ? new Date(pickupDate) : undefined}

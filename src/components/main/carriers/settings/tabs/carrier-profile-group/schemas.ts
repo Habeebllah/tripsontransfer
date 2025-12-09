@@ -13,7 +13,7 @@ export const IndividualCarrierFormSchema = z.object({
     .string()
     .nonempty("Tax identification number is required"),
   language: z.string().nonempty("Language is required"),
-  registrationAddress: z.string().nonempty("Registration address is required"),
+  residentialAddress: z.string().nonempty("Residential address is required"),
 });
 
 export const LegalEntityCarrierFormSchema = z.object({
@@ -23,7 +23,7 @@ export const LegalEntityCarrierFormSchema = z.object({
     .string()
     .nonempty("Tax identification number is required"),
   language: z.string().nonempty("Language is required"),
-  registrationAddress: z.string().nonempty("Registration address is required"),
+  residentialAddress: z.string().nonempty("Residential address is required"),
 });
 
 export type CarrierProfileFormSchemaType = z.infer<

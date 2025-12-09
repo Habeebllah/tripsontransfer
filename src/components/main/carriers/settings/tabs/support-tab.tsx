@@ -1,8 +1,6 @@
-import Facebook from "@/components/icons/facebook";
-import Instagram from "@/components/icons/instagram";
-import Linkedin from "@/components/icons/linkedin";
 import SupportMap from "@/components/icons/support-map";
-import Twitter from "@/components/icons/twitter";
+import { socialLinks } from "@/components/main/footer/routes";
+import Image from "next/image";
 import Link from "next/link";
 
 export default function SupportTab() {
@@ -21,23 +19,28 @@ export default function SupportTab() {
             support@GetTranzport.com
           </li>
         </ul>
-        <nav className="text-Aqua-300 flex w-full flex-wrap items-center justify-start gap-4">
-          <Link
-            href={"https://www.facebook.com/share/1Cs7Jr4j9L/"}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Facebook />
-          </Link>
-          <Link href={"http://x.com/gettranzport"} target="_blank" rel="noopener noreferrer">
-            <Twitter />
-          </Link>
-          <Link href={"https://www.instagram.com/gettranzport?igsh=b3Zsbm90OTNnM2F4"} target="_blank" rel="noopener noreferrer">
-            <Instagram />
-          </Link>
-          <Link href={"https://www.linkedin.com/company/2-nice-rideshare-carpooling-transport-services-inc/"} target="_blank" rel="noopener noreferrer">
-            <Linkedin />
-          </Link>
+        <nav className="col-start mt-4 gap-2 md:mt-0">
+          <h6 className="text-xs font-medium md:hidden">
+            Connect with us on our social
+          </h6>
+          <div className="flex flex-wrap gap-2">
+            {socialLinks.map((social, idx) => (
+              <Link
+                href={social.href}
+                key={idx}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex-center border-Grey-100 hover:bg-Grey-25 size-10 rounded-lg border bg-white shadow-[0px_1px_2px_0px_#0D0D120A] transition-all duration-200"
+              >
+                <Image
+                  src={social.icon}
+                  alt="social icon"
+                  width={18}
+                  height={18}
+                />
+              </Link>
+            ))}
+          </div>
         </nav>
       </div>
     </div>

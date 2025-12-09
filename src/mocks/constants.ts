@@ -272,14 +272,14 @@ export const LIMITED_TIME_OFFERS = [
 export const CARRIER_TAB_FILTERS = [
   {
     tab: "new-request",
-    text: "Rides",
+    text: "Rides/Km",
   },
   {
     tab: "hourly-request",
-    text: "Hourly",
+    text: "Ride/Hr",
   },
   {
     tab: "delivery-request",
-    text: "Delivery",
+    text: "Delivery/Kg",
   },
 ];

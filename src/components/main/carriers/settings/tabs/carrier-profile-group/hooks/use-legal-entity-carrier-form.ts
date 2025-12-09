@@ -1,4 +1,3 @@
-import { useEffect } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import {
@@ -7,15 +6,6 @@ import {
 } from "../schemas";
 import { showToast } from "@/lib/toast";
 
-const mockExistingLegalEntityCarrierProfile: LegalEntityCarrierFormSchemaType =
-  {
-    fullName: "Acme Corp",
-    registrationNumber: "LEGAL123",
-    taxIdentificationNumber: "987654321",
-    language: "en",
-    registrationAddress: "9004 The Woodlands, South Janisworth...",
-  };
-
 export const useLegalEntityCarrierForm = () => {
   const {
     control,
@@ -23,6 +13,8 @@ export const useLegalEntityCarrierForm = () => {
     formState: { isSubmitting, isValid, errors },
     register,
     reset,
+    setValue,
+    watch,
   } = useForm<LegalEntityCarrierFormSchemaType>({
     resolver: zodResolver(LegalEntityCarrierFormSchema),
     mode: "onChange",
@@ -31,20 +23,9 @@ export const useLegalEntityCarrierForm = () => {
       registrationNumber: "",
       taxIdentificationNumber: "",
       language: "",
-      registrationAddress: "",
+      residentialAddress: "",
     },
   });
-
-  useEffect(() => {
-    const fetchExistingLegalEntityCarrierProfile = async () => {
-      await new Promise((resolve) => setTimeout(resolve, 500));
-      if (mockExistingLegalEntityCarrierProfile) {
-        reset(mockExistingLegalEntityCarrierProfile);
-      }
-    };
-
-    fetchExistingLegalEntityCarrierProfile();
-  }, [reset]);
 
   const onSubmit = async (data: LegalEntityCarrierFormSchemaType) => {
     console.log("Legal Entity Carrier Profile Data:", data);
@@ -59,5 +40,8 @@ export const useLegalEntityCarrierForm = () => {
     onSubmit: handleSubmit(onSubmit),
     register,
     errors,
+    reset,
+    setValue,
+    watch,
   };
 };
