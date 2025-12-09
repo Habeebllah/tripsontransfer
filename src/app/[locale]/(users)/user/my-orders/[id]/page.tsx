@@ -14,7 +14,7 @@ import ErrorUI from "@/components/ui/error-ui/error-ui";
 import { formatDate } from "@/helpers/date";
 import { StatusColorsMap } from "@/helpers/status";
 import { cn } from "@/lib/utils";
-import { getSingleRidesRequestsApi } from "@/services/apis/ride.api";
+import { getSingleTripRequestsApi } from "@/services/apis/ride.api";
 import {
   Calendar,
   Download,
@@ -40,7 +40,8 @@ export default async function page({
   params: Promise<{ id: string }>;
 }) {
   const { id } = await params;
-  const rsp = await getSingleRidesRequestsApi(id);
+  const rsp = await getSingleTripRequestsApi(id);
+  console.log("🚀 ~ page ~ rsp:", rsp);
 
   if (!rsp.ok) {
     const code = rsp.body.code;
@@ -59,12 +60,12 @@ export default async function page({
           <div className="flex flex-wrap gap-2">
             <BackButton />
             <h1 className="text-Grey-700 text-lg font-medium sm:text-3xl">
-              Order detail
+              Trip detail
             </h1>
           </div>
-          <div className="w-full flex-1 space-y-6 bg-white group-has-data-pending/pending:animate-pulse">
-            <ErrorUI {...errorDetails} />
-          </div>
+        </div>
+        <div className="w-full flex-1 space-y-6 bg-white group-has-data-pending/pending:animate-pulse">
+          <ErrorUI {...errorDetails} />
         </div>
       </div>
     );
@@ -82,9 +83,9 @@ export default async function page({
     name_to_hold,
     comment,
     vehicle_category_name,
-    passenger,
     distance,
     estimated_time,
+    vehicle_category_details,
   } = rsp.body;
 
   return (
@@ -346,7 +347,7 @@ export default async function page({
                         Passengers
                       </p>
                       <p className="text-Grey-900 text-base font-bold md:text-lg">
-                        {passenger}
+                        {vehicle_category_details.no_of_passengers}
                       </p>
                     </div>
                     <div className="grid w-full grid-cols-2">
@@ -354,7 +355,7 @@ export default async function page({
                         Baggage
                       </p>
                       <p className="text-Grey-900 text-base font-bold md:text-lg">
-                        {luggage}
+                        {vehicle_category_details.no_of_bags}
                       </p>
                     </div>
                     <div className="grid w-full grid-cols-2">

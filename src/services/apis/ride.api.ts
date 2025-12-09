@@ -31,17 +31,21 @@ export const getSingleRideHourlyRequestsApi = async (id: string) => {
   return Api.get<HourlyRequest>(`/ride/hourly-requests/${id}/`, true);
 };
 
-export const getAllRidesRequestsApi = async () => {
-  return Api.get<RidesRequestResponse>("/ride/passenger/offers/", true);
+export const getAllTripRequestsApi = async () => {
+  return Api.get<TripRequestResponse>("/ride/passenger/requests/", true);
 };
 
-export const getSingleRidesRequestsApi = async (id: string) => {
-  return Api.get<RidesRequest>(`/ride/passenger/offers/${id}/`, true);
+export const getSingleTripRequestsApi = async (id: string) => {
+  return Api.get<TripRequest>(`/ride/passenger/requests/${id}/`, true);
 };
 
-export const getSingleRideOfferApi = async (id: string) => {
-  return Api.get<RidesRequest>(`/ride/driver/offers/${id}/`, true);
+export const getAllAvailableRidesOfferApi = async (id: string) => {
+  return Api.get<TripRequestResponse>(`/ride/ride-requests/${id}/offers/`, true);
 };
+
+// export const getSingleRideOfferApi = async (id: string) => {
+//   return Api.get<RidesRequest>(`/ride/driver/offers/${id}/`, true);
+// };
 
 export const createRideDeliveryRequestApi = async (
   body: DeliveryRequestPayload,
@@ -64,7 +68,7 @@ export const createRideHourlyRequestApi = async (
 };
 
 export const createRidesRequestApi = async (body: RidesRequestPayload) => {
-  return Api.post<RidesRequestPayload, RidesRequest>(
+  return Api.post<RidesRequestPayload, RideRequest>(
     "/ride/ride-requests/create/",
     body,
     true,

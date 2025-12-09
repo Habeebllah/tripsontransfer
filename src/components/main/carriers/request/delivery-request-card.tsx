@@ -8,7 +8,6 @@ import { formatLabel } from "@/helpers/string";
 const DeliveryRequestCard: React.FC<{
   data: DeliveryOffer;
 }> = ({ data }) => {
-  console.log("🚀 ~ data:", data)
   const {
     id,
     book_id,

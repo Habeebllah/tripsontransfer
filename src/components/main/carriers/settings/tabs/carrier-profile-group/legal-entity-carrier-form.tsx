@@ -6,10 +6,23 @@ import languageData from "@/utils/languages.json";
 import { Controller } from "react-hook-form";
 import { useLegalEntityCarrierForm } from "./hooks/use-legal-entity-carrier-form";
 import AutocompleteInputField from "@/components/ui/form/autocomplete-input-field";
+import { cn } from "@/lib/utils";
 
 const LegalEntityCarrierForm: React.FC = () => {
-  const { control, onSubmit, isSubmitting, register, errors, setValue, watch } =
-    useLegalEntityCarrierForm();
+  const {
+    control,
+    onSubmit,
+    isSubmitting,
+    register,
+    errors,
+    setValue,
+    watch,
+    countryOptions,
+    stateOptions,
+    cityOptions,
+    selectedCountry,
+    selectedState,
+  } = useLegalEntityCarrierForm();
 
   const languageOptions = Object.entries(languageData).map(([code, name]) => ({
     name: name,
@@ -18,6 +31,58 @@ const LegalEntityCarrierForm: React.FC = () => {
 
   return (
     <form onSubmit={onSubmit} className="col-start w-full gap-6">
+      <Controller
+        name="country"
+        control={control}
+        render={({ field }) => (
+          <SelectField
+            {...field}
+            label="Country/Region of residence"
+            placeholder="Select country"
+            options={countryOptions}
+            handleValue={field.onChange}
+            className="bg-Grey-10 border-Grey-100 min-h-12 w-full"
+          />
+        )}
+      />
+      <Controller
+        name="state"
+        control={control}
+        render={({ field }) => (
+          <SelectField
+            {...field}
+            label="State/Province of residence"
+            placeholder="Select state/province"
+            options={stateOptions}
+            disabled={!selectedCountry}
+            className={cn(
+              "bg-Grey-10 border-Grey-100 min-h-12 w-full",
+              errors.state && "border-red-500",
+            )}
+            handleValue={field.onChange}
+          />
+        )}
+      />
+
+      {/* CITY */}
+      <Controller
+        name="city"
+        control={control}
+        render={({ field }) => (
+          <SelectField
+            name={"city"}
+            label="City of residence "
+            placeholder="Select city"
+            options={cityOptions}
+            disabled={!selectedState}
+            className={cn(
+              "bg-Grey-10 border-Grey-100 min-h-12 w-full",
+              errors.city && "border-red-500",
+            )}
+            handleValue={field.onChange}
+          />
+        )}
+      />
       <InputField
         icon={""}
         showIcon={false}
@@ -54,7 +119,7 @@ const LegalEntityCarrierForm: React.FC = () => {
         render={({ field }) => (
           <SelectField
             {...field}
-            label="Languages you speak & understan"
+            label="Languages you speak & understand"
             placeholder="Select language"
             options={languageOptions}
             className="bg-Grey-10 border-Grey-100 min-h-12 w-full"
@@ -74,7 +139,11 @@ const LegalEntityCarrierForm: React.FC = () => {
         inputClassName="!pr-0"
         className="w-full"
       />
-      <SubmitButton disabled={isSubmitting} isSubmitting={isSubmitting}>
+      <SubmitButton
+        disabled={isSubmitting}
+        isSubmitting={isSubmitting}
+        className="bg-Grey-900! hover:bg-Grey-90! w-full"
+      >
         Save
       </SubmitButton>
     </form>

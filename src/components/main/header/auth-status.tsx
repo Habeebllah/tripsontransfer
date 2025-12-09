@@ -19,7 +19,6 @@ export default function AuthStatus() {
       </button>
     );
   }
-  console.log("🚀 ~ AuthStatus ~ user:", user);
 
   return (
     <UserAvatar

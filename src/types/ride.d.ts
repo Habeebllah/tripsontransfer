@@ -8,18 +8,31 @@ type RideStatus =
   | "pending";
 
 type DeliveryRequest = {
-  id: string;
-  passenger: number;
-  pickup_address: string;
-  dropoff_address: string;
-  is_instant: boolean;
-  date: string;
-  time: string;
-  comment: string;
+  id: number;
+  book_id: string;
+  request_type: "ride" | "hourly" | "delivery";
   package_type: string;
-  status: RideStatus;
+  comment: string;
+  pickup_address: string;
+  pickup_location: string;
+  dropoff_address: string;
+  dropoff_location: string;
+  distance: string;
+  distance_unit: string;
+  estimated_time: string;
+
+  time: string;
+  scheduled_time: string;
+
+  date: string;
+  scheduled_date: string;
+
   created_at: string;
   updated_at: string;
+
+  is_instant: boolean;
+  offers_count: number;
+  status: RideStatus;
 };
 
 type RideDeliveryRequestResponse = ApiResponse & {
@@ -50,25 +63,56 @@ type RideHourlyRequestResponse = ApiResponse & {
 };
 
 type HourlyRequest = {
-  id: string;
-  passenger: number;
-  pickup_address: string;
-  dropoff_address: string;
+  id: number;
+  book_id: string;
+
+  request_type: "ride" | "hourly" | "delivery";
+  status: RideStatus;
   is_instant: boolean;
-  pickup_date: string;
-  pickup_time: string;
-  dropoff_date: string;
-  dropoff_time: string;
-  duration_hours: string;
+  offers_count: number;
+
+  comment: string;
+
   adults: number;
   kids: number;
   luggage: number;
+
+  pickup_address: string;
+  pickup_location: string;
+  pickup_date: string;
+  pickup_time: string;
+
+  dropoff_address: string;
+  dropoff_location: string;
+  dropoff_date: string;
+  dropoff_time: string;
+
+  duration_hours: string;
+
   flight_number: string;
   name_to_hold: string;
-  comment: string;
+
+  scheduled_date: string;
+  scheduled_time: string;
+
   vehicle_category: number;
   vehicle_category_name: string;
-  status: RideStatus;
+
+  vehicle_category_details: {
+    id: number;
+    name: string;
+    description: string;
+
+    min_estimated_price_per_km: string;
+    max_estimated_price_per_km: string;
+
+    no_of_bags: number;
+    no_of_passengers: number;
+
+    created_at: string;
+    updated_at: string;
+  };
+
   created_at: string;
   updated_at: string;
 };
@@ -91,38 +135,72 @@ type HourlyRequestPayload = {
   vehicle_category: number;
 };
 
-type RidesRequest = {
+type RideRequest = {
   id: number;
-  book_id: number;
-  passenger: number;
-  pickup: string;
-  dropoff: string;
-  pickup_date: string;
-  pickup_time: string;
-  dropoff_date: string;
-  dropoff_time: string;
+  book_id: string;
+
+  request_type: "ride";
   status: RideStatus;
   is_instant: boolean;
+  offers_count: number;
+
+  comment: string;
+
   adults: number;
   kids: number;
   luggage: number;
-  flight_number: string;
-  name_to_hold: string;
-  comment: string;
+
+  pickup: string;
+  pickup_location: string;
+  pickup_date: string | null;
+  pickup_time: string;
+
+  dropoff: string;
+  dropoff_location: string;
+  dropoff_date: string | null;
+  dropoff_time: string | null;
+
+  distance: string;
+  distance_unit: string;
+  estimated_time: string;
+
+  flight_number: string | null;
+  name_to_hold: string | null;
+
+  recommended_price: string;
+
+  scheduled_date: string;
+  scheduled_time: string;
+
   vehicle_category: number;
   vehicle_category_name: string;
-  recommended_price: string;
-  distance: string;
-  estimated_time: string;
+
+  vehicle_category_details: {
+    id: number;
+    name: string;
+    description: string;
+
+    min_estimated_price_per_km: string;
+    max_estimated_price_per_km: string;
+
+    no_of_bags: number;
+    no_of_passengers: number;
+
+    created_at: string;
+    updated_at: string;
+  };
+
   created_at: string;
   updated_at: string;
 };
 
-type RidesRequestResponse = ApiResponse & {
+type TripRequest = RideRequest & HourlyRequest & DeliveryRequest;
+
+type TripRequestResponse = ApiResponse & {
   count: number;
   next: number | null;
   previous: number | null;
-  results: RidesRequest[];
+  results: TripRequest[];
 };
 
 type RidesRequestPayload = {

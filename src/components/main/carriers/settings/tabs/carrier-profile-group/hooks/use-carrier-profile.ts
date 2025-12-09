@@ -7,10 +7,8 @@ import {
 } from "../schemas";
 import { showToast } from "@/lib/toast";
 
-// Mock data for an existing carrier profile
 const mockExistingCarrierProfile: CarrierProfileFormSchemaType = {
-  country: "NG", // Example: Nigeria
-  entityType: "individual", // Example: individual
+  entityType: "individual",
 };
 
 export const useCarrierProfile = () => {
@@ -25,7 +23,6 @@ export const useCarrierProfile = () => {
     resolver: zodResolver(CarrierProfileFormSchema),
     mode: "onChange",
     defaultValues: {
-      country: "",
       entityType: undefined,
     },
   });
@@ -46,7 +43,6 @@ export const useCarrierProfile = () => {
   const onSubmit = async (data: CarrierProfileFormSchemaType) => {
     console.log("Carrier Profile Data:", data);
     await new Promise((resolve) => setTimeout(resolve, 1000));
-    // TODO: Implement actual navigation based on entityType for carrier profile
     showToast("Updated carrier profile successfully");
   };
 
