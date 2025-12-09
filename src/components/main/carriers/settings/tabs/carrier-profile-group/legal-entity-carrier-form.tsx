@@ -5,9 +5,10 @@ import InputField from "@/components/ui/form/input-field";
 import languageData from "@/utils/languages.json";
 import { Controller } from "react-hook-form";
 import { useLegalEntityCarrierForm } from "./hooks/use-legal-entity-carrier-form";
+import AutocompleteInputField from "@/components/ui/form/autocomplete-input-field";
 
 const LegalEntityCarrierForm: React.FC = () => {
-  const { control, onSubmit, isSubmitting, register, errors } =
+  const { control, onSubmit, isSubmitting, register, errors, setValue, watch } =
     useLegalEntityCarrierForm();
 
   const languageOptions = Object.entries(languageData).map(([code, name]) => ({
@@ -26,29 +27,26 @@ const LegalEntityCarrierForm: React.FC = () => {
         {...register("fullName")}
         errorMessage={errors.fullName}
         className="w-full"
-        required
       />
       <InputField
         icon={""}
         showIcon={false}
-        label="Registration the company or sole proprietor (self-employed)"
+        label="Registration number of company's business"
         placeholder="Enter your registration number"
         type="text"
         {...register("registrationNumber")}
         errorMessage={errors.registrationNumber}
         className="w-full"
-        required
       />
       <InputField
         icon={""}
         showIcon={false}
-        label="Tax identification number"
+        label="Tax identification number of company"
         placeholder="Enter your tax id number (Optional)"
         type="text"
         {...register("taxIdentificationNumber")}
         errorMessage={errors.taxIdentificationNumber}
         className="w-full"
-        required
       />
       <Controller
         name="language"
@@ -56,7 +54,7 @@ const LegalEntityCarrierForm: React.FC = () => {
         render={({ field }) => (
           <SelectField
             {...field}
-            label="Languages you speak (For Legal Entity)."
+            label="Languages you speak & understan"
             placeholder="Select language"
             options={languageOptions}
             className="bg-Grey-10 border-Grey-100 min-h-12 w-full"
@@ -64,16 +62,17 @@ const LegalEntityCarrierForm: React.FC = () => {
           />
         )}
       />
-      <InputField
-        icon={""}
-        showIcon={false}
-        label="Registration address of your transport"
-        placeholder="9004 The Woodlands, South Janisworth..."
-        type="text"
-        {...register("registrationAddress")}
-        errorMessage={errors.registrationAddress}
+      <AutocompleteInputField
+        icon={"/svgs/location.svg"}
+        label={"Your company's residential address"}
+        placeholder={"search address"}
+        name="residentialAddress"
+        register={register("residentialAddress")}
+        setValue={setValue}
+        watch={watch}
+        errorMessage={errors.residentialAddress}
+        inputClassName="!pr-0"
         className="w-full"
-        required
       />
       <SubmitButton disabled={isSubmitting} isSubmitting={isSubmitting}>
         Save

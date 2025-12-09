@@ -1,4 +1,3 @@
-import { useEffect } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import {
@@ -7,14 +6,6 @@ import {
 } from "../schemas";
 import { showToast } from "@/lib/toast";
 
-// Mock data for an existing individual carrier profile
-const mockExistingIndividualCarrierProfile: IndividualCarrierFormSchemaType = {
-  fullName: "John Doe",
-  taxIdentificationNumber: "123456789",
-  language: "en", // Example: English
-  registrationAddress: "9004 The Woodlands, South Janisworth...",
-};
-
 export const useIndividualCarrierForm = () => {
   const {
     control,
@@ -22,6 +13,8 @@ export const useIndividualCarrierForm = () => {
     formState: { isSubmitting, isValid, errors },
     register,
     reset,
+    setValue,
+    watch,
   } = useForm<IndividualCarrierFormSchemaType>({
     resolver: zodResolver(IndividualCarrierFormSchema),
     mode: "onChange",
@@ -29,20 +22,9 @@ export const useIndividualCarrierForm = () => {
       fullName: "",
       taxIdentificationNumber: "",
       language: "",
-      registrationAddress: "",
+      residentialAddress: "",
     },
   });
-
-  useEffect(() => {
-    const fetchExistingIndividualCarrierProfile = async () => {
-      await new Promise((resolve) => setTimeout(resolve, 500));
-      if (mockExistingIndividualCarrierProfile) {
-        reset(mockExistingIndividualCarrierProfile);
-      }
-    };
-
-    fetchExistingIndividualCarrierProfile();
-  }, [reset]);
 
   const onSubmit = async (data: IndividualCarrierFormSchemaType) => {
     console.log("Individual Carrier Profile Data:", data);
@@ -57,5 +39,8 @@ export const useIndividualCarrierForm = () => {
     onSubmit: handleSubmit(onSubmit),
     register,
     errors,
+    reset,
+    setValue,
+    watch,
   };
 };

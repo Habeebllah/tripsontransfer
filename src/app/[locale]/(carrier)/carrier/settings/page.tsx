@@ -19,24 +19,24 @@ export default function Page(props: {
 }) {
   const { tab } = use(props.searchParams);
 
-  const currentTab = tab || "notification";
+  const currentTab = tab || "carrier-profile";
 
   const renderTabContent = () => {
     switch (currentTab) {
-      case "notification":
-        return <NotificationTab />;
-      case "vehicle":
-        return <VehicleTab />;
-      case "users":
-        return <UsersTab />;
-      case "reviews":
-        return <ReviewsTab />;
       case "carrier-profile":
         return <CarrierProfileTab />;
-      case "preferred-pickup-areas":
-        return <PreferredPickupAreasTab />;
+      case "vehicle":
+        return <VehicleTab />;
       case "documents":
         return <DocumentsTab />;
+      case "preferred-pickup-areas":
+        return <PreferredPickupAreasTab />;
+      case "notification":
+        return <NotificationTab />;
+      case "reviews":
+        return <ReviewsTab />;
+      case "users":
+        return <UsersTab />;
       case "support":
         return <SupportTab />;
       default:

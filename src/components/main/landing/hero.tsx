@@ -41,7 +41,7 @@ export default function Hero() {
   return (
     <section className="bg-Primary-25 bg-[url('/images/hero.png')] bg-cover bg-no-repeat">
       <div className="pb-16 lg:mx-auto lg:w-[90%]! lg:py-20">
-        <div className="grid size-full grid-cols-1 gap-8 lg:grid-cols-2">
+        <div className="grid size-full grid-cols-1 lg:gap-8 lg:grid-cols-2">
           <div className="col-start order-2 size-full gap-5 overflow-hidden rounded-2xl border bg-[#DDDDDD3D] px-2 py-5 shadow-[2px_4px_8px_0px_#00000014] backdrop-blur-[6px] md:p-5 lg:order-1">
             <div className="flex-between bg-Grey-25 w-full rounded-full p-1">
               {tabLinks.map((tab, idx) => (

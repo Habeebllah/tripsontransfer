@@ -29,7 +29,7 @@ const HourlyRequestCard: React.FC<{
     created_at,
     request_type,
     is_instant,
-    duration_hours
+    duration_hours,
   } = data;
 
   const query = new URLSearchParams({
@@ -37,7 +37,7 @@ const HourlyRequestCard: React.FC<{
     dropoff: dropoff_address,
     dropoff_date: dropoff_date ?? "",
     dropoff_time: dropoff_time ?? "",
-    distance: distance.toString(),
+    // distance: distance.toString() ?? "",
     distance_unit: distance_unit ?? "",
     estimated_time: estimated_time ?? "",
     adults: adults.toString(),
@@ -106,7 +106,7 @@ const HourlyRequestCard: React.FC<{
               <Map className="size-3 sm:size-4" /> {distance} {distance_unit}
             </span>
             <span className="flex-start gap-1">
-              <Clock4 className="size-3 sm:size-4" /> {estimated_time}
+              <Clock4 className="size-3 sm:size-4" /> {duration_hours}
             </span>
           </div>
           <div>

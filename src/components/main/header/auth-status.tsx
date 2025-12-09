@@ -8,7 +8,7 @@ export default function AuthStatus() {
   const { t } = useTranslation();
   const { openAuthModal, user } = useAuthentication();
 
-  if (!user || !user.email) { 
+  if (!user || !user.email) {
     return (
       <button
         type="button"
@@ -19,6 +19,13 @@ export default function AuthStatus() {
       </button>
     );
   }
+  console.log("🚀 ~ AuthStatus ~ user:", user);
 
-  return <UserAvatar fullName={user.fullname || user.email} email={user.email} profilePicture={user.profile_picture} />;
+  return (
+    <UserAvatar
+      fullName={user.fullname || user.email}
+      email={user.email}
+      profilePicture={user.profile_picture}
+    />
+  );
 }

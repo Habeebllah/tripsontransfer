@@ -5,9 +5,10 @@ import SubmitButton from "@/components/ui/buttons/submit-button";
 import InputField from "@/components/ui/form/input-field";
 import languageData from "@/utils/languages.json";
 import { Controller } from "react-hook-form";
+import AutocompleteInputField from "@/components/ui/form/autocomplete-input-field";
 
 const IndividualCarrierForm: React.FC = () => {
-  const { control, onSubmit, isSubmitting, register, errors } =
+  const { control, onSubmit, isSubmitting, register, errors, setValue, watch } =
     useIndividualCarrierForm();
 
   const languageOptions = Object.entries(languageData).map(([code, name]) => ({
@@ -26,7 +27,6 @@ const IndividualCarrierForm: React.FC = () => {
         {...register("fullName")}
         errorMessage={errors.fullName}
         className="w-full"
-        required
       />
       <InputField
         icon={""}
@@ -37,7 +37,6 @@ const IndividualCarrierForm: React.FC = () => {
         {...register("taxIdentificationNumber")}
         errorMessage={errors.taxIdentificationNumber}
         className="w-full"
-        required
       />
       <Controller
         name="language"
@@ -45,7 +44,7 @@ const IndividualCarrierForm: React.FC = () => {
         render={({ field }) => (
           <SelectField
             {...field}
-            label="Languages you speak and understand."
+            label="Languages you speak (For Individuals)."
             placeholder="Select language"
             options={languageOptions}
             className="bg-Grey-10 border-Grey-100 min-h-12 w-full"
@@ -53,16 +52,18 @@ const IndividualCarrierForm: React.FC = () => {
           />
         )}
       />
-      <InputField
-        icon={""}
-        showIcon={false}
-        label="Registration address of your transport"
-        placeholder="9004 The Woodlands, South Janisworth..."
-        type="text"
-        {...register("registrationAddress")}
-        errorMessage={errors.registrationAddress}
+
+      <AutocompleteInputField
+        icon={"/svgs/location.svg"}
+        label={"Residence Address"}
+        placeholder={"search address"}
+        name="residentialAddress"
+        register={register("residentialAddress")}
+        setValue={setValue}
+        watch={watch}
+        errorMessage={errors.residentialAddress}
+        inputClassName="!pr-0"
         className="w-full"
-        required
       />
       <SubmitButton
         className="bg-Grey-900! hover:bg-Grey-90! w-full"

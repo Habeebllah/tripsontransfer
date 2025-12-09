@@ -9,9 +9,9 @@ import VehicleIcon from "./icons/vehicle-icon";
 
 export const settingsTabs = [
   {
-    icon: NotificationBell,
-    query: "notification",
-    text: "Notifications",
+    icon: UsersIcon,
+    query: "carrier-profile",
+    text: "Carrier profile",
   },
   {
     icon: VehicleIcon,
@@ -19,9 +19,26 @@ export const settingsTabs = [
     text: "Vehicles",
   },
   {
-    icon: UsersIcon,
-    query: "users",
-    text: "Drivers under me (If applicable)",
+    icon: DocumentIcon,
+    query: "documents",
+    text: "Documents",
+  },
+
+  {
+    icon: PickupIcon,
+    query: "preferred-pickup-areas",
+    text: "Preferred Pickup Cities",
+  },
+
+  {
+    icon: DollarIcon,
+    query: "#",
+    text: "Payment",
+  },
+  {
+    icon: NotificationBell,
+    query: "notification",
+    text: "Notifications",
   },
   {
     icon: ReviewIcon,
@@ -30,23 +47,8 @@ export const settingsTabs = [
   },
   {
     icon: UsersIcon,
-    query: "carrier-profile",
-    text: "Carrier profile",
-  },
-  {
-    icon: PickupIcon,
-    query: "preferred-pickup-areas",
-    text: "Preferred Pickup Cities",
-  },
-  {
-    icon: DollarIcon,
-    query: "#",
-    text: "Payment",
-  },
-  {
-    icon: DocumentIcon,
-    query: "documents",
-    text: "Documents",
+    query: "users",
+    text: "Drivers under me (If applicable)",
   },
   {
     icon: SupportIcon,
