@@ -7,6 +7,7 @@ import { StatusColorsMap } from "@/helpers/status";
 import { cn } from "@/lib/utils";
 import { getAllAvailableRidesOfferApi } from "@/services/apis/ride.api";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
+import EmptyUI from "@/components/ui/empty-ui/empty-ui";
 
 export const metadata: Metadata = {
   title: "Available Offerings",
@@ -54,6 +55,32 @@ export default async function page({
     );
   }
 
+  const offers = rsp.body.results;
+
+  if (offers.length === 0) {
+    return (
+      <div className="col-start container gap-6 py-14">
+        <div className="flex-between w-full">
+          <div className="flex flex-wrap gap-2">
+            <BackButton />
+            <h1 className="text-Grey-700 text-lg font-medium sm:text-3xl">
+              Ride Details
+            </h1>
+          </div>
+          <div className="flex-start gap-3">
+            <span className="text-Grey-900 text-sm font-normal md:text-base">
+              {id}
+            </span>
+          </div>
+        </div>
+        <div className="w-full flex-1 space-y-6 bg-white group-has-data-pending/pending:animate-pulse">
+          <EmptyUI content="No Offers yet" />
+        </div>
+      </div>
+    );
+  }
+
+  
   return (
     <main className="container py-8">
       <div className="mb-5 flex w-full flex-col items-start justify-start gap-4 md:flex-row md:items-center md:justify-between">
