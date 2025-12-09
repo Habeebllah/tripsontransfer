@@ -18,8 +18,8 @@ type PageParams = {
   searchParams: Promise<{
     pickup: string;
     dropoff: string;
-    dropoff_time: string;
-    dropoff_date: string;
+    dropoff_time?: string;
+    dropoff_date?: string;
     distance: string;
     distance_unit: string;
     estimated_time: string;
@@ -84,7 +84,10 @@ export default async function page({ params, searchParams }: PageParams) {
               <div className="flex-center bg-Aqua-300 size-6 rounded-full text-xs font-bold text-white">
                 A
               </div>
-              {dropoff_time.length > 0 && dropoff_date.length > 0 ? (
+              {dropoff_time &&
+              dropoff_time.length > 0 &&
+              dropoff_date &&
+              dropoff_date.length > 0 ? (
                 <div className="flex-start gap-3">
                   <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
                     <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />

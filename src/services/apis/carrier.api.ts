@@ -57,11 +57,8 @@ export const createVehicleApi = async (body: CarrierVehiclePayload) => {
   );
 };
 
-export const createDriverVehicleApi = async (
-  id: string,
-  body: CarrierVehicleForDriverPayload,
-) => {
-  return Api.post<CarrierVehicleForDriverPayload, CarrierVehicleDriver>(
+export const createDriverVehicleApi = async (id: string, body: FormData) => {
+  return Api.post<FormData, CarrierVehicleDriver>(
     `/carrier/vehicles/${id}/drivers/create/`,
     body,
     true,

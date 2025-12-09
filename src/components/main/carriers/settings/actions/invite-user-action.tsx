@@ -11,18 +11,40 @@ import BaseButton from "@/components/ui/buttons/base-button";
 import InputField from "@/components/ui/form/input-field";
 import SubmitButton from "@/components/ui/buttons/submit-button";
 import { cn } from "@/lib/utils";
+import { Check, ChevronDown, Luggage, Upload, Users } from "lucide-react";
+import { useCarrier } from "@/context/carrier-context";
+import Image from "next/image";
+import EmptyUI from "@/components/ui/empty-ui/empty-ui";
+import VehicleIcon from "@/components/icons/vehicle-icon";
+import React from "react";
+import { Controller } from "react-hook-form";
 
-export default function InviteUserAction() {
+export default function InviteUserAction({ user }: { user: UserProfile }) {
   const {
     isSubmitting,
     showModal,
     setShowModal,
-    roleOptions,
-    handleToggleOption,
+    selectedRole,
+    handleSelectRole,
     onSubmit,
     register,
     errors,
-  } = useInviteUser();
+    setValue,
+    watch,
+    selectedVehicleId,
+    isVehicleModalOpen,
+    setIsVehicleModalOpen,
+    control,
+  } = useInviteUser({ user });
+  const { vehicles } = useCarrier();
+
+  const selectedVehicle = React.useMemo(() => {
+    return vehicles?.find((v) => v.id.toString() === selectedVehicleId);
+  }, [vehicles, selectedVehicleId]);
+
+  const selectedVehicleLabel = selectedVehicle
+    ? `${selectedVehicle.brand ?? "Unknown"} ${selectedVehicle.model ?? ""}`.trim()
+    : "Select vehicle";
 
   const roleDataOptions = [
     {
@@ -55,7 +77,119 @@ export default function InviteUserAction() {
             Invite User
           </DialogTitle>
         </DialogHeader>
-        <form onSubmit={onSubmit} className="w-full space-y-5 px-5 pb-6">
+        <form
+          onSubmit={onSubmit}
+          encType="multipart/form-data"
+          className="w-full space-y-5 px-5 pb-6"
+        >
+          <Controller
+            control={control}
+            name="vehicle_id"
+            render={({ field }) => (
+              <div>
+                <label className="text-sm font-medium">Select vehicle</label>
+                <Dialog
+                  open={isVehicleModalOpen}
+                  onOpenChange={setIsVehicleModalOpen}
+                >
+                  <DialogTrigger asChild>
+                    <div>
+                      <button className="bg-Grey-10 border-Grey-100 flex-between h-12 w-full rounded-lg border px-4">
+                        <div className="flex-start gap-2">
+                          <VehicleIcon />
+                          {selectedVehicleLabel}
+                        </div>
+                        <ChevronDown />
+                      </button>
+                    </div>
+                  </DialogTrigger>
+                  <DialogContent
+                    aria-describedby={undefined}
+                    className="max-h-[98vh] overflow-x-hidden overflow-y-auto p-0! sm:max-w-[425px]"
+                  >
+                    <DialogHeader className="border-Grey-100 border-b px-4 py-4">
+                      <DialogTitle className="text-start!">
+                        Select Vehicle
+                      </DialogTitle>
+                    </DialogHeader>
+                    <div className="w-full px-4 py-3">
+                      {vehicles && vehicles.length === 0 ? (
+                        <div className="w-full rounded-lg bg-white">
+                          <EmptyUI
+                            iconSource="/svgs/no-ride.svg"
+                            content="No Vehicles"
+                            descripton="All Vehicle will be shown here."
+                          />
+                        </div>
+                      ) : (
+                        vehicles &&
+                        vehicles?.map((vehicle) => (
+                          <button
+                            key={vehicle.id}
+                            type="button"
+                            onClick={() => {
+                              field.onChange(String(vehicle.id));
+                              setIsVehicleModalOpen(false);
+                            }}
+                            className="border-Grey-100 relative w-full rounded-lg border p-4"
+                          >
+                            <div className="flex items-center gap-4">
+                              <Image
+                                src={
+                                  vehicle.primary_picture
+                                    ? vehicle.primary_picture
+                                    : "/svgs/no-ride.svg"
+                                }
+                                alt={`${vehicle.brand} Vehicle image`}
+                                width={100}
+                                height={100}
+                                className="rounded object-cover"
+                              />
+                              <div className="col-start gap-3">
+                                <h5 className="text-Grey-900 text-lg font-semibold">
+                                  {vehicle.brand} {vehicle.model}
+                                </h5>
+                                <div className="flex-start gap-2">
+                                  <p className="text-Grey-600 text-sm font-medium md:text-base">
+                                    {vehicle.year}
+                                  </p>
+                                  <span className="bg-Green-300 size-2 rounded-full" />
+                                  <span className="bg-Grey-50 text-Grey-600 rounded px-3 py-1.5 text-xs font-medium">
+                                    {vehicle.plate_number}
+                                  </span>
+                                </div>
+                                <div className="flex-start gap-3">
+                                  <p className="text-sm font-semibold md:text-base">
+                                    {vehicle.model}
+                                  </p>
+                                  <div className="flex-start gap-1">
+                                    <Users className="size-4" fill="#000" />
+                                    <p className="text-sm font-medium">
+                                      X {vehicle.no_of_passengers}
+                                    </p>
+                                  </div>
+                                  <div className="flex-start gap-1">
+                                    <Luggage className="size-4" fill="#000" />
+                                    <p className="text-sm font-semibold md:text-base">
+                                      X {vehicle.no_of_luggage}
+                                    </p>
+                                  </div>
+                                </div>
+                              </div>
+                            </div>
+                            {field.value === vehicle.id.toString() && (
+                              <Check className="absolute top-2 right-4" />
+                            )}
+                          </button>
+                        ))
+                      )}
+                    </div>
+                  </DialogContent>
+                </Dialog>
+              </div>
+            )}
+          />
+
           <InputField
             icon={""}
             showIcon={false}
@@ -80,16 +214,16 @@ export default function InviteUserAction() {
                   key={role.value}
                   className={cn(
                     "ml-4 rounded-full border px-4 py-2 first:ml-0",
-                    roleOptions.includes(role.value)
+                    selectedRole === role.value
                       ? "border-green-500 bg-green-100"
                       : "border-Grey-300 bg-grey-10",
                   )}
-                  onClick={() => handleToggleOption(role.value)}
+                  onClick={() => handleSelectRole(role.value)}
                 >
                   <span
                     className={cn(
                       "text-sm font-medium",
-                      roleOptions.includes(role.value)
+                      selectedRole === role.value
                         ? "text-green-700"
                         : "text-Grey-900",
                     )}
@@ -100,6 +234,97 @@ export default function InviteUserAction() {
               ))}
             </div>
           </div>
+
+          <div className="col-start my-6 w-full gap-2">
+            <label htmlFor="government_id_card">
+              Front image of government ID card
+            </label>
+
+            <input
+              id="government_id_card_input"
+              type="file"
+              accept="image/*"
+              className="hidden"
+              onChange={(e) => {
+                const file = e.target.files?.[0];
+                if (file) {
+                  setValue("government_id_card", file);
+                }
+              }}
+            />
+
+            <button
+              type="button"
+              onClick={() =>
+                document.getElementById("government_id_card_input")?.click()
+              }
+              className="bg-Grey-10 border-Grey-100 flex-start h-12 w-full cursor-pointer gap-2 rounded-lg border p-1"
+            >
+              <div className="flex-start bg-Grey-50 border-Grey-50 gap-2 rounded-lg border px-4 py-1.5 text-sm font-medium">
+                <Upload />
+                <span>Upload Files</span>
+              </div>
+
+              <span className="text-Grey-300 text-sm font-normal md:text-base">
+                {watch("government_id_card")
+                  ? watch("government_id_card")?.name
+                  : "or drop file"}
+              </span>
+            </button>
+
+            {errors.government_id_card && (
+              <p className="text-xs text-red-500">
+                {String(errors.government_id_card?.message || "")}
+              </p>
+            )}
+          </div>
+
+          <div className="col-start my-6 w-full gap-2">
+            <label htmlFor="letter_of_authorization">
+              Image of letter of authorization
+            </label>
+
+            <input
+              id="letter_of_authorization_input"
+              type="file"
+              accept="image/*"
+              className="hidden"
+              onChange={(e) => {
+                const file = e.target.files?.[0];
+                if (file) {
+                  setValue("letter_of_authorization", file);
+                }
+              }}
+            />
+
+            <button
+              type="button"
+              onClick={() =>
+                document
+                  .getElementById("letter_of_authorization_input")
+                  ?.click()
+              }
+              className="bg-Grey-10 border-Grey-100 flex-start h-12 w-full cursor-pointer gap-2 rounded-lg border p-1"
+            >
+              <div className="flex-start bg-Grey-50 border-Grey-50 gap-2 rounded-lg border px-4 py-1.5 text-sm font-medium">
+                <Upload />
+                <span>Upload Files</span>
+              </div>
+
+              <span className="text-Grey-300 text-sm font-normal md:text-base">
+                {watch("letter_of_authorization")
+                  ? watch("letter_of_authorization")?.name
+                  : "or drop file"}
+              </span>
+            </button>
+
+            {errors.letter_of_authorization && (
+              <p className="text-xs text-red-500">
+                {String(errors.letter_of_authorization.message ?? "")}
+              </p>
+            )}
+          </div>
+
           <SubmitButton
             disabled={isSubmitting}
             isSubmitting={isSubmitting}

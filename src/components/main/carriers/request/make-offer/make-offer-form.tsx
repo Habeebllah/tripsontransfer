@@ -22,6 +22,7 @@ import { LIMITED_TIME_OFFERS, VEHICLES_OFFERS } from "@/mocks/constants";
 import { useCarrier } from "@/context/carrier-context";
 import EmptyUI from "@/components/ui/empty-ui/empty-ui";
 import React from "react";
+import { useAuthentication } from "@/context/authenticaion-context";
 
 type MakeOfferFormProps = {
   id: number;
@@ -46,11 +47,12 @@ export default function MakeOfferForm({
     setIsLimitedTimeOfferModalOpen,
     selectedVehicleId,
   } = useMakeOffer({ id });
-  const { isSubmitting } = formState;
+  const { isSubmitting, errors } = formState;
   const { vehicles } = useCarrier();
+  const { user } = useAuthentication();
 
   const selectedVehicle = React.useMemo(() => {
-    return vehicles?.find((v) => v.id === selectedVehicleId);
+    return vehicles?.find((v) => v.id.toString() === selectedVehicleId);
   }, [vehicles, selectedVehicleId]);
 
   const selectedVehicleLabel = selectedVehicle
@@ -70,7 +72,12 @@ export default function MakeOfferForm({
               onOpenChange={setIsLimitedTimeOfferModalOpen}
             >
               <DialogTrigger asChild>
-                <button className="bg-Grey-10 border-Grey-100 flex-between h-12 w-full rounded-lg border px-4">
+                <button
+                  className={cn(
+                    "bg-Grey-10 border-Grey-100 flex-between h-12 w-full rounded-lg border px-4",
+                    errors.offer_validity && "border-Red-100",
+                  )}
+                >
                   <div className="flex-start gap-2">
                     <HourIcon />
                     {field.value ? field.value : "Select time"}
@@ -120,7 +127,12 @@ export default function MakeOfferForm({
             >
               <DialogTrigger asChild>
                 <div>
-                  <button className="bg-Grey-10 border-Grey-100 flex-between h-12 w-full rounded-lg border px-4">
+                  <button
+                    className={cn(
+                      "bg-Grey-10 border-Grey-100 flex-between h-12 w-full rounded-lg border px-4",
+                      errors.carrier_vehicle && "border-Red-100",
+                    )}
+                  >
                     <div className="flex-start gap-2">
                       <VehicleIcon />
                       {selectedVehicleLabel}
@@ -154,7 +166,7 @@ export default function MakeOfferForm({
                         key={vehicle.id}
                         type="button"
                         onClick={() => {
-                          field.onChange(vehicle.id);
+                          field.onChange(String(vehicle.id));
                           setIsVehicleModalOpen(false);
                         }}
                         className="border-Grey-100 relative w-full rounded-lg border p-4"
@@ -186,7 +198,7 @@ export default function MakeOfferForm({
                             </div>
                             <div className="flex-start gap-3">
                               <p className="text-sm font-semibold md:text-base">
-                                Comfort
+                                {vehicle.model}
                               </p>
                               <div className="flex-start gap-1">
                                 <Users className="size-4" fill="#000" />
@@ -203,7 +215,7 @@ export default function MakeOfferForm({
                             </div>
                           </div>
                         </div>
-                        {field.value === vehicle.id && (
+                        {field.value === vehicle.id.toString() && (
                           <Check className="absolute top-2 right-4" />
                         )}
                       </button>
@@ -228,10 +240,15 @@ export default function MakeOfferForm({
             >
               <DialogTrigger asChild>
                 <div>
-                  <button className="bg-Grey-10 border-Grey-100 flex-between h-12 w-full rounded-lg border px-4">
+                  <button
+                    className={cn(
+                      "bg-Grey-10 border-Grey-100 flex-between h-12 w-full rounded-lg border px-4",
+                      errors.carrier_vehicle_driver && "border-Red-100",
+                    )}
+                  >
                     <div className="flex-start gap-2">
                       <User className="mr-2 h-4 w-4" />
-                      {field.value ? field.value : "Select driver"}
+                      {field.value ? user?.fullname : "Select driver"}
                     </div>
 
                     <ChevronDown />
@@ -247,30 +264,35 @@ export default function MakeOfferForm({
                     Select driver
                   </DialogTitle>
                 </DialogHeader>
-                <div className="w-full space-y-3 px-4">
-                  <div className="w-full pb-6">
-                    <div className="border-Grey-100 space-y-2 rounded-lg border px-5 py-4">
-                      <p className="text-Aqua-300 bg-Aqua-0 border-Aqua-300 w-fit rounded border px-3 py-1.5 text-sm">
-                        Default Driver
-                      </p>
-                      <div
-                        className="flex cursor-pointer items-center justify-between"
-                        onClick={() => {
-                          field.onChange("Full Name");
-                          setIsDriverModalOpen(false);
-                        }}
-                      >
-                        <div className="col-start gap-2">
-                          <p className="text-base font-medium">Full Name</p>
-                          <p className="text-sm font-normal md:text-base">
-                            +234 7066995652
-                          </p>
+                {user && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      field.onChange(String(user.id));
+                      setIsDriverModalOpen(false);
+                    }}
+                    className="w-full space-y-3 px-4"
+                  >
+                    <div className="w-full pb-6">
+                      <div className="border-Grey-100 space-y-2 rounded-lg border px-5 py-4">
+                        <p className="text-Aqua-300 bg-Aqua-0 border-Aqua-300 w-fit rounded border px-3 py-1.5 text-sm">
+                          Default Driver
+                        </p>
+                        <div className="flex cursor-pointer items-center justify-between">
+                          <div className="col-start gap-2">
+                            <p className="text-base font-medium">
+                              {user.fullname}
+                            </p>
+                            <p className="text-sm font-normal md:text-base">
+                              {user.phone}
+                            </p>
+                          </div>
+                          {field.value === user.id.toString() && <Check />}
                         </div>
-                        {field.value === "Full Name" && <Check />}
                       </div>
                     </div>
-                  </div>
-                </div>
+                  </button>
+                )}
               </DialogContent>
             </Dialog>
           </div>
@@ -325,9 +347,17 @@ export default function MakeOfferForm({
         control={control}
         name="offer_price"
         rules={{
-          max: {
-            value: recommededPrice,
-            message: `Price cannot exceed $${recommededPrice}`,
+          max: recommededPrice
+            ? {
+                value: recommededPrice,
+                message: `Price cannot exceed $${recommededPrice}`,
+              }
+            : undefined,
+          validate: (value) => {
+            if (!/^\d+(\.\d{1,2})?$/.test(value)) {
+              return "Please enter a valid price (whole number or up to 2 decimals)";
+            }
+            return true;
           },
         }}
         render={({ field, fieldState }) => (
@@ -335,10 +365,15 @@ export default function MakeOfferForm({
             <label className="text-sm font-medium">Price</label>
             <Input
               type="number"
-              placeholder={`$ ${recommededPrice}`}
-              className="bg-Grey-10 border-Grey-100 h-12"
+              placeholder={
+                recommededPrice ? `$ ${recommededPrice}` : "$ Enter price"
+              }
+              className={cn("bg-Grey-10 border-Grey-100 h-12", {
+                "border-Red-100": fieldState.error,
+              })}
               min={1}
-              max={recommededPrice}
+              max={recommededPrice ?? undefined}
+              step="0.01"
               {...field}
             />
             {fieldState.error && (
@@ -349,6 +384,7 @@ export default function MakeOfferForm({
           </div>
         )}
       />
+
       {/* <div className="mt-4 flex space-x-4">
         <Controller
           control={control}
