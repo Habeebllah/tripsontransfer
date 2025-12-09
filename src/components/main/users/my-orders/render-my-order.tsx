@@ -14,7 +14,7 @@ import {
 } from "lucide-react";
 import FilterActions from "./actions/filter-actions";
 import { formatDate } from "@/helpers/date";
-import { getAllRidesRequestsApi } from "@/services/apis/ride.api";
+import { getAllTripRequestsApi } from "@/services/apis/ride.api";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
 import EmptyUI from "@/components/ui/empty-ui/empty-ui";
 import { formatLabel } from "@/helpers/string";
@@ -24,8 +24,7 @@ export default async function RenderMyOrder({
 }: {
   status: "all" | "active" | "history";
 }) {
-  const rsp = await getAllRidesRequestsApi();
-  console.log("🚀 ~ RenderMyOrder ~ rsp:", rsp);
+  const rsp = await getAllTripRequestsApi();
 
   if (!rsp.ok) {
     const code = rsp.body.code;
@@ -97,9 +96,9 @@ export default async function RenderMyOrder({
                 </h6>
                 {order.status.toLocaleLowerCase() !== "requesting_offers" ? (
                   <h3 className="text-Grey-900 text-sm font-semibold md:text-base">
-                    {!order.recommended_price
+                    {/* {!order.recommended_price
                       ? ""
-                      : `$ ${order.recommended_price}`}
+                      : `$ ${order.recommended_price}`} */}
                   </h3>
                 ) : (
                   <div className="flex items-center gap-1">
@@ -111,6 +110,11 @@ export default async function RenderMyOrder({
                 )}
               </div>
               <div className="text-Grey-700 p-4 text-sm md:p-6 md:text-base">
+                <div className="bg-Secondary-900 mb-5 w-fit rounded-full px-3 py-1.5 text-xs font-medium text-white select-none">
+                  {order.is_instant ? "Instant" : "Scheduled"}{" "}
+                  {formatLabel(order.request_type)} Trip
+                </div>
+
                 <div className="relative w-full">
                   <div className="flex-start gap-3">
                     <div className="bg-Grey-900 size-4 rounded-full" />
@@ -118,13 +122,13 @@ export default async function RenderMyOrder({
                       <div className="col-start gap-1">
                         <span className="text-Grey-400 text-sm">Pickup</span>
                         <p className="max-w-[300px] md:text-base">
-                          {order.pickup || "N/A"}
+                          {order.pickup_location || "N/A"}
                         </p>
                       </div>
                     </div>
                   </div>
                   <MoveDown className="absolute top-[35%] -left-2 size-8" />
-                  {order.dropoff && (
+                  {order.dropoff_location && (
                     <div className="flex-start mt-5 gap-3">
                       <div className="col-start gap-2">
                         <div className="bg-Primary-900 size-4 rounded-full" />
@@ -135,38 +139,63 @@ export default async function RenderMyOrder({
                             Drop-off
                           </span>
                           <p className="md:text-base">
-                            {order.dropoff || "N/A"}
+                            {order.dropoff_location || "N/A"}
                           </p>
                         </div>
                       </div>
                     </div>
                   )}
                 </div>
+
+                {["delivery"].includes(order.request_type) && (
+                  <div className="col-start my-3 w-full gap-6 px-4">
+                    <div>
+                      <p className="text-Grey-400 text-xs font-medium sm:text-sm">
+                        Package Type
+                      </p>
+                      <p className="text-xs font-normal sm:text-sm md:text-base">
+                        {order.package_type}
+                      </p>
+                    </div>
+                    <div>
+                      <p className="text-Grey-400 text-xs font-medium sm:text-sm">
+                        Comment
+                      </p>
+                      <p className="text-xs font-normal sm:text-sm md:text-base">
+                        {order.comment ?? ""}
+                      </p>
+                    </div>
+                  </div>
+                )}
                 <div className="text-Grey-900 mt-4 flex flex-col gap-5 text-sm font-medium md:mt-0 md:flex-row md:items-center md:justify-between">
                   <div className="flex-start gap-5">
                     <div className="flex items-center gap-2">
                       <Calendar className="text-Grey-400 size-4" />
-                      <span>{formatDate(order.pickup_date)}</span>
+                      <span>{formatDate(order.created_at)}</span>
                     </div>
-                    <div className="flex items-center gap-2">
-                      <Users className="text-Grey-400 size-4" />
-                      <span>{order.adults + order.kids}</span>
-                    </div>
-                    <div className="flex items-center gap-2">
-                      <Briefcase className="text-Grey-400 size-4" />
-                      <span>{order.luggage}</span>
-                    </div>
+                    {["ride", "hourly"].includes(order.request_type) && (
+                      <>
+                        <div className="flex items-center gap-2">
+                          <Users className="text-Grey-400 size-4" />
+                          <span>{order.adults + order.kids}</span>
+                        </div>
+                        <div className="flex items-center gap-2">
+                          <Briefcase className="text-Grey-400 size-4" />
+                          <span>{order.luggage}</span>
+                        </div>
+                      </>
+                    )}
                   </div>
                   <BaseButton
                     href={
                       order.status.toLocaleLowerCase() === "requesting_offers"
-                        ? "/user/offers"
+                        ? `/user/offers/${order.id}`
                         : `/user/my-orders/${order.id}`
                     }
                     className="bg-Aqua-200! px-4 py-2 text-sm md:w-fit! md:px-8"
                   >
                     {order.status.toLocaleLowerCase() === "requesting_offers"
-                      ? `View All Offers`
+                      ? `View All Offers (${order.offers_count})`
                       : "View Details"}
                   </BaseButton>
                 </div>

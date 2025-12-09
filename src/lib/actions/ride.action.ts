@@ -10,7 +10,6 @@ import {
 export const createRideDeliveryRequestAction = async (
   body: DeliveryRequestPayload,
 ) => {
-  console.log("🚀 ~ createRideDeliveryRequestAction ~ body:", body)
   try {
     const rsp = await createRideDeliveryRequestApi(body);
 
