@@ -3,6 +3,7 @@ import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { MakeOfferSchema, MakeOfferSchemaType } from "../schema";
 import { showToast } from "@/lib/toast";
+import { createRideOfferRequestAction } from "@/lib/actions/ride.action";
 
 export default function useMakeOffer({ id }: { id: number }) {
   const [isVehicleModalOpen, setIsVehicleModalOpen] = useState(false);
@@ -30,13 +31,32 @@ export default function useMakeOffer({ id }: { id: number }) {
   const { register, handleSubmit, formState, reset, control, watch } = form;
   const selectedVehicleId = watch("carrier_vehicle");
 
-  const onSubmit = (data: MakeOfferSchemaType) => {
+  const onSubmit = async (data: MakeOfferSchemaType) => {
     console.log(data);
 
     try {
-      showToast("Offer sent successfully!");
-      setSuccessModalOpen(true);
-      reset();
+      const payload: RideOfferRequestPayload = {
+        ride_offer_request: data.ride_offer_request,
+        offer_validity: data.offer_validity,
+        carrier_vehicle: Number(data.carrier_vehicle),
+        carrier_vehicle_driver: Number(data.carrier_vehicle_driver),
+        offer_price: data.offer_price,
+        has_wifi: data.has_wifi,
+        has_ac: data.has_ac,
+        has_charger: data.has_charger,
+        has_armored: data.has_armored,
+        has_water: data.has_water,
+        has_disabled: data.has_disabled,
+      };
+
+      const response = await createRideOfferRequestAction(payload);
+
+      if (response.error) {
+        showToast(response.message, "error");
+      } else {
+        showToast(response.message || "Offer sent successfully!");
+        setSuccessModalOpen(true);
+      }
     } catch (error) {
       console.log("🚀 ~ onSubmit ~ error:", error);
       showToast("Something went wrong", "error");
@@ -58,6 +78,6 @@ export default function useMakeOffer({ id }: { id: number }) {
     isLimitedTimeOfferModalOpen,
     setIsLimitedTimeOfferModalOpen,
     form,
-    selectedVehicleId
+    selectedVehicleId,
   };
 }

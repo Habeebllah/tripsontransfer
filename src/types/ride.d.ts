@@ -312,10 +312,11 @@ type RideOfferRequestPayload = {
   carrier_vehicle_driver: number;
   offer_price: string;
   offer_validity: string;
-  has_wifi: boolean;
-  has_ac: boolean;
-  has_charger: boolean;
-  has_armored: boolean;
-  has_water: boolean;
-  has_disabled: boolean;
+  comment?: string;
+  has_wifi?: boolean;
+  has_ac?: boolean;
+  has_charger?: boolean;
+  has_armored?: boolean;
+  has_water?: boolean;
+  has_disabled?: boolean;
 };

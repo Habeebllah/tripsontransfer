@@ -79,7 +79,7 @@ export const createRideOfferRequestApi = async (
   body: RideOfferRequestPayload,
 ) => {
   return Api.post<RideOfferRequestPayload, RideOfferDetail>(
-    "/ride/driver/offers/create/",
+    "/ride/driver/ride-offers/create/",
     body,
     true,
   );

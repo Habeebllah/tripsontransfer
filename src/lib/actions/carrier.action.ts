@@ -38,10 +38,7 @@ export const createVehicleAction = async (body: CarrierVehiclePayload) => {
   }
 };
 
-export const createDriverVehicleAction = async (
-  id: string,
-  body: CarrierVehicleForDriverPayload,
-) => {
+export const createDriverVehicleAction = async (id: string, body: FormData) => {
   try {
     const rsp = await createDriverVehicleApi(id, body);
 
@@ -236,10 +233,8 @@ export const deleteDriverVehicleAction = async (id: string) => {
 };
 
 export const deleteDriverPictureAction = async (id: string) => {
-  console.log("🚀 ~ deleteDriverPictureAction ~ id:", id);
   try {
     const rsp = await deleteDriverPictureApi(id);
-    console.log("🚀 ~ deleteDriverPictureAction ~ rsp:", rsp);
 
     if (!rsp.ok) {
       return {
