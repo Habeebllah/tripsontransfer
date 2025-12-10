@@ -7,8 +7,13 @@ import { Controller } from "react-hook-form";
 import { useLegalEntityCarrierForm } from "./hooks/use-legal-entity-carrier-form";
 import AutocompleteInputField from "@/components/ui/form/autocomplete-input-field";
 import { cn } from "@/lib/utils";
+import { PhoneInput } from "react-international-phone";
 
-const LegalEntityCarrierForm: React.FC = () => {
+interface LegalEntityCarrierFormProps {
+  profile: LegalCarrierData | null;
+}
+
+const LegalEntityCarrierForm: React.FC<LegalEntityCarrierFormProps> = ({profile}) => {
   const {
     control,
     onSubmit,
@@ -22,7 +27,7 @@ const LegalEntityCarrierForm: React.FC = () => {
     cityOptions,
     selectedCountry,
     selectedState,
-  } = useLegalEntityCarrierForm();
+  } = useLegalEntityCarrierForm(profile);
 
   const languageOptions = Object.entries(languageData).map(([code, name]) => ({
     name: name,
@@ -92,6 +97,40 @@ const LegalEntityCarrierForm: React.FC = () => {
         errorMessage={errors.fullName}
         className="w-full"
       />
+      <InputField
+        icon={""}
+        label="Account handler's email address"
+        placeholder="Enter email address"
+        type="email"
+        {...register("email")}
+        errorMessage={errors.email}
+        readOnly
+        inputClassName="!pr-0"
+        className="w-full"
+      />
+
+      <div className="col-start w-full gap-2">
+        <label className="text-Grey-900 text-sm font-medium">
+          Account handler&apos;s Phone Number
+        </label>
+        <Controller
+          name="phone"
+          control={control}
+          render={({ field }) => (
+            <PhoneInput
+              defaultCountry="ua"
+              value={field.value}
+              countrySelectorStyleProps={{
+                className: "h-12!",
+                buttonClassName: "h-full!",
+              }}
+              onChange={field.onChange}
+              className="w-full!"
+              inputClassName="h-12! grow"
+            />
+          )}
+        />
+      </div>
       <AutocompleteInputField
         icon={"/svgs/location.svg"}
         label={"Account handler's residential address"}
@@ -108,10 +147,20 @@ const LegalEntityCarrierForm: React.FC = () => {
         icon={""}
         showIcon={false}
         label="Company's business registration number"
-        placeholder="Enter your registration number"
+        placeholder="Enter your business registration number"
         type="text"
         {...register("registrationNumber")}
         errorMessage={errors.registrationNumber}
+        className="w-full"
+      />
+      <InputField
+        icon={""}
+        showIcon={false}
+        label="Company's name"
+        placeholder="Enter your company's name"
+        type="text"
+        {...register("companyName")}
+        errorMessage={errors.companyName}
         className="w-full"
       />
       <InputField

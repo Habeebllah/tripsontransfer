@@ -1,6 +1,8 @@
 "use server";
 
 import {
+  createCarrierIndividualProfileApi,
+  createCarrierLegalProfileApi,
   createCarrierPreferredPickupApi,
   createDriverVehicleApi,
   createVehicleApi,
@@ -112,6 +114,62 @@ export const createCarrierPreferredPickupAction = async (
     return {
       error: false,
       message: "Preferred Pickup Area Saved Successfully!",
+      data: rsp.body,
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
+
+export const createCarrierLegalProfileAction = async (
+  body: CarrierLegalProfilePayload,
+) => {
+  try {
+    const rsp = await createCarrierLegalProfileApi(body);
+
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+
+    return {
+      error: false,
+      message: "Legal Profile Saved Successfully!",
+      data: rsp.body,
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
+
+export const createCarrierIndividualProfileAction = async (
+  body: CarrierProfilePayload,
+) => {
+  try {
+    const rsp = await createCarrierIndividualProfileApi(body);
+
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+
+    return {
+      error: false,
+      message: "Individual Profile Saved Successfully!",
       data: rsp.body,
     };
   } catch (error) {
@@ -321,7 +379,6 @@ export const deleteDriverPictureAction = async (id: string) => {
 export const deletePreferredPickupAreaAction = async (id: string) => {
   try {
     const rsp = await deletePreferredPickUpAreaApi(id);
-    console.log("🚀 ~ deletePreferredPickupAreaAction ~ rsp:", rsp)
 
     if (!rsp.ok) {
       return {

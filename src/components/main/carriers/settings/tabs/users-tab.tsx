@@ -1,7 +1,8 @@
-import InviteUserAction from "../actions/invite-user-action";
 import { getVehicleDriverApi } from "@/services/apis/carrier.api";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
 import EmptyUI from "@/components/ui/empty-ui/empty-ui";
+import RenderEmptyDriverButton from "../actions/render-empty-driver-button";
+import DeleteDriverUnderMeModal from "./modals/delete-driver-under-me-modal";
 
 export default async function UsersTab() {
   const rsp = await getVehicleDriverApi();
@@ -19,7 +20,7 @@ export default async function UsersTab() {
 
     return (
       <div className="col-center gap-5">
-        <h2 className="text-xl font-semibold text-black">Users</h2>
+        <h2 className="text-xl font-semibold text-black">Drivers Under me</h2>
         <div className="w-full flex-1 space-y-6 bg-white group-has-data-pending/pending:animate-pulse">
           <ErrorUI {...errorDetails} />
         </div>
@@ -31,7 +32,7 @@ export default async function UsersTab() {
 
   return (
     <div className="col-center gap-5">
-      <h2 className="text-xl font-semibold text-black">Users</h2>
+      <h2 className="text-xl font-semibold text-black">Drivers Under me</h2>
       {/* <div className="relative w-full py-3">
         <Search className="text-muted-foreground absolute top-[40%] left-[2%] h-4 w-4" />
         <input
@@ -46,11 +47,18 @@ export default async function UsersTab() {
       </div> */}
       {drivers.length === 0 ? (
         <div className="w-full rounded-lg bg-white">
-          <EmptyUI content="No driver yet" />
+          <EmptyUI content="No drivers yet" />
+          <RenderEmptyDriverButton />
         </div>
       ) : (
         drivers.map((user) => (
-          <div key={user.id} className="col-start w-full gap-5">
+          <div key={user.id} className="col-start relative w-full gap-5">
+            <div className="absolute top-2 right-4">
+              <DeleteDriverUnderMeModal
+                id={String(user.id)}
+                name={`${user.fullname}`}
+              />
+            </div>
             <div className="col-start border-Grey-100 mb-4 w-full gap-4 rounded-xl border px-3 py-4">
               <span className="text-Grey-900 text-sm font-normal capitalize">
                 {user.role}
@@ -67,7 +75,7 @@ export default async function UsersTab() {
                 </p>
               </div>
             </div>
-            <InviteUserAction user={user} />
+            <RenderEmptyDriverButton />
           </div>
         ))
       )}

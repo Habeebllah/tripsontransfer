@@ -6,13 +6,13 @@ import { showToast } from "@/lib/toast";
 import { handleError } from "@/helpers/status";
 import { createDriverVehicleAction } from "@/lib/actions/carrier.action";
 
-export const useInviteUser = ({ user }: { user: CarrierVehicleDriver }) => {
+export const useInviteUser = ({ driverId }: { driverId: number }) => {
   const [isVehicleModalOpen, setIsVehicleModalOpen] = useState(false);
   const [showModal, setShowModal] = useState(false);
   const form = useForm<InviteUserSchemaType>({
     resolver: zodResolver(InviteUserSchema),
     defaultValues: {
-      driver: user.id,
+      driver: driverId,
       vehicle_id: "",
       fullname: "",
       email: "",

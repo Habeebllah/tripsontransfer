@@ -1,6 +1,5 @@
 "use client";
 
-
 import RadioButton from "@/components/ui/form/radio-button";
 import { useCarrierProfile } from "./hooks/use-carrier-profile";
 import IndividualCarrierForm from "./individual-carrier-form";
@@ -24,15 +23,23 @@ const ENTITYTYPES: {
   },
 ];
 
-export default function CarrierProfileForm() {
+type CarrierProfileFormProps = {
+  individualProfile: IndividualCarrierData | null;
+  legalProfile: LegalCarrierData | null;
+};
+
+export default function CarrierProfileForm({
+  individualProfile,
+  legalProfile,
+}: CarrierProfileFormProps) {
   const { setValue, entityType } = useCarrierProfile();
 
   const renderSetupStep = () => {
     switch (entityType) {
       case "individual":
-        return <IndividualCarrierForm />;
+        return <IndividualCarrierForm profile={individualProfile} />;
       case "legalEntity":
-        return <LegalEntityCarrierForm />;
+        return <LegalEntityCarrierForm profile={legalProfile} />;
       default:
         return;
     }

@@ -10,8 +10,11 @@ import { Country, State, City, IState, ICity } from "country-state-city";
 import { useState, useEffect } from "react";
 import { useApplication } from "@/context/application-context";
 import { useAuthentication } from "@/context/authenticaion-context";
+import { createCarrierIndividualProfileAction } from "@/lib/actions/carrier.action";
 
-export const useIndividualCarrierForm = () => {
+export const useIndividualCarrierForm = (
+  profile: IndividualCarrierData | null,
+) => {
   const { userInfo } = useApplication();
   const { user } = useAuthentication();
 
@@ -34,8 +37,26 @@ export const useIndividualCarrierForm = () => {
       taxIdentificationNumber: "",
       language: "",
       residentialAddress: "",
+      phone: user?.phone ?? "",
+      email: user?.email ?? "",
     },
   });
+
+  useEffect(() => {
+    if (profile) {
+      reset({
+        country: profile.country,
+        state: profile.state,
+        city: profile.city,
+        fullName: profile.fullname,
+        email: profile.email,
+        phone: profile.phone,
+        residentialAddress: profile.address,
+        taxIdentificationNumber: profile.tax_number ?? "",
+        language: profile.languages?.[0] ?? "",
+      });
+    }
+  }, [profile, reset]);
 
   // Watch fields
   const selectedCountry = watch("country");
@@ -106,9 +127,31 @@ export const useIndividualCarrierForm = () => {
   }));
 
   const onSubmit = async (data: IndividualCarrierFormSchemaType) => {
-    console.log("Individual Carrier Profile Data:", data);
-    await new Promise((resolve) => setTimeout(resolve, 1000));
-    showToast("Updated individual carrier profile successfully");
+    try {
+      const payload: CarrierProfilePayload = {
+        country: data.country,
+        state: data.state,
+        city: data.city,
+        address: data.residentialAddress,
+        email: data.email,
+        phone: data.phone,
+        fullname: data.fullName,
+        tax_number: data.taxIdentificationNumber,
+      };
+      const response = await createCarrierIndividualProfileAction(payload);
+
+      if (response.error) {
+        showToast(response.message, "error");
+      } else {
+        showToast(
+          response.message ||
+            "Carrier individual profile Updated successfully!",
+        );
+      }
+    } catch (error) {
+      console.log("🚀 ~ onSubmit ~ error:", error);
+      showToast("Something went wrong", "error");
+    }
   };
 
   return {
