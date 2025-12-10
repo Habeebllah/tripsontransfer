@@ -49,13 +49,13 @@ export default async function PreferredPickupAreasTab() {
             <div className="border-Grey-100 mb-4 grid w-full grid-cols-2 gap-4 rounded-xl border px-3 py-4">
               <div className="col-start">
                 <h3 className="text-Grey-600 text-sm font-normal">Country</h3>
-                <span className="text-Grey-900 text-base font-semibold md:text-lg">
+                <span className="text-Grey-900 text-base font-semibold">
                   {getCountryName(area.country)}
                 </span>
               </div>
               <div className="col-start">
                 <h3 className="text-Grey-600 text-sm font-normal">State</h3>
-                <h2 className="text-Grey-900 text-base font-semibold md:text-lg">
+                <h2 className="text-Grey-900 text-base font-semibold">
                   {getStateName(area.country, area.state)}
                 </h2>
               </div>
