@@ -6,7 +6,7 @@ import { showToast } from "@/lib/toast";
 import { handleError } from "@/helpers/status";
 import { createDriverVehicleAction } from "@/lib/actions/carrier.action";
 
-export const useInviteUser = ({ user }: { user: UserProfile }) => {
+export const useInviteUser = ({ user }: { user: CarrierVehicleDriver }) => {
   const [isVehicleModalOpen, setIsVehicleModalOpen] = useState(false);
   const [showModal, setShowModal] = useState(false);
   const form = useForm<InviteUserSchemaType>({

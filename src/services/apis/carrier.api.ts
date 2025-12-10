@@ -42,9 +42,9 @@ export const getVehiclePicturesApi = async (id: string) => {
   );
 };
 
-export const getVehicleDriverApi = async (id: string) => {
+export const getVehicleDriverApi = async () => {
   return Api.get<CarrierVehicleDriverResponse>(
-    `/carrier/vehicles/${id}/drivers/`,
+    `/carrier/drivers/my-assignments/`,
     true,
   );
 };

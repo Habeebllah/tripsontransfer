@@ -19,7 +19,7 @@ import VehicleIcon from "@/components/icons/vehicle-icon";
 import React from "react";
 import { Controller } from "react-hook-form";
 
-export default function InviteUserAction({ user }: { user: UserProfile }) {
+export default function InviteUserAction({ user }: { user: CarrierVehicleDriver }) {
   const {
     isSubmitting,
     showModal,

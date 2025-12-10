@@ -22,7 +22,6 @@ import { LIMITED_TIME_OFFERS, VEHICLES_OFFERS } from "@/mocks/constants";
 import { useCarrier } from "@/context/carrier-context";
 import EmptyUI from "@/components/ui/empty-ui/empty-ui";
 import React from "react";
-import { useAuthentication } from "@/context/authenticaion-context";
 
 type MakeOfferFormProps = {
   id: number;
@@ -46,10 +45,10 @@ export default function MakeOfferForm({
     isLimitedTimeOfferModalOpen,
     setIsLimitedTimeOfferModalOpen,
     selectedVehicleId,
+    selectedDriverId,
   } = useMakeOffer({ id });
   const { isSubmitting, errors } = formState;
-  const { vehicles } = useCarrier();
-  const { user } = useAuthentication();
+  const { vehicles, drivers } = useCarrier();
 
   const selectedVehicle = React.useMemo(() => {
     return vehicles?.find((v) => v.id.toString() === selectedVehicleId);
@@ -58,6 +57,14 @@ export default function MakeOfferForm({
   const selectedVehicleLabel = selectedVehicle
     ? `${selectedVehicle.brand ?? "Unknown"} ${selectedVehicle.model ?? ""}`.trim()
     : "Select vehicle";
+
+  const selectedDriver = React.useMemo(() => {
+    return drivers?.find((v) => v.id.toString() === selectedDriverId);
+  }, [drivers, selectedDriverId]);
+
+  const selectedDriverLabel = selectedDriver
+    ? `${selectedDriver.fullname ?? ""}`.trim()
+    : "Select driver";
 
   return (
     <form onSubmit={onSubmit} className="space-y-4 p-4">
@@ -248,7 +255,7 @@ export default function MakeOfferForm({
                   >
                     <div className="flex-start gap-2">
                       <User className="mr-2 h-4 w-4" />
-                      {field.value ? user?.fullname : "Select driver"}
+                      {selectedDriverLabel}
                     </div>
 
                     <ChevronDown />
@@ -264,34 +271,46 @@ export default function MakeOfferForm({
                     Select driver
                   </DialogTitle>
                 </DialogHeader>
-                {user && (
-                  <button
-                    type="button"
-                    onClick={() => {
-                      field.onChange(String(user.id));
-                      setIsDriverModalOpen(false);
-                    }}
-                    className="w-full space-y-3 px-4"
-                  >
-                    <div className="w-full pb-6">
-                      <div className="border-Grey-100 space-y-2 rounded-lg border px-5 py-4">
-                        <p className="text-Aqua-300 bg-Aqua-0 border-Aqua-300 w-fit rounded border px-3 py-1.5 text-sm">
-                          Default Driver
-                        </p>
-                        <div className="flex cursor-pointer items-center justify-between">
-                          <div className="col-start gap-2">
-                            <p className="text-base font-medium">
-                              {user.fullname}
-                            </p>
-                            <p className="text-sm font-normal md:text-base">
-                              {user.phone}
-                            </p>
+                {drivers && drivers.length === 0 ? (
+                  <div className="w-full rounded-lg bg-white">
+                    <EmptyUI
+                      iconSource="/svgs/no-ride.svg"
+                      content="No Driver"
+                      descripton="All Vehicle will be shown here."
+                    />
+                  </div>
+                ) : (
+                  drivers &&
+                  drivers?.map((user) => (
+                    <button
+                      key={user.id}
+                      type="button"
+                      onClick={() => {
+                        field.onChange(String(user.carrier_vehicle));
+                        setIsDriverModalOpen(false);
+                      }}
+                      className="w-full space-y-3 px-4"
+                    >
+                      <div className="w-full pb-6">
+                        <div className="border-Grey-100 space-y-2 rounded-lg border px-5 py-4">
+                          <p className="text-Aqua-300 bg-Aqua-0 border-Aqua-300 w-fit rounded border px-3 py-1.5 text-sm">
+                            Default Driver
+                          </p>
+                          <div className="flex cursor-pointer items-center justify-between">
+                            <div className="col-start gap-2">
+                              <p className="text-base font-medium">
+                                {user.fullname}
+                              </p>
+                              <p className="text-sm font-normal md:text-base">
+                                {user.email}
+                              </p>
+                            </div>
+                            {field.value === user.id.toString() && <Check />}
                           </div>
-                          {field.value === user.id.toString() && <Check />}
                         </div>
                       </div>
-                    </div>
-                  </button>
+                    </button>
+                  ))
                 )}
               </DialogContent>
             </Dialog>

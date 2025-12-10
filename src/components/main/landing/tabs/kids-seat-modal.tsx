@@ -39,21 +39,19 @@ export default function KidsSeatModal({ children }: KidsSeatModalProps) {
     setOpen(false);
   };
 
-  // const totalKids = infant + convertible + booster;
-  // console.log("🚀 ~ KidsSeatModal ~ totalKids:", totalKids);
 
   return (
     <Dialog open={open} onOpenChange={setOpen}>
       <DialogTrigger asChild>{children}</DialogTrigger>
-      <DialogContent className="sm:max-w-[425px]">
+      <DialogContent className="sm:max-w-[425px] max-h-[89vh] overflow-auto">
         <DialogHeader>
           <DialogTitle className="text-start!">Kids</DialogTitle>
         </DialogHeader>
         <div className="grid gap-4 py-4">
           <div className="flex items-center justify-between">
-            <div className="flex items-center gap-2">
+            <div className="flex flex-col sm:flex-row md:items-center gap-2">
               <Image
-                className="hidden sm:inline-block"
+                className=""
                 src={Infant}
                 alt="Infant carrier"
               />
@@ -87,9 +85,9 @@ export default function KidsSeatModal({ children }: KidsSeatModalProps) {
           </div>
 
           <div className="flex items-center justify-between">
-            <div className="flex items-center gap-2">
+            <div className="flex flex-col sm:flex-row md:items-center gap-2">
               <Image
-                className="hidden sm:inline-block"
+                className=""
                 src={Convertable}
                 alt="Convertible seat"
               />
@@ -123,9 +121,9 @@ export default function KidsSeatModal({ children }: KidsSeatModalProps) {
           </div>
 
           <div className="flex items-center justify-between">
-            <div className="flex items-center gap-2">
+            <div className="flex flex-col sm:flex-row md:items-center gap-2">
               <Image
-                className="hidden sm:inline-block"
+                className=""
                 src={Booster}
                 alt="Booster seat"
               />
@@ -158,7 +156,7 @@ export default function KidsSeatModal({ children }: KidsSeatModalProps) {
             </div>
           </div>
         </div>
-        <BaseButton type="button" onClick={handleSave} className="w-full">
+        <BaseButton type="button" onClick={handleSave} className="w-full border-Grey-900! bg-Grey-900!">
           Done
         </BaseButton>
       </DialogContent>

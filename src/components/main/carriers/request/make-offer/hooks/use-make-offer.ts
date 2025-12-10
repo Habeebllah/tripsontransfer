@@ -30,6 +30,7 @@ export default function useMakeOffer({ id }: { id: number }) {
   });
   const { register, handleSubmit, formState, reset, control, watch } = form;
   const selectedVehicleId = watch("carrier_vehicle");
+  const selectedDriverId = watch("carrier_vehicle_driver");
 
   const onSubmit = async (data: MakeOfferSchemaType) => {
     console.log(data);
@@ -79,5 +80,6 @@ export default function useMakeOffer({ id }: { id: number }) {
     setIsLimitedTimeOfferModalOpen,
     form,
     selectedVehicleId,
+    selectedDriverId
   };
 }

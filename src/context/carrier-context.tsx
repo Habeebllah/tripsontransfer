@@ -4,6 +4,7 @@ import { createContext, use, ReactNode } from "react";
 
 interface CarrierContextType {
   vehicles?: CarrierVehicleList[];
+  drivers?: CarrierVehicleDriver[];
 }
 
 const CarrierContext = createContext<CarrierContextType | undefined>(undefined);
@@ -11,15 +12,17 @@ const CarrierContext = createContext<CarrierContextType | undefined>(undefined);
 type CarrierProviderProps = {
   children: ReactNode;
   vehicles?: CarrierBrowseVehicleResponse;
+  drivers?: CarrierVehicleDriverResponse;
 };
 
 export const CarrierProvider = ({
   children,
   vehicles,
+  drivers
 }: CarrierProviderProps) => {
-  
   const value: CarrierContextType = {
     vehicles: vehicles?.results,
+    drivers: drivers?.results,
   };
 
   return (
