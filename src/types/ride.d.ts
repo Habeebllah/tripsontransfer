@@ -446,7 +446,7 @@ type TripPageOffer = {
   estimated_time: string;
 
   offers_count: number;
-  offers: Offer[];
+  offers: TripOffer[];
 
   created_at: string;
   updated_at: string;

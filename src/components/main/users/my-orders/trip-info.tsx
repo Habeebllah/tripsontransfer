@@ -16,45 +16,29 @@ import DistanceIcon from "../../icons/distance-icon";
 import { format } from "date-fns";
 
 type TripInfoProps = {
-  pickup: string;
-  dropoff: string;
-  pickup_date: string;
-  pickup_time: string;
-  dropoff_date: string;
-  dropoff_time: string;
-  vehicle_category_name: string;
-  vehicle_category_details: VehicleCategory;
-  recommended_price: string;
-  flight_number: string;
-  name_to_hold: string;
-  comment: string;
-  kids: number;
-  adults: number;
-  luggage: number;
-
-  distance: string;
-  distance_unit: string;
-  estimated_time: string;
+  data: TripPageOffer;
 };
 
-export default function TripInfo({
-  pickup,
-  dropoff,
-  pickup_date,
-  pickup_time,
-  vehicle_category_name,
-  vehicle_category_details,
-  recommended_price,
-  flight_number,
-  name_to_hold,
-  comment,
-  distance,
-  distance_unit,
-  estimated_time,
-  kids,
-  adults,
-  luggage,
-}: TripInfoProps) {
+export default function TripInfo({ data }: TripInfoProps) {
+  const {
+    pickup,
+    dropoff,
+    pickup_date,
+    pickup_time,
+    vehicle_category_name,
+    vehicle_category_details,
+    recommended_price,
+    flight_number,
+    name_to_hold,
+    comment,
+    distance,
+    distance_unit,
+    estimated_time,
+    kids,
+    adults,
+    luggage,
+  } = data;
+  
   return (
     <div className="col-start border-Grey-50 h-fit w-full gap-5 rounded-xl border bg-white shadow-md lg:sticky lg:top-0">
       <div className="border-Grey-50 flex-between w-full border-b px-4 py-2">
@@ -114,8 +98,9 @@ export default function TripInfo({
             <Calendar className="text-Grey-400 size-5" />
             <p>
               {pickup_date
-                  ? format(new Date(pickup_date), "dd MMM yyyy")
-                  : "N/A"} {pickup_time}
+                ? format(new Date(pickup_date), "dd MMM yyyy")
+                : "N/A"}{" "}
+              {pickup_time}
             </p>
           </div>
           <div className="flex-start gap-3">

@@ -7,19 +7,18 @@ import {
   DrawerTitle,
   DrawerTrigger,
 } from "@/components/ui/drawer";
+import { extractYear } from "@/helpers/string";
 import { X } from "lucide-react";
-import DynamicSwiper from "@/components/ui/swiper/dynamic-swiper";
-import Image from "next/image";
+// import DynamicSwiper from "@/components/ui/swiper/dynamic-swiper";
+// import Image from "next/image";
 
-const carImages = [
-  "/images/cars/economy.png",
-  "/images/cars/economy.png",
-  "/images/cars/economy.png",
-  "/images/cars/economy.png",
-  "/images/cars/economy.png",
-];
-
-export default function BookAction() {
+export default function BookAction({
+  offer,
+  vehicle_category_details,
+}: {
+  offer: TripOffer;
+  vehicle_category_details: VehicleCategory;
+}) {
   return (
     <Drawer direction="right">
       <DrawerTrigger asChild>
@@ -38,7 +37,7 @@ export default function BookAction() {
           </DrawerTitle>
         </DrawerHeader>
         <div className="col-start h-[90vh] gap-5 overflow-y-auto p-3">
-          <div className="w-full">
+          {/* <div className="w-full">
             <DynamicSwiper
               data={carImages}
               renderSlide={(image: string) => (
@@ -55,14 +54,14 @@ export default function BookAction() {
               className="flex-center size-full"
               customPaginationClassName="absolute bottom-2 left-1/2 -translate-x-1/2 z-10"
             />
-          </div>
+          </div> */}
           <div className="border-Grey-100 flex w-full items-start justify-between rounded-xl border p-4">
             <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
               Total
             </h3>
             <div className="flex flex-col items-end justify-end gap-3">
               <h4 className="text-Grey-900 text-xl font-semibold md:text-2xl">
-                $140
+                ${offer.offer_price}
               </h4>
               <p className="text-Grey-700 text-sm font-normal sm:text-base md:text-lg">
                 Includes all taxes and fees
@@ -73,9 +72,7 @@ export default function BookAction() {
             <h3 className="text-Grey-900 text-lg font-semibold sm:text-xl md:text-2xl">
               Languages driver speaks
             </h3>
-            <div className="flex-start gap-2">
-             English
-            </div>
+            <div className="flex-start gap-2">-</div>
           </div>
           <div className="border-Grey-100 col-start w-full gap-2 rounded-xl border p-4">
             <h3 className="text-Grey-900 text-xl font-semibold md:text-2xl">
@@ -86,7 +83,7 @@ export default function BookAction() {
                 Carrier id
               </p>
               <p className="text-Grey-900 text-base font-bold md:text-lg">
-                1356060
+                {offer.driver}
               </p>
             </div>
           </div>
@@ -99,7 +96,7 @@ export default function BookAction() {
                 Brand
               </p>
               <p className="text-Grey-900 text-base font-bold md:text-lg">
-                Ford
+                {offer.carrier_vehicle_name}
               </p>
             </div>
             <div className="grid w-full grid-cols-2">
@@ -107,35 +104,35 @@ export default function BookAction() {
                 Model
               </p>
               <p className="text-Grey-900 text-base font-bold md:text-lg">
-                Expedition
+                {offer.carrier_vehicle_name}
               </p>
             </div>
             <div className="grid w-full grid-cols-2">
               <p className="text-Grey-500 text-base font-medium md:text-lg">
                 Class
               </p>
-              <p className="text-Grey-900 text-base font-bold md:text-lg">
-                SUV
+              <p className="text-Grey-900 text-base font-bold md:text-lg uppercase">
+                {vehicle_category_details.name}
               </p>
             </div>
             <div className="grid w-full grid-cols-2">
               <p className="text-Grey-500 text-base font-medium md:text-lg">
                 Passengers
               </p>
-              <p className="text-Grey-900 text-base font-bold md:text-lg">6</p>
+              <p className="text-Grey-900 text-base font-bold md:text-lg">{vehicle_category_details.no_of_passengers}</p>
             </div>
             <div className="grid w-full grid-cols-2">
               <p className="text-Grey-500 text-base font-medium md:text-lg">
                 Baggage
               </p>
-              <p className="text-Grey-900 text-base font-bold md:text-lg">5</p>
+              <p className="text-Grey-900 text-base font-bold md:text-lg">{vehicle_category_details.no_of_bags}</p>
             </div>
             <div className="grid w-full grid-cols-2">
               <p className="text-Grey-500 text-base font-medium md:text-lg">
                 Year
               </p>
               <p className="text-Grey-900 text-base font-bold md:text-lg">
-                2024
+                {extractYear(offer.carrier_vehicle_name)}
               </p>
             </div>
             <div className="grid w-full grid-cols-2">
@@ -149,8 +146,8 @@ export default function BookAction() {
           </div>
         </div>
         <div className="border-Grey-100 flex-between w-full border-t px-4 py-4">
-          <h3 className="text-2xl font-bold md:text-4xl">$120</h3>
-          <BaseButton href="/user/my-orders" className="w-fit! px-8 py-3!">
+          <h3 className="text-2xl font-bold md:text-4xl">${offer.offer_price}</h3>
+          <BaseButton disabled className="w-fit! px-8 py-3!">
             Book
           </BaseButton>
         </div>

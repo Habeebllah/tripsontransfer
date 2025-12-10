@@ -7,16 +7,12 @@ import RenderTitle from "./render-title";
 import RenderingAvailableOffers from "./rendering-available-offers";
 
 type AvailableOffersProps = {
-  offers: TripOffer[];
-  offers_count: number;
-  vehicle_category_details: VehicleCategory;
+  data: TripPageOffer;
 };
 
-export default function AvailableOffers({
-  offers,
-  offers_count,
-  vehicle_category_details
-}: AvailableOffersProps) {
+export default function AvailableOffers({ data }: AvailableOffersProps) {
+  const { offers_count } = data;
+
   const [isAwaiting, setIsAwaiting] = useState(true);
 
   useEffect(() => {
@@ -36,7 +32,11 @@ export default function AvailableOffers({
         <CancelAction />
       </div>
       <div className="w-full p-2 md:p-4">
-        {isAwaiting ? <AwaitingLoader /> : <RenderingAvailableOffers offers={offers} vehicle_category_details={vehicle_category_details} />}
+        {isAwaiting ? (
+          <AwaitingLoader />
+        ) : (
+          <RenderingAvailableOffers data={data} />
+        )}
       </div>
     </div>
   );

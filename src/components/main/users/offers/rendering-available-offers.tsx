@@ -6,12 +6,13 @@ import EmptyUI from "@/components/ui/empty-ui/empty-ui";
 import { OFFER_FEATURE_MAP, VEHICLES_OFFERS } from "@/mocks/constants";
 
 export default function RenderingAvailableOffers({
-  offers,
-  vehicle_category_details
+  data,
 }: {
-  offers: TripOffer[];
-  vehicle_category_details: VehicleCategory;
+  data: TripPageOffer;
 }) {
+  const { offers, vehicle_category_details } = data;
+  console.log("🚀 ~ RenderingAvailableOffers ~ offers:", offers);
+
   return (
     <div className="col-start w-full gap-4">
       {offers.length === 0 ? (
@@ -24,7 +25,7 @@ export default function RenderingAvailableOffers({
             key={offer.id}
             className="border-Grey-50 text-Grey-900 grid w-full grid-cols-1 overflow-hidden rounded-2xl border md:grid-cols-2"
           >
-            <div className="flex flex-col items-start justify-start gap-4 md:flex-row px-6">
+            <div className="flex flex-col items-start justify-start gap-4 px-6 md:flex-row">
               {/* <div className="bg-Grey-25 flex-center min-h-32 w-full md:w-[120px] md:py-12">
                 <Image
                   src={offer.car}
@@ -39,7 +40,9 @@ export default function RenderingAvailableOffers({
                   {offer.carrier_vehicle_name}
                 </h3>
                 <div className="flex-start gap-2 text-sm font-bold md:text-base">
-                  <h5 className="text-lg md:text-xl">{vehicle_category_details.name}</h5>
+                  <h5 className="text-lg md:text-xl">
+                    {vehicle_category_details.name}
+                  </h5>
                   <Image src={User} alt="passengers" />
                   <span>x {vehicle_category_details.no_of_passengers}</span>
                   <Image src={BriefCase} alt="icon" />
@@ -67,11 +70,11 @@ export default function RenderingAvailableOffers({
                 {/* <Image src={USA} alt="flag icon" />
               <Image src={Spain} alt="flag icon" /> */}
               </div>
-              <div className="flex w-full items-center justify-between gap-2 md:w-2/4 md:pr-6">
+              <div className="flex w-full items-center justify-between gap-2 md:pr-6">
                 <h4 className="text-Grey-90 text-base font-bold">
                   USD {offer.offer_price}
                 </h4>
-                <BookAction />
+                <BookAction offer={offer} vehicle_category_details={vehicle_category_details} />
               </div>
             </div>
           </div>
