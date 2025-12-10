@@ -46,12 +46,12 @@ export default function MenuDrawer() {
       </DrawerTrigger>
       <DrawerContent
         aria-describedby={undefined}
-        className="max-h-screen min-w-[90%] overflow-x-hidden overflow-y-auto rounded-lg p-0 md:right-8! md:my-auto md:max-h-[90vh] md:min-w-[644px]"
+        className="h-screen min-w-[90%] overflow-x-hidden overflow-y-auto rounded-lg p-0 md:right-8! md:my-auto md:max-h-[90vh] md:min-w-[644px] pb-20 md:pb-0"
       >
         <DrawerHeader className="w-full p-0!">
           <DrawerTitle className="flex-between w-full"></DrawerTitle>
         </DrawerHeader>
-        <div className="grid size-full grid-cols-1 gap-3 p-2 md:grid-cols-[1fr_240px]">
+        <div className="grid size-full grid-cols-1 gap-3 overflow-y-auto p-2 md:grid-cols-[1fr_240px]">
           <div className="col-start gap-3 py-3 md:h-full md:overflow-hidden md:hover:overflow-x-hidden md:hover:overflow-y-auto">
             <h3 className="flex-between w-full text-base font-semibold md:text-lg">
               <span>Core Services</span>

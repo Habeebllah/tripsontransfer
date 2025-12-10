@@ -77,7 +77,7 @@ export default function LanguageModal() {
 
   return (
     <Dialog>
-      <DialogTrigger className="hidden text-base font-semibold md:inline-block">
+      <DialogTrigger className="inline-block text-base font-semibold">
         {currentLocale && (
           <Image
             src={`https://purecatamphetamine.github.io/country-flag-icons/3x2/${

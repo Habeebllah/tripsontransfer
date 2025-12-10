@@ -2,6 +2,7 @@ import SettingsTab from "@/components/main/carriers/settings/settings-tab";
 import CarrierProfileTab from "@/components/main/carriers/settings/tabs/carrier-profile-tab";
 import DocumentsTab from "@/components/main/carriers/settings/tabs/documents-tab";
 import NotificationTab from "@/components/main/carriers/settings/tabs/notification-tab";
+import PaymentTab from "@/components/main/carriers/settings/tabs/payment-tab/payment-tab";
 import PreferredPickupAreasTab from "@/components/main/carriers/settings/tabs/preferred-pickup-areas-tab";
 import ReviewsTab from "@/components/main/carriers/settings/tabs/reviews-tab";
 import SupportTab from "@/components/main/carriers/settings/tabs/support-tab";
@@ -15,11 +16,12 @@ export const metadata: Metadata = {
 };
 
 export default function Page(props: {
-  searchParams: Promise<{ tab?: string }>;
+  searchParams: Promise<{ tab?: string; query?: string }>;
 }) {
-  const { tab } = use(props.searchParams);
+  const { tab, query } = use(props.searchParams);
 
   const currentTab = tab || "carrier-profile";
+  const currentQuery = query || "overview";
 
   const renderTabContent = () => {
     switch (currentTab) {
@@ -31,6 +33,8 @@ export default function Page(props: {
         return <DocumentsTab />;
       case "preferred-pickup-areas":
         return <PreferredPickupAreasTab />;
+      case "payment":
+        return <PaymentTab currentQuery={currentQuery} />;
       case "notification":
         return <NotificationTab />;
       case "reviews":
