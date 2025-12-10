@@ -30,11 +30,12 @@ export const useLegalEntityCarrierForm = () => {
       country: userInfo?.country ?? "",
       state: "",
       city: "",
+      residentialAddress: "",
       fullName: user?.fullname ?? "",
       registrationNumber: "",
       taxIdentificationNumber: "",
       language: "",
-      residentialAddress: "",
+      companyResidentialAddress: "",
     },
   });
 

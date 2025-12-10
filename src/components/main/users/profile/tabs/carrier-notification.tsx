@@ -40,6 +40,18 @@ export default function CarrierNotification() {
           )}
         />
         <Controller
+          name="newRideRequestViaSMS"
+          control={control}
+          render={({ field }) => (
+            <div className="flex-between w-full">
+              <p className="text-Grey-900 text-sm font-medium md:text-base">
+                Receive notification about new ride request by SMS
+              </p>
+              <Switch checked={field.value} onCheckedChange={field.onChange} />
+            </div>
+          )}
+        />
+        <Controller
           name="newRideRequestNearBy"
           control={control}
           render={({ field }) => (

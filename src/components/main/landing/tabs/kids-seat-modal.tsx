@@ -39,13 +39,10 @@ export default function KidsSeatModal({ children }: KidsSeatModalProps) {
     setOpen(false);
   };
 
-  // const totalKids = infant + convertible + booster;
-  // console.log("🚀 ~ KidsSeatModal ~ totalKids:", totalKids);
-
   return (
     <Dialog open={open} onOpenChange={setOpen}>
       <DialogTrigger asChild>{children}</DialogTrigger>
-      <DialogContent className="sm:max-w-[425px]">
+      <DialogContent className="max-h-[89vh] overflow-auto sm:max-w-[425px] p-2! md:p-6!">
         <DialogHeader>
           <DialogTitle className="text-start!">Kids</DialogTitle>
         </DialogHeader>
@@ -53,13 +50,17 @@ export default function KidsSeatModal({ children }: KidsSeatModalProps) {
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
               <Image
-                className="hidden sm:inline-block"
+                className="size-6 md:size-14"
                 src={Infant}
                 alt="Infant carrier"
               />
               <div>
-                <p className="font-medium">Infant carrier</p>
-                <p className="text-sm text-gray-500">Up to 10 kg, 6 months</p>
+                <p className="text-sm font-medium sm:text-base">
+                  Infant carrier
+                </p>
+                <p className="text-xs text-gray-500 sm:text-sm">
+                  Up to 10 kg, 6 months
+                </p>
               </div>
             </div>
             <div className="flex items-center gap-2">
@@ -89,13 +90,17 @@ export default function KidsSeatModal({ children }: KidsSeatModalProps) {
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
               <Image
-                className="hidden sm:inline-block"
+                className="size-6 md:size-14"
                 src={Convertable}
                 alt="Convertible seat"
               />
               <div>
-                <p className="font-medium">Convertible seat</p>
-                <p className="text-sm text-gray-500">9-10 kg, 0-7 years</p>
+                <p className="text-sm font-medium sm:text-base">
+                  Convertible seat
+                </p>
+                <p className="text-xs text-gray-500 sm:text-sm">
+                  9-10 kg, 0-7 years
+                </p>
               </div>
             </div>
             <div className="flex items-center gap-2">
@@ -125,13 +130,15 @@ export default function KidsSeatModal({ children }: KidsSeatModalProps) {
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
               <Image
-                className="hidden sm:inline-block"
+                className="size-6 md:size-14"
                 src={Booster}
                 alt="Booster seat"
               />
               <div>
-                <p className="font-medium">Booster seat</p>
-                <p className="text-sm text-gray-500">22-36 kg, 6-12 years</p>
+                <p className="text-sm font-medium sm:text-base">Booster seat</p>
+                <p className="text-xs text-gray-500 sm:text-sm">
+                  22-36 kg, 6-12 years
+                </p>
               </div>
             </div>
             <div className="flex items-center gap-2">
@@ -158,7 +165,11 @@ export default function KidsSeatModal({ children }: KidsSeatModalProps) {
             </div>
           </div>
         </div>
-        <BaseButton type="button" onClick={handleSave} className="w-full">
+        <BaseButton
+          type="button"
+          onClick={handleSave}
+          className="border-Grey-900! bg-Grey-900! w-full"
+        >
           Done
         </BaseButton>
       </DialogContent>

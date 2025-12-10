@@ -1,11 +1,11 @@
 "use client";
 import { useState } from "react";
 import { ChevronRight } from "lucide-react";
-import { useDocuments } from "./useDocuments";
+import { useDocuments } from "./hooks/use-documents";
 import { DocumentDisplay } from "./document-schema";
 import PendingDocumentModal from "./modals/pending-document-modal";
 import SubmittedDocumentModal from "./modals/submitted-document-modal";
-import RejectedDocumentModal from "./modals/rejected-document-modal"; // Import RejectedDocumentModal
+import RejectedDocumentModal from "./modals/rejected-document-modal";
 import DocumentStatusBadge from "./document-status-badge";
 import ApprovedDocumentModal from "./modals/approved-document-modal";
 
@@ -65,7 +65,12 @@ export default function DocumentsTab() {
 
   return (
     <div className="col-center mx-auto w-full max-w-2xl gap-5">
-      <h2 className="mb-4 text-xl font-semibold text-black">Documents</h2>
+      <div className="col-center mb-4 w-full gap-1">
+        <h2 className="text-xl font-semibold text-black">Documents</h2>
+        <p className="text-Grey-500 text-sm font-normal">
+          Digital Passport (JPG or PNG)
+        </p>
+      </div>
       <div className="w-full space-y-3">
         {documents.map((doc) => (
           <div

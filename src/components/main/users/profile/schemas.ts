@@ -5,15 +5,16 @@ export const AccountInfoSchema = z.object({
   email: z.string().email({ message: "Invalid email address" }),
   phone: z.string().min(1, "Phone number is required"),
   profile_picture: z.any().optional(),
+  residentialAddress: z.string().optional(),
 });
 
 export const VerifyPhoneSchema = z.object({
   phone: z.string().min(1, "Phone number is required"),
-   otp: z
-      .string()
-      .nonempty("OTP is required")
-      .min(6, "OTP must be 6 digits")
-      .max(6, "OTP must be 6 digits"),
+  otp: z
+    .string()
+    .nonempty("OTP is required")
+    .min(6, "OTP must be 6 digits")
+    .max(6, "OTP must be 6 digits"),
 });
 
 export const PassengerNotificationSchema = z.object({
@@ -24,6 +25,7 @@ export const PassengerNotificationSchema = z.object({
 export const CarrierNotificationSchema = z.object({
   newRideRequestViaPush: z.boolean(),
   newRideRequestViaEmail: z.boolean(),
+  newRideRequestViaSMS: z.boolean(),
   newRideRequestNearBy: z.boolean(),
 });
 

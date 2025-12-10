@@ -71,7 +71,7 @@ const IndividualCarrierForm: React.FC = () => {
         render={({ field }) => (
           <SelectField
             name={"city"}
-            label="City of residence "
+            label="City of residence "
             placeholder="Select city"
             options={cityOptions}
             disabled={!selectedState}
@@ -110,7 +110,7 @@ const IndividualCarrierForm: React.FC = () => {
         render={({ field }) => (
           <SelectField
             {...field}
-            label="Languages you speak (For Individuals)."
+            label="Language you speak and understand (For Individuals)."
             placeholder="Select language"
             options={languageOptions}
             className="bg-Grey-10 border-Grey-100 min-h-12 w-full"

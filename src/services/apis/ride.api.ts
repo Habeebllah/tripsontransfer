@@ -20,7 +20,13 @@ export const getAllAvailableRidesApi = async () => {
 };
 
 export const getAllDriverRideOffersApi = async () => {
-  return Api.get<RideDriverMyOfferResponse>("/ride/driver/my-offers/", true);
+  return Api.get<RideDriverMyOfferResponse>("/ride/driver/ride-offers/", true);
+};
+export const getAllDriverHourlyOffersApi = async () => {
+  return Api.get<HourlyDriverMyOfferResponse>("/ride/driver/hourly-offers/", true);
+};
+export const getAllDriverDeliveryOffersApi = async () => {
+  return Api.get<DeliveryDriverMyOfferResponse>("/ride/driver/delivery-offers/", true);
 };
 
 export const getAllRideHourlyRequestsApi = async () => {
@@ -36,7 +42,7 @@ export const getAllTripRequestsApi = async () => {
 };
 
 export const getSingleTripRequestsApi = async (id: string) => {
-  return Api.get<TripRequest>(`/ride/passenger/requests/${id}/`, true);
+  return Api.get<TripPageOffer>(`/ride/passenger/requests/${id}/`, true);
 };
 
 export const getAllAvailableRidesOfferApi = async (id: string) => {

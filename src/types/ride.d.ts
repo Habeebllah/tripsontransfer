@@ -65,7 +65,7 @@ type RideHourlyRequestResponse = ApiResponse & {
 type HourlyRequest = {
   id: number;
   book_id: string;
-
+  passenger: number;
   request_type: "ride" | "hourly" | "delivery";
   status: RideStatus;
   is_instant: boolean;
@@ -294,6 +294,55 @@ type RideOfferDetail = {
   has_armored: boolean;
   has_water: boolean;
   has_disabled: boolean;
+  comment: string;
+  status: RideStatus;
+  created_at: string;
+  updated_at: string;
+};
+
+type DeliveryOfferDetail = {
+  id: number;
+  driver: number;
+  delivery_request: DeliveryRequest;
+  carrier_vehicle: number;
+  carrier_vehicle_name: string;
+  carrier_vehicle_email: string;
+  carrier_vehicle_phone: string;
+  carrier_vehicle_driver: number;
+  offer_price: string;
+  offer_validity: string;
+  has_wifi: boolean;
+  has_ac: boolean;
+  has_charger: boolean;
+  has_armored: boolean;
+  has_water: boolean;
+  has_disabled: boolean;
+  estimated_pickup_time: string;
+  estimated_delivery_time: string;
+  comment: string;
+  status: RideStatus;
+  created_at: string;
+  updated_at: string;
+};
+
+type HourlyOfferDetail = {
+  id: number;
+  driver: number;
+  hourly_request: HourlyRequest;
+  carrier_vehicle: number;
+  carrier_vehicle_name: string;
+  carrier_vehicle_email: string;
+  carrier_vehicle_phone: string;
+  carrier_vehicle_driver: number;
+  offer_price: string;
+  offer_validity: string;
+  has_wifi: boolean;
+  has_ac: boolean;
+  has_charger: boolean;
+  has_armored: boolean;
+  has_water: boolean;
+  has_disabled: boolean;
+  comment: string;
   status: RideStatus;
   created_at: string;
   updated_at: string;
@@ -306,10 +355,24 @@ type RideDriverMyOfferResponse = ApiResponse & {
   results: RideOfferDetail[];
 };
 
+type HourlyDriverMyOfferResponse = ApiResponse & {
+  count: number;
+  next: number | null;
+  previous: number | null;
+  results: HourlyOfferDetail[];
+};
+
+type DeliveryDriverMyOfferResponse = ApiResponse & {
+  count: number;
+  next: number | null;
+  previous: number | null;
+  results: DeliveryOfferDetail[];
+};
+
 type RideOfferRequestPayload = {
   ride_offer_request: number;
   carrier_vehicle: number;
-  carrier_vehicle_driver: number;
+  carrier_vehicle_driver?: number;
   offer_price: string;
   offer_validity: string;
   comment?: string;
@@ -319,4 +382,72 @@ type RideOfferRequestPayload = {
   has_armored?: boolean;
   has_water?: boolean;
   has_disabled?: boolean;
+};
+
+type TripOffer = {
+  id: number;
+  driver: number;
+  driver_email: string;
+  driver_fullname: string;
+  driver_phone: string;
+
+  carrier_vehicle: number;
+  carrier_vehicle_name: string;
+  carrier_vehicle_email: string;
+  carrier_vehicle_phone: string;
+  carrier_vehicle_driver: number | null;
+
+  offer_price: string;
+  offer_validity: string;
+  comment: string | null;
+
+  has_wifi: boolean;
+  has_ac: boolean;
+  has_charger: boolean;
+  has_armored: boolean;
+  has_water: boolean;
+  has_disabled: boolean;
+
+  status: string;
+  created_at: string;
+  updated_at: string;
+};
+
+type TripPageOffer = {
+  id: number;
+  book_id: string;
+  request_type: "ride" | "delivery" | "hourly";
+
+  pickup: string;
+  dropoff: string;
+  pickup_date: string;
+  pickup_time: string;
+  dropoff_date: string;
+  dropoff_time: string;
+
+  status: RideStatus;
+  is_instant: boolean;
+
+  kids: number;
+  adults: number;
+  luggage: number;
+
+  vehicle_category: number;
+  vehicle_category_name: string;
+  vehicle_category_details: VehicleCategory;
+
+  recommended_price: string;
+  flight_number: string;
+  name_to_hold: string;
+  comment: string;
+
+  distance: string;
+  distance_unit: string;
+  estimated_time: string;
+
+  offers_count: number;
+  offers: Offer[];
+
+  created_at: string;
+  updated_at: string;
 };

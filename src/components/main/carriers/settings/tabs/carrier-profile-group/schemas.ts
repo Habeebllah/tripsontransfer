@@ -25,6 +25,9 @@ export const LegalEntityCarrierFormSchema = z.object({
   taxIdentificationNumber: z.string().optional(),
   language: z.string().nonempty("Language is required"),
   residentialAddress: z.string().nonempty("Residential address is required"),
+  companyResidentialAddress: z
+    .string()
+    .nonempty("Company Residential address is required"),
 });
 
 export type CarrierProfileFormSchemaType = z.infer<

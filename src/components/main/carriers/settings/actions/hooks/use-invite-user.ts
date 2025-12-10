@@ -6,7 +6,7 @@ import { showToast } from "@/lib/toast";
 import { handleError } from "@/helpers/status";
 import { createDriverVehicleAction } from "@/lib/actions/carrier.action";
 
-export const useInviteUser = ({ user }: { user: UserProfile }) => {
+export const useInviteUser = ({ user }: { user: CarrierVehicleDriver }) => {
   const [isVehicleModalOpen, setIsVehicleModalOpen] = useState(false);
   const [showModal, setShowModal] = useState(false);
   const form = useForm<InviteUserSchemaType>({
@@ -14,11 +14,14 @@ export const useInviteUser = ({ user }: { user: UserProfile }) => {
     defaultValues: {
       driver: user.id,
       vehicle_id: "",
-      role: "",
-      government_id_card: undefined,
-      letter_of_authorization: undefined,
-      fullname: user.fullname ?? "",
+      fullname: "",
       email: "",
+      role: "",
+      driver_license_front: undefined,
+      driver_license_back: undefined,
+      government_id_card_front: undefined,
+      government_id_card_back: undefined,
+      letter_of_authorization: undefined,
     },
   });
   const { control, handleSubmit, formState, watch, setValue, register } = form;
@@ -41,7 +44,7 @@ export const useInviteUser = ({ user }: { user: UserProfile }) => {
     formData.append("role", values.role);
     formData.append("fullname", values.fullname);
     formData.append("email", values.email);
-    formData.append("government_id_card", values.government_id_card);
+    formData.append("government_id_card", values.government_id_card_front);
     formData.append("letter_of_authorization", values.letter_of_authorization);
 
     try {
