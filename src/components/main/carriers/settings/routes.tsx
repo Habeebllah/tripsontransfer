@@ -32,7 +32,7 @@ export const settingsTabs = [
 
   {
     icon: DollarIcon,
-    query: "#",
+    query: "payment",
     text: "Payment",
   },
   {
