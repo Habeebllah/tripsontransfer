@@ -19,7 +19,11 @@ import VehicleIcon from "@/components/icons/vehicle-icon";
 import React from "react";
 import { Controller } from "react-hook-form";
 
-export default function InviteUserAction({ user }: { user: CarrierVehicleDriver }) {
+export default function InviteUserAction({
+  user,
+}: {
+  user: CarrierVehicleDriver;
+}) {
   const {
     isSubmitting,
     showModal,
@@ -74,7 +78,7 @@ export default function InviteUserAction({ user }: { user: CarrierVehicleDriver 
       >
         <DialogHeader className="border-Grey-50 w-full border-b p-2">
           <DialogTitle className="text-Grey-900 text-start text-xl font-semibold md:text-2xl">
-            Invite User
+            Add Driver
           </DialogTitle>
         </DialogHeader>
         <form
@@ -193,8 +197,18 @@ export default function InviteUserAction({ user }: { user: CarrierVehicleDriver 
           <InputField
             icon={""}
             showIcon={false}
-            label="Email"
-            placeholder="Your email address"
+            label="Driver's Fullname"
+            placeholder="Enter driver's fullname"
+            type="text"
+            {...register("fullname")}
+            errorMessage={errors.fullname}
+            required
+          />
+          <InputField
+            icon={""}
+            showIcon={false}
+            label="Driver's Email"
+            placeholder="Enter driver's email address"
             type="email"
             {...register("email")}
             errorMessage={errors.email}
@@ -236,19 +250,22 @@ export default function InviteUserAction({ user }: { user: CarrierVehicleDriver 
           </div>
 
           <div className="col-start my-6 w-full gap-2">
-            <label htmlFor="government_id_card">
-              Front image of government ID card
+            <label
+              className="text-Grey-900 text-sm font-medium"
+              htmlFor="driver_license_front"
+            >
+              Driver’s Front Driver License
             </label>
 
             <input
-              id="government_id_card_input"
+              id="driver_license_front"
               type="file"
-              accept="image/*"
+              accept="image/jpg, image/jpeg, image/png"
               className="hidden"
               onChange={(e) => {
                 const file = e.target.files?.[0];
                 if (file) {
-                  setValue("government_id_card", file);
+                  setValue("driver_license_front", file);
                 }
               }}
             />
@@ -256,7 +273,7 @@ export default function InviteUserAction({ user }: { user: CarrierVehicleDriver 
             <button
               type="button"
               onClick={() =>
-                document.getElementById("government_id_card_input")?.click()
+                document.getElementById("driver_license_front")?.click()
               }
               className="bg-Grey-10 border-Grey-100 flex-start h-12 w-full cursor-pointer gap-2 rounded-lg border p-1"
             >
@@ -266,28 +283,176 @@ export default function InviteUserAction({ user }: { user: CarrierVehicleDriver 
               </div>
 
               <span className="text-Grey-300 text-sm font-normal md:text-base">
-                {watch("government_id_card")
-                  ? watch("government_id_card")?.name
+                {watch("driver_license_front")
+                  ? watch("driver_license_front")?.name
                   : "or drop file"}
               </span>
             </button>
 
-            {errors.government_id_card && (
+            {errors.driver_license_front && (
               <p className="text-xs text-red-500">
-                {String(errors.government_id_card?.message || "")}
+                {String(errors.driver_license_front?.message || "")}
               </p>
             )}
           </div>
 
           <div className="col-start my-6 w-full gap-2">
-            <label htmlFor="letter_of_authorization">
-              Image of letter of authorization
+            <label
+              className="text-Grey-900 text-sm font-medium"
+              htmlFor="driver_license_back"
+            >
+              Driver’s Back Driver License
+            </label>
+
+            <input
+              id="driver_license_back"
+              type="file"
+              accept="image/jpg, image/jpeg, image/png"
+              className="hidden"
+              onChange={(e) => {
+                const file = e.target.files?.[0];
+                if (file) {
+                  setValue("driver_license_back", file);
+                }
+              }}
+            />
+
+            <button
+              type="button"
+              onClick={() =>
+                document.getElementById("driver_license_back")?.click()
+              }
+              className="bg-Grey-10 border-Grey-100 flex-start h-12 w-full cursor-pointer gap-2 rounded-lg border p-1"
+            >
+              <div className="flex-start bg-Grey-50 border-Grey-50 gap-2 rounded-lg border px-4 py-1.5 text-sm font-medium">
+                <Upload />
+                <span>Upload Files</span>
+              </div>
+
+              <span className="text-Grey-300 text-sm font-normal md:text-base">
+                {watch("driver_license_back")
+                  ? watch("driver_license_back")?.name
+                  : "or drop file"}
+              </span>
+            </button>
+
+            {errors.driver_license_back && (
+              <p className="text-xs text-red-500">
+                {String(errors.driver_license_back?.message || "")}
+              </p>
+            )}
+          </div>
+
+          <div className="col-start my-6 w-full gap-2">
+            <label
+              className="text-Grey-900 text-sm font-medium"
+              htmlFor="government_id_card_front"
+            >
+              Vehicle Owner’s Front-view of Government Issued ID Card
+            </label>
+
+            <input
+              id="government_id_card_front_input"
+              type="file"
+              accept="image/jpg, image/jpeg, image/png"
+              className="hidden"
+              onChange={(e) => {
+                const file = e.target.files?.[0];
+                if (file) {
+                  setValue("government_id_card_front", file);
+                }
+              }}
+            />
+
+            <button
+              type="button"
+              onClick={() =>
+                document
+                  .getElementById("government_id_card_front_input")
+                  ?.click()
+              }
+              className="bg-Grey-10 border-Grey-100 flex-start h-12 w-full cursor-pointer gap-2 rounded-lg border p-1"
+            >
+              <div className="flex-start bg-Grey-50 border-Grey-50 gap-2 rounded-lg border px-4 py-1.5 text-sm font-medium">
+                <Upload />
+                <span>Upload Files</span>
+              </div>
+
+              <span className="text-Grey-300 text-sm font-normal md:text-base">
+                {watch("government_id_card_front")
+                  ? watch("government_id_card_front")?.name
+                  : "or drop file"}
+              </span>
+            </button>
+
+            {errors.government_id_card_front && (
+              <p className="text-xs text-red-500">
+                {String(errors.government_id_card_front?.message || "")}
+              </p>
+            )}
+          </div>
+
+          <div className="col-start my-6 w-full gap-2">
+            <label
+              className="text-Grey-900 text-sm font-medium"
+              htmlFor="government_id_card_back"
+            >
+              Vehicle Owner’s Back-view of Government Issued ID Card
+            </label>
+
+            <input
+              id="government_id_card_back_input"
+              type="file"
+              accept="image/jpg, image/jpeg, image/png"
+              className="hidden"
+              onChange={(e) => {
+                const file = e.target.files?.[0];
+                if (file) {
+                  setValue("government_id_card_back", file);
+                }
+              }}
+            />
+
+            <button
+              type="button"
+              onClick={() =>
+                document
+                  .getElementById("government_id_card_back_input")
+                  ?.click()
+              }
+              className="bg-Grey-10 border-Grey-100 flex-start h-12 w-full cursor-pointer gap-2 rounded-lg border p-1"
+            >
+              <div className="flex-start bg-Grey-50 border-Grey-50 gap-2 rounded-lg border px-4 py-1.5 text-sm font-medium">
+                <Upload />
+                <span>Upload Files</span>
+              </div>
+
+              <span className="text-Grey-300 text-sm font-normal md:text-base">
+                {watch("government_id_card_back")
+                  ? watch("government_id_card_back")?.name
+                  : "or drop file"}
+              </span>
+            </button>
+
+            {errors.government_id_card_back && (
+              <p className="text-xs text-red-500">
+                {String(errors.government_id_card_back?.message || "")}
+              </p>
+            )}
+          </div>
+
+          <div className="col-start my-6 w-full gap-2">
+            <label
+              className="text-Grey-900 text-sm font-medium"
+              htmlFor="letter_of_authorization"
+            >
+              Vehicle Owner’s letter of Authorization /Consent to the use
             </label>
 
             <input
               id="letter_of_authorization_input"
               type="file"
-              accept="image/*"
+              accept="image/jpg, image/jpeg, image/png"
               className="hidden"
               onChange={(e) => {
                 const file = e.target.files?.[0];

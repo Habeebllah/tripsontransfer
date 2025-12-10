@@ -1,4 +1,3 @@
-import { Search } from "lucide-react";
 import InviteUserAction from "../actions/invite-user-action";
 import { getVehicleDriverApi } from "@/services/apis/carrier.api";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
@@ -6,7 +5,6 @@ import EmptyUI from "@/components/ui/empty-ui/empty-ui";
 
 export default async function UsersTab() {
   const rsp = await getVehicleDriverApi();
-  console.log("🚀 ~ UsersTab ~ rsp:", rsp);
 
   if (!rsp.ok) {
     const code = rsp.body.code;
@@ -34,7 +32,7 @@ export default async function UsersTab() {
   return (
     <div className="col-center gap-5">
       <h2 className="text-xl font-semibold text-black">Users</h2>
-      <div className="relative w-full py-3">
+      {/* <div className="relative w-full py-3">
         <Search className="text-muted-foreground absolute top-[40%] left-[2%] h-4 w-4" />
         <input
           type="text"
@@ -45,7 +43,7 @@ export default async function UsersTab() {
           //   setSearchTerm(e.target.value)
           // }
         />
-      </div>
+      </div> */}
       {drivers.length === 0 ? (
         <div className="w-full rounded-lg bg-white">
           <EmptyUI content="No driver yet" />

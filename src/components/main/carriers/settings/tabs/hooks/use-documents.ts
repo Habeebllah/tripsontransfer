@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { DocumentDisplay } from "./document-schema";
+import { DocumentDisplay } from "../document-schema";
 
 const mockDocuments: DocumentDisplay[] = [
   { id: "1", name: "Selfie with your drivers license", status: "Pending" },
@@ -7,7 +7,7 @@ const mockDocuments: DocumentDisplay[] = [
   { id: "3", name: "Front view of your driver license", status: "Verified" },
   { id: "4", name: "Backview of your driver license", status: "Verified" },
   { id: "5", name: "Vehicle registration certificate", status: "Verified" },
-  { id: "6", name: "Insurance", status: "Pending" },
+  { id: "6", name: "Vehicle's Insurance", status: "Pending" },
   {
     id: "7",
     name: "Transportation license (according to law and regulations in your country)",

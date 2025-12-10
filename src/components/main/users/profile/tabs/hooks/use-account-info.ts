@@ -8,7 +8,7 @@ import { useRouter } from "next/navigation";
 
 export default function useAccountInfo({ user }: { user: UserProfile | null }) {
   const { refresh } = useRouter();
-  const { register, handleSubmit, formState, control, setValue } =
+  const { register, handleSubmit, formState, control, setValue, watch } =
     useForm<AccountInfoSchemaType>({
       resolver: zodResolver(AccountInfoSchema),
       defaultValues: {
@@ -16,6 +16,7 @@ export default function useAccountInfo({ user }: { user: UserProfile | null }) {
         email: (user && user.email) ?? "",
         phone: (user && user.phone) ?? "",
         profile_picture: undefined,
+        residentialAddress: "",
       },
     });
 
@@ -50,5 +51,6 @@ export default function useAccountInfo({ user }: { user: UserProfile | null }) {
     formState,
     control,
     setValue,
+    watch,
   };
 }

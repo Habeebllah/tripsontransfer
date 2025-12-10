@@ -11,12 +11,14 @@ import { useAuthentication } from "@/context/authenticaion-context";
 import { useRef, useState } from "react";
 import Image from "next/image";
 import VerifyPhoneNumber from "./actions/verify-phone-number";
+import AutocompleteInputField from "@/components/ui/form/autocomplete-input-field";
 
 export default function AccountInfoForm() {
   const { user } = useAuthentication();
-  const { register, onSubmit, formState, control, setValue } = useAccountInfo({
-    user,
-  });
+  const { register, onSubmit, formState, control, setValue, watch } =
+    useAccountInfo({
+      user,
+    });
   const { errors, isSubmitting } = formState;
   const fileInputRef = useRef<HTMLInputElement>(null);
   const [selectedImage, setSelectedImage] = useState<string | null>(
@@ -61,7 +63,7 @@ export default function AccountInfoForm() {
           )}
           <input
             type="file"
-            accept="image/*"
+            accept="image/jpg, image/jpeg, image/png"
             ref={fileInputRef}
             onChange={handleFileChange}
             className="hidden"
@@ -75,7 +77,7 @@ export default function AccountInfoForm() {
           Upload profile picture
         </BaseButton>
         <p className="text-Grey-300 text-xs font-normal">
-          (100X100) JPG, GIF or PNG. 1MB Max.
+          (100X100) JPG, PNG. 1MB Max.
         </p>
       </div>
       <InputField
@@ -102,7 +104,7 @@ export default function AccountInfoForm() {
         <label className="text-Grey-900 text-sm font-medium">
           Phone Number
         </label>
-        <div className="border-Grey-100 bg-Grey-10 has-[input:focus]:border-Primary-500 flex w-full items-center rounded-lg relative">
+        <div className="border-Grey-100 bg-Grey-10 has-[input:focus]:border-Primary-500 relative flex w-full items-center rounded-lg">
           <VerifyPhoneNumber
             isVerified={user ? user.phoneverification : false}
             phone={user ? user.phone : ""}
@@ -126,6 +128,18 @@ export default function AccountInfoForm() {
           />
         </div>
       </div>
+      <AutocompleteInputField
+        icon={"/svgs/location.svg"}
+        label={"Residence Address"}
+        placeholder={"search address"}
+        name="residentialAddress"
+        register={register("residentialAddress")}
+        setValue={setValue}
+        watch={watch}
+        errorMessage={errors.residentialAddress}
+        inputClassName="!pr-0"
+        className="w-full"
+      />
       <div className="flex w-full items-end justify-end">
         <SubmitButton
           isSubmitting={isSubmitting}

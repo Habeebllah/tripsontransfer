@@ -69,12 +69,15 @@ const PendingDocumentModal = ({
                 {" "}
                 No photo added, click here to upload
               </p>
+              <p className="text-Grey-300 text-xs font-normal mt-4">
+                (100X100) JPG, PNG. 1MB Max.
+              </p>
               <Input
                 id="file-upload"
                 type="file"
                 className="hidden"
                 onChange={handleFileChange}
-                accept="image/*"
+                accept="image/jpg, image/jpeg, image/png"
               />
             </label>
           ) : (

@@ -358,7 +358,7 @@ export default function AddVehicleForm() {
         <label className="text-sm font-semibold">
           Default options{" "}
           <span className="text-Grey-500 text-xs">
-            (select the items u can offers)
+            (select the items you can offers)
           </span>
         </label>
         <div className="mt-4 grid grid-cols-3 gap-2 sm:grid-cols-6 sm:gap-4">

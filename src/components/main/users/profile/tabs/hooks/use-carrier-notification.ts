@@ -12,6 +12,7 @@ export function useCarrierNotification() {
     defaultValues: {
       newRideRequestViaPush: false,
       newRideRequestViaEmail: true,
+      newRideRequestViaSMS: true,
       newRideRequestNearBy: true,
     },
   });

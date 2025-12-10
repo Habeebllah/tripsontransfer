@@ -49,6 +49,13 @@ export const getVehicleDriverApi = async () => {
   );
 };
 
+export const getPreferredPickupAreasApi = async () => {
+  return Api.get<CarrierPreferredPickupAreaResponse>(
+    `/carrier/preferred-pickup-areas/`,
+    true,
+  );
+};
+
 export const createVehicleApi = async (body: CarrierVehiclePayload) => {
   return Api.post<CarrierVehiclePayload, CarrierVehicleList>(
     "/carrier/vehicles/create/",
@@ -73,6 +80,15 @@ export const createVehiclePicturesApi = async (id: string, body: FormData) => {
   );
 };
 
+export const createCarrierPreferredPickupApi = async (
+  body: CarrierPreferredPickupAreaPayload,
+) => {
+  return Api.post<
+    CarrierPreferredPickupAreaPayload,
+    CarrierPreferredPickupArea
+  >("/carrier/preferred-pickup-areas/create/", body, true);
+};
+
 export const pickVehicleDefaultPicturesApi = async (
   id: string,
   picture_id: string,
@@ -95,6 +111,16 @@ export const updateDriverVehicleApi = async (
   );
 };
 
+export const updatePreferredPickUpAreaApi = async (
+  id: string,
+  body: CarrierPreferredPickupAreaPayload,
+) => {
+  return Api.patch<
+    CarrierPreferredPickupAreaPayload,
+    CarrierPreferredPickupArea
+  >(`/carrier/preferred-pickup-areas/${id}/update/`, body, true);
+};
+
 export const updateVehicleApi = async (
   id: string,
   body: CarrierVehiclePayload,
@@ -109,6 +135,14 @@ export const updateVehicleApi = async (
 export const deleteDriverVehicleApi = async (id: string) => {
   return Api.delete<{ id: string }, ApiResponse>(
     `/carrier/drivers/${id}/delete/`,
+    { id },
+    true,
+  );
+};
+
+export const deletePreferredPickUpAreaApi = async (id: string) => {
+  return Api.delete<{ id: string }, CarrierPreferredPickupArea>(
+    `/carrier/preferred-pickup-areas/${id}/delete/`,
     { id },
     true,
   );

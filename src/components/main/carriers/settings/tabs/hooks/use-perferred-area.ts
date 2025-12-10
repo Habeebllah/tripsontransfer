@@ -1,14 +1,11 @@
 /* eslint-disable react-hooks/exhaustive-deps */
 import { useApplication } from "@/context/application-context";
+import { handleSuccess } from "@/helpers/status";
+import { createCarrierPreferredPickupAction } from "@/lib/actions/carrier.action";
 import { showToast } from "@/lib/toast";
 import { zodResolver } from "@hookform/resolvers/zod";
-import {
-  Country,
-  State,
-  City,
-  IState,
-  ICity,
-} from "country-state-city";
+import { Country, State, City, IState, ICity } from "country-state-city";
+import { useRouter } from "next/navigation";
 import { useState, useEffect } from "react";
 import { useForm } from "react-hook-form";
 import * as z from "zod/v3";
@@ -24,7 +21,9 @@ type PreferredPickupAreasFormValues = z.infer<
 >;
 
 export default function usePreferredArea() {
+  const { refresh } = useRouter();
   const { userInfo } = useApplication();
+  const [openModal, setOpenModal] = useState(false);
 
   const {
     control,
@@ -60,7 +59,7 @@ export default function usePreferredArea() {
     }
 
     const states: IState[] = State.getStatesOfCountry(selectedCountry).sort(
-      (a, b) => a.name.localeCompare(b.name)
+      (a, b) => a.name.localeCompare(b.name),
     );
 
     setAvailableStates(states);
@@ -78,7 +77,7 @@ export default function usePreferredArea() {
 
     const cities: ICity[] = City.getCitiesOfState(
       selectedCountry,
-      selectedState
+      selectedState,
     ).sort((a, b) => a.name.localeCompare(b.name));
 
     setAvailableCities(cities);
@@ -86,9 +85,7 @@ export default function usePreferredArea() {
     // keep only valid cities
     setValue(
       "cities",
-      (selectedCities || []).filter((c) =>
-        cities.some((ct) => ct.name === c)
-      )
+      (selectedCities || []).filter((c) => cities.some((ct) => ct.name === c)),
     );
   }, [selectedCountry, selectedState]);
 
@@ -96,7 +93,7 @@ export default function usePreferredArea() {
   const handleRemoveCity = (cityToRemove: string) => {
     setValue(
       "cities",
-      selectedCities?.filter((c) => c !== cityToRemove)
+      selectedCities?.filter((c) => c !== cityToRemove),
     );
   };
 
@@ -120,10 +117,30 @@ export default function usePreferredArea() {
     value: city.name,
   }));
 
-  /** SUBMIT HANDLER */
-  const onSubmit = (data: PreferredPickupAreasFormValues) => {
-    showToast("Submitted!");
-    console.log("Form Data:", data);
+  const onSubmit = async (data: PreferredPickupAreasFormValues) => {
+    try {
+      const payload: CarrierPreferredPickupAreaPayload = {
+        country: data.country,
+        state: data.state,
+        cities: Object.fromEntries((data.cities ?? []).map((c, i) => [i, c])),
+      };
+
+      const response = await createCarrierPreferredPickupAction(payload);
+
+      if (response.error) {
+        showToast(response.message, "error");
+      } else {
+        handleSuccess(response.message);
+        setOpenModal(false);
+        refresh();
+      }
+    } catch (error: unknown) {
+      let errorMessage = "Something went wrong";
+      if (error instanceof Error) {
+        errorMessage = error.message;
+      }
+      showToast(errorMessage, "error");
+    }
   };
 
   return {
@@ -141,5 +158,7 @@ export default function usePreferredArea() {
     cityOptions,
 
     handleRemoveCity,
+    openModal,
+    setOpenModal,
   };
 }

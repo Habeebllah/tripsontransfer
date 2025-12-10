@@ -64,14 +64,13 @@ const LegalEntityCarrierForm: React.FC = () => {
         )}
       />
 
-      {/* CITY */}
       <Controller
         name="city"
         control={control}
         render={({ field }) => (
           <SelectField
             name={"city"}
-            label="City of residence "
+            label="City of residence "
             placeholder="Select city"
             options={cityOptions}
             disabled={!selectedState}
@@ -86,17 +85,29 @@ const LegalEntityCarrierForm: React.FC = () => {
       <InputField
         icon={""}
         showIcon={false}
-        label="Your full name"
-        placeholder="Enter your full name as on your id"
+        label="Account handler's full name"
+        placeholder="Enter full name as on your id"
         type="text"
         {...register("fullName")}
         errorMessage={errors.fullName}
         className="w-full"
       />
+      <AutocompleteInputField
+        icon={"/svgs/location.svg"}
+        label={"Account handler's residential address"}
+        placeholder={"search address"}
+        name="residentialAddress"
+        register={register("residentialAddress")}
+        setValue={setValue}
+        watch={watch}
+        errorMessage={errors.residentialAddress}
+        inputClassName="!pr-0"
+        className="w-full"
+      />
       <InputField
         icon={""}
         showIcon={false}
-        label="Registration number of company's business"
+        label="Company's business registration number"
         placeholder="Enter your registration number"
         type="text"
         {...register("registrationNumber")}
@@ -106,7 +117,7 @@ const LegalEntityCarrierForm: React.FC = () => {
       <InputField
         icon={""}
         showIcon={false}
-        label="Tax identification number of company"
+        label="Company's Tax identification number"
         placeholder="Enter your tax id number (Optional)"
         type="text"
         {...register("taxIdentificationNumber")}
@@ -119,7 +130,7 @@ const LegalEntityCarrierForm: React.FC = () => {
         render={({ field }) => (
           <SelectField
             {...field}
-            label="Languages you speak & understand"
+            label="Language you speak & understand"
             placeholder="Select language"
             options={languageOptions}
             className="bg-Grey-10 border-Grey-100 min-h-12 w-full"
@@ -129,13 +140,13 @@ const LegalEntityCarrierForm: React.FC = () => {
       />
       <AutocompleteInputField
         icon={"/svgs/location.svg"}
-        label={"Your company's residential address"}
+        label={"Company's residential address"}
         placeholder={"search address"}
-        name="residentialAddress"
-        register={register("residentialAddress")}
+        name="companyResidentialAddress"
+        register={register("companyResidentialAddress")}
         setValue={setValue}
         watch={watch}
-        errorMessage={errors.residentialAddress}
+        errorMessage={errors.companyResidentialAddress}
         inputClassName="!pr-0"
         className="w-full"
       />

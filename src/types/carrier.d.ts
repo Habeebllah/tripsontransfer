@@ -249,3 +249,27 @@ type AllAvailableRidesResponse = ApiResponse & {
   previous: number | null;
   results: RideOffer[];
 };
+
+type CarrierPreferredPickupAreaPayload = {
+  country: string;
+  state: string;
+  cities: Record<number, string>;
+};
+
+type CarrierPreferredPickupArea = {
+  id: number;
+  carrier: number;
+  carrier_email: string;
+  country: string;
+  state: string;
+  cities: Record<number, string>;
+  created_at: string;
+  updated_at: string;
+};
+
+type CarrierPreferredPickupAreaResponse = ApiResponse & {
+  count: number;
+  next: number | null;
+  previous: number | null;
+  results: CarrierPreferredPickupArea[];
+};

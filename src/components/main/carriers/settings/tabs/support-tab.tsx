@@ -20,7 +20,7 @@ export default function SupportTab() {
           </li>
         </ul>
         <nav className="col-start mt-4 gap-2 md:mt-0">
-          <h6 className="text-xs font-medium md:hidden">
+          <h6 className="text-xs font-medium">
             Connect with us on our social
           </h6>
           <div className="flex flex-wrap gap-2">

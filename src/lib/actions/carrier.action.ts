@@ -1,14 +1,17 @@
 "use server";
 
 import {
+  createCarrierPreferredPickupApi,
   createDriverVehicleApi,
   createVehicleApi,
   createVehiclePicturesApi,
   deleteDriverPictureApi,
   deleteDriverVehicleApi,
+  deletePreferredPickUpAreaApi,
   deleteVehicleApi,
   pickVehicleDefaultPicturesApi,
   updateDriverVehicleApi,
+  updatePreferredPickUpAreaApi,
   updateVehicleApi,
 } from "@/services/apis/carrier.api";
 
@@ -81,6 +84,34 @@ export const createVehiclePicturesAction = async (
     return {
       error: false,
       message: "Vehicle Photo Created Successfully!",
+      data: rsp.body,
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
+
+export const createCarrierPreferredPickupAction = async (
+  body: CarrierPreferredPickupAreaPayload,
+) => {
+  try {
+    const rsp = await createCarrierPreferredPickupApi(body);
+
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+
+    return {
+      error: false,
+      message: "Preferred Pickup Area Saved Successfully!",
       data: rsp.body,
     };
   } catch (error) {
@@ -180,6 +211,35 @@ export const editDriverVehicleAction = async (
   }
 };
 
+export const editCarrierPreferredPickupAction = async (
+  id: string,
+  body: CarrierPreferredPickupAreaPayload,
+) => {
+  try {
+    const rsp = await updatePreferredPickUpAreaApi(id, body);
+
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+
+    return {
+      error: false,
+      message: "Preferred Pickup Area Updated Successfully!",
+      data: rsp.body,
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
+
 export const deleteVehicleAction = async (id: string) => {
   try {
     const rsp = await deleteVehicleApi(id);
@@ -246,6 +306,33 @@ export const deleteDriverPictureAction = async (id: string) => {
     return {
       error: false,
       message: "Vehicle Deleted Successfully!",
+      data: rsp.body,
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
+
+export const deletePreferredPickupAreaAction = async (id: string) => {
+  try {
+    const rsp = await deletePreferredPickUpAreaApi(id);
+    console.log("🚀 ~ deletePreferredPickupAreaAction ~ rsp:", rsp)
+
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: "Something went wrong",
+      };
+    }
+
+    return {
+      error: false,
+      message: "Preferred Area Deleted Successfully!",
       data: rsp.body,
     };
   } catch (error) {
