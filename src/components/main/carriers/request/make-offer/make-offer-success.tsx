@@ -42,7 +42,7 @@ export default function MakeOfferSuccess({
           </div>
           <DialogClose asChild>
             <BaseButton
-              href={`/carrier/request`}
+              href={`/carrier/request?tab=my-request-offer`}
               className="bg-Grey-900! hover:bg-Grey-90!"
             >
               Done

@@ -286,7 +286,7 @@ export default function MakeOfferForm({
                       key={user.id}
                       type="button"
                       onClick={() => {
-                        field.onChange(String(user.carrier_vehicle));
+                        field.onChange(String(user.id));
                         setIsDriverModalOpen(false);
                       }}
                       className="w-full space-y-3 px-4"

@@ -16,7 +16,9 @@ import Image from "next/image";
 import KidSeat from "/public/svgs/kid-seat.svg";
 import Chat from "/public/svgs/chat.svg";
 import { formattedShortDate, formatTime } from "@/helpers/date";
-import useTimeLeft from "@/hooks/use-time-left";
+import useTimeLeft, {
+  parseOfferValidityToSeconds,
+} from "@/hooks/use-time-left";
 
 export default function ViewRequestDetailAction({
   data,
@@ -34,7 +36,7 @@ export default function ViewRequestDetailAction({
   } = data;
 
   const { timeLeft, formatTime: formatCountDownTime } = useTimeLeft(
-    Number(offer_validity),
+    parseOfferValidityToSeconds(offer_validity),
   );
 
   const {
@@ -53,6 +55,7 @@ export default function ViewRequestDetailAction({
     adults,
     kids,
     comment,
+    vehicle_category_name,
   } = ride_offer_request;
 
   return (
@@ -131,7 +134,7 @@ export default function ViewRequestDetailAction({
               Transport types
             </h4>
             <span className="bg-Aqua-0 border-Aqua-25 rounded-full border px-4 py-2 text-xs font-semibold">
-              {carrier_vehicle_name}
+              {vehicle_category_name}
             </span>
           </div>
           <div className="flex-start gap-3">
@@ -147,17 +150,17 @@ export default function ViewRequestDetailAction({
           <div className="flex-start gap-3">
             <Luggage className="text-Grey-400 size-5" />
 
-            <p>Luggage {luggage}</p>
+            <p>Luggage {luggage ?? "-"}</p>
           </div>
           <div className="flex-start gap-3">
             <PlaneLanding className="text-Grey-400 size-5" />
 
-            <p>{flight_number}</p>
+            <p>{flight_number ?? "-"}</p>
           </div>
           <div className="flex-start gap-3">
             <Image className="size-5" src={Chat} alt="chat seat" />
 
-            <p>{comment}</p>
+            <p>{comment ?? "-"}</p>
           </div>
 
           {/* New UI element */}
@@ -169,7 +172,6 @@ export default function ViewRequestDetailAction({
 
           <div className="border-Grey-100 w-full rounded-lg border p-4">
             <div className="flex items-center gap-4">
-              {/* <div className="bg-Grey-50 size-[100px] rounded-md"></div> */}
               <div className="col-start gap-3">
                 <h5 className="text-Grey-900 text-lg font-semibold">
                   {carrier_vehicle_name}
@@ -184,13 +186,15 @@ export default function ViewRequestDetailAction({
                   </span>
                 </div>
                 <div className="flex-start gap-3">
-                  <p className="text-sm font-semibold md:text-base">Comfort</p>
+                  <p className="text-sm font-semibold md:text-base">
+                    {vehicle_category_name}
+                  </p>
                   <div className="flex-start gap-1">
-                    <Users className="size-4" fill="#000" />
+                    <Users className="size-4" />
                     <p className="text-sm font-medium">X {passenger}</p>
                   </div>
                   <div className="flex-start gap-1">
-                    <Luggage className="size-4" fill="#000" />
+                    <Luggage className="size-4" />
                     <p className="text-sm font-semibold md:text-base">
                       X {luggage}
                     </p>

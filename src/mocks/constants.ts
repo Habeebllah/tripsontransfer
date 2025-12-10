@@ -271,15 +271,24 @@ export const LIMITED_TIME_OFFERS = [
 
 export const CARRIER_TAB_FILTERS = [
   {
-    tab: "new-request",
+    tab: "ride_offer",
     text: "Ride/Km",
   },
   {
-    tab: "hourly-request",
+    tab: "hourly_ride",
     text: "Ride/Hr",
   },
   {
-    tab: "delivery-request",
+    tab: "delivery",
     text: "Delivery/Kg",
   },
 ];
+
+export const OFFER_FEATURE_MAP: Record<string, keyof TripOffer> = {
+  wifi: "has_wifi",
+  water: "has_water",
+  charger: "has_charger",
+  disabled: "has_disabled",
+  armored: "has_armored",
+  ac: "has_ac",
+};

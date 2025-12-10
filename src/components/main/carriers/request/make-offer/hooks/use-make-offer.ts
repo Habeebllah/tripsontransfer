@@ -33,7 +33,6 @@ export default function useMakeOffer({ id }: { id: number }) {
   const selectedDriverId = watch("carrier_vehicle_driver");
 
   const onSubmit = async (data: MakeOfferSchemaType) => {
-    console.log(data);
 
     try {
       const payload: RideOfferRequestPayload = {

@@ -30,3 +30,23 @@ export default function useTimeLeft(time?: number) {
     formatTime,
   };
 }
+
+export function parseOfferValidityToSeconds(validity: string) {
+  const [amountStr, unit] = validity.split(" "); // e.g., ["2", "hours"]
+  const amount = Number(amountStr);
+  if (isNaN(amount)) return 0;
+
+  switch (unit) {
+    case "minute":
+    case "minutes":
+      return amount * 60;
+    case "hour":
+    case "hours":
+      return amount * 60 * 60;
+    case "day":
+    case "days":
+      return amount * 24 * 60 * 60;
+    default:
+      return 0;
+  }
+}
