@@ -1,5 +1,4 @@
 import AccountInfo from "@/components/main/users/profile/tabs/account-info/account-info";
-import CarrierNotification from "@/components/main/users/profile/tabs/carrier-notification";
 import DeleteAccount from "@/components/main/users/profile/tabs/delete-account";
 import PassengerNotification from "@/components/main/users/profile/tabs/passenger-notification";
 import { Metadata } from "next";
@@ -20,7 +19,7 @@ export default function page() {
             <AccountInfo />
             <div className="col-start w-full gap-5">
               <PassengerNotification />
-              <CarrierNotification />
+              {/* <CarrierNotification /> */}
               <DeleteAccount />
             </div>
           </div>
