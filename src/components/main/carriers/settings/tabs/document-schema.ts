@@ -1,11 +1,12 @@
 import { z } from "zod";
 
 export const documentUploadSchema = z.object({
+  digitalPassportPhoto: z.string().nullable(),
   selfieWithDriversLicense: z.string().nullable(),
   vehicleRegistrationCertificate: z.string().nullable(),
   frontDriverLicenseImage: z.string().nullable(),
   backDriverLicenseImage: z.string().nullable(),
-  insurance: z.string().nullable(),
+  insuranceVehicle: z.string().nullable(),
   transportationLicense: z.string().nullable(),
 });
 
@@ -23,6 +24,7 @@ export const DocumentDisplaySchema = z.object({
   id: z.string(),
   name: z.string(),
   status: DocumentStatusSchema,
+  type: z.enum(["image", "file"]).optional(),
 });
 
 export type DocumentDisplay = z.infer<typeof DocumentDisplaySchema>;
