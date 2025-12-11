@@ -321,7 +321,7 @@ export default function MakeOfferForm({
         {VEHICLES_OFFERS.map((feature) => (
           <Controller
             key={feature.value}
-            name={feature.value as MAKE_VEHICLE_OFFERS}
+            name={`has_${feature.value}` as MAKE_VEHICLE_OFFERS}
             control={control}
             render={({ field }) => (
               <button

@@ -32,7 +32,7 @@ export default function ViewDeliveryRequestDetailAction({
     created_at,
   } = data;
 
-  const { timeLeft, formatTime: formatCountDownTime } = useTimeLeft(
+  const { timeLeft, formatCountDownTime } = useTimeLeft(
     parseOfferValidityToSeconds(offer_validity),
   );
 

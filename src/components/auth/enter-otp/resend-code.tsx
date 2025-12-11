@@ -12,7 +12,11 @@ export default function ResendCode({
   phoneNumber: string;
   resetOtpForm: () => void;
 }) {
-  const { timeLeft, setTimeLeft, formatTime } = useTimeLeft(120);
+  const {
+    timeLeft,
+    setTimeLeft,
+    formatCountDownTime: formatTime,
+  } = useTimeLeft(120);
   const [isLoading, setIsLoading] = useState(false);
 
   const handleCodeResend = async (userEmail: string) => {

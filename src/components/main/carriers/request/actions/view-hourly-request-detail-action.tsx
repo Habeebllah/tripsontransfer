@@ -35,7 +35,7 @@ export default function ViewHourlyRequestDetailAction({
     created_at,
   } = data;
 
-  const { timeLeft, formatTime: formatCountDownTime } = useTimeLeft(
+  const { timeLeft, formatCountDownTime } = useTimeLeft(
     parseOfferValidityToSeconds(offer_validity),
   );
 
