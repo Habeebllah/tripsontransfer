@@ -128,7 +128,7 @@ const UserAvatar: React.FC<AuthUserData> = ({
               strokeLinejoin="round"
             />
           </svg>
-          Carrier account
+          Carrier/Driver account
         </Link>
 
         <Logout fullName={fullName} email={email} />

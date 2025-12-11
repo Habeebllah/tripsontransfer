@@ -67,6 +67,40 @@ export const getLegalCarrierProfilesApi = async () => {
   return Api.get<LegalCarrierResponse>(`/carrier/profiles/legal-entity/`, true);
 };
 
+export const getDigitalPassportPhotoApi = async () => {
+  return Api.get<ApiResponse>(
+    `/carrier/documents/digital-passport-photo/`,
+    true,
+  );
+};
+
+export const getDriverLicenseBackApi = async () => {
+  return Api.get<ApiResponse>(`/carrier/documents/drivers-license-back/`, true);
+};
+
+export const getDriverLicenseFrontApi = async () => {
+  return Api.get<ApiResponse>(
+    `/carrier/documents/drivers-license-front/`,
+    true,
+  );
+};
+
+export const getSelfieWithDriversLicenseApi = async () => {
+  return Api.get<ApiResponse>(`/carrier/documents/selfie-with-license/`, true);
+};
+
+export const getVehicleInsuranceApi = async () => {
+  return Api.get<ApiResponse>(`/carrier/documents/vehicle-insurance/`, true);
+};
+
+export const getVehicleRegistrationCertificateApi = async () => {
+  return Api.get<ApiResponse>(`/carrier/documents/vehicle-registration/`, true);
+};
+
+export const getVehicleSafetyInspectionApi = async () => {
+  return Api.get<ApiResponse>(`/carrier/documents/vehicle-registration/`, true);
+};
+
 export const createVehicleApi = async (body: CarrierVehiclePayload) => {
   return Api.post<CarrierVehiclePayload, CarrierVehicleList>(
     "/carrier/vehicles/create/",
@@ -127,6 +161,64 @@ export const pickVehicleDefaultPicturesApi = async (
   return Api.post<{ picture_id: string }, ApiResponse>(
     `/carrier/vehicles/${id}/pictures/${picture_id}/set-primary/`,
     { picture_id },
+    true,
+  );
+};
+
+export const createDigitalPassportPhotoApi = async (body: FormData) => {
+  return Api.post<FormData, ApiResponse>(
+    `/carrier/documents/digital-passport-photo/`,
+    body,
+    true,
+  );
+};
+
+export const createDriverLicenseBackApi = async (body: FormData) => {
+  return Api.post<FormData, ApiResponse>(
+    `/carrier/documents/drivers-license-back/`,
+    body,
+    true,
+  );
+};
+
+export const createDriverLicenseFrontApi = async (body: FormData) => {
+  return Api.post<FormData, ApiResponse>(
+    `/carrier/documents/drivers-license-front/`,
+    body,
+    true,
+  );
+};
+
+export const createSelfieWithDriversLicenseApi = async (body: FormData) => {
+  return Api.post<FormData, ApiResponse>(
+    `/carrier/documents/selfie-with-license/`,
+    body,
+    true,
+  );
+};
+
+export const createVehicleInsuranceApi = async (body: FormData) => {
+  return Api.post<FormData, ApiResponse>(
+    `/carrier/documents/vehicle-insurance/`,
+    body,
+    true,
+  );
+};
+
+export const createVehicleRegistrationCertificateApi = async (
+  body: FormData,
+) => {
+  return Api.post<FormData, ApiResponse>(
+    `/carrier/documents/vehicle-registration/`,
+    body,
+    true,
+  );
+};
+
+export const createVehicleSafetyInspectionApi = async (body: FormData) => {
+  return Api.post<FormData, ApiResponse>(
+    `/carrier/documents/vehicle-registration/`,
+    body,
     true,
   );
 };

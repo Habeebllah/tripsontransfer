@@ -13,7 +13,9 @@ interface LegalEntityCarrierFormProps {
   profile: LegalCarrierData | null;
 }
 
-const LegalEntityCarrierForm: React.FC<LegalEntityCarrierFormProps> = ({profile}) => {
+const LegalEntityCarrierForm: React.FC<LegalEntityCarrierFormProps> = ({
+  profile,
+}) => {
   const {
     control,
     onSubmit,
@@ -75,7 +77,7 @@ const LegalEntityCarrierForm: React.FC<LegalEntityCarrierFormProps> = ({profile}
         render={({ field }) => (
           <SelectField
             name={"city"}
-            label="City of residence "
+            label="City of residence"
             placeholder="Select city"
             options={cityOptions}
             disabled={!selectedState}
@@ -131,48 +133,6 @@ const LegalEntityCarrierForm: React.FC<LegalEntityCarrierFormProps> = ({profile}
           )}
         />
       </div>
-      <AutocompleteInputField
-        icon={"/svgs/location.svg"}
-        label={"Account handler's residential address"}
-        placeholder={"search address"}
-        name="residentialAddress"
-        register={register("residentialAddress")}
-        setValue={setValue}
-        watch={watch}
-        errorMessage={errors.residentialAddress}
-        inputClassName="!pr-0"
-        className="w-full"
-      />
-      <InputField
-        icon={""}
-        showIcon={false}
-        label="Company's business registration number"
-        placeholder="Enter your business registration number"
-        type="text"
-        {...register("registrationNumber")}
-        errorMessage={errors.registrationNumber}
-        className="w-full"
-      />
-      <InputField
-        icon={""}
-        showIcon={false}
-        label="Company's name"
-        placeholder="Enter your company's name"
-        type="text"
-        {...register("companyName")}
-        errorMessage={errors.companyName}
-        className="w-full"
-      />
-      <InputField
-        icon={""}
-        showIcon={false}
-        label="Company's Tax identification number"
-        placeholder="Enter your tax id number (Optional)"
-        type="text"
-        {...register("taxIdentificationNumber")}
-        errorMessage={errors.taxIdentificationNumber}
-        className="w-full"
-      />
       <Controller
         name="language"
         control={control}
@@ -189,7 +149,50 @@ const LegalEntityCarrierForm: React.FC<LegalEntityCarrierFormProps> = ({profile}
       />
       <AutocompleteInputField
         icon={"/svgs/location.svg"}
-        label={"Company's residential address"}
+        label={"Account handler's residential address"}
+        placeholder={"search address"}
+        name="residentialAddress"
+        register={register("residentialAddress")}
+        setValue={setValue}
+        watch={watch}
+        errorMessage={errors.residentialAddress}
+        inputClassName="!pr-0"
+        className="w-full"
+      />
+      <InputField
+        icon={""}
+        showIcon={false}
+        label="Company's name"
+        placeholder="Enter your company's name"
+        type="text"
+        {...register("companyName")}
+        errorMessage={errors.companyName}
+        className="w-full"
+      />
+      <InputField
+        icon={""}
+        showIcon={false}
+        label="Company's business registration number"
+        placeholder="Enter your business registration number"
+        type="text"
+        {...register("registrationNumber")}
+        errorMessage={errors.registrationNumber}
+        className="w-full"
+      />
+
+      <InputField
+        icon={""}
+        showIcon={false}
+        label="Company's Tax identification number"
+        placeholder="Enter your tax id number (Optional)"
+        type="text"
+        {...register("taxIdentificationNumber")}
+        errorMessage={errors.taxIdentificationNumber}
+        className="w-full"
+      />
+      <AutocompleteInputField
+        icon={"/svgs/location.svg"}
+        label={"Company's business address"}
         placeholder={"search address"}
         name="companyResidentialAddress"
         register={register("companyResidentialAddress")}

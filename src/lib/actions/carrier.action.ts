@@ -4,9 +4,16 @@ import {
   createCarrierIndividualProfileApi,
   createCarrierLegalProfileApi,
   createCarrierPreferredPickupApi,
+  createDigitalPassportPhotoApi,
+  createDriverLicenseBackApi,
+  createDriverLicenseFrontApi,
   createDriverVehicleApi,
+  createSelfieWithDriversLicenseApi,
   createVehicleApi,
+  createVehicleInsuranceApi,
   createVehiclePicturesApi,
+  createVehicleRegistrationCertificateApi,
+  createVehicleSafetyInspectionApi,
   deleteDriverPictureApi,
   deleteDriverVehicleApi,
   deletePreferredPickUpAreaApi,
@@ -170,6 +177,186 @@ export const createCarrierIndividualProfileAction = async (
     return {
       error: false,
       message: "Individual Profile Saved Successfully!",
+      data: rsp.body,
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
+
+export const createDigitalPassportPhotoAction = async (body: FormData) => {
+  try {
+    const rsp = await createDigitalPassportPhotoApi(body);
+
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+
+    return {
+      error: false,
+      message: "Digital Passport Photo Submitted Successfully!",
+      data: rsp.body,
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
+
+export const createDriverLicenseBackAction = async (body: FormData) => {
+  try {
+    const rsp = await createDriverLicenseBackApi(body);
+
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+
+    return {
+      error: false,
+      message: "Driver License Back Photo Submitted Successfully!",
+      data: rsp.body,
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
+export const createDriverLicenseFrontAction = async (body: FormData) => {
+  try {
+    const rsp = await createDriverLicenseFrontApi(body);
+
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+
+    return {
+      error: false,
+      message: "Driver License Front Photo Submitted Successfully!",
+      data: rsp.body,
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
+export const createSelfieWithDriversLicenseAction = async (body: FormData) => {
+  try {
+    const rsp = await createSelfieWithDriversLicenseApi(body);
+
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+
+    return {
+      error: false,
+      message: "Selfie With Drivers License Submitted Successfully!",
+      data: rsp.body,
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
+export const createVehicleInsuranceAction = async (body: FormData) => {
+  try {
+    const rsp = await createVehicleInsuranceApi(body);
+
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+
+    return {
+      error: false,
+      message: "Vehicle Insurance Submitted Successfully!",
+      data: rsp.body,
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
+export const createVehicleRegistrationCertificateAction = async (
+  body: FormData,
+) => {
+  try {
+    const rsp = await createVehicleRegistrationCertificateApi(body);
+
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+
+    return {
+      error: false,
+      message: "Vehicle Registration Certificate Submitted Successfully!",
+      data: rsp.body,
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
+
+export const createVehicleSafetyInspectionAction = async (body: FormData) => {
+  try {
+    const rsp = await createVehicleSafetyInspectionApi(body);
+
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+
+    return {
+      error: false,
+      message: "Vehicle Safety Inspection Submitted Successfully!",
       data: rsp.body,
     };
   } catch (error) {
