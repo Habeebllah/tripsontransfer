@@ -21,7 +21,7 @@ export default function DestinationDirectionMap({
   const [hasArrived, setHasArrived] = useState(false);
 
   const estimatedTimeInSeconds = 60;
-  const { timeLeft, formatTime } = useTimeLeft(estimatedTimeInSeconds);
+  const { timeLeft, formatCountDownTime:formatTime } = useTimeLeft(estimatedTimeInSeconds);
 
   useEffect(() => {
     if (

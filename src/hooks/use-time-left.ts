@@ -1,33 +1,34 @@
 import { useEffect, useState } from "react";
 
-export default function useTimeLeft(time?: number) {
-  const [timeLeft, setTimeLeft] = useState(time || 0);
+export default function useTimeLeft(initialTime?: number) {
+  const [timeLeft, setTimeLeft] = useState(initialTime ?? 0);
 
   useEffect(() => {
-    // Start countdown timer
+    if (timeLeft <= 0) return;
+
     const timer = setInterval(() => {
-      if (timeLeft > 0) {
-        setTimeLeft((prevTime) => prevTime - 1);
-      }
+      setTimeLeft((prev) => Math.max(prev - 1, 0));
     }, 1000);
 
-    // Cleanup timer
     return () => clearInterval(timer);
   }, [timeLeft]);
 
-  // Convert remaining seconds to minutes and seconds format
-  const formatTime = (time: number) => {
-    const minutes = Math.floor(time / 60);
-    const seconds = time % 60;
-    return `${minutes.toString().padStart(2, "0")}:${seconds
-      .toString()
-      .padStart(2, "0")}`;
+  const formatCountDownTime = (seconds: number) => {
+    const hrs = Math.floor(seconds / 3600);
+    const mins = Math.floor((seconds % 3600) / 60);
+    const secs = seconds % 60;
+
+    return [
+      hrs.toString().padStart(2, "0"),
+      mins.toString().padStart(2, "0"),
+      secs.toString().padStart(2, "0"),
+    ].join(":");
   };
 
   return {
     timeLeft,
     setTimeLeft,
-    formatTime,
+    formatCountDownTime,
   };
 }
 

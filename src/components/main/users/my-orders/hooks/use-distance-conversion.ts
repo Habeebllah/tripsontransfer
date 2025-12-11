@@ -9,19 +9,19 @@ interface ConvertedDistances {
 }
 
 export function useDistanceConversion(distanceString: string | undefined) {
-  const [convertedDistances, setConvertedDistances] = useState<ConvertedDistances>({
-    value: null,
-    unit: null,
-    kilometers: null,
-    miles: null,
-    feet: null,
-  });
+  const [convertedDistances, setConvertedDistances] =
+    useState<ConvertedDistances>({
+      value: null,
+      unit: null,
+      kilometers: null,
+      miles: null,
+      feet: null,
+    });
 
   const parseAndConvertDistance = useCallback((input: string) => {
-    const kmToMiles = 0.621371;
-    const kmToFeet = 3280.84;
+    const cleaned = input.replace(/,/g, "").trim();
 
-    const match = input.match(/^([\d.]+)\s*(km|miles|ft)$/i);
+    const match = cleaned.match(/^([\d.]+)\s*(km|miles|ft)$/i);
 
     if (!match) {
       return {
@@ -35,6 +35,9 @@ export function useDistanceConversion(distanceString: string | undefined) {
 
     const value = parseFloat(match[1]);
     const unit = match[2].toLowerCase();
+
+    const kmToMiles = 0.621371;
+    const kmToFeet = 3280.84;
 
     let kilometers: number | null = null;
     let miles: number | null = null;

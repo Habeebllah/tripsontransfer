@@ -18,7 +18,7 @@ export default function useMakeOffer({ id }: { id: number }) {
       ride_offer_request: id,
       offer_validity: "",
       carrier_vehicle: "",
-      carrier_vehicle_driver: "",
+      carrier_vehicle_driver: undefined,
       offer_price: "",
       has_wifi: false,
       has_ac: false,

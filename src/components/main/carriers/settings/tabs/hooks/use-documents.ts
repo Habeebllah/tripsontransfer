@@ -35,7 +35,7 @@ const mockDocuments: DocumentDisplay[] = [
   { id: "5", name: "Vehicle's Insurance", status: "Pending", type: "file" },
   {
     id: "7",
-    name: "Transportation license (according to law and regulations in your country)",
+    name: "Transportation license- Vehicle’s Safety Inspection / Road Worthiness (according to law and regulations in your country)",
     status: "Pending",
     type: "file",
   },
