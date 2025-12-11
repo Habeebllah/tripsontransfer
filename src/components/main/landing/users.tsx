@@ -1,34 +1,39 @@
 "use client";
 
 import { cn } from "@/lib/utils";
+import { TFunction } from "i18next";
 import { MoveLeft, MoveRight } from "lucide-react";
 import Image from "next/image";
 import { useRef, useCallback, useState, useEffect } from "react";
+import { useTranslation } from "react-i18next";
 
-const userCategories = [
+const userCategories = (t: TFunction) => [
   {
-    title: "As Carrier",
-    desc: `A "GetTranzport carrier" is an independent transportation company or driver who partners with the GetTranzport.com online marketplace to offer their services for private transfers, long-distance trips, airport pick-up & drop-off services, and chauffeured rides. GetTranzport acts as an intermediary, connecting passengers with these carriers who provide a range of vehicles, from economy to premium classes of vehicles, and set their own prices. Passengers can view each carrier's profiles, driver's vehicle's photo, and driver's ratings before booking to find a suitable and safe ride according to his/her budget.`,
+    title: t("carrier_title"),
+    desc: t("carrier_desc"),
     source: "/images/users/1.png",
   },
   {
-    title: "As Driver",
-    desc: "A GetTranzport driver is an independent contractor who uses the GetTranzport app to find and complete Passenger's transport requests, which are booked instantly or in advance. <br> Drivers can register through the app or website to receive ride requests, bid on them, and choose which ones to accept to maximize earnings on weekly basis. Drivers are responsible for their own vehicle maintenance and must adhere to GetTranzport's safety guidelines on professionalism and compliance to maintain their rating and avoid penalties.",
+    title: t("driver_title"),
+    desc: t("driver_desc"),
     source: "/images/users/2.png",
   },
   {
-    title: "As Passenger",
-    desc: 'A "GetTranzport passenger" is a customer who uses the GetTranzport.com online marketplace to book private transfers, long-distance trips, airport pick-up & drop-off services, chauffeur-driven rides. <br> These passengers can book various services, such as airport transfers, city rides, or longer intercity journeys, and can view vehicle details, photos, and driver ratings before booking. The platform also allows for features like live location sharing & messaging with the driver and customer support.',
+    title: t("passenger_title"),
+    desc: t("passenger_desc"),
     source: "/images/users/3.png",
   },
   {
-    title: "As Business Agent",
-    desc: 'A "GetTranzport business agent" is a term that can refer to a driver or transportation company that is partnered with GetTranzport.com, a global online marketplace for passenger trip transfers and chauffeured car rentals. <br> These agents act as the service providers, connecting with passengers through the platform to offer their vehicles and services for airport transfers, hourly car rentals, and other transportation needs. The platform connects them with passengers who can then book rides at competitive prices.',
+    title: t("agent_title"),
+    desc: t("agent_desc"),
     source: "/images/users/4.png",
   },
 ];
 
 export default function UsersSection() {
+  const { t } = useTranslation();
+  const usersLinks = userCategories(t);
+
   const scrollRef = useRef<HTMLDivElement>(null);
   const [canScrollLeft, setCanScrollLeft] = useState(false);
   const [canScrollRight, setCanScrollRight] = useState(true);
@@ -74,7 +79,7 @@ export default function UsersSection() {
     <section className="bg-Aqua-300 py-12 text-white md:py-20">
       <div className="col-center">
         <h2 className="mb-8 max-w-[305px] text-center text-3xl font-bold md:text-4xl lg:text-5xl">
-          Who uses GetTranzport
+          {t("our_users_title")}
         </h2>
       </div>
       <div className="relative p-1 sm:px-5">
@@ -82,7 +87,7 @@ export default function UsersSection() {
           className="no-scrollbar inline-flex w-full gap-6 overflow-x-auto scroll-smooth pb-20 whitespace-nowrap"
           ref={scrollRef}
         >
-          {userCategories.map((cat, idx) => (
+          {usersLinks.map((cat, idx) => (
             <div
               key={idx}
               className="border-Secondary-Neutral flex min-w-[320px] items-start justify-between rounded-2xl border bg-white p-2 lg:min-w-[900px]"

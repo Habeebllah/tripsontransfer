@@ -27,6 +27,10 @@ export default async function DocumentsTab() {
     getVehicleRegistrationCertificateApi(),
     getVehicleSafetyInspectionApi(),
   ]);
+  console.log(
+    "🚀 ~ DocumentsTab ~ digitalPassportsPhoto:",
+    digitalPassportsPhoto,
+  );
 
   return (
     <div className="col-center mx-auto w-full max-w-2xl gap-5">

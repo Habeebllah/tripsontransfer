@@ -147,11 +147,11 @@ export default function Page(props: {
       </section>
       <Routine />
       <Testimony
-        title={
-          <h2 className="max-w-[405px] text-center text-3xl font-bold md:text-4xl lg:text-5xl">
-            Our Partners, Their Success
-          </h2>
-        }
+        // title={
+        //   <h2 className="max-w-[405px] text-center text-3xl font-bold md:text-4xl lg:text-5xl">
+        //     Our Partners, Their Success
+        //   </h2>
+        // }
       />
       <Disclaimer />
       <Faq data={faqQuestions} />

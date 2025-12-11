@@ -1,106 +1,108 @@
-export const footerLinks = [
+import { TFunction } from "i18next";
+
+export const getFooterLinks = (t: TFunction) => [
   {
-    title: "Core Services",
+    title: t("footer_core_services_text"),
     links: [
       {
         href: "?query=airport_transfer",
-        text: "Airport Transfer",
+        text: t("link_airport_transfer"),
       },
       {
         href: "?query=vip_transfer",
-        text: "VIP Transfer",
+        text: t("link_vip_transfer"),
       },
       {
         href: "?query=long_distance_ride_hire",
-        text: "Long-Distance Ride-Hire",
+        text: t("footer_long_distance_ride_hire_text"),
       },
       {
         href: "?query=city_to_city_ride_hire",
-        text: "City-to-City Ride-Hire",
+        text: t("footer_city_to_city_ride_hire_text"),
       },
       {
         href: "?query=airport_pickup_dropoff",
-        text: "Airport Pick-Up & Drop-Off",
+        text: t("footer_airport_pickup_dropoff_text"),
       },
       {
         href: "?query=passenger_transfer",
-        text: "Passenger Transfer",
+        text: t("footer_passenger_transfer_text"),
       },
       {
         href: "?query=item_delivery",
-        text: "Item Delivery",
+        text: t("footer_item_delivery_text"),
       },
       {
         href: "?query=bus_rental",
-        text: "Bus Rental",
+        text: t("link_bus_rental"),
       },
     ],
   },
   {
-    title: "Company",
+    title: t("footer_company_text"),
     links: [
       {
         href: "/about",
-        text: "About Us",
+        text: t("link_about_us"),
       },
       {
         href: "/destinations",
-        text: "Countries of operations",
+        text: t("link_our_destinations"),
       },
       {
         href: "/drivers",
-        text: "For Drivers",
+        text: t("link_car_rental"),
       },
       {
         href: "/business",
-        text: "For Business",
+        text: t("link_for_business"),
       },
       {
         href: "/agents",
-        text: "For Agents",
+        text: t("link_for_agent"),
       },
     ],
   },
   {
-    title: "Support",
+    title: t("link_contact_support"),
     links: [
       {
         href: "/contact-us",
-        text: "Get Help",
+        text: t("link_get_help"),
       },
       {
         href: "/faqs",
-        text: "FAQ",
+        text: t("link_faqs"),
       },
     ],
   },
   {
-    title: "Legal",
+    title: t("footer_legal_text"),
     links: [
       {
-        text: "Privacy Policy",
+        text: t("link_privacy_policy"),
         href: "/privacy-policy",
       },
       {
-        text: "Cancellation Policy",
+        text: t("link_cancellation_policy"),
         href: "/cancellation-policy",
       },
       {
-        text: "Operations Articles",
+        text: t("link_operations_articles"),
         href: "/operations-articles",
       },
       {
-        text: "Service Agreement",
+        text: t("link_service_agreement"),
         href: "/service-agreement",
       },
       {
-        text: "Terms & Conditions",
+        text: t("link_terms_and_condition"),
         href: "/terms-of-use",
       },
     ],
   },
   {
-    title: "Contact",
+    title: t("link_contact_us"),
     links: [
       {
         href: "mailto:info@GetTranzport.com",

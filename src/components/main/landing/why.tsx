@@ -1,11 +1,15 @@
+"use client";
 import Image from "next/image";
 import WhyImage from "/public/images/why.png";
 import Why1 from "/public/svgs/why1.svg";
 import Why2 from "/public/svgs/why2.svg";
 import Why3 from "/public/svgs/why3.svg";
 import Why4 from "/public/svgs/why4.svg";
+import { useTranslation } from "react-i18next";
 
 export default function Why() {
+  const { t } = useTranslation();
+
   return (
     <section>
       <div className="container py-12 md:py-20">
@@ -27,18 +31,13 @@ export default function Why() {
                   strokeLinejoin="round"
                 />
               </svg>
-              Why GetTranzport
+              {t("why_heading_title")}
             </h4>
             <h2 className="max-w-[405px] text-center text-3xl font-bold md:text-4xl lg:text-5xl">
-              Travel Made Simple & Reliable
+              {t("why_title")}
             </h2>
             <p className="text-Grey-500 max-w-[960px] text-center text-sm font-normal md:text-base">
-              At GetTranzport.com, our mission is to redefine long-distance
-              travel by making every journey easier, safer, and more transparent
-              for both passengers and drivers. We operate in all cities and all
-              countries of the world — speaking every language and transacting
-              in every currency — to give you a reliable ride-hiring experience
-              anywhere you go.
+              {t("why_desc")}
             </p>
           </div>
         </div>
@@ -48,11 +47,10 @@ export default function Why() {
               <Image src={Why1} alt="icon" />
               <div className="col-start gap-4">
                 <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
-                  Reliable Every Time
+                  {t("why_1_title")}
                 </h3>
                 <p className="text-Grey-500 text-sm font-normal md:text-base">
-                  We ensure timely pickups and smooth rides, so you never worry
-                  about delays or missed appointments.
+                  {t("why_1_desc")}
                 </p>
               </div>
             </div>
@@ -60,12 +58,9 @@ export default function Why() {
               <Image src={Why2} alt="icon" />
               <div className="col-start gap-4">
                 <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
-                  Transparent Pricing
+                  {t("why_2_title")}
                 </h3>
-                <p className="text-Grey-500 text-sm font-normal md:text-base">
-                  No hidden costs or surprise fees — get clear, upfront fares
-                  you can trust before you book.
-                </p>
+                <p className="text-Grey-500 text-sm font-normal md:text-base">{t("why_2_desc")}</p>
               </div>
             </div>
           </div>
@@ -77,11 +72,10 @@ export default function Why() {
               <Image src={Why3} alt="icon" />
               <div className="col-start gap-4">
                 <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
-                  Comfort & Choice
+                  {t("why_3_title")}
                 </h3>
                 <p className="text-Grey-500 text-sm font-normal md:text-base">
-                  From economy cars to luxury vans, choose the ride that fits
-                  your style, group size, or occasion.
+                  {t("why_3_desc")}
                 </p>
               </div>
             </div>
@@ -89,12 +83,10 @@ export default function Why() {
               <Image src={Why4} alt="icon" />
               <div className="col-start gap-4">
                 <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
-                  Safety First Always
+                  {t("why_4_title")}
                 </h3>
                 <p className="text-Grey-500 text-sm font-normal md:text-base">
-                  All drivers are verified professionals, vehicles
-                  well-maintained, and your journey secured with strict safety
-                  standards.
+                  {t("why_4_desc")}
                 </p>
               </div>
             </div>
