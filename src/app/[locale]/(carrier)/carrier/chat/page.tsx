@@ -19,14 +19,15 @@ export default function Page(props: {
   );
 
   return (
-    <section className="flex size-full bg-white pb-20 lg:pb-0">
-      <ChatList />
+    <section className="flex flex-col lg:flex-row size-full bg-white pb-20 lg:pb-0">
+      <ChatList className={chat ? "hidden lg:flex lg:flex-col" : "flex flex-col w-full lg:w-auto"} />
       {selectedConversation ? (
         <ChatWindow
           conversationId={selectedConversation.id}
           chatName={selectedConversation.name}
           chatDetails={selectedConversation.chatDetails}
           avatar={selectedConversation.avatar}
+          className={chat ? "flex w-full" : "hidden"}
         />
       ) : (
         <div className="col-center h-full w-full md:w-2/3">

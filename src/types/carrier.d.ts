@@ -273,3 +273,80 @@ type CarrierPreferredPickupAreaResponse = ApiResponse & {
   previous: number | null;
   results: CarrierPreferredPickupArea[];
 };
+
+type CarrierProfilePayload = {
+  country: string;
+  state: string;
+  city: string;
+  phone: string;
+  address: string;
+  email: string;
+  fullname: string;
+  tax_number?: string;
+};
+
+type IndividualCarrierData = {
+  id: number;
+  carrier: number;
+  carrier_email: string;
+
+  fullname: string;
+  email: string;
+  phone: string;
+  address: string;
+
+  tax_number: string | null;
+
+  city: string;
+  state: string;
+  country: string;
+
+  languages: string[];
+
+  created_at: string;
+  updated_at: string;
+};
+
+type IndividualCarrierResponse = ApiResponse & IndividualCarrierData;
+
+type CarrierLegalProfilePayload = {
+  account_handler_fullname: string;
+  account_handler_address: string;
+  company_name: string;
+  email: string;
+  phone: string;
+  company_address: string;
+  city: string;
+  state: string;
+  country: string;
+  company_registration_number?: string;
+  company_tax_number?: string;
+};
+
+type LegalCarrierData = {
+  id: number;
+  carrier: number;
+  carrier_email: string;
+
+  account_handler_fullname: string;
+  account_handler_address: string;
+
+  company_name: string;
+  email: string;
+  phone: string;
+
+  company_address: string;
+  company_registration_number: string | null;
+  company_tax_number: string | null;
+
+  languages: string[];
+
+  city: string;
+  state: string;
+  country: string;
+
+  created_at: string;
+  updated_at: string;
+};
+
+type LegalCarrierResponse = ApiResponse & LegalCarrierData;

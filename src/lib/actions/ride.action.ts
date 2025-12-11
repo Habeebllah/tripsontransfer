@@ -1,6 +1,8 @@
 "use server";
 
 import {
+  acceptRideOfferRequestApi,
+  cancelRideOfferRequestApi,
   createRideDeliveryRequestApi,
   createRideHourlyRequestApi,
   createRideOfferRequestApi,
@@ -89,7 +91,9 @@ export const createRidesRequestAction = async (body: RidesRequestPayload) => {
   }
 };
 
-export const createRideOfferRequestAction = async (body: RideOfferRequestPayload) => {
+export const createRideOfferRequestAction = async (
+  body: RideOfferRequestPayload,
+) => {
   try {
     const rsp = await createRideOfferRequestApi(body);
 
@@ -103,6 +107,58 @@ export const createRideOfferRequestAction = async (body: RideOfferRequestPayload
     return {
       error: false,
       message: "Offer made successfully!",
+      data: rsp.body,
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
+
+export const acceptRideOfferRequestAction = async (offer_id: string) => {
+  try {
+    const rsp = await acceptRideOfferRequestApi(offer_id);
+
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+
+    return {
+      error: false,
+      message: "Offer accepted successfully!",
+      data: rsp.body,
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
+
+export const rejectRideOfferRequestAction = async (offer_id: string) => {
+  try {
+    const rsp = await cancelRideOfferRequestApi(offer_id);
+
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+
+    return {
+      error: false,
+      message: "Offer cancelled successfully!",
       data: rsp.body,
     };
   } catch (error) {

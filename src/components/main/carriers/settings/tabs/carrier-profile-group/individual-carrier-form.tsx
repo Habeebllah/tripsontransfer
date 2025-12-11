@@ -7,8 +7,15 @@ import languageData from "@/utils/languages.json";
 import { Controller } from "react-hook-form";
 import AutocompleteInputField from "@/components/ui/form/autocomplete-input-field";
 import { cn } from "@/lib/utils";
+import { PhoneInput } from "react-international-phone";
 
-const IndividualCarrierForm: React.FC = () => {
+interface IndividualCarrierFormProps {
+  profile: IndividualCarrierData | null;
+}
+
+const IndividualCarrierForm: React.FC<IndividualCarrierFormProps> = ({
+  profile,
+}) => {
   const {
     control,
     onSubmit,
@@ -22,7 +29,7 @@ const IndividualCarrierForm: React.FC = () => {
     cityOptions,
     selectedCountry,
     selectedState,
-  } = useIndividualCarrierForm();
+  } = useIndividualCarrierForm(profile);
 
   const languageOptions = Object.entries(languageData).map(([code, name]) => ({
     name: name,
@@ -94,6 +101,40 @@ const IndividualCarrierForm: React.FC = () => {
         errorMessage={errors.fullName}
         className="w-full"
       />
+      <InputField
+        icon={""}
+        label="Email address"
+        placeholder="Your email address"
+        type="email"
+        {...register("email")}
+        errorMessage={errors.email}
+        readOnly
+        inputClassName="!pr-0"
+        className="w-full"
+      />
+
+      <div className="col-start w-full gap-2">
+        <label className="text-Grey-900 text-sm font-medium">
+          Phone Number
+        </label>
+        <Controller
+          name="phone"
+          control={control}
+          render={({ field }) => (
+            <PhoneInput
+              defaultCountry="ua"
+              value={field.value}
+              countrySelectorStyleProps={{
+                className: "h-12!",
+                buttonClassName: "h-full!",
+              }}
+              onChange={field.onChange}
+              className="w-full!"
+              inputClassName="h-12! grow"
+            />
+          )}
+        />
+      </div>
       <InputField
         icon={""}
         showIcon={false}

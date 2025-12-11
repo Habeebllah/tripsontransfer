@@ -13,6 +13,10 @@ interface Conversation {
   lastMessageStatus: "sent" | "read";
 }
 
+interface ChatListProps {
+  className?: string;
+}
+
 const dummyConversations: Conversation[] = [
   {
     id: "1",
@@ -40,7 +44,7 @@ const dummyConversations: Conversation[] = [
   },
 ];
 
-export default function ChatList() {
+export default function ChatList({ className }: ChatListProps) {
   const searchParams = useSearchParams();
   const router = useRouter();
   const [selectedChatId, setSelectedChatId] = useState<string | null>(null);
@@ -55,7 +59,7 @@ export default function ChatList() {
   };
 
   return (
-    <div className="hidden border-r border-gray-200 md:block md:w-1/3">
+    <div className={`border-r border-gray-200 md:block md:w-1/3 ${className}`}>
       <div className="border-b border-gray-200 p-4">
         <h2 className="text-xl font-semibold">Chat</h2>
       </div>

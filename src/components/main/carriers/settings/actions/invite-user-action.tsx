@@ -20,9 +20,9 @@ import React from "react";
 import { Controller } from "react-hook-form";
 
 export default function InviteUserAction({
-  user,
+  driverId,
 }: {
-  user: CarrierVehicleDriver;
+  driverId: number;
 }) {
   const {
     isSubmitting,
@@ -39,7 +39,7 @@ export default function InviteUserAction({
     isVehicleModalOpen,
     setIsVehicleModalOpen,
     control,
-  } = useInviteUser({ user });
+  } = useInviteUser({ driverId });
   const { vehicles } = useCarrier();
 
   const selectedVehicle = React.useMemo(() => {

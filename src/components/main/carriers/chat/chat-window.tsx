@@ -5,12 +5,14 @@ import ChatHeader from "./chat-header";
 import ChatMessage from "./chat-message";
 import SendIcon from "@/components/icons/send-icon";
 import { dummyMessages } from "@/mocks/chat";
+import { cn } from "@/lib/utils";
 
 interface ChatWindowProps {
   conversationId: string;
   chatName: string;
   chatDetails: string;
   avatar: string;
+  className?: string;
 }
 
 const quickMessages = [
@@ -26,6 +28,7 @@ export default function ChatWindow({
   chatName,
   chatDetails,
   avatar,
+  className,
 }: ChatWindowProps) {
   const [messages, setMessages] = useState<Message[]>([]);
   const [newMessage, setNewMessage] = useState("");
@@ -71,7 +74,7 @@ export default function ChatWindow({
   };
 
   return (
-    <div className="flex h-[89vh] w-2/3 flex-col">
+    <div className={cn("flex h-[89vh] w-2/3 flex-col", className)}>
       <ChatHeader
         chatName={chatName}
         chatDetails={chatDetails}

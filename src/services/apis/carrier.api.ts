@@ -56,6 +56,17 @@ export const getPreferredPickupAreasApi = async () => {
   );
 };
 
+export const getIndividualCarrierProfilesApi = async () => {
+  return Api.get<IndividualCarrierResponse>(
+    `/carrier/profiles/individual/`,
+    true,
+  );
+};
+
+export const getLegalCarrierProfilesApi = async () => {
+  return Api.get<LegalCarrierResponse>(`/carrier/profiles/legal-entity/`, true);
+};
+
 export const createVehicleApi = async (body: CarrierVehiclePayload) => {
   return Api.post<CarrierVehiclePayload, CarrierVehicleList>(
     "/carrier/vehicles/create/",
@@ -87,6 +98,26 @@ export const createCarrierPreferredPickupApi = async (
     CarrierPreferredPickupAreaPayload,
     CarrierPreferredPickupArea
   >("/carrier/preferred-pickup-areas/create/", body, true);
+};
+
+export const createCarrierIndividualProfileApi = async (
+  body: CarrierProfilePayload,
+) => {
+  return Api.post<CarrierProfilePayload, ApiResponse>(
+    "/carrier/profiles/individual/create/",
+    body,
+    true,
+  );
+};
+
+export const createCarrierLegalProfileApi = async (
+  body: CarrierLegalProfilePayload,
+) => {
+  return Api.post<CarrierLegalProfilePayload, ApiResponse>(
+    "/carrier/profiles/legal-entity/create/",
+    body,
+    true,
+  );
 };
 
 export const pickVehicleDefaultPicturesApi = async (

@@ -79,29 +79,10 @@ export default async function page({
       </div>
       <section className="grid grid-cols-1 gap-8 lg:grid-cols-[880px_1fr]">
         <AvailableOffers
-          offers={data.offers}
-          offers_count={data.offers_count}
-          vehicle_category_details={data.vehicle_category_details}
+          data={data}
         />
         <TripInfo
-          pickup={data.pickup}
-          dropoff={data.dropoff}
-          pickup_date={data.pickup_date}
-          pickup_time={data.pickup_time}
-          dropoff_date={data.dropoff_date}
-          dropoff_time={data.dropoff_time}
-          vehicle_category_name={data.vehicle_category_name}
-          vehicle_category_details={data.vehicle_category_details}
-          recommended_price={data.recommended_price}
-          name_to_hold={data.name_to_hold}
-          flight_number={data.flight_number}
-          comment={data.comment}
-          distance={data.distance}
-          distance_unit={data.distance_unit}
-          estimated_time={data.estimated_time}
-          kids={data.kids}
-          adults={data.adults}
-          luggage={data.luggage}
+          data={data}
         />
       </section>
     </main>

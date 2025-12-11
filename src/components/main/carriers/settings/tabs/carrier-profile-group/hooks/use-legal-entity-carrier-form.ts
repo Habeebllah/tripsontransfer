@@ -10,8 +10,9 @@ import { Country, State, City, IState, ICity } from "country-state-city";
 import { useState, useEffect } from "react";
 import { useApplication } from "@/context/application-context";
 import { useAuthentication } from "@/context/authenticaion-context";
+import { createCarrierLegalProfileAction } from "@/lib/actions/carrier.action";
 
-export const useLegalEntityCarrierForm = () => {
+export const useLegalEntityCarrierForm = (profile: LegalCarrierData | null) => {
   const { userInfo } = useApplication();
   const { user } = useAuthentication();
 
@@ -30,14 +31,36 @@ export const useLegalEntityCarrierForm = () => {
       country: userInfo?.country ?? "",
       state: "",
       city: "",
-      residentialAddress: "",
       fullName: user?.fullname ?? "",
+      phone: user?.phone ?? "",
+      email: user?.email ?? "",
+      companyName: "",
       registrationNumber: "",
       taxIdentificationNumber: "",
       language: "",
+      residentialAddress: "",
       companyResidentialAddress: "",
     },
   });
+
+  useEffect(() => {
+    if (profile) {
+      reset({
+        country: profile.country,
+        state: profile.state,
+        city: profile.city,
+        fullName: profile.account_handler_fullname,
+        email: profile.email,
+        phone: profile.phone,
+        residentialAddress: profile.account_handler_address,
+        companyName: profile.company_name,
+        registrationNumber: profile.company_registration_number ?? "",
+        companyResidentialAddress: profile.company_address,
+        taxIdentificationNumber: profile.company_tax_number ?? "",
+        language: profile.languages?.[0] ?? "",
+      });
+    }
+  }, [profile, reset]);
 
   // Watch fields
   const selectedCountry = watch("country");
@@ -108,9 +131,35 @@ export const useLegalEntityCarrierForm = () => {
   }));
 
   const onSubmit = async (data: LegalEntityCarrierFormSchemaType) => {
-    console.log("Legal Entity Carrier Profile Data:", data);
-    await new Promise((resolve) => setTimeout(resolve, 1000));
-    showToast("Updated legal entity carrier profile successfully");
+    try {
+      const payload: CarrierLegalProfilePayload = {
+        account_handler_fullname: data.fullName,
+        account_handler_address: data.residentialAddress,
+        company_name: data.companyName,
+        email: data.email,
+        phone: data.phone,
+        company_address: data.companyResidentialAddress,
+        city: data.city,
+        state: data.state,
+        country: data.country,
+        company_registration_number: data.registrationNumber,
+        company_tax_number: data.taxIdentificationNumber,
+      };
+
+      const response = await createCarrierLegalProfileAction(payload);
+
+      if (response.error) {
+        showToast(response.message, "error");
+      } else {
+        showToast(
+          response.message ||
+            "Carrier individual profile Updated successfully!",
+        );
+      }
+    } catch (error) {
+      console.log("🚀 ~ onSubmit ~ error:", error);
+      showToast("Something went wrong", "error");
+    }
   };
 
   return {
