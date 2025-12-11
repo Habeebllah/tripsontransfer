@@ -4,8 +4,8 @@ import { DocumentDisplay } from "../document-schema";
 const mockDocuments: DocumentDisplay[] = [
   { id: "1", name: "Selfie with your drivers license", status: "Pending" },
   { id: "2", name: "Vehicle registration certificate", status: "Submitted" },
-  { id: "3", name: "Front view of your driver license", status: "Verified" },
-  { id: "4", name: "Backview of your driver license", status: "Verified" },
+  { id: "3", name: "Front-view of your driver license", status: "Verified" },
+  { id: "4", name: "Back-view of your driver license", status: "Verified" },
   { id: "5", name: "Vehicle registration certificate", status: "Verified" },
   { id: "6", name: "Vehicle's Insurance", status: "Pending" },
   {

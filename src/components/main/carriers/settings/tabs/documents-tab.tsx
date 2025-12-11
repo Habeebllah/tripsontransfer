@@ -67,9 +67,6 @@ export default function DocumentsTab() {
     <div className="col-center mx-auto w-full max-w-2xl gap-5">
       <div className="col-center mb-4 w-full gap-1">
         <h2 className="text-xl font-semibold text-black">Documents</h2>
-        <p className="text-Grey-500 text-sm font-normal">
-          Digital Passport (JPG or PNG)
-        </p>
       </div>
       <div className="w-full space-y-3">
         {documents.map((doc) => (
