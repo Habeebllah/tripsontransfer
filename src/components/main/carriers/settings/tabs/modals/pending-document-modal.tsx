@@ -72,10 +72,8 @@ const PendingDocumentModal = ({
                 click here to upload
               </p>
               <p className="text-Grey-300 mt-4 text-xs font-normal">
-                {document.type === "image"
-                  ? "(100X100) JPG, PNG."
-                  : "PDF, CSV, DOC, DOCX, XLS, XLSX"}{" "}
-                1MB Max.
+                {document.type === "image" ? "(100X100) JPG, PNG." : "PDF"} 1MB
+                Max.
               </p>
               <Input
                 id="file-upload"
@@ -85,7 +83,7 @@ const PendingDocumentModal = ({
                 accept={
                   document.type === "image"
                     ? "image/jpeg, image/png"
-                    : "application/pdf, application/vnd.openxmlformats-officedocument.wordprocessingml.document, application/vnd.openxmlformats-officedocument.spreadsheetml.sheet, application/vnd.ms-excel"
+                    : "application/pdf"
                 }
               />
             </label>
