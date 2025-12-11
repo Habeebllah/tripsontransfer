@@ -56,6 +56,110 @@ export const CARRIERCANCELLATIONOPTIONS: Option[] = [
   },
 ];
 
+export const PASSENGER_CANCELLATION_OPTIONS: Option[] = [
+  {
+    name: "Change in Travel Plans",
+    value: "Change in Travel Plans",
+    desc: "The passenger’s schedule changed or the trip is no longer required.",
+  },
+  {
+    name: "Emergency Situation",
+    value: "Emergency Situation",
+    desc: "A personal or family emergency prevents them from traveling.",
+  },
+  {
+    name: "Illness or Health-Related Issue",
+    value: "Illness or Health-Related Issue",
+    desc: "The passenger suddenly becomes unwell and cannot proceed with the ride.",
+  },
+  {
+    name: "Driver Delays",
+    value: "Driver Delays",
+    desc: "The driver is arriving late or significantly behind schedule.",
+  },
+  {
+    name: "Wrong Pickup or Destination Address Entered",
+    value: "Wrong Pickup or Destination Address Entered",
+    desc: "Passenger realized the details are incorrect and needs to rebook.",
+  },
+  {
+    name: "Trip No Longer Needed",
+    value: "Trip No Longer Needed",
+    desc: "They found an alternative transportation option or the trip was cancelled.",
+  },
+  {
+    name: "Safety Concerns",
+    value: "Safety Concerns",
+    desc: "Passenger feels uncomfortable with the driver’s communication, vehicle condition, or circumstances.",
+  },
+  {
+    name: "Miscommunication With Driver",
+    value: "Miscommunication With Driver",
+    desc: "Passenger and driver cannot align on pickup location, time, or instructions.",
+  },
+  {
+    name: "Unexpected Weather Conditions",
+    value: "Unexpected Weather Conditions",
+    desc: "Bad weather makes travel unsafe or impossible.",
+  },
+  {
+    name: "Payment Issues",
+    value: "Payment Issues",
+    desc: "Passenger cannot complete payment or payment failed.",
+  },
+  {
+    name: "Vehicle Does Not Meet Passenger’s Expectations",
+    value: "Vehicle Does Not Meet Passenger’s Expectations",
+    desc: "The assigned vehicle type does not match what was selected or required.",
+  },
+  {
+    name: "Excessive Fare Increase After Re-estimation",
+    value: "Excessive Fare Increase After Re-estimation",
+    desc: "Passenger declines revised pricing due to extended time or route.",
+  },
+  {
+    name: "Pickup Time Overrun",
+    value: "Pickup Time Overrun",
+    desc: "Passenger waited beyond the reasonable or agreed tolerance time.",
+  },
+  {
+    name: "Passenger No Longer Available at Pickup Time",
+    value: "Passenger No Longer Available at Pickup Time",
+    desc: "They are delayed, still at work, or stuck somewhere.",
+  },
+  {
+    name: "Error in Booking",
+    value: "Error in Booking",
+    desc: "Passenger booked by mistake (e.g., wrong date/time).",
+  },
+  {
+    name: "Driver Requests Additional Charges Outside App",
+    value: "Driver Requests Additional Charges Outside App",
+    desc: "Passenger feels the extra request is inappropriate (policy violation).",
+  },
+  {
+    name: "Vehicle Capacity Not Suitable",
+    value: "Vehicle Capacity Not Suitable",
+    desc: "Passenger has more luggage or more people than the booked capacity.",
+  },
+  {
+    name: "Passenger Prefers Another Driver Option",
+    value: "Passenger Prefers Another Driver Option",
+    desc: "After reviewing other fare options or ratings, they prefer to rebook.",
+  },
+  {
+    name: "Trip Became Unnecessary Due to Meeting/Event Cancellation",
+    value: "Trip Became Unnecessary Due to Meeting/Event Cancellation",
+    desc: "Appointment, flight, or event was postponed or cancelled.",
+  },
+  {
+    name: "Driver Not Responding",
+    value: "Driver Not Responding",
+    desc: "Passenger cannot reach the driver for confirmation.",
+  },
+];
+
+
 export const TRAVEL_SERVICE_TABS = (t: TFunction) => [
   { tab: "ride", text: t("ride_km") },
   { tab: "hour", text: t("ride_hr") },

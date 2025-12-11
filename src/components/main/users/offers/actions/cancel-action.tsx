@@ -7,6 +7,7 @@ import {
   DialogTrigger,
 } from "@/components/ui/dialog";
 import { showToast } from "@/lib/toast";
+import { PASSENGER_CANCELLATION_OPTIONS } from "@/mocks/constants";
 import { X } from "lucide-react";
 
 export default function CancelAction() {
@@ -26,20 +27,16 @@ export default function CancelAction() {
           </DialogTitle>
         </DialogHeader>
         <nav className="col-start gap-5 px-5 pb-8">
-          {[
-            "Testing the app",
-            "No suitable vehicle",
-            "Requirement changed",
-            "Found a better price",
-            "Wrong pick-up or drop-off location",
-            "Incorrect date",
-          ].map((reason, idx) => (
+          {PASSENGER_CANCELLATION_OPTIONS.map((reason, idx) => (
             <DialogClose
               key={idx}
               onClick={() => showToast("Cancelled Successfully")}
-              className="text-Grey-900 hover:text-Red-100 text-base font-medium md:text-lg"
+              className="text-Grey-900 hover:text-Red-100 text-start! text-base font-medium"
             >
-              {reason}
+              <h3>{reason.name}</h3>
+              <p className="text-Grey-400 text-xs font-medium md:text-sm">
+                {reason.desc}
+              </p>
             </DialogClose>
           ))}
         </nav>

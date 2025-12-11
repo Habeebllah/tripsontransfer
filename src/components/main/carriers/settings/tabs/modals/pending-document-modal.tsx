@@ -50,6 +50,7 @@ const PendingDocumentModal = ({
     }
   };
 
+  console.log("🚀 ~ PendingDocumentModal ~ document:", document);
   if (!document) return null;
 
   return (
@@ -67,40 +68,64 @@ const PendingDocumentModal = ({
               <Image src={Upload} alt="upload icon" />
               <p className="text-Aqua-300 mt-2 max-w-[175px] text-center text-base font-medium hover:underline md:text-lg">
                 {" "}
-                No photo added, click here to upload
+                No {document.type === "image" ? "image" : "document"} added,
+                click here to upload
               </p>
-              <p className="text-Grey-300 text-xs font-normal mt-4">
-                (100X100) JPG, PNG. 1MB Max.
+              <p className="text-Grey-300 mt-4 text-xs font-normal">
+                {document.type === "image" ? "(100X100) JPG, PNG." : "PDF"} 1MB
+                Max.
               </p>
               <Input
                 id="file-upload"
                 type="file"
                 className="hidden"
                 onChange={handleFileChange}
-                accept="image/jpg, image/jpeg, image/png"
+                accept={
+                  document.type === "image"
+                    ? "image/jpeg, image/png"
+                    : "application/pdf"
+                }
               />
             </label>
           ) : (
             <div className="border-Grey-100 flex items-center justify-between rounded-lg border bg-white p-3">
-              <div className="flex items-center gap-3">
-                <Image
-                  src={previewUrl}
-                  alt="Preview"
-                  width={48}
-                  height={48}
-                  className="h-12 w-12 rounded-md object-cover"
-                />
-                <div>
-                  <p className="text-sm font-medium">
-                    {selectedFile?.name || "Uploaded Image"}
-                  </p>
-                  <p className="text-Grey-500 text-xs">
-                    {selectedFile
-                      ? `${(selectedFile.size / 1024).toFixed(0)} KB`
-                      : ""}
-                  </p>
+              {document.type === "image" ? (
+                <div className="flex items-center gap-3">
+                  <Image
+                    src={previewUrl}
+                    alt="Preview"
+                    width={48}
+                    height={48}
+                    className="h-12 w-12 rounded-md object-cover"
+                  />
+                  <div>
+                    <p className="text-sm font-medium">
+                      {selectedFile?.name || "Uploaded Image"}
+                    </p>
+                    <p className="text-Grey-500 text-xs">
+                      {selectedFile
+                        ? `${(selectedFile.size / 1024).toFixed(0)} KB`
+                        : ""}
+                    </p>
+                  </div>
                 </div>
-              </div>
+              ) : (
+                <div className="flex items-center gap-3">
+                  <div className="bg-Secondary-900 flex-center h-12 w-12 rounded-md object-cover text-sm font-semibold text-white">
+                    {selectedFile?.name.split(".")[1].toUpperCase()}
+                  </div>
+                  <div>
+                    <p className="text-sm font-medium">
+                      {selectedFile?.name || "Uploaded document"}
+                    </p>
+                    <p className="text-Grey-500 text-xs">
+                      {selectedFile
+                        ? `${(selectedFile.size / 1024).toFixed(0)} KB`
+                        : ""}
+                    </p>
+                  </div>
+                </div>
+              )}
               <Button
                 variant="ghost"
                 size="icon"
