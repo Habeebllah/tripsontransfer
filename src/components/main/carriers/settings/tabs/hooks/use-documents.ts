@@ -45,7 +45,7 @@ export const mockDocuments: DocumentDisplayWithKey[] = [
   },
   {
     id: "7",
-    name: "Transportation license - Vehicle’s Safety Inspection (according to law and regulations in your country)",
+    name: "Vehicle’s Safety Inspection  / Road worthiness (according to law and regulations in your country)",
     status: "Pending",
     type: "file",
     serverKey: "vehicleInspection",
