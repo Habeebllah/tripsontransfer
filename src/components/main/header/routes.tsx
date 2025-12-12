@@ -28,7 +28,19 @@ export const getCompanyMenuDrawerLinks = (t: TFunction) => [
   {
     href: "/agents",
     text: t("link_for_agent"),
-  }
+  },
+];
+
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
+export const getBlogMenuDrawerLinks = (t: TFunction) => [
+  {
+    href: "/articles",
+    text: "Articles",
+  },
+  {
+    href: "/resources",
+    text: "Resources",
+  },
 ];
 
 export const getSupportMenuDrawerLinks = (t: TFunction) => [

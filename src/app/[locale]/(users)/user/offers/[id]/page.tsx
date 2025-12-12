@@ -20,7 +20,6 @@ export default async function page({
 }) {
   const { id } = await params;
   const rsp = await getSingleTripRequestsApi(id);
-  console.log("🚀 ~ page ~ rsp:", rsp)
 
   if (!rsp.ok) {
     const code = rsp.body.code;
@@ -77,7 +76,7 @@ export default async function page({
           </Badge>
         </div>
       </div>
-      <section className="grid grid-cols-1 gap-8 lg:grid-cols-[880px_1fr]">
+      <section className="grid grid-cols-1 gap-8 lg:grid-cols-[850px_1fr]">
         <AvailableOffers
           data={data}
         />

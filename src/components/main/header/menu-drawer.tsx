@@ -14,6 +14,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useTranslation } from "react-i18next";
 import {
+  getBlogMenuDrawerLinks,
   getCompanyMenuDrawerLinks,
   getServiceMenuDrawerLinks,
   getSupportMenuDrawerLinks,
@@ -25,6 +26,7 @@ export default function MenuDrawer() {
   const { t } = useTranslation();
   const companyLinks = getCompanyMenuDrawerLinks(t);
   const supportLinks = getSupportMenuDrawerLinks(t);
+  const blogLinks = getBlogMenuDrawerLinks(t);
   const serviceLinks = getServiceMenuDrawerLinks(t);
 
   return (
@@ -99,6 +101,22 @@ export default function MenuDrawer() {
                 ))}
               </nav>
             </div>
+            <div className="col-start gap-3">
+              <h3 className="text-base font-semibold md:text-lg">Blog</h3>
+              <nav className="col-start gap-4">
+                {blogLinks.map((link) => (
+                  <DrawerClose key={link.text} asChild>
+                    <Link
+                      href={link.href}
+                      className="hover:text-Aqua-300 text-Grey-600 text-sm font-medium"
+                    >
+                      {link.text}
+                    </Link>
+                  </DrawerClose>
+                ))}
+              </nav>
+            </div>
+
             <div className="col-start gap-3">
               <h3 className="text-base font-semibold md:text-lg">
                 {t("link_contact_support")}

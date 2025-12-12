@@ -14,6 +14,7 @@ import {
 import GuageIcon from "../../icons/guage-icon";
 import DistanceIcon from "../../icons/distance-icon";
 import { format } from "date-fns";
+import { convertEstimatedTimeLine } from "@/helpers/date";
 
 type TripInfoProps = {
   data: TripPageOffer;
@@ -38,7 +39,7 @@ export default function TripInfo({ data }: TripInfoProps) {
     adults,
     luggage,
   } = data;
-  
+
   return (
     <div className="col-start border-Grey-50 h-fit w-full gap-5 rounded-xl border bg-white shadow-md lg:sticky lg:top-0">
       <div className="border-Grey-50 flex-between w-full border-b px-4 py-2">
@@ -105,7 +106,10 @@ export default function TripInfo({ data }: TripInfoProps) {
           </div>
           <div className="flex-start gap-3">
             <GuageIcon />
-            <p>Estimated arrival {estimated_time ?? "-"}</p>
+            <p>
+              Estimated arrival{" "}
+              {convertEstimatedTimeLine(estimated_time) ?? "-"}
+            </p>
           </div>
           <div className="flex-start gap-3">
             <DistanceIcon />

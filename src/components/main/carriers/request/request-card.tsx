@@ -2,7 +2,7 @@ import DownIcon from "@/components/icons/down-icon";
 import { Clock4, Map, User } from "lucide-react";
 import React from "react";
 import BaseButton from "@/components/ui/buttons/base-button";
-import { formattedShortDate } from "@/helpers/date";
+import { convertEstimatedTimeLine, formattedShortDate } from "@/helpers/date";
 import { formatLabel } from "@/helpers/string";
 
 const RequestCard: React.FC<{
@@ -30,6 +30,7 @@ const RequestCard: React.FC<{
     request_type,
     is_instant,
   } = data;
+  console.log("🚀 ~ RequestCard ~ estimated_time:", estimated_time);
 
   const query = new URLSearchParams({
     pickup,
@@ -52,7 +53,7 @@ const RequestCard: React.FC<{
   }).toString();
 
   return (
-    <div className="text-Grey-900 col-start gap-6 rounded-lg bg-white p-4 shadow-md">
+    <div className="text-Grey-900 col-start gap-6 rounded-lg bg-white px-2 py-4 shadow-md sm:p-4">
       <div className="flex w-full items-start justify-between">
         <div className="col-start">
           <span className="text-sm font-semibold sm:text-base">
@@ -61,7 +62,7 @@ const RequestCard: React.FC<{
           </span>
           <span className="text-Grey-500 text-xs font-normal">{book_id}</span>
         </div>
-        <span className="bg-Secondary-900 rounded-full px-3 py-1.5 text-xs font-medium text-white select-none">
+        <span className="bg-Secondary-900 truncate rounded-full px-2 py-1.5 text-xs font-medium text-white select-none sm:px-3">
           {is_instant ? "Instant" : "Scheduled"} {formatLabel(request_type)}{" "}
           Request
         </span>
@@ -86,7 +87,7 @@ const RequestCard: React.FC<{
               <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
             </div>
           )}
-          <div className="flex-center bg-Aqua-300 size-6 rounded-full text-xs font-bold text-white">
+          <div className="flex-center bg-Primary-300 size-6 rounded-full text-xs font-bold text-white">
             B
           </div>
         </div>
@@ -104,7 +105,8 @@ const RequestCard: React.FC<{
               <Map className="size-3 sm:size-4" /> {distance} {distance_unit}
             </span>
             <span className="flex-start gap-1">
-              <Clock4 className="size-3 sm:size-4" /> {estimated_time}
+              <Clock4 className="size-3 sm:size-4" />{" "}
+              {convertEstimatedTimeLine(estimated_time)}
             </span>
           </div>
           <div>

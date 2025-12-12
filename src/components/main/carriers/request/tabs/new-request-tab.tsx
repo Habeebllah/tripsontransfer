@@ -64,7 +64,7 @@ export default async function NewRequestTab({
             href={`/carrier/request?tab=${currentTab}&type=${request.tab}`}
             key={idx}
             className={cn(
-              "w-fit! rounded-full! border px-6! py-2! text-sm font-semibold sm:text-base",
+              "w-fit! rounded-full! border px-2 sm:px-6! py-2! text-sm font-semibold sm:text-base",
               request.tab === currentType
                 ? "border-Aqua-300 bg-Aqua-300! text-white!"
                 : "text-Grey-300! border-Grey-200! hover:text-Aqua-300! hover:border-Aqua-300! bg-transparent!",
