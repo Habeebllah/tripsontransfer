@@ -33,7 +33,7 @@ export default async function ArticleCards() {
     <div className="w-full">
       {articles.length === 0 ? (
         <EmptyUI
-          content="No articles"
+          content="No articles found"
           descripton="All articles will show here"
           className="text-Grey-400 border-Grey-100"
         />

@@ -10,13 +10,20 @@ type Article = {
   title: string;
   slug: string;
   author_name: string;
+  author_email: string;
+  category: number;
   category_name: string;
   tags: Tag[];
+  featured_image: string;
   featured_image_url: string;
+  content: string;
   excerpt: string;
+  status: "draft" | "published";
   is_featured: boolean;
   published_at: string;
   view_count: number;
+  meta_title: string;
+  meta_description: string;
   created_at: string;
 };
 
