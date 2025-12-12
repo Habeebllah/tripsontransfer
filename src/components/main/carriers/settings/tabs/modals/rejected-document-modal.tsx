@@ -2,7 +2,7 @@
 import { useState, useEffect } from "react";
 import { Trash } from "lucide-react";
 import Upload from "/public/svgs/upload.svg";
-import { DocumentDisplay } from "../document-schema";
+import { DocumentDisplayWithKey } from "../document-schema";
 import {
   Dialog,
   DialogContent,
@@ -12,12 +12,14 @@ import {
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import Image from "next/image";
+import SubmitButton from "@/components/ui/buttons/submit-button";
 
 interface RejectedDocumentModalProps {
-  document: DocumentDisplay | null;
+  document: DocumentDisplayWithKey | null;
   isOpen: boolean;
   onClose: () => void;
   onDocumentReupload: (documentId: string, file: File | null) => void;
+  isSubmitting: boolean;
 }
 
 const RejectedDocumentModal = ({
@@ -25,6 +27,7 @@ const RejectedDocumentModal = ({
   isOpen,
   onClose,
   onDocumentReupload,
+  isSubmitting,
 }: RejectedDocumentModalProps) => {
   const [selectedFile, setSelectedFile] = useState<File | null>(null);
   const [previewUrl, setPreviewUrl] = useState<string | null>(null);
@@ -60,10 +63,11 @@ const RejectedDocumentModal = ({
 
   if (!document) return null;
 
-  // Placeholder for rejection reason and current rejected image
-  const rejectionReason =
-    "Vitae cursus nisl vulputate commodo semper consequat ut ipsum nibh. Dui quis lectus at magna.";
-  const rejectedImageUrl = "/images/driver.png"; // Using a placeholder image for the rejected one
+  const rejectionReason = "Document provided is invalid";
+  const fileUrl = document.fileUrl ?? "/svgs/no-data.svg";
+  const fileName = fileUrl.split("/").pop() ?? "Uploaded Document";
+  const isImage = document.type === "image";
+  const fileSize = "";
 
   return (
     <Dialog open={isOpen} onOpenChange={onClose}>
@@ -71,23 +75,27 @@ const RejectedDocumentModal = ({
         <DialogHeader className="border-Grey-50 border-b p-5">
           <DialogTitle className="text-start!">{document.name}</DialogTitle>
         </DialogHeader>
-        <div className="grid gap-4 px-4 py-4">
+        <form onSubmit={handleSubmit} className="grid gap-4 px-4 py-4">
           <div className="flex items-center justify-between rounded-lg border border-gray-200 bg-white p-3 shadow-sm">
             <div className="flex items-center gap-3">
-              <Image
-                src={rejectedImageUrl}
-                alt="Rejected Document"
-                width={48}
-                height={48}
-                className="size-12! rounded-md object-cover md:size-24!"
-              />
+              {isImage ? (
+                <Image
+                  src={fileUrl}
+                  alt={fileName}
+                  width={80}
+                  height={80}
+                  className="rounded-md object-cover"
+                />
+              ) : (
+                <div className="bg-Secondary-900 flex-center h-12 w-12 rounded-md text-sm font-semibold text-white">
+                  {fileName.split(".").pop()?.toUpperCase() ?? "DOC"}
+                </div>
+              )}
               <div className="col-start gap-2">
-                <p className="text-sm font-medium text-gray-800">
-                  IMG_294u8568
-                </p>{" "}
-                {/* Placeholder name */}
-                <p className="text-xs text-gray-500">200 KB</p>{" "}
-                {/* Placeholder size */}
+                <p className="text-sm font-medium">{fileName}</p>
+                {fileSize && (
+                  <p className="text-xs text-gray-500">{fileSize}</p>
+                )}
                 <span className="inline-flex items-center rounded-full bg-red-100 px-2 py-0.5 text-xs font-medium text-red-800">
                   Rejected
                 </span>
@@ -148,21 +156,21 @@ const RejectedDocumentModal = ({
               <Button
                 variant="ghost"
                 size="icon"
+                type="button"
                 onClick={() => setSelectedFile(null)}
               >
                 <Trash className="h-4 w-4 text-red-500" />
               </Button>
             </div>
           )}
-          <Button
-            type="submit"
-            className="w-full"
-            onClick={handleSubmit}
+          <SubmitButton
+            className="bg-Grey-900! hover:bg-Grey-90! h-12 w-full"
             disabled={!selectedFile}
+            isSubmitting={isSubmitting}
           >
             Submit
-          </Button>
-        </div>
+          </SubmitButton>
+        </form>
       </DialogContent>
     </Dialog>
   );

@@ -1,5 +1,5 @@
 "use client";
-import { DocumentDisplay } from "../document-schema";
+import { DocumentDisplayWithKey } from "../document-schema";
 import {
   Dialog,
   DialogContent,
@@ -10,7 +10,7 @@ import { Button } from "@/components/ui/button";
 import Image from "next/image";
 
 interface SubmittedDocumentModalProps {
-  document: DocumentDisplay | null;
+  document: DocumentDisplayWithKey | null;
   isOpen: boolean;
   onClose: () => void;
 }
@@ -21,10 +21,10 @@ const SubmittedDocumentModal = ({
   onClose,
 }: SubmittedDocumentModalProps) => {
   if (!document) return null;
-
-  // For submitted documents, we'll assume a dummy image for now
-  // In a real application, you would fetch the actual uploaded image URL
-  const dummyImageUrl = "/images/driver.png"; // Using a placeholder image
+  const fileUrl = document.fileUrl ?? "/svgs/no-data.svg";
+  const fileName = fileUrl.split("/").pop() ?? "Uploaded Document";
+  const isImage = document.type === "image";
+  const fileSize = "";
 
   return (
     <Dialog open={isOpen} onOpenChange={onClose}>
@@ -35,16 +35,24 @@ const SubmittedDocumentModal = ({
         <div className="grid gap-4 px-4 py-4">
           <div className="border-Grey-100 flex items-center justify-between rounded-lg border bg-white p-3">
             <div className="flex items-center gap-3">
-              <Image
-                src={dummyImageUrl}
-                alt="Submitted Document"
-                width={48}
-                height={48}
-                className="size-12! rounded-md object-cover md:size-24!"
-              />
+              {isImage ? (
+                <Image
+                  src={fileUrl}
+                  alt={fileName}
+                  width={80}
+                  height={80}
+                  className="rounded-md object-cover"
+                />
+              ) : (
+                <div className="bg-Secondary-900 flex-center h-12 w-12 rounded-md text-sm font-semibold text-white">
+                  {fileName.split(".").pop()?.toUpperCase() ?? "DOC"}
+                </div>
+              )}
               <div className="col-start gap-1">
-                <p className="text-sm font-medium">IMG_294u8568</p>
-                <p className="text-xs text-gray-500">200 KB</p>
+                <p className="text-sm font-medium">{fileName}</p>
+                {fileSize && (
+                  <p className="text-xs text-gray-500">{fileSize}</p>
+                )}
                 <span className="bg-Yellow-0 text-Yellow-100 inline-flex items-center rounded-full px-2 py-0.5 text-xs font-medium">
                   Submitted - Pending Verification
                 </span>

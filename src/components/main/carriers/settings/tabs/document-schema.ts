@@ -15,7 +15,7 @@ export type DocumentUploadFormValues = z.infer<typeof documentUploadSchema>;
 // For the UI rendering, we'll also need a status enum and a display schema
 export const DocumentStatusSchema = z.enum([
   "Pending",
-  "Submitted",
+  "Under Review",
   "Verified",
   "Rejected",
 ]);
@@ -28,3 +28,8 @@ export const DocumentDisplaySchema = z.object({
 });
 
 export type DocumentDisplay = z.infer<typeof DocumentDisplaySchema>;
+
+export interface DocumentDisplayWithKey extends DocumentDisplay {
+  serverKey: DocumentServerKey;
+  fileUrl?: string | null;
+}
