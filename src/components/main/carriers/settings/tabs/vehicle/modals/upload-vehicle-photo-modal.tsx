@@ -69,7 +69,7 @@ export default function UploadVehiclePhotoModal({ id }: { id: string }) {
             <ul className="mt-4 list-disc space-y-2 pl-5 text-sm text-gray-700">
               <li>Verification takes up to 2 days</li>
               <li>You can add only 6 photos</li>
-              <li>The car number will be blurred</li>
+              <li>The registration number plate must be boldly showing</li>
             </ul>
             <BaseButton
               onClick={() => setShowRequirements(false)}

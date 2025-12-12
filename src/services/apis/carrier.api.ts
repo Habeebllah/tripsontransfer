@@ -68,37 +68,52 @@ export const getLegalCarrierProfilesApi = async () => {
 };
 
 export const getDigitalPassportPhotoApi = async () => {
-  return Api.get<ApiResponse>(
+  return Api.get<DocumentPhotoResponse>(
     `/carrier/documents/digital-passport-photo/`,
     true,
   );
 };
 
 export const getDriverLicenseBackApi = async () => {
-  return Api.get<ApiResponse>(`/carrier/documents/drivers-license-back/`, true);
+  return Api.get<DocumentPhotoResponse>(
+    `/carrier/documents/drivers-license-back/`,
+    true,
+  );
 };
 
 export const getDriverLicenseFrontApi = async () => {
-  return Api.get<ApiResponse>(
+  return Api.get<DocumentPhotoResponse>(
     `/carrier/documents/drivers-license-front/`,
     true,
   );
 };
 
 export const getSelfieWithDriversLicenseApi = async () => {
-  return Api.get<ApiResponse>(`/carrier/documents/selfie-with-license/`, true);
+  return Api.get<DocumentPhotoResponse>(
+    `/carrier/documents/selfie-with-license/`,
+    true,
+  );
 };
 
 export const getVehicleInsuranceApi = async () => {
-  return Api.get<ApiResponse>(`/carrier/documents/vehicle-insurance/`, true);
+  return Api.get<DocumentFileResponse>(
+    `/carrier/documents/vehicle-insurance/`,
+    true,
+  );
 };
 
 export const getVehicleRegistrationCertificateApi = async () => {
-  return Api.get<ApiResponse>(`/carrier/documents/vehicle-registration/`, true);
+  return Api.get<DocumentFileResponse>(
+    `/carrier/documents/vehicle-registration/`,
+    true,
+  );
 };
 
 export const getVehicleSafetyInspectionApi = async () => {
-  return Api.get<ApiResponse>(`/carrier/documents/vehicle-registration/`, true);
+  return Api.get<DocumentFileResponse>(
+    `/carrier/documents/vehicle-registration/`,
+    true,
+  );
 };
 
 export const createVehicleApi = async (body: CarrierVehiclePayload) => {
@@ -166,7 +181,7 @@ export const pickVehicleDefaultPicturesApi = async (
 };
 
 export const createDigitalPassportPhotoApi = async (body: FormData) => {
-  return Api.post<FormData, ApiResponse>(
+  return Api.post<FormData, DocumentPhotoResponse>(
     `/carrier/documents/digital-passport-photo/`,
     body,
     true,
@@ -174,7 +189,7 @@ export const createDigitalPassportPhotoApi = async (body: FormData) => {
 };
 
 export const createDriverLicenseBackApi = async (body: FormData) => {
-  return Api.post<FormData, ApiResponse>(
+  return Api.post<FormData, DocumentPhotoResponse>(
     `/carrier/documents/drivers-license-back/`,
     body,
     true,
@@ -182,7 +197,7 @@ export const createDriverLicenseBackApi = async (body: FormData) => {
 };
 
 export const createDriverLicenseFrontApi = async (body: FormData) => {
-  return Api.post<FormData, ApiResponse>(
+  return Api.post<FormData, DocumentPhotoResponse>(
     `/carrier/documents/drivers-license-front/`,
     body,
     true,
@@ -190,7 +205,7 @@ export const createDriverLicenseFrontApi = async (body: FormData) => {
 };
 
 export const createSelfieWithDriversLicenseApi = async (body: FormData) => {
-  return Api.post<FormData, ApiResponse>(
+  return Api.post<FormData, DocumentPhotoResponse>(
     `/carrier/documents/selfie-with-license/`,
     body,
     true,
@@ -198,7 +213,7 @@ export const createSelfieWithDriversLicenseApi = async (body: FormData) => {
 };
 
 export const createVehicleInsuranceApi = async (body: FormData) => {
-  return Api.post<FormData, ApiResponse>(
+  return Api.post<FormData, DocumentFileResponse>(
     `/carrier/documents/vehicle-insurance/`,
     body,
     true,
@@ -208,7 +223,7 @@ export const createVehicleInsuranceApi = async (body: FormData) => {
 export const createVehicleRegistrationCertificateApi = async (
   body: FormData,
 ) => {
-  return Api.post<FormData, ApiResponse>(
+  return Api.post<FormData, DocumentFileResponse>(
     `/carrier/documents/vehicle-registration/`,
     body,
     true,
@@ -216,7 +231,7 @@ export const createVehicleRegistrationCertificateApi = async (
 };
 
 export const createVehicleSafetyInspectionApi = async (body: FormData) => {
-  return Api.post<FormData, ApiResponse>(
+  return Api.post<FormData, DocumentFileResponse>(
     `/carrier/documents/vehicle-registration/`,
     body,
     true,

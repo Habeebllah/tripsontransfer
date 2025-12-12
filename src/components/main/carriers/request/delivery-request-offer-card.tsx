@@ -1,4 +1,4 @@
-import { formattedShortDate } from "@/helpers/date";
+import { convertEstimatedTimeLine, formattedShortDate } from "@/helpers/date";
 import DownIcon from "@/components/icons/down-icon";
 import { Clock4, Map } from "lucide-react";
 import ViewDeliveryRequestDetailAction from "./actions/view-delivery-request-detail-action";
@@ -60,7 +60,7 @@ export default function DeliveryRequestOfferCard({
               <Map className="size-3 sm:size-4" /> {distance} {distance_unit}
             </span>
             <span className="flex-start gap-1">
-              <Clock4 className="size-3 sm:size-4" /> {estimated_time}
+              <Clock4 className="size-3 sm:size-4" />  {convertEstimatedTimeLine(estimated_time)}
             </span>
           </div>
           <div>

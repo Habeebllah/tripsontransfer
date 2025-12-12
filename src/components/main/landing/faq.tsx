@@ -1,29 +1,27 @@
 "use client";
 
 import { cn } from "@/lib/utils";
+import { TFunction } from "i18next";
 import { Minus, Plus } from "lucide-react";
 import { useState } from "react";
+import { useTranslation } from "react-i18next";
 
-export const faqQuestions = [
+export const faqQuestions = (t: TFunction) => [
   {
-    title: "How do I book a transfer?",
-    content:
-      "Simply enter your pickup and drop-off details, select your vehicle type, review the fare, and confirm your booking in minutes.",
+    title: t("langing_faq_1_title"),
+    content: t("langing_faq_1_desc"),
   },
   {
-    title: "Are prices fixed or subject to change?",
-    content:
-      "All prices shown are upfront and fixed. There are no hidden charges — what you see is what you pay.",
+    title: t("langing_faq_2_title"),
+    content: t("langing_faq_2_desc"),
   },
   {
-    title: "Can I modify or cancel my booking?",
-    content:
-      "Yes. You can easily modify or cancel a booking through your account dashboard. Cancellation policies may vary by trip type.",
+    title: t("langing_faq_3_title"),
+    content: t("langing_faq_3_desc"),
   },
   {
-    title: "How are drivers selected?",
-    content:
-      "All drivers are verified professionals with valid licenses and well-maintained vehicles to ensure safety, reliability, and comfort.",
+    title: t("langing_faq_4_title"),
+    content: t("langing_faq_4_desc"),
   },
 ];
 
@@ -31,7 +29,9 @@ type FaqSectionType = {
   data?: { title: string; content: string }[];
 };
 
-export default function Faq({ data = faqQuestions }: FaqSectionType) {
+export default function Faq({ data }: FaqSectionType) {
+  const { t } = useTranslation();
+  const faqLinks = !data ? faqQuestions(t) : data;
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
   const toggleFaq = (id: number) => {
@@ -48,10 +48,10 @@ export default function Faq({ data = faqQuestions }: FaqSectionType) {
         <div className="grid w-full gap-6 lg:grid-cols-[403px_1fr]">
           <div className="flex w-full flex-col items-center justify-center gap-6 lg:items-start lg:justify-start">
             <h6 className="text-Aqua-300 text-center text-sm font-bold uppercase lg:text-start">
-              common questions
+              {t("faq_heading_title")}
             </h6>
             <h2 className="text-center text-4xl font-bold lg:text-start lg:text-5xl">
-              Frequently asked questions
+              {t("faq_title")}
             </h2>
             <div className="flex-start gap-2">
               <div className="border-Aqua-25 bg-Aqua-0 flex-center size-12 rounded-full border">
@@ -70,19 +70,19 @@ export default function Faq({ data = faqQuestions }: FaqSectionType) {
               </div>
               <div className="col-start gap-1">
                 <h5 className="text-Grey-900 text-base font-bold">
-                  Help desk{" "}
+                  {t("faq_help_desk_text")}{" "}
                   <span className="bg-Aqua-0 text-Aqua-300 rounded-full px-2 py-1 text-sm">
-                    LIVE CHAT
+                    {t("faq_live_chat_text")}
                   </span>
                 </h5>
                 <p className="text-Grey-700 text-sm font-normal">
-                  Contact with customer services.
+                  {t("faq_live_chat_desc")}
                 </p>
               </div>
             </div>
           </div>
           <div className="col-start ml-auto w-full gap-y-3 lg:max-w-[90%]">
-            {data.map((question, idx) => (
+            {faqLinks.map((question, idx) => (
               <button
                 key={idx}
                 onClick={() => toggleFaq(idx)}

@@ -9,9 +9,10 @@ import {
 } from "react-hook-form";
 import { PhoneSignUpSchemaType } from "./schemas";
 import SubmitButton from "../ui/buttons/submit-button";
-import { PhoneInput } from 'react-international-phone';
-import 'react-international-phone/style.css';
+import { PhoneInput } from "react-international-phone";
+import "react-international-phone/style.css";
 import { DialogClose } from "../ui/dialog";
+import { useTranslation } from "react-i18next";
 
 type SignUpPhoneProps = {
   register: UseFormRegister<PhoneSignUpSchemaType>;
@@ -28,12 +29,14 @@ export default function SignUpPhone({
   control,
   isSubmitting,
 }: SignUpPhoneProps) {
+  const { t } = useTranslation();
+
   return (
     <div className="col-start gap-5">
       <form onSubmit={onSubmit} className="w-full space-y-5">
         <div className="col-start gap-2">
           <label className="text-Grey-900 text-sm font-medium">
-            Phone Number
+            {t("sign_up_phone_label")}
           </label>
           <div className="border-Grey-100 bg-Grey-10 has-[input:focus]:border-Primary-500 flex w-full items-center rounded-lg">
             <Controller
@@ -44,8 +47,8 @@ export default function SignUpPhone({
                   defaultCountry="ua"
                   value={field.value}
                   countrySelectorStyleProps={{
-                    className:"h-12!",
-                    buttonClassName:"h-full!"
+                    className: "h-12!",
+                    buttonClassName: "h-full!",
                   }}
                   onChange={field.onChange}
                   className="w-full!"
@@ -61,26 +64,26 @@ export default function SignUpPhone({
           isSubmitting={isSubmitting}
           className="w-full"
         >
-          Request OTP
+          {t("sign_up_email_button")}
         </SubmitButton>
       </form>
       <p className="mx-auto max-w-[400px] text-center text-sm font-normal md:text-base">
-        By registering, you agree to our{" "}
+        {t("sign_up_email_text")}{" "}
         <DialogClose asChild>
           <Link
             href={"/privacy-policy"}
             className="text-Aqua-300 font-semibold"
           >
-            Privacy Policy
+            {t("link_privacy_policy")}
           </Link>
         </DialogClose>
-        , as well as the{" "}
+        , {t("sign_up_email_text_2")}{" "}
         <DialogClose asChild>
           <Link
             href={"/service-agreement"}
             className="text-Aqua-300 font-semibold"
           >
-            Service Agreement
+            {t("link_service_agreement")}
           </Link>
         </DialogClose>
       </p>

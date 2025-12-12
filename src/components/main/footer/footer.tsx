@@ -1,31 +1,38 @@
-import { footerLinks, socialLinks } from "./routes";
+"use client";
+import { getFooterLinks, socialLinks } from "./routes";
 import Image from "next/image";
 import AppleStore from "/public/svgs/apple-store.svg";
 import PlayStore from "/public/svgs/google-play.svg";
 import Link from "next/link";
 import CountryChanger from "@/components/ui/options/country-changer";
+import { useTranslation } from "react-i18next";
 
 export default function Footer() {
+  const { t } = useTranslation();
+  const footerOptionLinks = getFooterLinks(t);
+
   return (
     <footer className="text-Grey-900 bg-white px-4 py-12">
       <div className="container mx-0! md:mx-auto!">
         <div className="grid w-full grid-cols-2 gap-5 pb-14 md:grid-cols-3 lg:grid-cols-6">
           <div className="col-span-2 flex w-full flex-col items-start justify-start gap-4 md:col-span-1">
-            <h3 className="text-sm font-semibold md:text-lg">Get The App</h3>
+            <h3 className="text-sm font-semibold md:text-lg">
+              {t("footer_company_title")}
+            </h3>
             <div className="col-start gap-3">
               <Image src={AppleStore} alt="applestore" />
               <Image src={PlayStore} alt="playstore" />
             </div>
           </div>
-          {footerLinks.map((item) => (
+          {footerOptionLinks.map((item, idx) => (
             <div
-              key={item.title}
+              key={idx}
               className="flex w-full flex-col items-start justify-start gap-4"
             >
               <h3 className="text-sm font-semibold md:text-lg">{item.title}</h3>
               <ul className="col-start gap-y-3">
-                {item.links.map((link) => (
-                  <li key={link.text}>
+                {item.links.map((link, i) => (
+                  <li key={i}>
                     <Link
                       href={link.href}
                       className="hover:text-Secondary-900 cursor-pointer text-xs font-normal transition-all hover:underline md:text-sm"
@@ -43,7 +50,7 @@ export default function Footer() {
             <div className="w-full md:w-fit">
               <CountryChanger />
             </div>
-            <nav className="col-start gap-2 mt-4 md:mt-0">
+            <nav className="col-start mt-4 gap-2 md:mt-0">
               <h6 className="text-xs font-medium md:hidden">
                 Connect with us on our social
               </h6>
@@ -68,7 +75,7 @@ export default function Footer() {
             </nav>
           </div>
           <p className="text-Grey-600 flex flex-wrap items-start gap-1 text-xs font-medium md:items-center">
-            © GetTranzport 2025. {" "}
+            © GetTranzport 2025.{" "}
             <span className="flex flex-wrap items-center gap-1">
               Owned & controlled by :{" "}
               <Image

@@ -39,7 +39,6 @@ export default function BookingInfo({
     rideEndsDate,
     rideEndsTime,
   } = useBooking();
-    console.log("🚀 ~ BookingInfo ~ distance:", distance)
 
   const { estimatedArrival, estimatedMinutes } = useRideDuration(
     pickupDate,

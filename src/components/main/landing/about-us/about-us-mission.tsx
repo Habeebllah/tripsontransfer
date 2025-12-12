@@ -1,7 +1,11 @@
+"use client";
 import Image from "next/image";
 import MissionImage from "/public/images/about-mission.png";
+import { useTranslation } from "react-i18next";
 
 export default function AboutUsMission() {
+  const { t } = useTranslation();
+
   return (
     <section className="w-full">
       <div className="container py-12">
@@ -17,12 +21,10 @@ export default function AboutUsMission() {
               />
               <div className="col-start gap-1">
                 <h3 className="text-lg font-bold sm:max-w-[250px] sm:text-xl md:text-2xl">
-                  Mission
+                  {t("mission_title")}
                 </h3>
                 <p className="text-Grey-500 text-base font-normal">
-                  To make long-distance travel fair, affordable, transparent,
-                  and globally accessible by giving passengers the power to
-                  choose their preferred ride prices and service providers.
+                  {t("mission_desc")}
                 </p>
               </div>
             </div>
@@ -36,13 +38,10 @@ export default function AboutUsMission() {
               />
               <div className="col-start gap-1">
                 <h3 className="text-lg font-bold sm:max-w-[250px] sm:text-xl md:text-2xl">
-                  Vision
+                  {t("vision_title")}
                 </h3>
                 <p className="text-Grey-500 text-base font-normal">
-                  To become the world’s leading long-distance ride-hiring
-                  marketplace—operating across all cities, languages, and
-                  currencies—connecting people to safe, professional, and
-                  reliable transport anywhere on Earth.
+                  {t("vision_desc")}
                 </p>
               </div>
             </div>
@@ -59,15 +58,10 @@ export default function AboutUsMission() {
               />
               <div className="col-start gap-1">
                 <h3 className="text-lg font-bold sm:max-w-[250px] sm:text-xl md:text-2xl">
-                  Why we exist
+                  {t("why_we_exist_title")}
                 </h3>
                 <p className="text-Grey-500 text-base font-normal">
-                  The platform was created to address global concerns about
-                  unfair and inflated transportation fares. Public complaints
-                  from passengers demanding transparency inspired the creation
-                  of GetTranzport.com. By enabling drivers to set competitive
-                  rates, passengers enjoy freedom of choice and an open,
-                  balanced marketplace.
+                  {t("why_we_exist_desc")}
                 </p>
               </div>
             </div>

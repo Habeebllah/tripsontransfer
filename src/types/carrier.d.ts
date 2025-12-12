@@ -350,3 +350,40 @@ type LegalCarrierData = {
 };
 
 type LegalCarrierResponse = ApiResponse & LegalCarrierData;
+
+type BackendDocumentStatus =
+  | "pending"
+  | "under_review"
+  | "verified"
+  | "rejected";
+
+type DocumentServerKey =
+  | "digitalPassport"
+  | "selfieWithDl"
+  | "vehicleReg"
+  | "dlFront"
+  | "dlBack"
+  | "insurance"
+  | "vehicleInspection";
+
+type DocumentPhotoResponse = {
+  id: number;
+  carrier: number;
+  carrier_email: string;
+  photo: string;
+  photo_url: string;
+  status: BackendDocumentStatus;
+  created_at: string;
+  updated_at: string;
+};
+
+type DocumentFileResponse = {
+  id: number;
+  carrier: number;
+  carrier_email: string;
+  document: string;
+  document_url: string;
+  status: BackendDocumentStatus;
+  created_at: string;
+  updated_at: string;
+};

@@ -22,7 +22,7 @@ export default function BookAction({
   return (
     <Drawer direction="right">
       <DrawerTrigger asChild>
-        <BaseButton className="w-fit! px-6 py-2!">Book</BaseButton>
+        <BaseButton className="w-fit! px-6 py-2!">Pay Now</BaseButton>
       </DrawerTrigger>
       <DrawerContent
         aria-describedby={undefined}
@@ -99,19 +99,19 @@ export default function BookAction({
                 {offer.carrier_vehicle_name}
               </p>
             </div>
-            <div className="grid w-full grid-cols-2">
+            {/* <div className="grid w-full grid-cols-2">
               <p className="text-Grey-500 text-base font-medium md:text-lg">
                 Model
               </p>
               <p className="text-Grey-900 text-base font-bold md:text-lg">
                 {offer.carrier_vehicle_name}
               </p>
-            </div>
+            </div> */}
             <div className="grid w-full grid-cols-2">
               <p className="text-Grey-500 text-base font-medium md:text-lg">
                 Class
               </p>
-              <p className="text-Grey-900 text-base font-bold md:text-lg uppercase">
+              <p className="text-Grey-900 text-base font-bold uppercase md:text-lg">
                 {vehicle_category_details.name}
               </p>
             </div>
@@ -119,13 +119,17 @@ export default function BookAction({
               <p className="text-Grey-500 text-base font-medium md:text-lg">
                 Passengers
               </p>
-              <p className="text-Grey-900 text-base font-bold md:text-lg">{vehicle_category_details.no_of_passengers}</p>
+              <p className="text-Grey-900 text-base font-bold md:text-lg">
+                {vehicle_category_details.no_of_passengers}
+              </p>
             </div>
             <div className="grid w-full grid-cols-2">
               <p className="text-Grey-500 text-base font-medium md:text-lg">
                 Baggage
               </p>
-              <p className="text-Grey-900 text-base font-bold md:text-lg">{vehicle_category_details.no_of_bags}</p>
+              <p className="text-Grey-900 text-base font-bold md:text-lg">
+                {vehicle_category_details.no_of_bags}
+              </p>
             </div>
             <div className="grid w-full grid-cols-2">
               <p className="text-Grey-500 text-base font-medium md:text-lg">
@@ -146,9 +150,11 @@ export default function BookAction({
           </div>
         </div>
         <div className="border-Grey-100 flex-between w-full border-t px-4 py-4">
-          <h3 className="text-2xl font-bold md:text-4xl">${offer.offer_price}</h3>
+          <h3 className="text-2xl font-bold md:text-4xl">
+            ${offer.offer_price}
+          </h3>
           <BaseButton disabled className="w-fit! px-8 py-3!">
-            Book
+            Pay Now
           </BaseButton>
         </div>
       </DrawerContent>

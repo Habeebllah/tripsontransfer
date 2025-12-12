@@ -1,34 +1,36 @@
 "use client";
+
 import Image from "next/image";
 import RouteImage from "/public/images/route.png";
 import { useState } from "react";
 import { cn } from "@/lib/utils";
+import { TFunction } from "i18next";
+import { useTranslation } from "react-i18next";
 
-const routeData = [
+const routeData = (t: TFunction) => [
   {
     id: 1,
     icon: "/svgs/route.svg",
-    title: "Enter your route and select car",
-    content:
-      "Enter all the required data in the search field and then choose the desired vehicle.",
+    title: t("route_title_1"),
+    content: t("route_desc_1"),
   },
   {
     id: 2,
     icon: "/svgs/car.svg",
-    title: "Complete booking form",
-    content:
-      "Enter the details of the lead passenger, add extras if you wish. Proceed to payment and receive your voucher.",
+    title: t("route_title_2"),
+    content: t("route_desc_2"),
   },
   {
     id: 3,
     icon: "/svgs/driver.svg",
-    title: "Meet your driver",
-    content:
-      "You will receive your driver's details 6 hours prior to pickup and he will be waiting for you on-site with a Name Sign.",
+    title: t("route_title_3"),
+    content: t("route_desc_3"),
   },
 ];
 
 export default function Routine() {
+  const { t } = useTranslation();
+  const routineLinks = routeData(t);
   const [openInfo, setOpenInfo] = useState<number>(1);
 
   const toggleInfo = (id: number) => {
@@ -40,7 +42,7 @@ export default function Routine() {
       <div className="container py-12">
         <div className="grid w-full gap-8 lg:grid-cols-[688px_1fr]">
           <div className="col-start w-full gap-6">
-            {routeData.map((info, idx) => (
+            {routineLinks.map((info, idx) => (
               <div
                 key={idx}
                 className="relative flex w-full items-start justify-between gap-5 md:w-[90%]"

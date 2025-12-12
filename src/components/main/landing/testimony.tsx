@@ -1,8 +1,8 @@
 "use client";
 
 import DynamicSwiper from "@/components/ui/swiper/dynamic-swiper";
-import { JSX } from "react";
 import GetUserName from "../header/get-user-name";
+import { useTranslation } from "react-i18next";
 
 const testimonials = [
   {
@@ -46,15 +46,10 @@ const testimonials = [
     place: "Sydney, Australia",
   },
 ];
-export default function Testimony({
-  title = (
-    <h2 className="max-w-[305px] text-center text-3xl font-bold md:text-4xl lg:text-5xl">
-      Stories From the Road
-    </h2>
-  ),
-}: {
-  title?: JSX.Element;
-}) {
+
+export default function Testimony() {
+  const { t } = useTranslation();
+
   return (
     <section className="bg-Aqua-300 text-white">
       <div className="container py-12 md:py-20">
@@ -73,9 +68,11 @@ export default function Testimony({
                   fill="white"
                 />
               </svg>
-              Testimonies
+              {t("testimony_heading_title")}
             </h4>
-            {title}
+            <h2 className="max-w-[305px] text-center text-3xl font-bold md:text-4xl lg:text-5xl">
+              {t("testimony_stories_title")}
+            </h2>
           </div>
         </div>
 

@@ -1,61 +1,69 @@
+"use client";
+import { TFunction } from "i18next";
 import Image from "next/image";
+import { useTranslation } from "react-i18next";
 
-const whatWeOfferData = [
+const whatWeOfferData = (t: TFunction) => [
   {
-    title: "Instant-Response Ride-Hiring",
-    desc: "Immediate driver offers for urgent trips.",
+    title: t("what_we_offer_title_1"),
+    desc: t("what_we_offer_desc_1"),
   },
   {
-    title: "Multiple Fare Quotes",
-    desc: "Passengers choose the best price offered by drivers.",
+    title: t("what_we_offer_title_2"),
+    desc: t("what_we_offer_desc_2"),
   },
   {
-    title: "Worldwide Operations",
-    desc: "Available in all cities, languages, and currencies.",
+    title: t("what_we_offer_title_3"),
+    desc: t("what_we_offer_desc_3"),
   },
   {
-    title: "Long-Distance & Intercity Rides",
-    desc: "City-to-city and cross-regional travel.",
+    title: t("what_we_offer_title_4"),
+    desc: t("what_we_offer_desc_4"),
   },
   {
-    title: "Airport Transfers",
-    desc: "Reliable pickup and drop-off worldwide.",
+    title: t("what_we_offer_title_5"),
+    desc: t("what_we_offer_desc_5"),
   },
   {
-    title: "Chauffeur & Executive Services",
-    desc: "Corporate-level and VIP transportation.",
+    title: t("what_we_offer_title_6"),
+    desc: t("what_we_offer_desc_6"),
   },
   {
-    title: "Shared Rides",
-    desc: "Cost-effective options through ride-sharing.",
+    title: t("what_we_offer_title_7"),
+    desc: t("what_we_offer_desc_7"),
   },
   {
-    title: "Parcel & Light Cargo Transport",
-    desc: "For approved goods.",
+    title: t("what_we_offer_title_8"),
+    desc: t("what_we_offer_desc_8"),
   },
 ];
 
-const otherOfferData = [
+const otherOfferData = (t: TFunction) => [
   {
-    title: "Core values",
+    title: t("other_offer_title_1"),
     offers: [
-      "Transparency",
-      "Fairness",
-      "Innovation",
-      "Global Access",
-      "Safety",
-      "Professionalism",
-      "Empowerment",
+      t("other_offer_desc_1_1"),
+      t("other_offer_desc_1_2"),
+      t("other_offer_desc_1_3"),
+      t("other_offer_desc_1_4"),
+      t("other_offer_desc_1_5"),
+      t("other_offer_desc_1_6"),
+      t("other_offer_desc_1_7"),
     ],
     desc: "",
   },
   {
-    title: "Who we serve",
+    title: t("other_offer_title_2"),
     offers: [
-      "Long-distance travelers",
-      "Intercity commuters",
-      "Students",
-      "Business professionals",
+      t("other_offer_desc_2_1"),
+      t("other_offer_desc_2_2"),
+      t("other_offer_desc_2_3"),
+      t("other_offer_desc_2_4"),
+      // t("other_offer_desc_2_5"),
+      // t("other_offer_desc_2_6"),
+      // t("other_offer_desc_2_7"),
+      // t("other_offer_desc_2_8"),
+      // t("other_offer_desc_2_9"),
       "Families",
       "Tourists",
       "Budget-conscious riders",
@@ -78,15 +86,19 @@ const otherOfferData = [
 ];
 
 export default function AboutUsWhatWeOffer() {
+  const { t } = useTranslation();
+  const whatWeOfferLists = whatWeOfferData(t);
+  const otherOfferLists = otherOfferData(t);
+
   return (
     <section className="w-full">
       <div className="container py-12">
         <div className="col-center gap-8">
           <h2 className="text-center text-4xl font-bold lg:text-5xl">
-            What we offer
+            {t("what_we_offer_title_text")}
           </h2>
           <div className="grid w-full grid-cols-2 items-start justify-start gap-5 md:grid-cols-4 md:gap-6">
-            {whatWeOfferData.map((offer, idx) => (
+            {whatWeOfferLists.map((offer, idx) => (
               <div className="col-start w-full gap-4" key={idx}>
                 <Image
                   src={`/svgs/about/offer-${idx + 1}.svg`}
@@ -107,7 +119,7 @@ export default function AboutUsWhatWeOffer() {
             ))}
           </div>
           <div className="mt-6 grid grid-cols-1 items-start justify-start gap-5 md:grid-cols-2">
-            {otherOfferData.map((offer, idx) => (
+            {otherOfferLists.map((offer, idx) => (
               <div
                 key={idx}
                 className="group col-start border-Grey-100 w-full gap-5 rounded-2xl border px-4 py-5 transition-colors duration-300 hover:bg-[#11C35A] hover:text-white md:px-6"

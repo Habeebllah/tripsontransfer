@@ -13,7 +13,7 @@ const DocumentStatusBadge = ({
       bgColor = "bg-gray-200";
       textColor = "text-gray-800";
       break;
-    case "Submitted":
+    case "Under Review":
       bgColor = "bg-yellow-100";
       textColor = "text-yellow-800";
       break;

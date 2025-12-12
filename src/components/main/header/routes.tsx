@@ -28,7 +28,19 @@ export const getCompanyMenuDrawerLinks = (t: TFunction) => [
   {
     href: "/agents",
     text: t("link_for_agent"),
-  }
+  },
+];
+
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
+export const getBlogMenuDrawerLinks = (t: TFunction) => [
+  {
+    href: "/articles",
+    text: "Articles",
+  },
+  {
+    href: "/resources",
+    text: "Resources",
+  },
 ];
 
 export const getSupportMenuDrawerLinks = (t: TFunction) => [
@@ -57,31 +69,31 @@ export const getServiceMenuDrawerLinks = (t: TFunction) => [
   },
   {
     href: "?query=long_distance_ride_hire",
-    text: "Long-Distance Ride-Hire",
+    text: t("footer_long_distance_ride_hire_text"),
     isNew: true,
     icon: LongDistanceIcon,
   },
   {
     href: "?query=city_to_city_ride_hire",
-    text: "City-to-City Ride-Hire",
+    text: t("footer_city_to_city_ride_hire_text"),
     isNew: true,
     icon: CityIcon,
   },
   {
     href: "?query=airport_pickup_dropoff",
-    text: "Airport Pick-Up & Drop-Off",
+    text: t("footer_airport_pickup_dropoff_text"),
     isNew: true,
     icon: PlaneLandingIcon,
   },
   {
     href: "?query=passenger_transfer",
-    text: "Passenger Transfer",
+    text: t("footer_passenger_transfer_text"),
     isNew: true,
     icon: PassengerIcon,
   },
   {
     href: "?query=item_delivery",
-    text: "Item Delivery",
+    text: t("footer_item_delivery_text"),
     isNew: true,
     icon: ItemDeliveryIcon,
   },

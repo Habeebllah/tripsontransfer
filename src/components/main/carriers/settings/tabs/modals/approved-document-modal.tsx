@@ -1,5 +1,5 @@
 "use client";
-import { DocumentDisplay } from "../document-schema";
+import { DocumentDisplayWithKey } from "../document-schema";
 import {
   Dialog,
   DialogContent,
@@ -10,7 +10,7 @@ import { Button } from "@/components/ui/button";
 import Image from "next/image";
 
 interface ApprovedDocumentModalProps {
-  document: DocumentDisplay | null;
+  document: DocumentDisplayWithKey | null;
   isOpen: boolean;
   onClose: () => void;
 }
@@ -22,8 +22,17 @@ const ApprovedDocumentModal = ({
 }: ApprovedDocumentModalProps) => {
   if (!document) return null;
 
-  // In a real application, you would fetch the actual uploaded image URL
-  const dummyImageUrl = "/images/driver.png"; // Using a placeholder image
+  // Use actual file URL if available
+  const fileUrl = document.fileUrl ?? "/svgs/no-data.svg";
+
+  // Extract file name from URL if available
+  const fileName = fileUrl.split("/").pop() ?? "Uploaded Document";
+
+  // Determine if file is image or document
+  const isImage = document.type === "image";
+
+  // Optional: file size (if you want to fetch it, you'd need HEAD request, skipping for simplicity)
+  const fileSize = ""; // Placeholder, could be added if needed
 
   return (
     <Dialog open={isOpen} onOpenChange={onClose}>
@@ -34,16 +43,24 @@ const ApprovedDocumentModal = ({
         <div className="grid gap-4 px-4 py-4">
           <div className="border-Grey-100 flex items-center justify-between rounded-lg border bg-white p-3">
             <div className="flex items-center gap-3">
-              <Image
-                src={dummyImageUrl}
-                alt="Submitted Document"
-                width={48}
-                height={48}
-                className="size-12! rounded-md object-cover md:size-24!"
-              />
+              {isImage ? (
+                <Image
+                  src={fileUrl}
+                  alt={fileName}
+                  width={80}
+                  height={80}
+                  className="rounded-md object-cover"
+                />
+              ) : (
+                <div className="bg-Secondary-900 flex-center h-12 w-12 rounded-md text-sm font-semibold text-white">
+                  {fileName.split(".").pop()?.toUpperCase() ?? "DOC"}
+                </div>
+              )}
               <div className="col-start gap-1">
-                <p className="text-sm font-medium">IMG_294u8568</p>
-                <p className="text-xs text-gray-500">200 KB</p>
+                <p className="text-sm font-medium">{fileName}</p>
+                {fileSize && (
+                  <p className="text-xs text-gray-500">{fileSize}</p>
+                )}
                 <span className="bg-Green-0 border-Green-25 text-Green-200 inline-flex items-center rounded-full px-2 py-0.5 text-xs font-medium">
                   Verified
                 </span>

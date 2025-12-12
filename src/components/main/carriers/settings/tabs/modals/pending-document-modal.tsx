@@ -11,17 +11,20 @@ import {
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import Image from "next/image";
+import SubmitButton from "@/components/ui/buttons/submit-button";
 
 const PendingDocumentModal = ({
   document,
   isOpen,
   onClose,
   onDocumentUpload,
+  isSubmitting,
 }: {
   document: DocumentDisplay | null;
   isOpen: boolean;
   onClose: () => void;
   onDocumentUpload: (documentId: string, file: File | null) => void;
+  isSubmitting: boolean;
 }) => {
   const [selectedFile, setSelectedFile] = useState<File | null>(null);
   const [previewUrl, setPreviewUrl] = useState<string | null>(null);
@@ -43,14 +46,13 @@ const PendingDocumentModal = ({
     }
   };
 
-  const handleSubmit = () => {
+  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
     if (document) {
       onDocumentUpload(document.id, selectedFile);
-      onClose();
     }
   };
 
-  console.log("🚀 ~ PendingDocumentModal ~ document:", document);
   if (!document) return null;
 
   return (
@@ -59,7 +61,10 @@ const PendingDocumentModal = ({
         <DialogHeader className="border-Grey-100 border-b px-4 py-4">
           <DialogTitle className="text-start!">{document.name}</DialogTitle>
         </DialogHeader>
-        <div className="grid grid-cols-1 gap-4 px-6 py-4">
+        <form
+          onSubmit={handleSubmit}
+          className="grid grid-cols-1 gap-4 px-6 py-4"
+        >
           {!previewUrl ? (
             <label
               htmlFor="file-upload"
@@ -129,21 +134,21 @@ const PendingDocumentModal = ({
               <Button
                 variant="ghost"
                 size="icon"
+                type="button"
                 onClick={() => setSelectedFile(null)}
               >
                 <Trash className="h-4 w-4 text-red-500" />
               </Button>
             </div>
           )}
-          <Button
-            type="submit"
-            className="h-12 w-full"
-            onClick={handleSubmit}
+          <SubmitButton
+            className="bg-Grey-900! hover:bg-Grey-90! h-12 w-full"
             disabled={!selectedFile}
+            isSubmitting={isSubmitting}
           >
             Submit
-          </Button>
-        </div>
+          </SubmitButton>
+        </form>
       </DialogContent>
     </Dialog>
   );

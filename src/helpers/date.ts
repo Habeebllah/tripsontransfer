@@ -72,3 +72,21 @@ export function formattedShortDate(isoString: string): string {
 export function isoToSeconds(isoString: string): number {
   return Math.floor(new Date(isoString).getTime() / 1000);
 }
+
+export function convertEstimatedTimeLine(line: string): string {
+  const match = line.match(/\((-?\d+)m\)/);
+
+  if (!match) return line;
+
+  const minutes = parseInt(match[1], 10);
+
+  const sign = minutes < 0 ? "-" : "";
+  const absMinutes = Math.abs(minutes);
+
+  const hrs = Math.floor(absMinutes / 60);
+  const mins = absMinutes % 60;
+
+  const converted = hrs > 0 ? `${sign}${hrs}h ${mins}m` : `${sign}${mins}m`;
+
+  return line.replace(/\(-?\d+m\)/, `(${converted})`);
+}

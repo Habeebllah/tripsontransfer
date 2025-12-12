@@ -16,8 +16,10 @@ import useAuth from "./hooks/use-auth";
 import useSignUpEmail from "./hooks/use-sign-up-email";
 import useSignUpPhone from "./hooks/use-sign-up-phone";
 import useVerifyEmailAddress from "./hooks/use-verify-email-address";
+import { useTranslation } from "react-i18next";
 
 export default function AuthModal() {
+  const { t } = useTranslation();
   const { closeAuthModal, isAuthModalOpen } = useAuthentication();
   const { setStep, step, resetStep } = useAuth();
 
@@ -76,7 +78,7 @@ export default function AuthModal() {
         </svg>
 
         <h3 className="text-Grey-600 text-lg font-bold md:text-xl lg:text-2xl">
-          Login or sign up
+          {t("auth_modal_title")}
         </h3>
       </div>
     ) : step === "email" || step === "phone" ? (
@@ -89,7 +91,7 @@ export default function AuthModal() {
         >
           <ChevronLeft />
           <h2 className="text-Grey-900 text-xl font-medium md:text-2xl">
-            Log in or sign up
+            {t("auth_modal_title")}
           </h2>
         </button>
       </div>

@@ -11,7 +11,6 @@ export default function RenderingAvailableOffers({
   data: TripPageOffer;
 }) {
   const { offers, vehicle_category_details } = data;
-  console.log("🚀 ~ RenderingAvailableOffers ~ offers:", offers);
 
   return (
     <div className="col-start w-full gap-4">

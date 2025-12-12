@@ -1,4 +1,3 @@
-import EmptyUI from "@/components/ui/empty-ui/empty-ui";
 import {
   getDigitalPassportPhotoApi,
   getDriverLicenseBackApi,
@@ -8,6 +7,8 @@ import {
   getVehicleRegistrationCertificateApi,
   getVehicleSafetyInspectionApi,
 } from "@/services/apis/carrier.api";
+import DocumentCard from "./documents-upload/document-card";
+import { mapStatus, mockDocuments } from "./hooks/use-documents";
 
 export default async function DocumentsTab() {
   const [
@@ -20,13 +21,65 @@ export default async function DocumentsTab() {
     vehicleSafetyInspection,
   ] = await Promise.all([
     getDigitalPassportPhotoApi(),
-    getDriverLicenseBackApi(),
     getDriverLicenseFrontApi(),
+    getDriverLicenseBackApi(),
     getSelfieWithDriversLicenseApi(),
     getVehicleInsuranceApi(),
     getVehicleRegistrationCertificateApi(),
     getVehicleSafetyInspectionApi(),
   ]);
+
+  const mergedDocuments = [
+    {
+      ...mockDocuments[0],
+      status: mapStatus(
+        "status" in digitalPassportsPhoto.body ? digitalPassportsPhoto.body : null
+      ),
+      fileUrl: "photo_url" in digitalPassportsPhoto.body ? digitalPassportsPhoto.body.photo_url : null,
+    },
+    {
+      ...mockDocuments[1],
+      status: mapStatus(
+        "status" in selfiesWithDriversLicense.body ? selfiesWithDriversLicense.body : null
+      ),
+      fileUrl: "photo_url" in selfiesWithDriversLicense.body ? selfiesWithDriversLicense.body.photo_url : null,
+    },
+    {
+      ...mockDocuments[2],
+      status: mapStatus(
+        "status" in vehicleRegistrationCertificate.body ? vehicleRegistrationCertificate.body : null
+      ),
+      fileUrl: "document_url" in vehicleRegistrationCertificate.body ? vehicleRegistrationCertificate.body.document_url : null,
+    },
+    {
+      ...mockDocuments[3],
+      status: mapStatus(
+        "status" in driverLicenseFront.body ? driverLicenseFront.body : null
+      ),
+      fileUrl: "photo_url" in driverLicenseFront.body ? driverLicenseFront.body.photo_url : null,
+    },
+    {
+      ...mockDocuments[4],
+      status: mapStatus(
+        "status" in driverLicenseBack.body ? driverLicenseBack.body : null
+      ),
+      fileUrl: "photo_url" in driverLicenseBack.body ? driverLicenseBack.body.photo_url : null,
+    },
+    {
+      ...mockDocuments[5],
+      status: mapStatus(
+        "status" in vehicleInsurance.body ? vehicleInsurance.body : null
+      ),
+      fileUrl: "document_url" in vehicleInsurance.body ? vehicleInsurance.body.document_url : null,
+    },
+    {
+      ...mockDocuments[6],
+      status: mapStatus(
+        "status" in vehicleSafetyInspection.body ? vehicleSafetyInspection.body : null
+      ),
+      fileUrl: "document_url" in vehicleSafetyInspection.body ? vehicleSafetyInspection.body.document_url : null,
+    },
+  ];
 
   return (
     <div className="col-center mx-auto w-full max-w-2xl gap-5">
@@ -35,45 +88,8 @@ export default async function DocumentsTab() {
       </div>
 
       <div className="w-full space-y-3">
-        <EmptyUI
-          iconSource="/svgs/upload.svg"
-          content="No document uploaded yet"
-        />
-        {/* <div
-          className={`border-Grey-50 flex items-center justify-between rounded-lg border bg-white px-4 py-5 ${
-            doc.status === "Pending" ? "cursor-pointer hover:bg-gray-50" : ""
-          }`}
-        >
-          <p className="text-sm font-medium text-gray-900">{doc.name}</p>
-          <div className="flex cursor-pointer items-center gap-2">
-            <DocumentStatusBadge status={doc.status} />
-            <ChevronRight className="text-Grey-500 size-4" />
-          </div>
-        </div> */}
+        <DocumentCard documents={mergedDocuments} />
       </div>
-
-      {/* <PendingDocumentModal
-        document={selectedDocument}
-        isOpen={isPendingModalOpen}
-        onClose={() => setIsPendingModalOpen(false)}
-        onDocumentUpload={handleDocumentUpload}
-      />
-      <SubmittedDocumentModal
-        document={selectedDocument}
-        isOpen={isSubmittedModalOpen}
-        onClose={() => setIsSubmittedModalOpen(false)}
-      />
-      <ApprovedDocumentModal
-        document={selectedDocument}
-        isOpen={isApprovedModalOpen}
-        onClose={() => setIsApprovedModalOpen(false)}
-      />
-      <RejectedDocumentModal
-        document={selectedDocument}
-        isOpen={isRejectedModalOpen}
-        onClose={() => setIsRejectedModalOpen(false)}
-        onDocumentReupload={handleDocumentReupload}
-      /> */}
     </div>
   );
 }

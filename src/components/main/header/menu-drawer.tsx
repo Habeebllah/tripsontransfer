@@ -14,6 +14,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useTranslation } from "react-i18next";
 import {
+  getBlogMenuDrawerLinks,
   getCompanyMenuDrawerLinks,
   getServiceMenuDrawerLinks,
   getSupportMenuDrawerLinks,
@@ -25,6 +26,7 @@ export default function MenuDrawer() {
   const { t } = useTranslation();
   const companyLinks = getCompanyMenuDrawerLinks(t);
   const supportLinks = getSupportMenuDrawerLinks(t);
+  const blogLinks = getBlogMenuDrawerLinks(t);
   const serviceLinks = getServiceMenuDrawerLinks(t);
 
   return (
@@ -46,7 +48,7 @@ export default function MenuDrawer() {
       </DrawerTrigger>
       <DrawerContent
         aria-describedby={undefined}
-        className="h-screen min-w-[90%] overflow-x-hidden overflow-y-auto rounded-lg p-0 md:right-8! md:my-auto md:max-h-[90vh] md:min-w-[644px] pb-20 md:pb-0"
+        className="h-screen min-w-[90%] overflow-x-hidden overflow-y-auto rounded-lg p-0 pb-20 md:right-8! md:my-auto md:max-h-[90vh] md:min-w-[644px] md:pb-0"
       >
         <DrawerHeader className="w-full p-0!">
           <DrawerTitle className="flex-between w-full"></DrawerTitle>
@@ -54,7 +56,7 @@ export default function MenuDrawer() {
         <div className="grid size-full grid-cols-1 gap-3 overflow-y-auto p-2 md:grid-cols-[1fr_240px]">
           <div className="col-start gap-3 py-3 md:h-full md:overflow-hidden md:hover:overflow-x-hidden md:hover:overflow-y-auto">
             <h3 className="flex-between w-full text-base font-semibold md:text-lg">
-              <span>Core Services</span>
+              <span>{t("footer_core_services_text")}</span>
               <DrawerClose className="md:hidden">
                 <X />
               </DrawerClose>
@@ -83,7 +85,9 @@ export default function MenuDrawer() {
           </div>
           <div className="bg-Grey-25 flex flex-col items-start justify-start gap-12 rounded-lg px-2 py-4 md:h-full md:justify-between md:overflow-hidden md:hover:overflow-x-hidden md:hover:overflow-y-auto">
             <div className="col-start gap-3">
-              <h3 className="text-base font-semibold md:text-lg">Company</h3>
+              <h3 className="text-base font-semibold md:text-lg">
+                {t("footer_company_text")}
+              </h3>
               <nav className="col-start gap-4">
                 {companyLinks.map((link) => (
                   <DrawerClose key={link.text} asChild>
@@ -98,7 +102,25 @@ export default function MenuDrawer() {
               </nav>
             </div>
             <div className="col-start gap-3">
-              <h3 className="text-base font-semibold md:text-lg">Support</h3>
+              <h3 className="text-base font-semibold md:text-lg">Blog</h3>
+              <nav className="col-start gap-4">
+                {blogLinks.map((link) => (
+                  <DrawerClose key={link.text} asChild>
+                    <Link
+                      href={link.href}
+                      className="hover:text-Aqua-300 text-Grey-600 text-sm font-medium"
+                    >
+                      {link.text}
+                    </Link>
+                  </DrawerClose>
+                ))}
+              </nav>
+            </div>
+
+            <div className="col-start gap-3">
+              <h3 className="text-base font-semibold md:text-lg">
+                {t("link_contact_support")}
+              </h3>
               <nav className="col-start gap-4">
                 {supportLinks.map((link) => (
                   <DrawerClose key={link.text} asChild>
@@ -114,7 +136,7 @@ export default function MenuDrawer() {
             </div>
             <div className="col-start gap-3">
               <h3 className="text-base font-semibold md:text-lg">
-                Get The App
+                {t("footer_company_title")}
               </h3>
               <Image src={AppleStore} alt="applestore" />
               <Image src={PlayStore} alt="playstore" />
