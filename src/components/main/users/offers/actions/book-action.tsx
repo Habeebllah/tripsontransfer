@@ -99,14 +99,14 @@ export default function BookAction({
                 {offer.carrier_vehicle_name}
               </p>
             </div>
-            <div className="grid w-full grid-cols-2">
+            {/* <div className="grid w-full grid-cols-2">
               <p className="text-Grey-500 text-base font-medium md:text-lg">
                 Model
               </p>
               <p className="text-Grey-900 text-base font-bold md:text-lg">
                 {offer.carrier_vehicle_name}
               </p>
-            </div>
+            </div> */}
             <div className="grid w-full grid-cols-2">
               <p className="text-Grey-500 text-base font-medium md:text-lg">
                 Class
