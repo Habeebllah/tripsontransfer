@@ -1,3 +1,4 @@
+"use client";
 import BaseButton from "@/components/ui/buttons/base-button";
 import {
   Drawer,
@@ -9,16 +10,48 @@ import {
 } from "@/components/ui/drawer";
 import { extractYear } from "@/helpers/string";
 import { X } from "lucide-react";
-// import DynamicSwiper from "@/components/ui/swiper/dynamic-swiper";
-// import Image from "next/image";
+import { useState } from "react";
 
 export default function BookAction({
+  id,
   offer,
   vehicle_category_details,
 }: {
+  id: number;
   offer: TripOffer;
   vehicle_category_details: VehicleCategory;
 }) {
+  const [loading, setLoading] = useState(false);
+
+  const handleCheckout = async () => {
+    try {
+      setLoading(true);
+      const res = await fetch("/api/stripe/checkout", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          amount: Number(offer.offer_price),
+          currency: "usd",
+          description: `Trip payment - ${offer.carrier_vehicle_name}`,
+          offer_id: id,
+        }),
+      });
+
+      const data = await res.json();
+      if (data?.url) {
+        window.location.href = data.url;
+      } else {
+        console.error(data);
+        alert("Failed to create checkout session");
+      }
+    } catch (err) {
+      console.error(err);
+      alert("An error occurred while initiating checkout.");
+    } finally {
+      setLoading(false);
+    }
+  };
+  
   return (
     <Drawer direction="right">
       <DrawerTrigger asChild>
@@ -153,8 +186,12 @@ export default function BookAction({
           <h3 className="text-2xl font-bold md:text-4xl">
             ${offer.offer_price}
           </h3>
-          <BaseButton disabled className="w-fit! px-8 py-3!">
-            Pay Now
+          <BaseButton
+            disabled={loading}
+            className="w-fit! px-8 py-3!"
+            onClick={handleCheckout}
+          >
+            {loading ? "Redirecting..." : "Pay Now"}
           </BaseButton>
         </div>
       </DrawerContent>

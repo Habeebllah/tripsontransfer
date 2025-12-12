@@ -1,0 +1,161 @@
+import ErrorUI from "@/components/ui/error-ui/error-ui";
+import { getSingleTripRequestsApi } from "@/services/apis/ride.api";
+import { Metadata } from "next";
+import Image from "next/image";
+import SucessIcon from "/public/svgs/success.svg";
+import { Badge } from "@/components/ui/badge";
+import { cn } from "@/lib/utils";
+import { StatusColorsMap } from "@/helpers/status";
+
+export const metadata: Metadata = {
+  title: "My Order",
+};
+
+export default async function page({
+  params,
+  searchParams,
+}: {
+  params: Promise<{ id: string }>;
+  searchParams: Promise<{
+    session_id: string;
+  }>;
+}) {
+  const { id } = await params;
+  const { session_id } = await searchParams;
+
+  const rsp = await getSingleTripRequestsApi(id);
+
+  if (!rsp.ok) {
+    const code = rsp.body.code;
+    const message = rsp.body.message;
+    const description = rsp.body.message;
+
+    const errorDetails = {
+      code,
+      message,
+      description,
+    };
+
+    return (
+      <div className="w-full flex-1 space-y-6 bg-white group-has-data-pending/pending:animate-pulse">
+        <ErrorUI {...errorDetails} />
+      </div>
+    );
+  }
+
+  const data = rsp.body;
+
+  return (
+    <main>
+      <div className="container py-16 md:py-24">
+        <div className="col-center gap-5 md:gap-8">
+          <div className="bg-Aqua-0 flex-center size-28 md:size-36">
+            <Image src={SucessIcon} alt="Success icon" />
+          </div>
+          <div className="col-center gap-2">
+            <h1 className="text-center text-3xl font-semibold md:text-4xl">
+              Payment Successful!
+            </h1>
+            <p className="text-center text-base font-normal text-[#4A5565]">
+              A confirmation email has been sent to your email address
+            </p>
+          </div>
+          <div className="border-Grey-50 w-full max-w-[720px] rounded-lg border">
+            <div className="flex-between border-Grey-100 w-full border-b px-4 py-3">
+              <span className="text-sm font-normal sm:text-base">
+                Reservation Number: <strong>{data.book_id}</strong>
+              </span>
+              <Badge
+                className={cn(
+                  "rounded-lg px-2 py-1 text-xs font-semibold capitalize",
+                  StatusColorsMap["completed"],
+                )}
+              >
+                Confirmed
+              </Badge>
+            </div>
+            <div className="col-start w-full gap-6 px-4 py-6 md:px-6">
+              <div className="col-start w-full gap-3">
+                <h4 className="text-base font-bold md:text-lg">
+                  Transport Details
+                </h4>
+                <ul className="col-start list-disc gap-2 px-5">
+                  <li className="text-sm font-normal md:text-base">
+                    <strong>Vehicle Type: </strong>{" "}
+                    {data.vehicle_category_details.name} (
+                    {data.vehicle_category_details.no_of_passengers} passengers,{" "}
+                    {data.vehicle_category_details.no_of_bags} bags)
+                  </li>
+                  <li className="text-sm font-normal md:text-base">
+                    <strong>Car Model: </strong>
+                    {data.offers.map((offer) => offer.carrier_vehicle_name)}
+                  </li>
+                </ul>
+              </div>
+              <div className="col-start w-full gap-3">
+                <h4 className="text-base font-bold md:text-lg">Trip Details</h4>
+                <ul className="col-start list-disc gap-2 px-5">
+                  <li className="text-sm font-normal md:text-base">
+                    <strong>Pickup Location: </strong> {data.pickup}
+                  </li>
+                  <li className="text-sm font-normal md:text-base">
+                    <strong>Drop-off Location: </strong>
+                    {data.dropoff}
+                  </li>
+                  <li className="text-sm font-normal md:text-base">
+                    <strong>Adults: </strong>
+                    {data.adults}
+                  </li>
+                  <li className="text-sm font-normal md:text-base">
+                    <strong>Kids: </strong>
+                    {data.kids}
+                  </li>
+                  <li className="text-sm font-normal md:text-base">
+                    <strong>Luggage: </strong>
+                    {data.luggage}
+                  </li>
+                </ul>
+              </div>
+              <div className="col-start bg-Grey-10 gap-3 rounded-xl px-4 py-5">
+                <h3 className="text-base font-bold md:text-lg">
+                  Cancellation Policy
+                </h3>
+                <p className="text-sm font-normal md:text-base">
+                  This trip is non-refundable in case of cancellation. Let me
+                  know if you’d like help contacting the driver, planning your
+                  itinerary, or anything else for your trip.
+                </p>
+              </div>
+              <div className="col-start border-Grey-100 w-full border-t px-4 py-3">
+                <div className="flex-between w-full">
+                  <span className="text-Grey-600 text-sm font-normal md:text-base">
+                    Payment Method
+                  </span>
+                  <span className="text-sm font-medium md:text-base">
+                    Stripe
+                  </span>
+                </div>
+                <div className="flex-between w-full">
+                  <span className="text-Grey-600 text-sm font-normal md:text-base">
+                    Transaction ID
+                  </span>
+                  <span className="w-[123px] truncate text-sm font-medium md:text-base">
+                    {session_id}
+                  </span>
+                </div>
+                <div className="flex-between w-full">
+                  <span className="text-Grey-600 text-sm font-normal md:text-base">
+                    Total Amount Paid
+                  </span>
+                  <span className="w-[123px] truncate text-sm font-medium md:text-base">
+                    {data.offers.map((offer) => offer.offer_price)}
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  );
+}
