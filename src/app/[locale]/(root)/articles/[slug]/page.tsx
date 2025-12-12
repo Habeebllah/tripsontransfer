@@ -1,12 +1,15 @@
+import { getSingleBlogArticleApi } from "@/services/apis/blog.api";
+
 type PageParams = {
   params: Promise<{
-    id: string;
+    slug: string;
   }>;
 };
 
 export default async function page({ params }: PageParams) {
-  const { id } = await params;
-  console.log("🚀 ~ page ~ id:", id)
+  const { slug } = await params;
+  const rsp = getSingleBlogArticleApi(slug);
+  console.log("🚀 ~ page ~ rsp:", rsp);
 
   return (
     <main className="py-16 md:py-24">
