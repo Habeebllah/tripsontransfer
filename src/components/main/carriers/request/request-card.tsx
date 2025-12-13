@@ -30,7 +30,6 @@ const RequestCard: React.FC<{
     request_type,
     is_instant,
   } = data;
-  console.log("🚀 ~ RequestCard ~ estimated_time:", estimated_time);
 
   const query = new URLSearchParams({
     pickup,
