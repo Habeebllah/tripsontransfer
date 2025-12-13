@@ -102,7 +102,7 @@ export default function MenuDrawer() {
               </nav>
             </div>
             <div className="col-start gap-3">
-              <h3 className="text-base font-semibold md:text-lg">Blog</h3>
+              <h3 className="text-base font-semibold md:text-lg">Blogs</h3>
               <nav className="col-start gap-4">
                 {blogLinks.map((link) => (
                   <DrawerClose key={link.text} asChild>

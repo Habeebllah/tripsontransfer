@@ -16,6 +16,7 @@ import { useRouter } from "next/navigation";
 import GuageIcon from "../../icons/guage-icon";
 import DistanceIcon from "../../icons/distance-icon";
 import DistanceFormatUI from "./distance-format-ui";
+import { formatMinutes } from "@/helpers/date";
 
 type BookingInfoProps = {
   showOtherInfo?: boolean;
@@ -140,7 +141,7 @@ export default function BookingInfo({
             <p>
               Estimated arrival {estimatedArrival}
               {estimatedArrival && estimatedMinutes !== null
-                ? ` (${estimatedMinutes} minutes)`
+                ? ` (${formatMinutes(estimatedMinutes ?? 0)})`
                 : ""}
             </p>
           </div>

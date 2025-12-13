@@ -25,6 +25,7 @@ const DeliveryRequestCard: React.FC<{
     recommended_price,
     created_at,
   } = data;
+  console.log("🚀 ~ DeliveryRequestCard ~ data:", data);
 
   const query = new URLSearchParams({
     pickup: pickup_address,
@@ -66,7 +67,7 @@ const DeliveryRequestCard: React.FC<{
           <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
             <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
           </div>
-          <div className="flex-center bg-Aqua-300 size-6 rounded-full text-xs font-bold text-white">
+          <div className="flex-center bg-Primary-300 size-6 rounded-full text-xs font-bold text-white">
             B
           </div>
         </div>
@@ -84,7 +85,8 @@ const DeliveryRequestCard: React.FC<{
               <Map className="size-3 sm:size-4" /> {distance} {distance_unit}
             </span>
             <span className="flex-start gap-1">
-              <Clock4 className="size-3 sm:size-4" />  {convertEstimatedTimeLine(estimated_time)}
+              <Clock4 className="size-3 sm:size-4" />{" "}
+              {convertEstimatedTimeLine(estimated_time ?? "")}
             </span>
           </div>
           <div>
