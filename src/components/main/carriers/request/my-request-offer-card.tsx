@@ -53,7 +53,7 @@ export default function MyRequestOfferCard({
               <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
             </div>
           )}
-          <div className="flex-center bg-Aqua-300 size-6 rounded-full text-xs font-bold text-white">
+          <div className="flex-center bg-Primary-300 size-6 rounded-full text-xs font-bold text-white">
             B
           </div>
         </div>

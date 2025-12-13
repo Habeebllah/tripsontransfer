@@ -90,3 +90,18 @@ export function convertEstimatedTimeLine(line: string): string {
 
   return line.replace(/\(-?\d+m\)/, `(${converted})`);
 }
+
+export function formatMinutes(totalMinutes: number): string {
+  if (!Number.isFinite(totalMinutes) || totalMinutes < 0) {
+    return "0 mins";
+  }
+
+  if (totalMinutes < 60) {
+    return `${totalMinutes} mins`;
+  }
+
+  const hours = Math.floor(totalMinutes / 60);
+  const minutes = totalMinutes % 60;
+
+  return minutes === 0 ? `${hours} hrs` : `${hours} hrs ${minutes} mins`;
+}
