@@ -9,23 +9,27 @@ import {
   DrawerTrigger,
 } from "@/components/ui/drawer";
 import { extractYear } from "@/helpers/string";
-import { X } from "lucide-react";
+import { createPaymentValidationAction } from "@/lib/actions/payment.action";
+import { showToast } from "@/lib/toast";
+import { requestTypeMap } from "@/mocks/constants";
+import { Loader2, X } from "lucide-react";
 import { useState } from "react";
 
 export default function BookAction({
-  id,
   offer,
   vehicle_category_details,
+  data,
 }: {
-  id: number;
+  data: TripPageOffer;
   offer: TripOffer;
   vehicle_category_details: VehicleCategory;
 }) {
+  const { id, request_type } = data;
   const [loading, setLoading] = useState(false);
 
   const handleCheckout = async () => {
+    setLoading(true);
     try {
-      setLoading(true);
       const res = await fetch("/api/stripe/checkout", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -38,8 +42,28 @@ export default function BookAction({
       });
 
       const data = await res.json();
-      if (data?.url) {
-        window.location.href = data.url;
+
+      const paymentMethod = data.payment_intent
+        ? data.payment_intent
+        : data.session.payment_method_types?.[0];
+
+      if (data) {
+        const payload: PaymentInfoPayload = {
+          amount: Number(offer.offer_price),
+          request_type: requestTypeMap[request_type],
+          offer_id: offer.id,
+          payment_reference: data.session.id ?? "",
+          payment_method: paymentMethod ?? "",
+          request_id: id,
+        };
+
+        const response = await createPaymentValidationAction(payload);
+
+        if (response.error) {
+          showToast(response.message, "error");
+        } else {
+          window.location.href = data.url;
+        }
       } else {
         console.error(data);
         alert("Failed to create checkout session");
@@ -51,7 +75,7 @@ export default function BookAction({
       setLoading(false);
     }
   };
-  
+
   return (
     <Drawer direction="right">
       <DrawerTrigger asChild>
@@ -191,7 +215,14 @@ export default function BookAction({
             className="w-fit! px-8 py-3!"
             onClick={handleCheckout}
           >
-            {loading ? "Redirecting..." : "Pay Now"}
+            {loading ? (
+              <div className="flex items-center gap-2">
+                <Loader2 className="size-4 animate-spin" />
+                <span className="text-sm">Submitting...</span>
+              </div>
+            ) : (
+              "Pay Now"
+            )}
           </BaseButton>
         </div>
       </DrawerContent>

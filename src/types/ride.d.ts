@@ -1,4 +1,5 @@
 type RideTab = "ride" | "hour" | "delivery";
+type OriginalRequestType = "ride" | "delivery" | "hourly";
 
 type RideStatus =
   | "requesting_offers"
@@ -10,7 +11,7 @@ type RideStatus =
 type DeliveryRequest = {
   id: number;
   book_id: string;
-  request_type: "ride" | "hourly" | "delivery";
+  request_type: OriginalRequestType;
   package_type: string;
   comment: string;
   pickup_address: string;
@@ -66,7 +67,7 @@ type HourlyRequest = {
   id: number;
   book_id: string;
   passenger: number;
-  request_type: "ride" | "hourly" | "delivery";
+  request_type: OriginalRequestType;
   status: RideStatus;
   is_instant: boolean;
   offers_count: number;
