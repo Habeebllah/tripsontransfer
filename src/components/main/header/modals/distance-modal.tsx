@@ -22,7 +22,7 @@ export default function DistanceModal() {
 
   return (
     <Dialog>
-      <DialogTrigger className="hidden text-base font-semibold md:inline-block">
+      <DialogTrigger className="text-sm sm:text-base font-semibold inline-block">
         {distanceUnit}
       </DialogTrigger>
       <DialogContent

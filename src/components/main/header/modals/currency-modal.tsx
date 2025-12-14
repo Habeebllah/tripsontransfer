@@ -44,7 +44,7 @@ export default function CurrencyModal() {
 
   return (
     <Dialog>
-      <DialogTrigger className="hidden text-base font-semibold md:inline-block">
+      <DialogTrigger className="text-sm sm:text-base font-semibold inline-block">
         {currency.symbol}
       </DialogTrigger>
       <DialogContent

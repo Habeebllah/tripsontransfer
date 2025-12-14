@@ -143,7 +143,7 @@ export default function HourTab() {
           required={false}
         />
 
-        <div className="flex flex-wrap gap-5">
+        <div className="grid grid-cols-4 gap-3">
           {[
             { label: t("duration_30mins"), value: 30 },
             { label: t("duration_1hour"), value: 60 },
@@ -155,7 +155,7 @@ export default function HourTab() {
               type="button"
               variant="outline"
               onClick={() => handleDurationSelect(d.value)}
-              className="border-Grey-100 bg-Grey-10 text-Grey-900 rounded-full"
+              className="border-Grey-100 bg-Grey-10 text-Grey-900 rounded-full text-xs! md:text-sm"
             >
               {d.label}
             </Button>
