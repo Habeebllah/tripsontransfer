@@ -1,4 +1,3 @@
-/* eslint-disable react-hooks/exhaustive-deps */
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import {
@@ -35,7 +34,7 @@ export const useIndividualCarrierForm = (
       city: "",
       fullName: user?.fullname ?? "",
       taxIdentificationNumber: "",
-      language: "",
+      language: profile?.languages ?? [],
       residentialAddress: "",
       phone: user?.phone ?? "",
       email: user?.email ?? "",
@@ -53,7 +52,7 @@ export const useIndividualCarrierForm = (
         phone: profile.phone,
         residentialAddress: profile.address,
         taxIdentificationNumber: profile.tax_number ?? "",
-        language: profile.languages?.[0] ?? "",
+        language: profile.languages ?? [],
       });
     }
   }, [profile, reset]);
@@ -85,7 +84,7 @@ export const useIndividualCarrierForm = (
     // Reset state + city when the country changes
     setValue("state", "");
     setValue("city", "");
-  }, [selectedCountry]);
+  }, [selectedCountry, setValue]);
 
   // Load cities when state changes
   useEffect(() => {
@@ -106,7 +105,7 @@ export const useIndividualCarrierForm = (
     if (!cities.some((c) => c.name === selectedCity)) {
       setValue("city", "");
     }
-  }, [selectedCountry, selectedState]);
+  }, [selectedCountry, selectedState, setValue, watch]);
 
   // Options for UI selects
   const countryOptions = Country.getAllCountries()
@@ -137,6 +136,7 @@ export const useIndividualCarrierForm = (
         phone: data.phone,
         fullname: data.fullName,
         tax_number: data.taxIdentificationNumber,
+        languages: data.language,
       };
       const response = await createCarrierIndividualProfileAction(payload);
 

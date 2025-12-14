@@ -216,10 +216,8 @@ export const createDigitalPassportPhotoAction = async (body: FormData) => {
 };
 
 export const createDriverLicenseBackAction = async (body: FormData) => {
-  console.log("🚀 ~ createDriverLicenseBackAction ~ body:", body);
   try {
     const rsp = await createDriverLicenseBackApi(body);
-    console.log("🚀 ~ createDriverLicenseBackAction ~ rsp:", rsp);
 
     if (!rsp.ok) {
       return {
