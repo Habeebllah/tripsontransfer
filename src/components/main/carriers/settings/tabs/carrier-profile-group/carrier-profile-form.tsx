@@ -12,7 +12,7 @@ const ENTITYTYPES: {
   desc: string;
 }[] = [
   {
-    name: "Individual",
+    name: "Individual (Driver)",
     value: "individual",
     desc: "",
   },

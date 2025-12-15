@@ -44,7 +44,7 @@ export default async function ArticleCards() {
               key={article.id}
               className="col-start border-Grey-200 w-full gap-6 overflow-hidden rounded-2xl border"
             >
-              <div className="bg-Grey-25 h-40 w-full md:h-60">
+              <div className="bg-Grey-25 h-40 w-full overflow-hidden rounded-t-2xl md:h-60 flex-center relative">
                 <Image
                   src={article.featured_image_url}
                   alt={`${article.title} image`}

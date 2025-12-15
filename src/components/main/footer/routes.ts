@@ -83,6 +83,10 @@ export const getFooterLinks = (t: TFunction) => [
         text: t("link_privacy_policy"),
         href: "/privacy-policy",
       },
+      // {
+      //   text: "Cookies Policy",
+      //   href: "/cookies-policy",
+      // },
       {
         text: t("link_cancellation_policy"),
         href: "/cancellation-policy",
