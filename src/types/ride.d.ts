@@ -6,7 +6,7 @@ type RideStatus =
   | "cancelled"
   | "confirmed"
   | "completed"
-  | "pending";
+  | "in_progress";
 
 type DeliveryRequest = {
   id: number;
@@ -114,6 +114,11 @@ type HourlyRequest = {
     updated_at: string;
   };
 
+  distance: string;
+  distance_unit: string;
+  estimated_time: string;
+  recommended_price: string;
+
   created_at: string;
   updated_at: string;
 };
@@ -134,6 +139,9 @@ type HourlyRequestPayload = {
   name_to_hold: string;
   comment: string;
   vehicle_category: number;
+  distance: number;
+  estimated_time: string;
+  distance_unit: string;
 };
 
 type RideRequest = {

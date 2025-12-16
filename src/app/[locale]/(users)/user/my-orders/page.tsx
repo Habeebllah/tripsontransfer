@@ -16,7 +16,7 @@ export default function Page(props: {
       <section className="bg-Grey-10 w-full">
         <div className="col-start container py-16">
           <h1 className="text-Grey-900 text-3xl font-medium md:text-4xl">
-            My Trips
+            Passenger Trips
           </h1>
 
           <RenderMyOrder status={status} />
