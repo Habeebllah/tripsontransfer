@@ -1,10 +1,10 @@
 import EmptyUI from "@/components/ui/empty-ui/empty-ui";
 import RideCard from "../ride-card";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
-import { getAllCarrierAvailableRidesApi } from "@/services/apis/carrier.api";
+import { getAllDriverScheduledOfferApi } from "@/services/apis/carrier-ride.api";
 
 export default async function ScheduledTab() {
-  const rsp = await getAllCarrierAvailableRidesApi();
+  const rsp = await getAllDriverScheduledOfferApi();
 
   if (!rsp.ok) {
     const code = rsp.body.code;
@@ -24,7 +24,7 @@ export default async function ScheduledTab() {
     );
   }
 
-  const rideScheduledData = [] as RideOffer[];
+  const rideScheduledData = rsp.body.results;
 
   return (
     <div className="space-y-6 pb-20">
@@ -35,7 +35,7 @@ export default async function ScheduledTab() {
           className="text-Grey-400 max-w-[170px]"
         />
       ) : (
-        rideScheduledData.map((ride) => <RideCard ride={ride} key={ride.id} />)
+        rideScheduledData.map((ride) => <RideCard ride={ride} key={ride.offer_id} />)
       )}
     </div>
   );

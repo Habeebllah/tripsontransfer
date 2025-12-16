@@ -9,7 +9,7 @@ import {
   DialogClose,
 } from "@/components/ui/dialog";
 import { useApplication, DistanceUnit } from "@/context/application-context";
-import { Check } from "lucide-react";
+import { Check, ChevronDown } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
 export default function DistanceModal() {
@@ -22,8 +22,8 @@ export default function DistanceModal() {
 
   return (
     <Dialog>
-      <DialogTrigger className="hidden text-base font-semibold md:inline-block">
-        {distanceUnit}
+      <DialogTrigger className="flex-center text-sm font-semibold sm:text-base">
+        <span>{distanceUnit}</span> <ChevronDown className="size-4" />
       </DialogTrigger>
       <DialogContent
         aria-describedby={undefined}

@@ -1,4 +1,3 @@
-/* eslint-disable react-hooks/exhaustive-deps */
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import {
@@ -37,7 +36,7 @@ export const useLegalEntityCarrierForm = (profile: LegalCarrierData | null) => {
       companyName: "",
       registrationNumber: "",
       taxIdentificationNumber: "",
-      language: "",
+      language: profile?.languages ?? [],
       residentialAddress: "",
       companyResidentialAddress: "",
     },
@@ -57,7 +56,7 @@ export const useLegalEntityCarrierForm = (profile: LegalCarrierData | null) => {
         registrationNumber: profile.company_registration_number ?? "",
         companyResidentialAddress: profile.company_address,
         taxIdentificationNumber: profile.company_tax_number ?? "",
-        language: profile.languages?.[0] ?? "",
+        language: profile.languages ?? [],
       });
     }
   }, [profile, reset]);
@@ -89,7 +88,7 @@ export const useLegalEntityCarrierForm = (profile: LegalCarrierData | null) => {
     // Reset state + city when the country changes
     setValue("state", "");
     setValue("city", "");
-  }, [selectedCountry]);
+  }, [selectedCountry, setValue]);
 
   // Load cities when state changes
   useEffect(() => {
@@ -110,7 +109,7 @@ export const useLegalEntityCarrierForm = (profile: LegalCarrierData | null) => {
     if (!cities.some((c) => c.name === selectedCity)) {
       setValue("city", "");
     }
-  }, [selectedCountry, selectedState]);
+  }, [selectedCountry, selectedState, setValue, watch]);
 
   // Options for UI selects
   const countryOptions = Country.getAllCountries()
@@ -144,6 +143,7 @@ export const useLegalEntityCarrierForm = (profile: LegalCarrierData | null) => {
         country: data.country,
         company_registration_number: data.registrationNumber,
         company_tax_number: data.taxIdentificationNumber,
+        languages: data.language,
       };
 
       const response = await createCarrierLegalProfileAction(payload);

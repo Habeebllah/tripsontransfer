@@ -14,7 +14,7 @@ export const IndividualCarrierFormSchema = z.object({
   phone: z.string().nonempty("Phone is required"),
   email: z.string().nonempty("email is required"),
   taxIdentificationNumber: z.string().optional(),
-  language: z.string().nonempty("Language is required"),
+  language: z.array(z.string()).nonempty("Select at least one language"),
   residentialAddress: z.string().nonempty("Residential address is required"),
 });
 
@@ -28,7 +28,7 @@ export const LegalEntityCarrierFormSchema = z.object({
   companyName: z.string().nonempty("Company name is required"),
   registrationNumber: z.string().optional(),
   taxIdentificationNumber: z.string().optional(),
-  language: z.string().nonempty("Language is required"),
+  language: z.array(z.string()).nonempty("Select at least one language"),
   residentialAddress: z.string().nonempty("Residential address is required"),
   companyResidentialAddress: z
     .string()

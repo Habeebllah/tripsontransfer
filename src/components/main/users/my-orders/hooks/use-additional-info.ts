@@ -87,7 +87,7 @@ export default function useAdditionalInfo({
       openAuthModal();
       return;
     }
-    
+
     try {
       setFlightNumber(data.flightNumber || "");
       setNameOnSign(data.nameOnSign || "");
@@ -169,6 +169,9 @@ export default function useAdditionalInfo({
           flight_number: data.flightNumber || "",
           name_to_hold: data.nameOnSign || "",
           comment: data.additionalComment || "",
+          distance: kilometers || 0,
+          estimated_time: `${estimatedArrival} (${estimatedMinutes}m)`,
+          distance_unit: getDistanceUnit(distance) || "km",
         };
 
         const response = await createRideHourlyRequestAction(hourlyPayload);

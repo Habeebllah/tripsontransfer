@@ -1,0 +1,43 @@
+type DriverOffer = {
+  offer_id: number;
+  offer_type: RequestType;
+  status: RideStatus;
+  offer_price: string;
+  offer_validity: string;
+  carrier_vehicle_name: string;
+  carrier_vehicle_email: string;
+  carrier_vehicle_phone: string;
+  comment: string;
+  created_at: string;
+  updated_at: string;
+  request_id: number;
+  request_book_id: string;
+  request_status: string;
+  passenger_id: number;
+  passenger_email: string;
+  passenger_fullname: string;
+  pickup: string;
+  dropoff: string;
+  pickup_address: string;
+  dropoff_address: string;
+  pickup_date: string;
+  pickup_time: string;
+  dropoff_date: string;
+  dropoff_time: string;
+  package_type: string;
+  date: string;
+  time: string;
+  duration_hours: string;
+  distance: string;
+  distance_unit: string;
+  estimated_time: string;
+  is_instant: boolean;
+  label: string;
+};
+
+type DriverOffersResponse = {
+  count: number;
+  next: number | null;
+  previous: number | null;
+  results: DriverOffer[];
+};

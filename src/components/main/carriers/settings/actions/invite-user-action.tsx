@@ -19,11 +19,7 @@ import VehicleIcon from "@/components/icons/vehicle-icon";
 import React from "react";
 import { Controller } from "react-hook-form";
 
-export default function InviteUserAction({
-  driverId,
-}: {
-  driverId: number;
-}) {
+export default function InviteUserAction({ driverId }: { driverId: number }) {
   const {
     isSubmitting,
     showModal,
@@ -446,7 +442,9 @@ export default function InviteUserAction({
               className="text-Grey-900 text-sm font-medium"
               htmlFor="letter_of_authorization"
             >
-              Vehicle Owner’s letter of Authorization /Consent to the use
+              Vehicle Owner’s letter of Authorization / Consent to the use
+              (applicable only if you are not the registered owner of the
+              vehicle)
             </label>
 
             <input

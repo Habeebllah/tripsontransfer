@@ -1,10 +1,10 @@
 import EmptyUI from "@/components/ui/empty-ui/empty-ui";
 import RideCard from "../ride-card";
-import { getAllCarrierAvailableRidesApi } from "@/services/apis/carrier.api";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
+import { getAllDriverCompletedOfferApi } from "@/services/apis/carrier-ride.api";
 
 export default async function PastTab() {
-  const rsp = await getAllCarrierAvailableRidesApi();
+  const rsp = await getAllDriverCompletedOfferApi();
 
   if (!rsp.ok) {
     const code = rsp.body.code;
@@ -24,11 +24,7 @@ export default async function PastTab() {
     );
   }
 
-  const rideScheduledData = [] as RideOffer[];
-
-  const completedOrders = rideScheduledData.filter(
-    (ride) => ride.status?.toLowerCase() === "completed",
-  );
+  const completedOrders = rsp.body.results;
 
   return (
     <div className="space-y-6 pb-20 lg:pb-5">
@@ -39,7 +35,7 @@ export default async function PastTab() {
           className="text-Grey-400 max-w-[170px]"
         />
       ) : (
-        completedOrders.map((ride) => <RideCard ride={ride} key={ride.id} />)
+        completedOrders.map((ride) => <RideCard ride={ride} key={ride.offer_id} />)
       )}
     </div>
   );

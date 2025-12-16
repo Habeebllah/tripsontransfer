@@ -77,12 +77,8 @@ export default async function page({
         </div>
       </div>
       <section className="grid grid-cols-1 gap-8 lg:grid-cols-[850px_1fr]">
-        <AvailableOffers
-          data={data}
-        />
-        <TripInfo
-          data={data}
-        />
+        <AvailableOffers data={data} />
+        <TripInfo data={data} />
       </section>
     </main>
   );

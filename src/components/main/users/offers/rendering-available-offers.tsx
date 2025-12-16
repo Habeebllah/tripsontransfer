@@ -10,7 +10,7 @@ export default function RenderingAvailableOffers({
 }: {
   data: TripPageOffer;
 }) {
-  const { offers, vehicle_category_details, id } = data;
+  const { offers, vehicle_category_details } = data;
 
   return (
     <div className="col-start w-full gap-4">
@@ -74,7 +74,7 @@ export default function RenderingAvailableOffers({
                   USD {offer.offer_price}
                 </h4>
                 <BookAction
-                  id={id}
+                  data={data}
                   offer={offer}
                   vehicle_category_details={vehicle_category_details}
                 />

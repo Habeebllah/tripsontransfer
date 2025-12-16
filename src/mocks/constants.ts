@@ -159,7 +159,6 @@ export const PASSENGER_CANCELLATION_OPTIONS: Option[] = [
   },
 ];
 
-
 export const TRAVEL_SERVICE_TABS = (t: TFunction) => [
   { tab: "ride", text: t("ride_km") },
   { tab: "hour", text: t("ride_hr") },
@@ -395,4 +394,10 @@ export const OFFER_FEATURE_MAP: Record<string, keyof TripOffer> = {
   disabled: "has_disabled",
   armored: "has_armored",
   ac: "has_ac",
+};
+
+export const requestTypeMap: Record<OriginalRequestType, RequestType> = {
+  ride: "ride_offer",
+  delivery: "delivery",
+  hourly: "hourly_ride",
 };

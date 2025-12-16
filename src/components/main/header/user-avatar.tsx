@@ -31,7 +31,7 @@ const UserAvatar: React.FC<AuthUserData> = ({
             alt="profile picture"
             width={30}
             height={30}
-            className="rounded-full object-cover cursor-pointer"
+            className="cursor-pointer rounded-full object-cover"
           />
         )}
       </PopoverTrigger>
@@ -77,7 +77,7 @@ const UserAvatar: React.FC<AuthUserData> = ({
               strokeLinejoin="round"
             />
           </svg>
-          My Rides
+          Passenger Trips
         </Link>
         <Link
           href="/user/profile"

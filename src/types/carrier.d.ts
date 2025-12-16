@@ -283,6 +283,7 @@ type CarrierProfilePayload = {
   email: string;
   fullname: string;
   tax_number?: string;
+  languages?: string[];
 };
 
 type IndividualCarrierData = {
@@ -321,6 +322,7 @@ type CarrierLegalProfilePayload = {
   country: string;
   company_registration_number?: string;
   company_tax_number?: string;
+  languages: string[];
 };
 
 type LegalCarrierData = {

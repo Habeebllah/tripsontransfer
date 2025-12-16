@@ -39,7 +39,7 @@ export async function POST(req: Request) {
       cancel_url: `${origin}/user/offers/${offer_id}`,
     });
 
-    return NextResponse.json({ url: session.url });
+    return NextResponse.json({ url: session.url, session: session });
   } catch (err) {
     return NextResponse.json(
       { error: (err as Error).message },

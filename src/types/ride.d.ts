@@ -1,16 +1,17 @@
 type RideTab = "ride" | "hour" | "delivery";
+type OriginalRequestType = "ride" | "delivery" | "hourly";
 
 type RideStatus =
   | "requesting_offers"
   | "cancelled"
   | "confirmed"
   | "completed"
-  | "pending";
+  | "in_progress";
 
 type DeliveryRequest = {
   id: number;
   book_id: string;
-  request_type: "ride" | "hourly" | "delivery";
+  request_type: OriginalRequestType;
   package_type: string;
   comment: string;
   pickup_address: string;
@@ -66,7 +67,7 @@ type HourlyRequest = {
   id: number;
   book_id: string;
   passenger: number;
-  request_type: "ride" | "hourly" | "delivery";
+  request_type: OriginalRequestType;
   status: RideStatus;
   is_instant: boolean;
   offers_count: number;
@@ -113,6 +114,11 @@ type HourlyRequest = {
     updated_at: string;
   };
 
+  distance: string;
+  distance_unit: string;
+  estimated_time: string;
+  recommended_price: string;
+
   created_at: string;
   updated_at: string;
 };
@@ -133,6 +139,9 @@ type HourlyRequestPayload = {
   name_to_hold: string;
   comment: string;
   vehicle_category: number;
+  distance: number;
+  estimated_time: string;
+  distance_unit: string;
 };
 
 type RideRequest = {
