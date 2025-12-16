@@ -45,6 +45,7 @@ export default async function RenderMyOrder({
   }
 
   const orders = rsp.body.results;
+  console.log("🚀 ~ RenderMyOrder ~ orders:", orders);
 
   const filteredOrders = orders.filter((order) => {
     if (status === "all") {

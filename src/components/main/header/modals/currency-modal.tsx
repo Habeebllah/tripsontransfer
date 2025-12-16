@@ -10,7 +10,7 @@ import {
 } from "@/components/ui/dialog";
 import { useState, useEffect } from "react";
 import { useApplication, Currency } from "@/context/application-context";
-import { Search, Check } from "lucide-react";
+import { Search, Check, ChevronDown } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
 const allCurrencies: Currency[] = [
@@ -44,8 +44,8 @@ export default function CurrencyModal() {
 
   return (
     <Dialog>
-      <DialogTrigger className="text-sm sm:text-base font-semibold inline-block">
-        {currency.symbol}
+      <DialogTrigger className="text-sm sm:text-base font-semibold flex-center">
+        <span>{currency.symbol}</span> <ChevronDown className="size-4" />
       </DialogTrigger>
       <DialogContent
         aria-describedby={undefined}
