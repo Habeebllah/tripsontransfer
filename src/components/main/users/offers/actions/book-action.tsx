@@ -24,6 +24,7 @@ export default function BookAction({
   offer: TripOffer;
   vehicle_category_details: VehicleCategory;
 }) {
+  console.log("🚀 ~ BookAction ~ offer:", offer)
   const { id, request_type } = data;
   const [loading, setLoading] = useState(false);
 

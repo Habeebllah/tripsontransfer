@@ -51,14 +51,6 @@ export default function VehicleCategorySelector({
                   </div>
                 </div>
               </div>
-              {vehicleCategory?.name === category.name && (
-                <div className="flex-between w-full border-t px-4 pt-1">
-                  <p className="text-Grey-400 text-xs font-normal">From</p>
-                  <p className="text-Primary-800 text-sm font-semibold">
-                    ${category.max_estimated_price_per_km}
-                  </p>
-                </div>
-              )}
             </div>
           ))}
         </div>
@@ -96,14 +88,6 @@ export default function VehicleCategorySelector({
                   </div>
                 </div>
               </div>
-              {vehicleCategory?.name === category.name && (
-                <div className="flex-between w-full border-t px-4 pt-1">
-                  <p className="text-Grey-400 text-xs font-normal">From</p>
-                  <p className="text-Primary-800 text-sm font-semibold">
-                    ${category.max_estimated_price_per_km}
-                  </p>
-                </div>
-              )}
             </div>
           ))}
         </div>

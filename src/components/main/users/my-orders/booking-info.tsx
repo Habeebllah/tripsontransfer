@@ -8,8 +8,6 @@ import { format } from "date-fns";
 import Chat from "/public/svgs/chat.svg";
 import Edit from "/public/svgs/edit.svg";
 import { useRideDuration } from "./hooks/use-ride-duration";
-import { useDistanceConversion } from "./hooks/use-distance-conversion"; // New import
-import { usePriceCalculation } from "./hooks/use-price-calculation"; // Added import
 import KidSeat from "/public/svgs/kid-seat.svg";
 import { Calendar, Luggage, MoveDown, Users } from "lucide-react";
 import { useRouter } from "next/navigation";
@@ -47,13 +45,6 @@ export default function BookingInfo({
     distance,
     rideEndsDate,
     rideEndsTime,
-  );
-
-  const { kilometers } = useDistanceConversion(distance);
-
-  const estimatedPrice = usePriceCalculation(
-    Number(vehicleCategory.max_estimated_price_per_km),
-    kilometers,
   );
 
   const vehicleDetails = {
@@ -123,9 +114,6 @@ export default function BookingInfo({
                 <span>x {vehicleDetails.no_of_bags}</span>
               </div>
             </div>
-            <p className="text-Primary-800 ml-auto text-sm font-semibold">
-              ${estimatedPrice !== null ? estimatedPrice.toFixed(2) : "N/A"}
-            </p>
           </div>
         )}
 

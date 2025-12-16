@@ -1,3 +1,4 @@
+import { normalizeApiError } from "@/lib/nomailize-error";
 import { getGoogleSession, getUserSession } from "../sessions";
 
 export class Api {
@@ -94,41 +95,21 @@ export class Api {
         body: body as R,
       };
     } else {
-      let errorMessage =
-        response.status === 502 ? "Bad Gateway" : "An error occurred";
-      let errorDescription = "";
+      let errorBody: BackendErrorResponse;
 
       try {
         const contentType = response.headers.get("content-type");
-
-        if (contentType && contentType.includes("application/json")) {
-          const errorBody = await response.json();
-          errorMessage =
-            errorBody.error === "invalid_grant"
-              ? errorBody.error_description
-              : errorBody.message || errorMessage;
-          errorDescription =
-            errorBody.description ||
-            errorDescription ||
-            errorBody.error_description;
-        } else {
-          errorDescription = await response.text();
-        }
-      } catch (e) {
-        // Handle unexpected errors
-        console.error("Error processing the response:", e);
-        errorDescription =
-          "An unexpected error occurred while processing the response.";
+        errorBody = contentType?.includes("application/json")
+          ? await response.json()
+          : await response.text();
+      } catch {
+        errorBody = "Unknown error";
       }
 
       return {
         ok: false,
         status: response.status,
-        body: {
-          code: response.status,
-          message: errorMessage,
-          description: errorDescription,
-        },
+        body: normalizeApiError(response, errorBody),
       };
     }
   }
