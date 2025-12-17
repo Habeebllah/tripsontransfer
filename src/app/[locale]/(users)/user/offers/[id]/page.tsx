@@ -20,6 +20,7 @@ export default async function page({
 }) {
   const { id } = await params;
   const rsp = await getSingleTripRequestsApi(id);
+  console.log("🚀 ~ page ~ rsp:", rsp)
 
   if (!rsp.ok) {
     const code = rsp.body.code;

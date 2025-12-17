@@ -45,6 +45,7 @@ export default async function RenderMyOrder({
   }
 
   const orders = rsp.body.results;
+  console.log("🚀 ~ RenderMyOrder ~ orders:", orders);
 
   const filteredOrders = orders.filter((order) => {
     if (status === "all") {
@@ -122,13 +123,18 @@ export default async function RenderMyOrder({
                       <div className="col-start gap-1">
                         <span className="text-Grey-400 text-sm">Pickup</span>
                         <p className="max-w-[300px] md:text-base">
-                          {(order.pickup_location ?? order.pickup) || "N/A"}
+                          {(order.pickup_location ??
+                            order.pickup ??
+                            order.pickup_address) ||
+                            "N/A"}
                         </p>
                       </div>
                     </div>
                   </div>
                   <MoveDown className="absolute top-[35%] -left-2 size-8" />
-                  {(order.dropoff_location??order.dropoff) && (
+                  {(order.dropoff_location ??
+                    order.dropoff ??
+                    order.dropoff_address) && (
                     <div className="flex-start mt-5 gap-3">
                       <div className="col-start gap-2">
                         <div className="bg-Primary-900 size-4 rounded-full" />
@@ -139,7 +145,10 @@ export default async function RenderMyOrder({
                             Drop-off
                           </span>
                           <p className="md:text-base">
-                            {(order.dropoff_location??order.dropoff) || "N/A"}
+                            {(order.dropoff_location ??
+                              order.dropoff ??
+                              order.dropoff_address) ||
+                              "N/A"}
                           </p>
                         </div>
                       </div>
