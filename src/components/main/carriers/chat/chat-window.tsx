@@ -5,6 +5,8 @@ import MessageInput from "./message-input";
 import { UIMessage } from "@/lib/mappers/chat";
 import { useEffect, useRef, useState } from "react";
 import ChatMessage from "./chat-message";
+import { createChatRoomMessageReadAction } from "@/lib/actions/chat.action";
+import { useRouter } from "next/navigation";
 
 interface ChatWindowProps {
   room: ChatRequestRoomDetail;
@@ -17,13 +19,18 @@ export default function ChatWindow({
   messages: initialMessages,
   className,
 }: ChatWindowProps) {
+  const { refresh } = useRouter();
   const [messages, setMessages] = useState<UIMessage[]>(initialMessages);
   const messagesEndRef = useRef<HTMLDivElement | null>(null);
 
-  // Auto-scroll to bottom when messages change
   useEffect(() => {
     messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
   }, [messages]);
+
+  useEffect(() => {
+    createChatRoomMessageReadAction(String(room.id));
+    refresh();
+  }, [room.id, refresh]);
 
   return (
     <div className={cn("flex h-[89vh] flex-col lg:w-2/3", className)}>

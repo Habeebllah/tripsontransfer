@@ -35,9 +35,11 @@ export const createChatRoomMessageApi = async (
 };
 
 export const createChatRoomMessageReadApi = async (chat_room_id: string) => {
-  return Api.post<{ chat_room_id: string }, ChatMessage>(
-    `/chat/rooms/${chat_room_id}/messages/create/`,
-    { chat_room_id },
-    true,
-  );
+  return Api.post<
+    { chat_room_id: string },
+    {
+      message: string;
+      updated_count: number;
+    }
+  >(`/chat/rooms/${chat_room_id}/messages/mark-read/`, { chat_room_id }, true);
 };

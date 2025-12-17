@@ -1,4 +1,4 @@
-import ChatIcon from "@/components/main/carriers/sidebar/icons/chat-icon";
+import StartChat from "@/components/main/carriers/rides/actions/start-chat";
 import DistanceIcon from "@/components/main/icons/distance-icon";
 import GuageIcon from "@/components/main/icons/guage-icon";
 import CancelledModal from "@/components/main/users/my-orders/modals/cancelled-modal";
@@ -13,7 +13,7 @@ import { StatusColorsMap } from "@/helpers/status";
 import { getFirstName } from "@/helpers/string";
 import { getCurrencySymbol } from "@/lib/currency";
 import { cn } from "@/lib/utils";
-import { OFFER_FEATURE_MAP, VEHICLES_OFFERS } from "@/mocks/constants";
+import { OFFER_FEATURE_MAP, requestTypeMap, VEHICLES_OFFERS } from "@/mocks/constants";
 import { getSingleTripRequestsApi } from "@/services/apis/ride.api";
 import {
   Calendar,
@@ -86,6 +86,7 @@ export default async function page({
     currency,
     distance_unit,
     offers,
+    request_type
   } = rsp.body;
 
   const offer = offers[0];
@@ -303,13 +304,14 @@ export default async function page({
                     <Phone className="text-Grey-400 size-5" />
                     {offer.driver_phone ?? "-"}
                   </button>
-                  <button
-                    type="button"
+                  <StartChat
+                    offer_id={offer.id}
+                    request_id={Number(id)}
+                    request_type={requestTypeMap[request_type]}
                     className="flex-center border-Grey-100 text-Grey-900 gap-2 rounded-full border px-3 py-2 text-sm font-medium md:text-base"
-                  >
-                    <ChatIcon />
-                    Chat Driver
-                  </button>
+                    title="Chat Driver"
+                    showTitle={true}
+                  />
                 </div>
               </div>
               <div className="col-start border-Grey-100 w-full gap-5 rounded-xl border bg-white">
