@@ -73,7 +73,10 @@ export default function page() {
                       Available always (office hours only).
                     </p>
                   </div>
-                  <BaseButton className="bg-Grey-50! text-Grey-900! mt-1 w-full font-semibold!">
+                  <BaseButton
+                    href="https://calendly.com/gettranzport/30min"
+                    className="bg-Grey-50! text-Grey-900! mt-1 w-full font-semibold!"
+                  >
                     Schedule
                   </BaseButton>
                 </div>
