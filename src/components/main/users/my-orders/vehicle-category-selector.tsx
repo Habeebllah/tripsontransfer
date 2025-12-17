@@ -23,7 +23,7 @@ export default function VehicleCategorySelector({
   let filteredVehicleCategories = vehicleCategories.filter(
     (category) => category.currency === currency.code
   );
-
+  
   // Fallback to USD if none found
   if (filteredVehicleCategories.length === 0) {
     filteredVehicleCategories = vehicleCategories.filter(

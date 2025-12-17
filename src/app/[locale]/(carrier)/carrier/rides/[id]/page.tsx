@@ -60,10 +60,10 @@ export default async function page({
               Ride Details
             </h1>
           </div>
+        </div>
           <div className="w-full flex-1 space-y-6 bg-white group-has-data-pending/pending:animate-pulse">
             <ErrorUI {...errorDetails} />
           </div>
-        </div>
       </div>
     );
   }

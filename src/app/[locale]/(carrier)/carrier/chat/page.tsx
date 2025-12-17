@@ -2,34 +2,53 @@ import { Metadata } from "next";
 import ChatList from "@/components/main/carriers/chat/chat-list";
 import ChatWindow from "@/components/main/carriers/chat/chat-window";
 import EmptyUI from "@/components/ui/empty-ui/empty-ui";
-import { use } from "react";
-import { dummyConversations } from "@/mocks/chat";
+import {
+  getChatRoomDetailApi,
+  getChatRoomMessagesApi,
+  getChatRoomsApi,
+} from "@/services/apis/chat.api";
+import ErrorUI from "@/components/ui/error-ui/error-ui";
+import { mapChatMessageToUI } from "@/lib/mappers/chat";
+import { getUserApi } from "@/services/apis/auth.api";
 
 export const metadata: Metadata = {
   title: "Carrier - Chat",
 };
 
-export default function Page(props: {
+type PageProps = {
   searchParams: Promise<{ chat?: string }>;
-}) {
-  const { chat } = use(props.searchParams);
+};
 
-  const selectedConversation = dummyConversations.find(
-    (conv) => conv.id === chat,
-  );
+export default async function page({ searchParams }: PageProps) {
+  const { chat } = await searchParams;
+  const rsp = await getChatRoomsApi();
+  const userRsp = await getUserApi();
+  const userEmail = userRsp.ok ? userRsp.body.email : "";
 
-  return (
-    <section className="flex flex-col lg:flex-row size-full bg-white pb-20 lg:pb-0">
-      <ChatList className={chat ? "hidden lg:flex lg:flex-col" : "flex flex-col w-full lg:w-auto"} />
-      {selectedConversation ? (
-        <ChatWindow
-          conversationId={selectedConversation.id}
-          chatName={selectedConversation.name}
-          chatDetails={selectedConversation.chatDetails}
-          avatar={selectedConversation.avatar}
-          className={chat ? "flex w-full" : "hidden"}
-        />
-      ) : (
+  if (!rsp.ok) {
+    const code = rsp.body.code;
+    const message = rsp.body.message;
+    const description = rsp.body.message;
+
+    const errorDetails = {
+      code,
+      message,
+      description,
+    };
+
+    return (
+      <div className="w-full flex-1 space-y-6 bg-white group-has-data-pending/pending:animate-pulse">
+        <ErrorUI {...errorDetails} />
+      </div>
+    );
+  }
+
+  const rooms = rsp.body.results;
+
+  if (!chat) {
+    return (
+      <section className="flex size-full flex-col bg-white pb-20 lg:flex-row lg:pb-0">
+        <ChatList rooms={rooms} />
         <div className="col-center h-full w-full md:w-2/3">
           <EmptyUI
             iconSource="/svgs/no-chat.svg"
@@ -37,7 +56,43 @@ export default function Page(props: {
             className="text-Grey-400"
           />
         </div>
-      )}
+      </section>
+    );
+  }
+
+  const [roomDetailRsp, messagesRsp] = await Promise.all([
+    getChatRoomDetailApi(chat),
+    getChatRoomMessagesApi(chat),
+  ]);
+
+  if (!roomDetailRsp.ok || !messagesRsp.ok) {
+    const code = 503;
+    const message = "Failed to load chat";
+    const description =
+      "The server is temporarily unable to handle the request. Please try again later.";
+
+    const errorDetails = {
+      code,
+      message,
+      description,
+    };
+
+    return (
+      <div className="w-full flex-1 space-y-6 bg-white group-has-data-pending/pending:animate-pulse">
+        <ErrorUI {...errorDetails} />
+      </div>
+    );
+  }
+
+  const messages = messagesRsp.body.results;
+
+  const uiMessages = messages.map((msg) => mapChatMessageToUI(msg, userEmail));
+
+  return (
+    <section className="flex size-full flex-col bg-white pb-20 lg:flex-row lg:pb-0">
+      <ChatList rooms={rooms} selectedChatId={chat} className={chat ? "hidden lg:flex lg:flex-col" : "flex flex-col w-full lg:w-auto"} />
+
+      <ChatWindow room={roomDetailRsp.body} messages={uiMessages} />
     </section>
   );
 }

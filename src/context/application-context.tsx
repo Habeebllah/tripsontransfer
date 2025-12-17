@@ -50,18 +50,115 @@ export function ApplicationProvider({ children }: { children: ReactNode }) {
     if (!userInfo) return;
 
     const countryToCurrency: Record<string, CurrencyCode> = {
-      NG: "NGN",
-      GH: "GHS",
-      US: "USD",
-      GB: "GBP",
-      CA: "CAD",
-      AU: "AUD",
-      KE: "KES",
-      ZA: "ZAR",
-      IN: "INR",
       AE: "AED",
-      JP: "JPY",
+      AF: "AFN",
+      AL: "ALL",
+      AM: "AMD",
+      CW: "ANG",
+      AO: "AOA",
+      AR: "ARS",
+      AU: "AUD",
+      AW: "AWG",
+      AZ: "AZN",
+
+      BA: "BAM",
+      BB: "BBD",
+      BD: "BDT",
+      BG: "BGN",
+      BH: "BHD",
+      BI: "BIF",
+      BM: "BMD",
+      BN: "BND",
+      BO: "BOB",
+      BR: "BRL",
+      BS: "BSD",
+      BT: "BTN",
+      BW: "BWP",
+      BY: "BYN",
+      BZ: "BZD",
+
+      CA: "CAD",
+      CD: "CDF",
+      CH: "CHF",
+      CL: "CLP",
       CN: "CNY",
+      CO: "COP",
+      CR: "CRC",
+      CU: "CUP",
+      CV: "CVE",
+      CZ: "CZK",
+
+      DK: "DKK",
+      DO: "DOP",
+      DZ: "DZD",
+
+      EG: "EGP",
+      ET: "ETB",
+      EU: "EUR", 
+
+      FJ: "FJD",
+      FK: "FKP",
+
+      GB: "GBP",
+      GE: "GEL",
+      GH: "GHS",
+      GI: "GIP",
+      GM: "GMD",
+      GN: "GNF",
+
+      HK: "HKD",
+      HU: "HUF",
+
+      ID: "IDR",
+      IL: "ILS",
+      IN: "INR",
+
+      JP: "JPY",
+
+      KE: "KES",
+      KR: "KRW",
+      KW: "KWD",
+
+      MA: "MAD",
+      MX: "MXN",
+      MY: "MYR",
+
+      NG: "NGN",
+      NO: "NOK",
+      NZ: "NZD",
+
+      PH: "PHP",
+      PK: "PKR",
+      PL: "PLN",
+
+      QA: "QAR",
+
+      RU: "RUB",
+
+      SA: "SAR",
+      SE: "SEK",
+      SG: "SGD",
+
+      TH: "THB",
+      TR: "TRY",
+      TZ: "TZS",
+
+      UG: "UGX",
+      US: "USD",
+
+      VN: "VND",
+
+      CM: "XAF",
+      GA: "XAF",
+      TD: "XAF",
+
+      BJ: "XOF",
+      CI: "XOF",
+      SN: "XOF",
+
+      ZA: "ZAR",
+      ZM: "ZMW",
+      ZW: "ZWL",
     };
 
     const code = countryToCurrency[userInfo.country];

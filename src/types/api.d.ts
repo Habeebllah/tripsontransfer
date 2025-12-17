@@ -66,10 +66,10 @@ type BackendErrorResponse =
 
 type ApiError = {
   code: number;
-  message: string; // user-facing
-  description?: string; // extra context
+  message: string;
+  description?: string; 
   fieldErrors?: Record<string, string>;
-  raw?: BackendErrorResponse; // actual backend response
+  raw?: BackendErrorResponse; 
 };
 
 type ApiSuccess<R> = {

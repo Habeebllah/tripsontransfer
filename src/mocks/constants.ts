@@ -402,21 +402,112 @@ export const requestTypeMap: Record<OriginalRequestType, RequestType> = {
   hourly: "hourly_ride",
 };
 
-
 export const CURRENCIES: Record<CurrencyCode, CurrencyType> = {
-  USD: { code: "USD", symbol: "$", name: "US Dollar" },
-  EUR: { code: "EUR", symbol: "€", name: "Euro" },
-  GBP: { code: "GBP", symbol: "£", name: "British Pound" },
-  NGN: { code: "NGN", symbol: "₦", name: "Nigerian Naira" },
-  CAD: { code: "CAD", symbol: "C$", name: "Canadian Dollar" },
-  AUD: { code: "AUD", symbol: "A$", name: "Australian Dollar" },
-  JPY: { code: "JPY", symbol: "¥", name: "Japanese Yen" },
-  CNY: { code: "CNY", symbol: "¥", name: "Chinese Yuan" },
-  INR: { code: "INR", symbol: "₹", name: "Indian Rupee" },
-  ZAR: { code: "ZAR", symbol: "R", name: "South African Rand" },
   AED: { code: "AED", symbol: "د.إ", name: "UAE Dirham" },
-  KES: { code: "KES", symbol: "KSh", name: "Kenyan Shilling" },
+  AFN: { code: "AFN", symbol: "؋", name: "Afghan Afghani" },
+  ALL: { code: "ALL", symbol: "L", name: "Albanian Lek" },
+  AMD: { code: "AMD", symbol: "֏", name: "Armenian Dram" },
+  ANG: { code: "ANG", symbol: "ƒ", name: "Netherlands Antillean Guilder" },
+  AOA: { code: "AOA", symbol: "Kz", name: "Angolan Kwanza" },
+  ARS: { code: "ARS", symbol: "$", name: "Argentine Peso" },
+  AUD: { code: "AUD", symbol: "A$", name: "Australian Dollar" },
+  AWG: { code: "AWG", symbol: "ƒ", name: "Aruban Florin" },
+  AZN: { code: "AZN", symbol: "₼", name: "Azerbaijani Manat" },
+
+  BAM: { code: "BAM", symbol: "KM", name: "Bosnia-Herzegovina Mark" },
+  BBD: { code: "BBD", symbol: "Bds$", name: "Barbadian Dollar" },
+  BDT: { code: "BDT", symbol: "৳", name: "Bangladeshi Taka" },
+  BGN: { code: "BGN", symbol: "лв", name: "Bulgarian Lev" },
+  BHD: { code: "BHD", symbol: ".د.ب", name: "Bahraini Dinar" },
+  BIF: { code: "BIF", symbol: "FBu", name: "Burundian Franc" },
+  BMD: { code: "BMD", symbol: "$", name: "Bermudian Dollar" },
+  BND: { code: "BND", symbol: "B$", name: "Brunei Dollar" },
+  BOB: { code: "BOB", symbol: "Bs.", name: "Bolivian Boliviano" },
+  BRL: { code: "BRL", symbol: "R$", name: "Brazilian Real" },
+  BSD: { code: "BSD", symbol: "B$", name: "Bahamian Dollar" },
+  BTN: { code: "BTN", symbol: "Nu.", name: "Bhutanese Ngultrum" },
+  BWP: { code: "BWP", symbol: "P", name: "Botswanan Pula" },
+  BYN: { code: "BYN", symbol: "Br", name: "Belarusian Ruble" },
+  BZD: { code: "BZD", symbol: "BZ$", name: "Belize Dollar" },
+
+  CAD: { code: "CAD", symbol: "C$", name: "Canadian Dollar" },
+  CDF: { code: "CDF", symbol: "FC", name: "Congolese Franc" },
+  CHF: { code: "CHF", symbol: "CHF", name: "Swiss Franc" },
+  CLP: { code: "CLP", symbol: "$", name: "Chilean Peso" },
+  CNY: { code: "CNY", symbol: "¥", name: "Chinese Yuan" },
+  COP: { code: "COP", symbol: "$", name: "Colombian Peso" },
+  CRC: { code: "CRC", symbol: "₡", name: "Costa Rican Colón" },
+  CUP: { code: "CUP", symbol: "₱", name: "Cuban Peso" },
+  CVE: { code: "CVE", symbol: "$", name: "Cape Verdean Escudo" },
+  CZK: { code: "CZK", symbol: "Kč", name: "Czech Koruna" },
+
+  DKK: { code: "DKK", symbol: "kr", name: "Danish Krone" },
+  DOP: { code: "DOP", symbol: "RD$", name: "Dominican Peso" },
+  DZD: { code: "DZD", symbol: "د.ج", name: "Algerian Dinar" },
+
+  EGP: { code: "EGP", symbol: "E£", name: "Egyptian Pound" },
+  ETB: { code: "ETB", symbol: "Br", name: "Ethiopian Birr" },
+  EUR: { code: "EUR", symbol: "€", name: "Euro" },
+
+  FJD: { code: "FJD", symbol: "FJ$", name: "Fijian Dollar" },
+  FKP: { code: "FKP", symbol: "£", name: "Falkland Islands Pound" },
+
+  GEL: { code: "GEL", symbol: "₾", name: "Georgian Lari" },
+  GIP: { code: "GIP", symbol: "£", name: "Gibraltar Pound" },
+  GBP: { code: "GBP", symbol: "£", name: "British Pound" },
   GHS: { code: "GHS", symbol: "₵", name: "Ghanaian Cedi" },
+  GMD: { code: "GMD", symbol: "D", name: "Gambian Dalasi" },
+  GNF: { code: "GNF", symbol: "FG", name: "Guinean Franc" },
+
+  HKD: { code: "HKD", symbol: "HK$", name: "Hong Kong Dollar" },
+  HUF: { code: "HUF", symbol: "Ft", name: "Hungarian Forint" },
+
+  IDR: { code: "IDR", symbol: "Rp", name: "Indonesian Rupiah" },
+  ILS: { code: "ILS", symbol: "₪", name: "Israeli New Shekel" },
+  INR: { code: "INR", symbol: "₹", name: "Indian Rupee" },
+
+  JPY: { code: "JPY", symbol: "¥", name: "Japanese Yen" },
+
+  KES: { code: "KES", symbol: "KSh", name: "Kenyan Shilling" },
+  KRW: { code: "KRW", symbol: "₩", name: "South Korean Won" },
+  KWD: { code: "KWD", symbol: "د.ك", name: "Kuwaiti Dinar" },
+
+  MAD: { code: "MAD", symbol: "د.م.", name: "Moroccan Dirham" },
+  MXN: { code: "MXN", symbol: "$", name: "Mexican Peso" },
+  MYR: { code: "MYR", symbol: "RM", name: "Malaysian Ringgit" },
+
+  NGN: { code: "NGN", symbol: "₦", name: "Nigerian Naira" },
+  NOK: { code: "NOK", symbol: "kr", name: "Norwegian Krone" },
+  NZD: { code: "NZD", symbol: "NZ$", name: "New Zealand Dollar" },
+
+  PHP: { code: "PHP", symbol: "₱", name: "Philippine Peso" },
+  PKR: { code: "PKR", symbol: "₨", name: "Pakistani Rupee" },
+  PLN: { code: "PLN", symbol: "zł", name: "Polish Zloty" },
+
+  QAR: { code: "QAR", symbol: "ر.ق", name: "Qatari Riyal" },
+
+  RUB: { code: "RUB", symbol: "₽", name: "Russian Ruble" },
+
+  SAR: { code: "SAR", symbol: "ر.س", name: "Saudi Riyal" },
+  SEK: { code: "SEK", symbol: "kr", name: "Swedish Krona" },
+  SGD: { code: "SGD", symbol: "S$", name: "Singapore Dollar" },
+
+  THB: { code: "THB", symbol: "฿", name: "Thai Baht" },
+  TRY: { code: "TRY", symbol: "₺", name: "Turkish Lira" },
+
+  TZS: { code: "TZS", symbol: "TSh", name: "Tanzanian Shilling" },
+
+  UGX: { code: "UGX", symbol: "USh", name: "Ugandan Shilling" },
+  USD: { code: "USD", symbol: "$", name: "US Dollar" },
+
+  VND: { code: "VND", symbol: "₫", name: "Vietnamese Dong" },
+
+  XAF: { code: "XAF", symbol: "FCFA", name: "Central African CFA Franc" },
+  XOF: { code: "XOF", symbol: "CFA", name: "West African CFA Franc" },
+
+  ZAR: { code: "ZAR", symbol: "R", name: "South African Rand" },
+  ZMW: { code: "ZMW", symbol: "ZK", name: "Zambian Kwacha" },
+  ZWL: { code: "ZWL", symbol: "Z$", name: "Zimbabwean Dollar" },
 };
 
 export const CURRENCY_LIST = Object.values(CURRENCIES);

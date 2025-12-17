@@ -20,8 +20,10 @@ export default function CurrencyModal() {
   const { t } = useTranslation();
   const { currency, setCurrency } = useApplication();
   const [searchTerm, setSearchTerm] = useState("");
-  const [filteredCurrencies, setFilteredCurrencies] =
-    useState<CurrencyType[]>(allCurrencies);
+  const initialCurrencyToShow = 10;
+  const [filteredCurrencies, setFilteredCurrencies] = useState<CurrencyType[]>(
+    allCurrencies.slice(0, initialCurrencyToShow),
+  );
 
   useEffect(() => {
     setFilteredCurrencies(
@@ -61,6 +63,7 @@ export default function CurrencyModal() {
             onChange={(e: React.ChangeEvent<HTMLInputElement>) =>
               setSearchTerm(e.target.value)
             }
+            autoFocus={false}
           />
         </div>
         <div className="w-full p-5 pt-0">

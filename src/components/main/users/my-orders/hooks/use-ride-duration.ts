@@ -93,8 +93,7 @@ export function useRideDuration(
         setEstimatedArrival(format(arrival, "hh:mm a"));
         setDurationHours((totalMinutes / 60).toFixed(2));
       }
-    } catch (err) {
-      console.log("🚀 ~ useRideDuration ~ err:", err);
+    } catch {
       setDurationHours("0");
       setEstimatedArrival(null);
       setEstimatedMinutes(null);

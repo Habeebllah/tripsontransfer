@@ -58,8 +58,7 @@ export const useEditVehicleForm = ({
       } else {
         handleSuccess(rsp.message, push, "/carrier/settings?tab=vehicle");
       }
-    } catch (error) {
-      console.error("🚀 ~ onSubmit ~ error:", error);
+    } catch {
       handleError("Something went wrong");
     }
   };

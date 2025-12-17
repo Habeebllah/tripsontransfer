@@ -50,8 +50,7 @@ export function useUploadDocument() {
       const result = await action(formData);
 
       return result;
-    } catch (err) {
-      console.log("🚀 ~ uploadDocument ~ err:", err);
+    } catch {
       return {
         error: true,
         message: "Upload failed",

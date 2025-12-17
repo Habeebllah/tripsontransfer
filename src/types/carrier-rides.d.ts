@@ -3,6 +3,7 @@ type DriverOffer = {
   offer_type: RequestType;
   status: RideStatus;
   offer_price: string;
+  total_price: string;
   offer_validity: string;
   carrier_vehicle_name: string;
   carrier_vehicle_email: string;
@@ -12,7 +13,7 @@ type DriverOffer = {
   updated_at: string;
   request_id: number;
   request_book_id: string;
-  request_status: string;
+  request_status: RideStatus;
   passenger_id: number;
   passenger_email: string;
   passenger_fullname: string;
@@ -31,6 +32,8 @@ type DriverOffer = {
   distance: string;
   distance_unit: string;
   estimated_time: string;
+  recommended_price: string;
+  currency: string;
   is_instant: boolean;
   label: string;
 };

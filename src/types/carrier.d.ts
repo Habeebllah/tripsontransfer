@@ -225,6 +225,7 @@ interface HourlyRequestOffer {
   vehicle_category_info: VehicleCategoryInfo;
   status: RideStatus;
   request_type: RequestType;
+  currency: string;
   recommended_price: string;
   estimated_time: string;
   distance_unit: string;

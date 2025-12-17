@@ -2,9 +2,10 @@
 
 import Image from "next/image";
 import { Check, CheckCheck } from "lucide-react";
+import { UIMessage } from "@/lib/mappers/chat";
 
 interface ChatMessageProps {
-  message: Message;
+  message: UIMessage;
 }
 
 export default function ChatMessage({ message }: ChatMessageProps) {

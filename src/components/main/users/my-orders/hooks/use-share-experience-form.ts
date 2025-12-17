@@ -19,8 +19,7 @@ export default function useShareExperienceForm({ id }: { id: string }) {
       },
     });
 
-  const onSubmit = async (data: ShareExperienceSchemaType) => {
-    console.log("🚀 ~ onSubmit ~ data:", data);
+  const onSubmit = async () => {
     if (!id) {
       showToast("Trip ID is missing.", "error");
       return;
@@ -29,8 +28,7 @@ export default function useShareExperienceForm({ id }: { id: string }) {
     try {
       showToast("Thanks for the Review!");
       setStep("tip");
-    } catch (error) {
-      console.log("🚀 ~ onSubmit ~ error:", error);
+    } catch {
       showToast("Something went wrong", "error");
     }
   };

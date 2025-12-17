@@ -100,6 +100,26 @@ export const createRideOfferRequestApi = async (
   );
 };
 
+export const createHourlyOfferRequestApi = async (
+  body: HourlyOfferRequestPayload,
+) => {
+  return Api.post<HourlyOfferRequestPayload, HourlyOfferDetail>(
+    "/ride/driver/hourly-offers/create/",
+    body,
+    true,
+  );
+};
+
+export const createDeliveryOfferRequestApi = async (
+  body: DeliveryOfferRequestPayload,
+) => {
+  return Api.post<DeliveryOfferRequestPayload, DeliveryOfferDetail>(
+    "/ride/driver/delivery-offers/create/",
+    body,
+    true,
+  );
+};
+
 export const acceptRideOfferRequestApi = async (offer_id: string) => {
   return Api.post<{ offer_id: string }, RideOfferDetail>(
     `/ride/offers/${offer_id}/accept/`,
