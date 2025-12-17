@@ -145,7 +145,10 @@ export const acceptRideOfferRequestAction = async (offer_id: string) => {
   }
 };
 
-export const rejectOfferRequestAction = async (id: string, body: CancelTripPayload) => {
+export const rejectOfferRequestAction = async (
+  id: string,
+  body: CancelTripPayload,
+) => {
   try {
     const rsp = await cancelOfferRequestApi(id, body);
 
