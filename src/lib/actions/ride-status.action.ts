@@ -3,8 +3,10 @@
 import { startTripRequestApi } from "@/services/apis/ride-status.api";
 
 export const startTripRequestAction = async (id: string, body: StarTripPayload) => {
+  console.log("🚀 ~ startTripRequestAction ~ body:", body)
   try {
     const rsp = await startTripRequestApi(id, body);
+    console.log("🚀 ~ startTripRequestAction ~ rsp:", rsp)
 
     if (!rsp.ok) {
       return {

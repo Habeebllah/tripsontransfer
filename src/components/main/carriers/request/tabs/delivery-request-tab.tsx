@@ -25,6 +25,7 @@ export default async function DeliveryRequestTab() {
   }
 
   const newRequestData = rsp.body.deliveries;
+  console.log("🚀 ~ DeliveryRequestTab ~ newRequestData:", newRequestData);
 
   return (
     <div className="space-y-6 pb-20 lg:pb-5">

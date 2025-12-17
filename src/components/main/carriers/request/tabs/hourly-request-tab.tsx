@@ -25,6 +25,7 @@ export default async function HourlyRequestTab() {
   }
 
   const newRequestData = rsp.body.hourly_rides;
+  console.log("🚀 ~ HourlyRequestTab ~ newRequestData:", newRequestData)
 
   return (
     <div className="space-y-6 pb-20 lg:pb-5">

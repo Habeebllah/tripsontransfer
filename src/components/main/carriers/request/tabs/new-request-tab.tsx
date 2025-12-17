@@ -16,7 +16,6 @@ export default async function NewRequestTab({
   currentType: RequestType;
 }) {
   const rsp = await getAllAvailableRequestsApi();
-  console.log("🚀 ~ NewRequestTab ~ rsp:", rsp);
 
   if (!rsp.ok) {
     const code = rsp.body.code;
@@ -37,7 +36,6 @@ export default async function NewRequestTab({
   }
 
   const newRequestData = rsp.body.ride_offers;
-  console.log("🚀 ~ NewRequestTab ~ newRequestData:", newRequestData);
 
   const renderTypeUi = () => {
     switch (currentType) {
