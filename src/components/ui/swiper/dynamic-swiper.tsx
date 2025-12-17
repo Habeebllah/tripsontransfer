@@ -82,9 +82,6 @@ export default function DynamicSwiper<T>({
       direction={direction}
       slidesPerView={1}
       breakpoints={{
-        640: {
-          slidesPerView: 2,
-        },
         1024: {
           slidesPerView: slidesPerView,
         },

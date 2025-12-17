@@ -77,7 +77,7 @@ export default function BookAction({
             <DynamicSwiper
               data={offer.vehicle_pictures}
               renderSlide={(image: VehiclePictureResponse) => (
-                <div className="relative mx-auto h-[273px] w-full lg:w-[522px]">
+                <div className="relative mx-auto h-[273px] w-full md:w-[522px]">
                   <Image src={image.url} alt="Car image" fill />
                 </div>
               )}
