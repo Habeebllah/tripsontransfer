@@ -79,6 +79,7 @@ export default function useMakeOffer({ id }: { id: number }) {
     setIsLimitedTimeOfferModalOpen,
     form,
     selectedVehicleId,
-    selectedDriverId
+    selectedDriverId,
+    watch
   };
 }

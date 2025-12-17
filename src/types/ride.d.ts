@@ -34,6 +34,7 @@ type DeliveryRequest = {
   is_instant: boolean;
   offers_count: number;
   status: RideStatus;
+  currency: string;
 };
 
 type RideDeliveryRequestResponse = ApiResponse & {
@@ -54,6 +55,7 @@ type DeliveryRequestPayload = {
   distance: string;
   estimated_time: string;
   distance_unit: string;
+  currency: CurrencyCode;
 };
 
 type RideHourlyRequestResponse = ApiResponse & {
@@ -71,6 +73,7 @@ type HourlyRequest = {
   status: RideStatus;
   is_instant: boolean;
   offers_count: number;
+  currency: string;
 
   comment: string;
 
@@ -142,6 +145,7 @@ type HourlyRequestPayload = {
   distance: number;
   estimated_time: string;
   distance_unit: string;
+  currency: CurrencyCode;
 };
 
 type RideRequest = {
@@ -198,7 +202,7 @@ type RideRequest = {
     created_at: string;
     updated_at: string;
   };
-
+  currency: string;
   created_at: string;
   updated_at: string;
 };
@@ -230,6 +234,7 @@ type RidesRequestPayload = {
   distance: number;
   estimated_time: string;
   distance_unit: string;
+  currency: CurrencyCode;
 };
 
 type VehicleCategory = {
@@ -275,6 +280,7 @@ type RideDriverAvailableRide = {
   distance: string;
   estimated_time: string | null;
   distance_unit: string | null;
+  currency: string;
   created_at: string;
   updated_at: string;
 };
@@ -393,12 +399,19 @@ type RideOfferRequestPayload = {
   has_disabled?: boolean;
 };
 
+type VehiclePictureResponse = {
+  id: number;
+  is_primary: boolean;
+  url: string;
+};
+
 type TripOffer = {
   id: number;
   driver: number;
   driver_email: string;
   driver_fullname: string;
   driver_phone: string;
+  driver_languages: string[];
 
   carrier_vehicle: number;
   carrier_vehicle_name: string;
@@ -416,6 +429,13 @@ type TripOffer = {
   has_armored: boolean;
   has_water: boolean;
   has_disabled: boolean;
+
+  total_price: string;
+
+  offer_amenities: string[];
+
+  vehicle_details: CarrierVehiclePayload;
+  vehicle_pictures: VehiclePictureResponse[];
 
   status: string;
   created_at: string;
@@ -456,6 +476,8 @@ type TripPageOffer = {
 
   offers_count: number;
   offers: TripOffer[];
+
+  currency: string;
 
   created_at: string;
   updated_at: string;

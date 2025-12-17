@@ -1,5 +1,6 @@
 "use client";
 
+import { CURRENCIES } from "@/mocks/constants";
 import { createContext, use, useState, ReactNode, useEffect } from "react";
 
 export type DistanceUnit = "km" | "mi";
@@ -11,17 +12,11 @@ interface UserInfo {
   city: string;
 }
 
-export type Currency = {
-  code: string;
-  symbol: string;
-  name: string;
-};
-
 interface ApplicationContextType {
   distanceUnit: DistanceUnit;
   setDistanceUnit: (unit: DistanceUnit) => void;
-  currency: Currency;
-  setCurrency: (currency: Currency) => void;
+  currency: CurrencyType;
+  setCurrency: (currency: CurrencyType) => void;
   userInfo: UserInfo | null;
   setUserInfo: (userInfo: UserInfo) => void;
 }
@@ -30,18 +25,14 @@ const ApplicationContext = createContext<ApplicationContextType | undefined>(
   undefined,
 );
 
+const CURRENCY_STORAGE_KEY = "app_currency";
+
 export function ApplicationProvider({ children }: { children: ReactNode }) {
   const [distanceUnit, setDistanceUnit] = useState<DistanceUnit>("km");
-  const [currency, setCurrency] = useState<Currency>({
-    code: "USD",
-    symbol: "$",
-    name: "U.S. Dollar",
-  });
-
+  const [currency, setCurrency] = useState<CurrencyType>(CURRENCIES.USD);
   const [userInfo, setUserInfo] = useState<UserInfo | null>(null);
 
   useEffect(() => {
-    // Fetch user's IP address and location details
     fetch("https://ipinfo.io/json")
       .then((response) => response.json())
       .then((data) => {
@@ -53,6 +44,44 @@ export function ApplicationProvider({ children }: { children: ReactNode }) {
         });
       })
       .catch((error) => console.error("Error fetching IP info:", error));
+  }, []);
+
+  useEffect(() => {
+    if (!userInfo) return;
+
+    const countryToCurrency: Record<string, CurrencyCode> = {
+      NG: "NGN",
+      GH: "GHS",
+      US: "USD",
+      GB: "GBP",
+      CA: "CAD",
+      AU: "AUD",
+      KE: "KES",
+      ZA: "ZAR",
+      IN: "INR",
+      AE: "AED",
+      JP: "JPY",
+      CN: "CNY",
+    };
+
+    const code = countryToCurrency[userInfo.country];
+    if (code) setCurrency(CURRENCIES[code]);
+  }, [userInfo]);
+
+  useEffect(() => {
+    const stored = localStorage.getItem(CURRENCY_STORAGE_KEY);
+    if (!stored) return;
+
+    try {
+      const parsed = JSON.parse(stored) as CurrencyType;
+
+      // Safety check (in case storage is tampered)
+      if (parsed.code in CURRENCIES) {
+        setCurrency(CURRENCIES[parsed.code as CurrencyCode]);
+      }
+    } catch {
+      localStorage.removeItem(CURRENCY_STORAGE_KEY);
+    }
   }, []);
 
   return (

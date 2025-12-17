@@ -9,24 +9,19 @@ import {
   DialogClose,
 } from "@/components/ui/dialog";
 import { useState, useEffect } from "react";
-import { useApplication, Currency } from "@/context/application-context";
+import { useApplication } from "@/context/application-context";
 import { Search, Check, ChevronDown } from "lucide-react";
 import { useTranslation } from "react-i18next";
+import { CURRENCY_LIST } from "@/mocks/constants";
 
-const allCurrencies: Currency[] = [
-  { code: "GBP", symbol: "£", name: "Pound Sterling" },
-  { code: "USD", symbol: "$", name: "U.S. Dollar" },
-  { code: "EUR", symbol: "€", name: "Euro" },
-  { code: "RUB", symbol: "₽", name: "Russian Ruble" },
-  { code: "AUD", symbol: "$", name: "Australian Dollar" },
-];
+const allCurrencies: CurrencyType[] = CURRENCY_LIST;
 
 export default function CurrencyModal() {
   const { t } = useTranslation();
   const { currency, setCurrency } = useApplication();
   const [searchTerm, setSearchTerm] = useState("");
   const [filteredCurrencies, setFilteredCurrencies] =
-    useState<Currency[]>(allCurrencies);
+    useState<CurrencyType[]>(allCurrencies);
 
   useEffect(() => {
     setFilteredCurrencies(
@@ -38,13 +33,13 @@ export default function CurrencyModal() {
     );
   }, [searchTerm]);
 
-  const handleCurrencyChange = (selectedCurrency: Currency) => {
+  const handleCurrencyChange = (selectedCurrency: CurrencyType) => {
     setCurrency(selectedCurrency);
   };
 
   return (
     <Dialog>
-      <DialogTrigger className="text-sm sm:text-base font-semibold flex-center">
+      <DialogTrigger className="flex-center text-sm font-semibold sm:text-base">
         <span>{currency.symbol}</span> <ChevronDown className="size-4" />
       </DialogTrigger>
       <DialogContent

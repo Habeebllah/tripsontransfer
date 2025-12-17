@@ -16,6 +16,7 @@ import {
   useDistanceConversion,
 } from "./use-distance-conversion";
 import { useAuthentication } from "@/context/authenticaion-context";
+import { useApplication } from "@/context/application-context";
 
 export default function useAdditionalInfo({
   currentTab,
@@ -55,6 +56,7 @@ export default function useAdditionalInfo({
     resetBookingProvider,
     isInstant,
   } = useBooking();
+  const { currency } = useApplication();
 
   const { estimatedArrival, estimatedMinutes } = useRideDuration(
     pickupDate,
@@ -123,6 +125,7 @@ export default function useAdditionalInfo({
           distance: kilometers || 0,
           estimated_time: `${estimatedArrival} (${estimatedMinutes}m)`,
           distance_unit: getDistanceUnit(distance) || "km",
+          currency: currency.code as CurrencyCode,
         };
 
         const response = await createRidesRequestAction(ridePayload);
@@ -172,6 +175,7 @@ export default function useAdditionalInfo({
           distance: kilometers || 0,
           estimated_time: `${estimatedArrival} (${estimatedMinutes}m)`,
           distance_unit: getDistanceUnit(distance) || "km",
+          currency: currency.code as CurrencyCode,
         };
 
         const response = await createRideHourlyRequestAction(hourlyPayload);

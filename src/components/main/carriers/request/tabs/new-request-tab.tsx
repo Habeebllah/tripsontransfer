@@ -16,6 +16,7 @@ export default async function NewRequestTab({
   currentType: RequestType;
 }) {
   const rsp = await getAllAvailableRequestsApi();
+  console.log("🚀 ~ NewRequestTab ~ rsp:", rsp);
 
   if (!rsp.ok) {
     const code = rsp.body.code;
@@ -36,6 +37,7 @@ export default async function NewRequestTab({
   }
 
   const newRequestData = rsp.body.ride_offers;
+  console.log("🚀 ~ NewRequestTab ~ newRequestData:", newRequestData);
 
   const renderTypeUi = () => {
     switch (currentType) {
@@ -64,7 +66,7 @@ export default async function NewRequestTab({
             href={`/carrier/request?tab=${currentTab}&type=${request.tab}`}
             key={idx}
             className={cn(
-              "w-fit! rounded-full! border px-2 sm:px-6! py-2! text-sm font-semibold sm:text-base",
+              "w-fit! rounded-full! border px-2 py-2! text-sm font-semibold sm:px-6! sm:text-base",
               request.tab === currentType
                 ? "border-Aqua-300 bg-Aqua-300! text-white!"
                 : "text-Grey-300! border-Grey-200! hover:text-Aqua-300! hover:border-Aqua-300! bg-transparent!",

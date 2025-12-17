@@ -22,6 +22,8 @@ import { LIMITED_TIME_OFFERS, VEHICLES_OFFERS } from "@/mocks/constants";
 import { useCarrier } from "@/context/carrier-context";
 import EmptyUI from "@/components/ui/empty-ui/empty-ui";
 import React from "react";
+import { useAuthentication } from "@/context/authenticaion-context";
+import { getPriceStatus, parsePriceRange } from "@/helpers/string";
 
 type MakeOfferFormProps = {
   id: number;
@@ -46,8 +48,10 @@ export default function MakeOfferForm({
     setIsLimitedTimeOfferModalOpen,
     selectedVehicleId,
     selectedDriverId,
+    watch,
   } = useMakeOffer({ id });
   const { isSubmitting, errors } = formState;
+  const { user } = useAuthentication();
   const { vehicles, drivers } = useCarrier();
 
   const selectedVehicle = React.useMemo(() => {
@@ -65,6 +69,11 @@ export default function MakeOfferForm({
   const selectedDriverLabel = selectedDriver
     ? `${selectedDriver.fullname ?? ""}`.trim()
     : "Select driver";
+
+  const priceRange = parsePriceRange(recommededPrice);
+
+  const offerPrice = watch("offer_price");
+  const priceStatus = getPriceStatus(offerPrice ?? "", priceRange);
 
   return (
     <form onSubmit={onSubmit} className="space-y-4 p-4">
@@ -240,7 +249,12 @@ export default function MakeOfferForm({
         name="carrier_vehicle_driver"
         render={({ field }) => (
           <div>
-            <label className="text-sm font-medium">Select driver</label>
+            <label className="text-sm font-medium">
+              Select driver{" "}
+              <span className="text-Grey-400 text-xs font-normal">
+                (Optional)
+              </span>
+            </label>
             <Dialog
               open={isDriverModalOpen}
               onOpenChange={setIsDriverModalOpen}
@@ -271,12 +285,41 @@ export default function MakeOfferForm({
                     Select driver
                   </DialogTitle>
                 </DialogHeader>
+                {user && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setIsDriverModalOpen(false);
+                    }}
+                    className="w-full space-y-3 px-4"
+                  >
+                    <div className="w-full pb-6">
+                      <div className="border-Grey-100 space-y-2 rounded-lg border px-5 py-4">
+                        <p className="text-Aqua-300 bg-Aqua-0 border-Aqua-300 w-fit rounded border px-3 py-1.5 text-sm">
+                          Default Driver
+                        </p>
+                        <div className="flex cursor-pointer items-center justify-between">
+                          <div className="col-start gap-2">
+                            <p className="text-base font-medium">
+                              {user.fullname}
+                            </p>
+                            <p className="text-sm font-normal md:text-base">
+                              {user.email}
+                            </p>
+                          </div>
+                          {field.value === user.id.toString() && <Check />}
+                        </div>
+                      </div>
+                    </div>
+                  </button>
+                )}
+
                 {drivers && drivers.length === 0 ? (
                   <div className="w-full rounded-lg bg-white">
                     <EmptyUI
                       iconSource="/svgs/no-ride.svg"
-                      content="No Driver"
-                      descripton="All Vehicle will be shown here."
+                      content="No Driver register"
+                      descripton="All driver under you will be shown here."
                     />
                   </div>
                 ) : (
@@ -362,39 +405,68 @@ export default function MakeOfferForm({
         Price is all-inclusive (parking fee, toll roads etc.)
       </div>
 
+      {priceStatus !== "invalid" && (
+        <p
+          className={cn("mt-1 text-sm font-medium", {
+            "text-red-500": priceStatus === "too_high",
+            "text-yellow-500": priceStatus === "too_low",
+            "text-green-600": priceStatus === "recommended",
+          })}
+        >
+          {priceStatus === "too_high" && "Offer is too high and not suitable"}
+          {priceStatus === "too_low" && "Offer is too low"}
+          {priceStatus === "recommended" && "Offer is within recommended range"}
+        </p>
+      )}
+
       <Controller
         control={control}
         name="offer_price"
         rules={{
-          max: recommededPrice
-            ? {
-                value: recommededPrice,
-                message: `Price cannot exceed $${recommededPrice}`,
-              }
-            : undefined,
-          validate: (value) => {
-            if (!/^\d+(\.\d{1,2})?$/.test(value)) {
-              return "Please enter a valid price (whole number or up to 2 decimals)";
+          validate: (value: string) => {
+            const numericValue = Number(value);
+
+            if (Number.isNaN(numericValue)) {
+              return "Please enter a valid number";
             }
+
+            if (!/^\d+(\.\d{1,2})?$/.test(value)) {
+              return "Please enter a valid price (up to 2 decimals)";
+            }
+
+            if (priceRange) {
+              if (numericValue < priceRange.min) {
+                return `Price must be at least $${priceRange.min}`;
+              }
+
+              if (numericValue > priceRange.max) {
+                return `Price must not exceed $${priceRange.max}`;
+              }
+            }
+
             return true;
           },
         }}
         render={({ field, fieldState }) => (
           <div className="flex-1">
             <label className="text-sm font-medium">Price</label>
+
             <Input
+              {...field}
               type="number"
+              step="0.01"
+              min={priceRange?.min}
+              max={priceRange?.max}
               placeholder={
-                recommededPrice ? `$ ${recommededPrice}` : "$ Enter price"
+                priceRange
+                  ? `${recommededPrice}`
+                  : "Enter price"
               }
               className={cn("bg-Grey-10 border-Grey-100 h-12", {
                 "border-Red-100": fieldState.error,
               })}
-              min={1}
-              max={recommededPrice ?? undefined}
-              step="0.01"
-              {...field}
             />
+
             {fieldState.error && (
               <p className="mt-1 text-sm text-red-500">
                 {fieldState.error.message}
@@ -451,7 +523,7 @@ export default function MakeOfferForm({
         />
       </div> */}
       <p className="text-Grey-700 text-sm font-medium">
-        Recommended: <span className="font-bold">${recommededPrice}</span>
+        Recommended: <span className="font-bold">{recommededPrice}</span>
       </p>
 
       <SubmitButton

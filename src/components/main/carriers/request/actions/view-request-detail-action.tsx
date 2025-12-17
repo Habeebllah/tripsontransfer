@@ -25,6 +25,7 @@ export default function ViewRequestDetailAction({
 }: {
   data: RideOfferDetail;
 }) {
+  console.log("🚀 ~ ViewRequestDetailAction ~ data:", data)
   const {
     ride_offer_request,
     carrier_vehicle_name,
@@ -207,7 +208,9 @@ export default function ViewRequestDetailAction({
         <div className="border-Grey-100 flex-between w-full border-t px-6 py-4">
           <div className="col-start gap-1">
             <h6 className="text-Grey-600 text-xs font-medium">Offered price</h6>
-            <h3 className="text-2xl font-bold md:text-4xl">${offer_price}</h3>
+            <h3 className="text-2xl font-bold md:text-4xl">
+              {ride_offer_request.currency} {offer_price}
+            </h3>
           </div>
           <CancelOfferAction id={String(data.id)} />
         </div>

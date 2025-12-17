@@ -352,7 +352,7 @@ export default async function page({
                     </div>
                     <div className="grid w-full grid-cols-2">
                       <p className="text-Grey-500 text-base font-medium md:text-lg">
-                        Baggage
+                        Luggage
                       </p>
                       <p className="text-Grey-900 text-base font-bold md:text-lg">
                         {vehicle_category_details.no_of_bags}

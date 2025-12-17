@@ -401,3 +401,22 @@ export const requestTypeMap: Record<OriginalRequestType, RequestType> = {
   delivery: "delivery",
   hourly: "hourly_ride",
 };
+
+
+export const CURRENCIES: Record<CurrencyCode, CurrencyType> = {
+  USD: { code: "USD", symbol: "$", name: "US Dollar" },
+  EUR: { code: "EUR", symbol: "€", name: "Euro" },
+  GBP: { code: "GBP", symbol: "£", name: "British Pound" },
+  NGN: { code: "NGN", symbol: "₦", name: "Nigerian Naira" },
+  CAD: { code: "CAD", symbol: "C$", name: "Canadian Dollar" },
+  AUD: { code: "AUD", symbol: "A$", name: "Australian Dollar" },
+  JPY: { code: "JPY", symbol: "¥", name: "Japanese Yen" },
+  CNY: { code: "CNY", symbol: "¥", name: "Chinese Yuan" },
+  INR: { code: "INR", symbol: "₹", name: "Indian Rupee" },
+  ZAR: { code: "ZAR", symbol: "R", name: "South African Rand" },
+  AED: { code: "AED", symbol: "د.إ", name: "UAE Dirham" },
+  KES: { code: "KES", symbol: "KSh", name: "Kenyan Shilling" },
+  GHS: { code: "GHS", symbol: "₵", name: "Ghanaian Cedi" },
+};
+
+export const CURRENCY_LIST = Object.values(CURRENCIES);
