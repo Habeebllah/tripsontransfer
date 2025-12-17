@@ -15,6 +15,7 @@ import Image from "next/image";
 import { useState } from "react";
 import languageToCountryCodeMap from "@/utils/language-country-map";
 import { showToast } from "@/lib/toast";
+import { getLanguageName } from "@/helpers/string";
 
 export default function BookAction({
   offer,
@@ -33,7 +34,7 @@ export default function BookAction({
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          amount: Number(offer.offer_price),
+          amount: Number(offer.total_price),
           currency: currency.toLocaleLowerCase(),
           description: `Trip payment - ${offer.carrier_vehicle_name}`,
           offer_id: id,
@@ -105,17 +106,21 @@ export default function BookAction({
             <h3 className="text-Grey-900 text-lg font-semibold sm:text-xl md:text-2xl">
               Languages driver speaks
             </h3>
-            <div className="flex-start gap-2">
+            <div className="flex-start gap-4">
               {offer.driver_languages.map((lang, idx) => (
-                <Image
-                  src={`https://purecatamphetamine.github.io/country-flag-icons/3x2/${
-                    languageToCountryCodeMap[lang] || lang.toUpperCase()
-                  }.svg`}
-                  alt="flag icon"
-                  key={idx}
-                  width={20}
-                  height={20}
-                />
+                <div className="flex-start gap-2" key={idx}>
+                  <span className="text-sm font-medium md:text-base">
+                    {getLanguageName(lang)}
+                  </span>
+                  <Image
+                    src={`https://purecatamphetamine.github.io/country-flag-icons/3x2/${
+                      languageToCountryCodeMap[lang] || lang.toUpperCase()
+                    }.svg`}
+                    alt="flag icon"
+                    width={20}
+                    height={20}
+                  />
+                </div>
               ))}
             </div>
           </div>
@@ -188,7 +193,7 @@ export default function BookAction({
               <p className="text-Grey-500 text-base font-medium md:text-lg">
                 Color
               </p>
-              <p className="text-Grey-900 text-base font-bold md:text-lg">
+              <p className="text-Grey-900 text-base font-bold capitalize md:text-lg">
                 {offer.vehicle_details.color}
               </p>
             </div>

@@ -4,8 +4,10 @@ import {
   loginGoogleApi,
   loginRegisterEmailApi,
   loginRegisterPhoneApi,
+  resendPhoneVerifyOtpApi,
   resendVerifyOtpApi,
   updateUserApi,
+  verifyPhoneNumberApi,
   verifyUserApi,
 } from "@/services/apis/auth.api";
 import {
@@ -54,6 +56,37 @@ export const loginRegisterPhoneAction = async (body: LoginRegisterPhone) => {
     return {
       error: false,
       message: "OTP Requested successfully",
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
+
+export const verifyPhoneNumberAction = async (body: VerifyPhone) => {
+  try {
+    const rsp = await verifyPhoneNumberApi(body);
+
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+
+    await setCookie({
+      tokens: rsp?.body.tokens,
+      email: rsp?.body.email,
+      fullname: rsp?.body.fullname,
+    });
+
+    return {
+      error: false,
+      message: rsp?.body?.message || "Account verified successfully",
     };
   } catch (error) {
     console.log(error);
@@ -143,6 +176,31 @@ export const sendOTPAction = async (body: LoginRegisterEmail) => {
     return {
       error: false,
       message: rsp?.body?.message,
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
+
+export const sendPhoneOTPAction = async (body: LoginRegisterPhone) => {
+  try {
+    const rsp = await resendPhoneVerifyOtpApi(body);
+
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+
+    return {
+      error: false,
+      message: "OTP Sent successfully",
     };
   } catch (error) {
     console.log(error);

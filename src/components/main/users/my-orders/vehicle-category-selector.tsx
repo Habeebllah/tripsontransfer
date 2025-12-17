@@ -3,17 +3,32 @@ import BriefCase from "/public/svgs/briefcase.svg";
 import User from "/public/svgs/user.svg";
 import { cn } from "@/lib/utils";
 import { useFetchVehicleCategory } from "./hooks/use-fetch-vehicle-category";
+import { useApplication } from "@/context/application-context";
 
 export default function VehicleCategorySelector({
   vehicleCategories,
 }: {
   vehicleCategories: VehicleCategory[];
 }) {
+  const { currency } = useApplication();
+
   const { handleVehicleSelect, from, to, vehicleCategory } =
     useFetchVehicleCategory();
 
   if (from.length === 0 || to.length === 0) {
     return null;
+  }
+
+  // Filter by selected currency
+  let filteredVehicleCategories = vehicleCategories.filter(
+    (category) => category.currency === currency.code
+  );
+
+  // Fallback to USD if none found
+  if (filteredVehicleCategories.length === 0) {
+    filteredVehicleCategories = vehicleCategories.filter(
+      (category) => category.currency === "USD"
+    );
   }
 
   return (
@@ -22,7 +37,7 @@ export default function VehicleCategorySelector({
       {/* { Mobile } */}
       <div className="w-full md:hidden">
         <div className="flex size-full items-start gap-5 overflow-x-auto whitespace-nowrap md:hidden">
-          {vehicleCategories.map((category) => (
+          {filteredVehicleCategories.map((category) => (
             <div
               key={category.id}
               className={cn(
@@ -59,7 +74,7 @@ export default function VehicleCategorySelector({
       {/* { Desktop } */}
       <div className="hidden w-full md:block">
         <div className="hidden grid-cols-2 xl:grid-cols-3 gap-3 md:grid">
-          {vehicleCategories.map((category) => (
+          {filteredVehicleCategories.map((category) => (
             <div
               key={category.id}
               className={cn(

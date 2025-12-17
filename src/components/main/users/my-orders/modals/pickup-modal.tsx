@@ -1,5 +1,7 @@
 "use client";
+
 import BaseButton from "@/components/ui/buttons/base-button";
+import SubmitButton from "@/components/ui/buttons/submit-button";
 import {
   Dialog,
   DialogClose,
@@ -8,11 +10,40 @@ import {
   DialogTitle,
   DialogTrigger,
 } from "@/components/ui/dialog";
-import { showToast } from "@/lib/toast";
+import { handleError, handleSuccess } from "@/helpers/status";
+import { startTripRequestAction } from "@/lib/actions/ride-status.action";
+import { useRouter } from "next/navigation";
+import { useState } from "react";
 
-export default function PickUpModal({ id }: { id: string }) {
+export default function PickUpModal({ data }: { data: TripPageOffer }) {
+  const { refresh } = useRouter();
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [isOpen, setIsOpen] = useState(false);
+
+  const handleStartTrip = async () => {
+    setIsSubmitting(true);
+    try {
+      const rsp = await startTripRequestAction(String(data.id), {
+        request_type: data.request_type,
+      });
+
+      if (rsp?.error) {
+        handleError(rsp?.message);
+      } else {
+        handleSuccess(rsp.message);
+        setIsOpen(false);
+        refresh();
+      }
+    } catch (error) {
+      console.error("Error during email sign up:", error);
+      handleError("Something went wrong during email sign up.");
+    } finally {
+      setIsSubmitting(false);
+    }
+  };
+
   return (
-    <Dialog>
+    <Dialog open={isOpen} onOpenChange={setIsOpen}>
       <div className="border-Grey-100 flex w-full flex-col items-start justify-start gap-4 rounded-xl border bg-white p-4 md:flex-row md:items-center md:justify-between">
         <div className="col-start max-w-[614px] gap-2">
           <h2 className="text-Grey-900 text-xl font-medium md:text-2xl">
@@ -23,7 +54,10 @@ export default function PickUpModal({ id }: { id: string }) {
           </p>
         </div>
         <DialogTrigger asChild>
-          <BaseButton className="px-6 py-3! md:w-fit!">
+          <BaseButton
+            onClick={() => setIsOpen(true)}
+            className="px-6 py-3! md:w-fit!"
+          >
             Confirm, Pickup
           </BaseButton>
         </DialogTrigger>
@@ -46,17 +80,14 @@ export default function PickUpModal({ id }: { id: string }) {
             <DialogClose className="border-Grey-100 text-Grey-900 w-full rounded-xl border py-3 text-sm font-medium">
               No
             </DialogClose>
-            <DialogClose asChild>
-              <BaseButton
-                onClick={() => {
-                  console.log(id);
-                  showToast("Updated Successfully");
-                }}
-                className="bg-Secondary-900! min-h-10! py-3! text-white!"
-              >
-                Yes, Confirm
-              </BaseButton>
-            </DialogClose>
+            <SubmitButton
+              onClick={handleStartTrip}
+              isSubmitting={isSubmitting}
+              disabled={isSubmitting}
+              className="bg-Secondary-900! min-h-10! py-3! text-white!"
+            >
+              Yes, Confirm
+            </SubmitButton>
           </div>
         </div>
       </DialogContent>

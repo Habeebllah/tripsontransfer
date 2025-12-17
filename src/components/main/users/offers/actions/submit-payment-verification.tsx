@@ -7,7 +7,6 @@ import {
   DialogHeader,
   DialogTitle,
   DialogDescription,
-  DialogFooter,
 } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
 import { Loader2 } from "lucide-react";
@@ -33,37 +32,33 @@ export default function SubmitPaymentVerification({
     "loading",
   );
   const [message, setMessage] = useState<string>("");
-  const [paymentMethod, setPaymentMethod] = useState<string>("");
 
-  const fetchPaymentMethod = useCallback(async () => {
-    try {
-      const res = await fetch(`/api/stripe/checkout?session_id=${sessionId}`);
-      const data = await res.json();
-      if (data.payment_intent) {
-        setPaymentMethod(
-          data.payment_intent.payment_method_types?.[0] || "unknown",
-        );
-      } else {
-        setPaymentMethod("unknown");
-      }
-    } catch (err) {
-      console.error("Failed to fetch payment method", err);
-      setPaymentMethod("unknown");
+  const fetchPaymentDetails = useCallback(async () => {
+    const res = await fetch(`/api/stripe/session?session_id=${sessionId}`);
+    const data = await res.json();
+
+    if (!data.paymentIntentId) {
+      throw new Error("No payment intent found");
     }
+
+    return {
+      paymentIntentId: data.paymentIntentId,
+      paymentMethod: data.paymentMethod ?? "unknown",
+    };
   }, [sessionId]);
 
   const validatePayment = useCallback(async () => {
     setStatus("loading");
-    await fetchPaymentMethod();
 
     try {
+      const { paymentIntentId, paymentMethod } = await fetchPaymentDetails();
+
       const payload: PaymentInfoPayload = {
         amount,
         request_type: requestType,
         offer_id: offerId,
-        payment_reference: sessionId,
-        payment_method: paymentMethod || "card",
-
+        payment_reference: paymentIntentId,
+        payment_method: paymentMethod,
         request_id: requestId,
       };
 
@@ -73,6 +68,7 @@ export default function SubmitPaymentVerification({
         setStatus("error");
         setMessage(response.message || "Payment validation failed.");
       } else {
+        setOpen(false);
         setStatus("success");
         setMessage("Payment validated successfully!");
       }
@@ -81,15 +77,7 @@ export default function SubmitPaymentVerification({
       setStatus("error");
       setMessage("An error occurred during payment validation.");
     }
-  }, [
-    amount,
-    requestType,
-    offerId,
-    sessionId,
-    requestId,
-    paymentMethod,
-    fetchPaymentMethod,
-  ]);
+  }, [amount, requestType, offerId, requestId, fetchPaymentDetails]);
 
   useEffect(() => {
     if (!open) return;
@@ -98,7 +86,7 @@ export default function SubmitPaymentVerification({
 
   return (
     <Dialog open={open} onOpenChange={setOpen}>
-      <DialogContent className="max-w-md">
+      <DialogContent className="max-h-[89vh] max-w-md overflow-auto">
         <DialogHeader>
           <DialogTitle>Payment Verification</DialogTitle>
           <DialogDescription>
@@ -116,7 +104,7 @@ export default function SubmitPaymentVerification({
             <div className="rounded-md bg-red-100 p-4 text-center text-red-800">
               <p className="mb-2 font-semibold">Payment Verification Failed</p>
               <p>{message}</p>
-              <div className="mt-4 flex gap-2 justify-center">
+              <div className="mt-4 flex justify-center gap-2">
                 <Button variant="outline" onClick={() => validatePayment()}>
                   Retry
                 </Button>
@@ -133,14 +121,6 @@ export default function SubmitPaymentVerification({
             </div>
           )}
         </div>
-
-        {status === "loading" && (
-          <DialogFooter>
-            <Button variant="outline" onClick={() => setOpen(false)}>
-              Cancel
-            </Button>
-          </DialogFooter>
-        )}
       </DialogContent>
     </Dialog>
   );

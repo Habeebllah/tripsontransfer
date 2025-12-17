@@ -18,15 +18,20 @@ type DeliveryRequest = {
   pickup_location: string;
   dropoff_address: string;
   dropoff_location: string;
+
   distance: string;
   distance_unit: string;
   estimated_time: string;
+  recommended_price: string;
 
   time: string;
   scheduled_time: string;
 
   date: string;
   scheduled_date: string;
+
+  offers_count: number;
+  offers: TripOffer[];
 
   created_at: string;
   updated_at: string;
@@ -86,6 +91,9 @@ type HourlyRequest = {
   pickup_date: string;
   pickup_time: string;
 
+  offers_count: number;
+  offers: TripOffer[];
+
   dropoff_address: string;
   dropoff_location: string;
   dropoff_date: string;
@@ -102,20 +110,7 @@ type HourlyRequest = {
   vehicle_category: number;
   vehicle_category_name: string;
 
-  vehicle_category_details: {
-    id: number;
-    name: string;
-    description: string;
-
-    min_estimated_price_per_km: string;
-    max_estimated_price_per_km: string;
-
-    no_of_bags: number;
-    no_of_passengers: number;
-
-    created_at: string;
-    updated_at: string;
-  };
+  vehicle_category_details: VehicleCategory;
 
   distance: string;
   distance_unit: string;
@@ -181,6 +176,8 @@ type RideRequest = {
   name_to_hold: string | null;
 
   recommended_price: string;
+  offers_count: number;
+  offers: TripOffer[];
 
   scheduled_date: string;
   scheduled_time: string;
@@ -188,20 +185,7 @@ type RideRequest = {
   vehicle_category: number;
   vehicle_category_name: string;
 
-  vehicle_category_details: {
-    id: number;
-    name: string;
-    description: string;
-
-    min_estimated_price_per_km: string;
-    max_estimated_price_per_km: string;
-
-    no_of_bags: number;
-    no_of_passengers: number;
-
-    created_at: string;
-    updated_at: string;
-  };
+  vehicle_category_details: VehicleCategory;
   currency: string;
   created_at: string;
   updated_at: string;
@@ -240,6 +224,10 @@ type RidesRequestPayload = {
 type VehicleCategory = {
   id: number;
   name: string;
+  country: string;
+  country_display: string;
+  currency: string;
+  currency_display: string;
   no_of_passengers: number;
   no_of_bags: number;
   min_estimated_price_per_km: string;
@@ -412,6 +400,7 @@ type TripOffer = {
   driver_fullname: string;
   driver_phone: string;
   driver_languages: string[];
+  driver_profile_picture: string;
 
   carrier_vehicle: number;
   carrier_vehicle_name: string;
@@ -445,7 +434,7 @@ type TripOffer = {
 type TripPageOffer = {
   id: number;
   book_id: string;
-  request_type: "ride" | "delivery" | "hourly";
+  request_type: OriginalRequestType;
 
   pickup: string;
   dropoff: string;
@@ -481,4 +470,24 @@ type TripPageOffer = {
 
   created_at: string;
   updated_at: string;
+};
+
+type CancelTripPayload = {
+  request_type: OriginalRequestType;
+  reason: string;
+};
+
+type StarTripPayload = {
+  request_type: OriginalRequestType;
+};
+
+type RideTripStatusResponse = {
+  success: boolean;
+  message: string;
+  request_id: number;
+  book_id: string;
+  request_type: OriginalRequestType;
+  previous_status: RideStatus;
+  new_status: RideStatus;
+  started_at: string;
 };

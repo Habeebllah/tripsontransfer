@@ -2,7 +2,7 @@
 
 import {
   acceptRideOfferRequestApi,
-  cancelRideOfferRequestApi,
+  cancelOfferRequestApi,
   createRideDeliveryRequestApi,
   createRideHourlyRequestApi,
   createRideOfferRequestApi,
@@ -94,10 +94,8 @@ export const createRidesRequestAction = async (body: RidesRequestPayload) => {
 export const createRideOfferRequestAction = async (
   body: RideOfferRequestPayload,
 ) => {
-  console.log("🚀 ~ createRideOfferRequestAction ~ body:", body)
   try {
     const rsp = await createRideOfferRequestApi(body);
-    console.log("🚀 ~ createRideOfferRequestAction ~ rsp:", rsp)
 
     if (!rsp.ok) {
       return {
@@ -147,9 +145,12 @@ export const acceptRideOfferRequestAction = async (offer_id: string) => {
   }
 };
 
-export const rejectRideOfferRequestAction = async (offer_id: string) => {
+export const rejectOfferRequestAction = async (
+  id: string,
+  body: CancelTripPayload,
+) => {
   try {
-    const rsp = await cancelRideOfferRequestApi(offer_id);
+    const rsp = await cancelOfferRequestApi(id, body);
 
     if (!rsp.ok) {
       return {

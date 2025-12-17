@@ -10,7 +10,6 @@ export default function RenderingAvailableOffers({
 }: {
   data: TripPageOffer;
 }) {
-  console.log("🚀 ~ RenderingAvailableOffers ~ data:", data);
   const { offers, vehicle_category_details, currency } = data;
 
   return (

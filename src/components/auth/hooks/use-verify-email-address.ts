@@ -1,7 +1,10 @@
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { OtpVerificationSchema, OtpVerificationSchemaType } from "../schemas";
-import { verifyEmailAction } from "@/lib/actions/auth.action";
+import {
+  verifyEmailAction,
+  verifyPhoneNumberAction,
+} from "@/lib/actions/auth.action";
 import { handleError, handleSuccess } from "@/helpers/status";
 import { useAuthentication } from "@/context/authenticaion-context";
 import { useRouter } from "next/navigation";
@@ -27,17 +30,33 @@ export default function useVerifyEmailAddress(
 
   const onOtpSubmit = handleSubmit(async (data) => {
     try {
-      const rsp = await verifyEmailAction({ otp: data.otp });
-      if (rsp?.error) {
-        handleError(rsp?.message);
-        reset();
-      } else {
-        closeAuthModal();
-        handleSuccess(rsp.message, push, "/");
-        onSuccess();
+      if (email.length > 0) {
+        const rsp = await verifyEmailAction({ otp: data.otp });
+        if (rsp?.error) {
+          handleError(rsp?.message);
+          reset();
+        } else {
+          closeAuthModal();
+          handleSuccess(rsp.message, push, "/");
+          onSuccess();
+        }
+      }
+      if (phoneNumber.length > 0) {
+        const rsp = await verifyPhoneNumberAction({
+          phone: phoneNumber,
+          otp: data.otp,
+        });
+        if (rsp?.error) {
+          handleError(rsp?.message);
+          reset();
+        } else {
+          closeAuthModal();
+          handleSuccess(rsp.message, push, "/");
+          onSuccess();
+        }
       }
     } catch (error) {
-      console.error("🚀 ~ useVerifyEmailAddress ~ error:", error)
+      console.error("🚀 ~ useVerifyEmailAddress ~ error:", error);
       handleError("Something went wrong");
       reset();
     }
