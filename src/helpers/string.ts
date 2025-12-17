@@ -82,3 +82,10 @@ export function getLanguageName(code: string): string {
   }
   return code;
 }
+
+
+export function getFirstName(fullName?: string): string {
+  if (!fullName) return '';
+
+  return fullName.trim().split(/\s+/)[0];
+}

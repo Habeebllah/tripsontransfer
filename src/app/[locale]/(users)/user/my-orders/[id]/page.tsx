@@ -3,14 +3,14 @@ import DistanceIcon from "@/components/main/icons/distance-icon";
 import GuageIcon from "@/components/main/icons/guage-icon";
 import CancelledModal from "@/components/main/users/my-orders/modals/cancelled-modal";
 import InProgressModal from "@/components/main/users/my-orders/modals/in-progress-modal";
-import PickUpModal from "@/components/main/users/my-orders/modals/pickup-modal";
 import CancelAction from "@/components/main/users/offers/actions/cancel-action";
 import { Badge } from "@/components/ui/badge";
 import BackButton from "@/components/ui/buttons/back-button";
 import BaseButton from "@/components/ui/buttons/base-button";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
-import { formatDate } from "@/helpers/date";
+import { convertEstimatedTimeLine, formatDate } from "@/helpers/date";
 import { StatusColorsMap } from "@/helpers/status";
+import { getFirstName } from "@/helpers/string";
 import { getCurrencySymbol } from "@/lib/currency";
 import { cn } from "@/lib/utils";
 import { OFFER_FEATURE_MAP, VEHICLES_OFFERS } from "@/mocks/constants";
@@ -159,14 +159,17 @@ export default async function page({
                       </div>
                     )}
                   </div>
-                  <ul className="col-start text-Grey-900 gap-2 text-sm font-medium md:text-base">
+                  <ul className="col-start text-Grey-900 gap-2 text-sm font-medium">
                     <li className="flex items-center gap-2">
                       <Calendar className="text-Grey-400 size-4" />
                       <span>{formatDate(pickup_date)}</span>
                     </li>
                     <li className="flex items-center gap-2">
                       <GuageIcon />
-                      <span>Estimated arrival {estimated_time ?? ""}</span>
+                      <span>
+                        Estimated arrival{" "}
+                        {convertEstimatedTimeLine(estimated_time ?? "")}
+                      </span>
                     </li>
                     <li className="flex items-center gap-2">
                       <DistanceIcon />
@@ -273,9 +276,9 @@ export default async function page({
             {/* DRIVER INFO */}
             <div className="col-start w-full gap-5">
               {status.toLocaleLowerCase() === "cancelled" && <CancelledModal />}
-              {status.toLocaleLowerCase() === "confirmed" && (
+              {/* {status.toLocaleLowerCase() === "confirmed" && (
                 <PickUpModal data={rsp.body} />
-              )}
+              )} */}
               {status.toLocaleLowerCase() === "in-progress" && (
                 <InProgressModal id={id} />
               )}
@@ -291,7 +294,7 @@ export default async function page({
                     className="flex-center border-Grey-100 text-Grey-900 gap-2 rounded-full border px-3 py-2 text-sm font-medium md:text-base"
                   >
                     <User className="text-Grey-400 size-5" />
-                    {offer.driver_fullname ?? offer.driver_email}
+                    {getFirstName(offer.driver_fullname) ?? offer.driver_email}
                   </button>
                   <button
                     type="button"

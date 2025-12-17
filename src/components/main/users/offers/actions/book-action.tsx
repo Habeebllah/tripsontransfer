@@ -46,7 +46,6 @@ export default function BookAction({
         window.location.href = data.url;
       } else {
         console.error(data);
-        alert("Failed to create checkout session");
         showToast(`Failed to create checkout session: ${data.err}`, "error");
       }
     } catch (err) {

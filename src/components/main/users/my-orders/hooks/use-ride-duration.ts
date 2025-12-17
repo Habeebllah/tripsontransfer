@@ -65,14 +65,17 @@ export function useRideDuration(
         rideEnd.setHours(rH, rM, 0, 0);
 
         if (isValid(rideEnd)) {
-          const diffMin = differenceInMinutes(rideEnd, pickup);
+          const diffMinRaw = differenceInMinutes(rideEnd, pickup);
+
+          // Prevent negative minutes
+          const diffMin = Math.max(0, diffMinRaw);
 
           const hours = (diffMin / 60).toFixed(2);
 
           setDurationHours(hours);
           setEstimatedMinutes(diffMin);
           setEstimatedArrival(format(rideEnd, "hh:mm a"));
-          return; // END LOGIC HERE (ride end overrides everything)
+          return;
         }
       }
 
@@ -91,12 +94,12 @@ export function useRideDuration(
         setDurationHours((totalMinutes / 60).toFixed(2));
       }
     } catch (err) {
-      console.log("🚀 ~ useRideDuration ~ err:", err)
+      console.log("🚀 ~ useRideDuration ~ err:", err);
       setDurationHours("0");
       setEstimatedArrival(null);
       setEstimatedMinutes(null);
     }
   }, [pickupDate, pickupTime, kilometers, rideEndsDate, rideEndsTime]);
-  
+
   return { durationHours, estimatedArrival, estimatedMinutes };
 }

@@ -17,7 +17,7 @@ import { formatDate } from "@/helpers/date";
 import { getAllTripRequestsApi } from "@/services/apis/ride.api";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
 import EmptyUI from "@/components/ui/empty-ui/empty-ui";
-import { formatLabel } from "@/helpers/string";
+import { formatLabel, getFirstName } from "@/helpers/string";
 
 export default async function RenderMyOrder({
   status = "all",
@@ -220,7 +220,7 @@ export default async function RenderMyOrder({
                       <div className="flex-start gap-1.5">
                         <User className="text-Grey-400 size-4" />
                         <span className="text-Grey-900 text-sm font-normal">
-                          {order.offers[0].driver_fullname ??
+                          {getFirstName(order.offers[0].driver_fullname)  ??
                             order.offers[0].driver_email}
                         </span>
                       </div>
