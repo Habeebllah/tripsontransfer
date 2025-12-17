@@ -29,7 +29,7 @@ export default function AvailableOffers({ data }: AvailableOffersProps) {
     <div className="col-start border-Grey-50 w-full gap-5 rounded-xl border bg-white shadow-md">
       <div className="border-Grey-50 flex-between w-full border-b px-2 py-4 pb-2 md:px-4">
         <RenderTitle isAwaiting={isAwaiting} offers_count={offers_count} />
-        <CancelAction />
+        <CancelAction data={data} />
       </div>
       <div className="w-full p-2 md:p-4">
         {isAwaiting ? (

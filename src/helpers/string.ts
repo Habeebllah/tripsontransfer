@@ -1,3 +1,6 @@
+import languageData from "@/utils/languages.json";
+
+
 export const getInitials = (name: string) => {
   if (!name) return "?";
   const words = name;
@@ -69,3 +72,13 @@ export const getPriceStatus = (
 
   return "recommended";
 };
+
+
+type LanguageCode = keyof typeof languageData;
+
+export function getLanguageName(code: string): string {
+  if (code in languageData) {
+    return languageData[code as LanguageCode];
+  }
+  return code;
+}

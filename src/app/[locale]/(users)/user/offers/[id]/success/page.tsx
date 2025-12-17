@@ -8,10 +8,13 @@ import { cn } from "@/lib/utils";
 import { StatusColorsMap } from "@/helpers/status";
 import SubmitPaymentVerification from "@/components/main/users/offers/actions/submit-payment-verification";
 import { requestTypeMap } from "@/mocks/constants";
+import Stripe from "stripe";
 
 export const metadata: Metadata = {
   title: "My Order",
 };
+
+const stripe = new Stripe(process.env.STRIPE_SECRET_KEY as string);
 
 export default async function page({
   params,
@@ -26,6 +29,10 @@ export default async function page({
   const { session_id } = await searchParams;
 
   const rsp = await getSingleTripRequestsApi(id);
+  const session = await stripe.checkout.sessions.retrieve(session_id, {
+    expand: ["payment_intent"],
+  });
+  const paymentData= session.payment_intent as Stripe.PaymentIntent
 
   if (!rsp.ok) {
     const code = rsp.body.code;
@@ -140,24 +147,24 @@ export default async function page({
                   <span className="text-Grey-600 text-sm font-normal md:text-base">
                     Payment Method
                   </span>
-                  <span className="text-sm font-medium md:text-base">
-                    Card
+                  <span className="text-sm font-medium capitalize md:text-base">
+                    {session.payment_method_types[0]}
                   </span>
                 </div>
                 <div className="flex-between w-full">
                   <span className="text-Grey-600 text-sm font-normal md:text-base">
                     Transaction ID
                   </span>
-                  <span className="w-[123px] truncate text-sm font-medium md:text-base">
-                    {session_id}
+                  <span className="text-end text-sm font-medium md:text-base">
+                    {paymentData.id ?? session_id}
                   </span>
                 </div>
                 <div className="flex-between w-full">
                   <span className="text-Grey-600 text-sm font-normal md:text-base">
                     Total Amount Paid
                   </span>
-                  <span className="w-[123px] truncate text-sm font-medium md:text-base">
-                    {data.offers.map((offer) => offer.total_price)}
+                  <span className="text-end text-sm font-medium md:text-base">
+                    {data.currency} {data.offers[0].total_price}
                   </span>
                 </div>
               </div>

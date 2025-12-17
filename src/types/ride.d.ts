@@ -482,3 +482,8 @@ type TripPageOffer = {
   created_at: string;
   updated_at: string;
 };
+
+type CancelTripPayload = {
+  request_type: "ride" | "delivery" | "hourly";
+  reason: string;
+};

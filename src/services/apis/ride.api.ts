@@ -108,10 +108,13 @@ export const acceptRideOfferRequestApi = async (offer_id: string) => {
   );
 };
 
-export const cancelRideOfferRequestApi = async (offer_id: string) => {
-  return Api.post<{ offer_id: string }, RideOfferDetail>(
-    `/ride/offers/${offer_id}/reject/`,
-    { offer_id },
+export const cancelOfferRequestApi = async (
+  id: string,
+  body: CancelTripPayload,
+) => {
+  return Api.post<CancelTripPayload, RideOfferDetail>(
+    `/ride/passenger/requests/${id}/cancel/`,
+    body,
     true,
   );
 };

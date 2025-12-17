@@ -1,8 +1,6 @@
 import ChatIcon from "@/components/main/carriers/sidebar/icons/chat-icon";
-import CarImageIcon from "@/components/main/icons/car-image-icon";
 import DistanceIcon from "@/components/main/icons/distance-icon";
 import GuageIcon from "@/components/main/icons/guage-icon";
-import DistanceFormatUI from "@/components/main/users/my-orders/distance-format-ui";
 import CancelTripAction from "@/components/main/users/my-orders/modals/cancel-trip-action";
 import CancelledModal from "@/components/main/users/my-orders/modals/cancelled-modal";
 import InProgressModal from "@/components/main/users/my-orders/modals/in-progress-modal";
@@ -13,7 +11,9 @@ import BaseButton from "@/components/ui/buttons/base-button";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
 import { formatDate } from "@/helpers/date";
 import { StatusColorsMap } from "@/helpers/status";
+import { getCurrencySymbol } from "@/lib/currency";
 import { cn } from "@/lib/utils";
+import { OFFER_FEATURE_MAP, VEHICLES_OFFERS } from "@/mocks/constants";
 import { getSingleTripRequestsApi } from "@/services/apis/ride.api";
 import {
   Calendar,
@@ -41,7 +41,6 @@ export default async function page({
 }) {
   const { id } = await params;
   const rsp = await getSingleTripRequestsApi(id);
-  console.log("🚀 ~ page ~ rsp:", rsp);
 
   if (!rsp.ok) {
     const code = rsp.body.code;
@@ -82,11 +81,18 @@ export default async function page({
     flight_number,
     name_to_hold,
     comment,
-    vehicle_category_name,
     distance,
     estimated_time,
-    vehicle_category_details,
+    currency,
+    distance_unit,
+    offers,
   } = rsp.body;
+
+  const offer = offers[0];
+
+  const primaryPicture = offer.vehicle_pictures.find(
+    (picture) => picture.is_primary,
+  );
 
   return (
     <main>
@@ -165,7 +171,7 @@ export default async function page({
                     <li className="flex items-center gap-2">
                       <DistanceIcon />
                       <span>
-                        Distance <DistanceFormatUI distance={distance} />
+                        Distance {distance} {distance_unit}
                       </span>
                     </li>
                     <li className="flex items-center gap-2">
@@ -182,7 +188,7 @@ export default async function page({
                     </li>
                     <li className="flex items-center gap-2">
                       <IdCard className="text-Grey-400 size-4" />
-                      <span>{name_to_hold}</span>
+                      <span>{name_to_hold ?? "-"}</span>
                     </li>
                     <li className="flex items-center gap-2">
                       <Image
@@ -192,7 +198,7 @@ export default async function page({
                         height={18}
                         className="size-4"
                       />
-                      <span>{comment}</span>
+                      <span>{comment ?? "-"}</span>
                     </li>
                   </ul>
                   {status.toLocaleLowerCase() !== "cancelled" && (
@@ -280,14 +286,14 @@ export default async function page({
                     className="flex-center border-Grey-100 text-Grey-900 gap-2 rounded-full border px-3 py-2 text-sm font-medium md:text-base"
                   >
                     <User className="text-Grey-400 size-5" />
-                    John Doe
+                    {offer.driver_fullname ?? offer.driver_email}
                   </button>
                   <button
                     type="button"
                     className="flex-center border-Grey-100 text-Grey-900 gap-2 rounded-full border px-3 py-2 text-sm font-medium md:text-base"
                   >
                     <Phone className="text-Grey-400 size-5" />
-                    081234567890
+                    {offer.driver_phone ?? "-"}
                   </button>
                   <button
                     type="button"
@@ -306,13 +312,17 @@ export default async function page({
                 </div>
                 <div className="grid w-full grid-cols-1 gap-4 px-4 pb-5 md:grid-cols-[327px_1fr]">
                   <div className="col-start w-full gap-4">
-                    <div className="bg-Grey-25 flex-center min-h-[200px] w-full rounded-lg">
-                      <CarImageIcon />
+                    <div className="bg-Grey-25 flex-center relative min-h-[200px] w-full rounded-lg">
+                      <Image
+                        src={primaryPicture?.url ?? "/svgs/no-ride.svg"}
+                        alt="car image"
+                        fill
+                      />
                     </div>
                     <h3 className="text-Grey-500 flex-start gap-5 text-base font-medium md:text-lg">
                       <span>License Plate</span>{" "}
                       <span className="text-Grey-900 text-lg font-bold md:text-xl">
-                        -
+                        {offer.vehicle_details.plate_number ?? "-"}
                       </span>
                     </h3>
                   </div>
@@ -323,7 +333,7 @@ export default async function page({
                         Brand
                       </p>
                       <p className="text-Grey-900 text-base font-bold md:text-lg">
-                        -
+                        {offer.vehicle_details.brand ?? "-"}
                       </p>
                     </div>
                     <div className="grid w-full grid-cols-2">
@@ -331,23 +341,23 @@ export default async function page({
                         Model
                       </p>
                       <p className="text-Grey-900 text-base font-bold md:text-lg">
-                        -
+                        {offer.vehicle_details.model ?? "-"}
                       </p>
                     </div>
-                    <div className="grid w-full grid-cols-2">
+                    {/* <div className="grid w-full grid-cols-2">
                       <p className="text-Grey-500 text-base font-medium md:text-lg">
                         Class
                       </p>
                       <p className="text-Grey-900 text-base font-bold md:text-lg">
                         {vehicle_category_name}
                       </p>
-                    </div>
+                    </div> */}
                     <div className="grid w-full grid-cols-2">
                       <p className="text-Grey-500 text-base font-medium md:text-lg">
                         Passengers
                       </p>
                       <p className="text-Grey-900 text-base font-bold md:text-lg">
-                        {vehicle_category_details.no_of_passengers}
+                        {offer.vehicle_details.no_of_passengers ?? "-"}
                       </p>
                     </div>
                     <div className="grid w-full grid-cols-2">
@@ -355,7 +365,7 @@ export default async function page({
                         Luggage
                       </p>
                       <p className="text-Grey-900 text-base font-bold md:text-lg">
-                        {vehicle_category_details.no_of_bags}
+                        {offer.vehicle_details.no_of_luggage ?? "-"}
                       </p>
                     </div>
                     <div className="grid w-full grid-cols-2">
@@ -363,15 +373,15 @@ export default async function page({
                         Year
                       </p>
                       <p className="text-Grey-900 text-base font-bold md:text-lg">
-                        -
+                        {offer.vehicle_details.year ?? "-"}
                       </p>
                     </div>
                     <div className="grid w-full grid-cols-2">
                       <p className="text-Grey-500 text-base font-medium md:text-lg">
                         Color
                       </p>
-                      <p className="text-Grey-900 text-base font-bold md:text-lg">
-                        -
+                      <p className="text-Grey-900 text-base font-bold capitalize md:text-lg">
+                        {offer.vehicle_details.color ?? "-"}
                       </p>
                     </div>
                     <div className="grid w-full grid-cols-2">
@@ -379,16 +389,18 @@ export default async function page({
                         Amenity
                       </p>
                       <div className="flex flex-wrap gap-3">
-                        -
-                        {/* {offers.map((item, idx) => (
+                        {VEHICLES_OFFERS.filter((feature) => {
+                          const backendField = OFFER_FEATURE_MAP[feature.value];
+                          return offer[backendField] === true;
+                        }).map((feature, idx) => (
                           <Image
                             key={idx}
-                            src={item}
-                            alt="offer icons"
+                            src={feature.icon}
+                            alt={feature.name}
                             width={20}
                             height={20}
                           />
-                        ))} */}
+                        ))}
                       </div>
                     </div>
                   </div>
@@ -407,22 +419,34 @@ export default async function page({
                     <h2 className="text-Grey-900 text-base font-semibold">
                       Billing
                     </h2>
-                    <span className="text-Green-400 text-sm font-semibold md:text-base">
-                      Paid
-                    </span>
+                    {["confirmed", "in-progress", "completed"].includes(
+                      status.toLocaleLowerCase(),
+                    ) && (
+                      <span className="text-Green-400 text-sm font-semibold md:text-base">
+                        Paid
+                      </span>
+                    )}
                   </div>
                   <div className="col-start w-full gap-4 px-4 pb-5">
                     <div className="flex-between text-Grey-700 w-full text-sm md:text-base">
                       <h5>Price</h5>
-                      <h4 className="font-semibold">{/* PRICE COMES IN */}-</h4>
+                      <h4 className="font-semibold">
+                        {getCurrencySymbol(currency as CurrencyCode)}{" "}
+                        {offer.total_price}
+                      </h4>
                     </div>
                     <div className="flex-between text-Grey-700 w-full text-sm md:text-base">
                       <h5>Discount</h5>
-                      <h4 className="text-Green-400 font-semibold">0</h4>
+                      <h4 className="text-Green-400 font-semibold">
+                        {getCurrencySymbol(currency as CurrencyCode)} 0
+                      </h4>
                     </div>
                     <div className="flex-between text-Grey-700 border-Grey-100 mt-3 w-full border-t pt-4 text-sm md:text-base">
                       <h5>Total</h5>
-                      <h4 className="text-lg font-semibold md:text-xl">$0</h4>
+                      <h4 className="text-lg font-semibold md:text-xl">
+                        {getCurrencySymbol(currency as CurrencyCode)}{" "}
+                        {offer.total_price}
+                      </h4>
                     </div>
                     <BaseButton className="border-Grey-100 flex-center text-Grey-900! gap-2 border bg-white!">
                       <Download className="size-5" />
