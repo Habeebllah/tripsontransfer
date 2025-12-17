@@ -41,6 +41,22 @@ export async function POST(req: Request) {
 
     return NextResponse.json({ url: session.url, session: session });
   } catch (err) {
+    if (err instanceof Stripe.errors.StripeError) {
+      const stripeErr = err as Stripe.errors.StripeError;
+      return NextResponse.json(
+        {
+          error: stripeErr.message,
+          type: stripeErr.type,
+          code: stripeErr.code,
+          doc_url: stripeErr.doc_url,
+          statusCode: stripeErr.statusCode,
+          param: stripeErr.param,
+          raw: stripeErr.raw,
+        },
+        { status: stripeErr.statusCode || 500 },
+      );
+    }
+
     return NextResponse.json(
       { error: (err as Error).message },
       { status: 500 },

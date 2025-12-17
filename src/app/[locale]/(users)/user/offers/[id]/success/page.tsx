@@ -6,6 +6,8 @@ import SucessIcon from "/public/svgs/success.svg";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import { StatusColorsMap } from "@/helpers/status";
+import SubmitPaymentVerification from "@/components/main/users/offers/actions/submit-payment-verification";
+import { requestTypeMap } from "@/mocks/constants";
 
 export const metadata: Metadata = {
   title: "My Order",
@@ -47,6 +49,13 @@ export default async function page({
 
   return (
     <main>
+      <SubmitPaymentVerification
+        sessionId={session_id}
+        amount={Number(data.offers[0].total_price)}
+        requestType={requestTypeMap[data.request_type]}
+        offerId={data.offers[0].id}
+        requestId={Number(id)}
+      />
       <div className="container py-16 md:py-24">
         <div className="col-center gap-5 md:gap-8">
           <div className="bg-Aqua-0 flex-center size-28 md:size-36">
@@ -132,7 +141,7 @@ export default async function page({
                     Payment Method
                   </span>
                   <span className="text-sm font-medium md:text-base">
-                    Stripe
+                    Card
                   </span>
                 </div>
                 <div className="flex-between w-full">
@@ -148,7 +157,7 @@ export default async function page({
                     Total Amount Paid
                   </span>
                   <span className="w-[123px] truncate text-sm font-medium md:text-base">
-                    {data.offers.map((offer) => offer.offer_price)}
+                    {data.offers.map((offer) => offer.total_price)}
                   </span>
                 </div>
               </div>

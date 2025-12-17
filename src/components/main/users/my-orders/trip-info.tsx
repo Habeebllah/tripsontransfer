@@ -28,7 +28,6 @@ export default function TripInfo({ data }: TripInfoProps) {
     pickup_time,
     vehicle_category_name,
     vehicle_category_details,
-    recommended_price,
     flight_number,
     name_to_hold,
     comment,
@@ -80,7 +79,7 @@ export default function TripInfo({ data }: TripInfoProps) {
               height={50}
               objectFit="contain"
             /> */}
-          <div className="col-start text-Grey-900 gap-1 text-sm">
+          <div className="flex-between text-Grey-900 w-full gap-1 text-sm">
             <p className="font-medium">{vehicle_category_name}</p>
             <div className="flex items-center gap-1">
               <Image src={User} alt="passengers" />
@@ -89,9 +88,6 @@ export default function TripInfo({ data }: TripInfoProps) {
               <span>x {vehicle_category_details.no_of_bags}</span>
             </div>
           </div>
-          <p className="text-Primary-800 ml-auto text-sm font-semibold">
-            ${recommended_price ?? "-"}
-          </p>
         </div>
 
         <div className="col-start text-Grey-900 w-full gap-2 text-sm font-medium">

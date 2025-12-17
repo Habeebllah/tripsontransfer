@@ -5,8 +5,10 @@ import { createPaymentValidationApi } from "@/services/apis/payment.api";
 export const createPaymentValidationAction = async (
   body: PaymentInfoPayload,
 ) => {
+  console.log("🚀 ~ createPaymentValidationAction ~ body:", body);
   try {
     const rsp = await createPaymentValidationApi(body);
+    console.log("🚀 ~ createPaymentValidationAction ~ rsp:", rsp);
 
     if (!rsp.ok) {
       return {

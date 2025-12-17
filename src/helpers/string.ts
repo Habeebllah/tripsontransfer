@@ -31,3 +31,41 @@ export function extractYear(text: string): string | null {
   const match = text.match(/\((\d{4})\)/);
   return match ? match[1] : null;
 }
+
+type PriceRange = {
+  min: number;
+  max: number;
+};
+
+export const parsePriceRange = (range?: string): PriceRange | null => {
+  if (!range) return null;
+
+  const cleaned = range
+    .replace(/[^\d.-]/g, "")
+    .split("-")
+    .map((v) => Number(v));
+
+  if (cleaned.length !== 2 || cleaned.some(Number.isNaN)) {
+    return null;
+  }
+
+  const [min, max] = cleaned;
+  return min <= max ? { min, max } : null;
+};
+
+type PriceStatus = "too_low" | "recommended" | "too_high" | "invalid";
+
+export const getPriceStatus = (
+  value: string,
+  range: PriceRange | null,
+): PriceStatus => {
+  if (!range) return "invalid";
+
+  const num = Number(value);
+  if (Number.isNaN(num)) return "invalid";
+
+  if (num < range.min) return "too_low";
+  if (num > range.max) return "too_high";
+
+  return "recommended";
+};

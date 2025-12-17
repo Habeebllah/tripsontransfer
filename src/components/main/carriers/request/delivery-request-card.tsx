@@ -25,7 +25,6 @@ const DeliveryRequestCard: React.FC<{
     recommended_price,
     created_at,
   } = data;
-  console.log("🚀 ~ DeliveryRequestCard ~ data:", data);
 
   const query = new URLSearchParams({
     pickup: pickup_address,

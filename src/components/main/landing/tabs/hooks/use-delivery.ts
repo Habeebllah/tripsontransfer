@@ -13,6 +13,7 @@ import {
   getDistanceUnit,
   useDistanceConversion,
 } from "@/components/main/users/my-orders/hooks/use-distance-conversion";
+import { useApplication } from "@/context/application-context";
 
 export default function useDelivery() {
   const { openAuthModal, isAuthenticated } = useAuthentication();
@@ -50,6 +51,7 @@ export default function useDelivery() {
     rideEndsDate,
     rideEndsTime,
   } = useBooking();
+  const { currency } = useApplication();
 
   // Sync form values with context
   useEffect(() => {
@@ -109,6 +111,7 @@ export default function useDelivery() {
         distance: String(kilometers) || "",
         estimated_time: `${estimatedArrival} (${estimatedMinutes}m)`,
         distance_unit: getDistanceUnit(distance) || "km",
+        currency: currency.code as CurrencyCode,
       };
 
       const response = await createRideDeliveryRequestAction(deliveryPayload);

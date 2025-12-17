@@ -2,7 +2,7 @@ import DownIcon from "@/components/icons/down-icon";
 import MakeOfferForm from "@/components/main/carriers/request/make-offer/make-offer-form";
 import { RequestMapDisplay } from "@/components/main/carriers/request/request-map-display";
 import BackButton from "@/components/ui/buttons/back-button";
-import { formattedShortDate, formatTime } from "@/helpers/date";
+import { convertEstimatedTimeLine, formattedShortDate, formatTime } from "@/helpers/date";
 import { formatLabel } from "@/helpers/string";
 import { Clock4, Luggage, Map } from "lucide-react";
 import { Metadata } from "next";
@@ -101,7 +101,7 @@ export default async function page({ params, searchParams }: PageParams) {
                   <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
                 </div>
               )}
-              <div className="flex-center bg-Aqua-300 size-6 rounded-full text-xs font-bold text-white">
+              <div className="flex-center bg-Primary-300 size-6 rounded-full text-xs font-bold text-white">
                 B
               </div>
             </div>
@@ -116,7 +116,8 @@ export default async function page({ params, searchParams }: PageParams) {
                   {distance_unit}
                 </span>
                 <span className="flex-start gap-1">
-                  <Clock4 className="size-4" /> {estimated_time}
+                  <Clock4 className="size-4" />{" "}
+                  {convertEstimatedTimeLine(estimated_time ?? "")}
                 </span>
               </div>
               <div>

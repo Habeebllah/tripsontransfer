@@ -105,7 +105,7 @@ const RequestCard: React.FC<{
             </span>
             <span className="flex-start gap-1">
               <Clock4 className="size-3 sm:size-4" />{" "}
-              {convertEstimatedTimeLine(estimated_time??"")}
+              {convertEstimatedTimeLine(estimated_time ?? "")}
             </span>
           </div>
           <div>
