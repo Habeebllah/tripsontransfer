@@ -205,7 +205,7 @@ export default async function page({ params, searchParams }: PageParams) {
               {formatLabel(request_type)}
             </span>
           </div>
-          <MakeOfferForm recommededPrice={recommended_price} id={Number(id)} />
+          <MakeOfferForm request_type={request_type} recommededPrice={recommended_price} id={Number(id)} />
         </div>
       </div>
     </section>

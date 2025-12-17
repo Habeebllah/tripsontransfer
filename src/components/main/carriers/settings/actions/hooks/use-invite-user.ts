@@ -57,8 +57,7 @@ export const useInviteUser = ({ driverId }: { driverId: number }) => {
         showToast("User invited successfully!");
         setShowModal(false);
       }
-    } catch (error) {
-      console.log("🚀 ~ onSubmit ~ error:", error);
+    } catch {
       handleError("Something went wrong");
     }
   };

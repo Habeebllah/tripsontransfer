@@ -3,6 +3,8 @@
 import {
   acceptRideOfferRequestApi,
   cancelOfferRequestApi,
+  createDeliveryOfferRequestApi,
+  createHourlyOfferRequestApi,
   createRideDeliveryRequestApi,
   createRideHourlyRequestApi,
   createRideOfferRequestApi,
@@ -96,6 +98,62 @@ export const createRideOfferRequestAction = async (
 ) => {
   try {
     const rsp = await createRideOfferRequestApi(body);
+
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+
+    return {
+      error: false,
+      message: "Offer made successfully!",
+      data: rsp.body,
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
+
+export const createHourlyOfferRequestAction = async (
+  body: HourlyOfferRequestPayload,
+) => {
+  try {
+    const rsp = await createHourlyOfferRequestApi(body);
+
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+
+    return {
+      error: false,
+      message: "Offer made successfully!",
+      data: rsp.body,
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
+
+export const createDeliveryOfferRequestAction = async (
+  body: DeliveryOfferRequestPayload,
+) => {
+  try {
+    const rsp = await createDeliveryOfferRequestApi(body);
 
     if (!rsp.ok) {
       return {

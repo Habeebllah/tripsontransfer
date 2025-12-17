@@ -116,8 +116,8 @@ export default function DateTimePickerField({
     if (ampm === "PM" && selectedHour !== 12) {
       hour24 += 12;
     } else if (ampm === "AM" && selectedHour === 12) {
+      // eslint-disable-next-line @typescript-eslint/no-unused-vars
       hour24 = 0;
-      console.log("🚀 ~ handleDoneClick ~ hour24:", hour24);
     }
 
     const formattedTime = `${selectedHour.toString().padStart(2, "0")}:${selectedMinute.toString().padStart(2, "0")} ${ampm}`;

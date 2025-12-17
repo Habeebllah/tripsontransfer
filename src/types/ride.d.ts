@@ -6,7 +6,9 @@ type RideStatus =
   | "cancelled"
   | "confirmed"
   | "completed"
-  | "in_progress"|"accepted";
+  | "in_progress"
+  | "accepted"
+  | "pending"|"withdrawn";
 
 type DeliveryRequest = {
   id: number;
@@ -299,6 +301,7 @@ type RideOfferDetail = {
   has_disabled: boolean;
   comment: string;
   status: RideStatus;
+  currency: string;
   created_at: string;
   updated_at: string;
 };
@@ -324,6 +327,7 @@ type DeliveryOfferDetail = {
   estimated_delivery_time: string;
   comment: string;
   status: RideStatus;
+  currency: string;
   created_at: string;
   updated_at: string;
 };
@@ -347,6 +351,7 @@ type HourlyOfferDetail = {
   has_disabled: boolean;
   comment: string;
   status: RideStatus;
+  currency: string;
   created_at: string;
   updated_at: string;
 };
@@ -385,6 +390,30 @@ type RideOfferRequestPayload = {
   has_armored?: boolean;
   has_water?: boolean;
   has_disabled?: boolean;
+};
+
+type HourlyOfferRequestPayload = {
+  hourly_request: number;
+  carrier_vehicle: number;
+  carrier_vehicle_driver?: number;
+  offer_price: string;
+  offer_validity: string;
+  comment?: string;
+  has_wifi?: boolean;
+  has_ac?: boolean;
+  has_charger?: boolean;
+  has_armored?: boolean;
+  has_water?: boolean;
+  has_disabled?: boolean;
+};
+
+type DeliveryOfferRequestPayload = {
+  delivery_request: number;
+  carrier_vehicle: number;
+  carrier_vehicle_driver?: number;
+  offer_price: string;
+  offer_validity: string;
+  comment?: string;
 };
 
 type VehiclePictureResponse = {

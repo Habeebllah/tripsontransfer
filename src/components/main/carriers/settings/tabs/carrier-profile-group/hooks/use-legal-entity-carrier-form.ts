@@ -156,8 +156,7 @@ export const useLegalEntityCarrierForm = (profile: LegalCarrierData | null) => {
             "Carrier individual profile Updated successfully!",
         );
       }
-    } catch (error) {
-      console.log("🚀 ~ onSubmit ~ error:", error);
+    } catch{
       showToast("Something went wrong", "error");
     }
   };

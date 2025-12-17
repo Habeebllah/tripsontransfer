@@ -15,17 +15,25 @@ import DownIcon from "@/components/icons/down-icon";
 import Image from "next/image";
 import KidSeat from "/public/svgs/kid-seat.svg";
 import Chat from "/public/svgs/chat.svg";
-import { formattedShortDate, formatTime } from "@/helpers/date";
+import {
+  convertEstimatedTimeLine,
+  formattedShortDate,
+  formatTime,
+} from "@/helpers/date";
 import useTimeLeft, {
   parseOfferValidityToSeconds,
 } from "@/hooks/use-time-left";
+import { getCurrencySymbol } from "@/lib/currency";
+import { Badge } from "@/components/ui/badge";
+import { cn } from "@/lib/utils";
+import { StatusColorsMap } from "@/helpers/status";
+import { formatLabel } from "@/helpers/string";
 
 export default function ViewRequestDetailAction({
   data,
 }: {
   data: RideOfferDetail;
 }) {
-  console.log("🚀 ~ ViewRequestDetailAction ~ data:", data)
   const {
     ride_offer_request,
     carrier_vehicle_name,
@@ -34,6 +42,7 @@ export default function ViewRequestDetailAction({
     offer_price,
     offer_validity,
     created_at,
+    status,
   } = data;
 
   const { timeLeft, formatCountDownTime } = useTimeLeft(
@@ -57,6 +66,7 @@ export default function ViewRequestDetailAction({
     kids,
     comment,
     vehicle_category_name,
+    currency,
   } = ride_offer_request;
 
   return (
@@ -106,7 +116,7 @@ export default function ViewRequestDetailAction({
                   <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
                 </div>
               )}
-              <div className="flex-center bg-Aqua-300 size-6 rounded-full text-xs font-bold text-white">
+              <div className="flex-center bg-Primary-300 size-6 rounded-full text-xs font-bold text-white">
                 B
               </div>
             </div>
@@ -121,7 +131,8 @@ export default function ViewRequestDetailAction({
                   {distance_unit}
                 </span>
                 <span className="flex-start gap-1">
-                  <Clock4 className="size-4" /> {estimated_time}
+                  <Clock4 className="size-4" />{" "}
+                  {convertEstimatedTimeLine(estimated_time ?? "")}
                 </span>
               </div>
               <div>
@@ -165,11 +176,29 @@ export default function ViewRequestDetailAction({
           </div>
 
           {/* New UI element */}
-          <div className="bg-Aqua-0 border-Aqua-25 w-full rounded-lg border p-3">
-            <p className="text-Aqua-300 text-sm font-semibold">
-              Expires in {formatCountDownTime(timeLeft)}
-            </p>
-          </div>
+          {status === "pending" && (
+            <div className="bg-Aqua-0 border-Aqua-25 w-full rounded-lg border p-3">
+              <p className="text-Aqua-300 text-sm font-semibold">
+                Expires in {formatCountDownTime(timeLeft)}
+              </p>
+            </div>
+          )}
+
+          {status !== "pending" && (
+            <div className="col-start gap-2">
+              <h3 className="text-sm font-medium">Offer Status</h3>
+              <Badge
+                className={cn(
+                  "rounded-lg px-2 py-1 text-xs font-semibold capitalize",
+                  StatusColorsMap[
+                    status.toLowerCase() as keyof typeof StatusColorsMap
+                  ],
+                )}
+              >
+                {formatLabel(status)}
+              </Badge>
+            </div>
+          )}
 
           <div className="border-Grey-100 w-full rounded-lg border p-4">
             <div className="flex items-center gap-4">
@@ -209,7 +238,8 @@ export default function ViewRequestDetailAction({
           <div className="col-start gap-1">
             <h6 className="text-Grey-600 text-xs font-medium">Offered price</h6>
             <h3 className="text-2xl font-bold md:text-4xl">
-              {ride_offer_request.currency} {offer_price}
+              {getCurrencySymbol(currency as CurrencyCode)}
+              {offer_price}
             </h3>
           </div>
           <CancelOfferAction id={String(data.id)} />

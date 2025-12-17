@@ -7,10 +7,8 @@ import {
 } from "@/services/apis/chat.api";
 
 export const createChatRoomAction = async (body: ChatRoomPayload) => {
-  console.log("🚀 ~ createChatRoomAction ~ body:", body)
   try {
     const rsp = await createChatRoomApi(body);
-    console.log("🚀 ~ createChatRoomAction ~ rsp:", rsp)
 
     if (!rsp.ok) {
       return {
@@ -38,10 +36,8 @@ export const createChatRoomMessageAction = async (
   chat_room_id: string,
   body: ChatRoomMessagePayload,
 ) => {
-  console.log("🚀 ~ createChatRoomMessageAction ~ body:", body)
   try {
     const rsp = await createChatRoomMessageApi(chat_room_id, body);
-    console.log("🚀 ~ createChatRoomMessageAction ~ rsp:", rsp)
 
     if (!rsp.ok) {
       return {

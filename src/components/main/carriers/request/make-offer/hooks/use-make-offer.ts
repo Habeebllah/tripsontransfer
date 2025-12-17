@@ -3,9 +3,19 @@ import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { MakeOfferSchema, MakeOfferSchemaType } from "../schema";
 import { showToast } from "@/lib/toast";
-import { createRideOfferRequestAction } from "@/lib/actions/ride.action";
+import {
+  createDeliveryOfferRequestAction,
+  createHourlyOfferRequestAction,
+  createRideOfferRequestAction,
+} from "@/lib/actions/ride.action";
 
-export default function useMakeOffer({ id }: { id: number }) {
+export default function useMakeOffer({
+  id,
+  request_type,
+}: {
+  id: number;
+  request_type: string;
+}) {
   const [isVehicleModalOpen, setIsVehicleModalOpen] = useState(false);
   const [isDriverModalOpen, setIsDriverModalOpen] = useState(false);
   const [isLimitedTimeOfferModalOpen, setIsLimitedTimeOfferModalOpen] =
@@ -33,32 +43,72 @@ export default function useMakeOffer({ id }: { id: number }) {
   const selectedDriverId = watch("carrier_vehicle_driver");
 
   const onSubmit = async (data: MakeOfferSchemaType) => {
-
     try {
-      const payload: RideOfferRequestPayload = {
-        ride_offer_request: data.ride_offer_request,
-        offer_validity: data.offer_validity,
-        carrier_vehicle: Number(data.carrier_vehicle),
-        carrier_vehicle_driver: Number(data.carrier_vehicle_driver),
-        offer_price: data.offer_price,
-        has_wifi: data.has_wifi,
-        has_ac: data.has_ac,
-        has_charger: data.has_charger,
-        has_armored: data.has_armored,
-        has_water: data.has_water,
-        has_disabled: data.has_disabled,
-      };
+      if (request_type === "ride_offer") {
+        const payload: RideOfferRequestPayload = {
+          ride_offer_request: data.ride_offer_request,
+          offer_validity: data.offer_validity,
+          carrier_vehicle: Number(data.carrier_vehicle),
+          carrier_vehicle_driver: Number(data.carrier_vehicle_driver),
+          offer_price: data.offer_price,
+          has_wifi: data.has_wifi,
+          has_ac: data.has_ac,
+          has_charger: data.has_charger,
+          has_armored: data.has_armored,
+          has_water: data.has_water,
+          has_disabled: data.has_disabled,
+        };
 
-      const response = await createRideOfferRequestAction(payload);
+        const response = await createRideOfferRequestAction(payload);
 
-      if (response.error) {
-        showToast(response.message, "error");
-      } else {
-        showToast(response.message || "Offer sent successfully!");
-        setSuccessModalOpen(true);
+        if (response.error) {
+          showToast(response.message, "error");
+        } else {
+          showToast(response.message || "Offer sent successfully!");
+          setSuccessModalOpen(true);
+        }
+      } else if (request_type === "hourly_ride") {
+        const payload: HourlyOfferRequestPayload = {
+          hourly_request: data.ride_offer_request,
+          offer_validity: data.offer_validity,
+          carrier_vehicle: Number(data.carrier_vehicle),
+          carrier_vehicle_driver: Number(data.carrier_vehicle_driver),
+          offer_price: data.offer_price,
+          has_wifi: data.has_wifi,
+          has_ac: data.has_ac,
+          has_charger: data.has_charger,
+          has_armored: data.has_armored,
+          has_water: data.has_water,
+          has_disabled: data.has_disabled,
+        };
+
+        const response = await createHourlyOfferRequestAction(payload);
+
+        if (response.error) {
+          showToast(response.message, "error");
+        } else {
+          showToast(response.message || "Offer sent successfully!");
+          setSuccessModalOpen(true);
+        }
+      } else if (request_type === "delivery") {
+        const payload: DeliveryOfferRequestPayload = {
+          delivery_request: data.ride_offer_request,
+          offer_validity: data.offer_validity,
+          carrier_vehicle: Number(data.carrier_vehicle),
+          carrier_vehicle_driver: Number(data.carrier_vehicle_driver),
+          offer_price: data.offer_price,
+        };
+
+        const response = await createDeliveryOfferRequestAction(payload);
+
+        if (response.error) {
+          showToast(response.message, "error");
+        } else {
+          showToast(response.message || "Offer sent successfully!");
+          setSuccessModalOpen(true);
+        }
       }
-    } catch (error) {
-      console.log("🚀 ~ onSubmit ~ error:", error);
+    } catch{
       showToast("Something went wrong", "error");
     }
   };
@@ -80,6 +130,6 @@ export default function useMakeOffer({ id }: { id: number }) {
     form,
     selectedVehicleId,
     selectedDriverId,
-    watch
+    watch,
   };
 }

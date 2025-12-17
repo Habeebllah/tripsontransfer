@@ -148,8 +148,7 @@ export const useIndividualCarrierForm = (
             "Carrier individual profile Updated successfully!",
         );
       }
-    } catch (error) {
-      console.log("🚀 ~ onSubmit ~ error:", error);
+    } catch {
       showToast("Something went wrong", "error");
     }
   };

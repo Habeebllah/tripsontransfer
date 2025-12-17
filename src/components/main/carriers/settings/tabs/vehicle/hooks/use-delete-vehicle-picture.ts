@@ -37,8 +37,7 @@ export const useDeleteVehiclePicture = ({ id }: { id: number }) => {
         );
         setOpenModal(false);
       }
-    } catch (error) {
-      console.error("🚀 ~ onSubmit ~ error:", error);
+    } catch {
       handleError("Something went wrong");
     }
   };

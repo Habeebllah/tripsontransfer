@@ -18,7 +18,7 @@ export default function HourlyRequestOfferCard({
     pickup_time,
     dropoff_time,
     duration_hours,
-    passenger
+    passenger,
   } = hourly_request;
 
   return (
@@ -65,7 +65,8 @@ export default function HourlyRequestOfferCard({
           </div>
           <div className="text-Aqua-300 flex items-center gap-4 text-xs font-semibold sm:text-sm">
             <span className="flex-start gap-1">
-              <Clock4 className="size-3 sm:size-4" /> {convertEstimatedTimeLine(duration_hours??"")}
+              <Clock4 className="size-3 sm:size-4" />{" "}
+              {convertEstimatedTimeLine(duration_hours ?? "")}
             </span>
           </div>
           <div>

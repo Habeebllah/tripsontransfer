@@ -10,7 +10,6 @@ import { getFirstName } from "@/helpers/string";
 import StartChat from "./actions/start-chat";
 
 const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
-  console.log("🚀 ~ RideCard ~ ride:", ride);
   const {
     offer_id,
     request_book_id,

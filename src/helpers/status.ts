@@ -20,6 +20,7 @@ export const handleError = (message: string) => {
 
 export const StatusColorsMap = {
   cancelled: "bg-Red-0 border border-Red-0 text-Red-100",
+  withdrawn: "bg-Red-0 border border-Red-0 text-Red-100",
   dispute: "bg-Red-0 border border-Red-0 text-Red-100",
   confirmed: "bg-[#DBEAFE] border border-[#DBEAFE] text-[#1447E6]",
   upcoming: "bg-[#DBEAFE] border border-[#DBEAFE] text-[#1447E6]",

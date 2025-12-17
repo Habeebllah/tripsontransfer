@@ -33,8 +33,7 @@ export const useDeleteVehicle = ({ id }: { id: string }) => {
         handleSuccess("Deleted Successfully", push, "/carrier/settings?tab=vehicle");
         setOpenModal(false);
       }
-    } catch (error) {
-      console.error("🚀 ~ onSubmit ~ error:", error);
+    } catch {
       handleError("Something went wrong");
     }
   };

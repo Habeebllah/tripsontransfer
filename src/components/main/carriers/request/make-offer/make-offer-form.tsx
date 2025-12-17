@@ -28,11 +28,13 @@ import { getPriceStatus, parsePriceRange } from "@/helpers/string";
 type MakeOfferFormProps = {
   id: number;
   recommededPrice: string;
+  request_type: string;
 };
 
 export default function MakeOfferForm({
   id,
   recommededPrice,
+  request_type,
 }: MakeOfferFormProps) {
   const {
     onSubmit,
@@ -49,7 +51,7 @@ export default function MakeOfferForm({
     selectedVehicleId,
     selectedDriverId,
     watch,
-  } = useMakeOffer({ id });
+  } = useMakeOffer({ id, request_type });
   const { isSubmitting, errors } = formState;
   const { user } = useAuthentication();
   const { vehicles, drivers } = useCarrier();
@@ -360,45 +362,47 @@ export default function MakeOfferForm({
           </div>
         )}
       />
-      <div className="mt-4 grid grid-cols-3 gap-2 md:grid-cols-6">
-        {VEHICLES_OFFERS.map((feature) => (
-          <Controller
-            key={feature.value}
-            name={`has_${feature.value}` as MAKE_VEHICLE_OFFERS}
-            control={control}
-            render={({ field }) => (
-              <button
-                type="button"
-                onClick={() => field.onChange(!field.value)}
-                className="col-center gap-2"
-              >
-                <div
-                  className={cn(
-                    "flex-center relative size-16 rounded-lg border",
-                    field.value ? "border-Primary-300" : "border-Grey-100",
-                  )}
+      {["ride_offer", "hourly_ride"].includes(request_type) && (
+        <div className="mt-4 grid grid-cols-3 gap-2 md:grid-cols-6">
+          {VEHICLES_OFFERS.map((feature) => (
+            <Controller
+              key={feature.value}
+              name={`has_${feature.value}` as MAKE_VEHICLE_OFFERS}
+              control={control}
+              render={({ field }) => (
+                <button
+                  type="button"
+                  onClick={() => field.onChange(!field.value)}
+                  className="col-center gap-2"
                 >
-                  <Image
-                    src={feature.icon}
-                    alt="icons"
-                    width={24}
-                    height={24}
-                    className="size-6"
-                  />
-                  {field.value && (
-                    <div className="absolute top-1 right-1 size-4 items-center justify-center rounded-full">
-                      <RadioButton selected={true} className="size-4!" />
-                    </div>
-                  )}
-                </div>
-                <span className="mt-1 truncate text-center text-xs font-medium">
-                  {feature.name}
-                </span>
-              </button>
-            )}
-          />
-        ))}
-      </div>
+                  <div
+                    className={cn(
+                      "flex-center relative size-16 rounded-lg border",
+                      field.value ? "border-Primary-300" : "border-Grey-100",
+                    )}
+                  >
+                    <Image
+                      src={feature.icon}
+                      alt="icons"
+                      width={24}
+                      height={24}
+                      className="size-6"
+                    />
+                    {field.value && (
+                      <div className="absolute top-1 right-1 size-4 items-center justify-center rounded-full">
+                        <RadioButton selected={true} className="size-4!" />
+                      </div>
+                    )}
+                  </div>
+                  <span className="mt-1 truncate text-center text-xs font-medium">
+                    {feature.name}
+                  </span>
+                </button>
+              )}
+            />
+          ))}
+        </div>
+      )}
 
       <div className="bg-Aqua-0 text-Aqua-300 mt-4 rounded-lg p-3 text-sm">
         The lower your price, the higher the chance that you will be selected!
@@ -457,11 +461,7 @@ export default function MakeOfferForm({
               step="0.01"
               min={priceRange?.min}
               max={priceRange?.max}
-              placeholder={
-                priceRange
-                  ? `${recommededPrice}`
-                  : "Enter price"
-              }
+              placeholder={priceRange ? `${recommededPrice}` : "Enter price"}
               className={cn("bg-Grey-10 border-Grey-100 h-12", {
                 "border-Red-100": fieldState.error,
               })}

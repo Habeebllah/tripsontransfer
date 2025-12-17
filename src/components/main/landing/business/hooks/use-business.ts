@@ -13,8 +13,7 @@ export default function useBusiness() {
       },
     });
 
-  const onSubmit = async (data: BusinessSchemaType) => {
-    console.log("🚀 ~ onSubmit ~ data:", data);
+  const onSubmit = async () => {
     try {
       showToast("Successfully!");
       reset();

@@ -34,8 +34,7 @@ export const useDeletePreferredPickup = ({ id }: { id: string }) => {
         setOpenModal(false);
         refresh();
       }
-    } catch (error) {
-      console.error("🚀 ~ onSubmit ~ error:", error);
+    } catch {
       handleError("Something went wrong");
     }
   };

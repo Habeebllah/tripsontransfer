@@ -13,8 +13,7 @@ export default function useAgent() {
       },
     });
 
-  const onSubmit = async (data: AgentSchemaType) => {
-    console.log("🚀 ~ onSubmit ~ data:", data);
+  const onSubmit = async () => {
     try {
       showToast("Successfully!");
       reset();
