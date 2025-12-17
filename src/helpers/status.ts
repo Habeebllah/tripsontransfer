@@ -26,6 +26,7 @@ export const StatusColorsMap = {
   in_progress: "bg-Yellow-0 border border-Yellow-50 text-Yellow-100",
   pending: "bg-Yellow-0 border border-Yellow-50 text-Yellow-100",
   completed: "bg-Primary-0 border border-Primary-300 text-Primary-900",
+  accepted: "bg-Primary-0 border border-Primary-300 text-Primary-900",
 };
 
 export const ERROR_MESSAGES = {

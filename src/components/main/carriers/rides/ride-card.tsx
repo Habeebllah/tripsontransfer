@@ -5,9 +5,12 @@ import { StatusColorsMap } from "@/helpers/status";
 import { cn } from "@/lib/utils";
 import { Calendar, Clock4, Map, Phone, User } from "lucide-react";
 import { convertEstimatedTimeLine, formatDate } from "@/helpers/date";
-import ChatIcon from "../sidebar/icons/chat-icon";
+import { getCurrencySymbol } from "@/lib/currency";
+import { getFirstName } from "@/helpers/string";
+import StartChat from "./actions/start-chat";
 
 const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
+  console.log("🚀 ~ RideCard ~ ride:", ride);
   const {
     offer_id,
     request_book_id,
@@ -22,6 +25,7 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
     estimated_time,
     duration_hours,
     passenger_fullname,
+    currency,
   } = ride;
 
   return (
@@ -43,7 +47,8 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
           )}
         </h6>
         <h3 className="text-Grey-900 text-sm font-semibold md:text-base">
-          ${offer_price}
+          {getCurrencySymbol(currency as CurrencyCode)}
+          {offer_price}
         </h3>
       </div>
       <div className="flex-start gap-4 px-5 py-5">
@@ -96,11 +101,10 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
           </div>
         )}
       </div>
-      <div className="px-5 pb-8">
+      <div className="mt-4 w-full px-5">
         <BaseButton
           href={`/carrier/rides/${offer_id}`}
-          className="bg-Grey-900! hover:bg-Grey-90! w-full"
-          disabled
+          className="bg-Grey-900! hover:bg-Grey-90! block"
         >
           View Details
         </BaseButton>
@@ -111,18 +115,22 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
             <User className="text-Grey-400 size-4" />
             <span className="col-start">
               <span className="text-Grey-400 text-xs font-medium">
-                Full Name
+                Passenger Name
               </span>
-              <span className="text-sm font-medium">{passenger_fullname}</span>
+              <span className="text-sm font-medium">
+                {getFirstName(passenger_fullname)}
+              </span>
             </span>
           </div>
           <div className="flex items-center gap-2 sm:gap-5">
             <button className="flex-center border-Aqua-25 text-Aqua-300 size-10 rounded-full border bg-white">
               <Phone className="size-5" />
             </button>
-            <button className="flex-center border-Grey-100 bg-Aqua-300 size-10 rounded-full border text-white">
-              <ChatIcon />
-            </button>
+            <StartChat
+              offer_id={ride.offer_id}
+              request_id={ride.request_id}
+              request_type={ride.offer_type}
+            />
           </div>
         </div>
       </div>

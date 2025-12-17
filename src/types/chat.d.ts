@@ -28,7 +28,11 @@ type ChatRequestRoom = {
   is_active: boolean;
   can_chat: string;
   unread_count: string;
-  last_message_preview: string;
+  last_message_preview: {
+    content: string;
+    created_at: string;
+    sender_id: number;
+  };
   last_message_at: string;
   created_at: string;
 };
@@ -38,6 +42,13 @@ type ChatRequestRoomResponse = ApiResponse & {
   next: number | null;
   previous: number | null;
   results: ChatRequestRoom[];
+};
+
+type ChatMessageRoomResponse = ApiResponse & {
+  count: number;
+  next: number | null;
+  previous: number | null;
+  results: ChatMessage[];
 };
 
 type ChatMessage = {

@@ -30,6 +30,14 @@ export function normalizeApiError(
     };
   }
 
+   if ("error" in errorBody && typeof errorBody.error === "string") {
+    return {
+      ...base,
+      message: errorBody.error,
+      description: errorBody.error,
+    };
+  }
+
   // Payment / nested errors
   if ("error" in errorBody && "details" in errorBody) {
     return {

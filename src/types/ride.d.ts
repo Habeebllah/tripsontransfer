@@ -6,7 +6,7 @@ type RideStatus =
   | "cancelled"
   | "confirmed"
   | "completed"
-  | "in_progress";
+  | "in_progress"|"accepted";
 
 type DeliveryRequest = {
   id: number;
