@@ -112,7 +112,7 @@ export const cancelOfferRequestApi = async (
   id: string,
   body: CancelTripPayload,
 ) => {
-  return Api.post<CancelTripPayload, RideOfferDetail>(
+  return Api.post<CancelTripPayload, RideTripStatusResponse>(
     `/ride/passenger/requests/${id}/cancel/`,
     body,
     true,

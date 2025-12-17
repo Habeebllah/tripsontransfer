@@ -12,6 +12,10 @@ interface KidsSeats {
 const DEFAULT_VEHICLE_CATEGORY: VehicleCategory = {
   id: -1,
   name: "Economy",
+  country: "US",
+  country_display: "United States",
+  currency: "USD",
+  currency_display: "US Dollar ($)",
   no_of_passengers: 0,
   no_of_bags: 0,
   min_estimated_price_per_km: "0",
@@ -162,7 +166,9 @@ export const BookingProvider = ({
     initialBookingState.rideEndsTime,
   );
   const [comment, setComment] = useState(initialBookingState.comment);
-  const [packageType, setPackageType] = useState(initialBookingState.packageType);
+  const [packageType, setPackageType] = useState(
+    initialBookingState.packageType,
+  );
   const [flightNumber, setFlightNumber] = useState(
     initialBookingState.flightNumber,
   );
@@ -220,7 +226,7 @@ export const BookingProvider = ({
           flightNumber,
           nameOnSign,
           additionalComment,
-          distance
+          distance,
         };
         localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(dataToStore));
         console.log("Booking data saved to localStorage:", dataToStore);
@@ -246,7 +252,7 @@ export const BookingProvider = ({
     flightNumber,
     nameOnSign,
     additionalComment,
-    distance
+    distance,
   ]);
 
   const value: BookingContextType = {

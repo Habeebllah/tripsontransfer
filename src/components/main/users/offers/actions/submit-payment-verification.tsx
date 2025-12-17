@@ -68,7 +68,7 @@ export default function SubmitPaymentVerification({
         setStatus("error");
         setMessage(response.message || "Payment validation failed.");
       } else {
-        setOpen(false)
+        setOpen(false);
         setStatus("success");
         setMessage("Payment validated successfully!");
       }
@@ -86,7 +86,7 @@ export default function SubmitPaymentVerification({
 
   return (
     <Dialog open={open} onOpenChange={setOpen}>
-      <DialogContent className="max-w-md">
+      <DialogContent className="max-h-[89vh] max-w-md overflow-auto">
         <DialogHeader>
           <DialogTitle>Payment Verification</DialogTitle>
           <DialogDescription>

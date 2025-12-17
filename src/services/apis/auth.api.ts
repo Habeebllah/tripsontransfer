@@ -21,6 +21,13 @@ export const loginGoogleApi = async (body: LoginGoogle) => {
   );
 };
 
+export const verifyPhoneNumberApi = async (body: VerifyPhone) => {
+  return Api.post<VerifyPhone, VerifyOTPResponse>(
+    "/user/phone-otp-verify/",
+    body,
+  );
+};
+
 export const verifyUserApi = async (body: VerifyUserBody) => {
   return Api.get<VerifyOTPResponse>(`/user/email-otp-verify/?otp=${body.otp}`);
 };
@@ -30,6 +37,14 @@ export const resendVerifyOtpApi = async (body: LoginRegisterEmail) => {
     `/user/email-resend-otp-verify/?email=${body.email}`,
   );
 };
+
+export const resendPhoneVerifyOtpApi = async (body: LoginRegisterPhone) => {
+  return Api.post<LoginRegisterPhone, LoginRegisterPhone>(
+    "/user/phone-resend-otp/",
+    body,
+  );
+};
+
 
 export const logoutApi = async () => {
   return Api.post<object, { success: boolean; message: string }>(

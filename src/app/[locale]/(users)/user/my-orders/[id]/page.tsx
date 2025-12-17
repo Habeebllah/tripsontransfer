@@ -1,10 +1,10 @@
 import ChatIcon from "@/components/main/carriers/sidebar/icons/chat-icon";
 import DistanceIcon from "@/components/main/icons/distance-icon";
 import GuageIcon from "@/components/main/icons/guage-icon";
-import CancelTripAction from "@/components/main/users/my-orders/modals/cancel-trip-action";
 import CancelledModal from "@/components/main/users/my-orders/modals/cancelled-modal";
 import InProgressModal from "@/components/main/users/my-orders/modals/in-progress-modal";
 import PickUpModal from "@/components/main/users/my-orders/modals/pickup-modal";
+import CancelAction from "@/components/main/users/offers/actions/cancel-action";
 import { Badge } from "@/components/ui/badge";
 import BackButton from "@/components/ui/buttons/back-button";
 import BaseButton from "@/components/ui/buttons/base-button";
@@ -202,7 +202,12 @@ export default async function page({
                     </li>
                   </ul>
                   {status.toLocaleLowerCase() !== "cancelled" && (
-                    <CancelTripAction id={id} />
+                    <CancelAction
+                      title="Cancel this trip"
+                      className="border-Grey-100 flex-center text-Red-100 w-full gap-3 rounded-xl border bg-white px-3 py-3 text-xs font-medium sm:px-5 sm:text-sm"
+                      data={rsp.body}
+                      showIcon={false}
+                    />
                   )}
                 </div>
               </div>
@@ -269,7 +274,7 @@ export default async function page({
             <div className="col-start w-full gap-5">
               {status.toLocaleLowerCase() === "cancelled" && <CancelledModal />}
               {status.toLocaleLowerCase() === "confirmed" && (
-                <PickUpModal id={id} />
+                <PickUpModal data={rsp.body} />
               )}
               {status.toLocaleLowerCase() === "in-progress" && (
                 <InProgressModal id={id} />
@@ -448,7 +453,10 @@ export default async function page({
                         {offer.total_price}
                       </h4>
                     </div>
-                    <BaseButton className="border-Grey-100 flex-center text-Grey-900! gap-2 border bg-white!">
+                    <BaseButton
+                      disabled
+                      className="border-Grey-100 flex-center text-Grey-900! gap-2 border bg-white!"
+                    >
                       <Download className="size-5" />
                       <span>Download Receipt</span>
                     </BaseButton>
@@ -471,7 +479,10 @@ export default async function page({
                         Don&apos;t panic, you can contact the available contacts
                         to get help
                       </p>
-                      <BaseButton className="bg-Red-100! hover:bg-Red-100/60! flex-center gap-2">
+                      <BaseButton
+                        href="/contact-us"
+                        className="bg-Red-100! hover:bg-Red-100/60! flex-center gap-2"
+                      >
                         <TriangleAlert /> Get help
                       </BaseButton>
                     </div>

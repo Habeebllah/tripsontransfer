@@ -9,12 +9,25 @@ import {
 } from "@/components/ui/dialog";
 import { handleError, handleSuccess } from "@/helpers/status";
 import { rejectOfferRequestAction } from "@/lib/actions/ride.action";
+import { cn } from "@/lib/utils";
 import { PASSENGER_CANCELLATION_OPTIONS } from "@/mocks/constants";
 import { Loader2, X } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 
-export default function CancelAction({ data }: { data: TripPageOffer }) {
+type CancelActionProps = {
+  title?:string;
+  data: TripPageOffer;
+  className?: string;
+  showIcon?: boolean;
+};
+
+export default function CancelAction({
+  title="Cancel",
+  data,
+  className,
+  showIcon = true,
+}: CancelActionProps) {
   const { push } = useRouter();
   const [isCancelling, setIsCancelling] = useState(false);
 
@@ -40,9 +53,14 @@ export default function CancelAction({ data }: { data: TripPageOffer }) {
 
   return (
     <Dialog>
-      <DialogTrigger className="bg-Red-0 border-Red-25 flex-center text-Red-100 gap-3 rounded-xl border px-3 py-1.5 text-xs font-medium sm:px-5 sm:text-sm">
-        <X />
-        Cancel
+      <DialogTrigger
+        className={cn(
+          "bg-Red-0 border-Red-25 flex-center text-Red-100 gap-3 rounded-xl border px-3 py-1.5 text-xs font-medium sm:px-5 sm:text-sm",
+          className,
+        )}
+      >
+        {showIcon && <X />}
+        {title}
       </DialogTrigger>
       <DialogContent
         aria-describedby={undefined}

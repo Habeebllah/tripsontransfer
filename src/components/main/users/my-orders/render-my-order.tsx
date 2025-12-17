@@ -122,13 +122,13 @@ export default async function RenderMyOrder({
                       <div className="col-start gap-1">
                         <span className="text-Grey-400 text-sm">Pickup</span>
                         <p className="max-w-[300px] md:text-base">
-                          {order.pickup_location || "N/A"}
+                          {(order.pickup_location ?? order.pickup) || "N/A"}
                         </p>
                       </div>
                     </div>
                   </div>
                   <MoveDown className="absolute top-[35%] -left-2 size-8" />
-                  {order.dropoff_location && (
+                  {(order.dropoff_location??order.dropoff) && (
                     <div className="flex-start mt-5 gap-3">
                       <div className="col-start gap-2">
                         <div className="bg-Primary-900 size-4 rounded-full" />
@@ -139,7 +139,7 @@ export default async function RenderMyOrder({
                             Drop-off
                           </span>
                           <p className="md:text-base">
-                            {order.dropoff_location || "N/A"}
+                            {(order.dropoff_location??order.dropoff) || "N/A"}
                           </p>
                         </div>
                       </div>
@@ -211,19 +211,20 @@ export default async function RenderMyOrder({
                       <div className="flex-start gap-1.5">
                         <User className="text-Grey-400 size-4" />
                         <span className="text-Grey-900 text-sm font-normal">
-                          John Martinez
+                          {order.offers[0].driver_fullname ??
+                            order.offers[0].driver_email}
                         </span>
                       </div>
                       <div className="flex-start gap-1.5">
                         <Phone className="text-Grey-400 size-4" />
                         <span className="text-Grey-900 text-sm font-normal">
-                          +1 (555) 123-4567
+                          {order.offers[0].driver_phone ?? "-"}
                         </span>
                       </div>
                       <div className="flex-start gap-1.5">
                         <Car className="text-Grey-400 size-4" />
                         <span className="text-Grey-900 text-sm font-normal">
-                          {order.vehicle_category_name}
+                          {order.offers[0].carrier_vehicle_name}
                         </span>
                       </div>
                     </div>

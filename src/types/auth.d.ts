@@ -8,6 +8,7 @@ type LoginGoogle = {
 
 type LoginGoogleResponse = ApiResponse & {
   email: string;
+  phone: string;
   fullname: string;
   tokens: ApiTokens;
   googleToken: GoogleToken;
@@ -24,6 +25,11 @@ type LoginRegisterEmail = {
 
 type LoginRegisterPhone = {
   phone: string;
+};
+
+type VerifyPhone = {
+  phone: string;
+  otp: string;
 };
 
 type VerifyUserBody = {

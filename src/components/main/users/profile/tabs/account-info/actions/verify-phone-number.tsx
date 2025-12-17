@@ -27,12 +27,13 @@ export default function VerifyPhoneNumber({
     isSubmitting,
     reset,
     openModal,
-    setOpenModal
+    setOpenModal,
   } = useVerifyPhoneNumber(phone);
 
   return (
     <Dialog open={openModal} onOpenChange={setOpenModal}>
       <DialogTrigger
+        disabled={isVerified}
         className={cn(
           "absolute top-[13px] right-2 rounded-full px-2 py-1 text-[10px] font-medium sm:right-4 sm:text-xs",
           isVerified
@@ -55,8 +56,8 @@ export default function VerifyPhoneNumber({
               OTP Verification
             </h2>
             <p className="text-Grey-500 max-w-[420px] text-sm font-normal md:text-base">
-              We’ve sent the code to your {phone},
-              please check it and input the code
+              We’ve sent the code to your {phone}, please check it and input the
+              code
             </p>
           </div>
           <form onSubmit={onSubmit} className="relative space-y-2">
@@ -71,11 +72,7 @@ export default function VerifyPhoneNumber({
                 <Loader2 className="text-Secondary-900 size-4 animate-spin" />
               </div>
             )}
-            <ResendCode
-              email={""}
-              phoneNumber={phone}
-              resetOtpForm={reset}
-            />
+            <ResendCode email={""} phoneNumber={phone} resetOtpForm={reset} />
           </form>
         </div>
       </DialogContent>

@@ -9,6 +9,7 @@ import { StatusColorsMap } from "@/helpers/status";
 import SubmitPaymentVerification from "@/components/main/users/offers/actions/submit-payment-verification";
 import { requestTypeMap } from "@/mocks/constants";
 import Stripe from "stripe";
+import BaseButton from "@/components/ui/buttons/base-button";
 
 export const metadata: Metadata = {
   title: "My Order",
@@ -170,6 +171,7 @@ export default async function page({
               </div>
             </div>
           </div>
+          <BaseButton href="/user/my-orders" className="max-w-[720px]">Done</BaseButton>
         </div>
       </div>
     </main>
