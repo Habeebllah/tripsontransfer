@@ -6,11 +6,6 @@ export interface PaymentAccount {
   verified: boolean;
 }
 
-export interface EarningsData {
-  totalEarnings: number;
-  tips: number;
-  delivery: number;
-}
 
 export interface ChartDataPoint {
   date: string;

@@ -2,7 +2,7 @@ type CreatePayoutPayload = {
   payout_method: string;
   payout_account: string;
   currency: CurrencyCode;
-  earnings_ids: number[];
+  earnings_ids?: number[];
 };
 
 type PayoutResponse = {

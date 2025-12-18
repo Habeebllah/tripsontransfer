@@ -38,7 +38,7 @@ export const getSinglePayoutApi = async (id: string) => {
 
 export const createPayoutApi = async (body: CreatePayoutPayload) => {
   return Api.post<CreatePayoutPayload, PayoutResponse>(
-    "/ride/payout/create/",
+    "/ride/payouts/create/",
     body,
     true,
   );
