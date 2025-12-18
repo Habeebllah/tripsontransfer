@@ -1,24 +1,26 @@
 "use client";
-
-import { useApplication } from "@/context/application-context";
 import { useState } from "react";
 import { PaymentMethodCard } from "./payment-method-card";
 import { LinkPaymentModal } from "../modal/link-payment-modal";
+import { getCurrencySymbol } from "@/lib/currency";
 
-export default function PaymentOverview() {
+export default function PaymentOverview({
+  summary,
+}: {
+  summary: PayoutSummary;
+}) {
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const { currency } = useApplication();
 
   return (
     <div className="w-full space-y-5">
       <div className="border-Grey-100 col-start w-full rounded-lg border">
         <div className="border-Grey-500 flex-between w-full border-b px-4 py-2">
           <h2 className="text-Grey-900 text-xl font-semibold">
-            {currency.code} ({currency.symbol})
+            {summary.currency} ({getCurrencySymbol(summary.currency)})
           </h2>
-          <button className="text-Primary-800 hover:text-Primary-900 text-sm font-medium">
+          {/* <button className="text-Primary-800 hover:text-Primary-900 text-sm font-medium">
             Change
-          </button>
+          </button> */}
         </div>
         <div className="col-start gap-1 px-4 pt-2 pb-4">
           <div className="mt-1 flex items-center gap-2">
@@ -26,7 +28,7 @@ export default function PaymentOverview() {
             <span className="text-Grey-500 text-sm">Pending Earnings</span>
           </div>
           <p className="text-Grey-900 mt-1 text-2xl font-bold">
-            {currency.symbol} 0
+            {getCurrencySymbol(summary.currency)} {summary.pending_earnings}
           </p>
         </div>
       </div>

@@ -12,11 +12,19 @@ export default async function OverviewTab() {
     getRideEarningListApi(),
     getRideEarningSummaryApi(),
   ]);
-  console.log("🚀 ~ OverviewTab ~ earning:", earning);
+  console.log("🚀 ~ OverviewTab ~ earning:", earning)
 
   return (
     <div className="col-start w-full space-y-6">
-      <PaymentOverview />
+      {!summary.ok ? (
+        <ErrorUI
+          code={summary.body.code}
+          message={summary.body.message}
+          description={summary.body.description}
+        />
+      ) : (
+        <PaymentOverview summary={summary.body} />
+      )}
 
       <div className="w-full">
         <div className="mb-4 flex items-center justify-between">
