@@ -8,7 +8,8 @@ type RideStatus =
   | "completed"
   | "in_progress"
   | "accepted"
-  | "pending"|"withdrawn";
+  | "pending"
+  | "withdrawn";
 
 type DeliveryRequest = {
   id: number;
@@ -424,6 +425,7 @@ type VehiclePictureResponse = {
 
 type TripOffer = {
   id: number;
+  carrier_id: string;
   driver: number;
   driver_email: string;
   driver_fullname: string;

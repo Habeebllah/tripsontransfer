@@ -86,7 +86,7 @@ export default function RideActions() {
 
   return (
     <Dialog>
-      <DialogTrigger className="border-Grey-50 bg-Grey-10 flex-between text-Grey-800 w-full gap-2 rounded-xl border px-3 py-3 text-xs font-medium sm:px-5 sm:text-sm">
+      <DialogTrigger className="border-Grey-50 bg-Grey-10 text-Grey-800 flex w-full flex-wrap items-start justify-between gap-2 rounded-xl border px-3 py-3 text-start! text-xs font-medium sm:px-5 sm:text-sm">
         <div className="col-start gap-2">
           <h6 className="text-Grey-600 text-sm font-medium">
             Receive notifications about new rides requests
@@ -96,16 +96,20 @@ export default function RideActions() {
             Parcel
           </h2>
         </div>
-        <ChevronDown className="size-4" />
+        <ChevronDown className="size-6" />
       </DialogTrigger>
       <DialogContent
         aria-describedby={undefined}
         className="max-h-[98vh] overflow-x-hidden overflow-y-auto p-0"
       >
-        <DialogHeader className="border-Grey-50 w-full border-b p-2">
+        <DialogHeader className="border-Grey-50 w-full border-b p-2 text-start!">
           <DialogTitle className="text-Grey-900 text-start text-xl font-semibold md:text-2xl">
-            Rides
+            Vehicle Types
           </DialogTitle>
+          <p className="text-xs font-normal md:text-base">
+            Check all vehicle types that your vehicle has passenger & baggage
+            capacity for.
+          </p>
         </DialogHeader>
         <div className="w-full px-4 pb-4 text-sm">
           <div className="border-Grey-100 flex w-full items-center justify-between border-b py-3">
