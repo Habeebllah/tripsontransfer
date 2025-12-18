@@ -65,6 +65,7 @@ export default function ViewHourlyRequestDetailAction({
     comment,
     vehicle_category_name,
     currency,
+    request_type
   } = hourly_request;
 
   return (
@@ -125,7 +126,7 @@ export default function ViewHourlyRequestDetailAction({
                   {pickup_address}
                 </p>
               </div>
-              <div className="text-Aqua-300 flex items-center gap-4 text-sm font-semibold">
+              <div className="text-Aqua-300 flex items-center gap-2 sm:gap-4 text-xs sm:text-sm font-semibold">
                 <span className="flex-start gap-1">
                   <Clock4 className="size-3 sm:size-4" />{" "}
                   {convertEstimatedTimeLine(duration_hours ?? "")}
@@ -240,7 +241,7 @@ export default function ViewHourlyRequestDetailAction({
               {offer_price}
             </h3>
           </div>
-          <CancelOfferAction id={String(data.id)} />
+         {status === "pending" && <CancelOfferAction request_type={request_type} id={String(data.id)} />}
         </div>
       </DrawerContent>
     </Drawer>

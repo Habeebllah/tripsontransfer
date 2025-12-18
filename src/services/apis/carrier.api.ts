@@ -238,6 +238,17 @@ export const createVehicleSafetyInspectionApi = async (body: FormData) => {
   );
 };
 
+export const cancelTripRequestApi = async (
+  id: string,
+  body: CancelTripPayload,
+) => {
+  return Api.post<CancelTripPayload, RideTripStatusResponse>(
+    `/ride/driver/requests/${id}/cancel/`,
+    body,
+    true,
+  );
+};
+
 export const updateDriverVehicleApi = async (
   id: string,
   body: CarrierVehicleDriverPayload,

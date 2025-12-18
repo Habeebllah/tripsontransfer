@@ -66,7 +66,7 @@ export default function ViewRequestDetailAction({
     kids,
     comment,
     vehicle_category_name,
-    currency,
+    currency
   } = ride_offer_request;
 
   return (
@@ -125,7 +125,7 @@ export default function ViewRequestDetailAction({
                 <p className="text-Grey-400 text-sm font-medium">Pickup</p>
                 <p className="text-sm font-normal md:text-base">{pickup}</p>
               </div>
-              <div className="text-Aqua-300 flex items-center gap-4 text-sm font-semibold">
+              <div className="text-Aqua-300 flex items-center gap-2 sm:gap-4 text-xs sm:text-sm font-semibold">
                 <span className="flex-start gap-1">
                   <Map className="size-4" /> {distance}
                   {distance_unit}
@@ -206,7 +206,7 @@ export default function ViewRequestDetailAction({
                 <h5 className="text-Grey-900 text-lg font-semibold">
                   {carrier_vehicle_name}
                 </h5>
-                <div className="flex-start gap-2">
+                <div className="flex-start flex-wrap gap-2">
                   <p className="text-Grey-600 text-sm font-medium">
                     {carrier_vehicle_email}
                   </p>
@@ -242,7 +242,9 @@ export default function ViewRequestDetailAction({
               {offer_price}
             </h3>
           </div>
-          <CancelOfferAction id={String(data.id)} />
+          {status === "pending" && (
+            <CancelOfferAction request_type={"ride"} id={String(data.id)} />
+          )}
         </div>
       </DrawerContent>
     </Drawer>

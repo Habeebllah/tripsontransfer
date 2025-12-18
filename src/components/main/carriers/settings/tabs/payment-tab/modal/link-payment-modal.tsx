@@ -15,13 +15,11 @@ import type { PaymentMethod } from "../types";
 interface LinkPaymentModalProps {
   open: boolean;
   onOpenChange: (open: boolean) => void;
-  onLinkAccount: (method: PaymentMethod) => void;
 }
 
 export function LinkPaymentModal({
   open,
   onOpenChange,
-  onLinkAccount,
 }: LinkPaymentModalProps) {
   const [selectedMethod, setSelectedMethod] = useState<PaymentMethod | null>(
     null,
@@ -29,7 +27,6 @@ export function LinkPaymentModal({
 
   const handleLinkAccount = () => {
     if (selectedMethod) {
-      onLinkAccount(selectedMethod);
       onOpenChange(false);
     }
   };

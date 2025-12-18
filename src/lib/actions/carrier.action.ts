@@ -1,6 +1,7 @@
 "use server";
 
 import {
+  cancelTripRequestApi,
   createCarrierIndividualProfileApi,
   createCarrierLegalProfileApi,
   createCarrierPreferredPickupApi,
@@ -357,6 +358,37 @@ export const createVehicleSafetyInspectionAction = async (body: FormData) => {
     return {
       error: false,
       message: "Vehicle Safety Inspection Submitted Successfully!",
+      data: rsp.body,
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
+
+export const cancelTripRequestAction = async (
+  id: string,
+  body: CancelTripPayload,
+) => {
+  console.log("🚀 ~ cancelTripRequestAction ~ body:", body)
+  try {
+    const rsp = await cancelTripRequestApi(id, body);
+    console.log("🚀 ~ cancelTripRequestAction ~ rsp:", rsp)
+
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+
+    return {
+      error: false,
+      message: "Trip request cancelled successfully!",
       data: rsp.body,
     };
   } catch (error) {

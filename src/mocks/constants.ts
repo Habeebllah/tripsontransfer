@@ -401,6 +401,11 @@ export const requestTypeMap: Record<OriginalRequestType, RequestType> = {
   delivery: "delivery",
   hourly: "hourly_ride",
 };
+export const rideRequestTypeMap: Record<RequestType, OriginalRequestType> = {
+  ride_offer: "ride",
+  delivery: "delivery",
+  hourly_ride: "hourly",
+};
 
 export const CURRENCIES: Record<CurrencyCode, CurrencyType> = {
   AED: { code: "AED", symbol: "د.إ", name: "UAE Dirham" },

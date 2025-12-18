@@ -14,11 +14,18 @@ import { Controller } from "react-hook-form";
 import useCancelOfferAction from "./hooks/use-cancel-offer";
 import { CARRIERCANCELLATIONOPTIONS } from "@/mocks/constants";
 import RenderSelectDesciption from "@/components/ui/widgets/render-select-desciption";
+import { cn } from "@/lib/utils";
 
-export default function CancelOfferAction({ id }: { id: string }) {
+export default function CancelOfferAction({
+  id,
+  request_type,
+}: {
+  id: string;
+  request_type: OriginalRequestType;
+}) {
   const { onSubmit, formState, isModalOpen, setIsModalOpen, control } =
-    useCancelOfferAction({ id });
-  const { isSubmitting } = formState;
+    useCancelOfferAction({ id, request_type });
+  const { isSubmitting, errors } = formState;
 
   return (
     <Dialog open={isModalOpen} onOpenChange={setIsModalOpen}>
@@ -44,7 +51,10 @@ export default function CancelOfferAction({ id }: { id: string }) {
             render={({ field }) => (
               <SelectField
                 label="Reason for cancellation"
-                className="text-Grey-900! bg-Grey-10 border-Grey-100 mt-2 h-10! w-full rounded-lg border px-4"
+                className={cn(
+                  "text-Grey-900! bg-Grey-10 border-Grey-100 mt-2 h-10! w-full rounded-lg border px-4",
+                  errors.reason && "border-Red-100",
+                )}
                 optionClassName="!max-w-[520px]"
                 placeholder="Select"
                 options={CARRIERCANCELLATIONOPTIONS}

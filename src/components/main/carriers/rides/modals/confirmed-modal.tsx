@@ -1,17 +1,46 @@
 "use client";
 
 import BaseButton from "@/components/ui/buttons/base-button";
+import SubmitButton from "@/components/ui/buttons/submit-button";
+import { handleError, handleSuccess } from "@/helpers/status";
+import { startTripRequestAction } from "@/lib/actions/ride-status.action";
 import { showToast } from "@/lib/toast";
+import { rideRequestTypeMap } from "@/mocks/constants";
 import { useRouter } from "next/navigation";
+import { useState } from "react";
 
-export default function ConfirmedModal({ id }: { id: string }) {
+export default function ConfirmedModal({ data }: { data: DriverOffer }) {
   const router = useRouter();
+  const [isSubmitting, setIsSubmitting] = useState(false);
+
+  const handleStartTrip = async () => {
+    setIsSubmitting(true);
+    try {
+      const rsp = await startTripRequestAction(String(data.offer_id), {
+        request_type: rideRequestTypeMap[data.offer_type],
+      });
+
+      if (rsp?.error) {
+        handleError(rsp?.message);
+      } else {
+        handleSuccess(rsp.message);
+        router.refresh();
+      }
+    } catch (error) {
+      console.error("Error during email sign up:", error);
+      handleError("Something went wrong during email sign up.");
+    } finally {
+      setIsSubmitting(false);
+    }
+  };
 
   const handleDirectionToPickup = (rideId: string) => {
     if (navigator.geolocation) {
       navigator.geolocation.getCurrentPosition(
         () => {
-          router.push(`/carrier/rides/${rideId}/pickup-direction`);
+          router.push(
+            `/carrier/rides/${rideId}/pickup-direction?offer_type=${data.offer_type}`,
+          );
         },
         (error) => {
           console.error("Error getting location:", error);
@@ -40,15 +69,17 @@ export default function ConfirmedModal({ id }: { id: string }) {
         </p>
       </div>
       <div className="flex-between w-full gap-4">
-        <BaseButton
-          href={`/carrier/rides/${"BK-2025-001234"}`}
+        <SubmitButton
+          onClick={handleStartTrip}
+          isSubmitting={isSubmitting}
+          disabled={isSubmitting}
           className="bg-Grey-900! hover:bg-Grey-900/70!"
         >
           At pickup location
-        </BaseButton>
+        </SubmitButton>
         <BaseButton
           className="text-Grey-900! border-Grey-100 border bg-white!"
-          onClick={() => handleDirectionToPickup(id)}
+          onClick={() => handleDirectionToPickup(String(data.offer_id))}
         >
           Direction to pickup
         </BaseButton>

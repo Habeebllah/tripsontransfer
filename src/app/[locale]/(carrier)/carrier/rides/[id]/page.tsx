@@ -8,25 +8,27 @@ import { StatusColorsMap } from "@/helpers/status";
 import { cn } from "@/lib/utils";
 import {
   Calendar,
-  Luggage,
   Phone,
   TriangleAlert,
   User,
-  Users,
 } from "lucide-react";
 import { Metadata } from "next";
 import Image from "next/image";
-import KidSeat from "/public/svgs/kid-seat.svg";
 import Chat from "/public/svgs/chat.svg";
-import ChatIcon from "@/components/main/carriers/sidebar/icons/chat-icon";
 import CancelTripAction from "@/components/main/users/my-orders/modals/cancel-trip-action";
 import ConfirmedModal from "@/components/main/carriers/rides/modals/confirmed-modal";
 import InProgressModal from "@/components/main/carriers/rides/modals/in-progress-modal";
 import CompletedModal from "@/components/main/carriers/rides/modals/completed-modal";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
-import { getSingleRideRequestApi } from "@/services/apis/carrier.api";
-import { formatDate } from "@/helpers/date";
-import { formatLabel } from "@/helpers/string";
+import {
+  convertEstimatedTimeLine,
+  formatDate,
+  formattedShortDate,
+} from "@/helpers/date";
+import { formatLabel, getFirstName } from "@/helpers/string";
+import { getSingleDriverScheduledOfferApi } from "@/services/apis/carrier-ride.api";
+import StartChat from "@/components/main/carriers/rides/actions/start-chat";
+import { getCurrencySymbol } from "@/lib/currency";
 
 export const metadata: Metadata = {
   title: "Carrier - Ride Details",
@@ -34,11 +36,14 @@ export const metadata: Metadata = {
 
 export default async function page({
   params,
+  searchParams,
 }: {
   params: Promise<{ id: string }>;
+  searchParams: Promise<{ offer_type: RequestType }>;
 }) {
   const { id } = await params;
-  const rsp = await getSingleRideRequestApi(id);
+  const { offer_type } = await searchParams;
+  const rsp = await getSingleDriverScheduledOfferApi(id, offer_type);
 
   if (!rsp.ok) {
     const code = rsp.body.code;
@@ -61,27 +66,32 @@ export default async function page({
             </h1>
           </div>
         </div>
-          <div className="w-full flex-1 space-y-6 bg-white group-has-data-pending/pending:animate-pulse">
-            <ErrorUI {...errorDetails} />
-          </div>
+        <div className="w-full flex-1 space-y-6 bg-white group-has-data-pending/pending:animate-pulse">
+          <ErrorUI {...errorDetails} />
+        </div>
       </div>
     );
   }
 
   const {
-    book_id,
-    passenger_info,
+    offer_id,
+    status,
+    offer_price,
+    comment,
+    created_at,
+    request_id,
+    request_book_id,
+    passenger_fullname,
     pickup,
     dropoff,
-    status,
-    kids,
-    adults,
-    luggage,
-    comment,
+    pickup_address,
+    dropoff_address,
+    pickup_date,
+    pickup_time,
     distance,
-    estimated_time,
     distance_unit,
-    created_at,
+    estimated_time,
+    currency,
   } = rsp.body;
 
   return (
@@ -94,7 +104,7 @@ export default async function page({
         <div className="md:border-Grey-100 col-start size-full gap-5 pt-6 md:border-r md:pr-4">
           <div className="flex-between w-full gap-2">
             <h4 className="text-Grey-900 text-sm font-normal md:text-base">
-              {book_id}
+              {request_book_id}
             </h4>
             <Badge
               className={cn(
@@ -108,12 +118,12 @@ export default async function page({
             </Badge>
           </div>
           <span className="flex-start gap-2 text-sm font-semibold">
-            <span>Sun 28 Sep</span>
+            <span>{formattedShortDate(pickup_date ?? created_at)}</span>
             <span className="bg-Grey-900 size-1 rounded-full" />
-            <span>4:41 PM</span>
+            <span>{pickup_time}</span>
           </span>
-          {["upcoming", "confirmed"].includes(status.toLocaleLowerCase()) && (
-            <ConfirmedModal id={id} />
+          {["upcoming", "accepted"].includes(status.toLocaleLowerCase()) && (
+            <ConfirmedModal data={rsp.body} />
           )}
           {status.toLocaleLowerCase() === "in-progress" && (
             <InProgressModal id={id} />
@@ -130,19 +140,23 @@ export default async function page({
                 <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
                   <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
                 </div>
-                <div className="flex-center bg-Aqua-300 size-6 rounded-full text-xs font-bold text-white">
+                <div className="flex-center bg-Primary-300 size-6 rounded-full text-xs font-bold text-white">
                   B
                 </div>
               </div>
               <div className="col-start flex-1 gap-6">
                 <div>
                   <p className="text-Grey-400 text-sm font-medium">Pickup</p>
-                  <p className="text-sm font-normal md:text-base">{pickup}</p>
+                  <p className="text-sm font-normal md:text-base">
+                    {(pickup ?? pickup_address) || "N/A"}
+                  </p>
                 </div>
                 <div className="text-Aqua-300 flex items-center gap-4 text-sm font-semibold" />
                 <div>
                   <p className="text-Grey-400 text-sm font-medium">Drop-off</p>
-                  <p className="text-sm font-normal md:text-base">{dropoff}</p>
+                  <p className="text-sm font-normal md:text-base">
+                    {(dropoff ?? dropoff_address) || "N/A"}
+                  </p>
                 </div>
               </div>
             </div>
@@ -155,7 +169,8 @@ export default async function page({
                 <GuageIcon />
 
                 <p>
-                  Estimated arrival <span>{estimated_time ?? ""}</span>
+                  Estimated arrival{" "}
+                  <span>{convertEstimatedTimeLine(estimated_time ?? "")}</span>
                 </p>
               </div>
               <div className="flex-start gap-3">
@@ -165,24 +180,9 @@ export default async function page({
                 </p>
               </div>
               <div className="flex-start gap-3">
-                <Users className="text-Grey-400 size-5" />
-
-                <p>Adult {adults}</p>
-              </div>
-              <div className="flex-start gap-3">
-                <Image src={KidSeat} alt="kid-seat icon" />
-
-                <p>Kids {kids}</p>
-              </div>
-              <div className="flex-start gap-3">
-                <Luggage className="text-Grey-400 size-5" />
-
-                <p>Luggage {luggage}</p>
-              </div>
-              <div className="flex-start gap-3">
                 <Image className="size-5" src={Chat} alt="chat seat" />
 
-                <p>{comment}</p>
+                <p>{comment ?? "-"}</p>
               </div>
             </div>
             <div className="bg-Grey-10 border-Grey-50 mt-6 flex w-full flex-col items-start justify-start gap-2 rounded-lg border p-4 md:flex-row md:items-center md:justify-between">
@@ -190,10 +190,10 @@ export default async function page({
                 <User className="text-Grey-400 size-4" />
                 <span className="col-start">
                   <span className="text-Grey-400 text-xs font-medium">
-                    Full Name
+                    Passenger Name
                   </span>
                   <span className="text-sm font-medium">
-                    {passenger_info.fullname}
+                    {getFirstName(passenger_fullname)}
                   </span>
                 </span>
               </div>
@@ -201,9 +201,11 @@ export default async function page({
                 <button className="flex-center border-Aqua-25 text-Aqua-300 size-10 rounded-full border bg-white">
                   <Phone className="size-5" />
                 </button>
-                <button className="flex-center border-Grey-100 bg-Aqua-300 size-10 rounded-full border text-white">
-                  <ChatIcon />
-                </button>
+                <StartChat
+                  offer_id={offer_id}
+                  request_id={request_id}
+                  request_type={offer_type}
+                />
               </div>
             </div>
             <CancelTripAction id={String(id)} showDescription={false} />
@@ -285,15 +287,21 @@ export default async function page({
             <div className="col-start w-full gap-2 px-2 pb-3">
               <div className="flex-between text-Grey-700 w-full text-sm md:text-base">
                 <h6 className="font-medium">Ride cost</h6>
-                <h3 className="font-semibold">$120</h3>
+                <h3 className="font-semibold">
+                  {getCurrencySymbol(currency as CurrencyCode)} {offer_price}
+                </h3>
               </div>
               <div className="flex-between text-Grey-700 w-full text-sm md:text-base">
                 <h6 className="font-medium">Booking fee</h6>
-                <h3 className="text-Red-100 font-semibold">(0%) $0</h3>
+                <h3 className="text-Green-100 font-semibold">
+                  {getCurrencySymbol(currency as CurrencyCode)} {0}
+                </h3>
               </div>
               <div className="flex-between text-Grey-700 border-Grey-100 mt-2 w-full border-t py-2 text-sm md:text-base">
                 <h6 className="font-medium">Total</h6>
-                <h3 className="text-xl font-semibold">$120</h3>
+                <h3 className="text-xl font-semibold">
+                  {getCurrencySymbol(currency as CurrencyCode)} {offer_price}
+                </h3>
               </div>
             </div>
           </div>
@@ -307,7 +315,10 @@ export default async function page({
               <p className="text-Grey-400 text-sm font-normal">
                 Don&apos;t panic, you can contact support team to get help
               </p>
-              <BaseButton className="bg-Red-100! hover:bg-Red-100/60! flex-center h-10 gap-2">
+              <BaseButton
+                href="/contact-us"
+                className="bg-Red-100! hover:bg-Red-100/60! flex-center h-10 gap-2"
+              >
                 <TriangleAlert /> Get help
               </BaseButton>
             </div>
