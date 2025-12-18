@@ -1,19 +1,16 @@
-import { useApplication } from "@/context/application-context";
-import type { EarningsData } from "../types";
+import { getCurrencySymbol } from "@/lib/currency";
 
 interface EarningsSummaryProps {
-  earnings: EarningsData;
+  earnings: PayoutSummary;
 }
 
 export function EarningsSummary({ earnings }: EarningsSummaryProps) {
-  const { currency } = useApplication();
-
   return (
     <div className="space-y-4">
       <div>
         <p className="text-Grey-500 text-sm">Total Earnings</p>
         <p className="text-Grey-900 text-2xl font-semibold">
-          {currency.symbol} {earnings.totalEarnings.toFixed(2)}
+          {getCurrencySymbol(earnings.currency)} {earnings.total_earnings}
         </p>
       </div>
 
@@ -23,7 +20,7 @@ export function EarningsSummary({ earnings }: EarningsSummaryProps) {
           <div>
             <p className="text-Grey-500 text-sm">Tips</p>
             <p className="text-Grey-900 text-lg font-semibold">
-              {currency.symbol} {earnings.tips.toFixed(2)}
+              {getCurrencySymbol(earnings.currency)} {earnings.total_tips}
             </p>
           </div>
         </div>
@@ -33,7 +30,8 @@ export function EarningsSummary({ earnings }: EarningsSummaryProps) {
           <div>
             <p className="text-Grey-500 text-sm">Delivery</p>
             <p className="text-Grey-900 text-lg font-semibold">
-              {currency.symbol} {earnings.delivery.toFixed(2)}
+              {getCurrencySymbol(earnings.currency)}{" "}
+              {earnings.completed_payouts}
             </p>
           </div>
         </div>
