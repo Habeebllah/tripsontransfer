@@ -80,7 +80,7 @@ export default async function VehicleTab() {
                 </span>
               </div>
               <div className="flex-start gap-3">
-                <h6 className="text-lg font-semibold">Comfort</h6>
+                {/* <h6 className="text-lg font-semibold">Comfort</h6> */}
                 <div className="flex-start gap-1.5">
                   <Image
                     src={"/svgs/user.svg"}

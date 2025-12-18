@@ -24,6 +24,7 @@ export default function BookAction({
   data: TripPageOffer;
   offer: TripOffer;
 }) {
+  console.log("🚀 ~ BookAction ~ data:", data)
   const { id, currency } = data;
   const [loading, setLoading] = useState(false);
 
@@ -132,7 +133,7 @@ export default function BookAction({
                 Carrier id
               </p>
               <p className="text-Grey-900 text-base font-bold md:text-lg">
-                {offer.driver}
+              {offer.carrier_id}
               </p>
             </div>
           </div>
