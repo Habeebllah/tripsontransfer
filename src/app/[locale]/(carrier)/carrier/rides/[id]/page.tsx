@@ -15,7 +15,6 @@ import {
 import { Metadata } from "next";
 import Image from "next/image";
 import Chat from "/public/svgs/chat.svg";
-import CancelTripAction from "@/components/main/users/my-orders/modals/cancel-trip-action";
 import ConfirmedModal from "@/components/main/carriers/rides/modals/confirmed-modal";
 import InProgressModal from "@/components/main/carriers/rides/modals/in-progress-modal";
 import CompletedModal from "@/components/main/carriers/rides/modals/completed-modal";
@@ -208,7 +207,7 @@ export default async function page({
                 />
               </div>
             </div>
-            <CancelTripAction id={String(id)} showDescription={false} />
+            {/* <CancelTripAction id={String(id)} showDescription={false} /> */}
           </div>
         </div>
         <div className="col-start size-full gap-5 py-5">
