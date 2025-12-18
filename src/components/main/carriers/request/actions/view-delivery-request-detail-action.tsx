@@ -9,10 +9,14 @@ import {
   DrawerTitle,
   DrawerTrigger,
 } from "@/components/ui/drawer";
-import { Clock4,  Map, X } from "lucide-react";
+import { Clock4, Map, X } from "lucide-react";
 import CancelOfferAction from "./cancel-offer-action";
 import DownIcon from "@/components/icons/down-icon";
-import { convertEstimatedTimeLine, formattedShortDate, formatTime } from "@/helpers/date";
+import {
+  convertEstimatedTimeLine,
+  formattedShortDate,
+  formatTime,
+} from "@/helpers/date";
 import useTimeLeft, {
   parseOfferValidityToSeconds,
 } from "@/hooks/use-time-left";
@@ -35,7 +39,7 @@ export default function ViewDeliveryRequestDetailAction({
     offer_price,
     offer_validity,
     created_at,
-    status
+    status,
   } = data;
 
   const { timeLeft, formatCountDownTime } = useTimeLeft(
@@ -53,7 +57,8 @@ export default function ViewDeliveryRequestDetailAction({
     distance_unit,
     package_type,
     comment,
-    currency
+    currency,
+    request_type
   } = delivery_request;
 
   return (
@@ -103,13 +108,14 @@ export default function ViewDeliveryRequestDetailAction({
                   {pickup_address}
                 </p>
               </div>
-              <div className="text-Aqua-300 flex items-center gap-4 text-sm font-semibold">
+              <div className="text-Aqua-300 flex items-center gap-2 sm:gap-4 text-xs sm:text-sm font-semibold">
                 <span className="flex-start gap-1">
                   <Map className="size-4" /> {distance}
                   {distance_unit}
                 </span>
                 <span className="flex-start gap-1">
-                  <Clock4 className="size-4" /> {convertEstimatedTimeLine(estimated_time ?? "")}
+                  <Clock4 className="size-4" />{" "}
+                  {convertEstimatedTimeLine(estimated_time ?? "")}
                 </span>
               </div>
               <div>
@@ -184,9 +190,12 @@ export default function ViewDeliveryRequestDetailAction({
         <div className="border-Grey-100 flex-between w-full border-t px-6 py-4">
           <div className="col-start gap-1">
             <h6 className="text-Grey-600 text-xs font-medium">Offered price</h6>
-            <h3 className="text-2xl font-bold md:text-4xl">{getCurrencySymbol(currency as CurrencyCode)}{offer_price}</h3>
+            <h3 className="text-2xl font-bold md:text-4xl">
+              {getCurrencySymbol(currency as CurrencyCode)}
+              {offer_price}
+            </h3>
           </div>
-          <CancelOfferAction id={String(data.id)} />
+          {status === "pending" && <CancelOfferAction request_type={request_type} id={String(data.id)} />}
         </div>
       </DrawerContent>
     </Drawer>

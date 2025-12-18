@@ -1,67 +1,23 @@
 "use client";
 
 import { useState } from "react";
-import { ChartDataPoint, PaymentAccount, PaymentMethod } from "../types";
 import { PaymentMethodCard } from "../components/payment-method-card";
 import { EarningsSummary } from "../components/earnings-summary";
 import { EarningsChart } from "../components/earnings-chart";
 import { LinkPaymentModal } from "../modal/link-payment-modal";
-
-// Mock data - replace with actual data from your API
-const mockChartData: ChartDataPoint[] = [
-  { date: "22", tips: 0, delivery: 0 },
-  { date: "23", tips: 0, delivery: 0 },
-  { date: "24", tips: 0, delivery: 0 },
-  { date: "25", tips: 0, delivery: 0 },
-  { date: "26", tips: 0, delivery: 0 },
-  { date: "27", tips: 0, delivery: 0 },
-  { date: "28", tips: 0, delivery: 0 },
-];
-
-const mockChartDataVerified: ChartDataPoint[] = [
-  { date: "22", tips: 60, delivery: 20 },
-  { date: "23", tips: 45, delivery: 15 },
-  { date: "24", tips: 70, delivery: 18 },
-  { date: "25", tips: 85, delivery: 12 },
-  { date: "26", tips: 50, delivery: 15 },
-  { date: "27", tips: 65, delivery: 10 },
-  { date: "28", tips: 46, delivery: 10 },
-];
+import { useApplication } from "@/context/application-context";
 
 export default function OverviewTab() {
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [paymentAccount, setPaymentAccount] = useState<PaymentAccount | null>(
-    null,
-  );
-
-  const handleLinkAccount = (method: PaymentMethod) => {
-    // Simulate account linking
-    setPaymentAccount({
-      method,
-      email: "driver@example.com",
-      verified: true,
-    });
-  };
-
-  const earnings = paymentAccount
-    ? {
-        totalEarnings: 521.0,
-        tips: 421.0,
-        delivery: 100.0,
-      }
-    : {
-        totalEarnings: 0,
-        tips: 0,
-        delivery: 0,
-      };
-
-  const chartData = paymentAccount ? mockChartDataVerified : mockChartData;
+  const { currency } = useApplication();
 
   return (
     <div className="col-start w-full space-y-6">
       <div className="border-Grey-100 col-start w-full rounded-lg border">
         <div className="border-Grey-500 flex-between w-full border-b px-4 py-2">
-          <h2 className="text-Grey-900 text-xl font-semibold">CAD ($)</h2>
+          <h2 className="text-Grey-900 text-xl font-semibold">
+            {currency.code} ({currency.symbol})
+          </h2>
           <button className="text-Primary-800 hover:text-Primary-900 text-sm font-medium">
             Change
           </button>
@@ -72,7 +28,7 @@ export default function OverviewTab() {
             <span className="text-Grey-500 text-sm">Pending Earnings</span>
           </div>
           <p className="text-Grey-900 mt-1 text-2xl font-bold">
-            ${earnings.totalEarnings.toFixed(2)}
+            {currency.symbol} 0
           </p>
         </div>
       </div>
@@ -82,7 +38,7 @@ export default function OverviewTab() {
           Payout Method
         </h3>
         <PaymentMethodCard
-          account={paymentAccount}
+          account={null}
           onLinkClick={() => setIsModalOpen(true)}
         />
         <p className="text-Grey-500 mt-2 text-xs">
@@ -115,18 +71,20 @@ export default function OverviewTab() {
         </div>
 
         <div className="border-Grey-100 rounded-lg border bg-white p-6">
-          <EarningsSummary earnings={earnings} />
+          <EarningsSummary
+            earnings={{
+              totalEarnings: 0,
+              tips: 0,
+              delivery: 0,
+            }}
+          />
           <div className="mt-6">
-            <EarningsChart data={chartData} />
+            <EarningsChart data={[]} />
           </div>
         </div>
       </div>
 
-      <LinkPaymentModal
-        open={isModalOpen}
-        onOpenChange={setIsModalOpen}
-        onLinkAccount={handleLinkAccount}
-      />
+      <LinkPaymentModal open={isModalOpen} onOpenChange={setIsModalOpen} />
     </div>
   );
 }

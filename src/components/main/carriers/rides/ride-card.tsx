@@ -102,7 +102,7 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
       </div>
       <div className="mt-4 w-full px-5">
         <BaseButton
-          href={`/carrier/rides/${offer_id}`}
+          href={`/carrier/rides/${offer_id}?offer_type=${offer_type}`}
           className="bg-Grey-900! hover:bg-Grey-90! block"
         >
           View Details

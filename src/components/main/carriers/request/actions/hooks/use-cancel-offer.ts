@@ -3,8 +3,18 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { useState } from "react";
 import { OfferActionSchema, OfferActionSchemaType } from "../schema";
+import { cancelTripRequestAction } from "@/lib/actions/carrier.action";
+import { handleError, handleSuccess } from "@/helpers/status";
+import { useRouter } from "next/navigation";
 
-export default function useCancelOfferAction({ id }: { id: string }) {
+export default function useCancelOfferAction({
+  id,
+  request_type,
+}: {
+  id: string;
+  request_type: OriginalRequestType;
+}) {
+  const { back } = useRouter();
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   const { register, handleSubmit, formState, reset, control } =
@@ -15,15 +25,23 @@ export default function useCancelOfferAction({ id }: { id: string }) {
       },
     });
 
-  const onSubmit = async () => {
+  const onSubmit = async (data: OfferActionSchemaType) => {
     if (!id) {
       showToast("Offer ID is missing.", "error");
       return;
     }
 
     try {
-      showToast("Cancelled successfully!");
-      setIsModalOpen(false);
+      const rsp = await cancelTripRequestAction(id, {
+        request_type: request_type,
+        reason: data.reason,
+      });
+      if (rsp?.error) {
+        handleError(rsp?.message);
+      } else {
+        handleSuccess(rsp.message, back);
+        setIsModalOpen(false);
+      }
     } catch {
       showToast("Something went wrong", "error");
     }

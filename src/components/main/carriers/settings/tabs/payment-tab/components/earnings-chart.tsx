@@ -93,7 +93,7 @@ export function EarningsChart({ data }: EarningsChartProps) {
             size: 12,
           },
           callback: function (value) {
-            return `$${value}`;
+            return `${value}`;
           },
         },
       },

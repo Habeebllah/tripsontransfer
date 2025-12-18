@@ -4,9 +4,11 @@ type OriginalRequestType = "ride" | "delivery" | "hourly";
 type RideStatus =
   | "requesting_offers"
   | "cancelled"
+  | "failed"
   | "confirmed"
   | "completed"
   | "in_progress"
+  | "processing"
   | "accepted"
   | "pending"
   | "withdrawn";
@@ -521,4 +523,72 @@ type RideTripStatusResponse = {
   previous_status: RideStatus;
   new_status: RideStatus;
   started_at: string;
+};
+
+type FeedbackTripPayload = {
+  request_type: OriginalRequestType;
+  overall_rating: number;
+  comment: string;
+};
+
+type RideTripFeedback = {
+  id: number;
+  request_type: OriginalRequestType;
+  request_type_display: string;
+  book_id: string;
+  passenger: number;
+  passenger_name: string;
+  driver: number;
+  driver_name: string;
+  overall_rating: number;
+  overall_rating_display: string;
+  comment: string;
+  status: "published" | "draft" | "hidden";
+  status_display: string;
+  is_editable: string;
+  created_at: string;
+  updated_at: string;
+};
+
+type TipPayload = {
+  request_type: OriginalRequestType;
+  amount: string;
+  currency: CurrencyCode;
+  payment_method: "stripe" | "paypal";
+  payment_reference: string;
+  message: string;
+};
+
+type TipResponse = {
+  id: number;
+  tip_id: string;
+  request_type: OriginalRequestType;
+  request_type_display: string;
+  book_id: string;
+  passenger: number;
+  passenger_name: string;
+  driver: number;
+  driver_name: string;
+  amount: string;
+  currency: CurrencyCode;
+  currency_display: string;
+  payment_method: "stripe" | "paypal";
+  payment_method_display: string;
+  payment_reference: string;
+  gateway_transaction_id: string;
+  gateway_name: string;
+  status:
+    | "pending"
+    | "succeeded"
+    | "processing"
+    | "requires_action"
+    | "failed";
+  status_display: string;
+  message: string;
+  request_details: string;
+  ip_address: string;
+  user_agent: string;
+  paid_at: string;
+  created_at: string;
+  updated_at: string;
 };
