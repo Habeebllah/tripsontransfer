@@ -2,22 +2,22 @@ import { Badge } from "@/components/ui/badge";
 import BaseButton from "@/components/ui/buttons/base-button";
 import { StatusColorsMap } from "@/helpers/status";
 import { cn } from "@/lib/utils";
-import {
-  Calendar,
-  Clock4,
-  MoveDown,
-  User,
-  Users,
-  Phone,
-  Briefcase,
-} from "lucide-react";
+import { Calendar, Clock4, User, Users, Phone, Briefcase } from "lucide-react";
 import FilterActions from "./actions/filter-actions";
 import { formatDate } from "@/helpers/date";
 import { getAllTripRequestsApi } from "@/services/apis/ride.api";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
 import EmptyUI from "@/components/ui/empty-ui/empty-ui";
 import { formatLabel, getFirstName } from "@/helpers/string";
-import { getDriverInfo, getDropoffText, getLuggageCount, getPassengerCount, getPickupText, isDeliveryRequest } from "@/helpers/ride";
+import {
+  getDriverInfo,
+  getDropoffText,
+  getLuggageCount,
+  getPassengerCount,
+  getPickupText,
+  isDeliveryRequest,
+} from "@/helpers/ride";
+import DownIcon from "@/components/icons/down-icon";
 
 export default async function RenderMyOrder({
   status = "all",
@@ -60,7 +60,6 @@ export default async function RenderMyOrder({
     }
     return true;
   });
-
 
   return (
     <div className="col-start w-full gap-5">
@@ -122,7 +121,9 @@ export default async function RenderMyOrder({
 
                   <div className="relative w-full">
                     <div className="flex-start gap-3">
-                      <div className="bg-Grey-900 size-4 rounded-full" />
+                      <div className="flex-center bg-Aqua-300 size-6 rounded-full text-xs font-bold text-white">
+                        A
+                      </div>
                       <div className="flex items-center gap-3">
                         <div className="col-start gap-1">
                           <span className="text-Grey-400 text-sm">Pickup</span>
@@ -132,11 +133,15 @@ export default async function RenderMyOrder({
                         </div>
                       </div>
                     </div>
-                    <MoveDown className="absolute top-[35%] -left-2 size-8" />
+                    <div className="bg-Aqua-300 relative ml-2 h-10 w-0.5">
+                      <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
+                    </div>
                     {dropoffText && (
                       <div className="flex-start mt-5 gap-3">
                         <div className="col-start gap-2">
-                          <div className="bg-Primary-900 size-4 rounded-full" />
+                          <div className="flex-center bg-Primary-300 size-6 rounded-full text-xs font-bold text-white">
+                            B
+                          </div>
                         </div>
                         <div className="flex items-center gap-3">
                           <div className="col-start gap-1">
