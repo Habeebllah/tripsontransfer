@@ -16,9 +16,16 @@ type RideStatus =
 type DeliveryRequest = {
   id: number;
   book_id: string;
-  request_type: OriginalRequestType;
+  request_type: "delivery";
+
+  status: RideStatus;
+  is_instant: boolean;
+  offers_count: number;
+  currency: string;
+
   package_type: string;
   comment: string;
+
   pickup_address: string;
   pickup_location: string;
   dropoff_address: string;
@@ -28,26 +35,20 @@ type DeliveryRequest = {
   distance_unit: string;
   estimated_time: string;
   recommended_price: string;
-  vehicle_category: number;
-  vehicle_category_details: VehicleCategory;
-  vehicle_category_name: string;
+
+  offers: TripOffer[];
 
   time: string;
   scheduled_time: string;
-
   date: string;
   scheduled_date: string;
 
-  offers_count: number;
-  offers: TripOffer[];
+  vehicle_category: number;
+  vehicle_category_name: string;
+  vehicle_category_details: VehicleCategory;
 
   created_at: string;
   updated_at: string;
-
-  is_instant: boolean;
-  offers_count: number;
-  status: RideStatus;
-  currency: string;
 };
 
 type RideDeliveryRequestResponse = ApiResponse & {
@@ -81,8 +82,8 @@ type RideHourlyRequestResponse = ApiResponse & {
 type HourlyRequest = {
   id: number;
   book_id: string;
-  passenger: number;
-  request_type: OriginalRequestType;
+  request_type: "hourly";
+
   status: RideStatus;
   is_instant: boolean;
   offers_count: number;
@@ -99,13 +100,6 @@ type HourlyRequest = {
   pickup_date: string;
   pickup_time: string;
 
-  offers_count: number;
-  offers: TripOffer[];
-
-  vehicle_category: number;
-  vehicle_category_details: VehicleCategory;
-  vehicle_category_name: string;
-
   dropoff_address: string;
   dropoff_location: string;
   dropoff_date: string;
@@ -116,18 +110,19 @@ type HourlyRequest = {
   flight_number: string;
   name_to_hold: string;
 
+  distance: string;
+  distance_unit: string;
+  estimated_time: string;
+  recommended_price: string;
+
+  offers: TripOffer[];
+
   scheduled_date: string;
   scheduled_time: string;
 
   vehicle_category: number;
   vehicle_category_name: string;
-
   vehicle_category_details: VehicleCategory;
-
-  distance: string;
-  distance_unit: string;
-  estimated_time: string;
-  recommended_price: string;
 
   created_at: string;
   updated_at: string;
@@ -158,11 +153,12 @@ type HourlyRequestPayload = {
 type RideRequest = {
   id: number;
   book_id: string;
-
   request_type: "ride";
+
   status: RideStatus;
   is_instant: boolean;
   offers_count: number;
+  currency: string;
 
   comment: string;
 
@@ -188,7 +184,6 @@ type RideRequest = {
   name_to_hold: string | null;
 
   recommended_price: string;
-  offers_count: number;
   offers: TripOffer[];
 
   scheduled_date: string;
@@ -196,14 +191,13 @@ type RideRequest = {
 
   vehicle_category: number;
   vehicle_category_name: string;
-
   vehicle_category_details: VehicleCategory;
-  currency: string;
+
   created_at: string;
   updated_at: string;
 };
 
-type TripRequest = RideRequest & HourlyRequest & DeliveryRequest;
+type TripRequest = RideRequest | HourlyRequest | DeliveryRequest;
 
 type TripRequestResponse = ApiResponse & {
   count: number;

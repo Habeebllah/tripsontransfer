@@ -9,8 +9,13 @@ import BackButton from "@/components/ui/buttons/back-button";
 import BaseButton from "@/components/ui/buttons/base-button";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
 import { convertEstimatedTimeLine, formatDate } from "@/helpers/date";
+import {
+  isDeliveryTripOffer,
+  isHourlyTripOffer,
+  isTripOffer,
+} from "@/helpers/ride";
 import { StatusColorsMap } from "@/helpers/status";
-import { getFirstName } from "@/helpers/string";
+import { formatLabel, getFirstName } from "@/helpers/string";
 import { getCurrencySymbol } from "@/lib/currency";
 import { cn } from "@/lib/utils";
 import {
@@ -77,15 +82,6 @@ export default async function page({
     );
   }
 
-  const isRideOffer = (offer: TripOfferUnion): offer is TripOffer =>
-    (offer as TripOffer).vehicle_details !== undefined;
-
-  const isDeliveryOffer = (offer: TripOfferUnion): offer is DeliveryTripOffer =>
-    (offer as DeliveryTripOffer).offer_type === "delivery";
-
-  const isHourlyOffer = (offer: TripOfferUnion): offer is HourlyTripOffer =>
-    (offer as HourlyTripOffer).offer_type === "hourly";
-
   const {
     book_id,
     pickup,
@@ -108,35 +104,33 @@ export default async function page({
   } = rsp.body;
 
   const offer = offers[0];
-  console.log("🚀 ~ page ~ offer:", offer);
 
-  const vehicleInfo = isRideOffer(offer)
+  const vehicleInfo = isTripOffer(offer)
     ? offer.vehicle_details
-    : isDeliveryOffer(offer) || isHourlyOffer(offer)
+    : isDeliveryTripOffer(offer) || isHourlyTripOffer(offer)
       ? offer.vehicle_info
       : null;
-  console.log("🚀 ~ page ~ vehicleInfo:", vehicleInfo);
 
-  const driverInfo = isRideOffer(offer)
+  const driverInfo = isTripOffer(offer)
     ? {
         fullname: offer.driver_fullname,
         email: offer.driver_email,
         phone: offer.driver_phone,
         languages: offer.driver_languages,
       }
-    : isDeliveryOffer(offer) || isHourlyOffer(offer)
+    : isDeliveryTripOffer(offer) || isHourlyTripOffer(offer)
       ? offer.driver_info
       : null;
 
-  const primaryPicture = isRideOffer(offer)
+  const primaryPicture = isTripOffer(offer)
     ? offer.vehicle_pictures.find((pic) => pic.is_primary)
-    : isDeliveryOffer(offer) || isHourlyOffer(offer)
+    : isDeliveryTripOffer(offer) || isHourlyTripOffer(offer)
       ? offer.vehicle_info.pictures.find((pic) => pic.is_primary)
       : null;
 
-  const amenities = isRideOffer(offer)
+  const amenities = isTripOffer(offer)
     ? offer
-    : isDeliveryOffer(offer) || isHourlyOffer(offer)
+    : isDeliveryTripOffer(offer) || isHourlyTripOffer(offer)
       ? offer.vehicle_info.amenities?.details
       : {};
 
@@ -163,7 +157,7 @@ export default async function page({
                   ],
                 )}
               >
-                {status}
+                {formatLabel(status)}
               </Badge>
             </div>
           </div>
@@ -233,24 +227,28 @@ export default async function page({
                       <Luggage className="text-Grey-400 size-4" />
                       <span>{luggage}</span>
                     </li>
-                    <li className="flex items-center gap-2">
-                      <PlaneLanding className="text-Grey-400 size-4" />
-                      <span>{flight_number}</span>
-                    </li>
-                    <li className="flex items-center gap-2">
-                      <IdCard className="text-Grey-400 size-4" />
-                      <span>{name_to_hold ?? "-"}</span>
-                    </li>
-                    <li className="flex items-center gap-2">
-                      <Image
-                        src={"/svgs/chat.svg"}
-                        alt="chat icon"
-                        width={18}
-                        height={18}
-                        className="size-4"
-                      />
-                      <span>{comment ?? "-"}</span>
-                    </li>
+                    {flight_number.length > 0 && (
+                      <div className="flex-start gap-3">
+                        <PlaneLanding className="text-Grey-400 size-5" />
+
+                        <p>{flight_number ?? "-"}</p>
+                      </div>
+                    )}
+                    {name_to_hold.length > 0 && (
+                      <div className="flex-start gap-3">
+                        <IdCard className="text-Grey-400 size-5" />
+
+                        <p>{name_to_hold ?? "-"}</p>
+                      </div>
+                    )}
+
+                    {comment.length > 0 && (
+                      <div className="flex-start gap-3">
+                        <Image className="size-5" src={Chat} alt="chat seat" />
+
+                        <p>{comment || "-"}</p>
+                      </div>
+                    )}
                   </ul>
                   {status.toLocaleLowerCase() !== "cancelled" && (
                     <CancelAction

@@ -4,6 +4,7 @@ import User from "/public/svgs/user.svg";
 import BookAction from "./actions/book-action";
 import EmptyUI from "@/components/ui/empty-ui/empty-ui";
 import { OFFER_FEATURE_MAP, VEHICLES_OFFERS } from "@/mocks/constants";
+import { isDeliveryTripOffer, isHourlyTripOffer, isTripOffer } from "@/helpers/ride";
 
 export default function RenderingAvailableOffers({
   data,
@@ -11,19 +12,7 @@ export default function RenderingAvailableOffers({
   data: TripPageOffer;
 }) {
   const { offers, vehicle_category_details, currency } = data;
-  const isTripOffer = (offer: TripOfferUnion): offer is TripOffer =>
-    (offer as TripOffer).vehicle_details !== undefined;
-
-  function isDeliveryTripOffer(
-    offer: TripOfferUnion,
-  ): offer is DeliveryTripOffer {
-    return (offer as DeliveryTripOffer).offer_type === "delivery";
-  }
-
-  function isHourlyTripOffer(offer: TripOfferUnion): offer is HourlyTripOffer {
-    return (offer as HourlyTripOffer).offer_type === "hourly";
-  }
-
+  
   return (
     <div className="col-start w-full gap-4">
       {offers.length === 0 ? (
