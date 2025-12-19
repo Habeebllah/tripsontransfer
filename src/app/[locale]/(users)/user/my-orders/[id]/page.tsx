@@ -228,26 +228,28 @@ export default async function page({
                       <span>{luggage}</span>
                     </li>
                     {flight_number.length > 0 && (
-                      <div className="flex-start gap-3">
-                        <PlaneLanding className="text-Grey-400 size-5" />
-
-                        <p>{flight_number ?? "-"}</p>
-                      </div>
+                      <li className="flex items-center gap-2">
+                        <PlaneLanding className="text-Grey-400 size-4" />
+                        <span>{flight_number}</span>
+                      </li>
                     )}
                     {name_to_hold.length > 0 && (
-                      <div className="flex-start gap-3">
-                        <IdCard className="text-Grey-400 size-5" />
-
-                        <p>{name_to_hold ?? "-"}</p>
-                      </div>
+                      <li className="flex items-center gap-2">
+                        <IdCard className="text-Grey-400 size-4" />
+                        <span>{name_to_hold ?? "-"}</span>
+                      </li>
                     )}
-
                     {comment.length > 0 && (
-                      <div className="flex-start gap-3">
-                        <Image className="size-5" src={Chat} alt="chat seat" />
-
-                        <p>{comment || "-"}</p>
-                      </div>
+                      <li className="flex items-center gap-2">
+                        <Image
+                          src={"/svgs/chat.svg"}
+                          alt="chat icon"
+                          width={18}
+                          height={18}
+                          className="size-4"
+                        />
+                        <span>{comment ?? "-"}</span>
+                      </li>
                     )}
                   </ul>
                   {status.toLocaleLowerCase() !== "cancelled" && (
