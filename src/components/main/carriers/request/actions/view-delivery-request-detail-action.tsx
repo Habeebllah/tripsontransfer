@@ -58,7 +58,8 @@ export default function ViewDeliveryRequestDetailAction({
     package_type,
     comment,
     currency,
-    request_type
+    request_type,
+    id
   } = delivery_request;
 
   return (
@@ -195,7 +196,7 @@ export default function ViewDeliveryRequestDetailAction({
               {offer_price}
             </h3>
           </div>
-          {status === "pending" && <CancelOfferAction request_type={request_type} id={String(data.id)} />}
+          <CancelOfferAction request_type={request_type} id={String(id)} />
         </div>
       </DrawerContent>
     </Drawer>

@@ -22,11 +22,46 @@ export default function BookAction({
   data,
 }: {
   data: TripPageOffer;
-  offer: TripOffer;
+  offer: TripOfferUnion;
 }) {
-  console.log("🚀 ~ BookAction ~ data:", data)
-  const { id, currency } = data;
+  const { id, currency, request_type } = data;
   const [loading, setLoading] = useState(false);
+
+  const isTripOffer = (offer: TripOfferUnion): offer is TripOffer =>
+    (offer as TripOffer).vehicle_details !== undefined;
+
+  const isDeliveryTripOffer = (
+    offer: TripOfferUnion,
+  ): offer is DeliveryTripOffer =>
+    (offer as DeliveryTripOffer).vehicle_info !== undefined;
+
+  function isHourlyTripOffer(offer: TripOfferUnion): offer is HourlyTripOffer {
+    return (offer as HourlyTripOffer).offer_type === "hourly";
+  }
+
+  const vehiclePictures: VehiclePictureResponse[] = isTripOffer(offer)
+    ? offer.vehicle_pictures
+    : isDeliveryTripOffer(offer) || isHourlyTripOffer(offer)
+      ? offer.vehicle_info.pictures
+      : [];
+
+  const vehicleInfo = isTripOffer(offer)
+    ? offer.vehicle_details
+    : isDeliveryTripOffer(offer) || isHourlyTripOffer(offer)
+      ? offer.vehicle_info
+      : null;
+
+  const carrierInfo = isTripOffer(offer)
+    ? offer.carrier_id
+    : isDeliveryTripOffer(offer) || isHourlyTripOffer(offer)
+      ? offer.driver_info.carrier_id
+      : null;
+
+  const driverLanguages: string[] = isTripOffer(offer)
+    ? offer.driver_languages
+    : isDeliveryTripOffer(offer) || isHourlyTripOffer(offer)
+      ? offer.driver_info.languages
+      : [];
 
   const handleCheckout = async () => {
     setLoading(true);
@@ -37,8 +72,13 @@ export default function BookAction({
         body: JSON.stringify({
           amount: Number(offer.total_price),
           currency: currency.toLocaleLowerCase(),
-          description: `Trip payment - ${offer.carrier_vehicle_name}`,
+          description: `Trip payment - ${
+            isTripOffer(offer)
+              ? offer.carrier_vehicle_name
+              : offer.vehicle_info?.display_name
+          }`,
           offer_id: id,
+          request_type: request_type,
         }),
       });
 
@@ -47,7 +87,7 @@ export default function BookAction({
         window.location.href = data.url;
       } else {
         console.error(data);
-        showToast(`Failed to create checkout session: ${data.err}`, "error");
+        showToast(`Price too small`, "error");
       }
     } catch (err) {
       showToast(`Error: ${err}`, "error");
@@ -76,7 +116,7 @@ export default function BookAction({
         <div className="col-start h-[90vh] gap-5 overflow-y-auto p-3">
           <div className="w-full">
             <DynamicSwiper
-              data={offer.vehicle_pictures}
+              data={vehiclePictures}
               renderSlide={(image: VehiclePictureResponse) => (
                 <div className="relative mx-auto h-[273px] w-full md:w-[522px]">
                   <Image src={image.url} alt="Car image" fill />
@@ -107,7 +147,7 @@ export default function BookAction({
               Languages driver speaks
             </h3>
             <div className="flex-start gap-4">
-              {offer.driver_languages.map((lang, idx) => (
+              {driverLanguages.map((lang, idx) => (
                 <div className="flex-start gap-2" key={idx}>
                   <span className="text-sm font-medium md:text-base">
                     {getLanguageName(lang)}
@@ -133,71 +173,65 @@ export default function BookAction({
                 Carrier id
               </p>
               <p className="text-Grey-900 text-base font-bold md:text-lg">
-              {offer.carrier_id}
+                {carrierInfo}
               </p>
             </div>
           </div>
-          <div className="border-Grey-100 col-start w-full gap-2 rounded-xl border p-4">
-            <h3 className="text-Grey-900 text-xl font-semibold md:text-2xl">
-              Vehicle Info
-            </h3>
-            <div className="grid w-full grid-cols-2">
-              <p className="text-Grey-500 text-base font-medium md:text-lg">
-                Brand
-              </p>
-              <p className="text-Grey-900 text-base font-bold md:text-lg">
-                {offer.vehicle_details.brand}
-              </p>
+          {vehicleInfo && (
+            <div className="border-Grey-100 col-start w-full gap-2 rounded-xl border p-4">
+              <h3 className="text-Grey-900 text-xl font-semibold md:text-2xl">
+                Vehicle Info
+              </h3>
+              <div className="grid w-full grid-cols-2">
+                <p className="text-Grey-500 text-base font-medium md:text-lg">
+                  Brand
+                </p>
+                <p className="text-Grey-900 text-base font-bold md:text-lg">
+                  {vehicleInfo.brand}
+                </p>
+              </div>
+              <div className="grid w-full grid-cols-2">
+                <p className="text-Grey-500 text-base font-medium md:text-lg">
+                  Model
+                </p>
+                <p className="text-Grey-900 text-base font-bold md:text-lg">
+                  {vehicleInfo.model}
+                </p>
+              </div>
+              <div className="grid w-full grid-cols-2">
+                <p className="text-Grey-500 text-base font-medium md:text-lg">
+                  Passengers
+                </p>
+                <p className="text-Grey-900 text-base font-bold md:text-lg">
+                  {vehicleInfo.no_of_passengers}
+                </p>
+              </div>
+              <div className="grid w-full grid-cols-2">
+                <p className="text-Grey-500 text-base font-medium md:text-lg">
+                  Luggage
+                </p>
+                <p className="text-Grey-900 text-base font-bold md:text-lg">
+                  {vehicleInfo.no_of_luggage}
+                </p>
+              </div>
+              <div className="grid w-full grid-cols-2">
+                <p className="text-Grey-500 text-base font-medium md:text-lg">
+                  Year
+                </p>
+                <p className="text-Grey-900 text-base font-bold md:text-lg">
+                  {vehicleInfo.year || "N/A"}
+                </p>
+              </div>
+              <div className="grid w-full grid-cols-2">
+                <p className="text-Grey-500 text-base font-medium md:text-lg">
+                  Color
+                </p>
+                <p className="text-Grey-900 text-base font-bold capitalize md:text-lg">
+                  {vehicleInfo.color || "N/A"}
+                </p>
+              </div>
             </div>
-            <div className="grid w-full grid-cols-2">
-              <p className="text-Grey-500 text-base font-medium md:text-lg">
-                Model
-              </p>
-              <p className="text-Grey-900 text-base font-bold md:text-lg">
-                {offer.vehicle_details.model}
-              </p>
-            </div>
-            {/* <div className="grid w-full grid-cols-2">
-              <p className="text-Grey-500 text-base font-medium md:text-lg">
-                Class
-              </p>
-              <p className="text-Grey-900 text-base font-bold uppercase md:text-lg">
-                {offer.vehicle_details.}
-              </p>
-            </div> */}
-            <div className="grid w-full grid-cols-2">
-              <p className="text-Grey-500 text-base font-medium md:text-lg">
-                Passengers
-              </p>
-              <p className="text-Grey-900 text-base font-bold md:text-lg">
-                {offer.vehicle_details.no_of_passengers}
-              </p>
-            </div>
-            <div className="grid w-full grid-cols-2">
-              <p className="text-Grey-500 text-base font-medium md:text-lg">
-                Luggage
-              </p>
-              <p className="text-Grey-900 text-base font-bold md:text-lg">
-                {offer.vehicle_details.no_of_luggage}
-              </p>
-            </div>
-            <div className="grid w-full grid-cols-2">
-              <p className="text-Grey-500 text-base font-medium md:text-lg">
-                Year
-              </p>
-              <p className="text-Grey-900 text-base font-bold md:text-lg">
-                {offer.vehicle_details.year}
-              </p>
-            </div>
-            <div className="grid w-full grid-cols-2">
-              <p className="text-Grey-500 text-base font-medium md:text-lg">
-                Color
-              </p>
-              <p className="text-Grey-900 text-base font-bold capitalize md:text-lg">
-                {offer.vehicle_details.color}
-              </p>
-            </div>
-          </div>
+          )}
         </div>
         <div className="border-Grey-100 flex-between w-full border-t px-4 py-4">
           <h3 className="text-2xl font-bold md:text-4xl">

@@ -34,6 +34,7 @@ export default function ViewRequestDetailAction({
 }: {
   data: RideOfferDetail;
 }) {
+  console.log("🚀 ~ ViewRequestDetailAction ~ data:", data);
   const {
     ride_offer_request,
     carrier_vehicle_name,
@@ -66,7 +67,8 @@ export default function ViewRequestDetailAction({
     kids,
     comment,
     vehicle_category_name,
-    currency
+    currency,
+    id,
   } = ride_offer_request;
 
   return (
@@ -125,7 +127,7 @@ export default function ViewRequestDetailAction({
                 <p className="text-Grey-400 text-sm font-medium">Pickup</p>
                 <p className="text-sm font-normal md:text-base">{pickup}</p>
               </div>
-              <div className="text-Aqua-300 flex items-center gap-2 sm:gap-4 text-xs sm:text-sm font-semibold">
+              <div className="text-Aqua-300 flex items-center gap-2 text-xs font-semibold sm:gap-4 sm:text-sm">
                 <span className="flex-start gap-1">
                   <Map className="size-4" /> {distance}
                   {distance_unit}
@@ -164,16 +166,20 @@ export default function ViewRequestDetailAction({
 
             <p>Luggage {luggage ?? "-"}</p>
           </div>
-          <div className="flex-start gap-3">
-            <PlaneLanding className="text-Grey-400 size-5" />
+          {flight_number.length > 0 && (
+            <div className="flex-start gap-3">
+              <PlaneLanding className="text-Grey-400 size-5" />
 
-            <p>{flight_number ?? "-"}</p>
-          </div>
-          <div className="flex-start gap-3">
-            <Image className="size-5" src={Chat} alt="chat seat" />
+              <p>{flight_number ?? "-"}</p>
+            </div>
+          )}
+          {comment.length > 0 && (
+            <div className="flex-start gap-3">
+              <Image className="size-5" src={Chat} alt="chat seat" />
 
-            <p>{comment ?? "-"}</p>
-          </div>
+              <p>{comment ?? "-"}</p>
+            </div>
+          )}
 
           {/* New UI element */}
           {status === "pending" && (
@@ -242,9 +248,7 @@ export default function ViewRequestDetailAction({
               {offer_price}
             </h3>
           </div>
-          {status === "pending" && (
-            <CancelOfferAction request_type={"ride"} id={String(data.id)} />
-          )}
+          <CancelOfferAction request_type={"ride"} id={String(id)} />
         </div>
       </DrawerContent>
     </Drawer>

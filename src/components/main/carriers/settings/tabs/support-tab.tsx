@@ -1,4 +1,3 @@
-import SupportMap from "@/components/icons/support-map";
 import { socialLinks } from "@/components/main/footer/routes";
 import Image from "next/image";
 import Link from "next/link";
@@ -8,7 +7,7 @@ export default function SupportTab() {
     <div className="col-center gap-5 md:px-8">
       <h2 className="text-xl font-semibold text-black">Support</h2>
       <div className="col-start w-full gap-6">
-        <SupportMap />
+        
         <ul className="col-start gap-2">
           <li className="text-sm font-normal md:text-base">+1 431-334-2841</li>
           <li className="text-sm font-normal md:text-base">+1 437-871-0939</li>

@@ -197,8 +197,8 @@ export default async function RenderMyOrder({
                   <BaseButton
                     href={
                       order.status.toLocaleLowerCase() === "requesting_offers"
-                        ? `/user/offers/${order.id}`
-                        : `/user/my-orders/${order.id}`
+                        ? `/user/offers/${order.id}?request_type=${order.request_type}`
+                        : `/user/my-orders/${order.id}?request_type=${order.request_type}`
                     }
                     className="bg-Aqua-200! px-4 py-2 text-sm md:w-fit! md:px-8"
                   >
@@ -219,7 +219,7 @@ export default async function RenderMyOrder({
                       <div className="flex-start gap-1.5">
                         <User className="text-Grey-400 size-4" />
                         <span className="text-Grey-900 text-sm font-normal">
-                          {getFirstName(order.offers[0].driver_fullname)  ??
+                          {getFirstName(order.offers[0].driver_fullname) ??
                             order.offers[0].driver_email}
                         </span>
                       </div>

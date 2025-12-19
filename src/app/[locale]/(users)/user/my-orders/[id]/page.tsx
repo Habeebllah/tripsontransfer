@@ -13,7 +13,11 @@ import { StatusColorsMap } from "@/helpers/status";
 import { getFirstName } from "@/helpers/string";
 import { getCurrencySymbol } from "@/lib/currency";
 import { cn } from "@/lib/utils";
-import { OFFER_FEATURE_MAP, requestTypeMap, VEHICLES_OFFERS } from "@/mocks/constants";
+import {
+  OFFER_FEATURE_MAP,
+  requestTypeMap,
+  VEHICLES_OFFERS,
+} from "@/mocks/constants";
 import { getSingleTripRequestsApi } from "@/services/apis/ride.api";
 import {
   Calendar,
@@ -36,11 +40,14 @@ export const metadata: Metadata = {
 
 export default async function page({
   params,
+  searchParams,
 }: {
   params: Promise<{ id: string }>;
+  searchParams: Promise<{ request_type: OriginalRequestType }>;
 }) {
   const { id } = await params;
-  const rsp = await getSingleTripRequestsApi(id);
+  const { request_type } = await searchParams;
+  const rsp = await getSingleTripRequestsApi(id, request_type);
 
   if (!rsp.ok) {
     const code = rsp.body.code;
@@ -70,11 +77,23 @@ export default async function page({
     );
   }
 
+  const isRideOffer = (offer: TripOfferUnion): offer is TripOffer =>
+    (offer as TripOffer).vehicle_details !== undefined;
+
+  const isDeliveryOffer = (offer: TripOfferUnion): offer is DeliveryTripOffer =>
+    (offer as DeliveryTripOffer).offer_type === "delivery";
+
+  const isHourlyOffer = (offer: TripOfferUnion): offer is HourlyTripOffer =>
+    (offer as HourlyTripOffer).offer_type === "hourly";
+
   const {
     book_id,
     pickup,
     dropoff,
+    pickup_address,
+    dropoff_address,
     pickup_date,
+    date,
     status,
     adults,
     luggage,
@@ -86,14 +105,40 @@ export default async function page({
     currency,
     distance_unit,
     offers,
-    request_type
   } = rsp.body;
 
   const offer = offers[0];
+  console.log("🚀 ~ page ~ offer:", offer);
 
-  const primaryPicture = offer.vehicle_pictures.find(
-    (picture) => picture.is_primary,
-  );
+  const vehicleInfo = isRideOffer(offer)
+    ? offer.vehicle_details
+    : isDeliveryOffer(offer) || isHourlyOffer(offer)
+      ? offer.vehicle_info
+      : null;
+  console.log("🚀 ~ page ~ vehicleInfo:", vehicleInfo);
+
+  const driverInfo = isRideOffer(offer)
+    ? {
+        fullname: offer.driver_fullname,
+        email: offer.driver_email,
+        phone: offer.driver_phone,
+        languages: offer.driver_languages,
+      }
+    : isDeliveryOffer(offer) || isHourlyOffer(offer)
+      ? offer.driver_info
+      : null;
+
+  const primaryPicture = isRideOffer(offer)
+    ? offer.vehicle_pictures.find((pic) => pic.is_primary)
+    : isDeliveryOffer(offer) || isHourlyOffer(offer)
+      ? offer.vehicle_info.pictures.find((pic) => pic.is_primary)
+      : null;
+
+  const amenities = isRideOffer(offer)
+    ? offer
+    : isDeliveryOffer(offer) || isHourlyOffer(offer)
+      ? offer.vehicle_info.amenities?.details
+      : {};
 
   return (
     <main>
@@ -138,13 +183,13 @@ export default async function page({
                         <div className="col-start gap-1">
                           <span className="text-Grey-400 text-sm">Pickup</span>
                           <p className="max-w-[300px] md:text-base">
-                            {pickup || "N/A"}
+                            {(pickup ?? pickup_address) || "N/A"}
                           </p>
                         </div>
                       </div>
                     </div>
                     <MoveDown className="absolute top-[35%] -left-2 size-8" />
-                    {dropoff && (
+                    {(dropoff ?? dropoff_address) && (
                       <div className="flex-start mt-5 gap-3">
                         <div className="col-start gap-2">
                           <div className="bg-Primary-900 size-4 rounded-full" />
@@ -154,7 +199,9 @@ export default async function page({
                             <span className="text-Grey-400 text-sm">
                               Drop-off
                             </span>
-                            <p className="md:text-base">{dropoff || "N/A"}</p>
+                            <p className="md:text-base">
+                              {(dropoff ?? dropoff_address) || "N/A"}
+                            </p>
                           </div>
                         </div>
                       </div>
@@ -163,7 +210,7 @@ export default async function page({
                   <ul className="col-start text-Grey-900 gap-2 text-sm font-medium">
                     <li className="flex items-center gap-2">
                       <Calendar className="text-Grey-400 size-4" />
-                      <span>{formatDate(pickup_date)}</span>
+                      <span>{formatDate(pickup_date ?? date)}</span>
                     </li>
                     <li className="flex items-center gap-2">
                       <GuageIcon />
@@ -180,7 +227,7 @@ export default async function page({
                     </li>
                     <li className="flex items-center gap-2">
                       <Users className="text-Grey-400 size-4" />
-                      <span>{adults} Adults</span>
+                      <span>Adults {adults}</span>
                     </li>
                     <li className="flex items-center gap-2">
                       <Luggage className="text-Grey-400 size-4" />
@@ -295,14 +342,16 @@ export default async function page({
                     className="flex-center border-Grey-100 text-Grey-900 gap-2 rounded-full border px-3 py-2 text-sm font-medium md:text-base"
                   >
                     <User className="text-Grey-400 size-5" />
-                    {getFirstName(offer.driver_fullname) ?? offer.driver_email}
+                    {driverInfo?.fullname
+                      ? getFirstName(driverInfo.fullname)
+                      : (driverInfo?.email ?? "-")}
                   </button>
                   <button
                     type="button"
                     className="flex-center border-Grey-100 text-Grey-900 gap-2 rounded-full border px-3 py-2 text-sm font-medium md:text-base"
                   >
                     <Phone className="text-Grey-400 size-5" />
-                    {offer.driver_phone ?? "-"}
+                    {driverInfo?.phone ?? "-"}
                   </button>
                   <StartChat
                     offer_id={offer.id}
@@ -332,7 +381,7 @@ export default async function page({
                     <h3 className="text-Grey-500 flex-start gap-5 text-base font-medium md:text-lg">
                       <span>License Plate</span>{" "}
                       <span className="text-Grey-900 text-lg font-bold md:text-xl">
-                        {offer.vehicle_details.plate_number ?? "-"}
+                        {vehicleInfo?.plate_number ?? "-"}
                       </span>
                     </h3>
                   </div>
@@ -343,7 +392,7 @@ export default async function page({
                         Brand
                       </p>
                       <p className="text-Grey-900 text-base font-bold md:text-lg">
-                        {offer.vehicle_details.brand ?? "-"}
+                        {vehicleInfo?.brand ?? "-"}
                       </p>
                     </div>
                     <div className="grid w-full grid-cols-2">
@@ -351,7 +400,7 @@ export default async function page({
                         Model
                       </p>
                       <p className="text-Grey-900 text-base font-bold md:text-lg">
-                        {offer.vehicle_details.model ?? "-"}
+                        {vehicleInfo?.model ?? "-"}
                       </p>
                     </div>
                     {/* <div className="grid w-full grid-cols-2">
@@ -367,7 +416,7 @@ export default async function page({
                         Passengers
                       </p>
                       <p className="text-Grey-900 text-base font-bold md:text-lg">
-                        {offer.vehicle_details.no_of_passengers ?? "-"}
+                        {vehicleInfo?.no_of_passengers ?? "-"}
                       </p>
                     </div>
                     <div className="grid w-full grid-cols-2">
@@ -375,7 +424,7 @@ export default async function page({
                         Luggage
                       </p>
                       <p className="text-Grey-900 text-base font-bold md:text-lg">
-                        {offer.vehicle_details.no_of_luggage ?? "-"}
+                        {vehicleInfo?.no_of_luggage ?? "-"}
                       </p>
                     </div>
                     <div className="grid w-full grid-cols-2">
@@ -383,7 +432,7 @@ export default async function page({
                         Year
                       </p>
                       <p className="text-Grey-900 text-base font-bold md:text-lg">
-                        {offer.vehicle_details.year ?? "-"}
+                        {vehicleInfo?.year ?? "-"}
                       </p>
                     </div>
                     <div className="grid w-full grid-cols-2">
@@ -391,7 +440,7 @@ export default async function page({
                         Color
                       </p>
                       <p className="text-Grey-900 text-base font-bold capitalize md:text-lg">
-                        {offer.vehicle_details.color ?? "-"}
+                        {vehicleInfo?.color ?? "-"}
                       </p>
                     </div>
                     <div className="grid w-full grid-cols-2">
@@ -401,7 +450,7 @@ export default async function page({
                       <div className="flex flex-wrap gap-3">
                         {VEHICLES_OFFERS.filter((feature) => {
                           const backendField = OFFER_FEATURE_MAP[feature.value];
-                          return offer[backendField] === true;
+                          return amenities?.[backendField] === true;
                         }).map((feature, idx) => (
                           <Image
                             key={idx}

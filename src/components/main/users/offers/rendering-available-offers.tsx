@@ -11,6 +11,18 @@ export default function RenderingAvailableOffers({
   data: TripPageOffer;
 }) {
   const { offers, vehicle_category_details, currency } = data;
+  const isTripOffer = (offer: TripOfferUnion): offer is TripOffer =>
+    (offer as TripOffer).vehicle_details !== undefined;
+
+  function isDeliveryTripOffer(
+    offer: TripOfferUnion,
+  ): offer is DeliveryTripOffer {
+    return (offer as DeliveryTripOffer).offer_type === "delivery";
+  }
+
+  function isHourlyTripOffer(offer: TripOfferUnion): offer is HourlyTripOffer {
+    return (offer as HourlyTripOffer).offer_type === "hourly";
+  }
 
   return (
     <div className="col-start w-full gap-4">
@@ -20,9 +32,31 @@ export default function RenderingAvailableOffers({
         </div>
       ) : (
         offers.map((offer) => {
-          const primaryPicture = offer.vehicle_pictures.find(
-            (picture) => picture.is_primary,
-          );
+          const primaryPicture =
+            isDeliveryTripOffer(offer) || isHourlyTripOffer(offer)
+              ? offer.vehicle_info.pictures.find((p) => p.is_primary)
+              : offer.vehicle_pictures.find((p) => p.is_primary);
+
+          const vehicleName =
+            isDeliveryTripOffer(offer) || isHourlyTripOffer(offer)
+              ? offer.vehicle_info.display_name
+              : offer.carrier_vehicle_name;
+
+          const passengers =
+            isDeliveryTripOffer(offer) || isHourlyTripOffer(offer)
+              ? offer.vehicle_info.no_of_passengers
+              : offer.vehicle_details.no_of_passengers;
+
+          const luggage =
+            isDeliveryTripOffer(offer) || isHourlyTripOffer(offer)
+              ? offer.vehicle_info.no_of_luggage
+              : offer.vehicle_details.no_of_luggage;
+
+          const amenitiesDetails = isTripOffer(offer)
+            ? offer
+            : isDeliveryTripOffer(offer) || isHourlyTripOffer(offer)
+              ? offer.vehicle_info.amenities?.details
+              : {};
           return (
             <div
               key={offer.id}
@@ -38,21 +72,21 @@ export default function RenderingAvailableOffers({
                 </div>
                 <div className="col-start gap-2 px-4 py-4 md:px-0">
                   <h3 className="text-base font-semibold">
-                    {offer.carrier_vehicle_name}
+                    {vehicleName ?? "N/A"}
                   </h3>
                   <div className="flex-start gap-2 text-sm font-bold md:text-base">
                     <h5 className="text-lg md:text-xl">
                       {vehicle_category_details.name}
                     </h5>
                     <Image src={User} alt="passengers" />
-                    <span>x {offer.vehicle_details.no_of_passengers}</span>
+                    <span>x {passengers}</span>
                     <Image src={BriefCase} alt="icon" />
-                    <span>x {offer.vehicle_details.no_of_luggage}</span>
+                    <span>x {luggage}</span>
                   </div>
                   <div className="flex-start gap-3">
                     {VEHICLES_OFFERS.filter((feature) => {
                       const backendField = OFFER_FEATURE_MAP[feature.value];
-                      return offer[backendField] === true;
+                      return amenitiesDetails?.[backendField] === true;
                     }).map((feature, idx) => (
                       <Image
                         key={idx}

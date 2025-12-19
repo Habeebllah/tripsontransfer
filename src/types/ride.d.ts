@@ -28,6 +28,9 @@ type DeliveryRequest = {
   distance_unit: string;
   estimated_time: string;
   recommended_price: string;
+  vehicle_category: number;
+  vehicle_category_details: VehicleCategory;
+  vehicle_category_name: string;
 
   time: string;
   scheduled_time: string;
@@ -98,6 +101,10 @@ type HourlyRequest = {
 
   offers_count: number;
   offers: TripOffer[];
+
+  vehicle_category: number;
+  vehicle_category_details: VehicleCategory;
+  vehicle_category_name: string;
 
   dropoff_address: string;
   dropoff_location: string;
@@ -425,8 +432,90 @@ type VehiclePictureResponse = {
   url: string;
 };
 
+type DeliveryVehicleInfo = {
+  id: number;
+  brand: string;
+  model: string;
+  year: string;
+  color: string;
+  display_name: string;
+  plate_number: string;
+  no_of_passengers: number;
+  no_of_luggage: number;
+  primary_picture: string;
+  pictures: VehiclePictureResponse[];
+  amenities?: {
+    list: string[];
+    details: Record<string, boolean>;
+  };
+  status: string;
+};
+
+type DeliveryTripOffer = {
+  id: number;
+  offer_type: "delivery";
+
+  offer_price: string;
+  offer_validity: string;
+  total_price: string;
+  status: RideStatus;
+
+  comment: string | null;
+
+  estimated_pickup_time: string | null;
+  estimated_delivery_time: string | null;
+
+  driver_info: {
+    id: number;
+    carrier_id: string;
+    fullname: string;
+    email: string;
+    phone: string;
+    languages: string[];
+    profile_picture: string | null;
+  };
+
+  delivery_request: DeliveryRequest;
+
+  vehicle_info: DeliveryVehicleInfo;
+
+  created_at: string;
+  updated_at: string;
+};
+
+type HourlyTripOffer = {
+  id: number;
+  offer_type: "hourly";
+
+  offer_price: string;
+  offer_price_per_hour: string;
+  offer_validity: string;
+  total_price: string;
+  status: RideStatus;
+
+  comment: string | null;
+
+  driver_info: {
+    id: number;
+    carrier_id: string;
+    fullname: string;
+    email: string;
+    phone: string;
+    languages: string[];
+    profile_picture: string | null;
+  };
+
+  hourly_request: HourlyRequest;
+
+  vehicle_info: DeliveryVehicleInfo;
+
+  created_at: string;
+  updated_at: string;
+};
+
 type TripOffer = {
   id: number;
+  offer_type: "ride";
   carrier_id: string;
   driver: number;
   driver_email: string;
@@ -464,6 +553,8 @@ type TripOffer = {
   updated_at: string;
 };
 
+type TripOfferUnion = TripOffer | DeliveryTripOffer | HourlyTripOffer;
+
 type TripPageOffer = {
   id: number;
   book_id: string;
@@ -471,8 +562,12 @@ type TripPageOffer = {
 
   pickup: string;
   dropoff: string;
+  pickup_address: string;
+  dropoff_address: string;
   pickup_date: string;
   pickup_time: string;
+  date: string;
+  time: string;
   dropoff_date: string;
   dropoff_time: string;
 
@@ -497,7 +592,9 @@ type TripPageOffer = {
   estimated_time: string;
 
   offers_count: number;
-  offers: TripOffer[];
+  offers: TripOfferUnion[];
+  package_type: string;
+  pickup_address: string;
 
   currency: string;
 
@@ -577,12 +674,7 @@ type TipResponse = {
   payment_reference: string;
   gateway_transaction_id: string;
   gateway_name: string;
-  status:
-    | "pending"
-    | "succeeded"
-    | "processing"
-    | "requires_action"
-    | "failed";
+  status: "pending" | "succeeded" | "processing" | "requires_action" | "failed";
   status_display: string;
   message: string;
   request_details: string;

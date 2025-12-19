@@ -24,8 +24,12 @@ export default function TripInfo({ data }: TripInfoProps) {
   const {
     pickup,
     dropoff,
+    pickup_address,
+    dropoff_address,
     pickup_date,
     pickup_time,
+    date,
+    time,
     vehicle_category_name,
     vehicle_category_details,
     flight_number,
@@ -51,12 +55,14 @@ export default function TripInfo({ data }: TripInfoProps) {
             <div className="flex items-center gap-3">
               <div className="col-start gap-1">
                 <span className="text-Grey-400 text-sm">Pickup</span>
-                <p className="max-w-[300px] md:text-base">{pickup || "-"}</p>
+                <p className="max-w-[300px] md:text-base">
+                  {(pickup ?? pickup_address) || "-"}
+                </p>
               </div>
             </div>
           </div>
           <MoveDown className="absolute top-[35%] -left-2 size-8" />
-          {dropoff && (
+          {(dropoff ?? dropoff_address) && (
             <div className="flex-start mt-5 gap-3">
               <div className="col-start gap-2">
                 <div className="bg-Primary-900 size-4 rounded-full" />
@@ -64,7 +70,9 @@ export default function TripInfo({ data }: TripInfoProps) {
               <div className="flex items-center gap-3">
                 <div className="col-start gap-1">
                   <span className="text-Grey-400 text-sm">Drop-off</span>
-                  <p className="md:text-base">{dropoff || "-"}</p>
+                  <p className="md:text-base">
+                    {(dropoff ?? dropoff_address) || "-"}
+                  </p>
                 </div>
               </div>
             </div>
@@ -94,10 +102,10 @@ export default function TripInfo({ data }: TripInfoProps) {
           <div className="flex-start gap-3">
             <Calendar className="text-Grey-400 size-5" />
             <p>
-              {pickup_date
-                ? format(new Date(pickup_date), "dd MMM yyyy")
+              {(pickup_date ?? date)
+                ? format(new Date(pickup_date ?? date), "dd MMM yyyy")
                 : "N/A"}{" "}
-              {pickup_time}
+              {pickup_time??time}
             </p>
           </div>
           <div className="flex-start gap-3">
