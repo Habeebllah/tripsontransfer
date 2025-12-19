@@ -34,7 +34,6 @@ export default async function RootLayout({ children, params }: LayoutProps) {
   const { locale } = await params;
   const { resources } = await initTranslations(locale, i18nNamespaces);
   const user = await getUserApi();
-  console.log("🚀 ~ RootLayout ~ user:", user);
 
   return (
     <html>
