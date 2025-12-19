@@ -1,20 +1,23 @@
 import AdditionalInfo from "@/components/main/users/my-orders/additional-info";
 import BookingInfo from "@/components/main/users/my-orders/booking-info";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
+import { getCurrencyFromCookie } from "@/lib/currency-cookie";
+import { CURRENCIES } from "@/mocks/constants";
 import { getAllVehicleCategoriesApi } from "@/services/apis/ride.api";
 import { Metadata } from "next";
-import { use } from "react";
 
 export const metadata: Metadata = {
   title: "My Booking",
 };
 
-export default function Page(props: {
+export default async function page(props: {
   searchParams: Promise<{ tab: RideTab }>;
 }) {
-  const { tab } = use(props.searchParams);
+  const { tab } = await props.searchParams;
   const currentTab = tab || "ride";
-  const rsp = use(getAllVehicleCategoriesApi());
+  const currencyCode = await getCurrencyFromCookie();
+  const currency = currencyCode ? CURRENCIES[currencyCode] : CURRENCIES.USD;
+  const rsp = await getAllVehicleCategoriesApi(currency.code);
 
   return (
     <main className="container py-8">
