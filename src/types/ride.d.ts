@@ -87,6 +87,7 @@ type HourlyRequest = {
   status: RideStatus;
   is_instant: boolean;
   offers_count: number;
+  passenger: number;
   currency: string;
 
   comment: string;
