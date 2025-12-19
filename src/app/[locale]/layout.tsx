@@ -34,6 +34,7 @@ export default async function RootLayout({ children, params }: LayoutProps) {
   const { locale } = await params;
   const { resources } = await initTranslations(locale, i18nNamespaces);
   const user = await getUserApi();
+  console.log("🚀 ~ RootLayout ~ user:", user);
 
   return (
     <html>
@@ -47,7 +48,10 @@ export default async function RootLayout({ children, params }: LayoutProps) {
             clientId={process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID as string}
           >
             <ApplicationProvider>
-              <AuthProvider initialUser={user.body as UserProfile} authenticated={user.ok}>
+              <AuthProvider
+                initialUser={user.ok ? user.body.data : null}
+                authenticated={user.ok}
+              >
                 <MapProvider>
                   <NextTopLoader showSpinner={false} />
                   {children}

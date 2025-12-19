@@ -123,3 +123,8 @@ type UserProfile = {
   profile_created_at: string;
   profile_updated_at: string;
 };
+
+type UserProfileResponse = ApiResponse & {
+  message: string;
+  data: UserProfile;
+};
