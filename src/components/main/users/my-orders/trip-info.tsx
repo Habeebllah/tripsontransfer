@@ -105,7 +105,7 @@ export default function TripInfo({ data }: TripInfoProps) {
               {(pickup_date ?? date)
                 ? format(new Date(pickup_date ?? date), "dd MMM yyyy")
                 : "N/A"}{" "}
-              {pickup_time??time}
+              {pickup_time ?? time}
             </p>
           </div>
           <div className="flex-start gap-3">
@@ -136,22 +136,28 @@ export default function TripInfo({ data }: TripInfoProps) {
 
             <p>Luggage {luggage}</p>
           </div>
-          <div className="flex-start gap-3">
-            <PlaneLanding className="text-Grey-400 size-5" />
+          {flight_number.length > 0 && (
+            <div className="flex-start gap-3">
+              <PlaneLanding className="text-Grey-400 size-5" />
 
-            <p>{flight_number ?? "-"}</p>
-          </div>
-          <div className="flex-start gap-3">
-            <IdCard className="text-Grey-400 size-5" />
+              <p>{flight_number ?? "-"}</p>
+            </div>
+          )}
+          {name_to_hold.length > 0 && (
+            <div className="flex-start gap-3">
+              <IdCard className="text-Grey-400 size-5" />
 
-            <p>{name_to_hold ?? "-"}</p>
-          </div>
+              <p>{name_to_hold ?? "-"}</p>
+            </div>
+          )}
 
-          <div className="flex-start gap-3">
-            <Image className="size-5" src={Chat} alt="chat seat" />
+          {comment.length > 0 && (
+            <div className="flex-start gap-3">
+              <Image className="size-5" src={Chat} alt="chat seat" />
 
-            <p>{comment || "-"}</p>
-          </div>
+              <p>{comment || "-"}</p>
+            </div>
+          )}
         </div>
       </div>
     </div>
