@@ -1,5 +1,7 @@
 "use client";
 
+import { persistCurrency } from "@/lib/actions/set-currency.action.";
+import { CURRENCY_COOKIE_KEY } from "@/lib/currency";
 import { CURRENCIES } from "@/mocks/constants";
 import { createContext, use, useState, ReactNode, useEffect } from "react";
 
@@ -94,7 +96,7 @@ export function ApplicationProvider({ children }: { children: ReactNode }) {
 
       EG: "EGP",
       ET: "ETB",
-      EU: "EUR", 
+      EU: "EUR",
 
       FJ: "FJD",
       FK: "FKP",
@@ -161,8 +163,15 @@ export function ApplicationProvider({ children }: { children: ReactNode }) {
       ZW: "ZWL",
     };
 
+    const hasCookie = document.cookie.includes(CURRENCY_COOKIE_KEY);
+    if (hasCookie) return;
+
     const code = countryToCurrency[userInfo.country];
-    if (code) setCurrency(CURRENCIES[code]);
+    if (!code) return;
+
+    const currency = CURRENCIES[code];
+    setCurrency(currency);
+    persistCurrency(currency.code as CurrencyCode);
   }, [userInfo]);
 
   useEffect(() => {

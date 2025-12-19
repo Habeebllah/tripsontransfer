@@ -6,13 +6,14 @@ import {
   DialogContent,
   DialogHeader,
   DialogTitle,
-  DialogClose,
 } from "@/components/ui/dialog";
 import { useState, useEffect } from "react";
 import { useApplication } from "@/context/application-context";
-import { Search, Check, ChevronDown } from "lucide-react";
+import { Search, Check, ChevronDown, Loader2 } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { CURRENCY_LIST } from "@/mocks/constants";
+import { persistCurrency } from "@/lib/actions/set-currency.action.";
+import { useRouter } from "next/navigation";
 
 const allCurrencies: CurrencyType[] = CURRENCY_LIST;
 
@@ -20,6 +21,9 @@ export default function CurrencyModal() {
   const { t } = useTranslation();
   const { currency, setCurrency } = useApplication();
   const [searchTerm, setSearchTerm] = useState("");
+  const [isOpen, setIsOpen] = useState(false);
+  const [isChanging, setIsChanging] = useState(false);
+  const router = useRouter();
   const initialCurrencyToShow = 10;
   const [filteredCurrencies, setFilteredCurrencies] = useState<CurrencyType[]>(
     allCurrencies.slice(0, initialCurrencyToShow),
@@ -35,13 +39,26 @@ export default function CurrencyModal() {
     );
   }, [searchTerm]);
 
-  const handleCurrencyChange = (selectedCurrency: CurrencyType) => {
-    setCurrency(selectedCurrency);
+  const handleCurrencyChange = async (selectedCurrency: CurrencyType) => {
+    setIsChanging(true);
+    try {
+      setCurrency(selectedCurrency);
+      await persistCurrency(selectedCurrency.code as CurrencyCode);
+      router.refresh();
+      setIsOpen(false);
+    } catch (error) {
+      console.log("🚀 ~ handleCurrencyChange ~ error:", error);
+    } finally {
+      setIsChanging(false);
+    }
   };
 
   return (
-    <Dialog>
-      <DialogTrigger className="flex-center text-sm font-semibold sm:text-base">
+    <Dialog open={isOpen} onOpenChange={setIsOpen}>
+      <DialogTrigger
+        onClick={() => setIsOpen(true)}
+        className="flex-center text-sm font-semibold sm:text-base"
+      >
         <span>{currency.symbol}</span> <ChevronDown className="size-4" />
       </DialogTrigger>
       <DialogContent
@@ -53,6 +70,11 @@ export default function CurrencyModal() {
             {t("header_currency_title")}
           </DialogTitle>
         </DialogHeader>
+        {isChanging && (
+          <div className="flex w-full items-center justify-end px-4">
+            <Loader2 className="text-Aqua-300 animate-spin" />
+          </div>
+        )}
         <div className="relative w-full p-5">
           <Search className="text-muted-foreground absolute top-8 left-8 h-4 w-4" />
           <input
@@ -68,8 +90,10 @@ export default function CurrencyModal() {
         </div>
         <div className="w-full p-5 pt-0">
           {filteredCurrencies.map((c) => (
-            <DialogClose
+            <button
+              type="button"
               key={c.code}
+              disabled={isChanging}
               className="flex-between w-full cursor-pointer rounded-lg p-2"
               onClick={() => handleCurrencyChange(c)}
             >
@@ -79,7 +103,7 @@ export default function CurrencyModal() {
                 <span>{c.name}</span>
               </div>
               {currency.code === c.code && <Check className="h-4 w-4" />}
-            </DialogClose>
+            </button>
           ))}
         </div>
       </DialogContent>

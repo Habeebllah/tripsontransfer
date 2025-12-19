@@ -82,19 +82,19 @@ export default function AuthModal() {
         </h3>
       </div>
     ) : step === "email" || step === "phone" ? (
-      <div className="flex-start gap-3">
-        <button
-          onClick={() => {
-            setStep("choose");
-            resetStep();
-          }}
-        >
-          <ChevronLeft />
-          <h2 className="text-Grey-900 text-xl font-medium md:text-2xl">
-            {t("auth_modal_title")}
-          </h2>
-        </button>
-      </div>
+      <button
+        type="button"
+        onClick={() => {
+          setStep("choose");
+          resetStep();
+        }}
+        className="flex-start gap-3"
+      >
+        <ChevronLeft />
+        <h2 className="text-Grey-900 text-xl font-medium md:text-2xl">
+          {t("auth_modal_title")}
+        </h2>
+      </button>
     ) : (
       <button
         onClick={() => {
@@ -112,7 +112,7 @@ export default function AuthModal() {
         aria-describedby={undefined}
         className="max-h-[98vh] overflow-x-hidden overflow-y-auto"
       >
-        <DialogHeader className="pb-2">
+        <DialogHeader className="pb-2 text-start!">
           <DialogTitle>{title}</DialogTitle>
         </DialogHeader>
         <div className="w-full">

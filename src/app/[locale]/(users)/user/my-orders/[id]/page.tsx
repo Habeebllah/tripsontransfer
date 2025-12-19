@@ -1,3 +1,4 @@
+import DownIcon from "@/components/icons/down-icon";
 import StartChat from "@/components/main/carriers/rides/actions/start-chat";
 import DistanceIcon from "@/components/main/icons/distance-icon";
 import GuageIcon from "@/components/main/icons/guage-icon";
@@ -29,7 +30,6 @@ import {
   Download,
   IdCard,
   Luggage,
-  MoveDown,
   Phone,
   PlaneLanding,
   TriangleAlert,
@@ -172,7 +172,9 @@ export default async function page({
                 <div className="w-full space-y-4 px-4 pb-5">
                   <div className="relative w-full">
                     <div className="flex-start gap-3">
-                      <div className="bg-Grey-900 size-4 rounded-full" />
+                      <div className="flex-center bg-Aqua-300 size-6 rounded-full text-xs font-bold text-white">
+                        A
+                      </div>
                       <div className="flex items-center gap-3">
                         <div className="col-start gap-1">
                           <span className="text-Grey-400 text-sm">Pickup</span>
@@ -182,11 +184,15 @@ export default async function page({
                         </div>
                       </div>
                     </div>
-                    <MoveDown className="absolute top-[35%] -left-2 size-8" />
+                    <div className="bg-Aqua-300 relative ml-2 h-10 w-0.5">
+                      <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
+                    </div>
                     {(dropoff ?? dropoff_address) && (
                       <div className="flex-start mt-5 gap-3">
                         <div className="col-start gap-2">
-                          <div className="bg-Primary-900 size-4 rounded-full" />
+                          <div className="flex-center bg-Primary-300 size-6 rounded-full text-xs font-bold text-white">
+                            B
+                          </div>
                         </div>
                         <div className="flex items-center gap-3">
                           <div className="col-start gap-1">

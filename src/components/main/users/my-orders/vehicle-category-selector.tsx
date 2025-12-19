@@ -4,6 +4,7 @@ import User from "/public/svgs/user.svg";
 import { cn } from "@/lib/utils";
 import { useFetchVehicleCategory } from "./hooks/use-fetch-vehicle-category";
 import { useApplication } from "@/context/application-context";
+import { getCurrencySymbol } from "@/lib/currency";
 
 export default function VehicleCategorySelector({
   vehicleCategories,
@@ -21,19 +22,24 @@ export default function VehicleCategorySelector({
 
   // Filter by selected currency
   let filteredVehicleCategories = vehicleCategories.filter(
-    (category) => category.currency === currency.code
+    (category) => category.currency === currency.code,
   );
-  
+
   // Fallback to USD if none found
   if (filteredVehicleCategories.length === 0) {
     filteredVehicleCategories = vehicleCategories.filter(
-      (category) => category.currency === "USD"
+      (category) => category.currency === "USD",
     );
   }
 
   return (
     <div className="col-start w-full">
-      <label htmlFor="select_vehicle_type" className="text-sm md:text-base font-semibold">Select Vehicle type</label>
+      <label
+        htmlFor="select_vehicle_type"
+        className="text-sm font-semibold md:text-base"
+      >
+        Select Vehicle type
+      </label>
       {/* { Mobile } */}
       <div className="w-full md:hidden">
         <div className="flex size-full items-start gap-5 overflow-x-auto whitespace-nowrap md:hidden">
@@ -41,13 +47,19 @@ export default function VehicleCategorySelector({
             <div
               key={category.id}
               className={cn(
-                "col-start bg-Grey-10 min-w-[120px] cursor-pointer gap-2 rounded-lg border py-2",
+                "col-start bg-Grey-10 relative min-w-[120px] cursor-pointer gap-2 rounded-lg border py-2",
                 vehicleCategory?.name === category.name
                   ? "border-Primary-800 ring-Primary-800 ring-1"
                   : "border-Grey-10",
               )}
               onClick={() => handleVehicleSelect(category)}
             >
+              <div className="flex w-full items-center justify-end px-3">
+                <span className="text-Primary-300 text-sm md:text-base">
+                  {getCurrencySymbol(category.currency as CurrencyCode) ??
+                    "USD"}
+                </span>
+              </div>
               <div className="col-center w-full gap-3 px-3">
                 <Image
                   src={`/images/cars/${category.name.toLocaleLowerCase()}.png`}
@@ -73,18 +85,21 @@ export default function VehicleCategorySelector({
 
       {/* { Desktop } */}
       <div className="hidden w-full md:block">
-        <div className="hidden grid-cols-2 xl:grid-cols-3 gap-3 md:grid">
+        <div className="hidden grid-cols-2 gap-3 md:grid xl:grid-cols-3">
           {filteredVehicleCategories.map((category) => (
             <div
               key={category.id}
               className={cn(
-                "col-start bg-Grey-10 cursor-pointer gap-2 rounded-lg border py-2",
+                "col-start bg-Grey-10 relative cursor-pointer gap-2 rounded-lg border py-2",
                 vehicleCategory?.name === category.name
                   ? "border-Primary-800 ring-Primary-800 ring-1"
                   : "border-Grey-10",
               )}
               onClick={() => handleVehicleSelect(category)}
             >
+              <span className="text-Primary-300 absolute top-2 right-2 text-sm md:text-base">
+                {getCurrencySymbol(category.currency as CurrencyCode) ?? "USD"}
+              </span>
               <div className="flex-start w-full gap-3 px-3">
                 <Image
                   src={`/images/cars/${category.name.toLocaleLowerCase()}.png`}

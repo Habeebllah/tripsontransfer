@@ -130,7 +130,7 @@ export default function AccountInfoForm() {
       </div>
       <AutocompleteInputField
         icon={"/svgs/location.svg"}
-        label={"Residence Address"}
+        label={"Residential Address"}
         placeholder={"search address"}
         name="residentialAddress"
         register={register("residentialAddress")}

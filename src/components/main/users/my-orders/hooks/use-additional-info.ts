@@ -9,7 +9,6 @@ import {
   createRidesRequestAction,
   createRideHourlyRequestAction,
 } from "@/lib/actions/ride.action";
-import { useRideDuration } from "./use-ride-duration";
 import { handleSuccess } from "@/helpers/status";
 import {
   getDistanceUnit,
@@ -55,16 +54,9 @@ export default function useAdditionalInfo({
     distance,
     resetBookingProvider,
     isInstant,
+    duration,
   } = useBooking();
   const { currency } = useApplication();
-
-  const { estimatedArrival, estimatedMinutes } = useRideDuration(
-    pickupDate,
-    pickupTime,
-    distance,
-    rideEndsDate,
-    rideEndsTime,
-  );
 
   useEffect(() => {
     setValue("flightNumber", flightNumber);
@@ -123,7 +115,7 @@ export default function useAdditionalInfo({
           name_to_hold: data.nameOnSign || "",
           comment: data.additionalComment || "",
           distance: kilometers || 0,
-          estimated_time: `${estimatedArrival} (${estimatedMinutes}m)`,
+          estimated_time: duration,
           distance_unit: getDistanceUnit(distance) || "km",
           currency: currency.code as CurrencyCode,
         };
@@ -164,7 +156,7 @@ export default function useAdditionalInfo({
           pickup_time: pickupTime,
           dropoff_date: rideEndsDate,
           dropoff_time: rideEndsTime,
-          duration_hours: `${estimatedArrival} (${estimatedMinutes}m)`,
+          duration_hours: duration,
           adults: adults,
           kids: kids.infant + kids.convertible + kids.booster,
           luggage: luggage,
@@ -173,7 +165,7 @@ export default function useAdditionalInfo({
           name_to_hold: data.nameOnSign || "",
           comment: data.additionalComment || "",
           distance: kilometers || 0,
-          estimated_time: `${estimatedArrival} (${estimatedMinutes}m)`,
+          estimated_time: duration,
           distance_unit: getDistanceUnit(distance) || "km",
           currency: currency.code as CurrencyCode,
         };
