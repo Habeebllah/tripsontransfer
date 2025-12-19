@@ -7,14 +7,12 @@ import BriefCase from "/public/svgs/briefcase.svg";
 import { format } from "date-fns";
 import Chat from "/public/svgs/chat.svg";
 import Edit from "/public/svgs/edit.svg";
-import { useRideDuration } from "./hooks/use-ride-duration";
 import KidSeat from "/public/svgs/kid-seat.svg";
 import { Calendar, Luggage, MoveDown, Users } from "lucide-react";
 import { useRouter } from "next/navigation";
 import GuageIcon from "../../icons/guage-icon";
 import DistanceIcon from "../../icons/distance-icon";
 import DistanceFormatUI from "./distance-format-ui";
-import { formatMinutes } from "@/helpers/date";
 
 type BookingInfoProps = {
   showOtherInfo?: boolean;
@@ -35,17 +33,8 @@ export default function BookingInfo({
     pickupTime,
     kids,
     comment,
-    rideEndsDate,
-    rideEndsTime,
+    duration,
   } = useBooking();
-
-  const { estimatedArrival, estimatedMinutes } = useRideDuration(
-    pickupDate,
-    pickupTime,
-    distance,
-    rideEndsDate,
-    rideEndsTime,
-  );
 
   const vehicleDetails = {
     name: vehicleCategory.name ?? "",
@@ -126,12 +115,7 @@ export default function BookingInfo({
           </div>
           <div className="flex-start gap-3">
             <GuageIcon />
-            <p>
-              Estimated arrival {estimatedArrival}
-              {estimatedArrival && estimatedMinutes !== null
-                ? ` (${formatMinutes(estimatedMinutes ?? 0)})`
-                : ""}
-            </p>
+            <p>Estimated arrival {duration}</p>
           </div>
           <div className="flex-start gap-3">
             <DistanceIcon />

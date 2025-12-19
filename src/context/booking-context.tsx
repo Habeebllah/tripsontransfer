@@ -44,6 +44,7 @@ interface BookingContextType {
   nameOnSign: string;
   additionalComment: string;
   distance: string;
+  duration: string;
   isInstant: boolean;
   setFrom: (from: string) => void;
   setTo: (to: string) => void;
@@ -63,6 +64,8 @@ interface BookingContextType {
   setNameOnSign: (nameOnSign: string) => void;
   setAdditionalComment: (additionalComment: string) => void;
   setDistance: (distance: string) => void;
+  setDuration: (duration: string) => void;
+
   setIsInstant: (state: boolean) => void;
   resetBookingProvider: () => void;
 
@@ -108,6 +111,7 @@ export const BookingProvider = ({
             nameOnSign: parsedData.nameOnSign || "",
             additionalComment: parsedData.additionalComment || "",
             distance: parsedData.distance || "",
+            duration: parsedData.duration || "",
           };
         } catch (error) {
           console.error(
@@ -139,6 +143,7 @@ export const BookingProvider = ({
       nameOnSign: "",
       additionalComment: "",
       distance: DUMMYDISTANCE,
+      duration: "",
       isInstant: false,
     };
   };
@@ -177,6 +182,7 @@ export const BookingProvider = ({
     initialBookingState.additionalComment,
   );
   const [distance, setDistance] = useState(initialBookingState.distance);
+  const [duration, setDuration] = useState(initialBookingState.duration);
   const [isInstant, setIsInstant] = useState(false);
 
   const resetBookingProvider = () => {
@@ -202,6 +208,7 @@ export const BookingProvider = ({
       setNameOnSign(defaultState.nameOnSign);
       setAdditionalComment(defaultState.additionalComment);
       setDistance(defaultState.distance);
+      setDuration(defaultState.duration);
     }
   };
 
@@ -227,6 +234,7 @@ export const BookingProvider = ({
           nameOnSign,
           additionalComment,
           distance,
+          duration,
         };
         localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(dataToStore));
         console.log("Booking data saved to localStorage:", dataToStore);
@@ -253,6 +261,7 @@ export const BookingProvider = ({
     nameOnSign,
     additionalComment,
     distance,
+    duration,
   ]);
 
   const value: BookingContextType = {
@@ -291,7 +300,9 @@ export const BookingProvider = ({
     setNameOnSign,
     setAdditionalComment,
     distance,
+    duration,
     setDistance,
+    setDuration,
     resetBookingProvider,
     isInstant,
     setIsInstant,

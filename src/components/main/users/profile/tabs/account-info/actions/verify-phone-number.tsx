@@ -47,7 +47,7 @@ export default function VerifyPhoneNumber({
         aria-describedby={undefined}
         className="max-h-[98vh] overflow-x-hidden overflow-y-auto"
       >
-        <DialogHeader className="pb-2">
+        <DialogHeader className="pb-2 text-start!">
           <DialogTitle className="text-start!">Verify Phone number</DialogTitle>
         </DialogHeader>
         <div className="relative z-10 w-full space-y-8">
