@@ -42,7 +42,7 @@ export default function ViewHourlyRequestDetailAction({
     offer_price,
     offer_validity,
     created_at,
-    status
+    status,
   } = data;
 
   const { timeLeft, formatCountDownTime } = useTimeLeft(
@@ -65,7 +65,8 @@ export default function ViewHourlyRequestDetailAction({
     comment,
     vehicle_category_name,
     currency,
-    request_type
+    request_type,
+    id
   } = hourly_request;
 
   return (
@@ -126,7 +127,7 @@ export default function ViewHourlyRequestDetailAction({
                   {pickup_address}
                 </p>
               </div>
-              <div className="text-Aqua-300 flex items-center gap-2 sm:gap-4 text-xs sm:text-sm font-semibold">
+              <div className="text-Aqua-300 flex items-center gap-2 text-xs font-semibold sm:gap-4 sm:text-sm">
                 <span className="flex-start gap-1">
                   <Clock4 className="size-3 sm:size-4" />{" "}
                   {convertEstimatedTimeLine(duration_hours ?? "")}
@@ -163,19 +164,23 @@ export default function ViewHourlyRequestDetailAction({
 
             <p>Luggage {luggage ?? "-"}</p>
           </div>
-          <div className="flex-start gap-3">
-            <PlaneLanding className="text-Grey-400 size-5" />
+          {flight_number.length > 0 && (
+            <div className="flex-start gap-3">
+              <PlaneLanding className="text-Grey-400 size-5" />
 
-            <p>{flight_number ?? "-"}</p>
-          </div>
-          <div className="flex-start gap-3">
-            <Image className="size-5" src={Chat} alt="chat seat" />
+              <p>{flight_number ?? "-"}</p>
+            </div>
+          )}
+          {comment.length > 0 && (
+            <div className="flex-start gap-3">
+              <Image className="size-5" src={Chat} alt="chat seat" />
 
-            <p>{comment ?? "-"}</p>
-          </div>
+              <p>{comment ?? "-"}</p>
+            </div>
+          )}
 
           {/* New UI element */}
-         {status === "pending" && (
+          {status === "pending" && (
             <div className="bg-Aqua-0 border-Aqua-25 w-full rounded-lg border p-3">
               <p className="text-Aqua-300 text-sm font-semibold">
                 Expires in {formatCountDownTime(timeLeft)}
@@ -241,7 +246,11 @@ export default function ViewHourlyRequestDetailAction({
               {offer_price}
             </h3>
           </div>
-         {status === "pending" && <CancelOfferAction request_type={request_type} id={String(data.id)} />}
+            <CancelOfferAction
+              request_type={request_type}
+              id={String(id)}
+              />
+              
         </div>
       </DrawerContent>
     </Drawer>

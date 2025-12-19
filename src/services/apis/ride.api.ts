@@ -47,8 +47,17 @@ export const getAllTripRequestsApi = async () => {
   return Api.get<TripRequestResponse>("/ride/passenger/requests/", true);
 };
 
-export const getSingleTripRequestsApi = async (id: string) => {
-  return Api.get<TripPageOffer>(`/ride/passenger/requests/${id}/`, true);
+export const getSingleTripRequestsApi = async (
+  id: string,
+  request_type?: OriginalRequestType,
+) => {
+  let reqUrl = `/ride/passenger/requests/${id}/`;
+
+  if (request_type) {
+    reqUrl += `?request_type=${encodeURIComponent(request_type)}`;
+  }
+
+  return Api.get<TripPageOffer>(reqUrl, true);
 };
 
 export const getAllAvailableRidesOfferApi = async (id: string) => {

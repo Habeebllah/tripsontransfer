@@ -2,6 +2,7 @@ import Image from "next/image";
 import NetworkErrorIcon from "/public/svgs/reload.svg";
 import ReloadButton from "./reload-button";
 import { getErrorMessage } from "@/utils/error";
+import { stripHtml } from "@/helpers/string";
 
 export default function ErrorUI({
   code,
@@ -24,7 +25,7 @@ export default function ErrorUI({
 
         <div className="mb-6 space-y-2 text-center">
           <h3 className="text-lg font-semibold">
-            {message ? message : errMsg}
+            {message ? stripHtml(message) : errMsg}
           </h3>
           <p className="text-Grey-600 text-sm">
             {code === 500 || code === 502

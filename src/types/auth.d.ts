@@ -103,7 +103,7 @@ type GoogleToken = {
   expires_date: number;
 };
 
-type UserProfile =  {
+type UserProfile = {
   id: number;
   email: string;
   fullname: string;
@@ -111,6 +111,8 @@ type UserProfile =  {
   profile_picture?: string | null;
   emailverified: boolean;
   phoneverification: boolean;
+  passenger_profile_completed: boolean;
+  carrier_profile_completed: boolean;
   is_driver: boolean;
   is_passenger: boolean;
   is_business: boolean;

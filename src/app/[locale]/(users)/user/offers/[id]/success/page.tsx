@@ -24,16 +24,17 @@ export default async function page({
   params: Promise<{ id: string }>;
   searchParams: Promise<{
     session_id: string;
+    request_type: OriginalRequestType;
   }>;
 }) {
   const { id } = await params;
-  const { session_id } = await searchParams;
+  const { session_id, request_type } = await searchParams;
 
-  const rsp = await getSingleTripRequestsApi(id);
+  const rsp = await getSingleTripRequestsApi(id, request_type);
   const session = await stripe.checkout.sessions.retrieve(session_id, {
     expand: ["payment_intent"],
   });
-  const paymentData= session.payment_intent as Stripe.PaymentIntent
+  const paymentData = session.payment_intent as Stripe.PaymentIntent;
 
   if (!rsp.ok) {
     const code = rsp.body.code;
@@ -80,7 +81,7 @@ export default async function page({
           <div className="border-Grey-50 w-full max-w-[720px] rounded-lg border">
             <div className="flex-between border-Grey-100 w-full border-b px-4 py-3">
               <span className="text-sm font-normal sm:text-base">
-                Reservation Number: <strong>{data.book_id}</strong>
+                Book id: <strong>{data.book_id}</strong>
               </span>
               <Badge
                 className={cn(
@@ -102,10 +103,6 @@ export default async function page({
                     {data.vehicle_category_details.name} (
                     {data.vehicle_category_details.no_of_passengers} passengers,{" "}
                     {data.vehicle_category_details.no_of_bags} bags)
-                  </li>
-                  <li className="text-sm font-normal md:text-base">
-                    <strong>Car Model: </strong>
-                    {data.offers.map((offer) => offer.carrier_vehicle_name)}
                   </li>
                 </ul>
               </div>
@@ -171,7 +168,9 @@ export default async function page({
               </div>
             </div>
           </div>
-          <BaseButton href="/user/my-orders" className="max-w-[720px]">Done</BaseButton>
+          <BaseButton href="/user/my-orders" className="max-w-[720px]">
+            Done
+          </BaseButton>
         </div>
       </div>
     </main>

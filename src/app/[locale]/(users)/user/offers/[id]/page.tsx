@@ -15,11 +15,14 @@ export const metadata: Metadata = {
 
 export default async function page({
   params,
+  searchParams,
 }: {
   params: Promise<{ id: string }>;
+  searchParams: Promise<{ request_type: OriginalRequestType }>;
 }) {
   const { id } = await params;
-  const rsp = await getSingleTripRequestsApi(id);
+  const { request_type } = await searchParams;
+  const rsp = await getSingleTripRequestsApi(id, request_type);
 
   if (!rsp.ok) {
     const code = rsp.body.code;
