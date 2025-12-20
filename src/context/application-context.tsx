@@ -35,6 +35,20 @@ export function ApplicationProvider({ children }: { children: ReactNode }) {
   const [userInfo, setUserInfo] = useState<UserInfo | null>(null);
 
   useEffect(() => {
+    const match = document.cookie
+      .split("; ")
+      .find((row) => row.startsWith(`${CURRENCY_COOKIE_KEY}=`));
+
+    if (!match) return;
+
+    const code = match.split("=")[1] as CurrencyCode;
+
+    if (code in CURRENCIES) {
+      setCurrency(CURRENCIES[code]);
+    }
+  }, []);
+
+  useEffect(() => {
     fetch("https://ipinfo.io/json")
       .then((response) => response.json())
       .then((data) => {
@@ -163,7 +177,9 @@ export function ApplicationProvider({ children }: { children: ReactNode }) {
       ZW: "ZWL",
     };
 
-    const hasCookie = document.cookie.includes(CURRENCY_COOKIE_KEY);
+    const hasCookie = document.cookie
+      .split("; ")
+      .find((row) => row.startsWith(`${CURRENCY_COOKIE_KEY}=`));
     if (hasCookie) return;
 
     const code = countryToCurrency[userInfo.country];

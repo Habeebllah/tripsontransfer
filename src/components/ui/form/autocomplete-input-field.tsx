@@ -129,7 +129,7 @@ export default function AutocompleteInputField<
             setShowSuggestionsList(false);
             setIsAddressConfirmed(false);
           }}
-          className="absolute top-[50px] right-3 -translate-y-1/2 text-Grey-700 hover:text-Grey-900"
+          className="bg-Grey-10 text-Grey-700 hover:text-Grey-900 absolute top-[50px] right-0 <h-10></h-10> w-12 flex-center -translate-y-1/2"
         >
           <X className="size-4 md:size-6" />
         </button>
