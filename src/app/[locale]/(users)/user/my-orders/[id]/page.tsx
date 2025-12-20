@@ -183,11 +183,11 @@ export default async function page({
                         </div>
                       </div>
                     </div>
-                    <div className="bg-Aqua-300 relative ml-2 h-10 w-0.5">
+                    <div className="bg-Aqua-300 relative ml-2 h-14 w-0.5">
                       <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
                     </div>
                     {(dropoff ?? dropoff_address) && (
-                      <div className="flex-start mt-5 gap-3">
+                      <div className="flex-start gap-3">
                         <div className="col-start gap-2">
                           <div className="flex-center bg-Primary-300 size-6 rounded-full text-xs font-bold text-white">
                             B
@@ -332,7 +332,7 @@ export default async function page({
               {/* {status.toLocaleLowerCase() === "confirmed" && (
                 <PickUpModal data={rsp.body} />
               )} */}
-              {status.toLocaleLowerCase() === "in_progress" && (
+              {status.toLocaleLowerCase() === "completed" && (
                 <InProgressModal data={rsp.body} />
               )}
               <div className="col-start border-Grey-100 w-full gap-5 rounded-xl border bg-white">
@@ -483,7 +483,7 @@ export default async function page({
                     <h2 className="text-Grey-900 text-base font-semibold">
                       Billing
                     </h2>
-                    {["confirmed", "in-progress", "completed"].includes(
+                    {["confirmed", "in_progress", "completed"].includes(
                       status.toLocaleLowerCase(),
                     ) && (
                       <span className="text-Green-400 text-sm font-semibold md:text-base">
@@ -521,7 +521,7 @@ export default async function page({
                     </BaseButton>
                   </div>
                 </div>
-                {["confirmed", "in-progress", "completed"].includes(
+                {["confirmed", "in_progress", "completed"].includes(
                   status.toLocaleLowerCase(),
                 ) && (
                   <div className="col-start border-Grey-100 w-full gap-5 rounded-xl border bg-white">

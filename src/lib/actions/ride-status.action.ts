@@ -40,11 +40,8 @@ export const completeTripRequestAction = async (
   id: string,
   body: StarTripPayload,
 ) => {
-  console.log("🚀 ~ completeTripRequestAction ~ id:", id);
-  console.log("🚀 ~ completeTripRequestAction ~ body:", body);
   try {
     const rsp = await completeTripRequestApi(id, body);
-    console.log("🚀 ~ completeTripRequestAction ~ rsp:", rsp);
 
     if (!rsp.ok) {
       return {

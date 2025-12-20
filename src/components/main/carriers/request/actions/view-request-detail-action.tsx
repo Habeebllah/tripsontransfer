@@ -247,7 +247,9 @@ export default function ViewRequestDetailAction({
               {offer_price}
             </h3>
           </div>
-          <CancelOfferAction request_type={"ride"} id={String(id)} />
+          {status !== "withdrawn" && (
+            <CancelOfferAction request_type={"ride"} id={String(id)} />
+          )}
         </div>
       </DrawerContent>
     </Drawer>
