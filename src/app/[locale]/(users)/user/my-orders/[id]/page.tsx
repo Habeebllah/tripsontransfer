@@ -4,7 +4,6 @@ import DistanceIcon from "@/components/main/icons/distance-icon";
 import GuageIcon from "@/components/main/icons/guage-icon";
 import CancelledModal from "@/components/main/users/my-orders/modals/cancelled-modal";
 import InProgressModal from "@/components/main/users/my-orders/modals/in-progress-modal";
-import CancelAction from "@/components/main/users/offers/actions/cancel-action";
 import { Badge } from "@/components/ui/badge";
 import BackButton from "@/components/ui/buttons/back-button";
 import BaseButton from "@/components/ui/buttons/base-button";
@@ -258,14 +257,14 @@ export default async function page({
                       </li>
                     )}
                   </ul>
-                  {status.toLocaleLowerCase() !== "cancelled" && (
+                  {/* {status.toLocaleLowerCase() !== "cancelled" && (
                     <CancelAction
                       title="Cancel this trip"
                       className="border-Grey-100 flex-center text-Red-100 w-full gap-3 rounded-xl border bg-white px-3 py-3 text-xs font-medium sm:px-5 sm:text-sm"
                       data={rsp.body}
                       showIcon={false}
                     />
-                  )}
+                  )} */}
                 </div>
               </div>
               <div className="col-start border-Grey-100 w-full gap-5 rounded-xl border bg-white">
@@ -334,7 +333,7 @@ export default async function page({
                 <PickUpModal data={rsp.body} />
               )} */}
               {status.toLocaleLowerCase() === "in-progress" && (
-                <InProgressModal id={id} />
+                <InProgressModal data={rsp.body} />
               )}
               <div className="col-start border-Grey-100 w-full gap-5 rounded-xl border bg-white">
                 <div className="border-Grey-50 w-full border-b px-4 py-2">
