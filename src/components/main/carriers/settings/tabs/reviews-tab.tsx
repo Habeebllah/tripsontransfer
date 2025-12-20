@@ -6,7 +6,6 @@ import { Star } from "lucide-react";
 
 export default async function ReviewsTab() {
   const rsp = await getDriverFeedbacksApi();
-  console.log("🚀 ~ ReviewsTab ~ rsp:", rsp)
 
   if (!rsp.ok) {
     const code = rsp.body.code;
@@ -27,7 +26,6 @@ export default async function ReviewsTab() {
   }
 
   const reviews = rsp.body.results;
-  console.log("🚀 ~ ReviewsTab ~ reviews:", reviews);
 
   return (
     <div className="col-center gap-5">

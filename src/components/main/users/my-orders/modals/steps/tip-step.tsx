@@ -7,7 +7,6 @@ import {
   DialogTitle,
   DialogTrigger,
 } from "@/components/ui/dialog";
-import { useApplication } from "@/context/application-context";
 import {
   isDeliveryTripOffer,
   isHourlyTripOffer,
@@ -28,7 +27,7 @@ type StepProps = {
 };
 
 export default function TipStep({ data }: StepProps) {
-  const { offers, id, request_type } = data;
+  const { offers, id, request_type, currency } = data;
   const offer = offers[0];
   const driverInfo = isTripOffer(offer)
     ? {
@@ -42,7 +41,6 @@ export default function TipStep({ data }: StepProps) {
       : null;
 
   const [tipAmount, setTipAmount] = useState<number | null>(null);
-  const { currency } = useApplication();
   const [loading, setLoading] = useState(false);
 
   const handleTip = async () => {
@@ -54,7 +52,7 @@ export default function TipStep({ data }: StepProps) {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           amount: Number(tipAmount),
-          currency: currency.code,
+          currency: currency,
           description: `Tip Payment for trip with ${
             driverInfo ? getFirstName(driverInfo.fullname) : "Driver"
           }`,
@@ -100,7 +98,7 @@ export default function TipStep({ data }: StepProps) {
 
           <div className="border-Grey-200 focus-within:border-Aqua-300 focus-within:ring-Aqua-200 flex w-full items-center rounded-lg border px-3 py-3 transition focus-within:ring-1">
             <span className="text-Grey-700 mr-2 text-sm font-medium">
-              {getCurrencySymbol(currency.code as CurrencyCode)}
+              {getCurrencySymbol(currency as CurrencyCode)}
             </span>
 
             <input
@@ -145,7 +143,7 @@ export default function TipStep({ data }: StepProps) {
                   </h4>
                 </div>
                 <h3 className="text-Grey-900 text-2xl font-medium md:text-3xl">
-                  {getCurrencySymbol(currency.code as CurrencyCode)}
+                  {getCurrencySymbol(currency as CurrencyCode)}
                   {tipAmount}
                 </h3>
               </div>

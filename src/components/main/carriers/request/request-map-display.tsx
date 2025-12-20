@@ -31,7 +31,7 @@ const DirectionsRendererComponent = ({
   to?: string;
 }) => {
   const [routes, setRoutes] = useState<google.maps.DirectionsRoute[]>([]);
-  console.log("🚀 ~ DirectionsRendererComponent ~ routes:", routes);
+  console.log("🚀 ~ DirectionsRendererComponent ~ routes:", routes)
 
   useEffect(() => {
     if (!directionsService || !directionsRenderer || !map) return;

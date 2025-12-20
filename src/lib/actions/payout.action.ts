@@ -3,10 +3,8 @@
 import { createPayoutApi } from "@/services/apis/payout.api";
 
 export const createPayoutAction = async (body: CreatePayoutPayload) => {
-  console.log("🚀 ~ createPayoutAction ~ body:", body)
   try {
     const rsp = await createPayoutApi(body);
-    console.log("🚀 ~ createPayoutAction ~ rsp:", rsp)
 
     if (!rsp.ok) {
       return {
