@@ -66,7 +66,7 @@ export default function ViewHourlyRequestDetailAction({
     vehicle_category_name,
     currency,
     request_type,
-    id
+    id,
   } = hourly_request;
 
   return (
@@ -246,11 +246,9 @@ export default function ViewHourlyRequestDetailAction({
               {offer_price}
             </h3>
           </div>
-            <CancelOfferAction
-              request_type={request_type}
-              id={String(id)}
-              />
-              
+          {status !== "withdrawn" && (
+            <CancelOfferAction request_type={request_type} id={String(id)} />
+          )}
         </div>
       </DrawerContent>
     </Drawer>

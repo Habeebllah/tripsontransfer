@@ -57,11 +57,11 @@ export default function TripInfo({ data }: TripInfoProps) {
               </div>
             </div>
           </div>
-          <div className="bg-Aqua-300 relative ml-2 h-10 w-0.5">
+          <div className="bg-Aqua-300 relative ml-2 h-14 w-0.5">
             <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
           </div>
           {(dropoff ?? dropoff_address) && (
-            <div className="flex-start mt-5 gap-3">
+            <div className="flex-start gap-3">
               <div className="flex-center bg-Primary-300 size-6 rounded-full text-xs font-bold text-white">
                 B
               </div>

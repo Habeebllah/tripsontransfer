@@ -51,7 +51,7 @@ export default async function RenderMyOrder({
       return true;
     }
     if (status === "active") {
-      return ["pending", "requesting_offers"].includes(
+      return ["in_progress", "confirmed", "requesting_offers"].includes(
         order.status.toLowerCase(),
       );
     }
@@ -127,9 +127,7 @@ export default async function RenderMyOrder({
                       <div className="flex items-center gap-3">
                         <div className="col-start gap-1">
                           <span className="text-Grey-400 text-sm">Pickup</span>
-                          <p className="md:text-base">
-                            {pickupText || "N/A"}
-                          </p>
+                          <p className="md:text-base">{pickupText || "N/A"}</p>
                         </div>
                       </div>
                     </div>
