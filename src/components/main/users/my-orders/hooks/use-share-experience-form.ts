@@ -4,7 +4,7 @@ import { ShareExperienceSchema, ShareExperienceSchemaType } from "../schemas";
 import { useState } from "react";
 import { showToast } from "@/lib/toast";
 import {
-  completeTripRequestAction,
+  passengerConfirmCompletedTripRequestAction,
   tripFeedbackRequestAction,
 } from "@/lib/actions/ride-status.action";
 import { handleError, handleSuccess } from "@/helpers/status";
@@ -31,7 +31,32 @@ export default function useShareExperienceForm({
       },
     });
 
-  const handleCompleteTrip = async () => {
+  // const handleCompleteTrip = async () => {
+  //   if (!data.id) {
+  //     showToast("Trip ID is missing.", "error");
+  //     return;
+  //   }
+
+  //   try {
+  //     setIsCompletingTrip(true);
+  //     const rsp = await completeTripRequestAction(String(data.id), {
+  //       request_type: data.request_type,
+  //     });
+  //     if (rsp?.error) {
+  //       handleError(rsp?.message);
+  //     } else {
+  //       handleSuccess(rsp.message);
+  //       setStep("rate");
+  //       refresh();
+  //     }
+  //   } catch {
+  //     showToast("Something went wrong", "error");
+  //   } finally {
+  //     setIsCompletingTrip(false);
+  //   }
+  // };
+
+  const handleCompleteConfirmTrip = async () => {
     if (!data.id) {
       showToast("Trip ID is missing.", "error");
       return;
@@ -39,9 +64,12 @@ export default function useShareExperienceForm({
 
     try {
       setIsCompletingTrip(true);
-      const rsp = await completeTripRequestAction(String(data.id), {
-        request_type: data.request_type,
-      });
+      const rsp = await passengerConfirmCompletedTripRequestAction(
+        String(data.id),
+        {
+          request_type: data.request_type,
+        },
+      );
       if (rsp?.error) {
         handleError(rsp?.message);
       } else {
@@ -89,7 +117,7 @@ export default function useShareExperienceForm({
     setIsModalOpen,
     setStep,
     step,
-    handleCompleteTrip,
+    handleCompleteConfirmTrip,
     isCompletingTrip,
   };
 }

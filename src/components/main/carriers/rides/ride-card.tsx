@@ -3,11 +3,12 @@ import { Badge } from "@/components/ui/badge";
 import BaseButton from "@/components/ui/buttons/base-button";
 import { StatusColorsMap } from "@/helpers/status";
 import { cn } from "@/lib/utils";
-import { Calendar, Clock4, Map, Phone, User } from "lucide-react";
+import { Calendar, Clock4, Map, Phone } from "lucide-react";
 import { convertEstimatedTimeLine, formatDate } from "@/helpers/date";
 import { getCurrencySymbol } from "@/lib/currency";
 import { getFirstName } from "@/helpers/string";
 import StartChat from "./actions/start-chat";
+import GetUserName from "../../header/get-user-name";
 
 const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
   const {
@@ -110,7 +111,10 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
       <div className="w-full px-5 py-4">
         <div className="bg-Grey-10 border-Grey-50 mt-6 flex w-full items-center justify-between rounded-lg border p-4">
           <div className="flex flex-col items-start gap-1.5 sm:flex-row">
-            <User className="text-Grey-400 size-4" />
+            <GetUserName
+              fullName={passenger_fullname}
+              className="bg-Aqua-300! size-10 text-white"
+            />
             <span className="col-start">
               <span className="text-Grey-400 text-xs font-medium">
                 Passenger Name

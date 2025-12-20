@@ -40,6 +40,8 @@ export default function InProgressModal({ data }: { data: TripPageOffer }) {
     control,
     step,
     setStep,
+    handleCompleteConfirmTrip,
+    isCompletingTrip,
   } = useShareExperienceForm({ data });
   const { isSubmitting } = formState;
 
@@ -60,7 +62,7 @@ export default function InProgressModal({ data }: { data: TripPageOffer }) {
   const renderSteps = () => {
     switch (step) {
       case "confirm":
-        return <ConfirmFinalStopStep setStep={setStep} />;
+        return <ConfirmFinalStopStep isCompletingTrip={isCompletingTrip} handleCompleteConfirmTrip={handleCompleteConfirmTrip} />;
       case "rate":
         return (
           <form onSubmit={onSubmit} className="col-center w-full gap-6 text-sm">

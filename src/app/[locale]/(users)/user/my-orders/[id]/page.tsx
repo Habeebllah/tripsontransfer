@@ -1,9 +1,11 @@
 import DownIcon from "@/components/icons/down-icon";
 import StartChat from "@/components/main/carriers/rides/actions/start-chat";
+import GetUserName from "@/components/main/header/get-user-name";
 import DistanceIcon from "@/components/main/icons/distance-icon";
 import GuageIcon from "@/components/main/icons/guage-icon";
 import CancelledModal from "@/components/main/users/my-orders/modals/cancelled-modal";
 import InProgressModal from "@/components/main/users/my-orders/modals/in-progress-modal";
+import PickUpModal from "@/components/main/users/my-orders/modals/pickup-modal";
 import { Badge } from "@/components/ui/badge";
 import BackButton from "@/components/ui/buttons/back-button";
 import BaseButton from "@/components/ui/buttons/base-button";
@@ -32,7 +34,6 @@ import {
   Phone,
   PlaneLanding,
   TriangleAlert,
-  User,
   Users,
 } from "lucide-react";
 import { Metadata } from "next";
@@ -329,9 +330,9 @@ export default async function page({
             {/* DRIVER INFO */}
             <div className="col-start w-full gap-5">
               {status.toLocaleLowerCase() === "cancelled" && <CancelledModal />}
-              {/* {status.toLocaleLowerCase() === "confirmed" && (
+              {status.toLocaleLowerCase() === "in_progress" && (
                 <PickUpModal data={rsp.body} />
-              )} */}
+              )}
               {status.toLocaleLowerCase() === "completed" && (
                 <InProgressModal data={rsp.body} />
               )}
@@ -341,31 +342,35 @@ export default async function page({
                     Driver Details
                   </h2>
                 </div>
-                <div className="flex w-full flex-wrap gap-4 px-4 pb-5">
-                  <button
-                    type="button"
-                    className="flex-center border-Grey-100 text-Grey-900 gap-2 rounded-full border px-3 py-2 text-sm font-medium md:text-base"
-                  >
-                    <User className="text-Grey-400 size-5" />
-                    {driverInfo?.fullname
-                      ? getFirstName(driverInfo.fullname)
-                      : (driverInfo?.email ?? "-")}
-                  </button>
-                  <button
-                    type="button"
-                    className="flex-center border-Grey-100 text-Grey-900 gap-2 rounded-full border px-3 py-2 text-sm font-medium md:text-base"
-                  >
-                    <Phone className="text-Grey-400 size-5" />
-                    {driverInfo?.phone ?? "-"}
-                  </button>
-                  <StartChat
-                    offer_id={offer.id}
-                    request_id={Number(id)}
-                    request_type={requestTypeMap[request_type]}
-                    className="flex-center border-Grey-100 text-Grey-900 gap-2 rounded-full border px-3 py-2 text-sm font-medium md:text-base"
-                    title="Chat Driver"
-                    showTitle={true}
-                  />
+                <div className="w-full px-5 pb-8">
+                  <div className="bg-Grey-10 border-Grey-50 flex w-full items-center justify-between rounded-lg border p-4">
+                    <div className="flex flex-col items-start gap-1.5 sm:flex-row">
+                      <GetUserName
+                        fullName={driverInfo?.fullname ?? "Passenger"}
+                        className="size-10 bg-Aqua-300! text-white"
+                      />
+                      <span className="col-start">
+                        <span className="text-Grey-400 text-xs font-medium">
+                          Passenger Name
+                        </span>
+                        <span className="text-sm font-medium">
+                          {driverInfo?.fullname
+                            ? getFirstName(driverInfo.fullname)
+                            : (driverInfo?.email ?? "-")}
+                        </span>
+                      </span>
+                    </div>
+                    <div className="flex items-center gap-2 sm:gap-4">
+                      <button className="flex-center border-Aqua-25 text-Aqua-300 size-10 rounded-full border bg-white">
+                        <Phone className="size-5" />
+                      </button>
+                      <StartChat
+                        offer_id={offer.id}
+                        request_id={Number(id)}
+                        request_type={requestTypeMap[request_type]}
+                      />
+                    </div>
+                  </div>
                 </div>
               </div>
               <div className="col-start border-Grey-100 w-full gap-5 rounded-xl border bg-white">
