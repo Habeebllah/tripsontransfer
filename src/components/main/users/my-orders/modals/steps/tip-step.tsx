@@ -7,36 +7,87 @@ import {
   DialogTitle,
   DialogTrigger,
 } from "@/components/ui/dialog";
-import RadioButton from "@/components/ui/form/radio-button";
+import { useApplication } from "@/context/application-context";
+import {
+  isDeliveryTripOffer,
+  isHourlyTripOffer,
+  isTripOffer,
+} from "@/helpers/ride";
+import { getFirstName } from "@/helpers/string";
+import { getCurrencySymbol } from "@/lib/currency";
+import { showToast } from "@/lib/toast";
 import { cn } from "@/lib/utils";
 import { DialogClose } from "@radix-ui/react-dialog";
-import Image from "next/image";
+import { Loader2 } from "lucide-react";
 import React, { useState } from "react";
 
 type StepProps = {
   setStep: React.Dispatch<
     React.SetStateAction<"confirm" | "rate" | "tip" | "success">
   >;
+  data: TripPageOffer;
 };
 
-export default function TipStep({ setStep }: StepProps) {
-  const [tipAmount, setTipAmount] = useState<number | null>(null);
-  const [selectPayment, setSelectPayment] = useState("stripe");
+export default function TipStep({ data }: StepProps) {
+  const { offers, id, request_type } = data;
+  const offer = offers[0];
+  const driverInfo = isTripOffer(offer)
+    ? {
+        fullname: offer.driver_fullname,
+        email: offer.driver_email,
+        phone: offer.driver_phone,
+        languages: offer.driver_languages,
+      }
+    : isDeliveryTripOffer(offer) || isHourlyTripOffer(offer)
+      ? offer.driver_info
+      : null;
 
-  const handleTip = () => {
+  const [tipAmount, setTipAmount] = useState<number | null>(null);
+  const { currency } = useApplication();
+  const [loading, setLoading] = useState(false);
+
+  const handleTip = async () => {
     if (!tipAmount) return;
-    setStep("success");
+    setLoading(true);
+    try {
+      const res = await fetch("/api/stripe/tip", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          amount: Number(tipAmount),
+          currency: currency.name.toLocaleLowerCase(),
+          description: `Tip Payment for trip with ${
+            driverInfo ? getFirstName(driverInfo.fullname) : "Driver"
+          }`,
+          offer_id: id,
+          request_type: request_type,
+        }),
+      });
+
+      const data = await res.json();
+      if (data?.url) {
+        window.location.href = data.url;
+      } else {
+        console.error(data);
+        showToast(`Tip amount is too small`, "error");
+      }
+    } catch (err) {
+      showToast(`Error: ${err}`, "error");
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (
     <div className="col-center w-full gap-6 text-sm">
       <div className="col-center gap-4">
         <GetUserName
-          fullName="John Doe"
+          fullName={driverInfo ? driverInfo.fullname : "Driver"}
           className="bg-Aqua-25! size-20 text-2xl"
         />
         <h2 className="text-Grey-800 text-center text-xl font-bold md:text-2xl">
-          A 5 star <br /> ! Wanna add tip for Gregory?
+          A 5 star <br /> ! Wanna add tip for{" "}
+          {driverInfo ? getFirstName(driverInfo.fullname) : "Driver"}?
         </h2>
       </div>
       <div className="col-center w-full gap-5 pb-6">
@@ -51,7 +102,8 @@ export default function TipStep({ setStep }: StepProps) {
                 tip === tipAmount && "border-Primary-300",
               )}
             >
-              ${tip}
+              {getCurrencySymbol(currency.code as CurrencyCode)}
+              {tip}
             </button>
           ))}
         </div>
@@ -86,15 +138,13 @@ export default function TipStep({ setStep }: StepProps) {
                   <h4 className="text-sm font-normal text-[#4D4D4D]">
                     Amount to tip
                   </h4>
-                  <h6 className="text-sm font-normal text-[#4D4D4D]">
-                    Order №070490
-                  </h6>
                 </div>
                 <h3 className="text-Grey-900 text-2xl font-medium md:text-3xl">
-                  ${tipAmount}
+                  {getCurrencySymbol(currency.code as CurrencyCode)}
+                  {tipAmount}
                 </h3>
               </div>
-              <div className="col-start w-full gap-4">
+              {/* <div className="col-start w-full gap-4">
                 <label
                   htmlFor="paymentMethod"
                   className="text-Grey-500 text-sm font-medium md:text-base"
@@ -126,13 +176,20 @@ export default function TipStep({ setStep }: StepProps) {
                     />
                   </button>
                 ))}
-              </div>
+              </div> */}
               <BaseButton
-                disabled={!tipAmount}
+                disabled={!tipAmount || loading}
                 onClick={handleTip}
                 className="bg-Aqua-300! mt-5 min-h-10!"
               >
-                Proceed
+                {loading ? (
+                  <div className="flex items-center gap-2">
+                    <Loader2 className="size-4 animate-spin" />
+                    <span className="text-sm">Submitting...</span>
+                  </div>
+                ) : (
+                  "Proceed"
+                )}
               </BaseButton>
             </div>
           </DialogContent>

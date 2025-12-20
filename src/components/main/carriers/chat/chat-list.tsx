@@ -1,6 +1,7 @@
 import { cn } from "@/lib/utils";
 import Link from "next/link";
 import GetUserName from "../../header/get-user-name";
+import { formatLabel } from "@/helpers/string";
 
 interface ChatListProps {
   className?: string;
@@ -15,7 +16,7 @@ export default function ChatList({
 }: ChatListProps) {
   return (
     <div
-      className={cn("border-r border-gray-200 md:block md:w-1/3", className)}
+      className={cn("border-r border-gray-200 md:w-1/3 lg:block", className)}
     >
       <div className="border-b border-gray-200 p-4">
         <h2 className="text-xl font-semibold">Chat</h2>
@@ -25,7 +26,7 @@ export default function ChatList({
           <Link
             key={room.id}
             className={cn(
-              "flex cursor-pointer items-center gap-4 p-4 hover:bg-gray-50",
+              "relative flex cursor-pointer items-center gap-4 p-4 hover:bg-gray-50",
               selectedChatId === String(room.id) ? "bg-blue-50" : "",
             )}
             href={`/carrier/chat?chat=${room.id}`}
@@ -43,6 +44,9 @@ export default function ChatList({
               />
             </div> */}
             <div className="grow">
+              <span className="bg-Aqua-300 rounded-full px-2 py-1 text-xs font-medium text-white w-fit absolute top-2 right-2">
+                {formatLabel(room.request_type)}
+              </span>
               <h3 className="font-medium">{room.passenger_fullname}</h3>
               <p className="w-[180px] truncate text-sm text-gray-500">
                 {typeof room.last_message_preview === "string"

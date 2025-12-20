@@ -17,8 +17,15 @@ import GetUserName from "@/components/main/header/get-user-name";
 import ConfirmFinalStopStep from "./steps/confirm-final-stop-step";
 import TipStep from "./steps/tip-step";
 import SuccessTripStep from "./steps/success-trip-step";
+import { useSearchParams } from "next/navigation";
+import { useEffect } from "react";
 
-export default function InProgressModal({ id }: { id: string }) {
+export default function InProgressModal({ data }: { data: TripPageOffer }) {
+  const searchParams = useSearchParams();
+  const tipStatus = searchParams.get("tip");
+  const sessionId = searchParams.get("session_id");
+  const tipAmount = searchParams.get("tipAmount");
+
   const {
     formState,
     onSubmit,
@@ -28,7 +35,7 @@ export default function InProgressModal({ id }: { id: string }) {
     control,
     step,
     setStep,
-  } = useShareExperienceForm({ id });
+  } = useShareExperienceForm({ data });
   const { isSubmitting } = formState;
 
   const renderSteps = () => {
@@ -77,14 +84,26 @@ export default function InProgressModal({ id }: { id: string }) {
           </form>
         );
       case "tip":
-        return <TipStep setStep={setStep} />;
+        return <TipStep data={data} setStep={setStep} />;
       case "success":
-        return <SuccessTripStep />;
+        return <SuccessTripStep tipAmount={tipAmount!} data={data} sessionId={sessionId ?? ""} />;
     }
   };
 
+  useEffect(() => {
+    if (tipStatus === "payment_success") {
+      setStep("success");
+    }
+  }, [tipStatus, setStep]);
+
   return (
-    <Dialog open={isModalOpen} onOpenChange={setIsModalOpen}>
+    <Dialog
+      open={isModalOpen || tipStatus === "success"}
+      onOpenChange={() => {
+        setIsModalOpen(false);
+        setStep("confirm");
+      }}
+    >
       <div className="border-Grey-100 flex w-full flex-col items-start justify-start gap-4 rounded-xl border bg-white p-4 md:flex-row md:items-center md:justify-between">
         <div className="col-start max-w-[614px] gap-2">
           <h2 className="text-Grey-900 text-xl font-medium md:text-2xl">

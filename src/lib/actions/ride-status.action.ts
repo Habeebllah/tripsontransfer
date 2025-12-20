@@ -67,7 +67,7 @@ export const tripFeedbackRequestAction = async (id: string, body: FeedbackTripPa
 
     return {
       error: false,
-      message: "Review submitted successfully!",
+      message: "Thanks for the Review!",
       data: rsp.body,
     };
   } catch (error) {
