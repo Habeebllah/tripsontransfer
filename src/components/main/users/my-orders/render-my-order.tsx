@@ -98,7 +98,7 @@ export default async function RenderMyOrder({
                           ],
                         )}
                       >
-                        {order.status}
+                        {formatLabel(order.status)}
                       </Badge>
                     )}
                   </h6>

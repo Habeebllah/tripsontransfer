@@ -34,7 +34,6 @@ export default function ViewRequestDetailAction({
 }: {
   data: RideOfferDetail;
 }) {
-  console.log("🚀 ~ ViewRequestDetailAction ~ data:", data);
   const {
     ride_offer_request,
     carrier_vehicle_name,

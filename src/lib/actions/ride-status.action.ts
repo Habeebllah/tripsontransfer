@@ -1,8 +1,16 @@
-"use server"
+"use server";
 
-import { completeTripRequestApi, startTripRequestApi, tipRequestApi, tripFeedbackRequestApi } from "@/services/apis/ride-status.api";
+import {
+  completeTripRequestApi,
+  startTripRequestApi,
+  tipRequestApi,
+  tripFeedbackRequestApi,
+} from "@/services/apis/ride-status.api";
 
-export const startTripRequestAction = async (id: string, body: StarTripPayload) => {
+export const startTripRequestAction = async (
+  id: string,
+  body: StarTripPayload,
+) => {
   try {
     const rsp = await startTripRequestApi(id, body);
 
@@ -28,9 +36,15 @@ export const startTripRequestAction = async (id: string, body: StarTripPayload) 
   }
 };
 
-export const completeTripRequestAction = async (id: string, body: StarTripPayload) => {
+export const completeTripRequestAction = async (
+  id: string,
+  body: StarTripPayload,
+) => {
+  console.log("🚀 ~ completeTripRequestAction ~ id:", id);
+  console.log("🚀 ~ completeTripRequestAction ~ body:", body);
   try {
     const rsp = await completeTripRequestApi(id, body);
+    console.log("🚀 ~ completeTripRequestAction ~ rsp:", rsp);
 
     if (!rsp.ok) {
       return {
@@ -54,7 +68,10 @@ export const completeTripRequestAction = async (id: string, body: StarTripPayloa
   }
 };
 
-export const tripFeedbackRequestAction = async (id: string, body: FeedbackTripPayload) => {
+export const tripFeedbackRequestAction = async (
+  id: string,
+  body: FeedbackTripPayload,
+) => {
   try {
     const rsp = await tripFeedbackRequestApi(id, body);
 

@@ -374,11 +374,8 @@ export const cancelTripRequestAction = async (
   id: string,
   body: CancelTripPayload,
 ) => {
-  console.log("🚀 ~ cancelTripRequestAction ~ id:", id)
-  console.log("🚀 ~ cancelTripRequestAction ~ body:", body)
   try {
     const rsp = await cancelTripRequestApi(id, body);
-    console.log("🚀 ~ cancelTripRequestAction ~ rsp:", rsp)
 
     if (!rsp.ok) {
       return {

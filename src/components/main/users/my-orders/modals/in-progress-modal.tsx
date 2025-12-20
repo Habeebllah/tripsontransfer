@@ -6,7 +6,6 @@ import {
   DialogContent,
   DialogHeader,
   DialogTitle,
-  DialogTrigger,
 } from "@/components/ui/dialog";
 import StarRatingField from "@/components/ui/form/star-rating-field";
 import TextareaField from "@/components/ui/form/textarea-field";
@@ -35,13 +34,15 @@ export default function InProgressModal({ data }: { data: TripPageOffer }) {
     control,
     step,
     setStep,
+    handleCompleteTrip,
+    isCompletingTrip
   } = useShareExperienceForm({ data });
   const { isSubmitting } = formState;
 
   const renderSteps = () => {
     switch (step) {
       case "confirm":
-        return <ConfirmFinalStopStep setStep={setStep} />;
+        return <ConfirmFinalStopStep isCompletingTrip={isCompletingTrip} handleCompleteTrip={handleCompleteTrip} />;
       case "rate":
         return (
           <form onSubmit={onSubmit} className="col-center w-full gap-6 text-sm">
@@ -86,7 +87,13 @@ export default function InProgressModal({ data }: { data: TripPageOffer }) {
       case "tip":
         return <TipStep data={data} setStep={setStep} />;
       case "success":
-        return <SuccessTripStep tipAmount={tipAmount!} data={data} sessionId={sessionId ?? ""} />;
+        return (
+          <SuccessTripStep
+            tipAmount={tipAmount!}
+            data={data}
+            sessionId={sessionId ?? ""}
+          />
+        );
     }
   };
 
@@ -99,8 +106,8 @@ export default function InProgressModal({ data }: { data: TripPageOffer }) {
   return (
     <Dialog
       open={isModalOpen || tipStatus === "success"}
-      onOpenChange={() => {
-        setIsModalOpen(false);
+      onOpenChange={(open) => {
+        setIsModalOpen(open);
         setStep("confirm");
       }}
     >
@@ -114,9 +121,12 @@ export default function InProgressModal({ data }: { data: TripPageOffer }) {
             &apos;confirm&apos; to complete your trip and payment.
           </p>
         </div>
-        <DialogTrigger asChild>
-          <BaseButton className="px-6 py-3! md:w-fit!">Confirm</BaseButton>
-        </DialogTrigger>
+        <BaseButton
+          onClick={() => setIsModalOpen(true)}
+          className="px-6 py-3! md:w-fit!"
+        >
+          Confirm
+        </BaseButton>
       </div>
       <DialogContent
         aria-describedby={undefined}

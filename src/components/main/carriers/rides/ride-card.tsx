@@ -12,43 +12,49 @@ import StartChat from "./actions/start-chat";
 const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
   const {
     offer_id,
+    offer_type,
+    status,
+    offer_price,
     request_book_id,
+    passenger_fullname,
     pickup,
     dropoff,
-    status,
-    created_at,
-    offer_price,
+    pickup_address,
+    dropoff_address,
+    pickup_date,
+    date,
     distance,
     distance_unit,
-    offer_type,
     estimated_time,
-    duration_hours,
-    passenger_fullname,
     currency,
+    label,
   } = ride;
 
   return (
     <div className="border-Grey-100 w-full rounded-lg border bg-white">
       <div className="border-Grey-100 flex-between w-full rounded-t-lg border-b px-4 py-3">
         <h6 className="text-Grey-900 flex-start gap-2 text-xs font-normal sm:text-sm md:text-base">
-          <span className="truncate sm:w-fit">{request_book_id}</span>{" "}
-          {status.toLocaleLowerCase() !== "requesting_offers" && (
-            <Badge
-              className={cn(
-                "rounded-lg px-1 py-1 text-xs font-semibold capitalize sm:px-2",
-                StatusColorsMap[
-                  status.toLowerCase() as keyof typeof StatusColorsMap
-                ],
-              )}
-            >
-              {status}
-            </Badge>
-          )}
+          <span className="truncate sm:w-fit">{request_book_id}</span>
+          <Badge
+            className={cn(
+              "rounded-lg px-1 py-1 text-xs font-semibold capitalize sm:px-2",
+              StatusColorsMap[
+                status.toLowerCase() as keyof typeof StatusColorsMap
+              ],
+            )}
+          >
+            {status}
+          </Badge>
         </h6>
         <h3 className="text-Grey-900 text-sm font-semibold md:text-base">
           {getCurrencySymbol(currency as CurrencyCode)}
           {offer_price}
         </h3>
+      </div>
+      <div className="px-4 py-2">
+        <span className="bg-Secondary-900 truncate rounded-full px-2 py-1.5 text-xs font-medium text-white select-none sm:px-3">
+          {label}
+        </span>
       </div>
       <div className="flex-start gap-4 px-5 py-5">
         <div className="flex flex-col items-center">
@@ -65,40 +71,33 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
         <div className="col-start flex-1 gap-6">
           <div>
             <p className="text-Grey-400 text-sm font-medium">Pickup</p>
-            <p className="text-sm font-normal md:text-base">{pickup}</p>
+            <p className="text-sm font-normal md:text-base">
+              {pickup ?? pickup_address ?? "-"}
+            </p>
           </div>
           <div className="text-Aqua-300 flex items-center gap-4 text-sm font-semibold" />
           <div>
             <p className="text-Grey-400 text-sm font-medium">Drop-off</p>
-            <p className="text-sm font-normal md:text-base">{dropoff}</p>
+            <p className="text-sm font-normal md:text-base">
+              {dropoff ?? dropoff_address ?? "-"}
+            </p>
           </div>
         </div>
       </div>
       <div className="flex-start flex-wrap gap-3 px-5 py-5 text-sm font-medium">
-        {["ride_offer", "delivery"].includes(offer_type) && (
-          <>
-            <div className="flex items-center gap-2">
-              <Calendar className="text-Grey-400 size-4" />
-              <span>{formatDate(created_at)}</span>
-            </div>
-            <div className="text-Aqua-300 flex items-center gap-4 text-xs font-semibold sm:text-sm">
-              <span className="flex-start gap-1">
-                <Map className="size-3 sm:size-4" /> {distance} {distance_unit}
-              </span>
-              <span className="flex-start gap-1">
-                <Clock4 className="size-3 sm:size-4" />{" "}
-                {convertEstimatedTimeLine(estimated_time ?? "")}
-              </span>
-            </div>
-          </>
-        )}
-        {["hourly_ride"].includes(offer_type) && (
-          <div className="text-Aqua-300 flex items-center gap-4 text-xs font-semibold sm:text-sm">
-            <span className="flex-start gap-1">
-              <Clock4 className="size-3 sm:size-4" /> {duration_hours}
-            </span>
-          </div>
-        )}
+        <div className="flex items-center gap-2">
+          <Calendar className="text-Grey-400 size-4" />
+          <span>{formatDate(pickup_date ?? date)}</span>
+        </div>
+        <div className="text-Aqua-300 flex items-center gap-4 text-xs font-semibold sm:text-sm">
+          <span className="flex-start gap-1">
+            <Map className="size-3 sm:size-4" /> {distance} {distance_unit}
+          </span>
+          <span className="flex-start gap-1">
+            <Clock4 className="size-3 sm:size-4" />{" "}
+            {convertEstimatedTimeLine(estimated_time ?? "")}
+          </span>
+        </div>
       </div>
       <div className="mt-4 w-full px-5">
         <BaseButton

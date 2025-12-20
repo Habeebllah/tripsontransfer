@@ -14,7 +14,7 @@ export default function useCancelOfferAction({
   id: string;
   request_type: OriginalRequestType;
 }) {
-  const { back } = useRouter();
+  const { back, refresh } = useRouter();
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   const { register, handleSubmit, formState, reset, control } =
@@ -41,6 +41,7 @@ export default function useCancelOfferAction({
       } else {
         handleSuccess(rsp.message, back);
         setIsModalOpen(false);
+        refresh();
       }
     } catch {
       showToast("Something went wrong", "error");

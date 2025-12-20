@@ -332,7 +332,7 @@ export default async function page({
               {/* {status.toLocaleLowerCase() === "confirmed" && (
                 <PickUpModal data={rsp.body} />
               )} */}
-              {status.toLocaleLowerCase() === "in-progress" && (
+              {status.toLocaleLowerCase() === "in_progress" && (
                 <InProgressModal data={rsp.body} />
               )}
               <div className="col-start border-Grey-100 w-full gap-5 rounded-xl border bg-white">
