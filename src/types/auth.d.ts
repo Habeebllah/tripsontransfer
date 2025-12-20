@@ -108,7 +108,9 @@ type UserProfile = {
   email: string;
   fullname: string;
   phone: string;
+  address: string;
   profile_picture?: string | null;
+  profile_pix?: string | null;
   emailverified: boolean;
   phoneverification: boolean;
   passenger_profile_completed: boolean;
@@ -118,4 +120,11 @@ type UserProfile = {
   is_business: boolean;
   is_agent: boolean;
   created_at: string;
+  profile_created_at: string;
+  profile_updated_at: string;
+};
+
+type UserProfileResponse = ApiResponse & {
+  message: string;
+  data: UserProfile;
 };

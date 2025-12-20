@@ -16,7 +16,7 @@ export default function useAccountInfo({ user }: { user: UserProfile | null }) {
         email: (user && user.email) ?? "",
         phone: (user && user.phone) ?? "",
         profile_picture: undefined,
-        residentialAddress: "",
+        residentialAddress: (user && user.address) ?? "",
       },
     });
 
@@ -25,9 +25,11 @@ export default function useAccountInfo({ user }: { user: UserProfile | null }) {
     formData.append("fullname", data.fullName);
     formData.append("email", data.email);
     formData.append("phone", data.phone);
+    formData.append("address", data.residentialAddress);
 
     if (data.profile_picture) {
       formData.append("profile_picture", data.profile_picture);
+      formData.append("profile_pix", data.profile_picture);
     }
 
     try {

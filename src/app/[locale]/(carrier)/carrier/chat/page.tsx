@@ -23,7 +23,7 @@ export default async function page({ searchParams }: PageProps) {
   const { chat } = await searchParams;
   const rsp = await getChatRoomsApi();
   const userRsp = await getUserApi();
-  const userEmail = userRsp.ok ? userRsp.body.email : "";
+  const userEmail = userRsp.ok ? userRsp.body.data.email : "";
 
   if (!rsp.ok) {
     const code = rsp.body.code;

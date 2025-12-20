@@ -5,7 +5,7 @@ export const AccountInfoSchema = z.object({
   email: z.string().email({ message: "Invalid email address" }),
   phone: z.string().min(1, "Phone number is required"),
   profile_picture: z.any().optional(),
-  residentialAddress: z.string().optional(),
+  residentialAddress: z.string().min(1, "Residential address is required"),
 });
 
 export const VerifyPhoneSchema = z.object({

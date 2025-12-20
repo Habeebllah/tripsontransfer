@@ -55,7 +55,7 @@ export const logoutApi = async () => {
 };
 
 export const getUserApi = async () => {
-  return Api.get<UserProfile>("/user/profile/", true);
+  return Api.get<UserProfileResponse>("/user/profile/", true);
 };
 
 export const updateUserApi = async (body: FormData) => {
