@@ -3,15 +3,21 @@ import { useForm } from "react-hook-form";
 import { ShareExperienceSchema, ShareExperienceSchemaType } from "../schemas";
 import { useState } from "react";
 import { showToast } from "@/lib/toast";
-import { tripFeedbackRequestAction } from "@/lib/actions/ride-status.action";
+import {
+  completeTripRequestAction,
+  tripFeedbackRequestAction,
+} from "@/lib/actions/ride-status.action";
 import { handleError, handleSuccess } from "@/helpers/status";
+import { useRouter } from "next/navigation";
 
 export default function useShareExperienceForm({
   data,
 }: {
   data: TripPageOffer;
 }) {
+  const { refresh } = useRouter();
   const [isModalOpen, setIsModalOpen] = useState(false);
+  const [isCompletingTrip, setIsCompletingTrip] = useState(false);
   const [step, setStep] = useState<"confirm" | "rate" | "tip" | "success">(
     "confirm",
   );
@@ -24,6 +30,31 @@ export default function useShareExperienceForm({
         comments: "",
       },
     });
+
+  const handleCompleteTrip = async () => {
+    if (!data.id) {
+      showToast("Trip ID is missing.", "error");
+      return;
+    }
+
+    try {
+      setIsCompletingTrip(true);
+      const rsp = await completeTripRequestAction(String(data.id), {
+        request_type: data.request_type,
+      });
+      if (rsp?.error) {
+        handleError(rsp?.message);
+      } else {
+        handleSuccess(rsp.message);
+        setStep("rate");
+        refresh();
+      }
+    } catch {
+      showToast("Something went wrong", "error");
+    } finally {
+      setIsCompletingTrip(false);
+    }
+  };
 
   const onSubmit = async (payload: ShareExperienceSchemaType) => {
     if (!data.id) {
@@ -58,5 +89,7 @@ export default function useShareExperienceForm({
     setIsModalOpen,
     setStep,
     step,
+    handleCompleteTrip,
+    isCompletingTrip,
   };
 }

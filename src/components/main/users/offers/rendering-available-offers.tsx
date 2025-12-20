@@ -13,7 +13,6 @@ export default function RenderingAvailableOffers({
 }) {
   const { offers, vehicle_category_details, currency } = data;
   
-                  console.log("🚀 ~ RenderingAvailableOffers ~ BookAction:", BookAction)
   return (
     <div className="col-start w-full gap-4">
       {offers.length === 0 ? (

@@ -10,21 +10,21 @@ import { useRouter } from "next/navigation";
 import { useState } from "react";
 
 export default function ConfirmedModal({ data }: { data: DriverOffer }) {
-  const router = useRouter();
+  const { push, refresh } = useRouter();
   const [isSubmitting, setIsSubmitting] = useState(false);
 
   const handleStartTrip = async () => {
     setIsSubmitting(true);
     try {
-      const rsp = await startTripRequestAction(String(data.offer_id), {
+      const rsp = await startTripRequestAction(String(data.request_id), {
         request_type: rideRequestTypeMap[data.offer_type],
       });
 
       if (rsp?.error) {
         handleError(rsp?.message);
       } else {
-        handleSuccess(rsp.message);
-        router.refresh();
+        handleSuccess(rsp.message, push, `/carrier/rides?tab=scheduled-rides`);
+        refresh();
       }
     } catch (error) {
       console.error("Error during email sign up:", error);
@@ -38,7 +38,7 @@ export default function ConfirmedModal({ data }: { data: DriverOffer }) {
     if (navigator.geolocation) {
       navigator.geolocation.getCurrentPosition(
         () => {
-          router.push(
+          push(
             `/carrier/rides/${rideId}/pickup-direction?offer_type=${data.offer_type}`,
           );
         },

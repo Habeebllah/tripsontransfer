@@ -35,7 +35,9 @@ export default async function ScheduledTab() {
           className="text-Grey-400 max-w-[170px]"
         />
       ) : (
-        rideScheduledData.map((ride) => <RideCard ride={ride} key={ride.offer_id} />)
+        rideScheduledData.map((ride) => (
+          <RideCard ride={ride} key={ride.offer_id} />
+        ))
       )}
     </div>
   );

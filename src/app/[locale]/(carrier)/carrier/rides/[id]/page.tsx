@@ -6,12 +6,7 @@ import BackButton from "@/components/ui/buttons/back-button";
 import BaseButton from "@/components/ui/buttons/base-button";
 import { StatusColorsMap } from "@/helpers/status";
 import { cn } from "@/lib/utils";
-import {
-  Calendar,
-  Phone,
-  TriangleAlert,
-  User,
-} from "lucide-react";
+import { Calendar, Phone, TriangleAlert, User } from "lucide-react";
 import { Metadata } from "next";
 import Image from "next/image";
 import Chat from "/public/svgs/chat.svg";
@@ -87,6 +82,7 @@ export default async function page({
     dropoff_address,
     pickup_date,
     pickup_time,
+    date,
     distance,
     distance_unit,
     estimated_time,
@@ -162,7 +158,7 @@ export default async function page({
             <div className="col-start text-Grey-900 w-full gap-4 text-sm font-medium">
               <div className="flex-start gap-3">
                 <Calendar className="text-Grey-400 size-5" />
-                <p>{formatDate(created_at)}</p>
+                <p>{formatDate(pickup_date ?? date)}</p>
               </div>
               <div className="flex-start gap-3">
                 <GuageIcon />
