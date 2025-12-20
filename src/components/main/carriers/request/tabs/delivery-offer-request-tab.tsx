@@ -30,7 +30,7 @@ export default async function DeliveryOfferRequestTab() {
     <div className="space-y-6 pb-20 lg:pb-5">
       {newDeliveryRequestData.length === 0 ? (
         <EmptyUI
-          content="No request is available currently"
+          content="No Delivery Offer found"
           className="text-Grey-400 max-w-[170px]"
         />
       ) : (

@@ -30,7 +30,7 @@ export default async function HourlyOfferRequestTab() {
     <div className="space-y-6 pb-20 lg:pb-5">
       {newHourlyRequestData.length === 0 ? (
         <EmptyUI
-          content="No request is available currently"
+          content="No Hourly Offers found"
           className="text-Grey-400 max-w-[170px]"
         />
       ) : (
