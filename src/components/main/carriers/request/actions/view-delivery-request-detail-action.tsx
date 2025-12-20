@@ -59,7 +59,7 @@ export default function ViewDeliveryRequestDetailAction({
     comment,
     currency,
     request_type,
-    id
+    id,
   } = delivery_request;
 
   return (
@@ -109,7 +109,7 @@ export default function ViewDeliveryRequestDetailAction({
                   {pickup_address}
                 </p>
               </div>
-              <div className="text-Aqua-300 flex items-center gap-2 sm:gap-4 text-xs sm:text-sm font-semibold">
+              <div className="text-Aqua-300 flex items-center gap-2 text-xs font-semibold sm:gap-4 sm:text-sm">
                 <span className="flex-start gap-1">
                   <Map className="size-4" /> {distance}
                   {distance_unit}
@@ -196,7 +196,9 @@ export default function ViewDeliveryRequestDetailAction({
               {offer_price}
             </h3>
           </div>
-          <CancelOfferAction request_type={request_type} id={String(id)} />
+          {status !== "withdrawn" && (
+            <CancelOfferAction request_type={request_type} id={String(id)} />
+          )}
         </div>
       </DrawerContent>
     </Drawer>

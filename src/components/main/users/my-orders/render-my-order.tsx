@@ -51,7 +51,7 @@ export default async function RenderMyOrder({
       return true;
     }
     if (status === "active") {
-      return ["pending", "requesting_offers"].includes(
+      return ["in_progress", "confirmed", "requesting_offers"].includes(
         order.status.toLowerCase(),
       );
     }
@@ -127,17 +127,15 @@ export default async function RenderMyOrder({
                       <div className="flex items-center gap-3">
                         <div className="col-start gap-1">
                           <span className="text-Grey-400 text-sm">Pickup</span>
-                          <p className="max-w-[300px] md:text-base">
-                            {pickupText || "N/A"}
-                          </p>
+                          <p className="md:text-base">{pickupText || "N/A"}</p>
                         </div>
                       </div>
                     </div>
-                    <div className="bg-Aqua-300 relative ml-2 h-10 w-0.5">
+                    <div className="bg-Aqua-300 relative ml-2 h-14 w-0.5">
                       <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
                     </div>
                     {dropoffText && (
-                      <div className="flex-start mt-5 gap-3">
+                      <div className="flex-start gap-3">
                         <div className="col-start gap-2">
                           <div className="flex-center bg-Primary-300 size-6 rounded-full text-xs font-bold text-white">
                             B

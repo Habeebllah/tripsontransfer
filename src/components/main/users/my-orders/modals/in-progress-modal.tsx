@@ -18,6 +18,12 @@ import TipStep from "./steps/tip-step";
 import SuccessTripStep from "./steps/success-trip-step";
 import { useSearchParams } from "next/navigation";
 import { useEffect } from "react";
+import {
+  isDeliveryTripOffer,
+  isHourlyTripOffer,
+  isTripOffer,
+} from "@/helpers/ride";
+import { getFirstName } from "@/helpers/string";
 
 export default function InProgressModal({ data }: { data: TripPageOffer }) {
   const searchParams = useSearchParams();
@@ -34,21 +40,35 @@ export default function InProgressModal({ data }: { data: TripPageOffer }) {
     control,
     step,
     setStep,
-    handleCompleteTrip,
-    isCompletingTrip
   } = useShareExperienceForm({ data });
   const { isSubmitting } = formState;
+
+  const { offers } = data;
+  const offer = offers[0];
+
+  const driverInfo = isTripOffer(offer)
+    ? {
+        fullname: offer.driver_fullname,
+        email: offer.driver_email,
+        phone: offer.driver_phone,
+        languages: offer.driver_languages,
+      }
+    : isDeliveryTripOffer(offer) || isHourlyTripOffer(offer)
+      ? offer.driver_info
+      : null;
 
   const renderSteps = () => {
     switch (step) {
       case "confirm":
-        return <ConfirmFinalStopStep isCompletingTrip={isCompletingTrip} handleCompleteTrip={handleCompleteTrip} />;
+        return <ConfirmFinalStopStep setStep={setStep} />;
       case "rate":
         return (
           <form onSubmit={onSubmit} className="col-center w-full gap-6 text-sm">
             <div className="col-center gap-4">
               <GetUserName
-                fullName="John Doe"
+                fullName={
+                  driverInfo ? getFirstName(driverInfo.fullname) : "Driver"
+                }
                 className="bg-Aqua-25! size-20 text-2xl"
               />
               <h2 className="text-Grey-800 text-center text-xl font-bold md:text-2xl">
