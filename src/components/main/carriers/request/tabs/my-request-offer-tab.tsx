@@ -76,7 +76,7 @@ export default async function MyRequestOfferTab({
       </div>
       {requestWithMyOfferData.length === 0 ? (
         <EmptyUI
-          content="No request is available currently"
+          content="No offers is available currently"
           className="text-Grey-400 max-w-[170px]"
         />
       ) : (
