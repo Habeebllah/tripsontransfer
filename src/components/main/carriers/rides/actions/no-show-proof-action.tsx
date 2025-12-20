@@ -13,7 +13,7 @@ import { ImageUp, Trash2 } from "lucide-react";
 import { usePassengerNoShowProofForm } from "../no-show-proof/hooks/use-passenger-no-show-proof-form";
 import SubmitButton from "@/components/ui/buttons/submit-button";
 
-export default function NoShowProofAction({}: { id: string }) {
+export default function NoShowProofAction({}: { data: DriverOffer }) {
   const {
     formState: { errors, isSubmitting },
     onSubmit,

@@ -16,7 +16,7 @@ import GetUserName from "@/components/main/header/get-user-name";
 import ConfirmFinalStopStep from "./steps/confirm-final-stop-step";
 import TipStep from "./steps/tip-step";
 import SuccessTripStep from "./steps/success-trip-step";
-import { useSearchParams } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect } from "react";
 import {
   isDeliveryTripOffer,
@@ -30,6 +30,7 @@ export default function InProgressModal({ data }: { data: TripPageOffer }) {
   const tipStatus = searchParams.get("tip");
   const sessionId = searchParams.get("session_id");
   const tipAmount = searchParams.get("tipAmount");
+  const { push } = useRouter();
 
   const {
     formState,
@@ -62,7 +63,12 @@ export default function InProgressModal({ data }: { data: TripPageOffer }) {
   const renderSteps = () => {
     switch (step) {
       case "confirm":
-        return <ConfirmFinalStopStep isCompletingTrip={isCompletingTrip} handleCompleteConfirmTrip={handleCompleteConfirmTrip} />;
+        return (
+          <ConfirmFinalStopStep
+            isCompletingTrip={isCompletingTrip}
+            handleCompleteConfirmTrip={handleCompleteConfirmTrip}
+          />
+        );
       case "rate":
         return (
           <form onSubmit={onSubmit} className="col-center w-full gap-6 text-sm">
@@ -114,6 +120,11 @@ export default function InProgressModal({ data }: { data: TripPageOffer }) {
             tipAmount={tipAmount!}
             data={data}
             sessionId={sessionId ?? ""}
+            handleClose={() => {
+              push("/user/my-orders");
+              setIsModalOpen(false);
+              setStep("confirm");
+            }}
           />
         );
     }
@@ -127,7 +138,7 @@ export default function InProgressModal({ data }: { data: TripPageOffer }) {
 
   return (
     <Dialog
-      open={isModalOpen || tipStatus === "success"}
+      open={isModalOpen || tipStatus === "payment_success"}
       onOpenChange={(open) => {
         setIsModalOpen(open);
         setStep("confirm");

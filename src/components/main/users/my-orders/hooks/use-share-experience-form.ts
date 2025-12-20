@@ -31,31 +31,6 @@ export default function useShareExperienceForm({
       },
     });
 
-  // const handleCompleteTrip = async () => {
-  //   if (!data.id) {
-  //     showToast("Trip ID is missing.", "error");
-  //     return;
-  //   }
-
-  //   try {
-  //     setIsCompletingTrip(true);
-  //     const rsp = await completeTripRequestAction(String(data.id), {
-  //       request_type: data.request_type,
-  //     });
-  //     if (rsp?.error) {
-  //       handleError(rsp?.message);
-  //     } else {
-  //       handleSuccess(rsp.message);
-  //       setStep("rate");
-  //       refresh();
-  //     }
-  //   } catch {
-  //     showToast("Something went wrong", "error");
-  //   } finally {
-  //     setIsCompletingTrip(false);
-  //   }
-  // };
-
   const handleCompleteConfirmTrip = async () => {
     if (!data.id) {
       showToast("Trip ID is missing.", "error");

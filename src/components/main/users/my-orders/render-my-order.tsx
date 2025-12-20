@@ -209,7 +209,7 @@ export default async function RenderMyOrder({
                     </BaseButton>
                   </div>
 
-                  {["confirmed", "in-progress", "completed"].includes(
+                  {["confirmed", "in_progress", "completed"].includes(
                     order.status.toLocaleLowerCase(),
                   ) && (
                     <div className="bg-Grey-10 border-Grey-50 col-start mt-6 w-full gap-2 rounded-lg border p-4">

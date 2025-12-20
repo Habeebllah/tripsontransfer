@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
 import { Calendar, Clock4, Map, Phone } from "lucide-react";
 import { convertEstimatedTimeLine, formatDate } from "@/helpers/date";
 import { getCurrencySymbol } from "@/lib/currency";
-import { getFirstName } from "@/helpers/string";
+import { formatLabel, getFirstName } from "@/helpers/string";
 import StartChat from "./actions/start-chat";
 import GetUserName from "../../header/get-user-name";
 
@@ -14,7 +14,6 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
   const {
     offer_id,
     offer_type,
-    status,
     offer_price,
     request_book_id,
     passenger_fullname,
@@ -29,6 +28,7 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
     estimated_time,
     currency,
     label,
+    request_status,
   } = ride;
 
   return (
@@ -40,11 +40,11 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
             className={cn(
               "rounded-lg px-1 py-1 text-xs font-semibold capitalize sm:px-2",
               StatusColorsMap[
-                status.toLowerCase() as keyof typeof StatusColorsMap
+                request_status.toLowerCase() as keyof typeof StatusColorsMap
               ],
             )}
           >
-            {status}
+            {formatLabel(request_status)}
           </Badge>
         </h6>
         <h3 className="text-Grey-900 text-sm font-semibold md:text-base">
@@ -102,7 +102,7 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
       </div>
       <div className="mt-4 w-full px-5">
         <BaseButton
-          href={`/carrier/rides/${offer_id}?offer_type=${offer_type}`}
+          href={`/carrier/rides/${offer_id}?offer_type=${offer_type}&status=${request_status}`}
           className="bg-Grey-900! hover:bg-Grey-90! block"
         >
           View Details

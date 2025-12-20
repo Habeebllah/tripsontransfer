@@ -6,6 +6,7 @@ import { Star } from "lucide-react";
 
 export default async function ReviewsTab() {
   const rsp = await getDriverFeedbacksApi();
+  console.log("🚀 ~ ReviewsTab ~ rsp:", rsp)
 
   if (!rsp.ok) {
     const code = rsp.body.code;

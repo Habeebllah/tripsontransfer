@@ -287,7 +287,7 @@ export default async function page({
                       <div
                         className={cn(
                           "bg-Grey-100 w-0.5 grow",
-                          status.toLocaleLowerCase() === "in-progress" &&
+                          status.toLocaleLowerCase() === "in_progress" &&
                             "bg-Primary-300",
                           status.toLocaleLowerCase() === "cancelled" &&
                             "bg-Red-100",
@@ -296,7 +296,7 @@ export default async function page({
                       <div
                         className={cn(
                           "border-Grey-100 size-4 rounded-full border md:size-6",
-                          status.toLocaleLowerCase() === "in-progress" &&
+                          status.toLocaleLowerCase() === "in_progress" &&
                             "border-Primary-300",
                           status.toLocaleLowerCase() === "cancelled" &&
                             "border-Red-100 bg-Red-100",
@@ -347,11 +347,11 @@ export default async function page({
                     <div className="flex flex-col items-start gap-1.5 sm:flex-row">
                       <GetUserName
                         fullName={driverInfo?.fullname ?? "Passenger"}
-                        className="size-10 bg-Aqua-300! text-white"
+                        className="bg-Aqua-300! size-10 text-white"
                       />
                       <span className="col-start">
                         <span className="text-Grey-400 text-xs font-medium">
-                          Passenger Name
+                          Driver Name
                         </span>
                         <span className="text-sm font-medium">
                           {driverInfo?.fullname

@@ -1,6 +1,8 @@
 import BackButton from "@/components/ui/buttons/back-button";
 import { Metadata } from "next";
 import DestinationDirectionMap from "@/components/main/carriers/rides/destination-direction-map";
+import ErrorUI from "@/components/ui/error-ui/error-ui";
+import { getSingleDriverScheduledOfferApi } from "@/services/apis/carrier-ride.api";
 
 export const metadata: Metadata = {
   title: "Carrier - Ride Destination Direction",
@@ -8,11 +10,44 @@ export const metadata: Metadata = {
 
 export default async function page({
   params,
+  searchParams,
 }: {
   params: Promise<{ id: string }>;
+  searchParams: Promise<{ offer_type: RequestType }>;
 }) {
   const { id } = await params;
-  const placeholderPickupLocation = { lat: 43.6532, lng: -79.3832 };
+  const { offer_type } = await searchParams;
+  const rsp = await getSingleDriverScheduledOfferApi(id, offer_type);
+
+  if (!rsp.ok) {
+    const code = rsp.body.code;
+    const message = rsp.body.message;
+    const description = rsp.body.message;
+
+    const errorDetails = {
+      code,
+      message,
+      description,
+    };
+
+    return (
+      <div className="col-start container gap-6 py-14">
+        <div className="flex-between w-full">
+          <div className="flex flex-wrap gap-2">
+            <BackButton />
+            <h1 className="text-Grey-700 text-lg font-medium sm:text-3xl">
+              Desitnation direction
+            </h1>
+          </div>
+        </div>
+        <div className="w-full flex-1 space-y-6 bg-white group-has-data-pending/pending:animate-pulse">
+          <ErrorUI {...errorDetails} />
+        </div>
+      </div>
+    );
+  }
+
+  const { pickup, dropoff, pickup_address, dropoff_address } = rsp.body;
 
   return (
     <section className="col-start relative h-dvh w-full bg-white pb-20 lg:pb-0">
@@ -23,7 +58,9 @@ export default async function page({
         <div className="w-full px-4">
           <DestinationDirectionMap
             rideId={id}
-            pickupLocation={placeholderPickupLocation}
+            from={pickup_address ?? pickup}
+            to={dropoff_address ?? dropoff}
+            data={rsp.body}
           />
         </div>
       )}

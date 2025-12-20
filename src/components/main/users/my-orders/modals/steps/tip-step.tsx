@@ -16,7 +16,6 @@ import {
 import { getFirstName } from "@/helpers/string";
 import { getCurrencySymbol } from "@/lib/currency";
 import { showToast } from "@/lib/toast";
-import { cn } from "@/lib/utils";
 import { DialogClose } from "@radix-ui/react-dialog";
 import { Loader2 } from "lucide-react";
 import React, { useState } from "react";
@@ -55,7 +54,7 @@ export default function TipStep({ data }: StepProps) {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           amount: Number(tipAmount),
-          currency: currency.name.toLocaleLowerCase(),
+          currency: currency.code,
           description: `Tip Payment for trip with ${
             driverInfo ? getFirstName(driverInfo.fullname) : "Driver"
           }`,
@@ -71,8 +70,8 @@ export default function TipStep({ data }: StepProps) {
         console.error(data);
         showToast(`Tip amount is too small`, "error");
       }
-    } catch (err) {
-      showToast(`Error: ${err}`, "error");
+    } catch {
+      showToast(`Price too small`, "error");
     } finally {
       setLoading(false);
     }
@@ -86,34 +85,40 @@ export default function TipStep({ data }: StepProps) {
           className="bg-Aqua-25! size-20 text-2xl"
         />
         <h2 className="text-Grey-800 text-center text-xl font-bold md:text-2xl">
-          A 5 star <br /> ! Wanna add tip for{" "}
+          A 5 star ! <br /> Wanna add tip for{" "}
           {driverInfo ? getFirstName(driverInfo.fullname) : "Driver"}?
         </h2>
       </div>
       <div className="col-center w-full gap-5 pb-6">
-        <div className="grid w-full grid-cols-4 items-start justify-start gap-4">
-          {[5, 10, 25, 50].map((tip, idx) => (
-            <button
-              key={idx}
-              type="button"
-              onClick={() => setTipAmount(tip)}
-              className={cn(
-                "flex-center border-Grey-100 text-Grey-900 w-full rounded border py-2 text-sm font-bold",
-                tip === tipAmount && "border-Primary-300",
-              )}
-            >
+        <div className="col-start w-full gap-2">
+          <label
+            htmlFor="tipAmount"
+            className="text-Grey-600 text-sm font-medium"
+          >
+            Enter tip amount
+          </label>
+
+          <div className="border-Grey-200 focus-within:border-Aqua-300 focus-within:ring-Aqua-200 flex w-full items-center rounded-lg border px-3 py-3 transition focus-within:ring-1">
+            <span className="text-Grey-700 mr-2 text-sm font-medium">
               {getCurrencySymbol(currency.code as CurrencyCode)}
-              {tip}
-            </button>
-          ))}
+            </span>
+
+            <input
+              id="tipAmount"
+              type="number"
+              min={1}
+              step="1"
+              value={tipAmount ?? ""}
+              onChange={(e) => {
+                const value = Number(e.target.value);
+                setTipAmount(value > 0 ? value : null);
+              }}
+              placeholder="0"
+              className="w-full border-none bg-transparent text-sm outline-none"
+            />
+          </div>
         </div>
-        <button
-          type="button"
-          onClick={() => setTipAmount(null)}
-          className="text-Aqua-300 text-sm font-medium underline md:text-base"
-        >
-          Choose other amount
-        </button>
+
         <Dialog>
           <DialogTrigger asChild>
             <BaseButton
@@ -180,7 +185,7 @@ export default function TipStep({ data }: StepProps) {
               <BaseButton
                 disabled={!tipAmount || loading}
                 onClick={handleTip}
-                className="bg-Aqua-300! mt-5 min-h-10!"
+                className="bg-Aqua-300! flex-center mt-5 min-h-10!"
               >
                 {loading ? (
                   <div className="flex items-center gap-2">

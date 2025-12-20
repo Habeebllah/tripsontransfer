@@ -20,7 +20,10 @@ import {
   formattedShortDate,
 } from "@/helpers/date";
 import { formatLabel, getFirstName } from "@/helpers/string";
-import { getSingleDriverScheduledOfferApi } from "@/services/apis/carrier-ride.api";
+import {
+  getSingleDriverCompletedOfferApi,
+  getSingleDriverScheduledOfferApi,
+} from "@/services/apis/carrier-ride.api";
 import StartChat from "@/components/main/carriers/rides/actions/start-chat";
 import { getCurrencySymbol } from "@/lib/currency";
 
@@ -33,11 +36,15 @@ export default async function page({
   searchParams,
 }: {
   params: Promise<{ id: string }>;
-  searchParams: Promise<{ offer_type: RequestType }>;
+  searchParams: Promise<{ offer_type: RequestType; status: RideStatus }>;
 }) {
   const { id } = await params;
-  const { offer_type } = await searchParams;
-  const rsp = await getSingleDriverScheduledOfferApi(id, offer_type);
+  const { offer_type, status } = await searchParams;
+
+  const rsp =
+    status === "completed"
+      ? await getSingleDriverCompletedOfferApi(id, offer_type)
+      : await getSingleDriverScheduledOfferApi(id, offer_type);
 
   if (!rsp.ok) {
     const code = rsp.body.code;
@@ -69,7 +76,7 @@ export default async function page({
 
   const {
     offer_id,
-    status,
+    request_status,
     offer_price,
     comment,
     created_at,
@@ -91,7 +98,7 @@ export default async function page({
 
   return (
     <section className="col-start w-full bg-white pb-20 lg:pb-0">
-      <nav className="border-Grey-50 flex-start w-full gap-5 border-b px-4 py-8">
+      <nav className="border-Grey-50 flex-start w-full gap-5 border-b px-4 py-5 sm:py-8">
         <BackButton className="rounded-full" />
         <h1 className="text-lg font-semibold md:text-xl">Ride Details</h1>
       </nav>
@@ -105,11 +112,11 @@ export default async function page({
               className={cn(
                 "rounded-lg px-2 py-1 text-xs font-semibold capitalize",
                 StatusColorsMap[
-                  status.toLowerCase() as keyof typeof StatusColorsMap
+                  request_status.toLowerCase() as keyof typeof StatusColorsMap
                 ],
               )}
             >
-              {formatLabel(status)}
+              {formatLabel(request_status)}
             </Badge>
           </div>
           <span className="flex-start gap-2 text-sm font-semibold">
@@ -117,13 +124,13 @@ export default async function page({
             <span className="bg-Grey-900 size-1 rounded-full" />
             <span>{pickup_time}</span>
           </span>
-          {["upcoming", "accepted"].includes(status.toLocaleLowerCase()) && (
-            <ConfirmedModal data={rsp.body} />
+          {["upcoming", "confirmed"].includes(
+            request_status.toLocaleLowerCase(),
+          ) && <ConfirmedModal data={rsp.body} />}
+          {request_status.toLocaleLowerCase() === "in_progress" && (
+            <InProgressModal data={rsp.body} />
           )}
-          {status.toLocaleLowerCase() === "in-progress" && (
-            <InProgressModal id={id} />
-          )}
-          {status.toLocaleLowerCase() === "completed" && (
+          {request_status.toLocaleLowerCase() === "completed" && (
             <CompletedModal id={id} />
           )}
           <div className="col-start border-Grey-100 w-full gap-5 rounded-xl border bg-white p-3">
@@ -217,41 +224,41 @@ export default async function page({
                   <div
                     className={cn(
                       "bg-Primary-300 size-4 rounded-full md:size-6",
-                      status.toLocaleLowerCase() === "cancelled" &&
+                      request_status.toLocaleLowerCase() === "cancelled" &&
                         "bg-Red-100",
                     )}
                   />
                   <div
                     className={cn(
                       "bg-Grey-100 w-0.5 grow",
-                      ["in-progress", "completed"].includes(
-                        status.toLocaleLowerCase(),
+                      ["in_progress", "completed"].includes(
+                        request_status.toLocaleLowerCase(),
                       ) && "bg-Primary-300",
-                      status.toLocaleLowerCase() === "cancelled" &&
+                      request_status.toLocaleLowerCase() === "cancelled" &&
                         "bg-Red-100",
                     )}
                   />
                   <div
                     className={cn(
                       "border-Grey-100 size-4 rounded-full border md:size-6",
-                      ["in-progress", "completed"].includes(
-                        status.toLocaleLowerCase(),
+                      ["in_progress", "completed"].includes(
+                        request_status.toLocaleLowerCase(),
                       ) && "border-Primary-300 bg-Primary-300",
-                      status.toLocaleLowerCase() === "cancelled" &&
+                      request_status.toLocaleLowerCase() === "cancelled" &&
                         "border-Red-100 bg-Red-100",
                     )}
                   />
                   <div
                     className={cn(
                       "bg-Grey-100 w-0.5 grow",
-                      status.toLocaleLowerCase() === "completed" &&
+                      ["completed"].includes(request_status) &&
                         "bg-Primary-300",
                     )}
                   />
                   <div
                     className={cn(
                       "border-Grey-100 size-4 rounded-full border md:size-6",
-                      status.toLocaleLowerCase() === "completed" &&
+                      request_status.toLocaleLowerCase() === "completed" &&
                         "border-Primary-300 bg-Primary-300",
                     )}
                   />

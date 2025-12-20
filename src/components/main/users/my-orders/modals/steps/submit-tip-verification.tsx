@@ -63,7 +63,7 @@ export default function SubmitTipVerification({
 
   if (status === "loading")
     return (
-      <div className="flex-center size-full">
+      <div className="flex-center absolute top-0 left-0 z-10 size-full bg-white">
         <Loader2 className="h-16 w-16 animate-spin text-blue-600" />
       </div>
     );
