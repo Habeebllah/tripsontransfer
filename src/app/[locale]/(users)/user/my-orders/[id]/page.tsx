@@ -287,8 +287,9 @@ export default async function page({
                       <div
                         className={cn(
                           "bg-Grey-100 w-0.5 grow",
-                          status.toLocaleLowerCase() === "in_progress" &&
-                            "bg-Primary-300",
+                          ["in_progress", "completed"].includes(
+                            status.toLocaleLowerCase(),
+                          ) && "bg-Primary-300",
                           status.toLocaleLowerCase() === "cancelled" &&
                             "bg-Red-100",
                         )}
@@ -296,14 +297,26 @@ export default async function page({
                       <div
                         className={cn(
                           "border-Grey-100 size-4 rounded-full border md:size-6",
-                          status.toLocaleLowerCase() === "in_progress" &&
-                            "border-Primary-300",
+                          ["in_progress", "completed"].includes(
+                            status.toLocaleLowerCase(),
+                          ) && "border-Primary-300 bg-Primary-300",
                           status.toLocaleLowerCase() === "cancelled" &&
                             "border-Red-100 bg-Red-100",
                         )}
                       />
-                      <div className="bg-Grey-100 w-0.5 grow" />
-                      <div className="border-Grey-100 size-4 rounded-full border md:size-6" />
+                      <div
+                        className={cn(
+                          "bg-Grey-100 w-0.5 grow",
+                          ["completed"].includes(status) && "bg-Primary-300",
+                        )}
+                      />
+                      <div
+                        className={cn(
+                          "border-Grey-100 size-4 rounded-full border md:size-6",
+                          status.toLocaleLowerCase() === "completed" &&
+                            "border-Primary-300 bg-Primary-300",
+                        )}
+                      />
                     </div>
                     <div className="flex h-full flex-col items-start justify-between">
                       <div className="col-start text-Grey-90 gap-1">
