@@ -105,17 +105,18 @@ export function isHourlyTripOffer(
   return (offer as HourlyTripOffer).offer_type === "hourly";
 }
 
-export const isTripRequestOffer = (offer: TripOfferUnion): offer is TripOffer =>
-  "driver_fullname" in offer;
+export const isTripRequestOffer = (
+  offer: TripOfferUnion | undefined,
+): offer is TripOffer => !!offer && "driver_fullname" in offer;
 
 export function isDeliveryTripRequestOffer(
-  offer: TripOfferUnion,
+  offer: TripOfferUnion | undefined,
 ): offer is DeliveryTripOffer {
-  return (offer as DeliveryTripOffer).offer_type === "delivery";
+  return !!offer && (offer as DeliveryTripOffer).offer_type === "delivery";
 }
 
 export function isHourlyTripRequestOffer(
-  offer: TripOfferUnion,
+  offer: TripOfferUnion | undefined,
 ): offer is HourlyTripOffer {
-  return (offer as HourlyTripOffer).offer_type === "hourly";
+  return !!offer && (offer as HourlyTripOffer).offer_type === "hourly";
 }

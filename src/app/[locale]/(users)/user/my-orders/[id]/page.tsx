@@ -11,10 +11,11 @@ import BackButton from "@/components/ui/buttons/back-button";
 import BaseButton from "@/components/ui/buttons/base-button";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
 import RenderCallDialog from "@/components/ui/widgets/render-call-dialog";
+import RenderDownloadReceipt from "@/components/ui/widgets/render-download-receipt";
 import { convertEstimatedTimeLine, formatDate } from "@/helpers/date";
 import {
-  isDeliveryTripOffer,
-  isHourlyTripOffer,
+  isDeliveryTripRequestOffer,
+  isHourlyTripRequestOffer,
   isTripRequestOffer,
 } from "@/helpers/ride";
 import { StatusColorsMap } from "@/helpers/status";
@@ -29,7 +30,6 @@ import {
 import { getSingleTripRequestsApi } from "@/services/apis/ride.api";
 import {
   Calendar,
-  Download,
   IdCard,
   Luggage,
   PlaneLanding,
@@ -107,7 +107,7 @@ export default async function page({
 
   const vehicleInfo = isTripRequestOffer(offer)
     ? offer.vehicle_details
-    : isDeliveryTripOffer(offer) || isHourlyTripOffer(offer)
+    : isDeliveryTripRequestOffer(offer) || isHourlyTripRequestOffer(offer)
       ? offer.vehicle_info
       : null;
 
@@ -118,19 +118,19 @@ export default async function page({
         phone: offer.driver_phone,
         languages: offer.driver_languages,
       }
-    : isDeliveryTripOffer(offer) || isHourlyTripOffer(offer)
+    : isDeliveryTripRequestOffer(offer) || isHourlyTripRequestOffer(offer)
       ? offer.driver_info
       : null;
 
   const primaryPicture = isTripRequestOffer(offer)
     ? offer.vehicle_pictures.find((pic) => pic.is_primary)
-    : isDeliveryTripOffer(offer) || isHourlyTripOffer(offer)
+    : isDeliveryTripRequestOffer(offer) || isHourlyTripRequestOffer(offer)
       ? offer.vehicle_info.pictures.find((pic) => pic.is_primary)
       : null;
 
   const amenities = isTripRequestOffer(offer)
     ? offer
-    : isDeliveryTripOffer(offer) || isHourlyTripOffer(offer)
+    : isDeliveryTripRequestOffer(offer) || isHourlyTripRequestOffer(offer)
       ? offer.vehicle_info.amenities?.details
       : {};
 
@@ -233,19 +233,19 @@ export default async function page({
                       <Luggage className="text-Grey-400 size-4" />
                       <span>{luggage}</span>
                     </li>
-                    {flight_number.length > 0 && (
+                    {flight_number && flight_number.length > 0 && (
                       <li className="flex items-center gap-2">
                         <PlaneLanding className="text-Grey-400 size-4" />
                         <span>{flight_number}</span>
                       </li>
                     )}
-                    {name_to_hold.length > 0 && (
+                    {name_to_hold && name_to_hold.length > 0 && (
                       <li className="flex items-center gap-2">
                         <IdCard className="text-Grey-400 size-4" />
                         <span>{name_to_hold ?? "-"}</span>
                       </li>
                     )}
-                    {comment.length > 0 && (
+                    {comment && comment.length > 0 && (
                       <li className="flex items-center gap-2">
                         <Image
                           src={"/svgs/chat.svg"}
@@ -362,7 +362,9 @@ export default async function page({
                         </span>
                       </div>
                       <div className="flex items-center gap-2 sm:gap-4">
-                        <RenderCallDialog phoneNumber={driverInfo?.phone ?? ""} />
+                        <RenderCallDialog
+                          phoneNumber={driverInfo?.phone ?? ""}
+                        />
                         <StartChat
                           offer_id={offer.id}
                           request_id={Number(id)}
@@ -504,7 +506,7 @@ export default async function page({
                       <h5>Price</h5>
                       <h4 className="font-semibold">
                         {getCurrencySymbol(currency as CurrencyCode)}{" "}
-                        {offer.total_price}
+                        {(offer && offer.total_price) ?? 0.0}
                       </h4>
                     </div>
                     <div className="flex-between text-Grey-700 w-full text-sm md:text-base">
@@ -517,16 +519,13 @@ export default async function page({
                       <h5>Total</h5>
                       <h4 className="text-lg font-semibold md:text-xl">
                         {getCurrencySymbol(currency as CurrencyCode)}{" "}
-                        {offer.total_price}
+                        {(offer && offer.total_price) ?? 0.0}
                       </h4>
                     </div>
-                    <BaseButton
-                      disabled
-                      className="border-Grey-100 flex-center text-Grey-900! gap-2 border bg-white!"
-                    >
-                      <Download className="size-5" />
-                      <span>Download Receipt</span>
-                    </BaseButton>
+                    <RenderDownloadReceipt
+                      tripId={id}
+                      request_type={request_type}
+                    />
                   </div>
                 </div>
                 {["confirmed", "in_progress", "completed"].includes(
