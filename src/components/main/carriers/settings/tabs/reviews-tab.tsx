@@ -26,7 +26,6 @@ export default async function ReviewsTab() {
   }
 
   const reviews = rsp.body.results;
-  console.log("🚀 ~ ReviewsTab ~ reviews:", reviews);
 
   return (
     <div className="col-center gap-5">

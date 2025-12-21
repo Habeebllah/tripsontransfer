@@ -3,17 +3,18 @@ import { Badge } from "@/components/ui/badge";
 import BaseButton from "@/components/ui/buttons/base-button";
 import { StatusColorsMap } from "@/helpers/status";
 import { cn } from "@/lib/utils";
-import { Calendar, Clock4, Map, Phone, User } from "lucide-react";
+import { Calendar, Clock4, Map } from "lucide-react";
 import { convertEstimatedTimeLine, formatDate } from "@/helpers/date";
 import { getCurrencySymbol } from "@/lib/currency";
-import { getFirstName } from "@/helpers/string";
+import { formatLabel, getFirstName } from "@/helpers/string";
 import StartChat from "./actions/start-chat";
+import GetUserName from "../../header/get-user-name";
+import RenderCallDialog from "@/components/ui/widgets/render-call-dialog";
 
 const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
   const {
     offer_id,
     offer_type,
-    status,
     offer_price,
     request_book_id,
     passenger_fullname,
@@ -28,6 +29,7 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
     estimated_time,
     currency,
     label,
+    request_status,
   } = ride;
 
   return (
@@ -39,11 +41,11 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
             className={cn(
               "rounded-lg px-1 py-1 text-xs font-semibold capitalize sm:px-2",
               StatusColorsMap[
-                status.toLowerCase() as keyof typeof StatusColorsMap
+                request_status.toLowerCase() as keyof typeof StatusColorsMap
               ],
             )}
           >
-            {status}
+            {formatLabel(request_status)}
           </Badge>
         </h6>
         <h3 className="text-Grey-900 text-sm font-semibold md:text-base">
@@ -101,7 +103,7 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
       </div>
       <div className="mt-4 w-full px-5">
         <BaseButton
-          href={`/carrier/rides/${offer_id}?offer_type=${offer_type}`}
+          href={`/carrier/rides/${offer_id}?offer_type=${offer_type}&status=${request_status}`}
           className="bg-Grey-900! hover:bg-Grey-90! block"
         >
           View Details
@@ -110,7 +112,10 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
       <div className="w-full px-5 py-4">
         <div className="bg-Grey-10 border-Grey-50 mt-6 flex w-full items-center justify-between rounded-lg border p-4">
           <div className="flex flex-col items-start gap-1.5 sm:flex-row">
-            <User className="text-Grey-400 size-4" />
+            <GetUserName
+              fullName={passenger_fullname}
+              className="bg-Aqua-300! size-10 text-white"
+            />
             <span className="col-start">
               <span className="text-Grey-400 text-xs font-medium">
                 Passenger Name
@@ -121,9 +126,7 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
             </span>
           </div>
           <div className="flex items-center gap-2 sm:gap-5">
-            <button className="flex-center border-Aqua-25 text-Aqua-300 size-10 rounded-full border bg-white">
-              <Phone className="size-5" />
-            </button>
+            <RenderCallDialog phoneNumber="" />
             <StartChat
               offer_id={ride.offer_id}
               request_id={ride.request_id}

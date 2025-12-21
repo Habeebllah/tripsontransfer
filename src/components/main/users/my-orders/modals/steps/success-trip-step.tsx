@@ -1,5 +1,4 @@
 import BaseButton from "@/components/ui/buttons/base-button";
-import { DialogClose } from "@/components/ui/dialog";
 import { CircleCheck } from "lucide-react";
 import SubmitTipVerification from "./submit-tip-verification";
 import {
@@ -11,11 +10,13 @@ import {
 export default function SuccessTripStep({
   data,
   sessionId,
-  tipAmount
+  tipAmount,
+  handleClose,
 }: {
   data: TripPageOffer;
   sessionId: string;
   tipAmount: string;
+  handleClose: () => void;
 }) {
   const { offers } = data;
   const offer = offers[0];
@@ -53,11 +54,12 @@ export default function SuccessTripStep({
         Trip completed successfully. We appreciate you choosing GetTranzport —
         safe travels on your next ride.
       </p>
-      <DialogClose asChild>
-        <BaseButton className="bg-Secondary-900! min-h-10! py-3! text-white!">
-          Done
-        </BaseButton>
-      </DialogClose>
+      <BaseButton
+        onClick={handleClose}
+        className="bg-Secondary-900! min-h-10! py-3! text-white!"
+      >
+        Done
+      </BaseButton>
     </div>
   );
 }

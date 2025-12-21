@@ -1,14 +1,17 @@
 import BaseButton from "@/components/ui/buttons/base-button";
 import { DialogClose } from "@/components/ui/dialog";
+import { Loader2 } from "lucide-react";
 import React from "react";
 
 type StepProps = {
-  setStep: React.Dispatch<
-    React.SetStateAction<"confirm" | "rate" | "tip" | "success">
-  >;
+  handleCompleteConfirmTrip: () => Promise<void>;
+  isCompletingTrip: boolean;
 };
 
-export default function ConfirmFinalStopStep({ setStep }: StepProps) {
+export default function ConfirmFinalStopStep({
+  handleCompleteConfirmTrip,
+  isCompletingTrip,
+}: StepProps) {
   return (
     <div className="col-start w-full gap-4">
       <p className="text-Grey-700 text-sm font-normal md:text-base">
@@ -20,10 +23,15 @@ export default function ConfirmFinalStopStep({ setStep }: StepProps) {
           No, Dispute
         </DialogClose>
         <BaseButton
-          onClick={() => setStep("rate")}
-          className="bg-Secondary-900! min-h-10! py-3! text-white!"
+          onClick={handleCompleteConfirmTrip}
+          disabled={isCompletingTrip}
+          className="bg-Secondary-900! flex-center min-h-10! py-3! text-white!"
         >
-          Yes, Confirm
+          {isCompletingTrip ? (
+            <Loader2 className="size-4 animate-spin" />
+          ) : (
+            "Yes, Confirm"
+          )}
         </BaseButton>
       </div>
     </div>

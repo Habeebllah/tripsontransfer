@@ -2,10 +2,70 @@
 
 import {
   completeTripRequestApi,
+  passengerConfirmCompletedTripRequestApi,
+  passengerConfirmStartTripRequestApi,
   startTripRequestApi,
   tipRequestApi,
   tripFeedbackRequestApi,
 } from "@/services/apis/ride-status.api";
+
+export const passengerConfirmStartTripRequestAction = async (
+  id: string,
+  body: StarTripPayload,
+) => {
+  try {
+    const rsp = await passengerConfirmStartTripRequestApi(id, body);
+
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+
+    return {
+      error: false,
+      message: "Start Trip Request Confirmed successfully!",
+      data: rsp.body,
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
+
+export const passengerConfirmCompletedTripRequestAction = async (
+  id: string,
+  body: StarTripPayload,
+) => {
+  try {
+    const rsp = await passengerConfirmCompletedTripRequestApi(id, body);
+
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+
+    return {
+      error: false,
+      message: "Start Trip Request Confirmed successfully!",
+      data: rsp.body,
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
 
 export const startTripRequestAction = async (
   id: string,

@@ -91,7 +91,7 @@ export function getDriverInfo(offer: TripOfferUnion | undefined | null) {
 }
 
 export const isTripOffer = (offer: TripOfferUnion): offer is TripOffer =>
-  (offer as TripOffer).vehicle_details !== undefined;
+  (offer as TripOffer).offer_type !== undefined;
 
 export function isDeliveryTripOffer(
   offer: TripOfferUnion,
@@ -100,6 +100,21 @@ export function isDeliveryTripOffer(
 }
 
 export function isHourlyTripOffer(
+  offer: TripOfferUnion,
+): offer is HourlyTripOffer {
+  return (offer as HourlyTripOffer).offer_type === "hourly";
+}
+
+export const isTripRequestOffer = (offer: TripOfferUnion): offer is TripOffer =>
+  "driver_fullname" in offer;
+
+export function isDeliveryTripRequestOffer(
+  offer: TripOfferUnion,
+): offer is DeliveryTripOffer {
+  return (offer as DeliveryTripOffer).offer_type === "delivery";
+}
+
+export function isHourlyTripRequestOffer(
   offer: TripOfferUnion,
 ): offer is HourlyTripOffer {
   return (offer as HourlyTripOffer).offer_type === "hourly";

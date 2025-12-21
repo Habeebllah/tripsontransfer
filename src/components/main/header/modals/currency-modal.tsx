@@ -46,8 +46,7 @@ export default function CurrencyModal() {
       await persistCurrency(selectedCurrency.code as CurrencyCode);
       router.refresh();
       setIsOpen(false);
-    } catch (error) {
-      console.log("🚀 ~ handleCurrencyChange ~ error:", error);
+    } catch {
     } finally {
       setIsChanging(false);
     }

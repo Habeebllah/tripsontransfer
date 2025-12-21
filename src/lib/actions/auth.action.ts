@@ -217,10 +217,8 @@ export const logoutAction = async () => {
 };
 
 export const updateUserInfoAction = async (payload: FormData) => {
-  console.log("🚀 ~ updateUserInfoAction ~ payload:", payload)
   try {
     const response = await updateUserApi(payload);
-    console.log("🚀 ~ updateUserInfoAction ~ response:", response)
 
     if (!response.ok) {
       return {

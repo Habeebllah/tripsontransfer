@@ -11,26 +11,29 @@ import {
   DialogTrigger,
 } from "@/components/ui/dialog";
 import { handleError, handleSuccess } from "@/helpers/status";
-import { startTripRequestAction } from "@/lib/actions/ride-status.action";
+import { passengerConfirmStartTripRequestAction } from "@/lib/actions/ride-status.action";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 
 export default function PickUpModal({ data }: { data: TripPageOffer }) {
-  const { refresh } = useRouter();
+  const { refresh, push } = useRouter();
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isOpen, setIsOpen] = useState(false);
 
   const handleStartTrip = async () => {
     setIsSubmitting(true);
     try {
-      const rsp = await startTripRequestAction(String(data.id), {
-        request_type: data.request_type,
-      });
+      const rsp = await passengerConfirmStartTripRequestAction(
+        String(data.id),
+        {
+          request_type: data.request_type,
+        },
+      );
 
       if (rsp?.error) {
         handleError(rsp?.message);
       } else {
-        handleSuccess(rsp.message);
+        handleSuccess(rsp.message, push, "/user/my-orders");
         setIsOpen(false);
         refresh();
       }

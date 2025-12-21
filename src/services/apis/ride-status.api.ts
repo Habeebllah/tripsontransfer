@@ -1,5 +1,27 @@
 import { Api } from "./api";
 
+export const passengerConfirmStartTripRequestApi = async (
+  id: string,
+  body: StarTripPayload,
+) => {
+  return Api.post<StarTripPayload, RideTripStatusResponse>(
+    `/ride/passenger/requests/${id}/confirm-started/`,
+    body,
+    true,
+  );
+};
+
+export const passengerConfirmCompletedTripRequestApi = async (
+  id: string,
+  body: StarTripPayload,
+) => {
+  return Api.post<StarTripPayload, RideTripStatusResponse>(
+    `/ride/passenger/requests/${id}/confirm-completed/`,
+    body,
+    true,
+  );
+};
+
 export const startTripRequestApi = async (
   id: string,
   body: StarTripPayload,
@@ -33,10 +55,7 @@ export const tripFeedbackRequestApi = async (
   );
 };
 
-export const tipRequestApi = async (
-  id: string,
-  body: TipPayload,
-) => {
+export const tipRequestApi = async (id: string, body: TipPayload) => {
   return Api.post<TipPayload, TipResponse>(
     `/ride/requests/${id}/tip/`,
     body,

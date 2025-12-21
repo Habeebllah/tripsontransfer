@@ -15,8 +15,6 @@ interface UserInfo {
 }
 
 interface ApplicationContextType {
-  distanceUnit: DistanceUnit;
-  setDistanceUnit: (unit: DistanceUnit) => void;
   currency: CurrencyType;
   setCurrency: (currency: CurrencyType) => void;
   userInfo: UserInfo | null;
@@ -30,7 +28,6 @@ const ApplicationContext = createContext<ApplicationContextType | undefined>(
 const CURRENCY_STORAGE_KEY = "app_currency";
 
 export function ApplicationProvider({ children }: { children: ReactNode }) {
-  const [distanceUnit, setDistanceUnit] = useState<DistanceUnit>("km");
   const [currency, setCurrency] = useState<CurrencyType>(CURRENCIES.USD);
   const [userInfo, setUserInfo] = useState<UserInfo | null>(null);
 
@@ -209,8 +206,6 @@ export function ApplicationProvider({ children }: { children: ReactNode }) {
   return (
     <ApplicationContext.Provider
       value={{
-        distanceUnit,
-        setDistanceUnit,
         currency,
         setCurrency,
         userInfo,

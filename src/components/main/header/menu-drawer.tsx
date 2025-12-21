@@ -33,7 +33,7 @@ export default function MenuDrawer() {
     <Drawer direction="right">
       <DrawerTrigger>
         <svg
-          className="size-6 -translate-x-3 md:size-8 md:translate-0"
+          className="size-6 md:size-8"
           viewBox="0 0 28 28"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
