@@ -3,12 +3,13 @@ import { Badge } from "@/components/ui/badge";
 import BaseButton from "@/components/ui/buttons/base-button";
 import { StatusColorsMap } from "@/helpers/status";
 import { cn } from "@/lib/utils";
-import { Calendar, Clock4, Map, Phone } from "lucide-react";
+import { Calendar, Clock4, Map } from "lucide-react";
 import { convertEstimatedTimeLine, formatDate } from "@/helpers/date";
 import { getCurrencySymbol } from "@/lib/currency";
 import { formatLabel, getFirstName } from "@/helpers/string";
 import StartChat from "./actions/start-chat";
 import GetUserName from "../../header/get-user-name";
+import RenderCallDialog from "@/components/ui/widgets/render-call-dialog";
 
 const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
   const {
@@ -125,9 +126,7 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
             </span>
           </div>
           <div className="flex items-center gap-2 sm:gap-5">
-            <button className="flex-center border-Aqua-25 text-Aqua-300 size-10 rounded-full border bg-white">
-              <Phone className="size-5" />
-            </button>
+            <RenderCallDialog phoneNumber="" />
             <StartChat
               offer_id={ride.offer_id}
               request_id={ride.request_id}

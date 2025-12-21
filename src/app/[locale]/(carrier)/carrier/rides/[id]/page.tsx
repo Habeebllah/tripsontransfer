@@ -6,7 +6,7 @@ import BackButton from "@/components/ui/buttons/back-button";
 import BaseButton from "@/components/ui/buttons/base-button";
 import { StatusColorsMap } from "@/helpers/status";
 import { cn } from "@/lib/utils";
-import { Calendar, Phone, TriangleAlert, User } from "lucide-react";
+import { Calendar, TriangleAlert, User } from "lucide-react";
 import { Metadata } from "next";
 import Image from "next/image";
 import Chat from "/public/svgs/chat.svg";
@@ -26,6 +26,7 @@ import {
 } from "@/services/apis/carrier-ride.api";
 import StartChat from "@/components/main/carriers/rides/actions/start-chat";
 import { getCurrencySymbol } from "@/lib/currency";
+import RenderCallDialog from "@/components/ui/widgets/render-call-dialog";
 
 export const metadata: Metadata = {
   title: "Carrier - Ride Details",
@@ -200,9 +201,7 @@ export default async function page({
                 </span>
               </div>
               <div className="flex items-center gap-3">
-                <button className="flex-center border-Aqua-25 text-Aqua-300 size-10 rounded-full border bg-white">
-                  <Phone className="size-5" />
-                </button>
+                <RenderCallDialog phoneNumber="" />
                 <StartChat
                   offer_id={offer_id}
                   request_id={request_id}

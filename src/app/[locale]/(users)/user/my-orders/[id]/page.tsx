@@ -10,11 +10,12 @@ import { Badge } from "@/components/ui/badge";
 import BackButton from "@/components/ui/buttons/back-button";
 import BaseButton from "@/components/ui/buttons/base-button";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
+import RenderCallDialog from "@/components/ui/widgets/render-call-dialog";
 import { convertEstimatedTimeLine, formatDate } from "@/helpers/date";
 import {
   isDeliveryTripOffer,
   isHourlyTripOffer,
-  isTripOffer,
+  isTripRequestOffer,
 } from "@/helpers/ride";
 import { StatusColorsMap } from "@/helpers/status";
 import { formatLabel, getFirstName } from "@/helpers/string";
@@ -31,7 +32,6 @@ import {
   Download,
   IdCard,
   Luggage,
-  Phone,
   PlaneLanding,
   TriangleAlert,
   Users,
@@ -105,13 +105,13 @@ export default async function page({
 
   const offer = offers[0];
 
-  const vehicleInfo = isTripOffer(offer)
+  const vehicleInfo = isTripRequestOffer(offer)
     ? offer.vehicle_details
     : isDeliveryTripOffer(offer) || isHourlyTripOffer(offer)
       ? offer.vehicle_info
       : null;
 
-  const driverInfo = isTripOffer(offer)
+  const driverInfo = isTripRequestOffer(offer)
     ? {
         fullname: offer.driver_fullname,
         email: offer.driver_email,
@@ -122,13 +122,13 @@ export default async function page({
       ? offer.driver_info
       : null;
 
-  const primaryPicture = isTripOffer(offer)
+  const primaryPicture = isTripRequestOffer(offer)
     ? offer.vehicle_pictures.find((pic) => pic.is_primary)
     : isDeliveryTripOffer(offer) || isHourlyTripOffer(offer)
       ? offer.vehicle_info.pictures.find((pic) => pic.is_primary)
       : null;
 
-  const amenities = isTripOffer(offer)
+  const amenities = isTripRequestOffer(offer)
     ? offer
     : isDeliveryTripOffer(offer) || isHourlyTripOffer(offer)
       ? offer.vehicle_info.amenities?.details
@@ -336,84 +336,85 @@ export default async function page({
               {status.toLocaleLowerCase() === "completed" && (
                 <InProgressModal data={rsp.body} />
               )}
-              <div className="col-start border-Grey-100 w-full gap-5 rounded-xl border bg-white">
-                <div className="border-Grey-50 w-full border-b px-4 py-2">
-                  <h2 className="text-Grey-900 text-base font-semibold">
-                    Driver Details
-                  </h2>
-                </div>
-                <div className="w-full px-5 pb-8">
-                  <div className="bg-Grey-10 border-Grey-50 flex w-full items-center justify-between rounded-lg border p-4">
-                    <div className="flex flex-col items-start gap-1.5 sm:flex-row">
-                      <GetUserName
-                        fullName={driverInfo?.fullname ?? "Passenger"}
-                        className="bg-Aqua-300! size-10 text-white"
-                      />
-                      <span className="col-start">
-                        <span className="text-Grey-400 text-xs font-medium">
-                          Driver Name
+              {status.toLocaleLowerCase() !== "cancelled" && (
+                <div className="col-start border-Grey-100 w-full gap-5 rounded-xl border bg-white">
+                  <div className="border-Grey-50 w-full border-b px-4 py-2">
+                    <h2 className="text-Grey-900 text-base font-semibold">
+                      Driver Details
+                    </h2>
+                  </div>
+                  <div className="w-full px-5 pb-8">
+                    <div className="bg-Grey-10 border-Grey-50 flex w-full items-center justify-between rounded-lg border p-4">
+                      <div className="flex flex-col items-start gap-1.5 sm:flex-row">
+                        <GetUserName
+                          fullName={driverInfo?.fullname ?? "Passenger"}
+                          className="bg-Aqua-300! size-10 text-white"
+                        />
+                        <span className="col-start">
+                          <span className="text-Grey-400 text-xs font-medium">
+                            Driver Name
+                          </span>
+                          <span className="text-sm font-medium">
+                            {driverInfo?.fullname
+                              ? getFirstName(driverInfo.fullname)
+                              : driverInfo && getFirstName(driverInfo.email)}
+                          </span>
                         </span>
-                        <span className="text-sm font-medium">
-                          {driverInfo?.fullname
-                            ? getFirstName(driverInfo.fullname)
-                            : (driverInfo?.email ?? "-")}
-                        </span>
-                      </span>
-                    </div>
-                    <div className="flex items-center gap-2 sm:gap-4">
-                      <button className="flex-center border-Aqua-25 text-Aqua-300 size-10 rounded-full border bg-white">
-                        <Phone className="size-5" />
-                      </button>
-                      <StartChat
-                        offer_id={offer.id}
-                        request_id={Number(id)}
-                        request_type={requestTypeMap[request_type]}
-                      />
+                      </div>
+                      <div className="flex items-center gap-2 sm:gap-4">
+                        <RenderCallDialog phoneNumber={driverInfo?.phone ?? ""} />
+                        <StartChat
+                          offer_id={offer.id}
+                          request_id={Number(id)}
+                          request_type={requestTypeMap[request_type]}
+                        />
+                      </div>
                     </div>
                   </div>
                 </div>
-              </div>
-              <div className="col-start border-Grey-100 w-full gap-5 rounded-xl border bg-white">
-                <div className="border-Grey-50 w-full border-b px-4 py-2">
-                  <h2 className="text-Grey-900 text-base font-semibold">
-                    Vehicle Details
-                  </h2>
-                </div>
-                <div className="grid w-full grid-cols-1 gap-4 px-4 pb-5 md:grid-cols-[327px_1fr]">
-                  <div className="col-start w-full gap-4">
-                    <div className="bg-Grey-25 flex-center relative min-h-[200px] w-full rounded-lg">
-                      <Image
-                        src={primaryPicture?.url ?? "/svgs/no-ride.svg"}
-                        alt="car image"
-                        fill
-                      />
-                    </div>
-                    <h3 className="text-Grey-500 flex-start gap-5 text-base font-medium md:text-lg">
-                      <span>License Plate</span>{" "}
-                      <span className="text-Grey-900 text-lg font-bold md:text-xl">
-                        {vehicleInfo?.plate_number ?? "-"}
-                      </span>
-                    </h3>
+              )}
+              {status.toLocaleLowerCase() !== "cancelled" && (
+                <div className="col-start border-Grey-100 w-full gap-5 rounded-xl border bg-white">
+                  <div className="border-Grey-50 w-full border-b px-4 py-2">
+                    <h2 className="text-Grey-900 text-base font-semibold">
+                      Vehicle Details
+                    </h2>
                   </div>
+                  <div className="grid w-full grid-cols-1 gap-4 px-4 pb-5 md:grid-cols-[327px_1fr]">
+                    <div className="col-start w-full gap-4">
+                      <div className="bg-Grey-25 flex-center relative min-h-[200px] w-full rounded-lg">
+                        <Image
+                          src={primaryPicture?.url ?? "/svgs/no-ride.svg"}
+                          alt="car image"
+                          fill
+                        />
+                      </div>
+                      <h3 className="text-Grey-500 flex-start gap-5 text-base font-medium md:text-lg">
+                        <span>License Plate</span>{" "}
+                        <span className="text-Grey-900 text-lg font-bold md:text-xl">
+                          {vehicleInfo?.plate_number ?? "-"}
+                        </span>
+                      </h3>
+                    </div>
 
-                  <div className="col-start w-full gap-2">
-                    <div className="grid w-full grid-cols-2">
-                      <p className="text-Grey-500 text-base font-medium md:text-lg">
-                        Brand
-                      </p>
-                      <p className="text-Grey-900 text-base font-bold md:text-lg">
-                        {vehicleInfo?.brand ?? "-"}
-                      </p>
-                    </div>
-                    <div className="grid w-full grid-cols-2">
-                      <p className="text-Grey-500 text-base font-medium md:text-lg">
-                        Model
-                      </p>
-                      <p className="text-Grey-900 text-base font-bold md:text-lg">
-                        {vehicleInfo?.model ?? "-"}
-                      </p>
-                    </div>
-                    {/* <div className="grid w-full grid-cols-2">
+                    <div className="col-start w-full gap-2">
+                      <div className="grid w-full grid-cols-2">
+                        <p className="text-Grey-500 text-base font-medium md:text-lg">
+                          Brand
+                        </p>
+                        <p className="text-Grey-900 text-base font-bold md:text-lg">
+                          {vehicleInfo?.brand ?? "-"}
+                        </p>
+                      </div>
+                      <div className="grid w-full grid-cols-2">
+                        <p className="text-Grey-500 text-base font-medium md:text-lg">
+                          Model
+                        </p>
+                        <p className="text-Grey-900 text-base font-bold md:text-lg">
+                          {vehicleInfo?.model ?? "-"}
+                        </p>
+                      </div>
+                      {/* <div className="grid w-full grid-cols-2">
                       <p className="text-Grey-500 text-base font-medium md:text-lg">
                         Class
                       </p>
@@ -421,60 +422,62 @@ export default async function page({
                         {vehicle_category_name}
                       </p>
                     </div> */}
-                    <div className="grid w-full grid-cols-2">
-                      <p className="text-Grey-500 text-base font-medium md:text-lg">
-                        Passengers
-                      </p>
-                      <p className="text-Grey-900 text-base font-bold md:text-lg">
-                        {vehicleInfo?.no_of_passengers ?? "-"}
-                      </p>
-                    </div>
-                    <div className="grid w-full grid-cols-2">
-                      <p className="text-Grey-500 text-base font-medium md:text-lg">
-                        Luggage
-                      </p>
-                      <p className="text-Grey-900 text-base font-bold md:text-lg">
-                        {vehicleInfo?.no_of_luggage ?? "-"}
-                      </p>
-                    </div>
-                    <div className="grid w-full grid-cols-2">
-                      <p className="text-Grey-500 text-base font-medium md:text-lg">
-                        Year
-                      </p>
-                      <p className="text-Grey-900 text-base font-bold md:text-lg">
-                        {vehicleInfo?.year ?? "-"}
-                      </p>
-                    </div>
-                    <div className="grid w-full grid-cols-2">
-                      <p className="text-Grey-500 text-base font-medium md:text-lg">
-                        Color
-                      </p>
-                      <p className="text-Grey-900 text-base font-bold capitalize md:text-lg">
-                        {vehicleInfo?.color ?? "-"}
-                      </p>
-                    </div>
-                    <div className="grid w-full grid-cols-2">
-                      <p className="text-Grey-500 text-base font-medium md:text-lg">
-                        Amenity
-                      </p>
-                      <div className="flex flex-wrap gap-3">
-                        {VEHICLES_OFFERS.filter((feature) => {
-                          const backendField = OFFER_FEATURE_MAP[feature.value];
-                          return amenities?.[backendField] === true;
-                        }).map((feature, idx) => (
-                          <Image
-                            key={idx}
-                            src={feature.icon}
-                            alt={feature.name}
-                            width={20}
-                            height={20}
-                          />
-                        ))}
+                      <div className="grid w-full grid-cols-2">
+                        <p className="text-Grey-500 text-base font-medium md:text-lg">
+                          Passengers
+                        </p>
+                        <p className="text-Grey-900 text-base font-bold md:text-lg">
+                          {vehicleInfo?.no_of_passengers ?? "-"}
+                        </p>
+                      </div>
+                      <div className="grid w-full grid-cols-2">
+                        <p className="text-Grey-500 text-base font-medium md:text-lg">
+                          Luggage
+                        </p>
+                        <p className="text-Grey-900 text-base font-bold md:text-lg">
+                          {vehicleInfo?.no_of_luggage ?? "-"}
+                        </p>
+                      </div>
+                      <div className="grid w-full grid-cols-2">
+                        <p className="text-Grey-500 text-base font-medium md:text-lg">
+                          Year
+                        </p>
+                        <p className="text-Grey-900 text-base font-bold md:text-lg">
+                          {vehicleInfo?.year ?? "-"}
+                        </p>
+                      </div>
+                      <div className="grid w-full grid-cols-2">
+                        <p className="text-Grey-500 text-base font-medium md:text-lg">
+                          Color
+                        </p>
+                        <p className="text-Grey-900 text-base font-bold capitalize md:text-lg">
+                          {vehicleInfo?.color ?? "-"}
+                        </p>
+                      </div>
+                      <div className="grid w-full grid-cols-2">
+                        <p className="text-Grey-500 text-base font-medium md:text-lg">
+                          Amenity
+                        </p>
+                        <div className="flex flex-wrap gap-3">
+                          {VEHICLES_OFFERS.filter((feature) => {
+                            const backendField =
+                              OFFER_FEATURE_MAP[feature.value];
+                            return amenities?.[backendField] === true;
+                          }).map((feature, idx) => (
+                            <Image
+                              key={idx}
+                              src={feature.icon}
+                              alt={feature.name}
+                              width={20}
+                              height={20}
+                            />
+                          ))}
+                        </div>
                       </div>
                     </div>
                   </div>
                 </div>
-              </div>
+              )}
               <div
                 className={cn(
                   "grid w-full grid-cols-1 gap-5",

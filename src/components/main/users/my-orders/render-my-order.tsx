@@ -2,7 +2,7 @@ import { Badge } from "@/components/ui/badge";
 import BaseButton from "@/components/ui/buttons/base-button";
 import { StatusColorsMap } from "@/helpers/status";
 import { cn } from "@/lib/utils";
-import { Calendar, Clock4, User, Users, Phone, Briefcase } from "lucide-react";
+import { Calendar, Clock4, Users, Briefcase } from "lucide-react";
 import FilterActions from "./actions/filter-actions";
 import { formatDate } from "@/helpers/date";
 import { getAllTripRequestsApi } from "@/services/apis/ride.api";
@@ -18,6 +18,8 @@ import {
   isDeliveryRequest,
 } from "@/helpers/ride";
 import DownIcon from "@/components/icons/down-icon";
+import GetUserName from "../../header/get-user-name";
+import RenderCallDialog from "@/components/ui/widgets/render-call-dialog";
 
 export default async function RenderMyOrder({
   status = "all",
@@ -212,31 +214,25 @@ export default async function RenderMyOrder({
                   {["confirmed", "in_progress", "completed"].includes(
                     order.status.toLocaleLowerCase(),
                   ) && (
-                    <div className="bg-Grey-10 border-Grey-50 col-start mt-6 w-full gap-2 rounded-lg border p-4">
-                      <h4 className="text-Grey-95 text-xs font-medium">
-                        Driver Information
-                      </h4>
-                      <div className="flex flex-wrap gap-4">
-                        <div className="flex-start gap-1.5">
-                          <User className="text-Grey-400 size-4" />
-                          <span className="text-Grey-900 text-sm font-normal">
+                    <div className="bg-Grey-10 border-Grey-50 mt-5 flex w-full items-center justify-between rounded-lg border p-4">
+                      <div className="flex flex-col items-start gap-1.5 sm:flex-row">
+                        <GetUserName
+                          fullName={driver?.fullname ?? "Passenger"}
+                          className="bg-Aqua-300! size-10 text-white"
+                        />
+                        <span className="col-start">
+                          <span className="text-Grey-400 text-xs font-medium">
+                            Driver Name
+                          </span>
+                          <span className="text-sm font-medium">
                             {driver?.fullname
                               ? getFirstName(driver.fullname)
-                              : (driver?.email ?? "-")}
+                              : getFirstName(driver?.email)}
                           </span>
-                        </div>
-                        <div className="flex-start gap-1.5">
-                          <Phone className="text-Grey-400 size-4" />
-                          <span className="text-Grey-900 text-sm font-normal">
-                            {driver?.phone ?? "-"}
-                          </span>
-                        </div>
-                        {/* <div className="flex-start gap-1.5">
-                          <Car className="text-Grey-400 size-4" />
-                          <span className="text-Grey-900 text-sm font-normal">
-                            {driver?.carrier_vehicle_name}
-                          </span>
-                        </div> */}
+                        </span>
+                      </div>
+                      <div className="flex items-center gap-2 sm:gap-4">
+                        <RenderCallDialog phoneNumber={driver?.phone ?? ""} />
                       </div>
                     </div>
                   )}
