@@ -124,7 +124,7 @@ export default function DirectionMap({ from, to }: DirectionMapProps) {
 
           {!sheetCollapsed && (
             <div className="p-4">
-              <h3 className="mb-2 text-lg font-bold">Going For Picking Up</h3>
+              <h3 className="mb-2 text-lg font-bold">Heading for Picking Up</h3>
 
               {/* ETA */}
               <div className="mb-4 flex items-center text-sm">

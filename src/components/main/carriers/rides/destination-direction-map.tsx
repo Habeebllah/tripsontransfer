@@ -158,7 +158,7 @@ export default function DestinationDirectionMap({
 
           {!sheetCollapsed && (
             <div className="p-4">
-              <h3 className="mb-2 text-lg font-bold">Going For Picking Up</h3>
+              <h3 className="mb-2 text-lg font-bold">Heading to destination</h3>
 
               {/* ETA */}
               <div className="mb-4 flex items-center text-sm">
