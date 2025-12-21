@@ -72,7 +72,7 @@ export default function MakeOfferForm({
     ? `${selectedDriver.fullname ?? ""}`.trim()
     : "Select driver";
 
-  const priceRange = parsePriceRange(recommededPrice);
+  const priceRange = parsePriceRange(recommededPrice) ?? undefined;
 
   const offerPrice = watch("offer_price");
   const priceStatus = getPriceStatus(offerPrice ?? "", priceRange);
@@ -414,12 +414,16 @@ export default function MakeOfferForm({
           className={cn("mt-1 text-sm font-medium", {
             "text-red-500": priceStatus === "too_high",
             "text-yellow-500": priceStatus === "too_low",
-            "text-green-600": priceStatus === "recommended",
+            "text-green-600": ["excellent", "good", "fair"].includes(
+              priceStatus,
+            ),
           })}
         >
-          {priceStatus === "too_high" && "Offer is too high and not suitable"}
-          {priceStatus === "too_low" && "Offer is too low"}
-          {priceStatus === "recommended" && "Offer is within recommended range"}
+          {priceStatus === "too_high" && "Too High"}
+          {priceStatus === "too_low" && "Too Low"}
+          {priceStatus === "excellent" && "Excellent"}
+          {priceStatus === "good" && "Good"}
+          {priceStatus === "fair" && "Fair"}
         </p>
       )}
 
