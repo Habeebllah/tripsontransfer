@@ -13,7 +13,7 @@ export const deleteVehicleFormSchema = z.object({
 type DeleteVehicleFormValues = z.infer<typeof deleteVehicleFormSchema>;
 
 export const useDeleteVehiclePicture = ({ id }: { id: number }) => {
-  const { push } = useRouter();
+  const { refresh } = useRouter();
   const [openModal, setOpenModal] = useState(false);
   const { control, handleSubmit, formState } = useForm<DeleteVehicleFormValues>(
     {
@@ -30,11 +30,7 @@ export const useDeleteVehiclePicture = ({ id }: { id: number }) => {
       if (rsp?.error) {
         handleError(rsp?.message || "Something when wrong");
       } else {
-        handleSuccess(
-          "Deleted Successfully",
-          push,
-          "/carrier/settings?tab=vehicle",
-        );
+        handleSuccess("Deleted Successfully", refresh);
         setOpenModal(false);
       }
     } catch {

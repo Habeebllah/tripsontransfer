@@ -13,7 +13,9 @@ export const getSingleDriverVehicleApi = async (id: string) => {
 };
 
 export const getAllVehiclesApi = async () => {
-  return Api.get<CarrierBrowseVehicleResponse>("/carrier/vehicles/", true);
+  const url = `/carrier/vehicles/`;
+
+  return Api.get<CarrierBrowseVehicleResponse>(url, true);
 };
 
 export const getAllAvailableRequestsApi = async () => {
@@ -43,17 +45,14 @@ export const getVehiclePicturesApi = async (id: string) => {
 };
 
 export const getVehicleDriverApi = async () => {
-  return Api.get<CarrierVehicleDriverResponse>(
-    `/carrier/drivers/my-assignments/`,
-    true,
-  );
+  const url = `/carrier/drivers/my-assignments/`;
+
+  return Api.get<CarrierVehicleDriverResponse>(url, true);
 };
 
 export const getPreferredPickupAreasApi = async () => {
-  return Api.get<CarrierPreferredPickupAreaResponse>(
-    `/carrier/preferred-pickup-areas/`,
-    true,
-  );
+  const url = `/carrier/preferred-pickup-areas/`;
+  return Api.get<CarrierPreferredPickupAreaResponse>(url, true);
 };
 
 export const getIndividualCarrierProfilesApi = async () => {

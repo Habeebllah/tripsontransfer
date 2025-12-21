@@ -31,11 +31,7 @@ interface RatingDistribution {
   "5": number;
 }
 
-interface DriverFeedbacksResponse {
-  count: number;
-  next: string | null;
-  previous: string | null;
-  results: FeedbackResult[];
+interface DriverFeedbacksResponse extends BackendPaginatedResponse<FeedbackResult> {
   average_rating: number;
   total_feedbacks: number;
   rating_distribution: RatingDistribution;

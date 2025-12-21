@@ -27,12 +27,7 @@ type Article = {
   created_at: string;
 };
 
-type BlogArticleResponse = ApiResponse & {
-  count: number;
-  next: number | null;
-  previous: number | null;
-  results: Article[];
-};
+type BlogArticleResponse = ApiResponse & BackendPaginatedResponse<Article>;
 
 type Resource = {
   id: number;
@@ -50,9 +45,6 @@ type Resource = {
   created_at: string;
 };
 
-type BlogResourceResponse = ApiResponse & {
-  count: number;
-  next: number | null;
-  previous: number | null;
-  results: Resource[];
-};
+type BlogResourceResponse = ApiResponse & BackendPaginatedResponse<Resource>;
+
+

@@ -12,7 +12,7 @@ export default function MyDeliveryRequestOfferClient({
   const pagination = usePagination(paginatedData);
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-6 w-full">
       {paginatedData.data.map((offer) => (
         <DeliveryRequestOfferCard offer={offer} key={offer.id} />
       ))}

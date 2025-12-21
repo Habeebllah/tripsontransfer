@@ -70,8 +70,14 @@ export const getSingleRideHourlyRequestsApi = async (id: string) => {
   return Api.get<HourlyRequest>(`/ride/hourly-requests/${id}/`, true);
 };
 
-export const getAllTripRequestsApi = async () => {
-  return Api.get<TripRequestResponse>("/ride/passenger/requests/", true);
+export const getAllTripRequestsApi = async (page?: number) => {
+  let url = "/ride/passenger/requests/";
+
+  if (page) {
+    url += `?page=${encodeURIComponent(page)}`;
+  }
+
+  return Api.get<TripRequestResponse>(url, true);
 };
 
 export const getSingleTripRequestsApi = async (

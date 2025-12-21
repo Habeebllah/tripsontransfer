@@ -200,12 +200,7 @@ type RideRequest = {
 
 type TripRequest = RideRequest | HourlyRequest | DeliveryRequest;
 
-type TripRequestResponse = ApiResponse & {
-  count: number;
-  next: number | null;
-  previous: number | null;
-  results: TripRequest[];
-};
+type TripRequestResponse = ApiResponse & BackendPaginatedResponse<TripRequest>;
 
 type RidesRequestPayload = {
   pickup: string;

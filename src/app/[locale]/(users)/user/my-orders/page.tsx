@@ -7,9 +7,12 @@ export const metadata: Metadata = {
 };
 
 export default function Page(props: {
-  searchParams: Promise<{ status: "all" | "active" | "history" }>;
+  searchParams: Promise<{
+    status: "all" | "active" | "history";
+    page?: string;
+  }>;
 }) {
-  const { status } = use(props.searchParams);
+  const { status, page } = use(props.searchParams);
 
   return (
     <main>
@@ -19,7 +22,7 @@ export default function Page(props: {
             My Trips
           </h1>
 
-          <RenderMyOrder status={status} />
+          <RenderMyOrder status={status} page={Number(page ?? 1)} />
         </div>
       </section>
     </main>
