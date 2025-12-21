@@ -200,12 +200,7 @@ type RideRequest = {
 
 type TripRequest = RideRequest | HourlyRequest | DeliveryRequest;
 
-type TripRequestResponse = ApiResponse & {
-  count: number;
-  next: number | null;
-  previous: number | null;
-  results: TripRequest[];
-};
+type TripRequestResponse = ApiResponse & BackendPaginatedResponse<TripRequest>;
 
 type RidesRequestPayload = {
   pickup: string;
@@ -361,26 +356,14 @@ type HourlyOfferDetail = {
   updated_at: string;
 };
 
-type RideDriverMyOfferResponse = ApiResponse & {
-  count: number;
-  next: number | null;
-  previous: number | null;
-  results: RideOfferDetail[];
-};
+type RideDriverMyOfferResponse = ApiResponse &
+  BackendPaginatedResponse<RideOfferDetail>;
 
-type HourlyDriverMyOfferResponse = ApiResponse & {
-  count: number;
-  next: number | null;
-  previous: number | null;
-  results: HourlyOfferDetail[];
-};
+type HourlyDriverMyOfferResponse = ApiResponse &
+  BackendPaginatedResponse<HourlyOfferDetail>;
 
-type DeliveryDriverMyOfferResponse = ApiResponse & {
-  count: number;
-  next: number | null;
-  previous: number | null;
-  results: DeliveryOfferDetail[];
-};
+type DeliveryDriverMyOfferResponse = ApiResponse &
+  BackendPaginatedResponse<DeliveryOfferDetail>;
 
 type RideOfferRequestPayload = {
   ride_offer_request: number;

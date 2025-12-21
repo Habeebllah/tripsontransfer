@@ -44,12 +44,8 @@ type CarrierVehicleList = {
   updated_at: string;
 };
 
-type CarrierBrowseVehicleResponse = ApiResponse & {
-  count: number;
-  next: number | null;
-  previous: number | null;
-  results: CarrierVehicleList[];
-};
+type CarrierBrowseVehicleResponse = ApiResponse &
+  BackendPaginatedResponse<CarrierVehicleList>;
 
 type CarrierVehiclePicture = {
   id: number;
@@ -117,12 +113,8 @@ type CarrierVehicleForDriverPayload = {
   status: string;
 };
 
-type CarrierVehicleDriverResponse = ApiResponse & {
-  count: number;
-  next: number | null;
-  previous: number | null;
-  results: CarrierVehicleDriver[];
-};
+type CarrierVehicleDriverResponse = ApiResponse &
+  BackendPaginatedResponse<CarrierVehicleDriver>;
 
 type CarrierVehiclePictureResponse = ApiResponse & {
   count: number;
@@ -268,12 +260,8 @@ type CarrierPreferredPickupArea = {
   updated_at: string;
 };
 
-type CarrierPreferredPickupAreaResponse = ApiResponse & {
-  count: number;
-  next: number | null;
-  previous: number | null;
-  results: CarrierPreferredPickupArea[];
-};
+type CarrierPreferredPickupAreaResponse = ApiResponse &
+  BackendPaginatedResponse<CarrierPreferredPickupArea>;
 
 type CarrierProfilePayload = {
   country: string;

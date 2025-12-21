@@ -74,13 +74,13 @@ export default function EditVehicleForm({
   return (
     <form onSubmit={onSubmit} className="col-start w-full gap-5">
       <div className="border-Grey-100 flex-start relative w-full gap-6 rounded-lg border p-4">
-        <Image
-          src={photo ? photo.picture : "/svgs/no-ride.svg"}
-          alt={`${brand} Vehicle image`}
-          width={100}
-          height={100}
-          className="rounded object-cover"
-        />
+        <div className="relative w-[140px] h-[120px] rounded-lg overflow-hidden">
+          <Image
+            src={photo ? photo.picture : "/svgs/no-ride.svg"}
+            alt={`${brand} Vehicle image`}
+            fill
+          />
+        </div>
         <div className="col-start flex-1 gap-2">
           <div className="flex-between w-full">
             <h3 className="text-lg font-semibold">

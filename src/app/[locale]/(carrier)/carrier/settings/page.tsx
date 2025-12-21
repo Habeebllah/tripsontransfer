@@ -16,9 +16,9 @@ export const metadata: Metadata = {
 };
 
 export default function Page(props: {
-  searchParams: Promise<{ tab?: string; query?: string }>;
+  searchParams: Promise<{ tab?: string; query?: string; page?: string }>;
 }) {
-  const { tab, query } = use(props.searchParams);
+  const { tab, query, page } = use(props.searchParams);
 
   const currentTab = tab || "carrier-profile";
   const currentQuery = query || "overview";
@@ -28,19 +28,19 @@ export default function Page(props: {
       case "carrier-profile":
         return <CarrierProfileTab />;
       case "vehicle":
-        return <VehicleTab />;
+        return <VehicleTab page={Number(page ?? 1)} />;
       case "documents":
         return <DocumentsTab />;
       case "preferred-pickup-areas":
-        return <PreferredPickupAreasTab />;
+        return <PreferredPickupAreasTab page={Number(page ?? 1)} />;
       case "payment":
         return <PaymentTab currentQuery={currentQuery} />;
       case "notification":
         return <NotificationTab />;
       case "reviews":
-        return <ReviewsTab />;
+        return <ReviewsTab page={Number(page ?? 1)} />;
       case "users":
-        return <UsersTab />;
+        return <UsersTab page={Number(page ?? 1)} />;
       case "support":
         return <SupportTab />;
       default:

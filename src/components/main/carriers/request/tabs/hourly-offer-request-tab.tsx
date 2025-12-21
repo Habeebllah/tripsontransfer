@@ -1,10 +1,15 @@
 import EmptyUI from "@/components/ui/empty-ui/empty-ui";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
 import { getAllDriverHourlyOffersApi } from "@/services/apis/ride.api";
-import HourlyRequestOfferCard from "../hourly-request-offer-card";
+import { mapToPaginatedResult } from "@/lib/pagination";
+import MyHourlyRequestOfferClient from "../clients/my-hourly-request-offer-client";
 
-export default async function HourlyOfferRequestTab() {
-  const rsp = await getAllDriverHourlyOffersApi();
+export default async function HourlyOfferRequestTab({
+  page,
+}: {
+  page: number;
+}) {
+  const rsp = await getAllDriverHourlyOffersApi({ page });
 
   if (!rsp.ok) {
     const code = rsp.body.code;
@@ -24,19 +29,17 @@ export default async function HourlyOfferRequestTab() {
     );
   }
 
-  const newHourlyRequestData = rsp.body.results;
+  const hourlyPaginatedData = mapToPaginatedResult(rsp.body, page);
 
   return (
     <div className="space-y-6 pb-20 lg:pb-5">
-      {newHourlyRequestData.length === 0 ? (
+      {hourlyPaginatedData.data.length === 0 ? (
         <EmptyUI
           content="No Hourly Offers found"
           className="text-Grey-400 max-w-[170px]"
         />
       ) : (
-        newHourlyRequestData.map((request) => (
-          <HourlyRequestOfferCard offer={request} key={request.id} />
-        ))
+        <MyHourlyRequestOfferClient paginatedData={hourlyPaginatedData} />
       )}
     </div>
   );

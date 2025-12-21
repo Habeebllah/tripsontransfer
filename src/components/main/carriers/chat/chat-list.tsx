@@ -1,19 +1,42 @@
+"use client";
 import { cn } from "@/lib/utils";
 import Link from "next/link";
 import GetUserName from "../../header/get-user-name";
-import { formatLabel } from "@/helpers/string";
+import { formatLabel, getFirstName } from "@/helpers/string";
+import { useState, useTransition } from "react";
+import { getChatRoomsApi } from "@/services/apis/chat.api";
+import { Button } from "@/components/ui/button";
+import ChatSkeletonLoading from "@/components/ui/loading/chat-skeleton-loading";
 
 interface ChatListProps {
   className?: string;
-  rooms: ChatRequestRoom[];
+  initialRooms: ChatRequestRoom[];
   selectedChatId?: string;
+  initialNext: number | null;
 }
 
 export default function ChatList({
   className,
-  rooms,
+  initialRooms,
   selectedChatId,
+  initialNext,
 }: ChatListProps) {
+  const [rooms, setRooms] = useState(initialRooms);
+  const [next, setNext] = useState<number | null>(initialNext);
+  const [isPending, startTransition] = useTransition();
+
+  const loadMore = () => {
+    if (!next) return;
+
+    startTransition(async () => {
+      const rsp = await getChatRoomsApi(next);
+      if (!rsp.ok) return;
+
+      setRooms((prev) => [...prev, ...rsp.body.results]);
+      setNext(rsp.body.next);
+    });
+  };
+
   return (
     <div
       className={cn("border-r border-gray-200 md:w-1/3 lg:block", className)}
@@ -44,14 +67,14 @@ export default function ChatList({
               />
             </div> */}
             <div className="grow">
-              <span className="bg-Aqua-300 rounded-full px-2 py-1 text-xs font-medium text-white w-fit absolute top-2 right-2">
+              <span className="bg-Aqua-300 absolute top-2 right-2 w-fit rounded-full px-2 py-0.5 text-xs font-medium text-white">
                 {formatLabel(room.request_type)}
               </span>
-              <h3 className="font-medium">{room.passenger_fullname}</h3>
+              <h3 className="font-medium">
+                {getFirstName(room.passenger_fullname ?? "")}
+              </h3>
               <p className="w-[180px] truncate text-sm text-gray-500">
-                {typeof room.last_message_preview === "string"
-                  ? room.last_message_preview
-                  : room.last_message_preview?.content || ""}
+                {room.last_message_preview?.content ?? ""}
               </p>
             </div>
             {Number(room.unread_count) > 0 && (
@@ -61,6 +84,23 @@ export default function ChatList({
             )}
           </Link>
         ))}
+        {next && (
+          <div className="mb-4 w-full">
+            {isPending ? (
+              <ChatSkeletonLoading />
+            ) : (
+              <div className="flex justify-center p-4">
+                <Button
+                  variant="outline"
+                  onClick={loadMore}
+                  disabled={isPending}
+                >
+                  View more
+                </Button>
+              </div>
+            )}
+          </div>
+        )}
       </div>
     </div>
   );
