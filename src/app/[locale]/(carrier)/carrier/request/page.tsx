@@ -12,9 +12,10 @@ export default function Page(props: {
   searchParams: Promise<{
     tab: RequestParamsType;
     type: RequestType;
+    page?: string;
   }>;
 }) {
-  const { tab, type } = use(props.searchParams);
+  const { tab, type, page } = use(props.searchParams);
   const currentTab = tab || "new-request";
   const currentType = type || "ride_offer";
 
@@ -29,6 +30,7 @@ export default function Page(props: {
           <MyRequestOfferTab
             currentTab={currentTab}
             currentType={currentType}
+            page={Number(page) || 1}
           />
         );
       default:

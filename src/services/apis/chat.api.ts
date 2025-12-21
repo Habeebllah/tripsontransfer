@@ -1,14 +1,22 @@
 import { Api } from "./api";
 
-export const getChatRoomsApi = async () => {
-  return Api.get<ChatRequestRoomResponse>("/chat/rooms/", true);
+export const getChatRoomsApi = async (page?: number) => {
+  let reqUrl = "/chat/rooms/";
+
+  if (page) {
+    reqUrl += `?page=${page}`;
+  }
+
+  return Api.get<ChatRequestRoomResponse>(reqUrl, true);
 };
 
-export const getChatRoomMessagesApi = async (chat_room_id: string) => {
-  return Api.get<ChatMessageRoomResponse>(
-    `/chat/rooms/${chat_room_id}/messages/`,
-    true,
-  );
+export const getChatRoomMessagesApi = async (
+  chat_room_id: string,
+  page?: number,
+) => {
+  let url = `/chat/rooms/${chat_room_id}/messages/`;
+  if (page) url += `?page=${page}`;
+  return Api.get<ChatMessageRoomResponse>(url, true);
 };
 
 export const getChatRoomDetailApi = async (id: string) => {

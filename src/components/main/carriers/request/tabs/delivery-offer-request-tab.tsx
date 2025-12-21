@@ -1,10 +1,15 @@
 import EmptyUI from "@/components/ui/empty-ui/empty-ui";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
 import { getAllDriverDeliveryOffersApi } from "@/services/apis/ride.api";
-import DeliveryRequestOfferCard from "../delivery-request-offer-card";
+import { mapToPaginatedResult } from "@/lib/pagination";
+import MyDeliveryRequestOfferClient from "../clients/my-delivery-request-offer-client";
 
-export default async function DeliveryOfferRequestTab() {
-  const rsp = await getAllDriverDeliveryOffersApi();
+export default async function DeliveryOfferRequestTab({
+  page,
+}: {
+  page: number;
+}) {
+  const rsp = await getAllDriverDeliveryOffersApi({ page });
 
   if (!rsp.ok) {
     const code = rsp.body.code;
@@ -24,19 +29,17 @@ export default async function DeliveryOfferRequestTab() {
     );
   }
 
-  const newDeliveryRequestData = rsp.body.results;
+  const deliveryPaginatedData = mapToPaginatedResult(rsp.body, page);
 
   return (
     <div className="space-y-6 pb-20 lg:pb-5">
-      {newDeliveryRequestData.length === 0 ? (
+      {deliveryPaginatedData.data.length === 0 ? (
         <EmptyUI
           content="No Delivery Offer found"
           className="text-Grey-400 max-w-[170px]"
         />
       ) : (
-        newDeliveryRequestData.map((request) => (
-          <DeliveryRequestOfferCard offer={request} key={request.id} />
-        ))
+        <MyDeliveryRequestOfferClient paginatedData={deliveryPaginatedData} />
       )}
     </div>
   );

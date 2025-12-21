@@ -13,7 +13,7 @@ export default async function NewRequestTab({
   currentType,
 }: {
   currentTab: RequestParamsType;
-  currentType: RequestType;
+  currentType: RequestType
 }) {
   const rsp = await getAllAvailableRequestsApi();
 

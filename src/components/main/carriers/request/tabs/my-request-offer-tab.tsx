@@ -1,21 +1,24 @@
 import EmptyUI from "@/components/ui/empty-ui/empty-ui";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
 import { getAllDriverRideOffersApi } from "@/services/apis/ride.api";
-import MyRequestOfferCard from "../my-request-offer-card";
 import { CARRIER_TAB_FILTERS } from "@/mocks/constants";
 import BaseButton from "@/components/ui/buttons/base-button";
 import { cn } from "@/lib/utils";
 import HourlyOfferRequestTab from "./hourly-offer-request-tab";
 import DeliveryOfferRequestTab from "./delivery-offer-request-tab";
+import { mapToPaginatedResult } from "@/lib/pagination";
+import MyRequestOfferClient from "../clients/my-request-offer-client";
 
 export default async function MyRequestOfferTab({
   currentTab,
   currentType,
+  page,
 }: {
   currentTab: RequestParamsType;
   currentType: RequestType;
+  page: number;
 }) {
-  const rsp = await getAllDriverRideOffersApi();
+  const rsp = await getAllDriverRideOffersApi({ page });
 
   if (!rsp.ok) {
     const code = rsp.body.code;
@@ -35,22 +38,20 @@ export default async function MyRequestOfferTab({
     );
   }
 
-  const requestWithMyOfferData = rsp.body.results;
+  const paginatedData = mapToPaginatedResult(rsp.body, page);
 
   const renderTypeUi = () => {
     switch (currentType) {
       case "ride_offer":
         return (
           <div className="w-full space-y-6">
-            {requestWithMyOfferData.map((offer) => (
-              <MyRequestOfferCard key={offer.id} offer={offer} />
-            ))}
+            <MyRequestOfferClient paginatedData={paginatedData} />
           </div>
         );
       case "hourly_ride":
-        return <HourlyOfferRequestTab />;
+        return <HourlyOfferRequestTab page={page} />;
       case "delivery":
-        return <DeliveryOfferRequestTab />;
+        return <DeliveryOfferRequestTab page={page} />;
       default:
         return <div>Not a valid tab option</div>;
     }
@@ -74,7 +75,7 @@ export default async function MyRequestOfferTab({
           </BaseButton>
         ))}
       </div>
-      {requestWithMyOfferData.length === 0 ? (
+      {paginatedData.data.length === 0 ? (
         <EmptyUI
           content="No offers is available currently"
           className="text-Grey-400 max-w-[170px]"

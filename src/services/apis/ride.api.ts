@@ -25,20 +25,41 @@ export const getAllAvailableRidesApi = async () => {
   );
 };
 
-export const getAllDriverRideOffersApi = async () => {
-  return Api.get<RideDriverMyOfferResponse>("/ride/driver/ride-offers/", true);
+export const getAllDriverRideOffersApi = async ({ page }: { page: number }) => {
+  let reqUrl = `/ride/driver/ride-offers/`;
+
+  if (page) {
+    reqUrl += `?page=${encodeURIComponent(page)}`;
+  }
+
+  return Api.get<RideDriverMyOfferResponse>(reqUrl, true);
 };
-export const getAllDriverHourlyOffersApi = async () => {
-  return Api.get<HourlyDriverMyOfferResponse>(
-    "/ride/driver/hourly-offers/",
-    true,
-  );
+
+export const getAllDriverHourlyOffersApi = async ({
+  page,
+}: {
+  page: number;
+}) => {
+  let reqUrl = `/ride/driver/hourly-offers/`;
+
+  if (page) {
+    reqUrl += `?page=${encodeURIComponent(page)}`;
+  }
+
+  return Api.get<HourlyDriverMyOfferResponse>(reqUrl, true);
 };
-export const getAllDriverDeliveryOffersApi = async () => {
-  return Api.get<DeliveryDriverMyOfferResponse>(
-    "/ride/driver/delivery-offers/",
-    true,
-  );
+export const getAllDriverDeliveryOffersApi = async ({
+  page,
+}: {
+  page: number;
+}) => {
+  let reqUrl = `/ride/driver/delivery-offers/`;
+
+  if (page) {
+    reqUrl += `?page=${encodeURIComponent(page)}`;
+  }
+
+  return Api.get<DeliveryDriverMyOfferResponse>(reqUrl, true);
 };
 
 export const getAllRideHourlyRequestsApi = async () => {

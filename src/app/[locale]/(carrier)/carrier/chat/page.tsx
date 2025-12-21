@@ -44,12 +44,14 @@ export default async function page({ searchParams }: PageProps) {
   }
 
   const rooms = rsp.body.results;
+  const next = rsp.body.next;
 
   if (!chat) {
     return (
       <section className="flex size-full flex-col bg-white pb-20 lg:flex-row lg:pb-0">
         <ChatList
-          rooms={rooms}
+          initialNext={next}
+          initialRooms={rooms}
           className={
             chat
               ? "hidden lg:flex lg:flex-col"
@@ -98,14 +100,19 @@ export default async function page({ searchParams }: PageProps) {
   return (
     <section className="flex size-full flex-col bg-white pb-20 lg:flex-row lg:pb-0">
       <ChatList
-        rooms={rooms}
+        initialRooms={rooms}
+        initialNext={next}
         selectedChatId={chat}
         className={
           chat ? "hidden lg:flex lg:flex-col" : "flex w-full flex-col lg:w-auto"
         }
       />
 
-      <ChatWindow room={roomDetailRsp.body} messages={uiMessages} />
+      <ChatWindow
+        room={roomDetailRsp.body}
+        messages={uiMessages}
+        initialNext={messagesRsp.body.next}
+      />
     </section>
   );
 }
