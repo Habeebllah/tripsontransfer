@@ -6,13 +6,16 @@ import {
   getRideEarningSummaryApi,
 } from "@/services/apis/payout.api";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
+import { groupEarningsByDate } from "@/helpers/date";
 
 export default async function OverviewTab() {
   const [earning, summary] = await Promise.all([
     getRideEarningListApi(),
     getRideEarningSummaryApi(),
   ]);
-  console.log("🚀 ~ OverviewTab ~ earning:", earning)
+
+  const earningsChartData = earning.ok ? groupEarningsByDate(earning.body) : [];
+  const currency = earning.ok ? (earning.body[0]?.currency ?? "USD") : "USD";
 
   return (
     <div className="col-start w-full space-y-6">
@@ -44,7 +47,7 @@ export default async function OverviewTab() {
             <EarningsSummary earnings={summary.body} />
           )}
           <div className="mt-6">
-            <EarningsChart data={[]} />
+            <EarningsChart data={earningsChartData} currency={currency} />
           </div>
         </div>
       </div>

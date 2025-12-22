@@ -22,7 +22,7 @@ export default function PaginatedReviewsClient({
           <div className="flex-start gap-4">
             <GetUserName
               fullName={review.passenger_name}
-              className="bg-Secondary-200 size-10 text-sm font-medium md:text-base"
+              className="bg-Aqua-300 size-10 text-sm font-medium md:text-base text-white!"
             />
             <div className="col-start gap-2">
               <h3 className="text-sm font-medium">{review.passenger_name}</h3>

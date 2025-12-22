@@ -1,16 +1,25 @@
 "use client";
 import DownIcon from "@/components/icons/down-icon";
+import StartChat from "@/components/main/carriers/rides/actions/start-chat";
 import GetUserName from "@/components/main/header/get-user-name";
 import { Badge } from "@/components/ui/badge";
 import BaseButton from "@/components/ui/buttons/base-button";
 import Pagination from "@/components/ui/pagination/pagination";
 import RenderCallDialog from "@/components/ui/widgets/render-call-dialog";
 import { formatDate } from "@/helpers/date";
-import { getDriverInfo, getDropoffText, getLuggageCount, getPassengerCount, getPickupText, isDeliveryRequest } from "@/helpers/ride";
+import {
+  getDriverInfo,
+  getDropoffText,
+  getLuggageCount,
+  getPassengerCount,
+  getPickupText,
+  isDeliveryRequest,
+} from "@/helpers/ride";
 import { StatusColorsMap } from "@/helpers/status";
 import { formatLabel, getFirstName } from "@/helpers/string";
 import usePagination, { PaginatedResult } from "@/hooks/use-pagination";
 import { cn } from "@/lib/utils";
+import { requestTypeMap } from "@/mocks/constants";
 import { Briefcase, Calendar, Clock4, Users } from "lucide-react";
 
 export default function PaginatedOrderClient({
@@ -28,6 +37,7 @@ export default function PaginatedOrderClient({
         const passengers = getPassengerCount(order);
         const luggage = getLuggageCount(order);
         const driver = getDriverInfo(order.offers[0]);
+        const offer = order.offers[0];
 
         return (
           <div
@@ -66,7 +76,7 @@ export default function PaginatedOrderClient({
             <div className="text-Grey-700 p-4 text-sm md:p-6 md:text-base">
               <div className="bg-Secondary-900 mb-5 w-fit rounded-full px-3 py-1.5 text-xs font-medium text-white select-none">
                 {order.is_instant ? "Instant" : "Scheduled"}{" "}
-                {formatLabel(order.request_type)} Trip
+                {formatLabel(order.request_type)}
               </div>
 
               <div className="relative w-full">
@@ -157,29 +167,35 @@ export default function PaginatedOrderClient({
 
               {["confirmed", "in_progress", "completed"].includes(
                 order.status.toLocaleLowerCase(),
-              ) && (
-                <div className="bg-Grey-10 border-Grey-50 mt-5 flex w-full items-center justify-between rounded-lg border p-4">
-                  <div className="flex flex-col items-start gap-1.5 sm:flex-row">
-                    <GetUserName
-                      fullName={driver?.fullname ?? "Passenger"}
-                      className="bg-Aqua-300! size-10 text-white"
-                    />
-                    <span className="col-start">
-                      <span className="text-Grey-400 text-xs font-medium">
-                        Driver Name
+              ) &&
+                driver && (
+                  <div className="bg-Grey-10 border-Grey-50 mt-5 flex w-full items-center justify-between rounded-lg border p-4">
+                    <div className="flex flex-col items-start gap-1.5 sm:flex-row">
+                      <GetUserName
+                        fullName={driver?.fullname ?? "Passenger"}
+                        className="bg-Aqua-300! size-10 text-white"
+                      />
+                      <span className="col-start">
+                        <span className="text-Grey-400 text-xs font-medium">
+                          Driver&apos;s Name
+                        </span>
+                        <span className="text-sm font-medium">
+                          {driver?.fullname
+                            ? getFirstName(driver.fullname)
+                            : getFirstName(driver?.email)}
+                        </span>
                       </span>
-                      <span className="text-sm font-medium">
-                        {driver?.fullname
-                          ? getFirstName(driver.fullname)
-                          : getFirstName(driver?.email)}
-                      </span>
-                    </span>
+                    </div>
+                    <div className="flex items-center gap-2 sm:gap-4">
+                      <RenderCallDialog phoneNumber={driver.phone ?? ""} />
+                      <StartChat
+                        offer_id={offer.id}
+                        request_id={Number(order.id)}
+                        request_type={requestTypeMap[order.request_type]}
+                      />
+                    </div>
                   </div>
-                  <div className="flex items-center gap-2 sm:gap-4">
-                    <RenderCallDialog phoneNumber={driver?.phone ?? ""} />
-                  </div>
-                </div>
-              )}
+                )}
             </div>
           </div>
         );

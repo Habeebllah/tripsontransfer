@@ -14,7 +14,6 @@ import SelectField from "@/components/ui/form/select-field";
 import { Controller } from "react-hook-form";
 
 import useCreatePayout from "./hooks/use-create-payout";
-import { useApplication } from "@/context/application-context";
 import { CURRENCY_LIST } from "@/mocks/constants";
 import SubmitButton from "@/components/ui/buttons/submit-button";
 
@@ -22,15 +21,15 @@ interface LinkPaymentModalProps {
   open: boolean;
   onOpenChange: (open: boolean) => void;
   earningsIds?: number[];
+  currency: CurrencyCode;
 }
 
 export function LinkPaymentModal({
   open,
   onOpenChange,
   earningsIds,
+  currency,
 }: LinkPaymentModalProps) {
-  const { currency } = useApplication();
-
   const { register, onSubmit, formState, setValue, watch, control } =
     useCreatePayout({
       onClose: () => onOpenChange(false),
@@ -40,8 +39,8 @@ export function LinkPaymentModal({
   const payoutMethod = watch("payout_method");
 
   useEffect(() => {
-    if (currency?.code) {
-      setValue("currency", currency.code);
+    if (currency) {
+      setValue("currency", currency);
     }
   }, [currency, setValue]);
 
@@ -133,6 +132,7 @@ export function LinkPaymentModal({
             control={control}
             render={({ field }) => (
               <SelectField
+                disabled
                 label="Currency"
                 placeholder="Select currency"
                 options={CURRENCY_LIST.map((c) => ({

@@ -64,8 +64,7 @@ const HourlyRequestCard: React.FC<{
           <span className="text-Grey-500 text-xs font-normal">{book_id}</span>
         </div>
         <span className="bg-Secondary-900 rounded-full px-3 py-1.5 text-xs font-medium text-white select-none">
-          {is_instant ? "Instant" : "Scheduled"} {formatLabel(request_type)}{" "}
-          Request
+          {is_instant ? "Instant" : "Scheduled"} {formatLabel(request_type)}
         </span>
       </div>
 

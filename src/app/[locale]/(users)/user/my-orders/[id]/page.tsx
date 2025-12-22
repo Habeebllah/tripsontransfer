@@ -365,7 +365,7 @@ export default async function page({
                         />
                         <span className="col-start">
                           <span className="text-Grey-400 text-xs font-medium">
-                            Driver Name
+                            Driver&apos;s Name
                           </span>
                           <span className="text-sm font-medium">
                             {driverInfo?.fullname

@@ -46,7 +46,7 @@ export default function PaymentOverview({
         </p>
       </div>
 
-      <LinkPaymentModal open={isModalOpen} onOpenChange={setIsModalOpen} />
+      <LinkPaymentModal open={isModalOpen} onOpenChange={setIsModalOpen} currency={summary.currency} />
     </div>
   );
 }
