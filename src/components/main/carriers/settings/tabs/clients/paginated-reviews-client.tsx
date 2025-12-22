@@ -22,7 +22,7 @@ export default function PaginatedReviewsClient({
           <div className="flex-start gap-4">
             <GetUserName
               fullName={review.passenger_name}
-              className="bg-Aqua-300 size-10 text-sm font-medium md:text-base text-white!"
+              className="bg-Aqua-300! size-10 text-sm font-medium md:text-base text-white!"
             />
             <div className="col-start gap-2">
               <h3 className="text-sm font-medium">{review.passenger_name}</h3>
@@ -35,7 +35,7 @@ export default function PaginatedReviewsClient({
               </span>
             </div>
           </div>
-          <div className="flex-between w-full">
+          <div className="flex flex-wrap items-center justify-between w-full">
             <div className="flex-start gap-1">
               {[...Array(5)].map((_, index) => {
                 const starIndex = index + 1;
@@ -51,7 +51,7 @@ export default function PaginatedReviewsClient({
                 );
               })}
               <span className="text-xs font-normal text-yellow-800">
-                Ratings
+               {review.overall_rating.toFixed(1)} Ratings
               </span>
             </div>
             <span className="text-xs font-normal">
