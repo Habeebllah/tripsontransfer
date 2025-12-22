@@ -5,6 +5,7 @@ import SendIcon from "@/components/icons/send-icon";
 import { createChatRoomMessageAction } from "@/lib/actions/chat.action";
 import { handleError } from "@/helpers/status";
 import type { UIMessage } from "@/lib/mappers/chat";
+import { useRouter } from "next/navigation";
 
 const quickMessages = [
   "Thanks! I'll be waiting outside",
@@ -27,6 +28,7 @@ export default function MessageInput({
 }: MessageInputProps) {
   const [message, setMessage] = useState("");
   const [isPending, startTransition] = useTransition();
+  const { refresh } = useRouter();
 
   const sendMessage = (content?: string) => {
     const msg = content ?? message;
@@ -58,6 +60,7 @@ export default function MessageInput({
           status: "sent",
           avatar: "/svgs/user.svg",
         });
+        refresh();
       } catch {
         handleError("Failed to send message");
       }
