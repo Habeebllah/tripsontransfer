@@ -12,6 +12,7 @@ import {
   ChartOptions,
 } from "chart.js";
 import type { ChartDataPoint } from "../types";
+import { getCurrencySymbol } from "@/lib/currency";
 
 ChartJS.register(
   CategoryScale,
@@ -24,9 +25,10 @@ ChartJS.register(
 
 interface EarningsChartProps {
   data: ChartDataPoint[];
+  currency: string;
 }
 
-export function EarningsChart({ data }: EarningsChartProps) {
+export function EarningsChart({ data, currency }: EarningsChartProps) {
   const chartData = {
     labels: data.map((d) => d.date),
     datasets: [
@@ -65,7 +67,7 @@ export function EarningsChart({ data }: EarningsChartProps) {
         callbacks: {
           label: function (context) {
             const value = context.parsed.y ?? 0;
-            return `${context.dataset.label}: $${value.toFixed(2)}`;
+            return `${context.dataset.label}: ${getCurrencySymbol(currency as CurrencyCode)} ${value.toFixed(2)}`;
           },
         },
       },
@@ -93,7 +95,7 @@ export function EarningsChart({ data }: EarningsChartProps) {
             size: 12,
           },
           callback: function (value) {
-            return `${value}`;
+            return `${getCurrencySymbol(currency as CurrencyCode)} ${value}`;
           },
         },
       },

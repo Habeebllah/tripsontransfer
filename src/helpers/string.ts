@@ -55,22 +55,41 @@ export const parsePriceRange = (range?: string): PriceRange | null => {
   return min <= max ? { min, max } : null;
 };
 
-type PriceStatus = "too_low" | "recommended" | "too_high" | "invalid";
+export type PriceStatus =
+  | "too_high"
+  | "excellent"
+  | "good"
+  | "fair"
+  | "too_low"
+  | "invalid";
 
-export const getPriceStatus = (
-  value: string,
-  range: PriceRange | null,
-): PriceStatus => {
-  if (!range) return "invalid";
+export function getPriceStatus(
+  price: string,
+  range?: { min: number; max: number },
+): PriceStatus {
+  if (!price || !range) return "invalid";
 
-  const num = Number(value);
-  if (Number.isNaN(num)) return "invalid";
+  const numericPrice = Number(price);
+  if (isNaN(numericPrice)) return "invalid";
 
-  if (num < range.min) return "too_low";
-  if (num > range.max) return "too_high";
+  const { min, max } = range;
+  const mid = (min + max) / 2;
+  console.log("🚀 ~ getPriceStatus ~ mid:", mid)
 
-  return "recommended";
-};
+  if (numericPrice > max) return "too_high";
+  if (numericPrice < min) return "too_low";
+
+  // Map ranges to statuses
+  const diff = numericPrice - min;
+  const rangeSpan = max - min;
+
+  const percentage = diff / rangeSpan;
+
+  if (percentage >= 0.8) return "excellent"; // close to max
+  if (percentage >= 0.6) return "good";
+  if (percentage >= 0.4) return "fair";
+  return "too_low"; // still within range but closer to min
+}
 
 type LanguageCode = keyof typeof languageData;
 

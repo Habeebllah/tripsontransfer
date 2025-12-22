@@ -135,7 +135,7 @@ export default async function page({
                   Cancellation Policy
                 </h3>
                 <p className="text-sm font-normal md:text-base">
-                  This trip is non-refundable in case of cancellation. Let me
+                  This trip is non-refundable in case of cancellation. Let us
                   know if you’d like help contacting the driver, planning your
                   itinerary, or anything else for your trip.
                 </p>

@@ -150,7 +150,7 @@ export async function GET(
     y -= 20;
 
     page.drawText(
-      "Thank you for choosing Gettranzport. This receipt confirms your payment.",
+      "Thank you for choosing GetTranzport. This receipt confirms your payment.",
       {
         x: 50,
         y,

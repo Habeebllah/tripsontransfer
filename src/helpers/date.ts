@@ -105,3 +105,30 @@ export function formatMinutes(totalMinutes: number): string {
 
   return minutes === 0 ? `${hours} hrs` : `${hours} hrs ${minutes} mins`;
 }
+
+export function formatChartDate(date: string) {
+  return new Intl.DateTimeFormat(undefined, {
+    day: "2-digit",
+    month: "short",
+  }).format(new Date(date));
+}
+
+export function groupEarningsByDate(earnings: RideEarning[]) {
+  const map = new Map<string, { tips: number; delivery: number }>();
+
+  earnings.forEach((item) => {
+    const dateKey = formatChartDate(item.completed_at);
+
+    const prev = map.get(dateKey) ?? { tips: 0, delivery: 0 };
+
+    map.set(dateKey, {
+      tips: prev.tips + Number(item.tip_amount),
+      delivery: prev.delivery + Number(item.total_earnings),
+    });
+  });
+
+  return Array.from(map.entries()).map(([date, values]) => ({
+    date,
+    ...values,
+  }));
+}

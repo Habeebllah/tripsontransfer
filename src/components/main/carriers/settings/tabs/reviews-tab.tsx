@@ -6,7 +6,6 @@ import PaginatedReviewsClient from "./clients/paginated-reviews-client";
 
 export default async function ReviewsTab({ page }: { page: number }) {
   const rsp = await getDriverFeedbacksApi();
-  console.log("🚀 ~ ReviewsTab ~ rsp:", rsp);
 
   if (!rsp.ok) {
     const code = rsp.body.code;
