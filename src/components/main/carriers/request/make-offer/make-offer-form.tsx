@@ -412,11 +412,9 @@ export default function MakeOfferForm({
       {priceStatus !== "invalid" && (
         <p
           className={cn("mt-1 text-sm font-medium", {
-            "text-red-500": priceStatus === "too_high",
-            "text-yellow-500": priceStatus === "too_low",
-            "text-green-600": ["excellent", "good", "fair"].includes(
-              priceStatus,
-            ),
+            "text-red-500": ["too_high", "too_low"].includes(priceStatus),
+            "text-yellow-600": priceStatus === "fair",
+            "text-green-600": ["excellent", "good"].includes(priceStatus),
           })}
         >
           {priceStatus === "too_high" && "Too High"}

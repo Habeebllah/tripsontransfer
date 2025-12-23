@@ -28,7 +28,7 @@ export default function DestinationDirectionMap({
 }: DirectionMapProps) {
   const map = useMap();
   const routesLib = useMapsLibrary("routes");
-  const { back } = useRouter();
+  const { push } = useRouter();
 
   const [directionsService, setDirectionsService] =
     useState<google.maps.DirectionsService | null>(null);
@@ -119,7 +119,7 @@ export default function DestinationDirectionMap({
       if (rsp?.error) {
         handleError(rsp?.message);
       } else {
-        handleSuccess(rsp.message, back);
+        handleSuccess(rsp.message, push, "/carrier/rides?tab=completed-rides");
       }
     } catch {
       showToast("Something went wrong", "error");
