@@ -6,7 +6,7 @@ import {
 } from "../schemas";
 import { showToast } from "@/lib/toast";
 import { Country, State, City, IState, ICity } from "country-state-city";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useMemo } from "react";
 import { useApplication } from "@/context/application-context";
 import { useAuthentication } from "@/context/authenticaion-context";
 import { createCarrierLegalProfileAction } from "@/lib/actions/carrier.action";
@@ -14,6 +14,49 @@ import { createCarrierLegalProfileAction } from "@/lib/actions/carrier.action";
 export const useLegalEntityCarrierForm = (profile: LegalCarrierData | null) => {
   const { userInfo } = useApplication();
   const { user } = useAuthentication();
+
+  const normalizedProfile = useMemo(() => {
+    if (!profile) return null;
+
+    const allCountries = Country.getAllCountries();
+    const foundCountry = allCountries.find(
+      (c) =>
+        c.isoCode === profile.country ||
+        c.name.toLowerCase() === profile.country?.toLowerCase(),
+    );
+    const countryValue = foundCountry ? foundCountry.isoCode : profile.country;
+
+    let stateValue = profile.state;
+    if (countryValue) {
+      const states = State.getStatesOfCountry(countryValue);
+      const foundState = states.find(
+        (s) =>
+          s.isoCode === profile.state ||
+          s.name.toLowerCase() === profile.state?.toLowerCase(),
+      );
+      if (foundState) {
+        stateValue = foundState.isoCode;
+      }
+    }
+
+    let cityValue = profile.city;
+    if (countryValue && stateValue) {
+      const cities = City.getCitiesOfState(countryValue, stateValue);
+      const foundCity = cities.find(
+        (c) => c.name.toLowerCase() === profile.city?.toLowerCase(),
+      );
+      if (foundCity) {
+        cityValue = foundCity.name;
+      }
+    }
+
+    return {
+      ...profile,
+      country: countryValue,
+      state: stateValue,
+      city: cityValue,
+    };
+  }, [profile]);
 
   const {
     control,
@@ -23,43 +66,44 @@ export const useLegalEntityCarrierForm = (profile: LegalCarrierData | null) => {
     reset,
     setValue,
     watch,
+    getValues,
   } = useForm<LegalEntityCarrierFormSchemaType>({
     resolver: zodResolver(LegalEntityCarrierFormSchema),
     mode: "onChange",
     defaultValues: {
-      country: userInfo?.country ?? "",
-      state: "",
-      city: "",
-      fullName: user?.fullname ?? "",
-      phone: user?.phone ?? "",
-      email: user?.email ?? "",
-      companyName: "",
-      registrationNumber: "",
-      taxIdentificationNumber: "",
-      language: profile?.languages ?? [],
-      residentialAddress: "",
-      companyResidentialAddress: "",
+      country: normalizedProfile?.country ?? userInfo?.country ?? "",
+      state: normalizedProfile?.state ?? "",
+      city: normalizedProfile?.city ?? "",
+      fullName: normalizedProfile?.account_handler_fullname ?? user?.fullname ?? "",
+      phone: normalizedProfile?.phone ?? user?.phone ?? "",
+      email: normalizedProfile?.email ?? user?.email ?? "",
+      companyName: normalizedProfile?.company_name ?? "",
+      registrationNumber: normalizedProfile?.company_registration_number ?? "",
+      taxIdentificationNumber: normalizedProfile?.company_tax_number ?? "",
+      language: normalizedProfile?.languages ?? [],
+      residentialAddress: normalizedProfile?.account_handler_address ?? "",
+      companyResidentialAddress: normalizedProfile?.company_address ?? "",
     },
   });
 
   useEffect(() => {
-    if (profile) {
+    if (normalizedProfile) {
       reset({
-        country: profile.country,
-        state: profile.state,
-        city: profile.city,
-        fullName: profile.account_handler_fullname,
-        email: profile.email,
-        phone: profile.phone,
-        residentialAddress: profile.account_handler_address,
-        companyName: profile.company_name,
-        registrationNumber: profile.company_registration_number ?? "",
-        companyResidentialAddress: profile.company_address,
-        taxIdentificationNumber: profile.company_tax_number ?? "",
-        language: profile.languages ?? [],
+        country: normalizedProfile.country,
+        state: normalizedProfile.state,
+        city: normalizedProfile.city,
+        fullName: normalizedProfile.account_handler_fullname,
+        email: normalizedProfile.email,
+        phone: normalizedProfile.phone,
+        residentialAddress: normalizedProfile.account_handler_address,
+        companyName: normalizedProfile.company_name,
+        registrationNumber: normalizedProfile.company_registration_number ?? "",
+        companyResidentialAddress: normalizedProfile.company_address,
+        taxIdentificationNumber: normalizedProfile.company_tax_number ?? "",
+        language: normalizedProfile.languages ?? [],
       });
     }
-  }, [profile, reset]);
+  }, [normalizedProfile, reset]);
 
   // Watch fields
   const selectedCountry = watch("country");
@@ -85,15 +129,36 @@ export const useLegalEntityCarrierForm = (profile: LegalCarrierData | null) => {
 
     setAvailableStates(states);
 
-    // Reset state + city when the country changes
-    setValue("state", "");
-    setValue("city", "");
-  }, [selectedCountry, setValue]);
+    const currentState = getValues("state");
+
+    if (
+      normalizedProfile &&
+      currentState === normalizedProfile.state &&
+      selectedCountry === normalizedProfile.country
+    ) {
+      return;
+    }
+
+    const isStateValid = states.some((state) => state.isoCode === currentState);
+    if (!isStateValid) {
+      setValue("state", "");
+      setValue("city", "");
+    }
+  }, [selectedCountry, setValue, getValues, normalizedProfile]);
 
   // Load cities when state changes
   useEffect(() => {
+    const currentCity = getValues("city");
+
     if (!selectedCountry || !selectedState) {
       setAvailableCities([]);
+      if (
+        normalizedProfile &&
+        currentCity === normalizedProfile.city &&
+        selectedCountry === normalizedProfile.country
+      ) {
+        return;
+      }
       setValue("city", "");
       return;
     }
@@ -104,30 +169,52 @@ export const useLegalEntityCarrierForm = (profile: LegalCarrierData | null) => {
 
     setAvailableCities(cities);
 
-    // Reset city if no longer valid
-    const selectedCity = watch("city");
-    if (!cities.some((c) => c.name === selectedCity)) {
+    if (
+      normalizedProfile &&
+      currentCity === normalizedProfile.city &&
+      selectedCountry === normalizedProfile.country &&
+      selectedState === normalizedProfile.state
+    ) {
+      return;
+    }
+
+    if (!cities.some((c) => c.name === currentCity)) {
       setValue("city", "");
     }
-  }, [selectedCountry, selectedState, setValue, watch]);
+  }, [selectedCountry, selectedState, setValue, getValues, normalizedProfile]);
 
   // Options for UI selects
-  const countryOptions = Country.getAllCountries()
-    .sort((a, b) => a.name.localeCompare(b.name))
-    .map((c) => ({
-      name: c.name,
-      value: c.isoCode,
-    }));
+  const countryOptions = useMemo(
+    () =>
+      Country.getAllCountries()
+        .sort((a, b) => a.name.localeCompare(b.name))
+        .map((c) => ({
+          name: c.name,
+          value: c.isoCode,
+        })),
+    [],
+  );
 
   const stateOptions = availableStates.map((state) => ({
     name: state.name,
     value: state.isoCode,
   }));
 
-  const cityOptions = availableCities.map((city) => ({
-    name: city.name,
-    value: city.name,
-  }));
+  const cityOptions = useMemo(() => {
+    const options = availableCities.map((city) => ({
+      name: city.name,
+      value: city.name,
+    }));
+
+    if (selectedCity && !options.some((o) => o.value === selectedCity)) {
+      options.unshift({
+        name: selectedCity,
+        value: selectedCity,
+      });
+    }
+
+    return options;
+  }, [availableCities, selectedCity]);
 
   const onSubmit = async (data: LegalEntityCarrierFormSchemaType) => {
     try {

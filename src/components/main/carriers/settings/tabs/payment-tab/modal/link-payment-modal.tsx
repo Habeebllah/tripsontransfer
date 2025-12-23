@@ -132,7 +132,6 @@ export function LinkPaymentModal({
             control={control}
             render={({ field }) => (
               <SelectField
-                disabled
                 label="Currency"
                 placeholder="Select currency"
                 options={CURRENCY_LIST.map((c) => ({

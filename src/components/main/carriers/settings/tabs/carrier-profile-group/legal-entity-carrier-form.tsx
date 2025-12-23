@@ -63,6 +63,7 @@ const LegalEntityCarrierForm: React.FC<LegalEntityCarrierFormProps> = ({
             options={countryOptions}
             handleValue={field.onChange}
             className="bg-Grey-10 border-Grey-100 min-h-12 w-full"
+            disabled={!!profile?.country}
           />
         )}
       />
@@ -75,7 +76,7 @@ const LegalEntityCarrierForm: React.FC<LegalEntityCarrierFormProps> = ({
             label="State/Province of residence"
             placeholder="Select state/province"
             options={stateOptions}
-            disabled={!selectedCountry}
+            disabled={!selectedCountry || !!profile?.state}
             className={cn(
               "bg-Grey-10 border-Grey-100 min-h-12 w-full",
               errors.state && "border-red-500",
@@ -90,11 +91,11 @@ const LegalEntityCarrierForm: React.FC<LegalEntityCarrierFormProps> = ({
         control={control}
         render={({ field }) => (
           <SelectField
-            name={"city"}
+            {...field}
             label="City of residence"
             placeholder="Select city"
             options={cityOptions}
-            disabled={!selectedState}
+            disabled={!selectedState || !!profile?.city}
             className={cn(
               "bg-Grey-10 border-Grey-100 min-h-12 w-full",
               errors.city && "border-red-500",
@@ -112,6 +113,7 @@ const LegalEntityCarrierForm: React.FC<LegalEntityCarrierFormProps> = ({
         {...register("fullName")}
         errorMessage={errors.fullName}
         className="w-full"
+        disabled={!!profile?.account_handler_fullname}
       />
       <InputField
         icon={""}
@@ -143,6 +145,7 @@ const LegalEntityCarrierForm: React.FC<LegalEntityCarrierFormProps> = ({
               onChange={field.onChange}
               className="w-full!"
               inputClassName="h-12! grow"
+              disabled={!!profile?.phone}
             />
           )}
         />
@@ -162,6 +165,7 @@ const LegalEntityCarrierForm: React.FC<LegalEntityCarrierFormProps> = ({
               <DialogTrigger asChild>
                 <button
                   type="button"
+                  disabled={!!profile?.languages}
                   className="bg-Grey-10! border-Grey-100! flex-between min-h-12 w-full rounded-lg border px-5 text-left"
                 >
                   <span>
@@ -255,6 +259,7 @@ const LegalEntityCarrierForm: React.FC<LegalEntityCarrierFormProps> = ({
         {...register("companyName")}
         errorMessage={errors.companyName}
         className="w-full"
+        disabled={!!profile?.company_name}
       />
       <InputField
         icon={""}
@@ -265,6 +270,7 @@ const LegalEntityCarrierForm: React.FC<LegalEntityCarrierFormProps> = ({
         {...register("registrationNumber")}
         errorMessage={errors.registrationNumber}
         className="w-full"
+        disabled={!!profile?.company_registration_number}
       />
 
       <InputField
@@ -276,6 +282,7 @@ const LegalEntityCarrierForm: React.FC<LegalEntityCarrierFormProps> = ({
         {...register("taxIdentificationNumber")}
         errorMessage={errors.taxIdentificationNumber}
         className="w-full"
+        disabled={!!profile?.company_tax_number}
       />
       <AutocompleteInputField
         icon={"/svgs/location.svg"}

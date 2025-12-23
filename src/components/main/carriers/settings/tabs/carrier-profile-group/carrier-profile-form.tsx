@@ -12,14 +12,14 @@ const ENTITYTYPES: {
   desc: string;
 }[] = [
   {
-    name: "Individual (Driver)",
+    name: "Driver (Individual)",
     value: "individual",
     desc: "",
   },
   {
-    name: "Legal Entity",
+    name: "Carrier (Company or Sole Proprietor)",
     value: "legalEntity",
-    desc: "company or sole proprietor",
+    desc: "",
   },
 ];
 

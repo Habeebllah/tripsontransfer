@@ -1,4 +1,3 @@
-import NewRequestOfferAction from "@/components/main/carriers/request/actions/new-request-offer-action";
 import MobileMenu from "@/components/main/carriers/sidebar/mobile-menu";
 import Sidebar from "@/components/main/carriers/sidebar/sidebar";
 import Header from "@/components/main/header/header";
@@ -33,7 +32,7 @@ export default async function CarrierLayout({
         </main>
         <MobileMenu />
       </main>
-      <NewRequestOfferAction />
+      {/*<NewRequestOfferAction />*/}
     </SidebarProvider>
   );
 }

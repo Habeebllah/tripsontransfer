@@ -51,7 +51,6 @@ export default function ViewHourlyRequestDetailAction({
 
   const {
     book_id,
-    passenger,
     pickup_address,
     dropoff_address,
     pickup_date,
@@ -225,7 +224,7 @@ export default function ViewHourlyRequestDetailAction({
                   </p>
                   <div className="flex-start gap-1">
                     <Users className="size-4" />
-                    <p className="text-sm font-medium">X {passenger}</p>
+                    <p className="text-sm font-medium">X {adults + kids}</p>
                   </div>
                   <div className="flex-start gap-1">
                     <Luggage className="size-4" />
