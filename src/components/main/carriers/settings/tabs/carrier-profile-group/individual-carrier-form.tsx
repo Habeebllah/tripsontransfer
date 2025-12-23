@@ -63,6 +63,7 @@ const IndividualCarrierForm: React.FC<IndividualCarrierFormProps> = ({
             options={countryOptions}
             handleValue={field.onChange}
             className="bg-Grey-10 border-Grey-100 min-h-12 w-full"
+            disabled={!!profile?.country}
           />
         )}
       />
@@ -75,7 +76,7 @@ const IndividualCarrierForm: React.FC<IndividualCarrierFormProps> = ({
             label="State/Province of residence"
             placeholder="Select state/province"
             options={stateOptions}
-            disabled={!selectedCountry}
+            disabled={!selectedCountry || !!profile?.state}
             className={cn(
               "bg-Grey-10 border-Grey-100 min-h-12 w-full",
               errors.state && "border-red-500",
@@ -85,17 +86,16 @@ const IndividualCarrierForm: React.FC<IndividualCarrierFormProps> = ({
         )}
       />
 
-      {/* CITY */}
       <Controller
         name="city"
         control={control}
         render={({ field }) => (
           <SelectField
-            name={"city"}
+            {...field}
             label="City of residence "
             placeholder="Select city"
             options={cityOptions}
-            disabled={!selectedState}
+            disabled={!selectedState || !!profile?.city}
             className={cn(
               "bg-Grey-10 border-Grey-100 min-h-12 w-full",
               errors.city && "border-red-500",
@@ -114,6 +114,7 @@ const IndividualCarrierForm: React.FC<IndividualCarrierFormProps> = ({
         {...register("fullName")}
         errorMessage={errors.fullName}
         className="w-full"
+        disabled={!!profile?.fullname}
       />
       <InputField
         icon={""}
@@ -145,6 +146,7 @@ const IndividualCarrierForm: React.FC<IndividualCarrierFormProps> = ({
               onChange={field.onChange}
               className="w-full!"
               inputClassName="h-12! grow"
+              disabled={!!profile?.phone}
             />
           )}
         />
@@ -158,6 +160,7 @@ const IndividualCarrierForm: React.FC<IndividualCarrierFormProps> = ({
         {...register("taxIdentificationNumber")}
         errorMessage={errors.taxIdentificationNumber}
         className="w-full"
+        disabled={!!profile?.tax_number}
       />
       <Controller
         name="language"
@@ -173,6 +176,7 @@ const IndividualCarrierForm: React.FC<IndividualCarrierFormProps> = ({
             <Dialog>
               <DialogTrigger asChild>
                 <button
+                  disabled={!!profile}
                   type="button"
                   className="bg-Grey-10! border-Grey-100! flex-between min-h-12 w-full rounded-lg border px-5 text-left"
                 >
@@ -233,7 +237,12 @@ const IndividualCarrierForm: React.FC<IndividualCarrierFormProps> = ({
                 </div>
 
                 <DialogFooter>
-                  <DialogClose type="button" className="bg-Grey-900 text-white rounded-xl px-6 py-2">Done</DialogClose>
+                  <DialogClose
+                    type="button"
+                    className="bg-Grey-900 rounded-xl px-6 py-2 text-white"
+                  >
+                    Done
+                  </DialogClose>
                 </DialogFooter>
               </DialogContent>
             </Dialog>

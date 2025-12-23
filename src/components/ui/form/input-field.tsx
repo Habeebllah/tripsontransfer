@@ -63,7 +63,7 @@ export default function InputField({
           }
           autoComplete={name}
           className={cn(
-            "focus:border-Primary-300 focus:ring-Primary-300 border-Grey-100 placeholder:text-Grey-300 bg-Grey-10 w-full rounded-lg border py-2.5 text-sm focus:outline-none disabled:bg-gray-600 disabled:text-gray-400 md:text-base",
+            "focus:border-Primary-300 focus:ring-Primary-300 border-Grey-100 placeholder:text-Grey-300 bg-Grey-10 w-full rounded-lg border py-2.5 text-sm focus:outline-none disabled:bg-Grey-10 disabled:text-gray-400 md:text-base disabled:cursor-not-allowed",
             inputClassName,
             showIcon ? "pr-10 pl-10" : "px-4",
             errorMessage ? "border-Red-100 focus:border-Red-100" : "",

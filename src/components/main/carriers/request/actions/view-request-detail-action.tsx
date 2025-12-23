@@ -51,7 +51,6 @@ export default function ViewRequestDetailAction({
 
   const {
     book_id,
-    passenger,
     pickup,
     dropoff,
     pickup_date,
@@ -226,7 +225,7 @@ export default function ViewRequestDetailAction({
                   </p>
                   <div className="flex-start gap-1">
                     <Users className="size-4" />
-                    <p className="text-sm font-medium">X {passenger}</p>
+                    <p className="text-sm font-medium">X {adults + kids}</p>
                   </div>
                   <div className="flex-start gap-1">
                     <Luggage className="size-4" />
