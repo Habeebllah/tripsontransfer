@@ -85,9 +85,9 @@ export function getPriceStatus(
 
   const percentage = diff / rangeSpan;
 
-  if (percentage >= 0.8) return "excellent"; // close to max
+  if (percentage >= 0.8) return "fair"; // close to max
   if (percentage >= 0.6) return "good";
-  if (percentage >= 0.4) return "fair";
+  if (percentage >= 0.4) return "excellent";
   return "too_low"; // still within range but closer to min
 }
 
