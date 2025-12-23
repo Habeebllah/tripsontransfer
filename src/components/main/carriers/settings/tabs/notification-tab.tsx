@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import RideActions from "../actions/ride-actions";
 
 export default function NotificationTab() {
+  const [isLoaded, setIsLoaded] = useState(false);
   const [notification, setNotification] = useState({
     newRideRequest: true,
     newRideViaEmail: true,
@@ -19,9 +20,12 @@ export default function NotificationTab() {
     if (storedNotifications) {
       setNotification(JSON.parse(storedNotifications));
     }
+    setIsLoaded(true);
   }, []);
 
   useEffect(() => {
+    if (!isLoaded) return;
+
     const requestNotificationPermission = async () => {
       if ("Notification" in window) {
         const permission = await Notification.requestPermission();
@@ -50,7 +54,7 @@ export default function NotificationTab() {
     if (!notification.allowNotifications) {
       requestNotificationPermission();
     }
-  }, [notification.allowNotifications]);
+  }, [notification.allowNotifications, isLoaded]);
 
   const handleToggle = (type: keyof typeof notification) => {
     if (notification.allowNotifications) {
