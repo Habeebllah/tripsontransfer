@@ -7,10 +7,17 @@ export default function SupportTab() {
     <div className="col-center gap-5 md:px-8">
       <h2 className="text-xl font-semibold text-black">Support</h2>
       <div className="col-start w-full gap-6">
-        
         <ul className="col-start gap-2">
-          <li className="text-sm font-normal md:text-base">+1 431-334-2841</li>
-          <li className="text-sm font-normal md:text-base">+1 437-871-0939</li>
+          <li className="text-sm font-normal md:text-base">
+            <Link href="tel:+14313342841">
+              +1 812-365-1362 (Call & SMS only)
+            </Link>
+          </li>
+          <li className="text-sm font-normal md:text-base">
+            <Link href="https://wa.me/14378710939">
+              +1 431-334-2841 (WhatsApp chat only)
+            </Link>
+          </li>
           <li className="text-sm font-normal md:text-base">
             info@GetTranzport.com
           </li>
@@ -19,9 +26,7 @@ export default function SupportTab() {
           </li>
         </ul>
         <nav className="col-start mt-4 gap-2 md:mt-0">
-          <h6 className="text-xs font-medium">
-            Connect with us on our social
-          </h6>
+          <h6 className="text-xs font-medium">Connect with us on our social</h6>
           <div className="flex flex-wrap gap-2">
             {socialLinks.map((social, idx) => (
               <Link
