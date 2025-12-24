@@ -3,10 +3,11 @@ import { cn } from "@/lib/utils";
 import Link from "next/link";
 import GetUserName from "../../header/get-user-name";
 import { formatLabel, getFirstName } from "@/helpers/string";
-import { useState, useTransition } from "react";
+import { useEffect, useState, useTransition } from "react";
 import { getChatRoomsApi } from "@/services/apis/chat.api";
 import { Button } from "@/components/ui/button";
 import ChatSkeletonLoading from "@/components/ui/loading/chat-skeleton-loading";
+import { compareDesc } from "date-fns";
 
 interface ChatListProps {
   className?: string;
@@ -24,6 +25,16 @@ export default function ChatList({
   const [rooms, setRooms] = useState(initialRooms);
   const [next, setNext] = useState<number | null>(initialNext);
   const [isPending, startTransition] = useTransition();
+
+  useEffect(() => {
+    setRooms(initialRooms);
+  }, [initialRooms]);
+
+  const sortedRooms = [...rooms].sort((a, b) => {
+    const dateA = a.last_message_at ? new Date(a.last_message_at) : new Date(0);
+    const dateB = b.last_message_at ? new Date(b.last_message_at) : new Date(0);
+    return compareDesc(dateA, dateB);
+  });
 
   const loadMore = () => {
     if (!next) return;
@@ -45,7 +56,7 @@ export default function ChatList({
         <h2 className="text-xl font-semibold">Chat</h2>
       </div>
       <div className="overflow-y-auto">
-        {rooms.map((room) => (
+        {sortedRooms.map((room) => (
           <Link
             key={room.id}
             className={cn(
