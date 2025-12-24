@@ -10,6 +10,7 @@ import { ChevronDown } from "lucide-react";
 import { useEffect, useState } from "react";
 
 export default function RideActions() {
+  const [isLoaded, setIsLoaded] = useState(false);
   const [notification, setNotification] = useState({
     economy: true,
     comfort: true,
@@ -28,9 +29,12 @@ export default function RideActions() {
     if (storedNotifications) {
       setNotification(JSON.parse(storedNotifications));
     }
+    setIsLoaded(true);
   }, []);
 
   useEffect(() => {
+    if (!isLoaded) return;
+
     const requestNotificationPermission = async () => {
       if ("Notification" in window) {
         const permission = await Notification.requestPermission();
@@ -66,7 +70,7 @@ export default function RideActions() {
     if (!notification.allowNotifications) {
       requestNotificationPermission();
     }
-  }, [notification.allowNotifications]);
+  }, [notification.allowNotifications, isLoaded]);
 
   const handleToggle = (type: keyof typeof notification) => {
     if (notification.allowNotifications) {
