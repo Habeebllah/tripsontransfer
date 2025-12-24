@@ -118,11 +118,11 @@ export const getFooterLinks = (t: TFunction) => [
       },
       {
         href: "tel:+14313342841",
-        text: "+1-431-334-2841",
+        text: "+1 812-365-1362 (Call & SMS only)",
       },
       {
-        href: "tel:+14378710939",
-        text: "+1 437-871-0939",
+        href: "https://wa.me/14378710939",
+        text: "+1 431-334-2841 (WhatsApp chat only)",
       },
     ],
   },

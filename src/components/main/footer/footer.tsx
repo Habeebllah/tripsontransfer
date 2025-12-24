@@ -52,7 +52,7 @@ export default function Footer() {
             </div>
             <nav className="col-start mt-4 gap-2 md:mt-0">
               <h6 className="text-xs font-medium md:hidden">
-                Connect with us on our social
+                Connect with us on our social platforms
               </h6>
               <div className="flex flex-wrap gap-2">
                 {socialLinks.map((social, idx) => (
@@ -61,7 +61,7 @@ export default function Footer() {
                     key={idx}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex-center border-Grey-100 hover:bg-Grey-25 size-10 rounded-lg border bg-white shadow-[0px_1px_2px_0px_#0D0D120A] transition-all duration-200"
+                    className="flex-center border-Grey-100 hover:bg-Grey-25 size-9 rounded-lg border bg-white shadow-[0px_1px_2px_0px_#0D0D120A] transition-all duration-200 sm:size-10"
                   >
                     <Image
                       src={social.icon}
@@ -75,9 +75,9 @@ export default function Footer() {
             </nav>
           </div>
           <p className="text-Grey-600 flex flex-wrap items-start gap-1 text-xs font-medium md:items-center">
-            © GetTranzport 2025.{" "}
-            <span className="flex flex-wrap items-center gap-1">
-              Owned & controlled by :{" "}
+            © GetTranzport 2025. Owned & controlled by :{" "}
+            <span className="flex items-center gap-1">
+              {" "}
               <Image
                 src="/images/carpooling.jpg"
                 alt="company icon"
@@ -85,7 +85,7 @@ export default function Footer() {
                 height={40}
                 className="object-contain"
               />{" "}
-              2-Nice Rideshare & Carpooling Transport Services Inc.
+              <span>2-Nice Rideshare & Carpooling Transport Services Inc.</span>
             </span>
           </p>
         </div>

@@ -88,6 +88,7 @@ export default function AccountInfoForm() {
         {...register("fullName")}
         errorMessage={errors.fullName}
         inputClassName="!pr-0"
+        disabled={!!user?.fullname}
       />
       <InputField
         icon={""}
@@ -123,6 +124,7 @@ export default function AccountInfoForm() {
                 onChange={field.onChange}
                 className="w-full!"
                 inputClassName="h-12! grow"
+                disabled={!!user?.phone}
               />
             )}
           />

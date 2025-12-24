@@ -18,7 +18,7 @@ export default function InProgressModal({ data }: { data: DriverOffer }) {
           href={`/carrier/rides/${data.offer_id}/destination-direction?offer_type=${data.offer_type}`}
           className="bg-Grey-900! hover:bg-Grey-900/70!"
         >
-          Passenger in Car
+          Direction to destination
         </BaseButton>
         <NoShowProofAction data={data} />
       </div>
