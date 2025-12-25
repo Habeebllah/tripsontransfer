@@ -6,6 +6,7 @@ import { createChatRoomMessageAction } from "@/lib/actions/chat.action";
 import { handleError } from "@/helpers/status";
 import type { UIMessage } from "@/lib/mappers/chat";
 import { useRouter } from "next/navigation";
+import { Loader2 } from "lucide-react";
 
 const quickMessages = [
   "Thanks! I'll be waiting outside",
@@ -18,13 +19,13 @@ const quickMessages = [
 interface MessageInputProps {
   chatRoomId: string;
   existingMessages: UIMessage[];
-  onMessageSent?: (newMsg: UIMessage) => void;
+  onMessageSent: () => Promise<void>;
 }
 
 export default function MessageInput({
   chatRoomId,
   existingMessages,
-  onMessageSent,
+  onMessageSent
 }: MessageInputProps) {
   const [message, setMessage] = useState("");
   const [isPending, startTransition] = useTransition();
@@ -49,18 +50,8 @@ export default function MessageInput({
 
         if (!res.data) return;
 
-        onMessageSent?.({
-          id: String(res.data.id),
-          sender: "user",
-          content: res.data.content,
-          timestamp: new Date().toLocaleTimeString([], {
-            hour: "2-digit",
-            minute: "2-digit",
-          }),
-          status: "sent",
-          avatar: "/svgs/user.svg",
-        });
         refresh();
+        await onMessageSent()
       } catch {
         handleError("Failed to send message");
       }
@@ -105,7 +96,11 @@ export default function MessageInput({
           disabled={isPending}
           className="bg-Aqua-300 flex-center ml-2 size-10 rounded-full p-2 text-white"
         >
-          <SendIcon />
+          {isPending ? (
+            <Loader2 className="size-5 animate-spin" />
+          ) : (
+            <SendIcon />
+          )}
         </button>
       </div>
     </div>

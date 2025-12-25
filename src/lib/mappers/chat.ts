@@ -1,10 +1,9 @@
-
-
 export type UIMessage = {
   id: string;
   sender: "user" | "other";
   content: string;
   timestamp: string;
+  created_at: string;
   status: "sent" | "read";
   avatar?: string;
 };
@@ -20,6 +19,7 @@ export const mapChatMessageToUI = (
     hour: "2-digit",
     minute: "2-digit",
   }),
+  created_at: msg.created_at,
   status: msg.is_read ? "read" : "sent",
   avatar: "/svgs/user.svg",
 });
