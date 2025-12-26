@@ -1,5 +1,6 @@
 import ContactUsForm from "@/components/main/contact-us/contact-us-form";
 import BaseButton from "@/components/ui/buttons/base-button";
+import TawkToWidget from "@/components/ui/widgets/tawk-to-widget";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -46,9 +47,7 @@ export default function page() {
                       Contact with customer services.
                     </p>
                   </div>
-                  <BaseButton className="bg-Grey-50! text-Grey-900! mt-1 w-full font-semibold!">
-                    Contact
-                  </BaseButton>
+                  <TawkToWidget />
                 </div>
                 <div className="col-start w-full gap-2 rounded-xl border border-[#E7E8EA] p-4">
                   <div className="flex-center size-12 rounded-full border border-white bg-white shadow-[0px_2px_2px_0px_#0E0E0F1A]">
@@ -73,7 +72,10 @@ export default function page() {
                       Available always (office hours only).
                     </p>
                   </div>
-                  <BaseButton className="bg-Grey-50! text-Grey-900! mt-1 w-full font-semibold!">
+                  <BaseButton
+                    href="https://calendly.com/gettranzport/30min"
+                    className="bg-Grey-50! text-Grey-900! mt-1 w-full font-semibold!"
+                  >
                     Schedule
                   </BaseButton>
                 </div>

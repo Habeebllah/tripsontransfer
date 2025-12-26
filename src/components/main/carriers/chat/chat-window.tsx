@@ -10,6 +10,7 @@ import { Loader2 } from "lucide-react";
 import { getChatRoomMessagesApi } from "@/services/apis/chat.api";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { compareDesc } from "date-fns";
+import { getFirstName } from "@/helpers/string";
 
 interface ChatWindowProps {
   room: ChatRequestRoomDetail;
@@ -165,7 +166,7 @@ export default function ChatWindow({
   return (
     <div className={cn("flex h-[89vh] flex-col lg:w-2/3", className)}>
       <ChatHeader
-        chatName={room.passenger_fullname}
+        chatName={getFirstName(room.passenger_fullname)}
         chatDetails={room.request_status}
         avatar="/svgs/user.svg"
       />
