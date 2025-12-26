@@ -7,14 +7,7 @@ import { handleError } from "@/helpers/status";
 import type { UIMessage } from "@/lib/mappers/chat";
 import { useRouter } from "next/navigation";
 import { Loader2 } from "lucide-react";
-
-const quickMessages = [
-  "Thanks! I'll be waiting outside",
-  "I'm running 2 minutes late",
-  "Could you wait a moment?",
-  "Where exactly are you?",
-  "I'm wearing a blue jacket",
-];
+import { useAuthentication } from "@/context/authenticaion-context";
 
 interface MessageInputProps {
   chatRoomId: string;
@@ -22,14 +15,41 @@ interface MessageInputProps {
   onMessageSent: () => Promise<void>;
 }
 
+const PASSNGER_QUICK_CHATS = [
+  "I am waiting for you.",
+  "Good Afternoon ",
+  "Good Morning ",
+  "Good Evening ",
+  "Where are you now?",
+  "How soon are you reaching here?",
+  "I am standing on the road.",
+];
+const DRIVER_QUICK_CHATS = [
+  "Good Morning.",
+  "Good Afternoon.",
+  "Good Evening.",
+  "Hi.",
+  "I am your TripsOnTransfer assigned driver for this your ride/trip.",
+  "I am on my way to your location.",
+  "I am close by.",
+  "You will see me shortly ",
+  "I have arrived here.",
+  "Where are you, I am here now",
+  "I am here now",
+  "I am in traffic, so there will be a little delay.",
+];
+
 export default function MessageInput({
   chatRoomId,
   existingMessages,
-  onMessageSent
+  onMessageSent,
 }: MessageInputProps) {
   const [message, setMessage] = useState("");
   const [isPending, startTransition] = useTransition();
   const { refresh } = useRouter();
+  const { user } = useAuthentication();
+  const isCarrier = user && user.carrier_profile_completed;
+  const quickMessages = isCarrier ? DRIVER_QUICK_CHATS : PASSNGER_QUICK_CHATS;
 
   const sendMessage = (content?: string) => {
     const msg = content ?? message;
@@ -51,7 +71,7 @@ export default function MessageInput({
         if (!res.data) return;
 
         refresh();
-        await onMessageSent()
+        await onMessageSent();
       } catch {
         handleError("Failed to send message");
       }

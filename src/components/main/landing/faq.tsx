@@ -3,6 +3,7 @@
 import { cn } from "@/lib/utils";
 import { TFunction } from "i18next";
 import { Minus, Plus } from "lucide-react";
+import Link from "next/link";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 
@@ -53,7 +54,7 @@ export default function Faq({ data }: FaqSectionType) {
             <h2 className="text-center text-4xl font-bold lg:text-start lg:text-5xl">
               {t("faq_title")}
             </h2>
-            <div className="flex-start gap-2">
+            <Link href="/contact-us" className="flex-start gap-2">
               <div className="border-Aqua-25 bg-Aqua-0 flex-center size-12 rounded-full border">
                 <svg
                   width="20"
@@ -79,7 +80,7 @@ export default function Faq({ data }: FaqSectionType) {
                   {t("faq_live_chat_desc")}
                 </p>
               </div>
-            </div>
+            </Link>
           </div>
           <div className="col-start ml-auto w-full gap-y-3 lg:max-w-[90%]">
             {faqLinks.map((question, idx) => (
