@@ -116,7 +116,7 @@ export const getVehicleSafetyInspectionApi = async () => {
 };
 
 export const getVehicleTypeApi = async () => {
-  return Api.get<VehiclTypePayload>(`/carrier/vehicle-types/create/`, true);
+  return Api.get<VehiclTypePayload>(`/carrier/vehicle-types/`, true);
 };
 
 export const createVehicleApi = async (body: CarrierVehiclePayload) => {
