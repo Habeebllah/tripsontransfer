@@ -1,3 +1,8 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
+import {
+  createVehicleTypeAction,
+  getVehicleTypeAction,
+} from "@/lib/actions/carrier.action";
 import {
   Dialog,
   DialogContent,
@@ -25,11 +30,20 @@ export default function RideActions() {
   });
 
   useEffect(() => {
-    const storedNotifications = localStorage.getItem("ride-notifications");
-    if (storedNotifications) {
-      setNotification(JSON.parse(storedNotifications));
-    }
-    setIsLoaded(true);
+    const fetchVehicleTypes = async () => {
+      const response = await getVehicleTypeAction();
+      const isPermissionGranted =
+        "Notification" in window && Notification.permission === "granted";
+      if (!response.error && response.data) {
+        setNotification((prev) => ({
+          ...prev,
+          ...response.data,
+          allowNotifications: isPermissionGranted,
+        }));
+      }
+      setIsLoaded(true);
+    };
+    fetchVehicleTypes();
   }, []);
 
   useEffect(() => {
@@ -41,7 +55,7 @@ export default function RideActions() {
         const allowNotifications = permission === "granted";
 
         if (allowNotifications) {
-          setNotification((prev) => {
+          setNotification((prev: any) => {
             const updatedState = {
               ...prev,
               allowNotifications,
@@ -55,10 +69,9 @@ export default function RideActions() {
               bus: allowNotifications,
               parcel: allowNotifications,
             };
-            localStorage.setItem(
-              "ride-notifications",
-              JSON.stringify(updatedState),
-            );
+            const { allowNotifications: _, ...data } = updatedState;
+            console.log("🚀 ~ requestNotificationPermission ~ _:", _)
+            createVehicleTypeAction(data as VehiclTypePayload);
             return updatedState;
           });
         }
@@ -72,19 +85,16 @@ export default function RideActions() {
     }
   }, [notification.allowNotifications, isLoaded]);
 
-  const handleToggle = (type: keyof typeof notification) => {
+  const handleToggle = async (type: keyof typeof notification) => {
     if (notification.allowNotifications) {
-      setNotification((prev) => {
-        const updatedState = {
-          ...prev,
-          [type]: !prev[type],
-        };
-        localStorage.setItem(
-          "ride-notifications",
-          JSON.stringify(updatedState),
-        );
-        return updatedState;
-      });
+      const updatedState = {
+        ...notification,
+        [type]: !notification[type],
+      };
+      setNotification(updatedState);
+      const { allowNotifications, ...data } = updatedState;
+      console.log("🚀 ~ handleToggle ~ allowNotifications:", allowNotifications)
+      await createVehicleTypeAction(data as any);
     }
   };
 
