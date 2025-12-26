@@ -15,10 +15,12 @@ import {
   createVehiclePicturesApi,
   createVehicleRegistrationCertificateApi,
   createVehicleSafetyInspectionApi,
+  createVehicleTypeApi,
   deleteDriverPictureApi,
   deleteDriverVehicleApi,
   deletePreferredPickUpAreaApi,
   deleteVehicleApi,
+  getVehicleTypeApi,
   pickVehicleDefaultPicturesApi,
   updateDriverVehicleApi,
   updatePreferredPickUpAreaApi,
@@ -358,6 +360,58 @@ export const createVehicleSafetyInspectionAction = async (body: FormData) => {
     return {
       error: false,
       message: "Vehicle Safety Inspection Submitted Successfully!",
+      data: rsp.body,
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
+
+export const createVehicleTypeAction = async (body: VehiclTypePayload) => {
+  try {
+    const rsp = await createVehicleTypeApi(body);
+
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+
+    return {
+      error: false,
+      message: "Updated Successfully!",
+      data: rsp.body,
+    };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
+
+export const getVehicleTypeAction = async () => {
+  try {
+    const rsp = await getVehicleTypeApi();
+
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+
+    return {
+      error: false,
+      message: "Vehicle Type Fetched Successfully!",
       data: rsp.body,
     };
   } catch (error) {

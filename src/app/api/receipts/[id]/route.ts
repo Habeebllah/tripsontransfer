@@ -40,15 +40,37 @@ export async function GET(
 
     let y = 800;
 
-    page.drawText("GetTranzport", {
-      x: 50,
-      y,
-      size: 22,
-      font: bold,
-      color: rgb(0.1, 0.5, 0.6),
-    });
+    try {
+      const origin = new URL(req.url).origin;
+      const logoUrl =
+        process.env.NODE_ENV === "development"
+          ? `${origin}/logo.png`
+          : "https://app.gettranzport.com/logo.png";
 
-    y -= 30;
+      const logoRes = await fetch(logoUrl);
+      if (!logoRes.ok) throw new Error("Failed to fetch logo");
+      const logoBytes = await logoRes.arrayBuffer();
+      const logo = await pdfDoc.embedPng(logoBytes);
+      const logoWidth = 150;
+      const logoDims = logo.scale(logoWidth / logo.width);
+
+      page.drawImage(logo, {
+        x: 50,
+        y: y - logoDims.height,
+        width: logoDims.width,
+        height: logoDims.height,
+      });
+      y -= logoDims.height + 20;
+    } catch {
+      page.drawText("GetTranzport", {
+        x: 50,
+        y,
+        size: 22,
+        font: bold,
+        color: rgb(0.1, 0.5, 0.6),
+      });
+      y -= 30;
+    }
 
     page.drawText("Payment Receipt", {
       x: 50,
