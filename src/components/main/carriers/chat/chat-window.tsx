@@ -10,6 +10,7 @@ import { Loader2 } from "lucide-react";
 import { getChatRoomMessagesApi } from "@/services/apis/chat.api";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { compareDesc } from "date-fns";
+import { useAuthentication } from "@/context/authenticaion-context";
 import { getFirstName } from "@/helpers/string";
 
 interface ChatWindowProps {
@@ -28,6 +29,7 @@ export default function ChatWindow({
   const [messages, setMessages] = useState<UIMessage[]>(initialMessages);
   const [next, setNext] = useState<number | null>(initialNext);
   const [isPending, setIsPending] = useState(false);
+  const { user } = useAuthentication();
 
   const router = useRouter();
   const pathname = usePathname();
@@ -166,8 +168,12 @@ export default function ChatWindow({
   return (
     <div className={cn("flex h-[89vh] flex-col lg:w-2/3", className)}>
       <ChatHeader
-        chatName={getFirstName(room.passenger_fullname)}
-        chatDetails={room.request_status}
+        chatName={getFirstName(
+          user?.email === room.passenger_email
+            ? room.driver_fullname
+            : room.passenger_fullname,
+        )}
+        chatDetails={room.request_book_id}
         avatar="/svgs/user.svg"
       />
       <div

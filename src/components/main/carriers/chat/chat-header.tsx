@@ -2,9 +2,6 @@
 
 import Image from "next/image";
 import BackButton from "@/components/ui/buttons/back-button";
-import { Badge } from "@/components/ui/badge";
-import { StatusColorsMap } from "@/helpers/status";
-import { formatLabel } from "@/helpers/string";
 import { cn } from "@/lib/utils";
 
 interface ChatHeaderProps {
@@ -27,16 +24,13 @@ export default function ChatHeader({
         </div>
         <div>
           <h3 className="text-lg font-semibold">{chatName}</h3>
-          <Badge
+          <span
             className={cn(
-              "rounded-lg px-2 py-1 text-xs font-semibold capitalize",
-              StatusColorsMap[
-                chatDetails.toLowerCase() as keyof typeof StatusColorsMap
-              ],
+              "rounded-lg px-2 py-1 text-xs font-semibold uppercase",
             )}
           >
-            {formatLabel(chatDetails)}
-          </Badge>
+            {chatDetails}
+          </span>
         </div>
       </div>
       {/* <CallOptionsDialog
