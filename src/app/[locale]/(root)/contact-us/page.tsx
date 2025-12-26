@@ -74,7 +74,7 @@ export default function page() {
                   </div>
                   <BaseButton
                     href="https://calendly.com/gettranzport/30min"
-                    className="bg-Grey-50! text-Grey-900! mt-1 w-full font-semibold!"
+                    className="bg-Secondary-900! text-white! mt-1 w-full font-semibold!"
                   >
                     Schedule
                   </BaseButton>
