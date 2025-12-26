@@ -12,7 +12,6 @@ export default function MyRequestOfferCard({
 
   const {
     book_id,
-    passenger,
     pickup,
     dropoff,
     pickup_date,
@@ -22,6 +21,8 @@ export default function MyRequestOfferCard({
     estimated_time,
     distance_unit,
     vehicle_category_name,
+    adults,
+    kids,
   } = ride_offer_request;
 
   return (
@@ -90,7 +91,7 @@ export default function MyRequestOfferCard({
           {vehicle_category_name}
         </span>
         <span className="flex items-center gap-1 text-sm font-semibold">
-          <User className="size-3 sm:size-4" /> x{passenger}
+          <User className="size-3 sm:size-4" /> {adults + kids}
         </span>
       </div>
 

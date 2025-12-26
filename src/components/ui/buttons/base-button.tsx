@@ -48,13 +48,7 @@ const BaseButton = forwardRef<
 
   if (href) {
     return (
-      <Link
-        href={href}
-        ref={ref as Ref<HTMLAnchorElement>}
-        target="_blank"
-        rel="noopener noreferrer"
-        className={styles}
-      >
+      <Link href={href} ref={ref as Ref<HTMLAnchorElement>} className={styles}>
         {children}
       </Link>
     );
