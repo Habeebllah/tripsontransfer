@@ -122,11 +122,18 @@
         return params.get("to");
       }
 
+      function notifyAppAndExit() {
+        if (window.ReactNativeWebView) {
+          window.ReactNativeWebView.postMessage("CALL_ENDED");
+        }
+      }
+
       async function startCall() {
         const toNumber = getToNumber();
 
         if (!toNumber) {
           alert("Missing phone number");
+          notifyAppAndExit();
           return;
         }
 
@@ -153,19 +160,25 @@
 
           device.on("disconnect", () => {
             document.getElementById("status").innerText = "Call Ended";
-            setTimeout(() => window.close(), 800);
+            setTimeout(notifyAppAndExit, 600);
           });
 
           device.on("error", (err) => {
             alert("Twilio error: " + err.message);
+            notifyAppAndExit();
           });
         } catch (err) {
           alert("Failed to start call");
+          notifyAppAndExit();
         }
       }
 
       function hangup() {
-        if (call) call.disconnect();
+        if (call) {
+          call.disconnect();
+        } else {
+          notifyAppAndExit();
+        }
       }
 
       startCall();
