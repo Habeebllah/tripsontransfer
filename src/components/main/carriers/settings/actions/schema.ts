@@ -5,6 +5,7 @@ export const InviteUserSchema = z.object({
   vehicle_id: z.string().nonempty("Vehicle ID is required"),
   fullname: z.string().min(1, "Full name is required"),
   email: z.string().email("Invalid email address"),
+  phone: z.string().nonempty("Phone number is required"),
   role: z.string().nonempty("Role is required"),
   driver_license_front: z
     .any({

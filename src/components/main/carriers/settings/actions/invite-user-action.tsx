@@ -18,6 +18,7 @@ import EmptyUI from "@/components/ui/empty-ui/empty-ui";
 import VehicleIcon from "@/components/icons/vehicle-icon";
 import React from "react";
 import { Controller } from "react-hook-form";
+import { PhoneInput } from "react-international-phone";
 
 export default function InviteUserAction({ driverId }: { driverId: number }) {
   const {
@@ -210,6 +211,26 @@ export default function InviteUserAction({ driverId }: { driverId: number }) {
             errorMessage={errors.email}
             required
           />
+
+          <div className="border-Grey-100 bg-Grey-10 has-[input:focus]:border-Primary-500 flex w-full items-center rounded-lg">
+            <Controller
+              name="phone"
+              control={control}
+              render={({ field }) => (
+                <PhoneInput
+                  defaultCountry="ua"
+                  value={field.value}
+                  countrySelectorStyleProps={{
+                    className: "h-12!",
+                    buttonClassName: "h-full!",
+                  }}
+                  onChange={field.onChange}
+                  className="w-full!"
+                  inputClassName="h-12! grow"
+                />
+              )}
+            />
+          </div>
           <div className="col-start my-6 w-full gap-3">
             <label
               htmlFor="roles"

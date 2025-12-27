@@ -99,7 +99,7 @@ export default function page() {
                   <li>
                     Visit{" "}
                     <Link
-                      href="https://app.gettranzport.com/"
+                      href="https://gettranzport.com/"
                       className="text-blue-600 hover:underline"
                     >
                       https://gettranzport.com
@@ -111,7 +111,7 @@ export default function page() {
                 <p className="mt-2 text-sm font-normal md:text-base">
                   👉{" "}
                   <Link
-                    href="https://app.gettranzport.com/"
+                    href="https://gettranzport.com/"
                     className="text-blue-600 hover:underline"
                   >
                     Use Tranzport on the Web.
@@ -172,7 +172,7 @@ export default function page() {
             <p className="mt-2 text-sm font-normal md:text-base">
               👉{" "}
               <Link
-                href="https://app.gettranzport.com/"
+                href="https://gettranzport.com/"
                 className="text-blue-600 hover:underline"
               >
                 GetTranzport.com

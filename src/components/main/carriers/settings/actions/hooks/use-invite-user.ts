@@ -16,6 +16,7 @@ export const useInviteUser = ({ driverId }: { driverId: number }) => {
       vehicle_id: "",
       fullname: "",
       email: "",
+      phone: "",
       role: "",
       driver_license_front: undefined,
       driver_license_back: undefined,
@@ -41,9 +42,10 @@ export const useInviteUser = ({ driverId }: { driverId: number }) => {
   const onSubmit = async (values: InviteUserSchemaType) => {
     const formData = new FormData();
     formData.append("driver", values.driver.toString());
-    formData.append("role", values.role);
     formData.append("fullname", values.fullname);
     formData.append("email", values.email);
+    formData.append("phone", values.phone);
+    formData.append("role", values.role);
     formData.append("government_id_card", values.government_id_card_front);
     formData.append("letter_of_authorization", values.letter_of_authorization);
 
