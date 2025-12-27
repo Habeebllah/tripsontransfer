@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -9,8 +9,9 @@
     <style>
       * {
         box-sizing: border-box;
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
-          Roboto, Helvetica, Arial, sans-serif;
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+          Arial, sans-serif;
       }
 
       body {
@@ -69,7 +70,9 @@
         color: white;
         cursor: pointer;
         box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
-        transition: transform 0.15s ease, background 0.15s ease;
+        transition:
+          transform 0.15s ease,
+          background 0.15s ease;
       }
 
       .hangup:active {
@@ -114,7 +117,19 @@
       let device;
       let call;
 
+      function getToNumber() {
+        const params = new URLSearchParams(window.location.search);
+        return params.get("to");
+      }
+
       async function startCall() {
+        const toNumber = getToNumber();
+
+        if (!toNumber) {
+          alert("Missing phone number");
+          return;
+        }
+
         try {
           const res = await fetch("https://gettranzport.com/api/voice-token");
           const { token } = await res.json();
@@ -127,7 +142,7 @@
           device.on("ready", () => {
             document.getElementById("status").innerText = "Calling…";
             call = device.connect({
-              params: { To: "+1234567890" },
+              params: { To: toNumber },
             });
           });
 
