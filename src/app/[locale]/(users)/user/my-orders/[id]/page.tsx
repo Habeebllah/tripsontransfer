@@ -559,7 +559,7 @@ export default async function page({
                         to get help
                       </p>
                       <BaseButton
-                        href="/contact-us"
+                        href="/support"
                         className="bg-Red-100! hover:bg-Red-100/60! flex-center gap-2"
                       >
                         <TriangleAlert /> Get help

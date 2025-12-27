@@ -67,7 +67,7 @@ export const getFooterLinks = (t: TFunction) => [
     title: t("link_contact_support"),
     links: [
       {
-        href: "/contact-us",
+        href: "/support",
         text: t("link_get_help"),
       },
       {

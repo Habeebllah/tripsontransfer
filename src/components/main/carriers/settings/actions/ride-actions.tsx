@@ -1,4 +1,8 @@
 import {
+  createVehicleTypeAction,
+  getVehicleTypeAction,
+} from "@/lib/actions/carrier.action";
+import {
   Dialog,
   DialogContent,
   DialogHeader,
@@ -6,86 +10,83 @@ import {
   DialogTrigger,
 } from "@/components/ui/dialog";
 import CustomizeSwitch from "@/components/ui/form/customize-switch";
-import { ChevronDown } from "lucide-react";
+import { ChevronDown, Loader2 } from "lucide-react";
 import { useEffect, useState } from "react";
 
+type NotificationState = {
+  economy: boolean;
+  comfort: boolean;
+  business: boolean;
+  premium: boolean;
+  suv: boolean;
+  van: boolean;
+  minibus: boolean;
+  bus: boolean;
+  parcel: boolean;
+  vip?: boolean;
+  allowNotifications: boolean;
+};
+
 export default function RideActions() {
-  const [isLoaded, setIsLoaded] = useState(false);
-  const [notification, setNotification] = useState({
-    economy: true,
-    comfort: true,
-    business: true,
-    premium: true,
+  const [isLoading, setIsLoading] = useState(true);
+  const [isSaving, setIsSaving] = useState(false);
+  const [notification, setNotification] = useState<NotificationState>({
+    economy: false,
+    comfort: false,
+    business: false,
+    premium: false,
     suv: false,
-    van: true,
-    minibus: true,
-    bus: true,
+    van: false,
+    minibus: false,
+    bus: false,
     parcel: false,
     allowNotifications: false,
   });
 
   useEffect(() => {
-    const storedNotifications = localStorage.getItem("ride-notifications");
-    if (storedNotifications) {
-      setNotification(JSON.parse(storedNotifications));
-    }
-    setIsLoaded(true);
+    const fetchVehicleTypes = async () => {
+      setIsLoading(true);
+      const response = await getVehicleTypeAction();
+      const isPermissionGranted =
+        "Notification" in window && Notification.permission === "granted";
+      if (!response.error && response.data) {
+        setNotification((prev) => ({
+          ...prev,
+          ...response.data,
+          allowNotifications: isPermissionGranted,
+        }));
+      }
+      setIsLoading(false);
+    };
+    fetchVehicleTypes();
   }, []);
 
-  useEffect(() => {
-    if (!isLoaded) return;
+  const handleToggle = (type: keyof NotificationState) => {
+    setNotification((prev) => ({
+      ...prev,
+      [type]: !prev[type],
+    }));
+  };
 
-    const requestNotificationPermission = async () => {
-      if ("Notification" in window) {
-        const permission = await Notification.requestPermission();
-        const allowNotifications = permission === "granted";
+  const handleSave = async () => {
+    if ("Notification" in window && Notification.permission !== "granted") {
+      await Notification.requestPermission();
+    }
 
-        if (allowNotifications) {
-          setNotification((prev) => {
-            const updatedState = {
-              ...prev,
-              allowNotifications,
-              economy: allowNotifications,
-              comfort: allowNotifications,
-              business: allowNotifications,
-              premium: allowNotifications,
-              suv: allowNotifications,
-              van: allowNotifications,
-              minibus: allowNotifications,
-              bus: allowNotifications,
-              parcel: allowNotifications,
-            };
-            localStorage.setItem(
-              "ride-notifications",
-              JSON.stringify(updatedState),
-            );
-            return updatedState;
-          });
-        }
-      } else {
-        console.warn("Browser does not support notifications.");
-      }
+    setIsSaving(true);
+    const payload: VehiclTypePayload = {
+      economy: notification.economy,
+      comfort: notification.comfort,
+      van: notification.van,
+      premium: notification.premium,
+      suv: notification.suv,
+      business: notification.business,
+      minibus: notification.minibus,
+      vip: notification.vip ?? false,
+      parcel: notification.parcel,
     };
-
-    if (!notification.allowNotifications) {
-      requestNotificationPermission();
-    }
-  }, [notification.allowNotifications, isLoaded]);
-
-  const handleToggle = (type: keyof typeof notification) => {
-    if (notification.allowNotifications) {
-      setNotification((prev) => {
-        const updatedState = {
-          ...prev,
-          [type]: !prev[type],
-        };
-        localStorage.setItem(
-          "ride-notifications",
-          JSON.stringify(updatedState),
-        );
-        return updatedState;
-      });
-    }
+    await createVehicleTypeAction(payload);
+    setIsSaving(false);
   };
 
   return (
@@ -115,125 +116,149 @@ export default function RideActions() {
             capacity for.
           </p>
         </DialogHeader>
-        <div className="w-full px-4 pb-4 text-sm">
-          <div className="border-Grey-100 flex w-full items-center justify-between border-b py-3">
-            <div>
-              <h5 className="text-Grey-600 text-sm font-medium md:text-base">
-                Economy
-              </h5>
-            </div>
-            <div className="flex items-center gap-2">
-              <CustomizeSwitch
-                isOn={notification.economy}
-                onToggle={() => handleToggle("economy")}
-              />
-            </div>
+        {isLoading ? (
+          <div className="flex h-40 w-full items-center justify-center">
+            <Loader2 className="text-Grey-500 size-8 animate-spin" />
           </div>
-          <div className="border-Grey-100 flex w-full items-center justify-between border-b py-3">
-            <div>
-              <h5 className="text-Grey-600 text-sm font-medium md:text-base">
-                Comfort
-              </h5>
+        ) : (
+          <>
+            <div className="w-full px-4 pb-4 text-sm">
+              <div className="border-Grey-100 flex w-full items-center justify-between border-b py-3">
+                <div>
+                  <h5 className="text-Grey-600 text-sm font-medium md:text-base">
+                    Economy
+                  </h5>
+                </div>
+                <div className="flex items-center gap-2">
+                  <CustomizeSwitch
+                    isOn={notification.economy}
+                    onToggle={() => handleToggle("economy")}
+                  />
+                </div>
+              </div>
+              <div className="border-Grey-100 flex w-full items-center justify-between border-b py-3">
+                <div>
+                  <h5 className="text-Grey-600 text-sm font-medium md:text-base">
+                    Comfort
+                  </h5>
+                </div>
+                <div className="flex items-center gap-2">
+                  <CustomizeSwitch
+                    isOn={notification.comfort}
+                    onToggle={() => handleToggle("comfort")}
+                  />
+                </div>
+              </div>
+              <div className="border-Grey-100 flex w-full items-center justify-between border-b py-3">
+                <div>
+                  <h5 className="text-Grey-600 text-sm font-medium md:text-base">
+                    Business
+                  </h5>
+                </div>
+                <div className="flex items-center gap-2">
+                  <CustomizeSwitch
+                    isOn={notification.business}
+                    onToggle={() => handleToggle("business")}
+                  />
+                </div>
+              </div>
+              <div className="border-Grey-100 flex w-full items-center justify-between border-b py-3">
+                <div>
+                  <h5 className="text-Grey-600 text-sm font-medium md:text-base">
+                    Premium
+                  </h5>
+                </div>
+                <div className="flex items-center gap-2">
+                  <CustomizeSwitch
+                    isOn={notification.premium}
+                    onToggle={() => handleToggle("premium")}
+                  />
+                </div>
+              </div>
+              <div className="border-Grey-100 flex w-full items-center justify-between border-b py-3">
+                <div>
+                  <h5 className="text-Grey-600 text-sm font-medium md:text-base">
+                    SUV
+                  </h5>
+                </div>
+                <div className="flex items-center gap-2">
+                  <CustomizeSwitch
+                    isOn={notification.suv}
+                    onToggle={() => handleToggle("suv")}
+                  />
+                </div>
+              </div>
+              <div className="border-Grey-100 flex w-full items-center justify-between border-b py-3">
+                <div>
+                  <h5 className="text-Grey-600 text-sm font-medium md:text-base">
+                    Van
+                  </h5>
+                </div>
+                <div className="flex items-center gap-2">
+                  <CustomizeSwitch
+                    isOn={notification.van}
+                    onToggle={() => handleToggle("van")}
+                  />
+                </div>
+              </div>
+              <div className="border-Grey-100 flex w-full items-center justify-between border-b py-3">
+                <div>
+                  <h5 className="text-Grey-600 text-sm font-medium md:text-base">
+                    Minibus
+                  </h5>
+                </div>
+                <div className="flex items-center gap-2">
+                  <CustomizeSwitch
+                    isOn={notification.minibus}
+                    onToggle={() => handleToggle("minibus")}
+                  />
+                </div>
+              </div>
+              <div className="border-Grey-100 flex w-full items-center justify-between border-b py-3">
+                <div>
+                  <h5 className="text-Grey-600 text-sm font-medium md:text-base">
+                    Bus
+                  </h5>
+                </div>
+                <div className="flex items-center gap-2">
+                  <CustomizeSwitch
+                    isOn={notification.bus}
+                    onToggle={() => handleToggle("bus")}
+                  />
+                </div>
+              </div>
+              <div className="border-Grey-100 flex w-full items-center justify-between border-b py-3">
+                <div>
+                  <h5 className="text-Grey-600 text-sm font-medium md:text-base">
+                    Parcel
+                  </h5>
+                </div>
+                <div className="flex items-center gap-2">
+                  <CustomizeSwitch
+                    isOn={notification.parcel}
+                    onToggle={() => handleToggle("parcel")}
+                  />
+                </div>
+              </div>
             </div>
-            <div className="flex items-center gap-2">
-              <CustomizeSwitch
-                isOn={notification.comfort}
-                onToggle={() => handleToggle("comfort")}
-              />
+            <div className="flex w-full justify-end p-4 pt-0">
+              <button
+                onClick={handleSave}
+                disabled={isSaving}
+                className="rounded-lg bg-black px-4 py-2 text-sm font-medium text-white disabled:opacity-50"
+              >
+                {isSaving ? (
+                  <div className="flex items-center gap-2">
+                    <Loader2 className="size-4 animate-spin" />
+                    Saving...
+                  </div>
+                ) : (
+                  "Update Notifications"
+                )}
+              </button>
             </div>
-          </div>
-          <div className="border-Grey-100 flex w-full items-center justify-between border-b py-3">
-            <div>
-              <h5 className="text-Grey-600 text-sm font-medium md:text-base">
-                Business
-              </h5>
-            </div>
-            <div className="flex items-center gap-2">
-              <CustomizeSwitch
-                isOn={notification.business}
-                onToggle={() => handleToggle("business")}
-              />
-            </div>
-          </div>
-          <div className="border-Grey-100 flex w-full items-center justify-between border-b py-3">
-            <div>
-              <h5 className="text-Grey-600 text-sm font-medium md:text-base">
-                Premium
-              </h5>
-            </div>
-            <div className="flex items-center gap-2">
-              <CustomizeSwitch
-                isOn={notification.premium}
-                onToggle={() => handleToggle("premium")}
-              />
-            </div>
-          </div>
-          <div className="border-Grey-100 flex w-full items-center justify-between border-b py-3">
-            <div>
-              <h5 className="text-Grey-600 text-sm font-medium md:text-base">
-                SUV
-              </h5>
-            </div>
-            <div className="flex items-center gap-2">
-              <CustomizeSwitch
-                isOn={notification.suv}
-                onToggle={() => handleToggle("suv")}
-              />
-            </div>
-          </div>
-          <div className="border-Grey-100 flex w-full items-center justify-between border-b py-3">
-            <div>
-              <h5 className="text-Grey-600 text-sm font-medium md:text-base">
-                Van
-              </h5>
-            </div>
-            <div className="flex items-center gap-2">
-              <CustomizeSwitch
-                isOn={notification.van}
-                onToggle={() => handleToggle("van")}
-              />
-            </div>
-          </div>
-          <div className="border-Grey-100 flex w-full items-center justify-between border-b py-3">
-            <div>
-              <h5 className="text-Grey-600 text-sm font-medium md:text-base">
-                Minibus
-              </h5>
-            </div>
-            <div className="flex items-center gap-2">
-              <CustomizeSwitch
-                isOn={notification.minibus}
-                onToggle={() => handleToggle("minibus")}
-              />
-            </div>
-          </div>
-          <div className="border-Grey-100 flex w-full items-center justify-between border-b py-3">
-            <div>
-              <h5 className="text-Grey-600 text-sm font-medium md:text-base">
-                Bus
-              </h5>
-            </div>
-            <div className="flex items-center gap-2">
-              <CustomizeSwitch
-                isOn={notification.bus}
-                onToggle={() => handleToggle("bus")}
-              />
-            </div>
-          </div>
-          <div className="border-Grey-100 flex w-full items-center justify-between border-b py-3">
-            <div>
-              <h5 className="text-Grey-600 text-sm font-medium md:text-base">
-                Parcel
-              </h5>
-            </div>
-            <div className="flex items-center gap-2">
-              <CustomizeSwitch
-                isOn={notification.parcel}
-                onToggle={() => handleToggle("parcel")}
-              />
-            </div>
-          </div>
-        </div>
+          </>
+        )}
       </DialogContent>
     </Dialog>
   );

@@ -18,7 +18,8 @@ export default function HourlyRequestOfferCard({
     pickup_time,
     dropoff_time,
     duration_hours,
-    passenger,
+    adults,
+    kids,
   } = hourly_request;
 
   return (
@@ -84,7 +85,7 @@ export default function HourlyRequestOfferCard({
           {carrier_vehicle_name}
         </span>
         <span className="flex items-center gap-1 text-sm font-semibold">
-          <User className="size-3 sm:size-4" /> x{passenger}
+          <User className="size-3 sm:size-4" /> {adults + kids}
         </span>
       </div>
 

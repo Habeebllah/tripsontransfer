@@ -54,7 +54,7 @@ export default function Faq({ data }: FaqSectionType) {
             <h2 className="text-center text-4xl font-bold lg:text-start lg:text-5xl">
               {t("faq_title")}
             </h2>
-            <Link href="/contact-us" className="flex-start gap-2">
+            <Link href="/support" className="flex-start gap-2">
               <div className="border-Aqua-25 bg-Aqua-0 flex-center size-12 rounded-full border">
                 <svg
                   width="20"

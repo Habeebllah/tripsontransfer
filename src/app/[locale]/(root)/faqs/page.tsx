@@ -47,7 +47,7 @@ export default function Page(props: {
             <div className="flex-between w-full px-4">
               <p className="text-Grey-900 text-sm font-medium">
                 Need more help?{" "}
-                <Link href="/contact-us" className="text-Aqua-300">
+                <Link href="/support" className="text-Aqua-300">
                   contact us
                 </Link>
               </p>

@@ -378,3 +378,32 @@ type DocumentFileResponse = {
   created_at: string;
   updated_at: string;
 };
+
+type VehiclTypePayload = {
+  economy: boolean;
+  comfort: boolean;
+  van: boolean;
+  premium: boolean;
+  suv: boolean;
+  business: boolean;
+  minibus: boolean;
+  vip: boolean;
+  parcel: boolean;
+};
+
+type VehicleTypeResponse = {
+  id: number;
+  carrier: number;
+  carrier_email: string;
+  economy: boolean;
+  comfort: boolean;
+  van: boolean;
+  premium: boolean;
+  suv: boolean;
+  business: boolean;
+  minibus: boolean;
+  vip: boolean;
+  parcel: boolean;
+  created_at: string;
+  updated_at: string;
+};

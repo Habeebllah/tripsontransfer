@@ -115,6 +115,10 @@ export const getVehicleSafetyInspectionApi = async () => {
   );
 };
 
+export const getVehicleTypeApi = async () => {
+  return Api.get<VehiclTypePayload>(`/carrier/vehicle-types/`, true);
+};
+
 export const createVehicleApi = async (body: CarrierVehiclePayload) => {
   return Api.post<CarrierVehiclePayload, CarrierVehicleList>(
     "/carrier/vehicles/create/",
@@ -232,6 +236,14 @@ export const createVehicleRegistrationCertificateApi = async (
 export const createVehicleSafetyInspectionApi = async (body: FormData) => {
   return Api.post<FormData, DocumentFileResponse>(
     `/carrier/documents/vehicle-registration/`,
+    body,
+    true,
+  );
+};
+
+export const createVehicleTypeApi = async (body: VehiclTypePayload) => {
+  return Api.post<VehiclTypePayload, VehicleTypeResponse>(
+    `/carrier/vehicle-types/create/`,
     body,
     true,
   );

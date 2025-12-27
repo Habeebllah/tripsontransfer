@@ -317,7 +317,7 @@ export default async function page({
                 Don&apos;t panic, you can contact support team to get help
               </p>
               <BaseButton
-                href="/contact-us"
+                href="/support"
                 className="bg-Red-100! hover:bg-Red-100/60! flex-center h-10 gap-2"
               >
                 <TriangleAlert /> Get help

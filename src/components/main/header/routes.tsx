@@ -49,7 +49,7 @@ export const getSupportMenuDrawerLinks = (t: TFunction) => [
     text: t("link_faqs"),
   },
   {
-    href: "/contact-us",
+    href: "/support",
     text: t("link_contact_support"),
   },
 ];

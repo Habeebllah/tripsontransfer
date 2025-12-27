@@ -126,7 +126,7 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
             </span>
           </div>
           <div className="flex items-center gap-2 sm:gap-5">
-            <RenderCallDialog phoneNumber="" />
+            <RenderCallDialog phoneNumber="" showPhone={false} />
             <StartChat
               offer_id={ride.offer_id}
               request_id={ride.request_id}
