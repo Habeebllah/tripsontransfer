@@ -150,7 +150,7 @@ export default function page() {
             </p>
             <p className="text-sm font-normal md:text-base mt-2">
               👉{" "}
-              <Link href="https://app.gettranzport.com/" className="text-blue-600 hover:underline">
+              <Link href="https://gettranzport.com/" className="text-blue-600 hover:underline">
                 Join GetTranzport now
               </Link>
             </p>
