@@ -19,7 +19,6 @@ interface CallOptionsDialogProps {
 export default function CallOptionsDialog({
   children,
   onAppCall,
-  onPhoneCall,
 }: CallOptionsDialogProps) {
   const [open, setOpen] = useState(false);
 
@@ -53,7 +52,7 @@ export default function CallOptionsDialog({
             </div>
             <ChevronRight size={20} className="text-gray-400" />
           </div>
-          <div
+          {/*   <div
             className="hover:bg-Grey-50 border-Grey-100 flex cursor-pointer items-center justify-between rounded-lg border p-3"
             onClick={() => {
               onPhoneCall();
@@ -68,6 +67,7 @@ export default function CallOptionsDialog({
             </div>
             <ChevronRight size={20} className="text-gray-400" />
           </div>
+          */}
         </div>
       </DialogContent>
     </Dialog>

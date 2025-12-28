@@ -75,6 +75,9 @@ export default function RideTab() {
                 )}
                 onClick={() => {
                   const now = new Date();
+                  // 👉 Add 15 minutes
+                  now.setMinutes(now.getMinutes() + 15);
+                  
                   const currentHour = now.getHours();
                   const currentMinute = now.getMinutes();
 
