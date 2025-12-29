@@ -387,6 +387,7 @@ type VehiclTypePayload = {
   suv: boolean;
   business: boolean;
   minibus: boolean;
+  bus: boolean;
   vip: boolean;
   parcel: boolean;
 };

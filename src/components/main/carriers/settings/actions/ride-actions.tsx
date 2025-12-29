@@ -84,6 +84,7 @@ export default function RideActions() {
       minibus: notification.minibus,
       vip: notification.vip ?? false,
       parcel: notification.parcel,
+      bus: notification.bus,
     };
     await createVehicleTypeAction(payload);
     setIsSaving(false);
