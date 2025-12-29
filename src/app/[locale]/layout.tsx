@@ -11,6 +11,7 @@ import MapProvider from "@/context/map-provider";
 import { GoogleOAuthProvider } from "@react-oauth/google";
 import { AuthProvider } from "@/context/authenticaion-context";
 import { getUserApi } from "@/services/apis/auth.api";
+import SiteUnderConstructionInfo from "@/components/ui/widgets/site-under-construction-info";
 
 export const metadata: Metadata = {
   title: {
@@ -52,6 +53,7 @@ export default async function RootLayout({ children, params }: LayoutProps) {
                 authenticated={user.ok}
               >
                 <MapProvider>
+                  <SiteUnderConstructionInfo />
                   <NextTopLoader showSpinner={false} />
                   {children}
                   <Toaster position="top-right" />

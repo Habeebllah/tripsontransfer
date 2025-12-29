@@ -63,6 +63,20 @@ export type PriceStatus =
   | "too_low"
   | "invalid";
 
+export type RateHelpBands = {
+  tooLowMax: number;
+  excellentMax: number;
+  goodMax: number;
+  highMax: number;
+};
+
+export const rateHelpBands: RateHelpBands = {
+  tooLowMax: 0.09,
+  excellentMax: 0.21,
+  goodMax: 0.29,
+  highMax: 0.34,
+};
+
 export function getPriceStatus(
   price: string,
   range?: { min: number; max: number },
@@ -73,22 +87,22 @@ export function getPriceStatus(
   if (isNaN(numericPrice)) return "invalid";
 
   const { min, max } = range;
-  const mid = (min + max) / 2;
-  console.log("🚀 ~ getPriceStatus ~ mid:", mid)
 
-  if (numericPrice > max) return "too_high";
+  // Defensive: ensure valid range
+  if (max <= min) return "invalid";
+
+  // Calculate dynamic band cutoffs based on recommended range
+  const span = max - min;
+
+  const excellentMax = min + span * 0.48;
+  const goodMax = min + span * 0.8;
+  const highMax = max;
+
   if (numericPrice < min) return "too_low";
-
-  // Map ranges to statuses
-  const diff = numericPrice - min;
-  const rangeSpan = max - min;
-
-  const percentage = diff / rangeSpan;
-
-  if (percentage >= 0.8) return "fair"; // close to max
-  if (percentage >= 0.6) return "good";
-  if (percentage >= 0.4) return "excellent";
-  return "too_low"; // still within range but closer to min
+  if (numericPrice < excellentMax) return "excellent";
+  if (numericPrice < goodMax) return "good";
+  if (numericPrice < highMax) return "fair";
+  return "too_high";
 }
 
 type LanguageCode = keyof typeof languageData;

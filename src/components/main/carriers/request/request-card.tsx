@@ -1,13 +1,19 @@
+"use client";
 import DownIcon from "@/components/icons/down-icon";
 import { Clock4, Map, User } from "lucide-react";
 import React from "react";
 import BaseButton from "@/components/ui/buttons/base-button";
 import { convertEstimatedTimeLine, formattedShortDate } from "@/helpers/date";
 import { formatLabel } from "@/helpers/string";
+import useInstantRequestTimeLeft from "@/hooks/use-instant-request-time-left";
+import { cn } from "@/lib/utils";
 
 const RequestCard: React.FC<{
   data: RideOffer;
 }> = ({ data }) => {
+  const { timeLeft, isExpired, formatCountDownTime } =
+    useInstantRequestTimeLeft(`instant-offer-${data.book_id}`, 15 * 60);
+
   const {
     id,
     book_id,
@@ -130,9 +136,19 @@ const RequestCard: React.FC<{
 
       <BaseButton
         href={`/carrier/request/offer/${id}?${query}`}
-        className="bg-Grey-900! hover:bg-Grey-90!"
+        disabled={is_instant && !isExpired}
+        className={cn(
+          "bg-Grey-900!",
+          is_instant && !isExpired
+            ? "cursor-not-allowed opacity-50"
+            : "hover:bg-Grey-90!",
+        )}
       >
-        Offer Price
+        {is_instant
+          ? isExpired
+            ? "Offer Price"
+            : `Offer will be available in ${formatCountDownTime(timeLeft)}`
+          : "Offer Price"}
       </BaseButton>
     </div>
   );

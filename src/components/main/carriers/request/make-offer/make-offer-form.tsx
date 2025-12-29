@@ -417,11 +417,11 @@ export default function MakeOfferForm({
             "text-green-600": ["excellent", "good"].includes(priceStatus),
           })}
         >
-          {priceStatus === "too_high" && "Too High"}
-          {priceStatus === "too_low" && "Too Low"}
-          {priceStatus === "excellent" && "Excellent"}
-          {priceStatus === "good" && "Good"}
-          {priceStatus === "fair" && "Fair"}
+          {priceStatus === "too_high" && "Very high price — low chances"}
+          {priceStatus === "too_low" && "Too low — enter a realistic price"}
+          {priceStatus === "excellent" && "Excellent price — high chances"}
+          {priceStatus === "good" && "Good price — medium chances"}
+          {priceStatus === "fair" && "Fair price — average chances"}
         </p>
       )}
 
