@@ -471,7 +471,7 @@ export default async function page({
                       </div>
                       <div className="grid w-full grid-cols-2">
                         <p className="text-Grey-500 text-base font-medium md:text-lg">
-                          Amenity
+                          Amenities
                         </p>
                         <div className="flex flex-wrap gap-3">
                           {VEHICLES_OFFERS.filter((feature) => {
