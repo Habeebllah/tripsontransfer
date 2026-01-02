@@ -1,7 +1,8 @@
-import { convertEstimatedTimeLine, formattedShortDate } from "@/helpers/date";
+import { formattedShortDate } from "@/helpers/date";
 import DownIcon from "@/components/icons/down-icon";
 import { Clock4, User } from "lucide-react";
 import ViewHourlyRequestDetailAction from "./actions/view-hourly-request-detail-action";
+import { multiplyEstimatedTimeByTwo } from "@/helpers/string";
 
 export default function HourlyRequestOfferCard({
   offer,
@@ -17,9 +18,10 @@ export default function HourlyRequestOfferCard({
     pickup_date,
     pickup_time,
     dropoff_time,
-    duration_hours,
+    estimated_time,
     adults,
     kids,
+    dropoff_date,
   } = hourly_request;
 
   return (
@@ -67,7 +69,9 @@ export default function HourlyRequestOfferCard({
           <div className="text-Aqua-300 flex items-center gap-4 text-xs font-semibold sm:text-sm">
             <span className="flex-start gap-1">
               <Clock4 className="size-3 sm:size-4" />{" "}
-              {convertEstimatedTimeLine(duration_hours ?? "")}
+              {dropoff_date && dropoff_date.length > 0
+                ? multiplyEstimatedTimeByTwo(estimated_time ?? "-")
+                : estimated_time}
             </span>
           </div>
           <div>

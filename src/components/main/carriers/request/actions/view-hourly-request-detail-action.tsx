@@ -16,7 +16,6 @@ import Image from "next/image";
 import KidSeat from "/public/svgs/kid-seat.svg";
 import Chat from "/public/svgs/chat.svg";
 import {
-  convertEstimatedTimeLine,
   formattedShortDate,
   formatTime,
 } from "@/helpers/date";
@@ -27,7 +26,7 @@ import { getCurrencySymbol } from "@/lib/currency";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import { StatusColorsMap } from "@/helpers/status";
-import { formatLabel } from "@/helpers/string";
+import { formatLabel, multiplyEstimatedTimeByTwo } from "@/helpers/string";
 
 export default function ViewHourlyRequestDetailAction({
   data,
@@ -56,7 +55,6 @@ export default function ViewHourlyRequestDetailAction({
     pickup_date,
     pickup_time,
     dropoff_time,
-    duration_hours,
     luggage,
     flight_number,
     adults,
@@ -66,6 +64,8 @@ export default function ViewHourlyRequestDetailAction({
     currency,
     request_type,
     id,
+    estimated_time,
+    dropoff_date
   } = hourly_request;
 
   return (
@@ -129,7 +129,9 @@ export default function ViewHourlyRequestDetailAction({
               <div className="text-Aqua-300 flex items-center gap-2 text-xs font-semibold sm:gap-4 sm:text-sm">
                 <span className="flex-start gap-1">
                   <Clock4 className="size-3 sm:size-4" />{" "}
-                  {convertEstimatedTimeLine(duration_hours ?? "")}
+                  {dropoff_date && dropoff_date.length > 0
+                    ? multiplyEstimatedTimeByTwo(estimated_time ?? "-")
+                    : estimated_time}
                 </span>
               </div>
               <div>

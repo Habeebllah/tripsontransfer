@@ -12,14 +12,19 @@ import BaseButton from "@/components/ui/buttons/base-button";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
 import RenderCallDialog from "@/components/ui/widgets/render-call-dialog";
 import RenderDownloadReceipt from "@/components/ui/widgets/render-download-receipt";
-import { convertEstimatedTimeLine, formatDate } from "@/helpers/date";
+import { formatDate } from "@/helpers/date";
 import {
   isDeliveryTripRequestOffer,
   isHourlyTripRequestOffer,
   isTripRequestOffer,
 } from "@/helpers/ride";
 import { StatusColorsMap } from "@/helpers/status";
-import { formatLabel, getFirstName } from "@/helpers/string";
+import {
+  formatLabel,
+  getFirstName,
+  multiplyDistanceByTwo,
+  multiplyEstimatedTimeByTwo,
+} from "@/helpers/string";
 import { getCurrencySymbol } from "@/lib/currency";
 import { cn } from "@/lib/utils";
 import {
@@ -101,6 +106,7 @@ export default async function page({
     currency,
     distance_unit,
     offers,
+    dropoff_date,
   } = rsp.body;
 
   const offer = offers[0];
@@ -184,9 +190,20 @@ export default async function page({
                         </div>
                       </div>
                     </div>
-                    <div className="bg-Aqua-300 relative ml-2 h-14 w-0.5">
-                      <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
-                    </div>
+                    {dropoff_date && dropoff_date.length > 0 ? (
+                      <div className="flex-start gap-3">
+                        <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
+                          <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
+                        </div>
+                        <div className="bg-Aqua-300 relative my-1 ml-2 h-20 w-0.5">
+                          <DownIcon className="text-Aqua-300 absolute -top-2 -left-[7px] rotate-180" />
+                        </div>
+                      </div>
+                    ) : (
+                      <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
+                        <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
+                      </div>
+                    )}
                     {(dropoff ?? dropoff_address) && (
                       <div className="flex-start gap-3">
                         <div className="col-start gap-2">
@@ -216,13 +233,18 @@ export default async function page({
                       <GuageIcon />
                       <span>
                         Estimated arrival{" "}
-                        {convertEstimatedTimeLine(estimated_time ?? "")}
+                        {dropoff_date && dropoff_date.length > 0
+                          ? multiplyEstimatedTimeByTwo(estimated_time ?? "-")
+                          : estimated_time}
                       </span>
                     </li>
                     <li className="flex items-center gap-2">
                       <DistanceIcon />
                       <span>
-                        Distance {distance} {distance_unit}
+                        Distance{" "}
+                        {dropoff_date && dropoff_date.length > 0
+                          ? multiplyDistanceByTwo(distance, distance_unit)
+                          : `${distance} ${distance_unit}`}
                       </span>
                     </li>
                     <li className="flex items-center gap-2">

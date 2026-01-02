@@ -3,12 +3,18 @@
 import { useSiderbar } from "@/context/sidebar-context";
 import SidebarLink from "./sidebar-link";
 
-export default function SidebarLinks() {
-  const { navigation } = useSiderbar();
+export default function SidebarLinks({
+  type = "carrier",
+}: {
+  type: "carrier" | "passenger";
+}) {
+  const { navigation, passengerNavigation } = useSiderbar();
+
+  const navigationType = type === "carrier" ? navigation : passengerNavigation;
 
   return (
     <nav className="py-3">
-      {navigation.map((item) => (
+      {navigationType.map((item) => (
         <SidebarLink key={item.name} item={item} />
       ))}
     </nav>

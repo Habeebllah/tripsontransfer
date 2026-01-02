@@ -3,8 +3,12 @@ import DownIcon from "@/components/icons/down-icon";
 import { Clock4, Map, User } from "lucide-react";
 import React from "react";
 import BaseButton from "@/components/ui/buttons/base-button";
-import { convertEstimatedTimeLine, formattedShortDate } from "@/helpers/date";
-import { formatLabel } from "@/helpers/string";
+import { formattedShortDate } from "@/helpers/date";
+import {
+  formatLabel,
+  multiplyDistanceByTwo,
+  multiplyEstimatedTimeByTwo,
+} from "@/helpers/string";
 import useInstantRequestTimeLeft from "@/hooks/use-instant-request-time-left";
 import { cn } from "@/lib/utils";
 
@@ -106,11 +110,16 @@ const RequestCard: React.FC<{
           </div>
           <div className="text-Aqua-300 flex items-center gap-4 text-xs font-semibold sm:text-sm">
             <span className="flex-start gap-1">
-              <Map className="size-3 sm:size-4" /> {distance} {distance_unit}
+              <Map className="size-3 sm:size-4" />{" "}
+              {dropoff_date && dropoff_date.length > 0
+                ? multiplyDistanceByTwo(distance, distance_unit)
+                : `${distance} ${distance_unit}`}
             </span>
             <span className="flex-start gap-1">
               <Clock4 className="size-3 sm:size-4" />{" "}
-              {convertEstimatedTimeLine(estimated_time ?? "")}
+              {dropoff_date && dropoff_date.length > 0
+                ? multiplyEstimatedTimeByTwo(estimated_time ?? "-")
+                : estimated_time}
             </span>
           </div>
           <div>

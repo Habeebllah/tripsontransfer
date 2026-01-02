@@ -124,3 +124,30 @@ export function stripHtml(html?: string) {
   if (!html) return "";
   return html.replace(/<[^>]*>?/gm, "").trim();
 }
+
+export function multiplyEstimatedTimeByTwo(time: string): string {
+  const match = time.match(/(?:(\d+)\s*hours?)?\s*(?:(\d+)\s*mins?)?/);
+
+  if (!match) return time;
+
+  const hours = match[1] ? parseInt(match[1], 10) : 0;
+  const mins = match[2] ? parseInt(match[2], 10) : 0;
+
+  const totalMinutes = (hours * 60 + mins) * 2;
+
+  const newHours = Math.floor(totalMinutes / 60);
+  const newMins = totalMinutes % 60;
+
+  return `${newHours} hours ${newMins} mins`;
+}
+
+export function multiplyDistanceByTwo(
+  distance: string | number,
+  unit: string,
+): string {
+  const value = typeof distance === "number" ? distance : parseFloat(distance);
+
+  if (isNaN(value)) return `${distance} ${unit}`;
+
+  return `${(value * 2).toFixed(2)} ${unit}`;
+}

@@ -4,9 +4,14 @@ import BaseButton from "@/components/ui/buttons/base-button";
 import { StatusColorsMap } from "@/helpers/status";
 import { cn } from "@/lib/utils";
 import { Calendar, Clock4, Map } from "lucide-react";
-import { convertEstimatedTimeLine, formatDate } from "@/helpers/date";
+import { formatDate } from "@/helpers/date";
 import { getCurrencySymbol } from "@/lib/currency";
-import { formatLabel, getFirstName } from "@/helpers/string";
+import {
+  formatLabel,
+  getFirstName,
+  multiplyDistanceByTwo,
+  multiplyEstimatedTimeByTwo,
+} from "@/helpers/string";
 import StartChat from "./actions/start-chat";
 import GetUserName from "../../header/get-user-name";
 import RenderCallDialog from "@/components/ui/widgets/render-call-dialog";
@@ -30,6 +35,7 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
     currency,
     label,
     request_status,
+    dropoff_date,
   } = ride;
 
   return (
@@ -63,9 +69,20 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
           <div className="flex-center bg-Aqua-300 size-6 rounded-full text-xs font-bold text-white">
             A
           </div>
-          <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
-            <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
-          </div>
+          {dropoff_date && dropoff_date.length > 0 ? (
+            <div className="flex-start gap-3">
+              <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
+                <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
+              </div>
+              <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
+                <DownIcon className="text-Aqua-300 absolute -top-2 -left-[7px] rotate-180" />
+              </div>
+            </div>
+          ) : (
+            <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
+              <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
+            </div>
+          )}
           <div className="flex-center bg-Primary-300 size-6 rounded-full text-xs font-bold text-white">
             B
           </div>
@@ -93,11 +110,16 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
         </div>
         <div className="text-Aqua-300 flex items-center gap-4 text-xs font-semibold sm:text-sm">
           <span className="flex-start gap-1">
-            <Map className="size-3 sm:size-4" /> {distance} {distance_unit}
+            <Map className="size-3 sm:size-4" />{" "}
+            {dropoff_date && dropoff_date.length > 0
+              ? multiplyDistanceByTwo(distance, distance_unit)
+              : `${distance} ${distance_unit}`}
           </span>
           <span className="flex-start gap-1">
             <Clock4 className="size-3 sm:size-4" />{" "}
-            {convertEstimatedTimeLine(estimated_time ?? "")}
+            {dropoff_date && dropoff_date.length > 0
+              ? multiplyEstimatedTimeByTwo(estimated_time ?? "-")
+              : estimated_time}
           </span>
         </div>
       </div>

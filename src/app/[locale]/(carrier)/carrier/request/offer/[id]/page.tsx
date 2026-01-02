@@ -2,8 +2,12 @@ import DownIcon from "@/components/icons/down-icon";
 import MakeOfferForm from "@/components/main/carriers/request/make-offer/make-offer-form";
 import { RequestMapDisplay } from "@/components/main/carriers/request/request-map-display";
 import BackButton from "@/components/ui/buttons/back-button";
-import { convertEstimatedTimeLine, formattedShortDate, formatTime } from "@/helpers/date";
-import { formatLabel } from "@/helpers/string";
+import { formattedShortDate, formatTime } from "@/helpers/date";
+import {
+  formatLabel,
+  multiplyDistanceByTwo,
+  multiplyEstimatedTimeByTwo,
+} from "@/helpers/string";
 import { Clock4, Luggage, Map } from "lucide-react";
 import { Metadata } from "next";
 
@@ -112,12 +116,16 @@ export default async function page({ params, searchParams }: PageParams) {
               </div>
               <div className="text-Aqua-300 flex items-center gap-4 text-sm font-semibold">
                 <span className="flex-start gap-1">
-                  <Map className="size-4" /> {distance}
-                  {distance_unit}
+                  <Map className="size-4" />{" "}
+                  {dropoff_date && dropoff_date.length > 0
+                    ? multiplyDistanceByTwo(distance, distance_unit)
+                    : `${distance} ${distance_unit}`}
                 </span>
                 <span className="flex-start gap-1">
                   <Clock4 className="size-4" />{" "}
-                  {convertEstimatedTimeLine(estimated_time ?? "")}
+                  {dropoff_date && dropoff_date.length > 0
+                    ? multiplyEstimatedTimeByTwo(estimated_time ?? "-")
+                    : estimated_time}
                 </span>
               </div>
               <div>
@@ -205,7 +213,11 @@ export default async function page({ params, searchParams }: PageParams) {
               {formatLabel(request_type)}
             </span>
           </div>
-          <MakeOfferForm request_type={request_type} recommededPrice={recommended_price} id={Number(id)} />
+          <MakeOfferForm
+            request_type={request_type}
+            recommededPrice={recommended_price}
+            id={Number(id)}
+          />
         </div>
       </div>
     </section>

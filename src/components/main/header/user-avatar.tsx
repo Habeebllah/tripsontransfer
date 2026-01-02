@@ -56,42 +56,6 @@ const UserAvatar: React.FC<AuthUserData> = ({
             xmlns="http://www.w3.org/2000/svg"
           >
             <path
-              d="M1.75 5.5V17.5L7 14.5L13 17.5L18.25 14.5V2.5L13 5.5L7 2.5L1.75 5.5Z"
-              stroke="currentColor"
-              strokeWidth="1.5"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            />
-            <path
-              d="M13 5.5V17.5"
-              stroke="currentColor"
-              strokeWidth="1.5"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            />
-            <path
-              d="M7 2.5V14.5"
-              stroke="currentColor"
-              strokeWidth="1.5"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            />
-          </svg>
-          Passenger Trips
-        </Link>
-        <Link
-          href="/user/profile"
-          onClick={() => setIsOpen(false)}
-          className="text-Grey-600 hover:text-Secondary-900 flex-start gap-2 px-4 py-3 text-sm font-normal md:text-base"
-        >
-          <svg
-            width="20"
-            height="20"
-            viewBox="0 0 20 20"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-          >
-            <path
               d="M16 16.75V15.25C16 14.4544 15.6839 13.6913 15.1213 13.1287C14.5587 12.5661 13.7956 12.25 13 12.25H7C6.20435 12.25 5.44129 12.5661 4.87868 13.1287C4.31607 13.6913 4 14.4544 4 15.25V16.75"
               stroke="currentColor"
               strokeWidth="1.5"

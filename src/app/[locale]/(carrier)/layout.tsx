@@ -3,7 +3,10 @@ import Sidebar from "@/components/main/carriers/sidebar/sidebar";
 import Header from "@/components/main/header/header";
 import SidebarProvider from "@/context/sidebar-context";
 import CarrierWrapper from "@/providers/carrier-wrapper";
-import { getAllVehiclesApi, getVehicleDriverApi } from "@/services/apis/carrier.api";
+import {
+  getAllVehiclesApi,
+  getVehicleDriverApi,
+} from "@/services/apis/carrier.api";
 
 export default async function CarrierLayout({
   children,
@@ -12,7 +15,7 @@ export default async function CarrierLayout({
 }) {
   const [vehicles, drivers] = await Promise.all([
     getAllVehiclesApi(),
-    getVehicleDriverApi(), 
+    getVehicleDriverApi(),
   ]);
 
   return (
@@ -20,7 +23,7 @@ export default async function CarrierLayout({
       <main className="flex flex-col lg:h-screen">
         <Header />
         <main className="bg-Grey-10 text-grey-900 grid flex-1 grid-cols-1 lg:grid-cols-[320px_1fr] lg:overflow-hidden">
-          <Sidebar />
+          <Sidebar type="carrier" />
           <section className="h-full w-full flex-1 overflow-y-auto">
             <CarrierWrapper
               vehicles={vehicles.ok ? vehicles.body : undefined}
@@ -30,7 +33,7 @@ export default async function CarrierLayout({
             </CarrierWrapper>
           </section>
         </main>
-        <MobileMenu />
+        <MobileMenu type="carrier" />
       </main>
       {/*<NewRequestOfferAction />*/}
     </SidebarProvider>

@@ -3,7 +3,7 @@ import { useSiderbar } from "@/context/sidebar-context";
 import { cn } from "@/lib/utils";
 import SidebarLinks from "./sidebar-links";
 
-export default function Sidebar() {
+export default function Sidebar({ type }: { type: "carrier" | "passenger" }) {
   const { openSidebar } = useSiderbar();
   return (
     <aside
@@ -15,7 +15,7 @@ export default function Sidebar() {
       )}
     >
       <div className="no-scrollbar flex size-full flex-col overflow-y-auto rounded-lg bg-white px-4 pb-4">
-        <SidebarLinks />
+        <SidebarLinks type={type} />
       </div>
     </aside>
   );

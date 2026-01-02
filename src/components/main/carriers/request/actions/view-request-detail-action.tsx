@@ -15,11 +15,7 @@ import DownIcon from "@/components/icons/down-icon";
 import Image from "next/image";
 import KidSeat from "/public/svgs/kid-seat.svg";
 import Chat from "/public/svgs/chat.svg";
-import {
-  convertEstimatedTimeLine,
-  formattedShortDate,
-  formatTime,
-} from "@/helpers/date";
+import { formattedShortDate, formatTime } from "@/helpers/date";
 import useTimeLeft, {
   parseOfferValidityToSeconds,
 } from "@/hooks/use-time-left";
@@ -27,7 +23,11 @@ import { getCurrencySymbol } from "@/lib/currency";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import { StatusColorsMap } from "@/helpers/status";
-import { formatLabel } from "@/helpers/string";
+import {
+  formatLabel,
+  multiplyDistanceByTwo,
+  multiplyEstimatedTimeByTwo,
+} from "@/helpers/string";
 
 export default function ViewRequestDetailAction({
   data,
@@ -67,6 +67,7 @@ export default function ViewRequestDetailAction({
     vehicle_category_name,
     currency,
     id,
+    dropoff_date,
   } = ride_offer_request;
 
   return (
@@ -127,12 +128,16 @@ export default function ViewRequestDetailAction({
               </div>
               <div className="text-Aqua-300 flex items-center gap-2 text-xs font-semibold sm:gap-4 sm:text-sm">
                 <span className="flex-start gap-1">
-                  <Map className="size-4" /> {distance}
-                  {distance_unit}
+                  <Map className="size-4" />{" "}
+                  {dropoff_date && dropoff_date.length > 0
+                    ? multiplyDistanceByTwo(distance, distance_unit ?? "km")
+                    : `${distance} ${distance_unit}`}
                 </span>
                 <span className="flex-start gap-1">
                   <Clock4 className="size-4" />{" "}
-                  {convertEstimatedTimeLine(estimated_time ?? "")}
+                  {dropoff_date && dropoff_date.length > 0
+                    ? multiplyEstimatedTimeByTwo(estimated_time ?? "-")
+                    : estimated_time}{" "}
                 </span>
               </div>
               <div>

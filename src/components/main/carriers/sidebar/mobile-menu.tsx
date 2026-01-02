@@ -5,13 +5,19 @@ import { cn } from "@/lib/utils";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
-export default function MobileMenu() {
-  const { navigation } = useSiderbar();
+export default function MobileMenu({
+  type = "carrier",
+}: {
+  type: "carrier" | "passenger";
+}) {
+  const { navigation, passengerNavigation } = useSiderbar();
   const pathname = usePathname();
+
+  const navigationType = type === "carrier" ? navigation : passengerNavigation;
 
   return (
     <nav className="border-Grey-100 fixed bottom-0 flex min-h-14 w-full items-center justify-between border-t bg-white px-3 py-1 lg:hidden">
-      {navigation.map((item) => (
+      {navigationType.map((item) => (
         <Link
           key={item.name}
           href={item.href}

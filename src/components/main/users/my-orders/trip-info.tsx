@@ -7,8 +7,11 @@ import { Calendar, IdCard, Luggage, PlaneLanding, Users } from "lucide-react";
 import GuageIcon from "../../icons/guage-icon";
 import DistanceIcon from "../../icons/distance-icon";
 import { format } from "date-fns";
-import { convertEstimatedTimeLine } from "@/helpers/date";
 import DownIcon from "@/components/icons/down-icon";
+import {
+  multiplyEstimatedTimeByTwo,
+  multiplyDistanceByTwo,
+} from "@/helpers/string";
 
 type TripInfoProps = {
   data: TripPageOffer;
@@ -35,7 +38,7 @@ export default function TripInfo({ data }: TripInfoProps) {
     kids,
     adults,
     luggage,
-    dropoff_date
+    dropoff_date,
   } = data;
 
   return (
@@ -122,13 +125,18 @@ export default function TripInfo({ data }: TripInfoProps) {
             <GuageIcon />
             <p>
               Estimated arrival{" "}
-              {convertEstimatedTimeLine(estimated_time) ?? "-"}
+              {dropoff_date && dropoff_date.length > 0
+                ? multiplyEstimatedTimeByTwo(estimated_time ?? "-")
+                : estimated_time}
             </p>
           </div>
           <div className="flex-start gap-3">
             <DistanceIcon />
             <p>
-              Distance: {distance} {distance_unit}
+              Distance:{" "}
+              {dropoff_date && dropoff_date.length > 0
+                ? multiplyDistanceByTwo(distance, distance_unit)
+                : `${distance} ${distance_unit}`}
             </p>
           </div>
           <div className="flex-start gap-3">

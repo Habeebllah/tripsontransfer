@@ -14,6 +14,7 @@ export type NavigationItem = {
 
 type SidebarContextType = {
   navigation: NavigationItem[];
+  passengerNavigation: NavigationItem[];
   openSidebar: boolean;
   setOpenSidebar: (value: boolean) => void;
   collapsed: boolean;
@@ -36,6 +37,12 @@ export default function SidebarProvider({
     { name: "Settings", href: "/carrier/settings", icon: SettingIcon },
   ];
 
+  const passengerNavigation: NavigationItem[] = [
+    { name: "Trips", href: "/user/my-orders", icon: RequestIcon },
+    { name: "Chat", href: "/user/chat", icon: ChatIcon },
+    { name: "Settings", href: "/user/profile", icon: SettingIcon },
+  ];
+
   const [collapsed, setCollapsed] = useState(false);
   const [openSidebar, setOpenSidebar] = useState(false);
 
@@ -45,6 +52,7 @@ export default function SidebarProvider({
     setOpenSidebar,
     collapsed,
     setCollapsed,
+    passengerNavigation,
   };
 
   return <SidebarContext value={value}>{children}</SidebarContext>;

@@ -1,7 +1,8 @@
-import { convertEstimatedTimeLine, formattedShortDate } from "@/helpers/date";
+import { formattedShortDate } from "@/helpers/date";
 import ViewRequestDetailAction from "./actions/view-request-detail-action";
 import DownIcon from "@/components/icons/down-icon";
 import { Clock4, Map, User } from "lucide-react";
+import { multiplyEstimatedTimeByTwo } from "@/helpers/string";
 
 export default function MyRequestOfferCard({
   offer,
@@ -23,6 +24,7 @@ export default function MyRequestOfferCard({
     vehicle_category_name,
     adults,
     kids,
+    dropoff_date,
   } = ride_offer_request;
 
   return (
@@ -73,7 +75,9 @@ export default function MyRequestOfferCard({
             </span>
             <span className="flex-start gap-1">
               <Clock4 className="size-3 sm:size-4" />{" "}
-              {convertEstimatedTimeLine(estimated_time ?? "")}
+              {dropoff_date && dropoff_date.length > 0
+                ? multiplyEstimatedTimeByTwo(estimated_time ?? "-")
+                : estimated_time}
             </span>
           </div>
           <div>

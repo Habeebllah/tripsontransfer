@@ -69,16 +69,18 @@ export default function AccountInfoForm() {
             className="hidden"
           />
         </div>
-        <BaseButton
-          type="button"
-          className="bg-Grey-75! text-Grey-900! px-4 py-2! text-sm! md:w-fit!"
-          onClick={handleButtonClick}
-        >
-          Upload profile picture
-        </BaseButton>
-        <p className="text-Grey-300 text-xs font-normal">
-          (100X100) JPG, PNG. 1MB Max.
-        </p>
+        <div className="col-start gap-2">
+          <BaseButton
+            type="button"
+            className="bg-Grey-75! text-Grey-900! px-4 py-2! text-sm! md:w-fit!"
+            onClick={handleButtonClick}
+          >
+            Upload profile picture
+          </BaseButton>
+          <p className="text-Grey-300 text-xs font-normal">
+            (100X100) JPG, PNG. 1MB Max.
+          </p>
+        </div>
       </div>
       <InputField
         icon={""}
