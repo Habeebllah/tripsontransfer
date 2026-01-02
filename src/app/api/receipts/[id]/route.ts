@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { PDFDocument, StandardFonts, rgb } from "pdf-lib";
+import { PDFDocument, PDFFont, StandardFonts, rgb } from "pdf-lib";
 import { getSingleTripRequestsApi } from "@/services/apis/ride.api";
 import { formatDate } from "@/helpers/date";
 
@@ -38,29 +38,86 @@ export async function GET(
     const font = await pdfDoc.embedFont(StandardFonts.Helvetica);
     const bold = await pdfDoc.embedFont(StandardFonts.HelveticaBold);
 
-    let y = 800;
+    let y = 780;
+
+    const drawWrappedText = (
+      text: string,
+      x: number,
+      startY: number,
+      maxWidth: number,
+      lineHeight: number,
+      font: PDFFont,
+      size: number,
+    ) => {
+      const words = text.split(" ");
+      let line = "";
+      let offsetY = 0;
+
+      for (const word of words) {
+        const testLine = line + word + " ";
+        const width = font.widthOfTextAtSize(testLine, size);
+
+        if (width > maxWidth) {
+          page.drawText(line, { x, y: startY - offsetY, size, font });
+          line = word + " ";
+          offsetY += lineHeight;
+        } else {
+          line = testLine;
+        }
+      }
+
+      if (line) {
+        page.drawText(line, { x, y: startY - offsetY, size, font });
+        offsetY += lineHeight;
+      }
+
+      return offsetY;
+    };
+
+    // ================= HEADER =================
+    page.drawRectangle({
+      x: 0,
+      y: 780,
+      width: 595,
+      height: 62,
+      color: rgb(0.05, 0.2, 0.45),
+    });
+
+    page.drawText("PAYMENT RECEIPT", {
+      x: 220,
+      y: 805,
+      size: 18,
+      font: bold,
+      color: rgb(1, 1, 1),
+    });
+
+    page.drawText(`Booking Date: ${formatDate(booking.pickup_date)}`, {
+      x: 380,
+      y: 788,
+      size: 9,
+      font,
+      color: rgb(0.9, 0.9, 0.9),
+    });
 
     try {
       const origin = new URL(req.url).origin;
       const logoUrl =
         process.env.NODE_ENV === "development"
-          ? `${origin}/logo.png`
-          : "https://app.gettranzport.com/logo.png";
+          ? `${origin}/images/logo.png`
+          : "https://gettranzport.com/images/logo.png";
 
       const logoRes = await fetch(logoUrl);
       if (!logoRes.ok) throw new Error("Failed to fetch logo");
       const logoBytes = await logoRes.arrayBuffer();
       const logo = await pdfDoc.embedPng(logoBytes);
-      const logoWidth = 150;
-      const logoDims = logo.scale(logoWidth / logo.width);
+      const dims = logo.scale(40 / logo.height);
 
       page.drawImage(logo, {
-        x: 50,
-        y: y - logoDims.height,
-        width: logoDims.width,
-        height: logoDims.height,
+        x: 40,
+        y: 790,
+        width: dims.width,
+        height: dims.height,
       });
-      y -= logoDims.height + 20;
     } catch {
       page.drawText("GetTranzport", {
         x: 50,
@@ -72,52 +129,87 @@ export async function GET(
       y -= 30;
     }
 
-    page.drawText("Payment Receipt", {
-      x: 50,
-      y,
-      size: 16,
+    y = 720;
+
+    // ================= STATUS BADGE =================
+    const statusColor =
+      booking.status === "cancelled" ? rgb(0.8, 0.2, 0.2) : rgb(0.2, 0.6, 0.3);
+
+    page.drawRectangle({
+      x: 430,
+      y: y + 5,
+      width: 100,
+      height: 22,
+      color: statusColor,
+    });
+
+    page.drawText(booking.status.toUpperCase(), {
+      x: 448,
+      y: y + 11,
+      size: 10,
       font: bold,
+      color: rgb(1, 1, 1),
     });
 
-    y -= 15;
+    /* ================= BOOKING DETAILS ================= */
+    const leftX = 50;
+    const rightX = 310;
+    const columnWidth = 220;
 
-    page.drawLine({
-      start: { x: 50, y },
-      end: { x: 545, y },
-      thickness: 1,
-      color: rgb(0.85, 0.85, 0.85),
-    });
-
-    y -= 30;
-
-    // ---------------- META ----------------
-    const drawRow = (label: string, value?: string) => {
-      page.drawText(label, {
-        x: 50,
+    const label = (x: number, text: string) =>
+      page.drawText(text, {
+        x,
         y,
-        size: 11,
+        size: 10,
         font,
-        color: rgb(0.4, 0.4, 0.4),
+        color: rgb(0.45, 0.45, 0.45),
       });
 
-      page.drawText(value ?? "-", {
-        x: 200,
-        y,
+    const value = (x: number, text?: string) =>
+      page.drawText(text ?? "-", {
+        x,
+        y: y - 14,
         size: 11,
         font: bold,
       });
 
-      y -= 18;
-    };
+    // Row 1
+    label(leftX, "Booking ID");
+    value(leftX, booking.book_id);
 
-    drawRow("Booking ID", booking.book_id);
-    drawRow("Status", booking.status.toUpperCase());
-    drawRow("Trip Date", formatDate(booking.pickup_date ?? booking.date));
-    drawRow("Route Pickup", `${booking.pickup ?? booking.pickup_address}`);
-    drawRow("Route Dropoff", `${booking.dropoff ?? booking.dropoff_address}`);
+    label(rightX, "Trip Date");
+    value(rightX, formatDate(booking.pickup_date));
 
-    y -= 15;
+    y -= 45;
 
+    // Row 2 (WRAPPED)
+    label(leftX, "Pickup Location");
+    label(rightX, "Dropoff Location");
+
+    const pickupHeight = drawWrappedText(
+      booking.pickup_address ?? "-",
+      leftX,
+      y - 14,
+      columnWidth,
+      14,
+      bold,
+      11,
+    );
+
+    const dropoffHeight = drawWrappedText(
+      booking.dropoff_address ?? "-",
+      rightX,
+      y - 14,
+      columnWidth,
+      14,
+      bold,
+      11,
+    );
+
+    // move y based on tallest column
+    y -= Math.max(pickupHeight, dropoffHeight) + 25;
+
+    /* ================= DIVIDER ================= */
     page.drawLine({
       start: { x: 50, y },
       end: { x: 545, y },
@@ -125,9 +217,9 @@ export async function GET(
       color: rgb(0.9, 0.9, 0.9),
     });
 
-    y -= 25;
+    y -= 30;
 
-    // ---------------- BILLING ----------------
+    /* ================= BILLING SUMMARY ================= */
     page.drawText("Billing Summary", {
       x: 50,
       y,
@@ -135,50 +227,79 @@ export async function GET(
       font: bold,
     });
 
-    y -= 20;
+    y -= 32;
+
+    page.drawRectangle({
+      x: 50,
+      y: y - 5,
+      width: 495,
+      height: 25,
+      color: rgb(0.95, 0.96, 0.98),
+    });
+
+    page.drawText("Description", { x: 60, y, size: 11, font: bold });
+    page.drawText("Amount", { x: 450, y, size: 11, font: bold });
+
+    y -= 30;
 
     const currency = booking.currency;
     const total = offer?.total_price ?? "0.00";
 
-    drawRow("Subtotal", `${currency} ${total}`);
-    drawRow("Discount", `${currency} 0.00`);
+    const row = (label: string, value: string) => {
+      page.drawText(label, { x: 60, y, size: 11, font });
+      page.drawText(value, { x: 450, y, size: 11, font });
+      y -= 26;
+    };
 
-    y -= 5;
+    row("Trip Fare", `${currency} ${total}`);
+    row("Discount", `${currency} 0.00`);
 
-    page.drawText("Total Paid", {
+    y -= 18;
+
+    /* ================= TOTAL PAID ================= */
+    page.drawRectangle({
       x: 50,
+      y: y - 10,
+      width: 495,
+      height: 40,
+      color: rgb(0.9, 0.96, 0.92),
+    });
+
+    page.drawText("TOTAL PAID", {
+      x: 60,
       y,
       size: 13,
       font: bold,
     });
 
     page.drawText(`${currency} ${total}`, {
-      x: 200,
+      x: 420,
       y,
-      size: 13,
+      size: 15,
       font: bold,
     });
 
-    y -= 40;
+    /* ================= WATERMARK ================= */
+    if (booking.status === "cancelled") {
+      page.drawText("CANCELLED", {
+        x: 120,
+        y: 420,
+        size: 60,
+        font: bold,
+        color: rgb(0.9, 0.3, 0.3),
+        opacity: 0.15,
+      });
+    }
 
-    // ---------------- FOOTER ----------------
-    page.drawLine({
-      start: { x: 50, y },
-      end: { x: 545, y },
-      thickness: 1,
-      color: rgb(0.9, 0.9, 0.9),
-    });
-
-    y -= 20;
-
+    /* ================= FOOTER ================= */
     page.drawText(
-      "Thank you for choosing GetTranzport. This receipt confirms your payment.",
+      "This receipt is electronically generated and does not require a signature.\nSupport: support@gettranzport.com",
       {
         x: 50,
-        y,
-        size: 10,
+        y: 60,
+        size: 9,
         font,
-        color: rgb(0.5, 0.5, 0.5),
+        color: rgb(0.55, 0.55, 0.55),
       },
     );
 
