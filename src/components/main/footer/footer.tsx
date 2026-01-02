@@ -17,7 +17,8 @@ export default function Footer() {
         <div className="grid w-full grid-cols-2 gap-5 pb-14 md:grid-cols-3 lg:grid-cols-6">
           <div className="col-span-2 flex w-full flex-col items-start justify-start gap-4 md:col-span-1">
             <h3 className="text-sm font-semibold md:text-lg">
-              {t("footer_company_title")}
+              {/* {t("footer_company_title")} */}
+              Download our mobile apps:
             </h3>
             <div className="col-start gap-4">
               <div className="col-start gap-2">
@@ -25,7 +26,7 @@ export default function Footer() {
                 <ul className="col-start gap-4 text-xs font-normal text-Grey-600 md:text-sm">
                   <li className="flex flex-col gap-1">
                     <span>
-                      <span className="font-semibold">"Tranzport"</span> - Ubiquitous Ride (for passengers)
+                      <span className="font-semibold">&quot;Tranzport&quot;</span> - Ubiquitous Ride (for passengers)
                     </span>
                     <div className="flex flex-row gap-2 mt-1 md:gap-3 md:grid md:grid-cols-2 md:mt-2 lg:gap-4">
                       <Image
@@ -42,7 +43,7 @@ export default function Footer() {
                   </li>
                   <li className="flex flex-col gap-1 mt-4">
                     <span>
-                      <span className="font-semibold">"Tranzport"</span> - Ubiquitous Driver (for drivers)
+                      <span className="font-semibold">&quot;Tranzport&quot;</span> - Ubiquitous Driver (for drivers)
                     </span>
                     <div className="flex flex-row gap-2 mt-1 md:gap-3 md:grid md:grid-cols-2 md:mt-2 lg:gap-4">
                       <Image
