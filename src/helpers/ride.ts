@@ -56,6 +56,14 @@ export function getLuggageCount(order: TripRequest) {
   return null;
 }
 
+export function getDropoffDateCount(order: TripRequest) {
+  if (order.request_type === "ride" || order.request_type === "hourly") {
+    return { date: order.dropoff_date, time: order.dropoff_time };
+  }
+
+  return null;
+}
+
 export function getDistanceText(order: TripRequest) {
   return `${order.distance} ${order.distance_unit}`;
 }

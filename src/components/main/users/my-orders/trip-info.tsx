@@ -35,6 +35,7 @@ export default function TripInfo({ data }: TripInfoProps) {
     kids,
     adults,
     luggage,
+    dropoff_date
   } = data;
 
   return (
@@ -57,9 +58,20 @@ export default function TripInfo({ data }: TripInfoProps) {
               </div>
             </div>
           </div>
-          <div className="bg-Aqua-300 relative ml-2 h-14 w-0.5">
-            <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
-          </div>
+          {dropoff_date && dropoff_date.length > 0 ? (
+            <div className="flex-start gap-3">
+              <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
+                <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
+              </div>
+              <div className="bg-Aqua-300 relative my-1 ml-2 h-20 w-0.5">
+                <DownIcon className="text-Aqua-300 absolute -top-2 -left-[7px] rotate-180" />
+              </div>
+            </div>
+          ) : (
+            <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
+              <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
+            </div>
+          )}
           {(dropoff ?? dropoff_address) && (
             <div className="flex-start gap-3">
               <div className="flex-center bg-Primary-300 size-6 rounded-full text-xs font-bold text-white">

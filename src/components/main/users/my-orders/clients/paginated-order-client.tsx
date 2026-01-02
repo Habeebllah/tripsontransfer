@@ -9,6 +9,7 @@ import RenderCallDialog from "@/components/ui/widgets/render-call-dialog";
 import { formatDate } from "@/helpers/date";
 import {
   getDriverInfo,
+  getDropoffDateCount,
   getDropoffText,
   getLuggageCount,
   getPassengerCount,
@@ -36,6 +37,7 @@ export default function PaginatedOrderClient({
         const dropoffText = getDropoffText(order);
         const passengers = getPassengerCount(order);
         const luggage = getLuggageCount(order);
+        const dropoff_date = getDropoffDateCount(order);
         const driver = getDriverInfo(order.offers[0]);
         const offer = order.offers[0];
 
@@ -91,9 +93,20 @@ export default function PaginatedOrderClient({
                     </div>
                   </div>
                 </div>
-                <div className="bg-Aqua-300 relative ml-2 h-14 w-0.5">
-                  <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
-                </div>
+                {dropoff_date && dropoff_date.date ? (
+                  <div className="flex-start gap-3">
+                    <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
+                      <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
+                    </div>
+                    <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
+                      <DownIcon className="text-Aqua-300 absolute -top-2 -left-[7px] rotate-180" />
+                    </div>
+                  </div>
+                ) : (
+                  <div className="bg-Aqua-300 relative my-1 ml-2 h-20 w-0.5">
+                    <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
+                  </div>
+                )}
                 {dropoffText && (
                   <div className="flex-start gap-3">
                     <div className="col-start gap-2">

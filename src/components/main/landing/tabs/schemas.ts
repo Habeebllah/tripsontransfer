@@ -5,14 +5,10 @@ export const RideSchema = z.object({
   to: z.string().min(1, { message: "Address, airport, hotel required" }),
   pickup: z.date(),
   time: z.string().min(1, { message: "pickup time required" }),
-  return: z
-    .array(
-      z.object({
-        date: z.date({ required_error: "Return date required" }).optional(),
-        time: z.string({ required_error: "Return time required" }),
-      }),
-    )
-    .optional(),
+  rideEndsDate: z.optional(
+    z.date({ required_error: "Ride ends date required" }),
+  ),
+  rideEndsTime: z.string().optional(),
   adult: z.number().positive({ message: "Adult must be a positive number" }),
   kids: z.number().optional(),
   luggage: z

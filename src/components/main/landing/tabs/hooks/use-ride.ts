@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { showToast } from "@/lib/toast";
 import { useRouter } from "next/navigation";
 import { useForm } from "react-hook-form";
@@ -9,6 +9,8 @@ import { useAuthentication } from "@/context/authenticaion-context";
 
 export default function useRide() {
   const { openAuthModal, isAuthenticated } = useAuthentication();
+  const [showReturn, setShowReturn] = useState(false);
+
   const { register, handleSubmit, formState, reset, control, setValue, watch } =
     useForm<RideSchemaType>({
       resolver: zodResolver(RideSchema),
@@ -17,7 +19,8 @@ export default function useRide() {
         to: "",
         pickup: undefined,
         time: "",
-        return: [],
+        rideEndsDate: undefined,
+        rideEndsTime: "",
         adult: 1,
         kids: undefined,
         luggage: 1,
@@ -40,6 +43,10 @@ export default function useRide() {
     pickupTime,
     setPickupTime,
     setIsInstant,
+    rideEndsDate,
+    setRideEndsDate,
+    rideEndsTime,
+    setRideEndsTime,
   } = useBooking();
 
   useEffect(() => {
@@ -49,8 +56,21 @@ export default function useRide() {
     setValue("luggage", luggage);
     if (pickupDate) setValue("pickup", new Date(pickupDate));
     setValue("time", pickupTime);
+    if (rideEndsDate) setValue("rideEndsDate", new Date(rideEndsDate));
+    setValue("rideEndsTime", rideEndsTime);
     setValue("kids", kids.infant + kids.convertible + kids.booster);
-  }, [from, to, adults, luggage, pickupDate, pickupTime, kids, setValue]);
+  }, [
+    from,
+    to,
+    adults,
+    luggage,
+    pickupDate,
+    pickupTime,
+    kids,
+    setValue,
+    rideEndsDate,
+    rideEndsTime,
+  ]);
 
   useEffect(() => {
     const subscription = watch((value, { name }) => {
@@ -60,6 +80,9 @@ export default function useRide() {
       if (name === "luggage") setLuggage(value.luggage || 0);
       if (name === "pickup") setPickupDate(value.pickup?.toISOString() || "");
       if (name === "time") setPickupTime(value.time || "");
+      if (name === "rideEndsDate")
+        setRideEndsDate(value.rideEndsDate?.toISOString() || "");
+      if (name === "rideEndsTime") setRideEndsTime(value.rideEndsTime || "");
     });
     return () => subscription.unsubscribe();
   }, [
@@ -70,6 +93,8 @@ export default function useRide() {
     setLuggage,
     setPickupDate,
     setPickupTime,
+    setRideEndsDate,
+    setRideEndsTime,
   ]);
 
   const handleAdultChange = (change: number) => {
@@ -105,6 +130,8 @@ export default function useRide() {
       setLuggage(data.luggage);
       setPickupDate(data.pickup?.toISOString() || "");
       setPickupTime(data.time);
+      setRideEndsDate(data.rideEndsDate?.toISOString() || "");
+      setRideEndsTime(data.rideEndsTime || "");
 
       push("/my-booking?tab=ride");
     } catch (error: unknown) {
@@ -136,5 +163,9 @@ export default function useRide() {
     from,
     to,
     setIsInstant,
+    showReturn,
+    setShowReturn,
+    rideEndsDate,
+    rideEndsTime,
   };
 }

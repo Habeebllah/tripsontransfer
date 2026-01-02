@@ -1,6 +1,5 @@
 "use client";
 
-import { useFieldArray } from "react-hook-form";
 import useRide from "./hooks/use-ride";
 import SubmitButton from "@/components/ui/buttons/submit-button";
 import DateTimePickerField from "@/components/ui/form/date-time-picker-field";
@@ -17,7 +16,8 @@ export default function RideTab() {
     register,
     onSubmit,
     formState,
-    control,
+    rideEndsDate,
+    rideEndsTime,
     setValue,
     watch,
     handleAdultChange,
@@ -28,12 +28,10 @@ export default function RideTab() {
     pickupDate,
     pickupTime,
     setIsInstant,
+    setShowReturn,
+    showReturn,
   } = useRide();
   const { errors, isSubmitting } = formState;
-  const { fields, append, remove } = useFieldArray({
-    control,
-    name: "return",
-  });
 
   return (
     <div className="col-start w-full gap-5 rounded-xl bg-white p-4">
@@ -77,7 +75,7 @@ export default function RideTab() {
                   const now = new Date();
                   // 👉 Add 15 minutes
                   now.setMinutes(now.getMinutes() + 15);
-                  
+
                   const currentHour = now.getHours();
                   const currentMinute = now.getMinutes();
 
@@ -112,44 +110,36 @@ export default function RideTab() {
           />
         </div>
 
-        {fields.slice(0, 1).map((field, index) => (
-          <div
-            key={field.id}
-            className="flex flex-col items-end justify-end gap-2"
-          >
+        {showReturn && (
+          <div className="flex flex-col items-end justify-end gap-2">
             <div className="w-full">
               <DateTimePickerField
-                name={`return.${index}.date`}
-                label={t("tab_return")}
-                date={watch(`return.${index}.date`)}
-                onDateChange={(date) =>
-                  setValue(`return.${index}.date`, date as Date)
-                }
-                time={watch(`return.${index}.time`)}
-                onTimeChange={(time) => setValue(`return.${index}.time`, time)}
-                errorMessage={
-                  errors.return?.[index]?.date || errors.return?.[index]?.time
-                }
-                required
-                className="grow"
+                name="rideEndsDate"
+                label={t("ride_ends_text")}
+                date={rideEndsDate ? new Date(rideEndsDate) : undefined}
+                onDateChange={(date) => setValue("rideEndsDate", date as Date)}
+                time={rideEndsTime}
+                onTimeChange={(time) => setValue("rideEndsTime", time)}
+                errorMessage={errors.rideEndsDate || errors.rideEndsTime}
+                required={false}
               />
             </div>
             <Button
               type="button"
               variant="outline"
-              onClick={() => remove(index)}
+              onClick={() => setShowReturn(false)}
               className="h-12 w-12 p-0"
             >
               <X className="size-4" />
             </Button>
           </div>
-        ))}
+        )}
 
-        {fields.length === 0 && (
+        {!showReturn && (
           <Button
             type="button"
             variant="outline"
-            onClick={() => append({ date: undefined, time: "" })}
+            onClick={() => setShowReturn(true)}
             className="h-12 w-full border-dashed"
           >
             {t("tab_add_return_text")}
