@@ -80,9 +80,19 @@ export default async function page({ params, searchParams }: PageParams) {
       </nav>
       <div className="grid w-full grid-cols-1 items-start justify-start gap-5 px-5 pb-8 md:grid-cols-2">
         <div className="md:border-Grey-100 col-start size-full gap-5 pt-6 pr-4 md:border-r">
-          <span className="text-sm font-semibold">
-            {formattedShortDate(pickup_date)} &bull; {pickup_time}
-          </span>
+          <div className="col-start gap-2">
+            <span className="text-sm font-semibold">
+              {formattedShortDate(pickup_date)} &bull; {pickup_time}
+            </span>
+            {dropoff_date && dropoff_time && (
+              <span className="text-sm font-semibold">
+                <span className="text-Grey-400 text-xs font-normal">
+                  Return
+                </span>{" "}
+                {formattedShortDate(dropoff_date)} &bull; {dropoff_time}
+              </span>
+            )}
+          </div>
           <div className="flex-start gap-4">
             <div className="flex flex-col items-center">
               <div className="flex-center bg-Aqua-300 size-6 rounded-full text-xs font-bold text-white">

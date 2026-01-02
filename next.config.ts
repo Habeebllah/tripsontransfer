@@ -14,6 +14,18 @@ const nextConfig: NextConfig = {
         port: "",
         pathname: "/**",
       },
+      {
+        protocol: "https",
+        hostname: "gettranzport.sfo3.cdn.digitaloceanspaces.com",
+        port: "",
+        pathname: "/**",
+      },
+      {
+        protocol: "https",
+        hostname: "gettranzport.com",
+        port: "",
+        pathname: "/**",
+      },
     ],
   },
 };

@@ -15,10 +15,7 @@ import DownIcon from "@/components/icons/down-icon";
 import Image from "next/image";
 import KidSeat from "/public/svgs/kid-seat.svg";
 import Chat from "/public/svgs/chat.svg";
-import {
-  formattedShortDate,
-  formatTime,
-} from "@/helpers/date";
+import { formattedShortDate, formatTime } from "@/helpers/date";
 import useTimeLeft, {
   parseOfferValidityToSeconds,
 } from "@/hooks/use-time-left";
@@ -65,7 +62,7 @@ export default function ViewHourlyRequestDetailAction({
     request_type,
     id,
     estimated_time,
-    dropoff_date
+    dropoff_date,
   } = hourly_request;
 
   return (
@@ -93,9 +90,19 @@ export default function ViewHourlyRequestDetailAction({
           </DrawerTitle>
         </DrawerHeader>
         <div className="col-start h-[90vh] gap-5 overflow-y-auto px-4 py-5">
-          <span className="text-sm font-semibold">
-            {formattedShortDate(pickup_date)} &bull; {pickup_time}
-          </span>
+          <div className="flex flex-wrap gap-2">
+            <span className="text-sm font-semibold">
+              {formattedShortDate(pickup_date)} &bull; {pickup_time}
+            </span>
+            {dropoff_date && dropoff_time && (
+              <span className="text-sm font-semibold">
+                <span className="text-Grey-400 text-xs font-normal">
+                  Return
+                </span>{" "}
+                {formattedShortDate(dropoff_date)} &bull; {dropoff_time}
+              </span>
+            )}
+          </div>
           <div className="flex-start gap-4">
             <div className="flex flex-col items-center">
               <div className="flex-center bg-Aqua-300 size-6 rounded-full text-xs font-bold text-white">

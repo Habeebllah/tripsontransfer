@@ -65,10 +65,19 @@ const RequestCard: React.FC<{
     <div className="text-Grey-900 col-start gap-6 rounded-lg bg-white px-2 py-4 shadow-md sm:p-4">
       <div className="flex w-full items-start justify-between">
         <div className="col-start">
-          <span className="text-sm font-semibold sm:text-base">
-            {formattedShortDate(pickup_date)} &bull;{" "}
-            <span className="font-medium">{pickup_time}</span>
-          </span>
+          <div className="flex flex-wrap gap-2">
+            <span className="text-sm font-semibold">
+              {formattedShortDate(pickup_date)} &bull; {pickup_time}
+            </span>
+            {dropoff_date && dropoff_time && (
+              <span className="text-sm font-semibold">
+                <span className="text-Grey-400 text-xs font-normal">
+                  Return
+                </span>{" "}
+                {formattedShortDate(dropoff_date)} &bull; {dropoff_time}
+              </span>
+            )}
+          </div>
           <span className="text-Grey-500 text-xs font-normal">{book_id}</span>
         </div>
         <span className="bg-Secondary-900 truncate rounded-full px-2 py-1.5 text-xs font-medium text-white select-none sm:px-3">

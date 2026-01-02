@@ -108,6 +108,12 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
           <Calendar className="text-Grey-400 size-4" />
           <span>{formatDate(pickup_date ?? date)}</span>
         </div>
+        {dropoff_date && (
+          <div className="flex-start gap-3">
+            <Calendar className="text-Grey-400 size-5" />
+            <p>Return {formatDate(dropoff_date ?? date)}</p>
+          </div>
+        )}
         <div className="text-Aqua-300 flex items-center gap-4 text-xs font-semibold sm:text-sm">
           <span className="flex-start gap-1">
             <Map className="size-3 sm:size-4" />{" "}

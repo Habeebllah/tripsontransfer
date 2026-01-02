@@ -39,6 +39,7 @@ export default function TripInfo({ data }: TripInfoProps) {
     adults,
     luggage,
     dropoff_date,
+    dropoff_time,
   } = data;
 
   return (
@@ -83,7 +84,7 @@ export default function TripInfo({ data }: TripInfoProps) {
               <div className="flex items-center gap-3">
                 <div className="col-start gap-1">
                   <span className="text-Grey-400 text-sm">Drop-off</span>
-                  <p className="md:text-base max-w-[300px]">
+                  <p className="max-w-[300px] md:text-base">
                     {(dropoff ?? dropoff_address) || "-"}
                   </p>
                 </div>
@@ -121,6 +122,18 @@ export default function TripInfo({ data }: TripInfoProps) {
               {pickup_time ?? time}
             </p>
           </div>
+          {dropoff_date && (
+            <div className="flex-start gap-3">
+              <Calendar className="text-Grey-400 size-5" />
+              <p>
+                <span className="text-Grey-400 text-xs font-normal">
+                  Return
+                </span>{" "}
+                {format(new Date(dropoff_date ?? date), "dd MMM yyyy")}{" "}
+                {dropoff_time ?? time}
+              </p>
+            </div>
+          )}
           <div className="flex-start gap-3">
             <GuageIcon />
             <p>

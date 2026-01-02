@@ -185,6 +185,12 @@ export default async function page({
                 <Calendar className="text-Grey-400 size-5" />
                 <p>{formatDate(pickup_date ?? date)}</p>
               </div>
+              {dropoff_date && (
+                <div className="flex-start gap-3">
+                  <Calendar className="text-Grey-400 size-5" />
+                  <p>Return {formatDate(dropoff_date ?? date)}</p>
+                </div>
+              )}
               <div className="flex-start gap-3">
                 <GuageIcon />
 

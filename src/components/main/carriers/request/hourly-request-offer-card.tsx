@@ -27,10 +27,17 @@ export default function HourlyRequestOfferCard({
   return (
     <div className="text-Grey-900 col-start gap-6 rounded-lg bg-white p-4 shadow-md">
       <div className="col-start">
-        <span className="text-sm font-semibold sm:text-base">
-          {formattedShortDate(pickup_date)} &bull;{" "}
-          <span className="font-medium">{pickup_time}</span>
-        </span>
+        <div className="flex flex-wrap gap-2">
+          <span className="text-sm font-semibold">
+            {formattedShortDate(pickup_date)} &bull; {pickup_time}
+          </span>
+          {dropoff_date && dropoff_time && (
+            <span className="text-sm font-semibold">
+              <span className="text-Grey-400 text-xs font-normal">Return</span>{" "}
+              {formattedShortDate(dropoff_date)} &bull; {dropoff_time}
+            </span>
+          )}
+        </div>
         <span className="text-Grey-500 text-xs font-normal">{book_id}</span>
       </div>
 
