@@ -153,6 +153,7 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
               offer_id={ride.offer_id}
               request_id={ride.request_id}
               request_type={ride.offer_type}
+              type="carrier"
             />
           </div>
         </div>

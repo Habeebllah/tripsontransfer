@@ -15,6 +15,7 @@ type StartChatProps = {
   title?: string;
   className?: string;
   showTitle?: boolean;
+  type: "passenger" | "carrier";
 };
 
 export default function StartChat({
@@ -24,6 +25,7 @@ export default function StartChat({
   title,
   showTitle = false,
   className = "flex-center border-Grey-100 bg-Aqua-300 size-10 rounded-full border text-white disabled:opacity-50",
+  type,
 }: StartChatProps) {
   const router = useRouter();
   const [isPending, startTransition] = useTransition();
@@ -42,7 +44,12 @@ export default function StartChat({
           return;
         }
 
-        router.push(`/carrier/chat?chat=${res.data?.id}`);
+        const redirectUrl =
+          type === "carrier"
+            ? `/carrier/chat?chat=${res.data?.id}`
+            : `/user/chat?chat=${res.data?.id}`;
+
+        router.push(redirectUrl);
       } catch (error) {
         console.error("Unexpected error creating chat room:", error);
         handleError("Something went wrong. Please try again.");

@@ -404,6 +404,7 @@ export default async function page({
                           offer_id={offer.id}
                           request_id={Number(id)}
                           request_type={requestTypeMap[request_type]}
+                          type="passenger"
                         />
                       </div>
                     </div>

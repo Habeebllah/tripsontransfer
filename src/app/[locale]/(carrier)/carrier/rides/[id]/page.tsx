@@ -230,6 +230,7 @@ export default async function page({
                   offer_id={offer_id}
                   request_id={request_id}
                   request_type={offer_type}
+                  type="carrier"
                 />
               </div>
             </div>

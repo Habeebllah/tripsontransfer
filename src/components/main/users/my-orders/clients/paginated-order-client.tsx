@@ -205,6 +205,7 @@ export default function PaginatedOrderClient({
                         offer_id={offer.id}
                         request_id={Number(order.id)}
                         request_type={requestTypeMap[order.request_type]}
+                        type="passenger"
                       />
                     </div>
                   </div>
