@@ -19,9 +19,46 @@ export default function Footer() {
             <h3 className="text-sm font-semibold md:text-lg">
               {t("footer_company_title")}
             </h3>
-            <div className="col-start gap-3">
-              <Image src={AppleStore} alt="applestore" />
-              <Image src={PlayStore} alt="playstore" />
+            <div className="col-start gap-4">
+              <div className="col-start gap-2">
+                
+                <ul className="col-start gap-4 text-xs font-normal text-Grey-600 md:text-sm">
+                  <li className="flex flex-col gap-1">
+                    <span>
+                      <span className="font-semibold">"Tranzport"</span> - Ubiquitous Ride (for passengers)
+                    </span>
+                    <div className="flex flex-row gap-2 mt-1 md:gap-3 md:grid md:grid-cols-2 md:mt-2 lg:gap-4">
+                      <Image
+                        src={AppleStore}
+                        alt="Download on App Store"
+                        className="w-24 h-auto sm:w-28 md:w-32 lg:w-36"
+                      />
+                      <Image
+                        src={PlayStore}
+                        alt="Get it on Google Play"
+                        className="w-24 h-auto sm:w-28 md:w-32 lg:w-36"
+                      />
+                    </div>
+                  </li>
+                  <li className="flex flex-col gap-1 mt-4">
+                    <span>
+                      <span className="font-semibold">"Tranzport"</span> - Ubiquitous Driver (for drivers)
+                    </span>
+                    <div className="flex flex-row gap-2 mt-1 md:gap-3 md:grid md:grid-cols-2 md:mt-2 lg:gap-4">
+                      <Image
+                        src={AppleStore}
+                        alt="Download on App Store"
+                        className="w-24 h-auto sm:w-28 md:w-32 lg:w-36"
+                      />
+                      <Image
+                        src={PlayStore}
+                        alt="Get it on Google Play"
+                        className="w-24 h-auto sm:w-28 md:w-32 lg:w-36"
+                      />
+                    </div>
+                  </li>
+                </ul>
+              </div>
             </div>
           </div>
           {footerOptionLinks.map((item, idx) => (

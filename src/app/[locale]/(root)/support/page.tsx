@@ -82,6 +82,10 @@ export default function page() {
               </div>
             </div>
             <div className="border-Grey-50 w-full rounded-xl border px-4 py-6 md:px-6 md:py-10 lg:px-10">
+              <h3 className="text-xl font-bold pb-2">Message Us Through Contact Form</h3>
+              <p className="text-sm font-normal pb-4">
+                We are here to help you with any questions you may have. Please fill out the form below and we will get back to you as soon as possible.
+              </p>
               <ContactUsForm />
             </div>
           </div>
