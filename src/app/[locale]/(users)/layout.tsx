@@ -12,12 +12,14 @@ export default function UserLayout({
   return (
     <SidebarProvider>
       <BookingProvider>
-        <Header />
-        <main className="bg-Grey-10 text-grey-900 grid flex-1 grid-cols-1 lg:grid-cols-[320px_1fr] lg:overflow-hidden">
-          <Sidebar type="passenger" />
-          <section className="h-full w-full flex-1 overflow-y-auto">
+        <main className="flex flex-col lg:h-screen">
+          <Header />
+          <main className="bg-Grey-10 text-grey-900 grid flex-1 grid-cols-1 lg:grid-cols-[320px_1fr] lg:overflow-hidden">
+            <Sidebar type="passenger" />
+            <section className="h-full w-full flex-1 overflow-y-auto">
               {children}
-          </section>
+            </section>
+          </main>
         </main>
         <MobileMenu type="passenger" />
       </BookingProvider>
