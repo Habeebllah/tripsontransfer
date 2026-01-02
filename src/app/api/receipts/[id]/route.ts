@@ -80,7 +80,7 @@ export async function GET(
       y: 780,
       width: 595,
       height: 62,
-      color: rgb(0.05, 0.2, 0.45),
+      color: rgb(0.56, 0.93, 0.56),
     });
 
     page.drawText("PAYMENT RECEIPT", {
@@ -89,14 +89,6 @@ export async function GET(
       size: 18,
       font: bold,
       color: rgb(1, 1, 1),
-    });
-
-    page.drawText(`Booking Date: ${formatDate(booking.pickup_date)}`, {
-      x: 380,
-      y: 788,
-      size: 9,
-      font,
-      color: rgb(0.9, 0.9, 0.9),
     });
 
     try {
@@ -177,14 +169,14 @@ export async function GET(
     label(leftX, "Booking ID");
     value(leftX, booking.book_id);
 
-    label(rightX, "Trip Date");
+    label(rightX, "Trip date & time");
     value(rightX, formatDate(booking.pickup_date));
 
     y -= 45;
 
     // Row 2 (WRAPPED)
-    label(leftX, "Pickup Location");
-    label(rightX, "Dropoff Location");
+    label(leftX, "Pick-up location");
+    label(rightX, "Drop-off location");
 
     const pickupHeight = drawWrappedText(
       booking.pickup_address ?? "-",
@@ -251,10 +243,13 @@ export async function GET(
       y -= 26;
     };
 
-    row("Trip Fare", `${currency} ${total}`);
+    row(
+      "Trip fares (includes service fees & relevant taxes)",
+      `${currency} ${total}`,
+    );
     row("Discount", `${currency} 0.00`);
 
-    y -= 18;
+    y -= 20;
 
     /* ================= TOTAL PAID ================= */
     page.drawRectangle({
@@ -293,12 +288,12 @@ export async function GET(
 
     /* ================= FOOTER ================= */
     page.drawText(
-      "This receipt is electronically generated and does not require a signature.\nSupport: support@gettranzport.com",
+      "This receipt was generated automated, so it doesn't require signature.\nSupport: support@gettranzport.com",
       {
         x: 50,
         y: 60,
         size: 9,
-        font,
+        font: bold,
         color: rgb(0.55, 0.55, 0.55),
       },
     );
