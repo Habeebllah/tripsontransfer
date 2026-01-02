@@ -141,9 +141,9 @@ export default async function page({
       : {};
 
   return (
-    <main>
+    <main className="px-6">
       <section className="bg-Grey-10 w-full">
-        <div className="col-start container gap-6 py-14">
+        <div className="col-start gap-6 py-14">
           <div className="flex-between w-full">
             <div className="flex flex-wrap gap-2">
               <BackButton />
@@ -167,7 +167,7 @@ export default async function page({
               </Badge>
             </div>
           </div>
-          <div className="grid w-full grid-cols-1 gap-8 lg:grid-cols-[380px_1fr]">
+          <div className="grid w-full grid-cols-1 gap-8 lg:grid-cols-[280px_1fr]">
             <div className="col-start w-full gap-7">
               <div className="col-start border-Grey-100 w-full gap-5 rounded-xl border bg-white">
                 <div className="border-Grey-50 w-full border-b px-4 py-2">

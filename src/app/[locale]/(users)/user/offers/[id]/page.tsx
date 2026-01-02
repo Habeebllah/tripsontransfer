@@ -55,7 +55,7 @@ export default async function page({
   const data = rsp.body;
 
   return (
-    <main className="container py-8">
+    <main className="px-6 py-8">
       <div className="mb-5 flex w-full flex-col items-start justify-start gap-4 md:flex-row md:items-center md:justify-between">
         <div className="flex-start gap-2">
           <BackButton />{" "}
@@ -79,7 +79,7 @@ export default async function page({
           </Badge>
         </div>
       </div>
-      <section className="grid grid-cols-1 gap-8 lg:grid-cols-[850px_1fr]">
+      <section className="grid grid-cols-1 gap-8 lg:grid-cols-[630px_1fr]">
         <AvailableOffers data={data} />
         <TripInfo data={data} />
       </section>

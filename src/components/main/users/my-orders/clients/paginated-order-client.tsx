@@ -69,7 +69,7 @@ export default function PaginatedOrderClient({
               ) : (
                 <div className="flex items-center gap-1">
                   <Clock4 className="text-Aqua-200 size-3 sm:size-5" />
-                  <h3 className="text-Grey-900 text-xs font-medium md:text-sm">
+                  <h3 className="text-Grey-900 text-[10px] font-medium sm:text-xs md:text-sm">
                     {formatLabel(order.status)}
                   </h3>
                 </div>
@@ -89,7 +89,7 @@ export default function PaginatedOrderClient({
                   <div className="flex items-center gap-3">
                     <div className="col-start gap-1">
                       <span className="text-Grey-400 text-sm">Pickup</span>
-                      <p className="md:text-base">{pickupText || "N/A"}</p>
+                      <p className="md:text-base max-w-[300px] md:max-w-[700px]">{pickupText || "N/A"}</p>
                     </div>
                   </div>
                 </div>
@@ -117,7 +117,7 @@ export default function PaginatedOrderClient({
                     <div className="flex items-center gap-3">
                       <div className="col-start gap-1">
                         <span className="text-Grey-400 text-sm">Drop-off</span>
-                        <p className="md:text-base">{dropoffText || "N/A"}</p>
+                        <p className="md:text-base max-w-[300px] md:max-w-[700px]">{dropoffText || "N/A"}</p>
                       </div>
                     </div>
                   </div>

@@ -83,7 +83,7 @@ export default function TripInfo({ data }: TripInfoProps) {
               <div className="flex items-center gap-3">
                 <div className="col-start gap-1">
                   <span className="text-Grey-400 text-sm">Drop-off</span>
-                  <p className="md:text-base">
+                  <p className="md:text-base max-w-[300px]">
                     {(dropoff ?? dropoff_address) || "-"}
                   </p>
                 </div>

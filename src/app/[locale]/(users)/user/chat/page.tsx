@@ -52,6 +52,7 @@ export default async function page({ searchParams }: PageProps) {
         <ChatList
           initialNext={next}
           initialRooms={rooms}
+          type="passenger"
           className={
             chat
               ? "hidden lg:flex lg:flex-col"

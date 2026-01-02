@@ -15,9 +15,9 @@ export default function Page(props: {
   const { status, page } = use(props.searchParams);
 
   return (
-    <main>
-      <section className="bg-Grey-10 w-full">
-        <div className="col-start container py-16">
+    <main className="px-6">
+      <section className="bg-Grey-10  w-full">
+        <div className="col-start py-16">
           <h1 className="text-Grey-900 text-3xl font-medium md:text-4xl">
             My Trips
           </h1>

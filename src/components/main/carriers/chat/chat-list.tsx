@@ -14,6 +14,7 @@ interface ChatListProps {
   initialRooms: ChatRequestRoom[];
   selectedChatId?: string;
   initialNext: number | null;
+  type?: "passenger" | "carrier";
 }
 
 export default function ChatList({
@@ -21,6 +22,7 @@ export default function ChatList({
   initialRooms,
   selectedChatId,
   initialNext,
+  type = "carrier",
 }: ChatListProps) {
   const [rooms, setRooms] = useState(initialRooms);
   const [next, setNext] = useState<number | null>(initialNext);
@@ -63,7 +65,11 @@ export default function ChatList({
               "relative flex cursor-pointer items-center gap-4 p-4 hover:bg-gray-50",
               selectedChatId === String(room.id) ? "bg-blue-50" : "",
             )}
-            href={`/carrier/chat?chat=${room.id}`}
+            href={
+              type === "carrier"
+                ? `/carrier/chat?chat=${room.id}`
+                : `/user/chat?chat=${room.id}`
+            }
           >
             <GetUserName
               fullName={room.passenger_fullname}
