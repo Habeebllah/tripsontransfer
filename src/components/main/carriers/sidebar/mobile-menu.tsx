@@ -7,8 +7,10 @@ import { usePathname } from "next/navigation";
 
 export default function MobileMenu({
   type = "carrier",
+  className = "lg:hidden",
 }: {
   type: "carrier" | "passenger";
+  className?: string;
 }) {
   const { navigation, passengerNavigation } = useSiderbar();
   const pathname = usePathname();
@@ -16,7 +18,12 @@ export default function MobileMenu({
   const navigationType = type === "carrier" ? navigation : passengerNavigation;
 
   return (
-    <nav className="border-Grey-100 fixed bottom-0 flex min-h-14 w-full items-center justify-between border-t bg-white px-3 py-1 lg:hidden">
+    <nav
+      className={cn(
+        "border-Grey-100 fixed bottom-0 flex min-h-14 w-full items-center justify-between border-t bg-white px-3 py-1",
+        className,
+      )}
+    >
       {navigationType.map((item) => (
         <Link
           key={item.name}
