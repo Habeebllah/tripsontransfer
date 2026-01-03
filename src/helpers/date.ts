@@ -13,6 +13,18 @@ export const formatDate = (dateString: string): string => {
   return date.toLocaleDateString("en-US", options).replace(",", " ");
 };
 
+export const formatDateWithoutTime = (dateString: string): string => {
+  const date = new Date(dateString);
+
+  const options: Intl.DateTimeFormatOptions = {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+  };
+
+  return date.toLocaleDateString("en-US", options).replace(",", " ");
+};
+
 export function formatTime(isoString: string): string {
   const date = new Date(isoString);
   const now = new Date();

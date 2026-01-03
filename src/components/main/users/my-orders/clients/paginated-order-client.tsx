@@ -6,7 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import BaseButton from "@/components/ui/buttons/base-button";
 import Pagination from "@/components/ui/pagination/pagination";
 import RenderCallDialog from "@/components/ui/widgets/render-call-dialog";
-import { formatDate } from "@/helpers/date";
+import { formatDateWithoutTime } from "@/helpers/date";
 import {
   getDriverInfo,
   getDropoffDateCount,
@@ -159,7 +159,10 @@ export default function PaginatedOrderClient({
                           <span className="text-Grey-400 text-xs font-normal">
                             Pick-up date:
                           </span>{" "}
-                          {formatDate(dropoff_date?.pickup_date ?? "")}
+                          {formatDateWithoutTime(
+                            dropoff_date?.pickup_date ?? "",
+                          )}{" "}
+                          {dropoff_date.pickup_time}
                         </span>
                       </div>
                       {dropoff_date.date && (
@@ -169,7 +172,8 @@ export default function PaginatedOrderClient({
                             <span className="text-Grey-400 text-xs font-normal">
                               Drop-off date:
                             </span>{" "}
-                            {formatDate(dropoff_date?.date ?? "")}
+                            {formatDateWithoutTime(dropoff_date?.date ?? "")}{" "}
+                            {dropoff_date.time}
                           </span>
                         </div>
                       )}
