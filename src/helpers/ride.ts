@@ -58,7 +58,12 @@ export function getLuggageCount(order: TripRequest) {
 
 export function getDropoffDateCount(order: TripRequest) {
   if (order.request_type === "ride" || order.request_type === "hourly") {
-    return { date: order.dropoff_date, time: order.dropoff_time };
+    return {
+      date: order.dropoff_date,
+      time: order.dropoff_time,
+      pickup_date: order.pickup_date,
+      pickup_time: order.pickup_time,
+    };
   }
 
   return null;

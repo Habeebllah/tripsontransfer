@@ -89,7 +89,9 @@ export default function PaginatedOrderClient({
                   <div className="flex items-center gap-3">
                     <div className="col-start gap-1">
                       <span className="text-Grey-400 text-sm">Pickup</span>
-                      <p className="md:text-base max-w-[300px] md:max-w-[700px]">{pickupText || "N/A"}</p>
+                      <p className="max-w-[300px] md:max-w-[700px] md:text-base">
+                        {pickupText || "N/A"}
+                      </p>
                     </div>
                   </div>
                 </div>
@@ -117,7 +119,9 @@ export default function PaginatedOrderClient({
                     <div className="flex items-center gap-3">
                       <div className="col-start gap-1">
                         <span className="text-Grey-400 text-sm">Drop-off</span>
-                        <p className="md:text-base max-w-[300px] md:max-w-[700px]">{dropoffText || "N/A"}</p>
+                        <p className="max-w-[300px] md:max-w-[700px] md:text-base">
+                          {dropoffText || "N/A"}
+                        </p>
                       </div>
                     </div>
                   </div>
@@ -147,10 +151,30 @@ export default function PaginatedOrderClient({
 
               <div className="text-Grey-900 mt-4 flex flex-col gap-5 text-sm font-medium md:mt-0 md:flex-row md:items-center md:justify-between">
                 <div className="flex-start gap-5">
-                  <div className="flex items-center gap-2">
-                    <Calendar className="text-Grey-400 size-4" />
-                    <span>{formatDate(order.created_at)}</span>
-                  </div>
+                  {dropoff_date && (
+                    <div className="col-start gap-2">
+                      <div className="flex items-center gap-2">
+                        <Calendar className="text-Grey-400 size-4" />
+                        <span>
+                          <span className="text-Grey-400 text-xs font-normal">
+                            Pick-up date:
+                          </span>{" "}
+                          {formatDate(dropoff_date?.pickup_date ?? "")}
+                        </span>
+                      </div>
+                      {dropoff_date.date && (
+                        <div className="flex items-center gap-2">
+                          <Calendar className="text-Grey-400 size-4" />
+                          <span>
+                            <span className="text-Grey-400 text-xs font-normal">
+                              Drop-off date:
+                            </span>{" "}
+                            {formatDate(dropoff_date?.date ?? "")}
+                          </span>
+                        </div>
+                      )}
+                    </div>
+                  )}
                   {["ride", "hourly"].includes(order.request_type) && (
                     <>
                       <div className="flex items-center gap-2">

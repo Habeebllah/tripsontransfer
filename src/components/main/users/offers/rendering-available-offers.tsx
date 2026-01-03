@@ -60,10 +60,10 @@ export default function RenderingAvailableOffers({
                   />
                 </div>
                 <div className="col-start gap-2 px-4 py-4 md:px-0">
-                  <h3 className="text-base font-semibold">
+                  <h3 className="text-sm font-semibold">
                     {vehicleName ?? "N/A"}
                   </h3>
-                  <div className="flex-start gap-2 text-sm font-bold md:text-base">
+                  <div className="flex-start gap-2 text-sm font-bold">
                     <h5 className="text-lg md:text-xl">
                       {vehicle_category_details.name}
                     </h5>
