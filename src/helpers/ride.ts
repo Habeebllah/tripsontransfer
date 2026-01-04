@@ -66,6 +66,13 @@ export function getDropoffDateCount(order: TripRequest) {
     };
   }
 
+  if (order.request_type === "delivery") {
+    return {
+      pickup_date: order.date,
+      pickup_time: order.time,
+    };
+  }
+
   return null;
 }
 
