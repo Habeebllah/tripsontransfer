@@ -2,7 +2,7 @@
 
 import CallOptionsDialog from "@/components/main/carriers/chat/call-options-dialog";
 import { Device, Call } from "@twilio/voice-sdk";
-import { Loader2, Mic, MicOff, Phone, PhoneOff } from "lucide-react";
+import { Loader2, Mic, MicOff, Phone, PhoneOff, X } from "lucide-react";
 import { useState } from "react";
 
 type RenderCallDialogProps = {
@@ -48,7 +48,7 @@ export default function RenderCallDialog({
       });
 
       call.on("disconnect", () => {
-        setCallStatus("ended");
+        setCallStatus((prev) => (prev === "idle" ? "idle" : "ended"));
         setActiveCall(null);
         setDevice(null);
         setTimeout(() => setCallStatus("idle"), 1500); // Reset after delay
@@ -102,7 +102,16 @@ export default function RenderCallDialog({
       {/* Active Call Overlay */}
       {callStatus !== "idle" && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-sm">
-          <div className="flex w-full max-w-sm flex-col items-center gap-6 rounded-2xl bg-white p-8 shadow-2xl">
+          <div className="relative flex w-full max-w-sm flex-col items-center gap-6 rounded-2xl bg-white p-8 shadow-2xl">
+            <button
+              onClick={() => {
+                if (device) device.disconnectAll();
+                setCallStatus("idle");
+              }}
+              className="absolute right-4 top-4 rounded-full p-2 text-gray-400 transition-colors hover:bg-gray-100 hover:text-gray-500"
+            >
+              <X className="size-5" />
+            </button>
             <div className="flex flex-col items-center gap-2">
               <div className="flex size-20 items-center justify-center rounded-full bg-blue-100 text-blue-600">
                 <Phone className="size-10" />

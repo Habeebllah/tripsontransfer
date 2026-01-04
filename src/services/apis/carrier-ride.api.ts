@@ -31,3 +31,7 @@ export const getSingleDriverScheduledOfferApi = async (
 
   return Api.get<DriverOffer>(reqUrl, true);
 };
+
+export const sendPassengerNoShowProofApi = async (body: FormData) => {
+  return Api.post<FormData, NoShowProof>("/ride/no-show-proof/", body, true);
+};

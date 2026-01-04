@@ -77,10 +77,12 @@ type ChatRequestRoomDetail = {
   passenger_id: number;
   passenger_email: string;
   passenger_fullname: string;
+  passenger_phone: string;
   driver: number;
   driver_id: number;
   driver_email: string;
   driver_fullname: string;
+  driver_phone: string;
   request_id: string;
   request_book_id: string;
   request_status: string;

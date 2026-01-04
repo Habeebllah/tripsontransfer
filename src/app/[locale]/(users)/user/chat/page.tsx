@@ -113,6 +113,7 @@ export default async function page({ searchParams }: PageProps) {
         room={roomDetailRsp.body}
         messages={uiMessages}
         initialNext={messagesRsp.body.next}
+        type="passenger"
       />
     </section>
   );

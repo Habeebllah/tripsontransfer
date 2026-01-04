@@ -36,6 +36,7 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
     label,
     request_status,
     dropoff_date,
+    carrier_vehicle_phone,
   } = ride;
 
   return (
@@ -154,7 +155,10 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
             </span>
           </div>
           <div className="flex items-center gap-2 sm:gap-5">
-            <RenderCallDialog phoneNumber="" showPhone={false} />
+            <RenderCallDialog
+              phoneNumber={carrier_vehicle_phone ?? ""}
+              showPhone={true}
+            />
             <StartChat
               offer_id={ride.offer_id}
               request_id={ride.request_id}

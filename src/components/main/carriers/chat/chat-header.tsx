@@ -3,17 +3,20 @@
 import Image from "next/image";
 import BackButton from "@/components/ui/buttons/back-button";
 import { cn } from "@/lib/utils";
+import RenderCallDialog from "@/components/ui/widgets/render-call-dialog";
 
 interface ChatHeaderProps {
   chatName: string;
   chatDetails: string;
   avatar: string;
+  phoneNumber: string;
 }
 
 export default function ChatHeader({
   chatName,
   chatDetails,
   avatar,
+  phoneNumber,
 }: ChatHeaderProps) {
   return (
     <div className="flex items-center justify-between border-b border-gray-200 bg-white p-4">
@@ -33,14 +36,7 @@ export default function ChatHeader({
           </span>
         </div>
       </div>
-      {/* <CallOptionsDialog
-        onAppCall={handleAppCall}
-        onPhoneCall={handlePhoneCall}
-      >
-        <button className="text-blue-600 hover:text-blue-800">
-          <PhoneIcon size={24} />
-        </button>
-      </CallOptionsDialog> */}
+      <RenderCallDialog phoneNumber={phoneNumber ?? ""} showPhone={true} />
     </div>
   );
 }

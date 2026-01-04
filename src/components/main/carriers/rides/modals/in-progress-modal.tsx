@@ -3,6 +3,7 @@ import React from "react";
 import NoShowProofAction from "../actions/no-show-proof-action";
 
 export default function InProgressModal({ data }: { data: DriverOffer }) {
+  console.log("🚀 ~ InProgressModal ~ data:", data)
   return (
     <div className="border-Grey-100 flex w-full flex-col items-start justify-start gap-4 rounded-xl border bg-white p-4">
       <div className="col-start gap-2">

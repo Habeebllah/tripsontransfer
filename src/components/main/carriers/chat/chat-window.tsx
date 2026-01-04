@@ -18,6 +18,7 @@ interface ChatWindowProps {
   messages: UIMessage[];
   className?: string;
   initialNext: number | null;
+  type: "passenger" | "carrier";
 }
 
 export default function ChatWindow({
@@ -25,6 +26,7 @@ export default function ChatWindow({
   messages: initialMessages,
   className,
   initialNext,
+  type,
 }: ChatWindowProps) {
   const [messages, setMessages] = useState<UIMessage[]>(initialMessages);
   const [next, setNext] = useState<number | null>(initialNext);
@@ -175,6 +177,11 @@ export default function ChatWindow({
         )}
         chatDetails={room.request_book_id}
         avatar="/svgs/user.svg"
+        phoneNumber={
+          type === "carrier"
+            ? (room.passenger_phone ?? "")
+            : (room.driver_phone ?? "")
+        }
       />
       <div
         ref={containerRef}
