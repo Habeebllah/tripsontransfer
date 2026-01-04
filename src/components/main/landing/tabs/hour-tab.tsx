@@ -147,10 +147,11 @@ export default function HourTab() {
 
         <div className="grid grid-cols-4 gap-3">
           {[
-            { label: t("duration_30mins"), value: 30 },
             { label: t("duration_1hour"), value: 60 },
             { label: t("duration_2hour"), value: 120 },
             { label: t("duration_3hour"), value: 180 },
+            { label: t("duration_4hour"), value: 240 },
+            { label: t("duration_5hour"), value: 300 },
           ].map((d) => (
             <Button
               key={d.label}
