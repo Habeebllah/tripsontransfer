@@ -128,6 +128,27 @@
         }
       }
 
+      function getUserType() {
+        const params = new URLSearchParams(window.location.search);
+        return params.get("type");
+      }
+
+      const userType = getUserType();
+
+      if (userType === "carrier") {
+        document.querySelector(".name").innerText = "Calling Driver";
+      } else {
+        document.querySelector(".name").innerText = "Calling Passenger";
+      }
+
+      const avatar = document.querySelector(".avatar");
+
+      if (userType === "carrier") {
+        avatar.textContent = "🚚";
+      } else {
+        avatar.textContent = "🧍";
+      }
+
       async function startCall() {
         const toNumber = getToNumber();
 
@@ -138,7 +159,7 @@
         }
 
         try {
-          const res = await fetch("https://gettranzport.com/api/voice-token");
+          const res = await fetch("https://gettranzport.com/api/voice/token");
           const { token } = await res.json();
 
           device = new Twilio.Device(token, {

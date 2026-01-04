@@ -9,6 +9,7 @@ import { showToast } from "@/lib/toast";
 import { useAuthentication } from "@/context/authenticaion-context";
 import { handleError } from "@/helpers/status";
 import { sendPassengerNoShowProofAction } from "@/lib/actions/carrier-ride.action";
+import { stripHtml } from "@/helpers/string";
 
 export const usePassengerNoShowProofForm = ({
   data,
@@ -61,6 +62,15 @@ export const usePassengerNoShowProofForm = ({
   }, [user, setValue, data]);
 
   const onSubmit = async (formValues: PassengerNoShowProofFormValues) => {
+    if (
+      !formValues.multiple_phone_attempts ||
+      !formValues.sent_inapp_message ||
+      !formValues.physically_present ||
+      !formValues.no_response_from_passenger
+    ) {
+      showToast("Please confirm all declaration checkboxes.", "error");
+      return;
+    }
     const formData = new FormData();
 
     formData.append("driver", String(user?.id || 0));
@@ -82,7 +92,20 @@ export const usePassengerNoShowProofForm = ({
       "physically_present",
       String(formValues.physically_present),
     );
-    formData.append("arrival_time", formValues.arrival_time);
+    let formattedArrivalTime = formValues.arrival_time;
+    if (data.pickup_date && formValues.arrival_time) {
+      try {
+        const datePart = new Date(data.pickup_date).toISOString().split("T")[0];
+        const timePart =
+          formValues.arrival_time.length === 5
+            ? `${formValues.arrival_time}:00`
+            : formValues.arrival_time;
+        formattedArrivalTime = `${datePart}T${timePart}`;
+      } catch (error) {
+        console.error("Date formatting error", error);
+      }
+    }
+    formData.append("arrival_time", formattedArrivalTime);
     formData.append(
       "waiting_duration_minutes",
       String(formValues.waiting_duration_minutes),
@@ -119,7 +142,7 @@ export const usePassengerNoShowProofForm = ({
       const rsp = await sendPassengerNoShowProofAction(formData);
 
       if (rsp.error) {
-        showToast(rsp.message, "error");
+        showToast(stripHtml(rsp.message), "error");
       } else {
         setShowModal(false);
         showToast("Proof submitted successfully!");

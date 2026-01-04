@@ -38,6 +38,7 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
     dropoff_date,
     passenger_phone,
   } = ride;
+  console.log("🚀 ~ RideCard ~ ride:", ride)
 
   return (
     <div className="border-Grey-100 w-full rounded-lg border bg-white">

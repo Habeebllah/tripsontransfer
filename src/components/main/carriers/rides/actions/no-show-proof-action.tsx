@@ -107,7 +107,11 @@ export default function NoShowProofAction({ data }: { data: DriverOffer }) {
             Passenger No-Show Proof (Official Driver Statement)
           </DialogTitle>
         </DialogHeader>
-        <form onSubmit={onSubmit} className="col-start w-full gap-5 px-5 pb-8">
+        <form
+          onSubmit={onSubmit}
+          encType="multipart/form-data"
+          className="col-start w-full gap-5 px-5 pb-8"
+        >
           {step === 1 && (
             <div className="flex flex-col gap-4 text-sm">
               <div className="grid grid-cols-2 gap-2 rounded-lg border border-gray-100 bg-gray-50 p-4">
@@ -202,8 +206,9 @@ export default function NoShowProofAction({ data }: { data: DriverOffer }) {
                       type="checkbox"
                       {...register("multiple_phone_attempts")}
                       className="h-4 w-4 rounded border-gray-300"
+                      required
                     />
-                    <span>I made multiple phone call attempts</span>
+                    <span>I made multiple phone call attempts <span className="text-red-500">*</span></span>
                   </label>
                   {multipleAttempts && (
                     <label className="ml-6 flex items-center gap-2">
@@ -221,17 +226,19 @@ export default function NoShowProofAction({ data }: { data: DriverOffer }) {
                       type="checkbox"
                       {...register("sent_inapp_message")}
                       className="h-4 w-4 rounded border-gray-300"
+                      required
                     />
-                    <span>I sent in-app messages</span>
+                    <span>I sent in-app messages <span className="text-red-500">*</span></span>
                   </label>
                   <label className="flex cursor-pointer items-center gap-2">
                     <input
                       type="checkbox"
                       {...register("physically_present")}
                       className="h-4 w-4 rounded border-gray-300"
+                      required
                     />
                     <span>
-                      I remained physically present at the pickup point
+                      I remained physically present at the pickup point <span className="text-red-500">*</span>
                     </span>
                   </label>
                   <label className="flex cursor-pointer items-center gap-2">
@@ -239,9 +246,10 @@ export default function NoShowProofAction({ data }: { data: DriverOffer }) {
                       type="checkbox"
                       {...register("no_response_from_passenger")}
                       className="h-4 w-4 rounded border-gray-300"
+                      required
                     />
                     <span>
-                      The passenger did not arrive and did not respond
+                      The passenger did not arrive and did not respond <span className="text-red-500">*</span>
                     </span>
                   </label>
                 </div>

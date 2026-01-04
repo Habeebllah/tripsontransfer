@@ -63,8 +63,8 @@ export default function RenderingAvailableOffers({
                   <h3 className="text-sm font-semibold">
                     {vehicleName ?? "N/A"}
                   </h3>
-                  <div className="flex-start gap-2 text-sm font-bold">
-                    <h5 className="text-lg md:text-xl">
+                  <div className="flex-start gap-2 text-sm font-bold flex-wrap">
+                    <h5 className="text-sm">
                       {vehicle_category_details.name}
                     </h5>
                     <Image src={User} alt="passengers" />
