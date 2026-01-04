@@ -56,6 +56,7 @@ export const usePassengerNoShowProofForm = ({
     if (user) {
       setValue("driver_name", `${user.fullname}`);
       setValue("vehicle_name", data.carrier_vehicle_name);
+      setValue("driver_license_id", data.carrier_code);
     }
   }, [user, setValue, data]);
 

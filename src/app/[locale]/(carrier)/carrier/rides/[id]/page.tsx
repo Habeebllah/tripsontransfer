@@ -98,6 +98,7 @@ export default async function page({
     currency,
     dropoff_date,
     dropoff_time,
+    passenger_phone,
   } = rsp.body;
 
   return (
@@ -231,7 +232,7 @@ export default async function page({
                 </span>
               </div>
               <div className="flex items-center gap-3">
-                <RenderCallDialog phoneNumber="" />
+                <RenderCallDialog phoneNumber={passenger_phone ?? ""} />
                 <StartChat
                   offer_id={offer_id}
                   request_id={request_id}

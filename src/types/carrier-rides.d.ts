@@ -8,6 +8,7 @@ type DriverOffer = {
   carrier_vehicle_name: string;
   carrier_vehicle_email: string;
   carrier_vehicle_phone: string;
+  carrier_code: string;
   comment: string;
   created_at: string;
   updated_at: string;
@@ -17,6 +18,7 @@ type DriverOffer = {
   passenger_id: number;
   passenger_email: string;
   passenger_fullname: string;
+  passenger_phone: string;
   pickup: string;
   dropoff: string;
   pickup_address: string;

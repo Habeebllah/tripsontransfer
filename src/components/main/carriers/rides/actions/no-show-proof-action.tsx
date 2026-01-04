@@ -271,7 +271,7 @@ export default function NoShowProofAction({ data }: { data: DriverOffer }) {
                     <input
                       placeholder="Driver ID"
                       {...register("driver_license_id")}
-                      // readOnly
+                      readOnly
                       className="w-full rounded-md border border-gray-300 p-2 text-sm"
                     />
                     {errors.driver_license_id && (
