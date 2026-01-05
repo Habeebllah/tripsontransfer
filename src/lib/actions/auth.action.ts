@@ -162,6 +162,34 @@ export const loginGoogleAction = async (body: LoginGoogle) => {
   }
 };
 
+export const loginAppleAction = async () => {
+  try {
+    // const rsp = await loginGoogleApi(body);
+    // if (!rsp.ok) {
+    //   return {
+    //     error: true,
+    //     message: rsp?.body?.message || "Something went wrong",
+    //   };
+    // }
+    // await setCookie({
+    //   tokens: rsp?.body?.tokens,
+    //   email: rsp?.body?.email,
+    //   fullname: rsp?.body?.fullname,
+    // });
+    // return {
+    //   error: false,
+    //   message: rsp?.body?.message || "Account verified successfully",
+    // };
+  } catch (error) {
+    console.log(error);
+
+    return {
+      error: true,
+      message: "Something went wrong",
+    };
+  }
+};
+
 export const sendOTPAction = async (body: LoginRegisterEmail) => {
   try {
     const rsp = await resendVerifyOtpApi(body);

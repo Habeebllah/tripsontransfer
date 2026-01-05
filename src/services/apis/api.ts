@@ -95,24 +95,27 @@ export class Api {
         body: body as R,
       };
     } else {
-      let errorBody: BackendErrorResponse;      
-      const text = await response.text();
-      
+      let errorBody: BackendErrorResponse;
+
       try {
-        errorBody = JSON.parse(text);
-      } catch (e) {
-        errorBody = text;
-      }
-      
-      // If the error body is HTML (common for 500/502 errors), replace it with a generic message
-      if (typeof errorBody === "string" && errorBody.trim().startsWith("<")) {
-        errorBody = "Internal Server Error";
+        const contentType = response.headers.get("content-type");
+        errorBody = contentType?.includes("application/json")
+          ? await response.json()
+          : await response.text();
+        console.log("🚀 ~ Api ~ handleResponse ~ errorBody:", errorBody)
+
+        // If the error body is HTML (common for 500/502 errors), replace it with a generic message
+        if (typeof errorBody === "string" && errorBody.trim().startsWith("<")) {
+          errorBody = "Internal Server Error";
+        }
+      } catch {
+        errorBody = "Unknown error";
       }
 
       return {
         ok: false,
         status: response.status,
-        body: normalizeApiError(response, errorBody)
+        body: normalizeApiError(response, errorBody),
       };
     }
   }

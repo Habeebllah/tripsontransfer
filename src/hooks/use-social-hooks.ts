@@ -1,9 +1,25 @@
 import { useGoogleLogin } from "@react-oauth/google";
+import { appleAuthHelpers } from "react-apple-signin-auth";
 import { loginGoogleAction } from "@/lib/actions/auth.action";
 
 interface UseSocialHooksProps {
   onSuccess?: (message: string) => void;
   onError?: (message: string) => void;
+}
+
+interface AppleSignInResponse {
+  authorization: {
+    state?: string;
+    code: string;
+    id_token: string;
+  };
+  user?: {
+    email: string;
+    name: {
+      firstName: string;
+      lastName: string;
+    };
+  };
 }
 
 export const useSocialHooks = ({
@@ -55,5 +71,37 @@ export const useSocialHooks = ({
     },
   });
 
-  return { loginGoogle };
+  const loginApple = async () => {
+    await appleAuthHelpers.signIn({
+      authOptions: {
+        clientId: process.env.NEXT_PUBLIC_APPLE_CLIENT_ID || "",
+        scope: "email name",
+        redirectURI: process.env.NEXT_PUBLIC_APPLE_REDIRECT_URI || "",
+        usePopup: true,
+        nonce: "nonce",
+      },
+      onSuccess: async (response: AppleSignInResponse) => {
+        console.log("🚀 ~ loginApple ~ response:", response);
+        try {
+          // const result = await loginAppleAction({
+          //   idToken: response.authorization.id_token,
+          //   user: response.user,
+          // });
+          // if (result.error) {
+          //   onError?.(result.message);
+          // } else {
+          //   onSuccess?.(result.message);
+          // }
+        } catch (error) {
+          console.error("Failed to perform backend login with Apple:", error);
+          onError?.("An unexpected error occurred during Apple login.");
+        }
+      },
+      onError: () => {
+        onError?.("Apple Login Failed");
+      },
+    });
+  };
+
+  return { loginGoogle, loginApple };
 };
