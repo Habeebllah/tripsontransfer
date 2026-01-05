@@ -154,7 +154,7 @@ const RequestCard: React.FC<{
 
       <BaseButton
         href={`/carrier/request/offer/${id}?${query}`}
-        disabled={is_instant && !isExpired}
+        disabled={is_instant && isExpired}
         className={cn(
           "bg-Grey-900!",
           is_instant && !isExpired
@@ -162,11 +162,7 @@ const RequestCard: React.FC<{
             : "hover:bg-Grey-90!",
         )}
       >
-        {is_instant
-          ? isExpired
-            ? "Offer Price"
-            : `Offer will be available in ${formatCountDownTime(timeLeft)}`
-          : "Offer Price"}
+        Offer Price
       </BaseButton>
     </div>
   );
