@@ -70,7 +70,7 @@ const HourlyRequestCard: React.FC<{
 
       <div className="flex-start gap-4">
         <div className="flex flex-col items-center">
-          <div className="flex-center bg-Aqua-300 size-6 rounded-full text-xs font-bold text-white">
+          <div className="flex-center bg-Primary-300 size-6 rounded-full text-xs font-bold text-white">
             A
           </div>
           {dropoff_time && dropoff_time.length > 0 ? (
@@ -87,7 +87,7 @@ const HourlyRequestCard: React.FC<{
               <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
             </div>
           )}
-          <div className="flex-center bg-Primary-300 size-6 rounded-full text-xs font-bold text-white">
+          <div className="flex-center bg-Red-300 size-6 rounded-full text-xs font-bold text-white">
             B
           </div>
         </div>

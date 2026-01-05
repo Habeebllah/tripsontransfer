@@ -68,7 +68,7 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
       </div>
       <div className="flex-start gap-4 px-5 py-5">
         <div className="flex flex-col items-center">
-          <div className="flex-center bg-Aqua-300 size-6 rounded-full text-xs font-bold text-white">
+          <div className="flex-center bg-Primary-300 size-6 rounded-full text-xs font-bold text-white">
             A
           </div>
           {dropoff_date && dropoff_date.length > 0 ? (
@@ -85,7 +85,7 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
               <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
             </div>
           )}
-          <div className="flex-center bg-Primary-300 size-6 rounded-full text-xs font-bold text-white">
+          <div className="flex-center bg-Red-300 size-6 rounded-full text-xs font-bold text-white">
             B
           </div>
         </div>

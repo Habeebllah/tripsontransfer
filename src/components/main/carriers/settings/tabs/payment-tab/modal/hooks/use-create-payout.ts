@@ -10,7 +10,7 @@ export default function useCreatePayout({ onClose }: { onClose: () => void }) {
     useForm<PayoutInput>({
       resolver: zodResolver(PayoutSchema),
       defaultValues: {
-        payout_method: "PayPal",
+        payout_method: "paypal",
         payout_account: "",
         currency: undefined,
         earnings_ids: undefined,

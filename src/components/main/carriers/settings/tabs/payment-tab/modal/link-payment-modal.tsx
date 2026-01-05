@@ -60,10 +60,10 @@ export function LinkPaymentModal({
         <form onSubmit={onSubmit} className="space-y-4">
           <button
             type="button"
-            onClick={() => setValue("payout_method", "Payoneer")}
+            onClick={() => setValue("payout_method", "payoneer")}
             className={cn(
               "flex w-full items-center gap-3 rounded-lg border p-4 transition-all",
-              payoutMethod === "Payoneer"
+              payoutMethod === "payoneer"
                 ? "border-Primary-800 bg-Primary-0"
                 : "border-Grey-100",
             )}
@@ -71,12 +71,12 @@ export function LinkPaymentModal({
             <div
               className={cn(
                 "flex size-5 items-center justify-center rounded-full border-2",
-                payoutMethod === "Payoneer"
+                payoutMethod === "payoneer"
                   ? "border-Primary-800"
                   : "border-Grey-300",
               )}
             >
-              {payoutMethod === "Payoneer" && (
+              {payoutMethod === "payoneer" && (
                 <div className="bg-Primary-800 size-2.5 rounded-full" />
               )}
             </div>
@@ -86,10 +86,10 @@ export function LinkPaymentModal({
 
           <button
             type="button"
-            onClick={() => setValue("payout_method", "PayPal")}
+            onClick={() => setValue("payout_method", "paypal")}
             className={cn(
               "flex w-full items-center gap-3 rounded-lg border p-4 transition-all",
-              payoutMethod === "PayPal"
+              payoutMethod === "paypal"
                 ? "border-Primary-800 bg-Primary-0"
                 : "border-Grey-100",
             )}
@@ -97,12 +97,12 @@ export function LinkPaymentModal({
             <div
               className={cn(
                 "flex size-5 items-center justify-center rounded-full border-2",
-                payoutMethod === "PayPal"
+                payoutMethod === "paypal"
                   ? "border-Primary-800"
                   : "border-Grey-300",
               )}
             >
-              {payoutMethod === "PayPal" && (
+              {payoutMethod === "paypal" && (
                 <div className="bg-Primary-800 size-2.5 rounded-full" />
               )}
             </div>
@@ -115,10 +115,10 @@ export function LinkPaymentModal({
             icon={"/svgs/chat.svg"}
             showIcon={false}
             label={
-              payoutMethod === "PayPal" ? "PayPal Email" : "Payoneer Account ID"
+              payoutMethod === "paypal" ? "PayPal Email" : "Payoneer Account ID"
             }
             placeholder={
-              payoutMethod === "PayPal"
+              payoutMethod === "paypal"
                 ? "example@email.com"
                 : "Your Payoneer ID"
             }

@@ -1,5 +1,5 @@
 type CreatePayoutPayload = {
-  payout_method: string;
+  payout_method: "paypal" | "payoneer";
   payout_account: string;
   currency: CurrencyCode;
   earnings_ids?: number[];

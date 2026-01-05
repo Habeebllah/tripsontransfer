@@ -1,6 +1,6 @@
 import { z } from "zod/v3";
 
-const PayoutMethodEnum = z.enum(["PayPal", "Payoneer"]);
+const PayoutMethodEnum = z.enum(["paypal", "payoneer"]);
 
 export const PayoutSchema = z.object({
   payout_method: PayoutMethodEnum,

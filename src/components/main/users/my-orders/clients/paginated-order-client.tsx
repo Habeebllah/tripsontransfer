@@ -83,7 +83,7 @@ export default function PaginatedOrderClient({
 
               <div className="relative w-full">
                 <div className="flex-start gap-3">
-                  <div className="flex-center bg-Aqua-300 size-6 rounded-full text-xs font-bold text-white">
+                  <div className="flex-center bg-Primary-300 size-6 rounded-full text-xs font-bold text-white">
                     A
                   </div>
                   <div className="flex items-center gap-3">
@@ -112,7 +112,7 @@ export default function PaginatedOrderClient({
                 {dropoffText && (
                   <div className="flex-start gap-3">
                     <div className="col-start gap-2">
-                      <div className="flex-center bg-Primary-300 size-6 rounded-full text-xs font-bold text-white">
+                      <div className="flex-center bg-Red-300 size-6 rounded-full text-xs font-bold text-white">
                         B
                       </div>
                     </div>

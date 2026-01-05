@@ -25,7 +25,7 @@ export default function CallOptionsDialog({
   return (
     <Dialog open={open} onOpenChange={setOpen}>
       <DialogTrigger asChild>{children}</DialogTrigger>
-      <DialogContent className="p-0 sm:max-w-[425px]">
+      <DialogContent aria-describedby={undefined} className="p-0 sm:max-w-[425px]">
         <DialogHeader className="border-b p-4">
           <DialogTitle className="text-lg font-semibold">Call Via</DialogTitle>
           <button
