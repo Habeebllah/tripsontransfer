@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import Twilio from "twilio";
+import { AccessTokenOptions } from "twilio/lib/jwt/AccessToken";
 
 export async function POST() {
   const accountSid = process.env.TWILIO_ACCOUNT_SID;
@@ -25,7 +26,9 @@ export async function POST() {
 
   // Create an access token which we will sign and return to the client
   const identity = "user_" + Math.random().toString(36).substring(7);
-  const token = new AccessToken(accountSid, apiKey, apiSecret, { identity });
+  const options: AccessTokenOptions = { identity };
+  
+  const token = new AccessToken(accountSid, apiKey, apiSecret, options);
   token.addGrant(voiceGrant);
 
   // Serialize the token to a JWT string
