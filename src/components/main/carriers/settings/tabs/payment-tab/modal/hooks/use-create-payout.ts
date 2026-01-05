@@ -18,7 +18,6 @@ export default function useCreatePayout({ onClose }: { onClose: () => void }) {
     });
 
   const onSubmit = async (data: PayoutInput) => {
-    console.log("🚀 ~ onSubmit ~ data:", data)
     try {
       const payload: CreatePayoutPayload = {
         payout_method: data.payout_method,

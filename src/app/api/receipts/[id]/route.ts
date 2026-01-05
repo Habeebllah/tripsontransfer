@@ -307,7 +307,6 @@ export async function GET(
       },
     });
   } catch (error) {
-    console.log("🚀 ~ GET ~ error:", error);
     return NextResponse.json(
       { error: (error as Error).message },
       { status: 500 },

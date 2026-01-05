@@ -96,7 +96,6 @@ export default async function page({ searchParams }: PageProps) {
   const messages = messagesRsp.body.results;
 
   const uiMessages = messages.map((msg) => mapChatMessageToUI(msg, userEmail));
-  console.log("🚀 ~ page ~ roomDetailRsp:", roomDetailRsp.body);
 
   return (
     <section className="flex size-full flex-col bg-white pb-20 lg:flex-row lg:pb-0">

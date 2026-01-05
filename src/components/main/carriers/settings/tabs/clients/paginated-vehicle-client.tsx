@@ -11,7 +11,6 @@ export default function PaginatedVehicleClient({
 }: {
   paginatedData: PaginatedResult<CarrierVehicleList>;
 }) {
-  console.log("🚀 ~ PaginatedVehicleClient ~ paginatedData:", paginatedData)
   const pagination = usePagination(paginatedData);
 
   return (

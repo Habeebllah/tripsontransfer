@@ -51,8 +51,7 @@ export default function SubmitTipVerification({
         } else {
           setStatus("success");
         }
-      } catch (err) {
-        console.log("🚀 ~ verifyTip ~ err:", err);
+      } catch {
         setStatus("error");
         setMessage("Tip verification failed");
       }
