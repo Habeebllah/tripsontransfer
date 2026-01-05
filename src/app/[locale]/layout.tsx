@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import "../globals.css";
 import { cn } from "@/lib/utils";
 import { inter } from "../../../public/fonts";
@@ -39,6 +40,19 @@ export default async function RootLayout({ children, params }: LayoutProps) {
   return (
     <html>
       <body className={cn("font-inter antialiased", inter.variable)}>
+        {/* Google Analytics */}
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=AW-17776055891"
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'AW-17776055891');
+          `}
+        </Script>
         <TranslationsProvider
           resources={resources}
           locale={locale}
