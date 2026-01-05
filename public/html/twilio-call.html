@@ -159,7 +159,12 @@
         }
 
         try {
-          const res = await fetch("https://gettranzport.com/api/voice/token");
+          // The API route is defined as POST, so we must specify the method
+          const res = await fetch("https://gettranzport.com/api/voice/token", {
+            method: "POST",
+          });
+
+          if (!res.ok) throw new Error("Failed to fetch token: " + res.status);
           const { token } = await res.json();
 
           device = new Twilio.Device(token, {
@@ -189,6 +194,7 @@
             notifyAppAndExit();
           });
         } catch (err) {
+          console.error("Setup Error:", err);
           alert("Failed to start call");
           notifyAppAndExit();
         }
