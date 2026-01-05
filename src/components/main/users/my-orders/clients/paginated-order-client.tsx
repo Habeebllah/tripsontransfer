@@ -83,7 +83,7 @@ export default function PaginatedOrderClient({
 
               <div className="relative w-full">
                 <div className="flex-start gap-3">
-                  <div className="flex-center bg-[#028b1e] size-6 rounded-full text-xs font-bold text-white">
+                  <div className="flex-center size-6 rounded-full bg-[#028b1e] text-xs font-bold text-white">
                     A
                   </div>
                   <div className="flex items-center gap-3">
@@ -98,15 +98,15 @@ export default function PaginatedOrderClient({
                 {dropoff_date && dropoff_date.date ? (
                   <div className="flex-start gap-3">
                     <div className="bg-Aqua-300 relative my-1 h-14 w-0.5">
-                      <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
+                      <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-1.5 md:-left-[7px]" />
                     </div>
                     <div className="bg-Aqua-300 relative my-1 h-14 w-0.5">
-                      <DownIcon className="text-Aqua-300 absolute -top-2 -left-[7px] rotate-180" />
+                      <DownIcon className="text-Aqua-300 absolute -top-2 -left-1.5 rotate-180 md:-left-[7px]" />
                     </div>
                   </div>
                 ) : (
                   <div className="bg-Aqua-300 relative my-1 ml-2 h-14 w-0.5">
-                    <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
+                    <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-1.5 md:-left-[7px]" />
                   </div>
                 )}
                 {dropoffText && (
