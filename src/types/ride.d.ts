@@ -145,7 +145,7 @@ type HourlyRequestPayload = {
   name_to_hold: string;
   comment: string;
   vehicle_category: number;
-  distance: number;
+  distance: string;
   estimated_time: string;
   distance_unit: string;
   currency: CurrencyCode;
@@ -217,7 +217,7 @@ type RidesRequestPayload = {
   flight_number: string;
   name_to_hold: string;
   comment: string;
-  distance: number;
+  distance: string;
   estimated_time: string;
   distance_unit: string;
   currency: CurrencyCode;

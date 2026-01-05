@@ -33,10 +33,23 @@ export default function RenderCallDialog({
     try {
       // 1. Fetch Access Token
       const response = await fetch("/api/voice/token", { method: "POST" });
+      if (!response.ok) {
+        throw new Error("Failed to fetch Twilio token");
+      }
       const { token } = await response.json();
 
       // 2. Initialize Device
-      const newDevice = new Device(token);
+      // We create the device and register event listeners BEFORE connecting
+      const newDevice = new Device(token, {
+        codecPreferences: [Call.Codec.Opus, Call.Codec.PCMU],
+      });
+
+      newDevice.on("error", (error) => {
+        console.error("Twilio Device Error:", error);
+        setCallStatus("idle");
+      });
+
+      await newDevice.register();
       setDevice(newDevice);
 
       // 3. Connect Call

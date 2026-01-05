@@ -405,8 +405,9 @@ export default function MakeOfferForm({
       )}
 
       <div className="bg-Aqua-0 text-Aqua-300 mt-4 rounded-lg p-3 text-sm">
-        The lower your price, the higher the chance that you will be selected!
-        Price is all-inclusive (parking fee, toll roads etc.)
+        Remember that: the lower your fare price quote, the higher the chance
+        that you will be chosen by the Passenger. Your fare price quote should
+        include parking fee, toll road fee, etc.
       </div>
 
       {priceStatus !== "invalid" && (

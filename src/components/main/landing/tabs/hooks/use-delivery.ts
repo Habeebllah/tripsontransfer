@@ -8,10 +8,7 @@ import { useRouter } from "next/navigation";
 import { useAuthentication } from "@/context/authenticaion-context";
 import { createRideDeliveryRequestAction } from "@/lib/actions/ride.action";
 import { handleSuccess } from "@/helpers/status";
-import {
-  getDistanceUnit,
-  useDistanceConversion,
-} from "@/components/main/users/my-orders/hooks/use-distance-conversion";
+import { getDistanceUnit } from "@/components/main/users/my-orders/hooks/use-distance-conversion";
 import { useApplication } from "@/context/application-context";
 
 export default function useDelivery() {
@@ -81,8 +78,6 @@ export default function useDelivery() {
     setPackageType,
   ]);
 
-  const { kilometers } = useDistanceConversion(distance);
-
   const onSubmit = async (data: DeliverySchemaType) => {
     if (!isAuthenticated) {
       openAuthModal();
@@ -98,7 +93,7 @@ export default function useDelivery() {
         time: pickupTime,
         comment: data.comment ?? "",
         package_type: data.packageType,
-        distance: String(kilometers) || "",
+        distance: parseFloat(distance).toFixed(2).toString() || "",
         estimated_time: duration,
         distance_unit: getDistanceUnit(distance) || "km",
         currency: currency.code as CurrencyCode,

@@ -12,7 +12,6 @@ import {
 import { handleSuccess } from "@/helpers/status";
 import {
   getDistanceUnit,
-  useDistanceConversion,
 } from "./use-distance-conversion";
 import { useAuthentication } from "@/context/authenticaion-context";
 import { useApplication } from "@/context/application-context";
@@ -74,8 +73,6 @@ export default function useAdditionalInfo({
     return () => subscription.unsubscribe();
   }, [watch, setFlightNumber, setNameOnSign, setAdditionalComment]);
 
-  const { kilometers } = useDistanceConversion(distance);
-
   const onSubmit = async (data: AdditionalInfoSchemaType) => {
     if (!isAuthenticated) {
       openAuthModal();
@@ -114,7 +111,7 @@ export default function useAdditionalInfo({
           flight_number: data.flightNumber || "",
           name_to_hold: data.nameOnSign || "",
           comment: data.additionalComment || "",
-          distance: kilometers || 0,
+          distance: parseFloat(distance).toFixed(2).toString() || "",
           estimated_time: duration,
           distance_unit: getDistanceUnit(distance) || "km",
           currency: currency.code as CurrencyCode,
@@ -164,7 +161,7 @@ export default function useAdditionalInfo({
           flight_number: data.flightNumber || "",
           name_to_hold: data.nameOnSign || "",
           comment: data.additionalComment || "",
-          distance: kilometers || 0,
+          distance: parseFloat(distance).toFixed(2).toString() || "",
           estimated_time: duration,
           distance_unit: getDistanceUnit(distance) || "km",
           currency: currency.code as CurrencyCode,

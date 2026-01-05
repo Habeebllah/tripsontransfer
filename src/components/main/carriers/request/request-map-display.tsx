@@ -3,11 +3,13 @@
 import { cn } from "@/lib/utils";
 import { INITIAL_CAMERA } from "@/mocks/constants";
 import {
+  AdvancedMarker,
   Map,
-  useMapsLibrary,
-  useMap,
-  MapCameraProps,
   MapCameraChangedEvent,
+  MapCameraProps,
+  Pin,
+  useMap,
+  useMapsLibrary,
 } from "@vis.gl/react-google-maps";
 import { useCallback, useEffect, useState } from "react";
 
@@ -23,12 +25,17 @@ const DirectionsRendererComponent = ({
   map,
   from,
   to,
+  onLocationsChanged,
 }: {
   directionsService: google.maps.DirectionsService | null;
   directionsRenderer: google.maps.DirectionsRenderer | null;
   map: google.maps.Map | null;
   from?: string;
   to?: string;
+  onLocationsChanged: (
+    start: google.maps.LatLng | null,
+    end: google.maps.LatLng | null,
+  ) => void;
 }) => {
   const [routes, setRoutes] = useState<google.maps.DirectionsRoute[]>([]);
   console.log("🚀 ~ DirectionsRendererComponent ~ routes:", routes)
@@ -48,17 +55,25 @@ const DirectionsRendererComponent = ({
           setRoutes(response.routes);
           directionsRenderer.setMap(map);
           directionsRenderer.setDirections(response);
+          const leg = response.routes[0]?.legs[0];
+          if (leg) {
+            onLocationsChanged(leg.start_location, leg.end_location);
+          } else {
+            onLocationsChanged(null, null);
+          }
         })
         .catch(() => {
           // console.error("Directions request failed:", error);
           directionsRenderer.setDirections(null);
           setRoutes([]);
+          onLocationsChanged(null, null);
         });
     } else {
       directionsRenderer.setDirections(null);
       setRoutes([]);
+      onLocationsChanged(null, null);
     }
-  }, [directionsService, directionsRenderer, map, from, to]);
+  }, [directionsService, directionsRenderer, map, from, to, onLocationsChanged]);
 
   return null;
 };
@@ -72,6 +87,19 @@ export function RequestMapDisplay({ className, from, to }: MapDisplayProps) {
     useState<google.maps.DirectionsRenderer | null>(null);
   const [cameraProps, setCameraProps] =
     useState<MapCameraProps>(INITIAL_CAMERA);
+  const [originLocation, setOriginLocation] =
+    useState<google.maps.LatLng | null>(null);
+  const [destinationLocation, setDestinationLocation] =
+    useState<google.maps.LatLng | null>(null);
+
+  const handleLocationsChanged = useCallback(
+    (start: google.maps.LatLng | null, end: google.maps.LatLng | null) => {
+      setOriginLocation(start);
+      setDestinationLocation(end);
+    },
+    [],
+  );
+
   const handleCameraChange = useCallback(
     (ev: MapCameraChangedEvent) => setCameraProps(ev.detail),
     [],
@@ -81,7 +109,9 @@ export function RequestMapDisplay({ className, from, to }: MapDisplayProps) {
   useEffect(() => {
     if (!routesLib) return;
     setDirectionsService(new routesLib.DirectionsService());
-    setDirectionsRenderer(new routesLib.DirectionsRenderer());
+    setDirectionsRenderer(
+      new routesLib.DirectionsRenderer({ suppressMarkers: true }),
+    );
   }, [routesLib]);
 
   return (
@@ -104,7 +134,18 @@ export function RequestMapDisplay({ className, from, to }: MapDisplayProps) {
           map={map}
           from={from}
           to={to}
+          onLocationsChanged={handleLocationsChanged}
         />
+        {originLocation && (
+          <AdvancedMarker position={originLocation} title={"Pick-up point"}>
+            <Pin background={"#0d3bba"} borderColor={"#0d3bba"}  />
+          </AdvancedMarker>
+        )}
+        {destinationLocation && (
+          <AdvancedMarker position={destinationLocation} title={"Drop-off point"}>
+            <Pin background={"#14e067"} borderColor={"#14e067"} />
+          </AdvancedMarker>
+        )}
       </Map>
     </div>
   );

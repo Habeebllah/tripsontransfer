@@ -55,8 +55,8 @@ export default function TripInfo({ data }: TripInfoProps) {
             </div>
             <div className="flex items-center gap-3">
               <div className="col-start gap-1">
-                <span className="text-Grey-400 text-sm">Pickup</span>
-                <p className="max-w-[300px] md:text-base">
+                <span className="text-Grey-400 text-xs">Pickup</span>
+                <p className="max-w-[280px] text-sm">
                   {(pickup ?? pickup_address) || "-"}
                 </p>
               </div>
@@ -64,15 +64,15 @@ export default function TripInfo({ data }: TripInfoProps) {
           </div>
           {dropoff_date && dropoff_date.length > 0 ? (
             <div className="flex-start gap-3">
-              <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
+              <div className="bg-Aqua-300 relative my-1 h-14 w-0.5">
                 <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
               </div>
-              <div className="bg-Aqua-300 relative my-1 ml-2 h-20 w-0.5">
+              <div className="bg-Aqua-300 relative my-1 ml-2 h-14 w-0.5">
                 <DownIcon className="text-Aqua-300 absolute -top-2 -left-[7px] rotate-180" />
               </div>
             </div>
           ) : (
-            <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
+            <div className="bg-Aqua-300 relative my-1 ml-2 h-14 w-0.5">
               <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
             </div>
           )}
@@ -83,8 +83,8 @@ export default function TripInfo({ data }: TripInfoProps) {
               </div>
               <div className="flex items-center gap-3">
                 <div className="col-start gap-1">
-                  <span className="text-Grey-400 text-sm">Drop-off</span>
-                  <p className="max-w-[300px] md:text-base">
+                  <span className="text-Grey-400 text-xs">Drop-off</span>
+                  <p className="max-w-[280px] text-sm">
                     {(dropoff ?? dropoff_address) || "-"}
                   </p>
                 </div>
@@ -112,7 +112,7 @@ export default function TripInfo({ data }: TripInfoProps) {
           </div>
         </div>
 
-        <div className="col-start text-Grey-900 w-full gap-2 text-sm font-medium">
+        <div className="col-start text-Grey-900 w-full gap-2 text-xs font-medium">
           <div className="flex-start gap-3">
             <Calendar className="text-Grey-400 size-5" />
             <p>
