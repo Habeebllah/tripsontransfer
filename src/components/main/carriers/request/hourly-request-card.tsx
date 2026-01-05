@@ -1,13 +1,18 @@
+"use client";
 import DownIcon from "@/components/icons/down-icon";
 import { Clock4, User } from "lucide-react";
 import React from "react";
 import BaseButton from "@/components/ui/buttons/base-button";
 import { formattedShortDate } from "@/helpers/date";
 import { formatLabel, multiplyEstimatedTimeByTwo } from "@/helpers/string";
+import useInstantRequestTimeLeft from "@/hooks/use-instant-request-time-left";
 
 const HourlyRequestCard: React.FC<{
   data: HourlyRequestOffer;
 }> = ({ data }) => {
+  const { timeLeft, isExpired, formatCountDownTime } =
+    useInstantRequestTimeLeft(`instant-hourly-ride-${data.book_id}`, 15 * 60);
+
   const {
     id,
     book_id,
@@ -70,7 +75,7 @@ const HourlyRequestCard: React.FC<{
 
       <div className="flex-start gap-4">
         <div className="flex flex-col items-center">
-          <div className="flex-center bg-Primary-300 size-6 rounded-full text-xs font-bold text-white">
+          <div className="flex-center size-6 rounded-full bg-[#028b1e] text-xs font-bold text-white">
             A
           </div>
           {dropoff_time && dropoff_time.length > 0 ? (
@@ -87,7 +92,7 @@ const HourlyRequestCard: React.FC<{
               <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
             </div>
           )}
-          <div className="flex-center bg-Red-300 size-6 rounded-full text-xs font-bold text-white">
+          <div className="flex-center size-6 rounded-full bg-[#bf2424] text-xs font-bold text-white">
             B
           </div>
         </div>
@@ -133,7 +138,11 @@ const HourlyRequestCard: React.FC<{
         href={`/carrier/request/offer/${id}?${query}`}
         className="bg-Grey-900! hover:bg-Grey-90!"
       >
-        Offer Price
+        {is_instant
+          ? isExpired
+            ? "Offer Price"
+            : `Offer needed within ${formatCountDownTime(timeLeft)}`
+          : "Offer Price"}
       </BaseButton>
     </div>
   );

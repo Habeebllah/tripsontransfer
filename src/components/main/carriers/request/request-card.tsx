@@ -87,7 +87,7 @@ const RequestCard: React.FC<{
 
       <div className="flex-start gap-4">
         <div className="flex flex-col items-center">
-          <div className="flex-center bg-Primary-300 size-6 rounded-full text-xs font-bold text-white">
+          <div className="flex-center size-6 rounded-full bg-[#028b1e] text-xs font-bold text-white">
             A
           </div>
           {dropoff_time && dropoff_time.length > 0 ? (
@@ -104,7 +104,7 @@ const RequestCard: React.FC<{
               <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
             </div>
           )}
-          <div className="flex-center bg-Red-300 size-6 rounded-full text-xs font-bold text-white">
+          <div className="flex-center size-6 rounded-full bg-[#bf2424] text-xs font-bold text-white">
             B
           </div>
         </div>
@@ -154,15 +154,13 @@ const RequestCard: React.FC<{
 
       <BaseButton
         href={`/carrier/request/offer/${id}?${query}`}
-        disabled={is_instant && isExpired}
-        className={cn(
-          "bg-Grey-900!",
-          is_instant && !isExpired
-            ? "cursor-not-allowed opacity-50"
-            : "hover:bg-Grey-90!",
-        )}
+        className={cn("bg-Grey-900! hover:bg-Grey-90!")}
       >
-        Offer Price
+        {is_instant
+          ? isExpired
+            ? "Offer Price"
+            : `Offer needed within ${formatCountDownTime(timeLeft)}`
+          : "Offer Price"}
       </BaseButton>
     </div>
   );

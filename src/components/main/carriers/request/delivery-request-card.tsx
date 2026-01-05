@@ -4,10 +4,14 @@ import React from "react";
 import BaseButton from "@/components/ui/buttons/base-button";
 import { convertEstimatedTimeLine, formattedShortDate } from "@/helpers/date";
 import { formatLabel } from "@/helpers/string";
+import useInstantRequestTimeLeft from "@/hooks/use-instant-request-time-left";
 
 const DeliveryRequestCard: React.FC<{
   data: DeliveryOffer;
 }> = ({ data }) => {
+  const { timeLeft, isExpired, formatCountDownTime } =
+    useInstantRequestTimeLeft(`instant-delivery-ride-${data.book_id}`, 15 * 60);
+
   const {
     id,
     book_id,
@@ -59,13 +63,13 @@ const DeliveryRequestCard: React.FC<{
 
       <div className="flex-start gap-4">
         <div className="flex flex-col items-center">
-          <div className="flex-center bg-Primary-300 size-6 rounded-full text-xs font-bold text-white">
+          <div className="flex-center size-6 rounded-full bg-[#028b1e] text-xs font-bold text-white">
             A
           </div>
           <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
             <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
           </div>
-          <div className="flex-center bg-Red-300 size-6 rounded-full text-xs font-bold text-white">
+          <div className="flex-center size-6 rounded-full bg-[#bf2424] text-xs font-bold text-white">
             B
           </div>
         </div>
@@ -115,7 +119,11 @@ const DeliveryRequestCard: React.FC<{
         href={`/carrier/request/offer/${id}?${query}`}
         className="bg-Grey-900! hover:bg-Grey-90!"
       >
-        Offer Price
+        {is_instant
+          ? isExpired
+            ? "Offer Price"
+            : `Offer needed within ${formatCountDownTime(timeLeft)}`
+          : "Offer Price"}
       </BaseButton>
     </div>
   );

@@ -37,10 +37,14 @@ export default function useInstantRequestTimeLeft(
     }
 
     const calculateTimeLeft = () => {
-      const remaining = Math.max(
-        Math.floor((Number(expiry) - Date.now()) / 1000),
-        0,
-      );
+      let remaining = Math.floor((Number(expiry) - Date.now()) / 1000);
+
+      if (remaining <= 0) {
+        const expiresAt = Date.now() + durationSeconds * 1000;
+        localStorage.setItem(storageKey, expiresAt.toString());
+        expiry = expiresAt.toString();
+        remaining = durationSeconds;
+      }
       setTimeLeft(remaining);
     };
 

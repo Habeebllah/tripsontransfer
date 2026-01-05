@@ -178,7 +178,7 @@ export default async function page({
                 <div className="w-full space-y-4 px-4 pb-5">
                   <div className="relative w-full">
                     <div className="flex-start gap-3">
-                      <div className="flex-center bg-Primary-300 size-6 rounded-full text-xs font-bold text-white">
+                      <div className="flex-center bg-[#028b1e] size-6 rounded-full text-xs font-bold text-white">
                         A
                       </div>
                       <div className="flex items-center gap-3">
@@ -207,7 +207,7 @@ export default async function page({
                     {(dropoff ?? dropoff_address) && (
                       <div className="flex-start gap-3">
                         <div className="col-start gap-2">
-                          <div className="flex-center bg-Red-300 size-6 rounded-full text-xs font-bold text-white">
+                          <div className="flex-center size-6 rounded-full bg-[#bf2424] text-xs font-bold text-white">
                             B
                           </div>
                         </div>
