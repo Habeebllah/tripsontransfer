@@ -1,3 +1,4 @@
+"use client"
 import DownIcon from "@/components/icons/down-icon";
 import { Clock4, Map } from "lucide-react";
 import React from "react";
