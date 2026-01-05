@@ -8,11 +8,12 @@ import { format } from "date-fns";
 import Chat from "/public/svgs/chat.svg";
 import Edit from "/public/svgs/edit.svg";
 import KidSeat from "/public/svgs/kid-seat.svg";
-import { Calendar, Luggage, MoveDown, Users } from "lucide-react";
+import { Calendar, Luggage, Users } from "lucide-react";
 import { useRouter } from "next/navigation";
 import GuageIcon from "../../icons/guage-icon";
 import DistanceIcon from "../../icons/distance-icon";
 import DistanceFormatUI from "./distance-format-ui";
+import DownIcon from "@/components/icons/down-icon";
 
 type BookingInfoProps = {
   showOtherInfo?: boolean;
@@ -34,6 +35,7 @@ export default function BookingInfo({
     kids,
     comment,
     duration,
+    rideEndsDate,
   } = useBooking();
 
   const vehicleDetails = {
@@ -61,7 +63,9 @@ export default function BookingInfo({
       <div className="w-full space-y-4 p-4">
         <div className="relative w-full">
           <div className="flex-start gap-3">
-            <div className="bg-Grey-900 size-4 rounded-full" />
+            <div className="flex-center size-6 rounded-full bg-[#028b1e] text-xs font-bold text-white">
+              A
+            </div>
             <div className="flex items-center gap-3">
               <div className="col-start gap-1">
                 <span className="text-Grey-400 text-sm">Pickup</span>
@@ -69,11 +73,26 @@ export default function BookingInfo({
               </div>
             </div>
           </div>
-          <MoveDown className="absolute top-[35%] -left-2 size-8" />
+          {rideEndsDate && rideEndsDate.length > 0 ? (
+            <div className="flex-start gap-3">
+              <div className="bg-Aqua-300 relative my-1 h-14 w-0.5">
+                <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
+              </div>
+              <div className="bg-Aqua-300 relative my-1 ml-2 h-14 w-0.5">
+                <DownIcon className="text-Aqua-300 absolute -top-2 -left-[7px] rotate-180" />
+              </div>
+            </div>
+          ) : (
+            <div className="bg-Aqua-300 relative my-1 ml-2 h-14 w-0.5">
+              <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
+            </div>
+          )}
           {to && (
-            <div className="flex-start mt-5 gap-3">
+            <div className="flex-start gap-3">
               <div className="col-start gap-2">
-                <div className="bg-Primary-900 size-4 rounded-full" />
+                <div className="flex-center size-6 rounded-full bg-[#bf2424] text-xs font-bold text-white">
+                  B
+                </div>
               </div>
               <div className="flex items-center gap-3">
                 <div className="col-start gap-1">
