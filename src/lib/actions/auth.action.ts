@@ -162,24 +162,24 @@ export const loginGoogleAction = async (body: LoginGoogle) => {
   }
 };
 
-export const loginAppleAction = async () => {
+export const loginAppleAction = async (body: LoginGoogle) => {
   try {
-    // const rsp = await loginGoogleApi(body);
-    // if (!rsp.ok) {
-    //   return {
-    //     error: true,
-    //     message: rsp?.body?.message || "Something went wrong",
-    //   };
-    // }
-    // await setCookie({
-    //   tokens: rsp?.body?.tokens,
-    //   email: rsp?.body?.email,
-    //   fullname: rsp?.body?.fullname,
-    // });
-    // return {
-    //   error: false,
-    //   message: rsp?.body?.message || "Account verified successfully",
-    // };
+    const rsp = await loginGoogleApi(body);
+    if (!rsp.ok) {
+      return {
+        error: true,
+        message: rsp?.body?.message || "Something went wrong",
+      };
+    }
+    await setCookie({
+      tokens: rsp?.body?.tokens,
+      email: rsp?.body?.email,
+      fullname: rsp?.body?.fullname,
+    });
+    return {
+      error: false,
+      message: rsp?.body?.message || "Account verified successfully",
+    };
   } catch (error) {
     console.log(error);
 

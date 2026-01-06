@@ -119,7 +119,11 @@
 
       function getToNumber() {
         const params = new URLSearchParams(window.location.search);
-        return params.get("to");
+        const to = params.get("to");
+        if (to && !to.startsWith("+")) {
+          return "+" + to;
+        }
+        return to;
       }
 
       function notifyAppAndExit() {
@@ -195,7 +199,7 @@
           });
         } catch (err) {
           console.error("Setup Error:", err);
-          alert("Failed to start call");
+          alert("Failed to start call: " + err.message);
           notifyAppAndExit();
         }
       }

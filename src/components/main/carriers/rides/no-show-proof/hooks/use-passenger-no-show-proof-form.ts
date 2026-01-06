@@ -59,7 +59,7 @@ export const usePassengerNoShowProofForm = ({
       setValue("vehicle_name", data.carrier_vehicle_name);
       setValue("driver_license_id", data.carrier_code);
     }
-  }, [user, setValue, data]);
+  }, [user, setValue, data.carrier_vehicle_name, data.carrier_code]);
 
   const onSubmit = async (formValues: PassengerNoShowProofFormValues) => {
     if (
@@ -194,7 +194,8 @@ export const usePassengerNoShowProofForm = ({
 
 function dataURLtoBlob(dataURL: string): Blob {
   const arr = dataURL.split(",");
-  const mime = arr[0].match(/:(.*?);/)?.[1];
+  const mimeMatch = arr[0].match(/:(.*?);/);
+  const mime = mimeMatch ? mimeMatch[1] : "application/octet-stream";
   const bstr = atob(arr[1]);
   let n = bstr.length;
   const u8arr = new Uint8Array(n);

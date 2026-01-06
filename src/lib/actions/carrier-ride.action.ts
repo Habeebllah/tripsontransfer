@@ -3,10 +3,8 @@
 import { sendPassengerNoShowProofApi } from "@/services/apis/carrier-ride.api";
 
 export const sendPassengerNoShowProofAction = async (body: FormData) => {
-  console.log("🚀 ~ sendPassengerNoShowProofAction ~ body:", body);
   try {
     const rsp = await sendPassengerNoShowProofApi(body);
-    console.log("🚀 ~ sendPassengerNoShowProofAction ~ rsp:", rsp);
 
     if (!rsp.ok) {
       return {

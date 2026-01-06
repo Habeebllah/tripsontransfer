@@ -1,6 +1,7 @@
 import { useGoogleLogin } from "@react-oauth/google";
 import { appleAuthHelpers } from "react-apple-signin-auth";
-import { loginGoogleAction } from "@/lib/actions/auth.action";
+import { loginAppleAction, loginGoogleAction } from "@/lib/actions/auth.action";
+import { useState } from "react";
 
 interface UseSocialHooksProps {
   onSuccess?: (message: string) => void;
@@ -26,9 +27,12 @@ export const useSocialHooks = ({
   onSuccess,
   onError,
 }: UseSocialHooksProps = {}) => {
+  const [isSubmittingApple, setIsSubmittingApple] = useState(false);
+  const [isSubmittingGoogle, setIsSubmittingGoogle] = useState(false);
   const loginGoogle = useGoogleLogin({
     onSuccess: async (tokenResponse) => {
       try {
+        setIsSubmittingGoogle(true);
         const res = await fetch(
           "https://www.googleapis.com/oauth2/v3/userinfo",
           {
@@ -63,6 +67,8 @@ export const useSocialHooks = ({
           error,
         );
         onError?.("An unexpected error occurred during Google login.");
+      } finally {
+        setIsSubmittingGoogle(false);
       }
     },
     onError: (error) => {
@@ -82,19 +88,27 @@ export const useSocialHooks = ({
       },
       onSuccess: async (response: AppleSignInResponse) => {
         console.log("🚀 ~ loginApple ~ response:", response);
+        if (!response) return;
         try {
-          // const result = await loginAppleAction({
-          //   idToken: response.authorization.id_token,
-          //   user: response.user,
-          // });
-          // if (result.error) {
-          //   onError?.(result.message);
-          // } else {
-          //   onSuccess?.(result.message);
-          // }
+          setIsSubmittingApple(true);
+
+          const result = await loginAppleAction({
+            email: response.user?.email || "",
+            fullname:
+              `${response.user?.name.firstName} ${response.user?.name.lastName}` ||
+              "",
+            password: response.authorization.id_token,
+          });
+          if (result.error) {
+            onError?.(result.message);
+          } else {
+            onSuccess?.(result.message);
+          }
         } catch (error) {
           console.error("Failed to perform backend login with Apple:", error);
           onError?.("An unexpected error occurred during Apple login.");
+        } finally {
+          setIsSubmittingApple(false);
         }
       },
       onError: () => {
@@ -103,5 +117,5 @@ export const useSocialHooks = ({
     });
   };
 
-  return { loginGoogle, loginApple };
+  return { loginGoogle, loginApple, isSubmittingGoogle, isSubmittingApple };
 };
