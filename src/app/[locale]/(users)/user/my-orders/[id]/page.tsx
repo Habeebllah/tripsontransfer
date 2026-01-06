@@ -178,8 +178,10 @@ export default async function page({
                 <div className="w-full space-y-4 px-4 pb-5">
                   <div className="relative w-full">
                     <div className="flex-start gap-3">
-                      <div className="flex-center size-6 rounded-full bg-[#028b1e] text-xs font-bold text-white">
-                        A
+                      <div className="col-start gap-2">
+                        <div className="flex-center size-6 rounded-full bg-[#028b1e] text-xs font-bold text-white">
+                          A
+                        </div>
                       </div>
                       <div className="flex items-center gap-3">
                         <div className="col-start gap-1">
