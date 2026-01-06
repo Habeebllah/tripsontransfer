@@ -49,10 +49,10 @@ export default function PickUpModal({ data }: { data: TripPageOffer }) {
     <Dialog open={isOpen} onOpenChange={setIsOpen}>
       <div className="border-Grey-100 flex w-full flex-col items-start justify-start gap-4 rounded-xl border bg-white p-4 md:flex-row md:items-center md:justify-between">
         <div className="col-start max-w-[614px] gap-2">
-          <h2 className="text-Grey-900 text-xl font-medium md:text-2xl">
+          <h2 className="text-Grey-900 text-xl font-medium">
             Pickup Alert
           </h2>
-          <p className="text-Grey-400 text-sm font-normal md:text-base">
+          <p className="text-Grey-400 text-sm font-normal">
             Driver is at the pickup location. Please confirm to start the trip.
           </p>
         </div>

@@ -102,7 +102,6 @@ export class Api {
         errorBody = contentType?.includes("application/json")
           ? await response.json()
           : await response.text();
-        console.log("🚀 ~ Api ~ handleResponse ~ errorBody:", errorBody)
 
         // If the error body is HTML (common for 500/502 errors), replace it with a generic message
         if (typeof errorBody === "string" && errorBody.trim().startsWith("<")) {

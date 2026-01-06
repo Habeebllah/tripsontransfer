@@ -178,29 +178,29 @@ export default async function page({
                 <div className="w-full space-y-4 px-4 pb-5">
                   <div className="relative w-full">
                     <div className="flex-start gap-3">
-                      <div className="flex-center bg-[#028b1e] size-6 rounded-full text-xs font-bold text-white">
+                      <div className="flex-center size-6 rounded-full bg-[#028b1e] text-xs font-bold text-white">
                         A
                       </div>
                       <div className="flex items-center gap-3">
                         <div className="col-start gap-1">
                           <span className="text-Grey-400 text-sm">Pickup</span>
-                          <p className="max-w-[300px] md:text-base">
+                          <p className="max-w-[280px] text-sm">
                             {(pickup ?? pickup_address) || "N/A"}
                           </p>
                         </div>
                       </div>
                     </div>
                     {dropoff_date && dropoff_date.length > 0 ? (
-                      <div className="flex-start gap-3">
-                        <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
+                      <div className="flex-start ml-2 gap-3">
+                        <div className="bg-Aqua-300 relative h-20 w-0.5">
                           <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
                         </div>
-                        <div className="bg-Aqua-300 relative my-1 ml-2 h-20 w-0.5">
+                        <div className="bg-Aqua-300 relative h-20 w-0.5">
                           <DownIcon className="text-Aqua-300 absolute -top-2 -left-[7px] rotate-180" />
                         </div>
                       </div>
                     ) : (
-                      <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
+                      <div className="bg-Aqua-300 relative ml-2 h-20 w-0.5">
                         <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
                       </div>
                     )}
@@ -216,7 +216,7 @@ export default async function page({
                             <span className="text-Grey-400 text-sm">
                               Drop-off
                             </span>
-                            <p className="md:text-base">
+                            <p className="text-sm">
                               {(dropoff ?? dropoff_address) || "N/A"}
                             </p>
                           </div>
