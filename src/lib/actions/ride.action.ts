@@ -68,10 +68,8 @@ export const createRideHourlyRequestAction = async (
 };
 
 export const createRidesRequestAction = async (body: RidesRequestPayload) => {
-  console.log("🚀 ~ createRidesRequestAction ~ body:", body)
   try {
     const rsp = await createRidesRequestApi(body);
-    console.log("🚀 ~ createRidesRequestAction ~ rsp:", rsp)
 
     if (!rsp.ok) {
       return {
