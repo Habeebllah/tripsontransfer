@@ -4,7 +4,11 @@ import User from "/public/svgs/user.svg";
 import BookAction from "./actions/book-action";
 import EmptyUI from "@/components/ui/empty-ui/empty-ui";
 import { OFFER_FEATURE_MAP, VEHICLES_OFFERS } from "@/mocks/constants";
-import { isDeliveryTripOffer, isHourlyTripOffer, isTripOffer } from "@/helpers/ride";
+import {
+  isDeliveryTripOffer,
+  isHourlyTripOffer,
+  isTripOffer,
+} from "@/helpers/ride";
 
 export default function RenderingAvailableOffers({
   data,
@@ -12,7 +16,7 @@ export default function RenderingAvailableOffers({
   data: TripPageOffer;
 }) {
   const { offers, vehicle_category_details, currency } = data;
-  
+
   return (
     <div className="col-start w-full gap-4">
       {offers.length === 0 ? (
@@ -49,10 +53,10 @@ export default function RenderingAvailableOffers({
           return (
             <div
               key={offer.id}
-              className="border-Grey-50 text-Grey-900 grid w-full grid-cols-1 overflow-hidden rounded-2xl border md:grid-cols-2"
+              className="border-Grey-50 text-Grey-900 grid w-full grid-cols-1 overflow-hidden rounded-2xl border md:grid-cols-[1fr_250px]"
             >
-              <div className="flex flex-col items-start justify-start gap-4 md:flex-row">
-                <div className="bg-Grey-25 flex-center relative min-h-44 w-full md:min-h-32 md:w-[180px] md:py-12">
+              <div className="flex w-full flex-col items-start justify-start gap-4 md:flex-row">
+                <div className="bg-Grey-25 flex-center relative min-h-44 w-full md:min-h-32 md:w-[150px] md:py-12">
                   <Image
                     src={primaryPicture?.url ?? "/svgs/no-ride.svg"}
                     alt="car image"
@@ -63,10 +67,8 @@ export default function RenderingAvailableOffers({
                   <h3 className="text-sm font-semibold">
                     {vehicleName ?? "N/A"}
                   </h3>
-                  <div className="flex-start gap-2 text-sm font-bold flex-wrap">
-                    <h5 className="text-sm">
-                      {vehicle_category_details.name}
-                    </h5>
+                  <div className="flex-start flex-wrap gap-2 text-sm font-bold">
+                    <h5 className="text-sm">{vehicle_category_details.name}</h5>
                     <Image src={User} alt="passengers" />
                     <span>x {passengers}</span>
                     <Image src={BriefCase} alt="icon" />
@@ -89,8 +91,8 @@ export default function RenderingAvailableOffers({
                 </div>
               </div>
 
-              <div className="flex h-full w-full flex-col gap-6 px-4 pb-6 md:flex-row md:items-center md:justify-between md:pb-0">
-                <div className="flex w-full items-center justify-between gap-2 md:pr-6">
+              <div className="flex h-full w-full flex-col gap-4 px-4 pb-6 md:flex-row md:items-center md:justify-between md:pb-0">
+                <div className="flex w-full items-center justify-between gap-2">
                   <h4 className="text-Grey-90 text-base font-bold">
                     {currency} {offer.total_price}
                   </h4>
