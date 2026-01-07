@@ -138,12 +138,12 @@ export function RequestMapDisplay({ className, from, to }: MapDisplayProps) {
         />
         {originLocation && (
           <AdvancedMarker position={originLocation} title={"Pick-up point"}>
-            <Pin background={"#0d3bba"} borderColor={"#0d3bba"}  />
+            <Pin background={"#028b1e"} borderColor={"#028b1e"}  />
           </AdvancedMarker>
         )}
         {destinationLocation && (
           <AdvancedMarker position={destinationLocation} title={"Drop-off point"}>
-            <Pin background={"#14e067"} borderColor={"#14e067"} />
+            <Pin background={"#bf2424"} borderColor={"#bf2424"} />
           </AdvancedMarker>
         )}
       </Map>
