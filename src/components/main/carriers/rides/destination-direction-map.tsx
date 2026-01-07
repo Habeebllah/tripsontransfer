@@ -3,7 +3,13 @@
 import React, { useEffect, useState } from "react";
 import { Clock4, Loader2 } from "lucide-react";
 import BaseButton from "@/components/ui/buttons/base-button";
-import { Map, useMap, useMapsLibrary } from "@vis.gl/react-google-maps";
+import {
+  Map,
+  AdvancedMarker,
+  Pin,
+  useMap,
+  useMapsLibrary,
+} from "@vis.gl/react-google-maps";
 import DirectionHUD from "@/components/ui/widgets/map/direction-hud";
 import { showToast } from "@/lib/toast";
 import { completeTripRequestAction } from "@/lib/actions/ride-status.action";
@@ -41,6 +47,12 @@ export default function DestinationDirectionMap({
   const [hasArrived, setHasArrived] = useState(false);
   const [sheetCollapsed, setSheetCollapsed] = useState(false);
 
+  // Keep origin/destination positions for custom markers
+  const [originLocation, setOriginLocation] =
+    useState<google.maps.LatLng | null>(null);
+  const [destinationLocation, setDestinationLocation] =
+    useState<google.maps.LatLng | null>(null);
+
   /* ---------------- Init directions ---------------- */
   useEffect(() => {
     if (!routesLib) return;
@@ -48,7 +60,7 @@ export default function DestinationDirectionMap({
     setDirectionsService(new routesLib.DirectionsService());
     setDirectionsRenderer(
       new routesLib.DirectionsRenderer({
-        suppressMarkers: false,
+        suppressMarkers: true, // <- suppress default A/B markers
         polylineOptions: { strokeWeight: 5 },
       }),
     );
@@ -72,19 +84,25 @@ export default function DestinationDirectionMap({
         directionsRenderer.setDirections(res);
         directionsRenderer.setRouteIndex(0);
 
-        // Fit camera to route
-        const bounds = new google.maps.LatLngBounds();
-        res.routes[0].legs[0].steps.forEach((step) => {
-          bounds.extend(step.start_location);
-          bounds.extend(step.end_location);
-        });
+        const leg = res.routes[0]?.legs[0];
+        if (leg) {
+          setOriginLocation(leg.start_location);
+          setDestinationLocation(leg.end_location);
 
-        map.fitBounds(bounds, {
-          top: 100,
-          bottom: 320,
-          left: 50,
-          right: 50,
-        });
+          // Fit camera to route
+          const bounds = new google.maps.LatLngBounds();
+          leg.steps.forEach((step) => {
+            bounds.extend(step.start_location);
+            bounds.extend(step.end_location);
+          });
+
+          map.fitBounds(bounds, {
+            top: 100,
+            bottom: 320,
+            left: 50,
+            right: 50,
+          });
+        }
       });
   }, [directionsService, directionsRenderer, map, from, to]);
 
@@ -135,6 +153,28 @@ export default function DestinationDirectionMap({
         fullscreenControl={false}
         reuseMaps
       >
+        {/* Custom A marker */}
+        {originLocation && (
+          <AdvancedMarker position={originLocation} title="Pick-up point">
+            <Pin
+              background="#028b1e"
+              borderColor="#028b1e"
+              glyphColor="#ffffff"
+            />
+          </AdvancedMarker>
+        )}
+
+        {/* Custom B marker */}
+        {destinationLocation && (
+          <AdvancedMarker position={destinationLocation} title="Drop-off point">
+            <Pin
+              background="#bf2424"
+              borderColor="#bf2424"
+              glyphColor="#ffffff"
+            />
+          </AdvancedMarker>
+        )}
+
         {!sheetCollapsed && (
           <DirectionHUD route={routes[activeRouteIndex]} from={from} to={to} />
         )}
