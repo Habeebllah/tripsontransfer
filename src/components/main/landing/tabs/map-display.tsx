@@ -9,7 +9,7 @@ import {
   MapCameraProps,
   MapCameraChangedEvent,
 } from "@vis.gl/react-google-maps";
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { useBooking } from "@/context/booking-context";
 
 type MapDisplayProps = {
@@ -35,10 +35,18 @@ const DirectionsRendererComponent = ({
   const [selectedRouteIndex, setSelectedRouteIndex] = useState(0);
   const { setDistance, setDuration } = useBooking();
 
+  // Keep marker references so they can be cleaned up
+  const startMarkerRef = useRef<google.maps.Marker | null>(null);
+  const endMarkerRef = useRef<google.maps.Marker | null>(null);
+
   useEffect(() => {
     if (!directionsService || !directionsRenderer || !map) return;
 
-    if (from && to && from.trim() !== "" && to.trim() !== "") {
+    // Remove old markers
+    startMarkerRef.current?.setMap(null);
+    endMarkerRef.current?.setMap(null);
+
+    if (from && to && from.trim() && to.trim()) {
       directionsService
         .route({
           origin: from,
@@ -47,24 +55,57 @@ const DirectionsRendererComponent = ({
           provideRouteAlternatives: true,
         })
         .then((response) => {
+          const route = response.routes[0];
+          const leg = route.legs[0];
+
           setRoutes(response.routes);
           directionsRenderer.setMap(map);
           directionsRenderer.setDirections(response);
-          setDistance(response.routes[0].legs[0].distance?.text || "");
-          setDuration(response.routes[0].legs[0].duration?.text ?? "");
+
+          // A marker (green)
+          startMarkerRef.current = new google.maps.Marker({
+            position: leg.start_location,
+            map,
+            label: "A",
+            icon: {
+              path: google.maps.SymbolPath.CIRCLE,
+              scale: 10,
+              fillColor: "#028b1e",
+              fillOpacity: 1,
+              strokeColor: "#ffffff",
+              strokeWeight: 2,
+            },
+          });
+
+          // B marker (red)
+          endMarkerRef.current = new google.maps.Marker({
+            position: leg.end_location,
+            map,
+            label: "B",
+            icon: {
+              path: google.maps.SymbolPath.CIRCLE,
+              scale: 10,
+              fillColor: "#bf2424",
+              fillOpacity: 1,
+              strokeColor: "#ffffff",
+              strokeWeight: 2,
+            },
+          });
+
+          setDistance(leg.distance?.text || "");
+          setDuration(leg.duration?.text ?? "");
         })
         .catch(() => {
-          // console.error("Directions request failed:", error);
           directionsRenderer.setDirections(null);
           setRoutes([]);
-          setDistance(""); // Clear distance on error
-          setDuration(""); // Clear duration on error
+          setDistance("");
+          setDuration("");
         });
     } else {
       directionsRenderer.setDirections(null);
       setRoutes([]);
-      setDistance(""); // Clear distance if origin/destination are empty
-      setDuration(""); // Clear duration on error
+      setDistance("");
+      setDuration("");
     }
   }, [
     directionsService,
@@ -125,22 +166,31 @@ const DirectionsRendererComponent = ({
 export function MapDisplay({ className, from, to }: MapDisplayProps) {
   const map = useMap();
   const routesLib = useMapsLibrary("routes");
+
   const [directionsService, setDirectionsService] =
     useState<google.maps.DirectionsService | null>(null);
+
   const [directionsRenderer, setDirectionsRenderer] =
     useState<google.maps.DirectionsRenderer | null>(null);
+
   const [cameraProps, setCameraProps] =
     useState<MapCameraProps>(INITIAL_CAMERA);
+
   const handleCameraChange = useCallback(
     (ev: MapCameraChangedEvent) => setCameraProps(ev.detail),
     [],
   );
 
-  // Initialize DirectionsService and DirectionsRenderer
   useEffect(() => {
     if (!routesLib) return;
+
     setDirectionsService(new routesLib.DirectionsService());
-    setDirectionsRenderer(new routesLib.DirectionsRenderer());
+
+    setDirectionsRenderer(
+      new routesLib.DirectionsRenderer({
+        suppressMarkers: true,
+      }),
+    );
   }, [routesLib]);
 
   return (
@@ -155,7 +205,7 @@ export function MapDisplay({ className, from, to }: MapDisplayProps) {
         onCameraChanged={handleCameraChange}
         mapId={process.env.NEXT_PUBLIC_GOOGLE_MAPS_MAPID}
         fullscreenControl={false}
-        reuseMaps={true}
+        reuseMaps
       >
         <DirectionsRendererComponent
           directionsService={directionsService}

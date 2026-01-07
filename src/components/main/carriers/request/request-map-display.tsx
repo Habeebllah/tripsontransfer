@@ -38,7 +38,7 @@ const DirectionsRendererComponent = ({
   ) => void;
 }) => {
   const [routes, setRoutes] = useState<google.maps.DirectionsRoute[]>([]);
-  console.log("🚀 ~ DirectionsRendererComponent ~ routes:", routes)
+  console.log("🚀 ~ DirectionsRendererComponent ~ routes:", routes);
 
   useEffect(() => {
     if (!directionsService || !directionsRenderer || !map) return;
@@ -73,7 +73,14 @@ const DirectionsRendererComponent = ({
       setRoutes([]);
       onLocationsChanged(null, null);
     }
-  }, [directionsService, directionsRenderer, map, from, to, onLocationsChanged]);
+  }, [
+    directionsService,
+    directionsRenderer,
+    map,
+    from,
+    to,
+    onLocationsChanged,
+  ]);
 
   return null;
 };
@@ -138,12 +145,23 @@ export function RequestMapDisplay({ className, from, to }: MapDisplayProps) {
         />
         {originLocation && (
           <AdvancedMarker position={originLocation} title={"Pick-up point"}>
-            <Pin background={"#028b1e"} borderColor={"#028b1e"}  />
+            <Pin
+              background={"#028b1e"}
+              borderColor={"#028b1e"}
+              glyphColor="#ffffff"
+            />
           </AdvancedMarker>
         )}
         {destinationLocation && (
-          <AdvancedMarker position={destinationLocation} title={"Drop-off point"}>
-            <Pin background={"#bf2424"} borderColor={"#bf2424"} />
+          <AdvancedMarker
+            position={destinationLocation}
+            title={"Drop-off point"}
+          >
+            <Pin
+              background={"#bf2424"}
+              borderColor={"#bf2424"}
+              glyphColor="#ffffff"
+            />
           </AdvancedMarker>
         )}
       </Map>
