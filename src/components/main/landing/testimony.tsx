@@ -91,7 +91,7 @@ export default function Testimony() {
             place: string;
           }) => {
             return (
-              <div className="col-start mb-9 w-[95%] gap-6 rounded-xl border border-white bg-[#DDDDDD3D] p-5">
+              <div className="col-start mb-9 w-[95%] gap-6 rounded-xl border border-white bg-[#21c462] text-white p-5">
                 <p className="text-base font-medium">{info.text}</p>
                 <div className="flex-start gap-4">
                   <GetUserName fullName={info.name} className="size-10" />
