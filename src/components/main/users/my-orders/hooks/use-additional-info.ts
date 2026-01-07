@@ -10,9 +10,7 @@ import {
   createRideHourlyRequestAction,
 } from "@/lib/actions/ride.action";
 import { handleSuccess } from "@/helpers/status";
-import {
-  getDistanceUnit,
-} from "./use-distance-conversion";
+import { getDistanceUnit } from "./use-distance-conversion";
 import { useAuthentication } from "@/context/authenticaion-context";
 import { useApplication } from "@/context/application-context";
 
@@ -111,7 +109,8 @@ export default function useAdditionalInfo({
           flight_number: data.flightNumber || "",
           name_to_hold: data.nameOnSign || "",
           comment: data.additionalComment || "",
-          distance: parseFloat(distance).toFixed(2).toString() || "",
+          distance:
+            parseFloat(distance.replace(/,/g, "")).toFixed(2).toString() || "",
           estimated_time: duration,
           distance_unit: getDistanceUnit(distance) || "km",
           currency: currency.code as CurrencyCode,
@@ -161,7 +160,8 @@ export default function useAdditionalInfo({
           flight_number: data.flightNumber || "",
           name_to_hold: data.nameOnSign || "",
           comment: data.additionalComment || "",
-          distance: parseFloat(distance).toFixed(2).toString() || "",
+          distance:
+            parseFloat(distance.replace(/,/g, "")).toFixed(2).toString() || "",
           estimated_time: duration,
           distance_unit: getDistanceUnit(distance) || "km",
           currency: currency.code as CurrencyCode,

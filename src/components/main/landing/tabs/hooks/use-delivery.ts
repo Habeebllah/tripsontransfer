@@ -93,7 +93,10 @@ export default function useDelivery() {
         time: pickupTime,
         comment: data.comment ?? "",
         package_type: data.packageType,
-        distance: parseFloat(distance).toFixed(2).toString() || "",
+        distance:
+          parseFloat(distance.replace(/,/g, ""))
+            .toFixed(2)
+            .toString() || "",
         estimated_time: duration,
         distance_unit: getDistanceUnit(distance) || "km",
         currency: currency.code as CurrencyCode,
