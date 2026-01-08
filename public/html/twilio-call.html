@@ -3,14 +3,15 @@
   <head>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Calling</title>
-    <script src="/js/twilio.min.js" defer></script>
+
+    <!-- Self-hosted Twilio Voice SDK -->
+    <script src="/js/twilio.min.js"></script>
 
     <style>
       * {
         box-sizing: border-box;
-        font-family:
-          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
-          Arial, sans-serif;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Helvetica, Arial, sans-serif;
       }
 
       body {
@@ -100,19 +101,11 @@
     </div>
 
     <script>
-      let device;
-      let call;
+      let device = null;
+      let call = null;
 
-      function getToNumber() {
-        const params = new URLSearchParams(window.location.search);
-        const to = params.get("to");
-        if (to && !to.startsWith("+")) return "+" + to;
-        return to;
-      }
-
-      function getUserType() {
-        const params = new URLSearchParams(window.location.search);
-        return params.get("type");
+      function getParam(name) {
+        return new URLSearchParams(window.location.search).get(name);
       }
 
       function notifyAppAndExit() {
@@ -122,11 +115,11 @@
       }
 
       function setupUI() {
-        const userType = getUserType();
-        const nameEl = document.querySelector(".name");
-        const avatarEl = document.querySelector(".avatar");
+        const type = getParam("type");
+        const nameEl = document.getElementById("name");
+        const avatarEl = document.getElementById("avatar");
 
-        if (userType === "carrier") {
+        if (type === "carrier") {
           nameEl.innerText = "Calling Driver";
           avatarEl.textContent = "🚚";
         } else {
@@ -136,38 +129,44 @@
       }
 
       async function startCall() {
-        const toNumber = getToNumber();
-        if (!toNumber) {
+        const to = getParam("to");
+        if (!to) {
           alert("Missing phone number");
           notifyAppAndExit();
           return;
         }
 
-        // Wait until Twilio SDK is loaded
-        if (!window.Twilio || !window.Twilio.Device) {
-          setTimeout(startCall, 100); // retry until loaded
-          return;
-        }
-
         try {
-          // Fetch access token from your Next.js API
+          // 1. Fetch token
           const res = await fetch("/api/voice/token", { method: "POST" });
-          if (!res.ok) throw new Error("Failed to fetch token: " + res.status);
+          if (!res.ok) {
+            throw new Error("Failed to fetch token");
+          }
+
           const { token } = await res.json();
 
+          // 2. Create device
           device = new Twilio.Device(token, {
             codecPreferences: ["opus", "pcmu"],
             enableRingingState: true,
           });
 
-          device.on("ready", () => {
-            document.getElementById("status").innerText = "Calling…";
-            call = device.connect({ params: { To: toNumber } });
+          // 3. Event listeners
+          device.on("registering", () => {
+            console.log("Registering device...");
           });
 
-          device.on("connect", () => {
-            document.getElementById("status").innerText = "In Call";
-            document.querySelector(".avatar").classList.remove("pulse");
+          device.on("registered", () => {
+            document.getElementById("status").innerText = "Calling…";
+
+            call = device.connect({
+              params: { To: to.startsWith("+") ? to : "+" + to },
+            });
+          });
+
+          device.on("error", (error) => {
+            alert("Twilio error: " + error.message);
+            notifyAppAndExit();
           });
 
           device.on("disconnect", () => {
@@ -175,23 +174,24 @@
             setTimeout(notifyAppAndExit, 600);
           });
 
-          device.on("error", (err) => {
-            alert("Twilio error: " + err.message);
-            notifyAppAndExit();
-          });
-        } catch (err) {
-          console.error("Setup Error:", err);
-          alert("Failed to start call: " + err.message);
+          // 4. 🔑 REQUIRED STEP
+          await device.register();
+        } catch (error) {
+          console.error("Call setup failed:", error);
+          alert("Failed to start call: " + error.message);
           notifyAppAndExit();
         }
       }
 
       function hangup() {
-        if (call) call.disconnect();
-        else notifyAppAndExit();
+        if (call) {
+          call.disconnect();
+        } else if (device) {
+          device.destroy();
+        }
+        notifyAppAndExit();
       }
 
-      // Initialize UI and start call
       setupUI();
       startCall();
     </script>
