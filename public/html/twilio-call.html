@@ -3,8 +3,7 @@
   <head>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Calling</title>
-
-    <script src="https://sdk.twilio.com/js/voice/releases/2.8.0/twilio.min.js"></script>
+    <script src="/js/twilio.min.js" defer></script>
 
     <style>
       * {
@@ -69,15 +68,6 @@
         font-size: 28px;
         color: white;
         cursor: pointer;
-        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
-        transition:
-          transform 0.15s ease,
-          background 0.15s ease;
-      }
-
-      .hangup:active {
-        transform: scale(0.95);
-        background: #dc2626;
       }
 
       .pulse {
@@ -87,15 +77,12 @@
       @keyframes pulse {
         0% {
           transform: scale(1);
-          opacity: 1;
         }
         50% {
           transform: scale(1.05);
-          opacity: 0.8;
         }
         100% {
           transform: scale(1);
-          opacity: 1;
         }
       }
     </style>
@@ -103,9 +90,8 @@
 
   <body>
     <div class="call-container">
-      <div class="avatar pulse">📞</div>
-
-      <div class="name">Calling Driver</div>
+      <div class="avatar pulse" id="avatar">📞</div>
+      <div class="name" id="name">Calling…</div>
       <div class="status" id="status">Connecting…</div>
 
       <div class="controls">
@@ -120,10 +106,13 @@
       function getToNumber() {
         const params = new URLSearchParams(window.location.search);
         const to = params.get("to");
-        if (to && !to.startsWith("+")) {
-          return "+" + to;
-        }
+        if (to && !to.startsWith("+")) return "+" + to;
         return to;
+      }
+
+      function getUserType() {
+        const params = new URLSearchParams(window.location.search);
+        return params.get("type");
       }
 
       function notifyAppAndExit() {
@@ -132,42 +121,37 @@
         }
       }
 
-      function getUserType() {
-        const params = new URLSearchParams(window.location.search);
-        return params.get("type");
-      }
+      function setupUI() {
+        const userType = getUserType();
+        const nameEl = document.querySelector(".name");
+        const avatarEl = document.querySelector(".avatar");
 
-      const userType = getUserType();
-
-      if (userType === "carrier") {
-        document.querySelector(".name").innerText = "Calling Driver";
-      } else {
-        document.querySelector(".name").innerText = "Calling Passenger";
-      }
-
-      const avatar = document.querySelector(".avatar");
-
-      if (userType === "carrier") {
-        avatar.textContent = "🚚";
-      } else {
-        avatar.textContent = "🧍";
+        if (userType === "carrier") {
+          nameEl.innerText = "Calling Driver";
+          avatarEl.textContent = "🚚";
+        } else {
+          nameEl.innerText = "Calling Passenger";
+          avatarEl.textContent = "🧍";
+        }
       }
 
       async function startCall() {
         const toNumber = getToNumber();
-
         if (!toNumber) {
           alert("Missing phone number");
           notifyAppAndExit();
           return;
         }
 
-        try {
-          // The API route is defined as POST, so we must specify the method
-          const res = await fetch("https://gettranzport.com/api/voice/token", {
-            method: "POST",
-          });
+        // Wait until Twilio SDK is loaded
+        if (!window.Twilio || !window.Twilio.Device) {
+          setTimeout(startCall, 100); // retry until loaded
+          return;
+        }
 
+        try {
+          // Fetch access token from your Next.js API
+          const res = await fetch("/api/voice/token", { method: "POST" });
           if (!res.ok) throw new Error("Failed to fetch token: " + res.status);
           const { token } = await res.json();
 
@@ -178,9 +162,7 @@
 
           device.on("ready", () => {
             document.getElementById("status").innerText = "Calling…";
-            call = device.connect({
-              params: { To: toNumber },
-            });
+            call = device.connect({ params: { To: toNumber } });
           });
 
           device.on("connect", () => {
@@ -205,13 +187,12 @@
       }
 
       function hangup() {
-        if (call) {
-          call.disconnect();
-        } else {
-          notifyAppAndExit();
-        }
+        if (call) call.disconnect();
+        else notifyAppAndExit();
       }
 
+      // Initialize UI and start call
+      setupUI();
       startCall();
     </script>
   </body>

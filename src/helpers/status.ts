@@ -22,11 +22,14 @@ export const StatusColorsMap = {
   cancelled: "bg-Red-0 border border-Red-0 text-Red-100",
   withdrawn: "bg-Red-0 border border-Red-0 text-Red-100",
   dispute: "bg-Red-0 border border-Red-0 text-Red-100",
+  failed: "bg-Red-0 border border-Red-0 text-Red-100",
   confirmed: "bg-[#DBEAFE] border border-[#DBEAFE] text-[#1447E6]",
   upcoming: "bg-[#DBEAFE] border border-[#DBEAFE] text-[#1447E6]",
   in_progress: "bg-Yellow-0 border border-Yellow-50 text-Yellow-100",
+  processing: "bg-Yellow-0 border border-Yellow-50 text-Yellow-100",
   pending: "bg-Yellow-0 border border-Yellow-50 text-Yellow-100",
   completed: "bg-Primary-0 border border-Primary-300 text-Primary-900",
+  paid: "bg-Primary-0 border border-Primary-300 text-Primary-900",
   accepted: "bg-Primary-0 border border-Primary-300 text-Primary-900",
 };
 
