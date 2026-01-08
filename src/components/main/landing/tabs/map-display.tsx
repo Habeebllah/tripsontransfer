@@ -8,8 +8,10 @@ import {
   useMap,
   MapCameraProps,
   MapCameraChangedEvent,
+  AdvancedMarker,
+  Pin,
 } from "@vis.gl/react-google-maps";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { useBooking } from "@/context/booking-context";
 
 type MapDisplayProps = {
@@ -24,27 +26,24 @@ const DirectionsRendererComponent = ({
   map,
   from,
   to,
+  onLocationsChanged,
 }: {
   directionsService: google.maps.DirectionsService | null;
   directionsRenderer: google.maps.DirectionsRenderer | null;
   map: google.maps.Map | null;
   from?: string;
   to?: string;
+  onLocationsChanged: (
+    start: google.maps.LatLng | null,
+    end: google.maps.LatLng | null,
+  ) => void;
 }) => {
   const [routes, setRoutes] = useState<google.maps.DirectionsRoute[]>([]);
-  const [selectedRouteIndex, setSelectedRouteIndex] = useState(0);
+  console.log("🚀 ~ DirectionsRendererComponent ~ routes:", routes)
   const { setDistance, setDuration } = useBooking();
-
-  // Keep marker references so they can be cleaned up
-  const startMarkerRef = useRef<google.maps.Marker | null>(null);
-  const endMarkerRef = useRef<google.maps.Marker | null>(null);
 
   useEffect(() => {
     if (!directionsService || !directionsRenderer || !map) return;
-
-    // Remove old markers
-    startMarkerRef.current?.setMap(null);
-    endMarkerRef.current?.setMap(null);
 
     if (from && to && from.trim() && to.trim()) {
       directionsService
@@ -55,55 +54,28 @@ const DirectionsRendererComponent = ({
           provideRouteAlternatives: true,
         })
         .then((response) => {
-          const route = response.routes[0];
-          const leg = route.legs[0];
+          const leg = response.routes[0]?.legs[0];
+          if (!leg) return;
 
           setRoutes(response.routes);
           directionsRenderer.setMap(map);
           directionsRenderer.setDirections(response);
 
-          // A marker (green)
-          startMarkerRef.current = new google.maps.Marker({
-            position: leg.start_location,
-            map,
-            label: "A",
-            icon: {
-              path: google.maps.SymbolPath.CIRCLE,
-              scale: 10,
-              fillColor: "#028b1e",
-              fillOpacity: 1,
-              strokeColor: "#ffffff",
-              strokeWeight: 2,
-            },
-          });
-
-          // B marker (red)
-          endMarkerRef.current = new google.maps.Marker({
-            position: leg.end_location,
-            map,
-            label: "B",
-            icon: {
-              path: google.maps.SymbolPath.CIRCLE,
-              scale: 10,
-              fillColor: "#bf2424",
-              fillOpacity: 1,
-              strokeColor: "#ffffff",
-              strokeWeight: 2,
-            },
-          });
-
+          onLocationsChanged(leg.start_location, leg.end_location);
           setDistance(leg.distance?.text || "");
           setDuration(leg.duration?.text ?? "");
         })
         .catch(() => {
           directionsRenderer.setDirections(null);
           setRoutes([]);
+          onLocationsChanged(null, null);
           setDistance("");
           setDuration("");
         });
     } else {
       directionsRenderer.setDirections(null);
       setRoutes([]);
+      onLocationsChanged(null, null);
       setDistance("");
       setDuration("");
     }
@@ -113,54 +85,12 @@ const DirectionsRendererComponent = ({
     map,
     from,
     to,
+    onLocationsChanged,
     setDistance,
     setDuration,
   ]);
 
-  const handleRouteChange = (index: number) => {
-    if (!directionsRenderer || !routes[index]) return;
-
-    setSelectedRouteIndex(index);
-    directionsRenderer.setRouteIndex(index);
-
-    setDistance(routes[index].legs[0].distance?.text ?? "");
-  };
-
-  if (!routes.length) return null;
-
-  return (
-    <div className="absolute top-3 right-3 z-10 hidden w-64 rounded-lg bg-white shadow-lg md:block">
-      <div className="border-b px-3 py-2 text-sm font-semibold">
-        Choose Route
-      </div>
-
-      <div className="max-h-48 overflow-y-auto">
-        {routes.map((route, index) => {
-          const leg = route.legs[0];
-
-          return (
-            <button
-              key={index}
-              onClick={() => handleRouteChange(index)}
-              className={cn(
-                "flex w-full flex-col gap-1 px-3 py-2 text-left text-sm hover:bg-gray-100",
-                selectedRouteIndex === index &&
-                  "bg-blue-50 ring-1 ring-blue-400",
-              )}
-            >
-              <span className="font-medium">
-                {index === 0 ? "Fastest Route" : `Alternative ${index}`}
-              </span>
-
-              <span className="text-xs text-gray-600">
-                {leg.duration?.text} • {leg.distance?.text}
-              </span>
-            </button>
-          );
-        })}
-      </div>
-    </div>
-  );
+  return null;
 };
 
 export function MapDisplay({ className, from, to }: MapDisplayProps) {
@@ -169,27 +99,35 @@ export function MapDisplay({ className, from, to }: MapDisplayProps) {
 
   const [directionsService, setDirectionsService] =
     useState<google.maps.DirectionsService | null>(null);
-
   const [directionsRenderer, setDirectionsRenderer] =
     useState<google.maps.DirectionsRenderer | null>(null);
-
   const [cameraProps, setCameraProps] =
     useState<MapCameraProps>(INITIAL_CAMERA);
+  const [originLocation, setOriginLocation] =
+    useState<google.maps.LatLng | null>(null);
+  const [destinationLocation, setDestinationLocation] =
+    useState<google.maps.LatLng | null>(null);
+
+  const handleLocationsChanged = useCallback(
+    (start: google.maps.LatLng | null, end: google.maps.LatLng | null) => {
+      setOriginLocation(start);
+      setDestinationLocation(end);
+    },
+    [],
+  );
 
   const handleCameraChange = useCallback(
     (ev: MapCameraChangedEvent) => setCameraProps(ev.detail),
     [],
   );
 
+  // Initialize DirectionsService and DirectionsRenderer
   useEffect(() => {
     if (!routesLib) return;
 
     setDirectionsService(new routesLib.DirectionsService());
-
     setDirectionsRenderer(
-      new routesLib.DirectionsRenderer({
-        suppressMarkers: true,
-      }),
+      new routesLib.DirectionsRenderer({ suppressMarkers: true }),
     );
   }, [routesLib]);
 
@@ -213,7 +151,30 @@ export function MapDisplay({ className, from, to }: MapDisplayProps) {
           map={map}
           from={from}
           to={to}
+          onLocationsChanged={handleLocationsChanged}
         />
+
+        {/* Origin marker */}
+        {originLocation && (
+          <AdvancedMarker position={originLocation} title="Pick-up point">
+            <Pin
+              background="#028b1e"
+              borderColor="#028b1e"
+              glyphColor="#ffffff"
+            />
+          </AdvancedMarker>
+        )}
+
+        {/* Destination marker */}
+        {destinationLocation && (
+          <AdvancedMarker position={destinationLocation} title="Drop-off point">
+            <Pin
+              background="#bf2424"
+              borderColor="#bf2424"
+              glyphColor="#ffffff"
+            />
+          </AdvancedMarker>
+        )}
       </Map>
     </div>
   );
