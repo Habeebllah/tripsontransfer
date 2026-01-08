@@ -10,8 +10,9 @@
     <style>
       * {
         box-sizing: border-box;
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-          Helvetica, Arial, sans-serif;
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+          Arial, sans-serif;
       }
 
       body {
@@ -75,6 +76,11 @@
         animation: pulse 1.6s infinite;
       }
 
+      .hangup:disabled {
+        background: #a3a3a3;
+        cursor: not-allowed;
+      }
+
       @keyframes pulse {
         0% {
           transform: scale(1);
@@ -93,10 +99,10 @@
     <div class="call-container">
       <div class="avatar pulse" id="avatar">📞</div>
       <div class="name" id="name">Calling…</div>
-      <div class="status" id="status">Connecting…</div>
+      <div class="status" id="status">Initializing…</div>
 
       <div class="controls">
-        <button class="hangup" onclick="hangup()">✕</button>
+        <button id="hangupBtn" class="hangup" onclick="hangup()">✕</button>
       </div>
     </div>
 
@@ -104,8 +110,17 @@
       let device = null;
       let call = null;
 
+      const statusEl = document.getElementById("status");
+      const avatarEl = document.getElementById("avatar");
+      const nameEl = document.getElementById("name");
+      const hangupBtn = document.getElementById("hangupBtn");
+
       function getParam(name) {
         return new URLSearchParams(window.location.search).get(name);
+      }
+
+      function setStatus(text) {
+        statusEl.innerText = text;
       }
 
       function notifyAppAndExit() {
@@ -116,9 +131,6 @@
 
       function setupUI() {
         const type = getParam("type");
-        const nameEl = document.getElementById("name");
-        const avatarEl = document.getElementById("avatar");
-
         if (type === "carrier") {
           nameEl.innerText = "Calling Driver";
           avatarEl.textContent = "🚚";
@@ -137,59 +149,86 @@
         }
 
         try {
-          // 1. Fetch token
-          const res = await fetch("/api/voice/token", { method: "POST" });
-          if (!res.ok) {
-            throw new Error("Failed to fetch token");
-          }
+          setStatus("Fetching secure connection…");
 
+          const res = await fetch("/api/voice/token", { method: "POST" });
+          if (!res.ok) throw new Error("Token request failed");
           const { token } = await res.json();
 
-          // 2. Create device
+          setStatus("Preparing call…");
+
           device = new Twilio.Device(token, {
             codecPreferences: ["opus", "pcmu"],
             enableRingingState: true,
           });
 
-          // 3. Event listeners
-          device.on("registering", () => {
-            console.log("Registering device...");
-          });
+          // Device lifecycle
+          device.on("registering", () =>
+            setStatus("Connecting to call service…"),
+          );
 
           device.on("registered", () => {
-            document.getElementById("status").innerText = "Calling…";
+            setStatus("Calling…");
+
+            // Enable hangup button now that device is ready
+            hangupBtn.disabled = false;
 
             call = device.connect({
               params: { To: to.startsWith("+") ? to : "+" + to },
             });
+
+            call.on("ringing", () => setStatus("Ringing…"));
+            call.on("accept", () => {
+              setStatus("In Call");
+              avatarEl.classList.remove("pulse");
+            });
+            call.on("disconnect", () => {
+              setStatus("Call ended");
+              avatarEl.classList.remove("pulse");
+              call = null;
+              hangupBtn.disabled = true;
+              setTimeout(notifyAppAndExit, 800);
+            });
+            call.on("error", (err) => {
+              console.error("Call error:", err);
+              setStatus("Call failed");
+              call = null;
+              hangupBtn.disabled = true;
+              setTimeout(notifyAppAndExit, 1200);
+            });
           });
 
           device.on("error", (error) => {
-            alert("Twilio error: " + error.message);
-            notifyAppAndExit();
+            console.error("Device error:", error);
+            setStatus("Call failed");
+            hangupBtn.disabled = true;
+            setTimeout(notifyAppAndExit, 1200);
           });
 
-          device.on("disconnect", () => {
-            document.getElementById("status").innerText = "Call Ended";
-            setTimeout(notifyAppAndExit, 600);
-          });
-
-          // 4. 🔑 REQUIRED STEP
           await device.register();
         } catch (error) {
-          console.error("Call setup failed:", error);
-          alert("Failed to start call: " + error.message);
-          notifyAppAndExit();
+          console.error("Call setup error:", error);
+          setStatus("Unable to start call");
+          hangupBtn.disabled = true;
+          setTimeout(notifyAppAndExit, 1200);
         }
       }
 
       function hangup() {
-        if (call) {
-          call.disconnect();
-        } else if (device) {
-          device.destroy();
+        try {
+          if (call && typeof call.disconnect === "function") {
+            call.disconnect();
+            call = null;
+          } else if (device) {
+            device.destroy();
+            device = null;
+          }
+        } catch (e) {
+          console.warn("Hangup error:", e);
+        } finally {
+          hangupBtn.disabled = true;
+          notifyAppAndExit();
         }
-        notifyAppAndExit();
       }
 
       setupUI();
