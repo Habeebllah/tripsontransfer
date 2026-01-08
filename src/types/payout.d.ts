@@ -1,6 +1,5 @@
 type CreatePayoutPayload = {
   payout_method: "paypal" | "payoneer";
-  payout_account: string;
   currency: CurrencyCode;
   earnings_ids?: number[];
 };
@@ -101,4 +100,29 @@ type PayoutSummary = {
   completed_payouts: string;
   pending_payouts_count: number;
   completed_payouts_count: number;
+};
+
+type PaypalPayoutData = {
+  paypal_email?: string;
+  paypal_verified: boolean;
+  paypal_updated_at?: string;
+  payoneer_account?: string;
+  payoneer_verified: boolean;
+  payoneer_updated_at?: string;
+  has_paypal: boolean;
+  has_payoneer: boolean;
+  created_at: string;
+  updated_at: string;
+};
+
+type PayoutPaymentResponse = {
+  data: PaypalPayoutData;
+};
+
+type AddPayoneerAccountPayload = {
+  payoneer_account: string;
+};
+
+type AddPaypalAccountPayload = {
+  paypal_email: string;
 };
