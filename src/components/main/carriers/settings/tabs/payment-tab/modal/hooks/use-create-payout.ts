@@ -2,10 +2,13 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { showToast } from "@/lib/toast";
 import { PayoutSchema, PayoutInput } from "../schema";
-import { handleSuccess } from "@/helpers/status";
-import { createPayoutAction } from "@/lib/actions/payout.action";
-
+import {
+  createPaypayPaymentMethodAction,
+  createPayoneerPaymentMethodAction,
+} from "@/lib/actions/payout.action";
+import { useRouter } from "next/navigation";
 export default function useCreatePayout({ onClose }: { onClose: () => void }) {
+  const { refresh } = useRouter();
   const { register, handleSubmit, formState, reset, control, setValue, watch } =
     useForm<PayoutInput>({
       resolver: zodResolver(PayoutSchema),
@@ -19,22 +22,56 @@ export default function useCreatePayout({ onClose }: { onClose: () => void }) {
 
   const onSubmit = async (data: PayoutInput) => {
     try {
-      const payload: CreatePayoutPayload = {
-        payout_method: data.payout_method,
-        payout_account: data.payout_account,
-        currency: data.currency as CurrencyCode,
-        earnings_ids: data.earnings_ids,
-      };
+      let response;
 
-      const response = await createPayoutAction(payload);
+      if (data.payout_method === "paypal") {
+        const payload: AddPaypalAccountPayload = {
+          paypal_email: data.payout_account,
+        };
+        response = await createPaypayPaymentMethodAction(payload);
 
-      if (response?.error) {
-        showToast(response.message || "Failed to create payout", "error");
+        if (response?.error) {
+          showToast(
+            response.message || "Failed to save PayPal details",
+            "error",
+          );
+          return;
+        }
+        showToast(
+          response.message || "PayPal details saved successfully!",
+          "success",
+        );
+      } else if (data.payout_method === "payoneer") {
+        const payload: AddPayoneerAccountPayload = {
+          payoneer_account: data.payout_account,
+        };
+        response = await createPayoneerPaymentMethodAction(payload);
+        if (response?.error) {
+          showToast(
+            response.message || "Failed to save Payoneer details",
+            "error",
+          );
+          return;
+        }
+        showToast(
+          response.message || "Payoneer details saved successfully!",
+          "success",
+        );
+      } else {
+        showToast("Invalid payout method selected", "error");
         return;
       }
 
+      if (response?.error) {
+        showToast(
+          response.message || "Failed to save payment details",
+          "error",
+        );
+
+        return;
+      }
+      refresh();
       reset();
-      handleSuccess(response.message || "Payout request created successfully!");
       onClose();
     } catch (error: unknown) {
       let message = "Something went wrong";

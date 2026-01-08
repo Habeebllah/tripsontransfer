@@ -32,13 +32,44 @@ export const getRideEarningSummaryApi = async () => {
   return Api.get<PayoutSummary>(`/ride/payouts/summary/`, true);
 };
 
+export const getPayoneerPaymentMethodApi = async () => {
+  return Api.get<PayoutPaymentResponse>(
+    `/ride/payouts/methods/payoneer/`,
+    true,
+  );
+};
+
+export const getPaypalPaymentMethodApi = async () => {
+  return Api.get<PayoutPaymentResponse>(`/ride/payouts/methods/paypal/`, true);
+};
+
 export const getSinglePayoutApi = async (id: string) => {
   return Api.get<PayoutResponse>(`/ride/payouts/${id}/`, true);
 };
 
+export const createPaypayPaymentMethodApi = async (
+  body: AddPaypalAccountPayload,
+) => {
+  return Api.post<AddPaypalAccountPayload, PayoutPaymentResponse>(
+    "/ride/payouts/methods/paypal/",
+    body,
+    true,
+  );
+};
+
+export const createPayoneerPaymentMethodApi = async (
+  body: AddPayoneerAccountPayload,
+) => {
+  return Api.post<AddPayoneerAccountPayload, PayoutPaymentResponse>(
+    "/ride/payouts/methods/payoneer/",
+    body,
+    true,
+  );
+};
+
 export const createPayoutApi = async (body: CreatePayoutPayload) => {
   return Api.post<CreatePayoutPayload, PayoutResponse>(
-    "/ride/payouts/create/",
+    "/ride/payouts/trigger/",
     body,
     true,
   );

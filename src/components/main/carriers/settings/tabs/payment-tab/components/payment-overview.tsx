@@ -1,15 +1,49 @@
 "use client";
+
 import { useState } from "react";
 import { PaymentMethodCard } from "./payment-method-card";
 import { LinkPaymentModal } from "../modal/link-payment-modal";
 import { getCurrencySymbol } from "@/lib/currency";
+import { PaymentAccount } from "../types";
+import { PayoutDetailsModal } from "../modal/payout-details-modal";
 
 export default function PaymentOverview({
   summary,
+  paypalPayment,
+  payoneerPayment,
 }: {
   summary: PayoutSummary;
+  paypalPayment?: PaypalPayoutData | null;
+  payoneerPayment?: PaypalPayoutData | null;
 }) {
   const [isModalOpen, setIsModalOpen] = useState(false);
+  const [isRequestModalOpen, setIsRequestModalOpen] = useState(false);
+  const [selectedAccount, setSelectedAccount] = useState<PaymentAccount | null>(
+    null,
+  );
+
+  const accounts = [];
+
+  if (paypalPayment?.has_paypal) {
+    accounts.push({
+      method: "paypal",
+      email: paypalPayment.paypal_email,
+      verified: paypalPayment.paypal_verified,
+    });
+  }
+
+  if (payoneerPayment?.has_payoneer) {
+    accounts.push({
+      method: "payoneer",
+      email: payoneerPayment.payoneer_account,
+      verified: payoneerPayment.payoneer_verified,
+    });
+  }
+
+  const handlePayoutClick = (account: PaymentAccount) => {
+    setSelectedAccount(account);
+    setIsRequestModalOpen(true);
+  };
 
   return (
     <div className="w-full space-y-5">
@@ -35,18 +69,39 @@ export default function PaymentOverview({
 
       <div className="border-Grey-100 col-start w-full rounded-lg border px-4 py-2">
         <h3 className="text-Grey-900 mb-3 text-sm font-medium">
-          Payout Method
+          Add Preferred Payout Method
         </h3>
-        <PaymentMethodCard
-          account={null}
-          onLinkClick={() => setIsModalOpen(true)}
-        />
+        <div className="col-start w-full gap-3">
+          {accounts.map((account, index) => (
+            <PaymentMethodCard
+              key={`${account.method}-${index}`}
+              account={account}
+              onPayoutClick={handlePayoutClick}
+            />
+          ))}
+        </div>
+        {accounts.length < 2 && (
+          <PaymentMethodCard
+            account={null}
+            onLinkClick={() => setIsModalOpen(true)}
+          />
+        )}
         <p className="text-Grey-500 mt-2 text-xs">
           All payments are automatically sent to your default payout method.
         </p>
       </div>
 
-      <LinkPaymentModal open={isModalOpen} onOpenChange={setIsModalOpen} currency={summary.currency} />
+      <LinkPaymentModal
+        open={isModalOpen}
+        onOpenChange={setIsModalOpen}
+        currency={summary.currency}
+      />
+      <PayoutDetailsModal
+        open={isRequestModalOpen}
+        onOpenChange={setIsRequestModalOpen}
+        currency={summary.currency}
+        account={selectedAccount!}
+      />
     </div>
   );
 }

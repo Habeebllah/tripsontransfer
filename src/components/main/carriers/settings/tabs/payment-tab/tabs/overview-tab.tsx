@@ -2,6 +2,8 @@ import { EarningsSummary } from "../components/earnings-summary";
 import { EarningsChart } from "../components/earnings-chart";
 import PaymentOverview from "../components/payment-overview";
 import {
+  getPayoneerPaymentMethodApi,
+  getPaypalPaymentMethodApi,
   getRideEarningListApi,
   getRideEarningSummaryApi,
 } from "@/services/apis/payout.api";
@@ -9,9 +11,11 @@ import ErrorUI from "@/components/ui/error-ui/error-ui";
 import { groupEarningsByDate } from "@/helpers/date";
 
 export default async function OverviewTab() {
-  const [earning, summary] = await Promise.all([
+  const [earning, summary, paypalPayout, payoneerPayout] = await Promise.all([
     getRideEarningListApi(),
     getRideEarningSummaryApi(),
+    getPaypalPaymentMethodApi(),
+    getPayoneerPaymentMethodApi(),
   ]);
 
   const earningsChartData = earning.ok ? groupEarningsByDate(earning.body) : [];
@@ -26,7 +30,15 @@ export default async function OverviewTab() {
           description={summary.body.description}
         />
       ) : (
-        <PaymentOverview summary={summary.body} />
+        <PaymentOverview
+          summary={summary.body}
+          paypalPayment={
+            paypalPayout.ok === true ? paypalPayout.body.data : null
+          }
+          payoneerPayment={
+            payoneerPayout.ok === true ? payoneerPayout.body.data : null
+          }
+        />
       )}
 
       <div className="w-full">

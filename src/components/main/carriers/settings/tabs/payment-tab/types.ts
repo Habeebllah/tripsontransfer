@@ -1,8 +1,6 @@
-export type PaymentMethod = "paypal" | "payoneer";
-
 export interface PaymentAccount {
-  method: PaymentMethod;
-  email: string;
+  method: string;
+  email?: string;
   verified: boolean;
 }
 
