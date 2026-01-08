@@ -36,9 +36,9 @@ export default function MakeOfferSuccess({
           <div className="col-center gap-4">
             <h2 className="text-center text-2xl font-bold">Offer Sent</h2>
             <p className="text-Grey-500 max-w-[380px] text-center text-base font-normal">
-              Your offer has been submitted to the Passenger. Keep an eye on
-              your email & mobile app for any fare price updates from
-              Drivers/Carriers.
+              Your fare price offer has been submitted to the Passenger. Keep
+              your eyes on your email & mobile app for any selection update from
+              the Passenger.
             </p>
           </div>
           <DialogClose asChild>
