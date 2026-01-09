@@ -5,7 +5,19 @@ import { usePassengerNotification } from "./hooks/use-passenger-notification";
 import { Switch } from "@/components/ui/form/switch";
 
 export default function PassengerNotification() {
-  const { control, onSubmit } = usePassengerNotification();
+  const { control, onSubmit, loading } = usePassengerNotification();
+
+  if (loading)
+    return (
+      <div className="space-y-4 px-4 pb-5">
+        {[1, 2].map((i) => (
+          <div
+            key={i}
+            className="bg-Grey-100 h-10 w-full animate-pulse rounded-md"
+          />
+        ))}
+      </div>
+    );
 
   return (
     <div className="col-start border-Grey-100 w-full gap-5 rounded-xl border bg-white">
