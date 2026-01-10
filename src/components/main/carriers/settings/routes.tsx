@@ -50,9 +50,4 @@ export const settingsTabs = [
     query: "users",
     text: "Drivers under me (If applicable)",
   },
-  {
-    icon: SupportIcon,
-    query: "support",
-    text: "Support",
-  },
 ];
