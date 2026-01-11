@@ -14,6 +14,7 @@ import GuageIcon from "../../icons/guage-icon";
 import DistanceIcon from "../../icons/distance-icon";
 import DistanceFormatUI from "./distance-format-ui";
 import DownIcon from "@/components/icons/down-icon";
+import { formatDateWithoutTime } from "@/helpers/date";
 
 type BookingInfoProps = {
   showOtherInfo?: boolean;
@@ -36,6 +37,7 @@ export default function BookingInfo({
     comment,
     duration,
     rideEndsDate,
+    rideEndsTime,
   } = useBooking();
 
   const vehicleDetails = {
@@ -132,6 +134,17 @@ export default function BookingInfo({
               {formattedPickupDate} {pickupTime}
             </p>
           </div>
+          {rideEndsTime && rideEndsDate && rideEndsDate.length > 0 && (
+            <div className="flex-start gap-3">
+              <Calendar className="text-Grey-400 size-5" />
+              <p>
+                <span className="text-Grey-400 text-xs font-normal">
+                  Return
+                </span>
+                {formatDateWithoutTime(rideEndsDate)} {rideEndsTime}
+              </p>
+            </div>
+          )}
           <div className="flex-start gap-3">
             <GuageIcon />
             <p>Estimated arrival {duration}</p>

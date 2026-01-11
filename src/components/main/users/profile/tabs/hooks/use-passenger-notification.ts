@@ -5,15 +5,47 @@ import {
   PassengerNotificationSchema,
   PassengerNotificationSchemaType,
 } from "../../schemas";
+import { useEffect, useState } from "react";
+import {
+  getPassengerNotifications,
+  setPassengerNotifications,
+} from "@/lib/storages";
 
 export function usePassengerNotification() {
-  const { control, handleSubmit } = useForm<PassengerNotificationSchemaType>({
-    resolver: zodResolver(PassengerNotificationSchema),
-    defaultValues: {
-      newOfferFromCarriers: false,
-      newAndSpecial: true,
-    },
-  });
+  const [loading, setLoading] = useState(true);
+
+  const { control, handleSubmit, reset, watch } =
+    useForm<PassengerNotificationSchemaType>({
+      resolver: zodResolver(PassengerNotificationSchema),
+      defaultValues: {
+        newOfferFromCarriers: false,
+        newAndSpecial: false,
+      },
+    });
+
+  useEffect(() => {
+    const stored = getPassengerNotifications();
+
+    reset(
+      stored ?? {
+        newOfferFromCarriers: true,
+        newAndSpecial: true,
+      },
+    );
+
+    setLoading(false);
+  }, [reset]);
+
+  // Persist changes automatically
+  useEffect(() => {
+    if (loading) return;
+
+    const subscription = watch((value) => {
+      setPassengerNotifications(value as PassengerNotificationSchemaType);
+    });
+
+    return () => subscription.unsubscribe();
+  }, [watch, loading]);
 
   const onSubmit = async (data: PassengerNotificationSchemaType) => {
     // Simulate API call
@@ -29,5 +61,6 @@ export function usePassengerNotification() {
   return {
     onSubmit: handleSubmit(onSubmit),
     control,
+    loading,
   };
 }
