@@ -25,9 +25,15 @@ export default function useInstantRequestTimeLeft(
   durationSeconds: number,
 ) {
   const [timeLeft, setTimeLeft] = useState(0);
+  const [isOutstanding, setIsOutstanding] = useState(false);
 
   useEffect(() => {
     let expiry = localStorage.getItem(storageKey);
+    const outstanding = localStorage.getItem(`${storageKey}-outstanding`);
+
+    if (outstanding) {
+      setIsOutstanding(true);
+    }
 
     // If no expiry exists, create one
     if (!expiry) {
@@ -44,6 +50,8 @@ export default function useInstantRequestTimeLeft(
         localStorage.setItem(storageKey, expiresAt.toString());
         expiry = expiresAt.toString();
         remaining = durationSeconds;
+        localStorage.setItem(`${storageKey}-outstanding`, "true");
+        setIsOutstanding(true);
       }
       setTimeLeft(remaining);
     };
@@ -57,13 +65,14 @@ export default function useInstantRequestTimeLeft(
   const formatCountDownTime = (seconds: number) => {
     const mins = Math.floor(seconds / 60);
     const secs = seconds % 60;
-    return `${mins.toString().padStart(2, "0")} min${mins > 0 && "s"} : ${secs
+    return `${mins.toString().padStart(2, "0")} min${mins !== 1 ? "s" : ""} : ${secs
       .toString()
-      .padStart(2, "0")} sec${secs > 0 && "s"}`;
+      .padStart(2, "0")} sec${secs !== 1 ? "s" : ""}`;
   };
 
   return {
     timeLeft,
+    isOutstanding,
     isExpired: timeLeft <= 0,
     formatCountDownTime,
   };
