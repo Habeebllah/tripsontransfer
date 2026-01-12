@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import InputOTPs from "@/components/auth/enter-otp/input-otps";
 import ResendCode from "@/components/auth/enter-otp/resend-code";
 import {
@@ -10,6 +11,8 @@ import {
 import { cn } from "@/lib/utils";
 import useVerifyPhoneNumber from "../../hooks/use-verify-phone-number";
 import { Loader2 } from "lucide-react";
+import { sendPhoneOTPAction } from "@/lib/actions/auth.action";
+import { handleError, handleSuccess } from "@/helpers/status";
 
 type VerifyPhoneNumberProps = {
   isVerified: boolean;
@@ -29,6 +32,20 @@ export default function VerifyPhoneNumber({
     openModal,
     setOpenModal,
   } = useVerifyPhoneNumber(phone);
+
+  useEffect(() => {
+    if (openModal) {
+      const sendOTP = async () => {
+        const rsp = await sendPhoneOTPAction({ phone });
+        if (rsp?.error) {
+          handleError(rsp?.message);
+        } else {
+          handleSuccess("OTP Sent Successful");
+        }
+      };
+      sendOTP();
+    }
+  }, [openModal, phone]);
 
   return (
     <Dialog open={openModal} onOpenChange={setOpenModal}>
