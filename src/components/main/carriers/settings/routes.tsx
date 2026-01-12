@@ -3,7 +3,6 @@ import DollarIcon from "./icons/dollar-icon";
 import NotificationBell from "./icons/notification-bell";
 import PickupIcon from "./icons/pickup-icon";
 import ReviewIcon from "./icons/review-icon";
-import SupportIcon from "./icons/support-icon";
 import UsersIcon from "./icons/users-icon";
 import VehicleIcon from "./icons/vehicle-icon";
 
@@ -33,7 +32,7 @@ export const settingsTabs = [
   {
     icon: DollarIcon,
     query: "payment",
-    text: "Payment",
+    text: "Payout details",
   },
   {
     icon: NotificationBell,
