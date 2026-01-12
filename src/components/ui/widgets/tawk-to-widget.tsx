@@ -28,7 +28,7 @@ export default function TawkToWidget() {
     const s1 = document.createElement("script");
     const s0 = document.getElementsByTagName("script")[0];
     s1.async = true;
-    s1.src = "https://embed.tawk.to/6944920dea27d7197b099079/default";
+    s1.src = "https://embed.tawk.to/6944920dea27d7197b099079/1je43c0sk";
     s1.charset = "UTF-8";
     s1.setAttribute("crossorigin", "*");
 
