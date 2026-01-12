@@ -10,6 +10,7 @@ import {
 import GetUserName from "./get-user-name";
 import Logout from "./logout";
 import Image from "next/image";
+import { ChevronDown } from "lucide-react";
 
 const UserAvatar: React.FC<AuthUserData> = ({
   fullName,
@@ -20,7 +21,7 @@ const UserAvatar: React.FC<AuthUserData> = ({
 
   return (
     <Popover open={isOpen} onOpenChange={setIsOpen}>
-      <PopoverTrigger asChild>
+      <PopoverTrigger asChild className="flex-center gap-0.5">
         {!profilePicture ? (
           <div className="flex cursor-pointer items-center gap-2">
             <GetUserName fullName={fullName} className="size-10" />
@@ -34,6 +35,7 @@ const UserAvatar: React.FC<AuthUserData> = ({
             className="cursor-pointer rounded-full object-cover"
           />
         )}
+        <ChevronDown className="size-4" />
       </PopoverTrigger>
       <PopoverContent className="w-[273px] rounded-2xl px-0! py-3">
         <div className="flex w-full flex-wrap items-start gap-3 px-4 py-3">
