@@ -49,7 +49,7 @@ export default function AuthOptions({ setStep }: AuthOptionsProps) {
         className="border-Grey-100! flex-center text-Grey-900! relative min-h-12 w-full border bg-white! text-sm font-semibold shadow-[0px_1px_2px_0px_#0D0D120F] disabled:cursor-not-allowed disabled:opacity-90 md:text-base"
         disabled={isSubmittingApple}
       >
-        {isSubmittingGoogle ? (
+        {isSubmittingApple ? (
           <Loader2 className="text-Secondary-900 size-6 animate-spin" />
         ) : (
           <Image

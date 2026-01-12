@@ -134,7 +134,7 @@ export const socialLinks = [
     icon: "/svgs/twitter.svg",
   },
   {
-    href: "https://www.facebook.com/share/1Cs7Jr4j9L/",
+    href: "https://web.facebook.com/people/GetTranzportcom-Ubiquitous-Ride/61585955800003/?rdid=6b18mfwGHXsBL7kG",
     icon: "/svgs/facebook.svg",
   },
   {
