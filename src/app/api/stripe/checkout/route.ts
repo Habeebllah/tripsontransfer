@@ -37,7 +37,7 @@ export async function POST(req: Request) {
       ],
       mode: "payment",
       success_url: `${origin}/user/offers/${offer_id}/success?session_id={CHECKOUT_SESSION_ID}&request_type=${request_type}`,
-      cancel_url: `${origin}/user/offers/${offer_id}&request_type=${request_type}`,
+      cancel_url: `${origin}/user/offers/${offer_id}?request_type=${request_type}`,
     });
 
     return NextResponse.json({ url: session.url, session: session });

@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import { Clock4, Loader2 } from "lucide-react";
+import { Car, Clock4, Loader2 } from "lucide-react";
 import BaseButton from "@/components/ui/buttons/base-button";
 import {
   Map,
@@ -25,8 +25,6 @@ type DirectionMapProps = {
   data: DriverOffer;
 };
 
-const ARRIVAL_THRESHOLD_METERS = 30;
-
 export default function DestinationDirectionMap({
   from,
   to,
@@ -34,6 +32,7 @@ export default function DestinationDirectionMap({
 }: DirectionMapProps) {
   const map = useMap();
   const routesLib = useMapsLibrary("routes");
+  const geometryLib = useMapsLibrary("geometry");
   const { push } = useRouter();
 
   const [directionsService, setDirectionsService] =
@@ -46,6 +45,9 @@ export default function DestinationDirectionMap({
   const [activeRouteIndex, setActiveRouteIndex] = useState(0);
   const [hasArrived, setHasArrived] = useState(false);
   const [sheetCollapsed, setSheetCollapsed] = useState(false);
+  const [vehiclePosition, setVehiclePosition] =
+    useState<google.maps.LatLngLiteral | null>(null);
+  const [remainingDuration, setRemainingDuration] = useState(0);
 
   // Keep origin/destination positions for custom markers
   const [originLocation, setOriginLocation] =
@@ -55,7 +57,7 @@ export default function DestinationDirectionMap({
 
   /* ---------------- Init directions ---------------- */
   useEffect(() => {
-    if (!routesLib) return;
+    if (!routesLib || !geometryLib) return;
 
     setDirectionsService(new routesLib.DirectionsService());
     setDirectionsRenderer(
@@ -64,11 +66,12 @@ export default function DestinationDirectionMap({
         polylineOptions: { strokeWeight: 5 },
       }),
     );
-  }, [routesLib]);
+  }, [routesLib, geometryLib]);
 
   /* ---------------- Fetch routes ---------------- */
   useEffect(() => {
-    if (!directionsService || !directionsRenderer || !map) return;
+    if (!directionsService || !directionsRenderer || !map || !geometryLib)
+      return;
     if (!from || !to) return;
 
     directionsService
@@ -89,6 +92,55 @@ export default function DestinationDirectionMap({
           setOriginLocation(leg.start_location);
           setDestinationLocation(leg.end_location);
 
+          // Animate vehicle
+          const route = res.routes[0];
+          if (!route) return;
+
+          const path = route.overview_path;
+          const durationInSeconds = leg.duration?.value ?? 0;
+          setRemainingDuration(durationInSeconds);
+
+          let startTime: number;
+          const animate = (timestamp: number) => {
+            if (!startTime) startTime = timestamp;
+            const progress = (timestamp - startTime) / 1000; // in seconds
+            const percentage = progress / durationInSeconds;
+
+            if (percentage >= 1) {
+              setVehiclePosition(path[path.length - 1].toJSON());
+              setHasArrived(true);
+              return;
+            }
+
+            const pathIndex = percentage * (path.length - 1);
+            const pathIndexFloor = Math.floor(pathIndex);
+            const pathIndexCeil = Math.ceil(pathIndex);
+            const betweenPercent = pathIndex - pathIndexFloor;
+
+            const newPosition = geometryLib.spherical.interpolate(
+              path[pathIndexFloor],
+              path[pathIndexCeil],
+              betweenPercent,
+            );
+
+            setVehiclePosition(newPosition.toJSON());
+
+            requestAnimationFrame(animate);
+          };
+
+          requestAnimationFrame(animate);
+
+          // Update countdown
+          const countdownInterval = setInterval(() => {
+            setRemainingDuration((prev) => {
+              if (prev <= 1) {
+                clearInterval(countdownInterval);
+                return 0;
+              }
+              return prev - 1;
+            });
+          }, 1000);
+
           // Fit camera to route
           const bounds = new google.maps.LatLngBounds();
           leg.steps.forEach((step) => {
@@ -104,7 +156,7 @@ export default function DestinationDirectionMap({
           });
         }
       });
-  }, [directionsService, directionsRenderer, map, from, to]);
+  }, [directionsService, directionsRenderer, map, from, to, geometryLib]);
 
   /* ---------------- Route switching ---------------- */
   const handleSelectRoute = (index: number) => {
@@ -117,18 +169,28 @@ export default function DestinationDirectionMap({
   useEffect(() => {
     const leg = routes[activeRouteIndex]?.legs[0];
     if (!leg?.distance?.value) return;
-
-    if (leg.distance.value <= ARRIVAL_THRESHOLD_METERS) {
-      setHasArrived(true);
-    }
   }, [routes, activeRouteIndex]);
+
+  const formatDuration = (seconds: number) => {
+    const hours = Math.floor(seconds / 3600);
+    const minutes = Math.floor((seconds % 3600) / 60);
+    const remainingSeconds = Math.floor(seconds % 60);
+
+    const parts = [];
+    if (hours > 0) {
+      parts.push(String(hours).padStart(2, "0"));
+    }
+    parts.push(String(minutes).padStart(2, "0"));
+    parts.push(String(remainingSeconds).padStart(2, "0"));
+
+    return parts.join(":");
+  };
 
   const handleCompleteTrip = async () => {
     if (!data.offer_id) {
       showToast("Trip ID is missing.", "error");
       return;
     }
-
     try {
       setIsCompletingTrip(true);
       const rsp = await completeTripRequestAction(String(data.request_id), {
@@ -175,6 +237,13 @@ export default function DestinationDirectionMap({
           </AdvancedMarker>
         )}
 
+        {/* Vehicle Marker */}
+        {vehiclePosition && (
+          <AdvancedMarker position={vehiclePosition}>
+            <Car className="size-8 text-Grey-300 fill-Grey-100" />
+          </AdvancedMarker>
+        )}
+
         {!sheetCollapsed && (
           <DirectionHUD route={routes[activeRouteIndex]} from={from} to={to} />
         )}
@@ -205,7 +274,7 @@ export default function DestinationDirectionMap({
                 ETA:
                 <span className="ml-2 flex items-center gap-1 rounded-full bg-yellow-50 px-2 py-1 font-semibold">
                   <Clock4 className="size-4 text-yellow-500" />
-                  {routes[activeRouteIndex]?.legs[0].duration?.text}
+                  {formatDuration(remainingDuration)}
                 </span>
               </div>
 

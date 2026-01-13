@@ -24,11 +24,13 @@ export default async function page({
   params: Promise<{ id: string }>;
   searchParams: Promise<{
     session_id: string;
+    token: string;
     request_type: OriginalRequestType;
   }>;
 }) {
   const { id } = await params;
-  const { session_id, request_type } = await searchParams;
+  const { session_id, request_type, token } = await searchParams;
+  const paymentProvider = session_id ? "stripe" : token ? "paypal" : null;
 
   const rsp = await getSingleTripRequestsApi(id, request_type);
   const session = await stripe.checkout.sessions.retrieve(session_id, {
@@ -64,6 +66,8 @@ export default async function page({
         requestType={requestTypeMap[data.request_type]}
         offerId={data.offers[0].id}
         requestId={Number(id)}
+        provider={paymentProvider!}
+        orderId={token}
       />
       <div className="container py-16 md:py-24">
         <div className="col-center gap-5 md:gap-8">

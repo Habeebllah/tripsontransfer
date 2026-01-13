@@ -11,8 +11,11 @@ import {
 import { Button } from "@/components/ui/button";
 import { Loader2 } from "lucide-react";
 import { createPaymentValidationAction } from "@/lib/actions/payment.action";
+import { useRouter } from "next/navigation";
 
 type SubmitPaymentVerificationProps = {
+  provider: "stripe" | "paypal";
+  orderId?: string;
   sessionId: string;
   amount: number;
   requestType: RequestType;
@@ -26,7 +29,10 @@ export default function SubmitPaymentVerification({
   requestType,
   offerId,
   requestId,
+  orderId,
+  provider,
 }: SubmitPaymentVerificationProps) {
+  const { push } = useRouter();
   const [open, setOpen] = useState(true);
   const [status, setStatus] = useState<"loading" | "success" | "error">(
     "loading",
@@ -34,30 +40,42 @@ export default function SubmitPaymentVerification({
   const [message, setMessage] = useState<string>("");
 
   const fetchPaymentDetails = useCallback(async () => {
-    const res = await fetch(`/api/stripe/session?session_id=${sessionId}`);
-    const data = await res.json();
+    if (provider === "stripe") {
+      const res = await fetch(`/api/stripe/session?session_id=${sessionId}`);
+      const data = await res.json();
 
-    if (!data.paymentIntentId) {
-      throw new Error("No payment intent found");
+      return {
+        paymentReference: data.paymentIntentId,
+        paymentMethod: data.paymentMethod ?? "card",
+      };
     }
 
+    // PAYPAL
+    const res = await fetch("/api/paypal/capture", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ orderID: orderId }),
+    });
+
+    const data = await res.json();
+
     return {
-      paymentIntentId: data.paymentIntentId,
-      paymentMethod: data.paymentMethod ?? "unknown",
+      paymentReference: data.captureId,
+      paymentMethod: "paypal",
     };
-  }, [sessionId]);
+  }, [provider, sessionId, orderId]);
 
   const validatePayment = useCallback(async () => {
     setStatus("loading");
 
     try {
-      const { paymentIntentId, paymentMethod } = await fetchPaymentDetails();
+      const { paymentReference, paymentMethod } = await fetchPaymentDetails();
 
       const payload: PaymentInfoPayload = {
         amount,
         request_type: requestType,
         offer_id: offerId,
-        payment_reference: paymentIntentId,
+        payment_reference: paymentReference,
         payment_method: paymentMethod,
         request_id: requestId,
       };
@@ -85,7 +103,14 @@ export default function SubmitPaymentVerification({
   }, [open, validatePayment]);
 
   return (
-    <Dialog open={open} onOpenChange={setOpen}>
+    <Dialog
+      open={open}
+      onOpenChange={(isOpen) => {
+        if (status === "success") {
+          setOpen(isOpen);
+        }
+      }}
+    >
       <DialogContent className="max-h-[89vh] max-w-md overflow-auto">
         <DialogHeader>
           <DialogTitle>Payment Verification</DialogTitle>
@@ -108,7 +133,7 @@ export default function SubmitPaymentVerification({
                 <Button variant="outline" onClick={() => validatePayment()}>
                   Retry
                 </Button>
-                <Button onClick={() => setOpen(false)}>Close</Button>
+                <Button onClick={() => push("/support")}>Get help</Button>
               </div>
             </div>
           )}
