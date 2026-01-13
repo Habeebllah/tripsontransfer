@@ -69,7 +69,7 @@ export default function PaymentOverview({
 
       <div className="border-Grey-100 col-start w-full rounded-lg border px-4 py-2">
         <h3 className="text-Grey-900 mb-3 text-sm font-medium">
-          Add Preferred Payout Method
+          Your Payout Methods
         </h3>
         <div className="col-start w-full gap-3">
           {accounts.map((account, index) => (
