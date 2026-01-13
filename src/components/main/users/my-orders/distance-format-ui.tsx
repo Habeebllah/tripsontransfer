@@ -1,18 +1,36 @@
-"use client"
+"use client";
 import { useDistanceConversion } from "./hooks/use-distance-conversion";
 
-export default function DistanceFormatUI({ distance }: { distance: string }) {
+export default function DistanceFormatUI({
+  distance,
+  multiplyByTwo = false,
+}: {
+  distance: string;
+  multiplyByTwo?: boolean;
+}) {
   const { kilometers, miles, feet, unit, value } =
     useDistanceConversion(distance);
 
+  const factor = multiplyByTwo ? 2 : 1;
+
+  const displayKilometers = kilometers !== null ? kilometers * factor : null;
+
+  const displayMiles = miles !== null ? miles * factor : null;
+
+  const displayFeet = feet !== null ? feet * factor : null;
+
+  const displayValue = value !== null ? value * factor : null;
+
   return (
     <span>
-      {unit === "ft" && value !== null
-        ? `${feet} ft`
-        : kilometers !== null
-          ? `${kilometers.toFixed(2)} km`
+      {unit === "ft" && displayValue !== null
+        ? `${displayFeet} ft`
+        : displayKilometers !== null
+          ? `${displayKilometers.toFixed(2)} km`
           : "N/A"}
-      {miles !== null && unit !== "ft" ? ` (${miles.toFixed(2)} miles)` : ""}
+      {displayMiles !== null && unit !== "ft"
+        ? ` (${displayMiles.toFixed(2)} miles)`
+        : ""}
     </span>
   );
 }

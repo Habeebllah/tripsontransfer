@@ -8,10 +8,6 @@ import GuageIcon from "../../icons/guage-icon";
 import DistanceIcon from "../../icons/distance-icon";
 import { format } from "date-fns";
 import DownIcon from "@/components/icons/down-icon";
-import {
-  multiplyEstimatedTimeByTwo,
-  multiplyDistanceByTwo,
-} from "@/helpers/string";
 
 type TripInfoProps = {
   data: TripPageOffer;
@@ -78,7 +74,7 @@ export default function TripInfo({ data }: TripInfoProps) {
           )}
           {(dropoff ?? dropoff_address) && (
             <div className="flex-start gap-3">
-              <div className="flex-center bg-Red-300 size-6 rounded-full text-xs font-bold text-white">
+              <div className="flex-center size-6 rounded-full bg-[#bf2424] text-xs font-bold text-white">
                 B
               </div>
               <div className="flex items-center gap-3">
@@ -136,21 +132,11 @@ export default function TripInfo({ data }: TripInfoProps) {
           )}
           <div className="flex-start gap-3">
             <GuageIcon />
-            <p>
-              Estimated arrival{" "}
-              {dropoff_date && dropoff_date.length > 0
-                ? multiplyEstimatedTimeByTwo(estimated_time ?? "-")
-                : estimated_time}
-            </p>
+            <p>Estimated arrival {estimated_time}</p>
           </div>
           <div className="flex-start gap-3">
             <DistanceIcon />
-            <p>
-              Distance:{" "}
-              {dropoff_date && dropoff_date.length > 0
-                ? multiplyDistanceByTwo(distance, distance_unit)
-                : `${distance} ${distance_unit}`}
-            </p>
+            <p>Distance: {`${distance} ${distance_unit}`}</p>
           </div>
           <div className="flex-start gap-3">
             <Users className="text-Grey-400 size-5" />

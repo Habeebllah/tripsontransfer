@@ -15,12 +15,7 @@ import InProgressModal from "@/components/main/carriers/rides/modals/in-progress
 import CompletedModal from "@/components/main/carriers/rides/modals/completed-modal";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
 import { formatDate, formattedShortDate } from "@/helpers/date";
-import {
-  formatLabel,
-  getFirstName,
-  multiplyDistanceByTwo,
-  multiplyEstimatedTimeByTwo,
-} from "@/helpers/string";
+import { formatLabel, getFirstName } from "@/helpers/string";
 import {
   getSingleDriverCompletedOfferApi,
   getSingleDriverScheduledOfferApi,
@@ -141,7 +136,7 @@ export default async function page({
           <div className="col-start border-Grey-100 w-full gap-5 rounded-xl border bg-white p-3">
             <div className="flex-start gap-4">
               <div className="flex flex-col items-center">
-                <div className="flex-center bg-[#028b1e] size-6 rounded-full text-xs font-bold text-white">
+                <div className="flex-center size-6 rounded-full bg-[#028b1e] text-xs font-bold text-white">
                   A
                 </div>
                 {dropoff_time &&
@@ -196,22 +191,12 @@ export default async function page({
                 <GuageIcon />
 
                 <p>
-                  Estimated arrival{" "}
-                  <span>
-                    {dropoff_date && dropoff_date.length > 0
-                      ? multiplyEstimatedTimeByTwo(estimated_time ?? "-")
-                      : estimated_time}
-                  </span>
+                  Estimated arrival <span>{estimated_time}</span>
                 </p>
               </div>
               <div className="flex-start gap-3">
                 <DistanceIcon />
-                <p>
-                  Distance{" "}
-                  {dropoff_date && dropoff_date.length > 0
-                    ? multiplyDistanceByTwo(distance, distance_unit)
-                    : `${distance} ${distance_unit}`}
-                </p>
+                <p>Distance {`${distance} ${distance_unit}`}</p>
               </div>
               <div className="flex-start gap-3">
                 <Image className="size-5" src={Chat} alt="chat seat" />

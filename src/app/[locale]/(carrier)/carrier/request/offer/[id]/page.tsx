@@ -3,11 +3,7 @@ import MakeOfferForm from "@/components/main/carriers/request/make-offer/make-of
 import { RequestMapDisplay } from "@/components/main/carriers/request/request-map-display";
 import BackButton from "@/components/ui/buttons/back-button";
 import { formattedShortDate, formatTime } from "@/helpers/date";
-import {
-  formatLabel,
-  multiplyDistanceByTwo,
-  multiplyEstimatedTimeByTwo,
-} from "@/helpers/string";
+import { formatLabel } from "@/helpers/string";
 import { Clock4, Luggage, Map } from "lucide-react";
 import { Metadata } from "next";
 
@@ -95,7 +91,7 @@ export default async function page({ params, searchParams }: PageParams) {
           </div>
           <div className="flex-start gap-4">
             <div className="flex flex-col items-center">
-              <div className="flex-center bg-[#028b1e] size-6 rounded-full text-xs font-bold text-white">
+              <div className="flex-center size-6 rounded-full bg-[#028b1e] text-xs font-bold text-white">
                 A
               </div>
               {dropoff_time &&
@@ -126,16 +122,10 @@ export default async function page({ params, searchParams }: PageParams) {
               </div>
               <div className="text-Aqua-300 flex items-center gap-4 text-sm font-semibold">
                 <span className="flex-start gap-1">
-                  <Map className="size-4" />{" "}
-                  {dropoff_date && dropoff_date.length > 0
-                    ? multiplyDistanceByTwo(distance, distance_unit)
-                    : `${distance} ${distance_unit}`}
+                  <Map className="size-4" /> {`${distance} ${distance_unit}`}
                 </span>
                 <span className="flex-start gap-1">
-                  <Clock4 className="size-4" />{" "}
-                  {dropoff_date && dropoff_date.length > 0
-                    ? multiplyEstimatedTimeByTwo(estimated_time ?? "-")
-                    : estimated_time}
+                  <Clock4 className="size-4" /> {estimated_time}
                 </span>
               </div>
               <div>

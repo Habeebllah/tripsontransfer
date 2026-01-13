@@ -15,6 +15,7 @@ import DistanceIcon from "../../icons/distance-icon";
 import DistanceFormatUI from "./distance-format-ui";
 import DownIcon from "@/components/icons/down-icon";
 import { formatDateWithoutTime } from "@/helpers/date";
+import { multiplyEstimatedTimeByTwo } from "@/helpers/string";
 
 type BookingInfoProps = {
   showOtherInfo?: boolean;
@@ -53,6 +54,8 @@ export default function BookingInfo({
   const formattedPickupDate = pickupDate
     ? format(new Date(pickupDate), "dd MMM yyyy")
     : "N/A";
+
+  const isReturnRide = !!rideEndsTime && rideEndsDate.length > 0;
 
   return (
     <div className="col-start border-Grey-50 h-fit w-full gap-5 rounded-xl border bg-white shadow-md lg:sticky lg:top-0">
@@ -147,12 +150,21 @@ export default function BookingInfo({
           )}
           <div className="flex-start gap-3">
             <GuageIcon />
-            <p>Estimated arrival {duration}</p>
+            <p>
+              Estimated arrival{" "}
+              {rideEndsTime && rideEndsDate.length > 0
+                ? multiplyEstimatedTimeByTwo(duration ?? "-")
+                : duration}
+            </p>
           </div>
           <div className="flex-start gap-3">
             <DistanceIcon />
             <p>
-              Distance: <DistanceFormatUI distance={distance} />
+              Distance:{" "}
+              <DistanceFormatUI
+                distance={distance}
+                multiplyByTwo={isReturnRide}
+              />
             </p>
           </div>
           {showOtherInfo && (

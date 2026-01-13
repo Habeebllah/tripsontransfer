@@ -23,11 +23,7 @@ import { getCurrencySymbol } from "@/lib/currency";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import { StatusColorsMap } from "@/helpers/status";
-import {
-  formatLabel,
-  multiplyDistanceByTwo,
-  multiplyEstimatedTimeByTwo,
-} from "@/helpers/string";
+import { formatLabel } from "@/helpers/string";
 
 export default function ViewRequestDetailAction({
   data,
@@ -110,7 +106,7 @@ export default function ViewRequestDetailAction({
           </div>
           <div className="flex-start gap-4">
             <div className="flex flex-col items-center">
-              <div className="flex-center bg-[#028b1e] size-6 rounded-full text-xs font-bold text-white">
+              <div className="flex-center size-6 rounded-full bg-[#028b1e] text-xs font-bold text-white">
                 A
               </div>
               {dropoff_time && dropoff_time.length > 0 ? (
@@ -138,16 +134,10 @@ export default function ViewRequestDetailAction({
               </div>
               <div className="text-Aqua-300 flex items-center gap-2 text-xs font-semibold sm:gap-4 sm:text-sm">
                 <span className="flex-start gap-1">
-                  <Map className="size-4" />{" "}
-                  {dropoff_date && dropoff_date.length > 0
-                    ? multiplyDistanceByTwo(distance, distance_unit ?? "km")
-                    : `${distance} ${distance_unit}`}
+                  <Map className="size-4" /> {`${distance} ${distance_unit}`}
                 </span>
                 <span className="flex-start gap-1">
-                  <Clock4 className="size-4" />{" "}
-                  {dropoff_date && dropoff_date.length > 0
-                    ? multiplyEstimatedTimeByTwo(estimated_time ?? "-")
-                    : estimated_time}{" "}
+                  <Clock4 className="size-4" /> {estimated_time}{" "}
                 </span>
               </div>
               <div>

@@ -139,7 +139,13 @@ export default function RideTab() {
           <Button
             type="button"
             variant="outline"
-            onClick={() => setShowReturn(true)}
+            onClick={() => {
+              setShowReturn(false);
+
+              // Clear form values
+              setValue("rideEndsDate", undefined);
+              setValue("rideEndsTime", "");
+            }}
             className="h-12 w-full border-dashed"
           >
             {t("tab_add_return_text")}
