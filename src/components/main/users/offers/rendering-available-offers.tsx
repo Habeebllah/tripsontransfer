@@ -56,7 +56,7 @@ export default function RenderingAvailableOffers({
               className="border-Grey-50 text-Grey-900 grid w-full grid-cols-1 overflow-hidden rounded-2xl border md:grid-cols-[1fr_250px]"
             >
               <div className="flex w-full flex-col items-start justify-start gap-4 md:flex-row">
-                <div className="bg-Grey-25 flex-center relative min-h-44 w-full md:min-h-32 md:w-[150px] md:py-12">
+                <div className="bg-Grey-25 flex-center relative min-h-44 w-full sm:min-h-76 md:min-h-32 md:w-[150px] md:py-12">
                   <Image
                     src={primaryPicture?.url ?? "/svgs/no-ride.svg"}
                     alt="car image"
@@ -93,7 +93,7 @@ export default function RenderingAvailableOffers({
 
               <div className="flex h-full w-full flex-col gap-4 px-4 pb-6 md:flex-row md:items-center md:justify-between md:pb-0">
                 <div className="flex w-full items-center justify-between gap-2">
-                  <h4 className="text-Grey-90 text-base font-bold">
+                  <h4 className="text-Grey-90 text-sm font-bold">
                     {currency} {offer.total_price}
                   </h4>
                   <BookAction data={data} offer={offer} />
