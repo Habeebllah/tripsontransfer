@@ -12,7 +12,7 @@ import BaseButton from "@/components/ui/buttons/base-button";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
 import RenderCallDialog from "@/components/ui/widgets/render-call-dialog";
 import RenderDownloadReceipt from "@/components/ui/widgets/render-download-receipt";
-import { formatDate } from "@/helpers/date";
+import { formatDateWithoutTime } from "@/helpers/date";
 import {
   isDeliveryTripRequestOffer,
   isHourlyTripRequestOffer,
@@ -89,7 +89,9 @@ export default async function page({
     pickup_address,
     dropoff_address,
     pickup_date,
+    pickup_time,
     date,
+    time,
     status,
     adults,
     luggage,
@@ -102,6 +104,7 @@ export default async function page({
     distance_unit,
     offers,
     dropoff_date,
+    dropoff_time,
   } = rsp.body;
 
   const offer = offers[0];
@@ -224,7 +227,10 @@ export default async function page({
                   <ul className="col-start text-Grey-900 gap-2 text-sm font-medium">
                     <li className="flex items-center gap-2">
                       <Calendar className="text-Grey-400 size-4" />
-                      <span>{formatDate(pickup_date ?? date)}</span>
+                      <span>
+                        {formatDateWithoutTime(pickup_date ?? date)}{" "}
+                        {pickup_time ?? time}
+                      </span>
                     </li>
                     {dropoff_date && (
                       <li className="flex-start gap-3">
@@ -233,7 +239,7 @@ export default async function page({
                           <span className="text-Grey-400 text-xs font-normal">
                             Return
                           </span>{" "}
-                          {formatDate(dropoff_date)}
+                          {formatDateWithoutTime(dropoff_date)} {dropoff_time}
                         </p>
                       </li>
                     )}
@@ -344,7 +350,7 @@ export default async function page({
                           Paid & Confirmed
                         </h4>
                         <p className="text-Grey-400 text-xs md:text-sm">
-                          {formatDate(pickup_date)}
+                          {formatDateWithoutTime(pickup_date ?? date)} {pickup_time ?? time}
                         </p>
                       </div>
                       <div className="col-start text-Grey-400 gap-1 font-medium">

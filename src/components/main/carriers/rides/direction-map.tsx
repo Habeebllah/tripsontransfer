@@ -1,8 +1,14 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Clock4 } from "lucide-react";
-import { Map, AdvancedMarker, Pin, useMap, useMapsLibrary } from "@vis.gl/react-google-maps";
+import { Car, Clock4 } from "lucide-react";
+import {
+  Map,
+  AdvancedMarker,
+  Pin,
+  useMap,
+  useMapsLibrary,
+} from "@vis.gl/react-google-maps";
 import { cn } from "@/lib/utils";
 import DirectionHUD from "@/components/ui/widgets/map/direction-hud";
 import BaseButton from "@/components/ui/buttons/base-button";
@@ -13,11 +19,10 @@ type DirectionMapProps = {
   to: string;
 };
 
-const ARRIVAL_THRESHOLD_METERS = 30;
-
 export default function DirectionMap({ from, to }: DirectionMapProps) {
   const map = useMap();
   const routesLib = useMapsLibrary("routes");
+  const geometryLib = useMapsLibrary("geometry");
 
   const [directionsService, setDirectionsService] =
     useState<google.maps.DirectionsService | null>(null);
@@ -29,26 +34,32 @@ export default function DirectionMap({ from, to }: DirectionMapProps) {
   const [hasArrived, setHasArrived] = useState(false);
   const [sheetCollapsed, setSheetCollapsed] = useState(false);
 
-  // Keep origin/destination positions
-  const [originLocation, setOriginLocation] = useState<google.maps.LatLng | null>(null);
-  const [destinationLocation, setDestinationLocation] = useState<google.maps.LatLng | null>(null);
+  const [vehiclePosition, setVehiclePosition] =
+    useState<google.maps.LatLngLiteral | null>(null);
+  const [remainingDuration, setRemainingDuration] = useState(0);
+
+  const [originLocation, setOriginLocation] =
+    useState<google.maps.LatLng | null>(null);
+  const [destinationLocation, setDestinationLocation] =
+    useState<google.maps.LatLng | null>(null);
 
   /* ---------------- Init directions ---------------- */
   useEffect(() => {
-    if (!routesLib) return;
+    if (!routesLib || !geometryLib) return;
 
     setDirectionsService(new routesLib.DirectionsService());
     setDirectionsRenderer(
       new routesLib.DirectionsRenderer({
-        suppressMarkers: true, // <- suppress default markers
+        suppressMarkers: true,
         polylineOptions: { strokeWeight: 5 },
       }),
     );
-  }, [routesLib]);
+  }, [routesLib, geometryLib]);
 
-  /* ---------------- Fetch routes ---------------- */
+  /* ---------------- Fetch routes & animate ---------------- */
   useEffect(() => {
-    if (!directionsService || !directionsRenderer || !map) return;
+    if (!directionsService || !directionsRenderer || !map || !geometryLib)
+      return;
     if (!from || !to) return;
 
     directionsService
@@ -65,26 +76,74 @@ export default function DirectionMap({ from, to }: DirectionMapProps) {
         directionsRenderer.setRouteIndex(0);
 
         const leg = res.routes[0]?.legs[0];
-        if (leg) {
-          setOriginLocation(leg.start_location);
-          setDestinationLocation(leg.end_location);
+        if (!leg) return;
 
-          // Fit camera to route
-          const bounds = new google.maps.LatLngBounds();
-          leg.steps.forEach((step) => {
-            bounds.extend(step.start_location);
-            bounds.extend(step.end_location);
-          });
+        setOriginLocation(leg.start_location);
+        setDestinationLocation(leg.end_location);
 
-          map.fitBounds(bounds, {
-            top: 100,
-            bottom: 320,
-            left: 50,
-            right: 50,
+        const route = res.routes[0];
+        const path = route.overview_path;
+        const duration = leg.duration?.value ?? 0;
+        setRemainingDuration(duration);
+
+        /* -------- Vehicle animation -------- */
+        let startTime: number;
+
+        const animate = (timestamp: number) => {
+          if (!startTime) startTime = timestamp;
+
+          const elapsed = (timestamp - startTime) / 1000;
+          const progress = elapsed / duration;
+
+          if (progress >= 1) {
+            setVehiclePosition(path[path.length - 1].toJSON());
+            setHasArrived(true);
+            return;
+          }
+
+          const index = progress * (path.length - 1);
+          const fromIndex = Math.floor(index);
+          const toIndex = Math.ceil(index);
+          const fraction = index - fromIndex;
+
+          const pos = geometryLib.spherical.interpolate(
+            path[fromIndex],
+            path[toIndex],
+            fraction,
+          );
+
+          setVehiclePosition(pos.toJSON());
+          requestAnimationFrame(animate);
+        };
+
+        requestAnimationFrame(animate);
+
+        /* -------- ETA countdown -------- */
+        const interval = setInterval(() => {
+          setRemainingDuration((prev) => {
+            if (prev <= 1) {
+              clearInterval(interval);
+              return 0;
+            }
+            return prev - 1;
           });
-        }
+        }, 1000);
+
+        /* -------- Fit map -------- */
+        const bounds = new google.maps.LatLngBounds();
+        leg.steps.forEach((step) => {
+          bounds.extend(step.start_location);
+          bounds.extend(step.end_location);
+        });
+
+        map.fitBounds(bounds, {
+          top: 100,
+          bottom: 320,
+          left: 50,
+          right: 50,
+        });
       });
-  }, [directionsService, directionsRenderer, map, from, to]);
+  }, [directionsService, directionsRenderer, map, from, to, geometryLib]);
 
   /* ---------------- Route switching ---------------- */
   const handleSelectRoute = (index: number) => {
@@ -93,15 +152,20 @@ export default function DirectionMap({ from, to }: DirectionMapProps) {
     directionsRenderer.setRouteIndex(index);
   };
 
-  /* ---------------- Arrival detection ---------------- */
-  useEffect(() => {
-    const leg = routes[activeRouteIndex]?.legs[0];
-    if (!leg?.distance?.value) return;
+  const formatDuration = (seconds: number) => {
+    const hours = Math.floor(seconds / 3600);
+    const minutes = Math.floor((seconds % 3600) / 60);
+    const remainingSeconds = Math.floor(seconds % 60);
 
-    if (leg.distance.value <= ARRIVAL_THRESHOLD_METERS) {
-      setHasArrived(true);
+    const parts = [];
+    if (hours > 0) {
+      parts.push(String(hours).padStart(2, "0"));
     }
-  }, [routes, activeRouteIndex]);
+    parts.push(String(minutes).padStart(2, "0"));
+    parts.push(String(remainingSeconds).padStart(2, "0"));
+
+    return parts.join(":");
+  };
 
   return (
     <div className="relative h-dvh w-full">
@@ -110,56 +174,63 @@ export default function DirectionMap({ from, to }: DirectionMapProps) {
         fullscreenControl={false}
         reuseMaps
       >
-        {/* Top navigation HUD */}
         {!sheetCollapsed && (
           <DirectionHUD route={routes[activeRouteIndex]} from={from} to={to} />
         )}
 
-        {/* Custom A marker */}
         {originLocation && (
-          <AdvancedMarker position={originLocation} title="Pick-up point">
-            <Pin background="#028b1e" borderColor="#028b1e" glyphColor="#ffffff" />
+          <AdvancedMarker position={originLocation}>
+            <Pin
+              background="#028b1e"
+              borderColor="#028b1e"
+              glyphColor="#ffffff"
+            />
           </AdvancedMarker>
         )}
 
-        {/* Custom B marker */}
         {destinationLocation && (
-          <AdvancedMarker position={destinationLocation} title="Drop-off point">
-            <Pin background="#bf2424" borderColor="#bf2424" glyphColor="#ffffff" />
+          <AdvancedMarker position={destinationLocation}>
+            <Pin
+              background="#bf2424"
+              borderColor="#bf2424"
+              glyphColor="#ffffff"
+            />
+          </AdvancedMarker>
+        )}
+
+        {vehiclePosition && (
+          <AdvancedMarker position={vehiclePosition}>
+            <Car className="text-Grey-300 fill-Grey-100 size-8" />
           </AdvancedMarker>
         )}
       </Map>
 
-      {/* ---------------- Bottom Sheet ---------------- */}
       {!hasArrived ? (
         <div
           className={cn(
-            "absolute inset-x-0 bottom-0 rounded-t-2xl bg-white shadow-lg transition-transform duration-300",
+            "absolute inset-x-0 bottom-0 rounded-t-2xl bg-white shadow-lg transition-transform",
             sheetCollapsed ? "translate-y-[85%]" : "translate-y-0",
           )}
         >
-          {/* Handle */}
           <button
             onClick={() => setSheetCollapsed((p) => !p)}
-            className="mb-2 flex w-full justify-center pt-3"
+            className="flex w-full justify-center py-3"
           >
             <div className="h-1 w-10 rounded-full bg-gray-300" />
           </button>
 
           {!sheetCollapsed && (
             <div className="p-4">
-              <h3 className="mb-2 text-lg font-bold">Heading for Picking Up</h3>
+              <h3 className="mb-2 text-lg font-bold">Heading for pickup</h3>
 
-              {/* ETA */}
-              <div className="mb-4 flex items-center text-sm">
+              <div className="mb-4 flex items-center gap-2 text-sm">
                 ETA:
-                <span className="ml-2 flex items-center gap-1 rounded-full bg-yellow-50 px-2 py-1 font-semibold">
+                <span className="flex items-center gap-1 rounded-full bg-yellow-50 px-2 py-1 font-semibold">
                   <Clock4 className="size-4 text-yellow-500" />
-                  {routes[activeRouteIndex]?.legs[0].duration?.text}
+                  {formatDuration(remainingDuration)}
                 </span>
               </div>
 
-              {/* Routes */}
               <div className="space-y-2">
                 {routes.map((route, idx) => {
                   const leg = route.legs[0];
@@ -168,18 +239,18 @@ export default function DirectionMap({ from, to }: DirectionMapProps) {
                       key={idx}
                       onClick={() => handleSelectRoute(idx)}
                       className={cn(
-                        "flex w-full items-center justify-between rounded-lg border p-3 text-left transition",
+                        "w-full rounded-lg border p-3 text-left",
                         idx === activeRouteIndex
                           ? "border-black bg-gray-100"
                           : "border-gray-200",
                       )}
                     >
-                      <div>
-                        <p className="text-sm font-semibold">
-                          {leg.distance?.text} • {leg.duration?.text}
-                        </p>
-                        <p className="text-xs text-gray-500">via {route.summary}</p>
-                      </div>
+                      <p className="text-sm font-semibold">
+                        {leg.distance?.text} • {leg.duration?.text}
+                      </p>
+                      <p className="text-xs text-gray-500">
+                        via {route.summary}
+                      </p>
                     </button>
                   );
                 })}
@@ -188,21 +259,16 @@ export default function DirectionMap({ from, to }: DirectionMapProps) {
           )}
         </div>
       ) : (
-        <div className="absolute right-0 bottom-0 left-0 rounded-t-2xl bg-white p-4 shadow-lg">
-          <div className="mb-2 flex justify-center">
-            <div className="h-1 w-10 rounded-full bg-gray-300"></div>
-          </div>
-          <h3 className="text-grey-900 mb-1 text-xl font-semibold">
+        <div className="absolute inset-x-0 bottom-0 rounded-t-2xl bg-white p-4 shadow-lg">
+          <h3 className="mb-1 text-xl font-semibold">
             You have arrived at pickup
           </h3>
-          <p className="text-grey-500 mb-4 text-sm font-normal">
-            Great, tap &quot;Arrived at pickup&quot; to begin this trip.
+          <p className="mb-4 text-sm text-gray-500">
+            Tap below to start the trip.
           </p>
-          <div className="w-full">
-            <BaseButton className="bg-Grey-900! hover:bg-Grey-900/70! block">
-              Arrived at pickup
-            </BaseButton>
-          </div>
+          <BaseButton className="bg-Grey-900! w-full">
+            Arrived at pickup
+          </BaseButton>
         </div>
       )}
     </div>

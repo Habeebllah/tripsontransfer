@@ -1,8 +1,8 @@
 import BackButton from "@/components/ui/buttons/back-button";
-import DirectionMap from "@/components/main/carriers/rides/direction-map";
 import { Metadata } from "next";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
 import { getSingleDriverScheduledOfferApi } from "@/services/apis/carrier-ride.api";
+import MapWrapperClient from "@/components/main/carriers/rides/wrapper/map-wrapper";
 
 export const metadata: Metadata = {
   title: "Carrier - Ride Pickup Direction",
@@ -56,10 +56,11 @@ export default async function page({
       </nav>
       {id && (pickup_address || pickup) && (dropoff_address || dropoff) && (
         <div className="w-full px-4">
-          <DirectionMap
+          <MapWrapperClient
+            mode="pickup"
             rideId={id}
-            from={pickup_address ?? pickup}
-            to={dropoff_address ?? dropoff}
+            pickupAddress={pickup_address ?? pickup}
+            dropoffAddress={dropoff_address ?? dropoff}
           />
         </div>
       )}
