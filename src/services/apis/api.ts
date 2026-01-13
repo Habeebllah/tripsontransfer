@@ -127,7 +127,7 @@ export class Api {
         code: 500,
         message: "Server is unresponsive. Please check internet connection.",
         description:
-          error instanceof Error ? error.toString() : "Failed to fetch",
+          error instanceof Error ? error.toString() : "Network Error",
       },
     };
   }

@@ -13,10 +13,10 @@ export default function DeleteAccount() {
         </p>
       </div>
       <BaseButton
-        disabled
+        href="/support"
         className="flex-center bg-Red-100! gap-2 px-6 py-3! md:w-fit!"
       >
-        Delete Account
+        Delete My Account
       </BaseButton>
     </div>
   );
