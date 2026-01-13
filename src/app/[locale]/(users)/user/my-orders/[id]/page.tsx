@@ -19,12 +19,7 @@ import {
   isTripRequestOffer,
 } from "@/helpers/ride";
 import { StatusColorsMap } from "@/helpers/status";
-import {
-  formatLabel,
-  getFirstName,
-  multiplyDistanceByTwo,
-  multiplyEstimatedTimeByTwo,
-} from "@/helpers/string";
+import { formatLabel, getFirstName } from "@/helpers/string";
 import { getCurrencySymbol } from "@/lib/currency";
 import { cn } from "@/lib/utils";
 import {
@@ -244,21 +239,11 @@ export default async function page({
                     )}
                     <li className="flex items-center gap-2">
                       <GuageIcon />
-                      <span>
-                        Estimated arrival{" "}
-                        {dropoff_date && dropoff_date.length > 0
-                          ? multiplyEstimatedTimeByTwo(estimated_time ?? "-")
-                          : estimated_time}
-                      </span>
+                      <span>Estimated arrival {estimated_time}</span>
                     </li>
                     <li className="flex items-center gap-2">
                       <DistanceIcon />
-                      <span>
-                        Distance{" "}
-                        {dropoff_date && dropoff_date.length > 0
-                          ? multiplyDistanceByTwo(distance, distance_unit)
-                          : `${distance} ${distance_unit}`}
-                      </span>
+                      <span>Distance {`${distance} ${distance_unit}`}</span>
                     </li>
                     <li className="flex items-center gap-2">
                       <Users className="text-Grey-400 size-4" />

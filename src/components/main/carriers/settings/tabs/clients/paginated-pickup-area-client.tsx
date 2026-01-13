@@ -25,7 +25,7 @@ export default function PaginatedPickupAreaClient({
               </span>
             </div>
             <div className="col-start">
-              <h3 className="text-Grey-600 text-sm font-normal">State</h3>
+              <h3 className="text-Grey-600 text-sm font-normal">State/Province</h3>
               <h2 className="text-Grey-900 text-base font-semibold">
                 {getStateName(area.country, area.state)}
               </h2>

@@ -151,3 +151,9 @@ export function multiplyDistanceByTwo(
 
   return `${(value * 2).toFixed(2)} ${unit}`;
 }
+
+export function multiplyDistanceValueByTwo(distance: string): string {
+  const numeric = parseFloat(distance.replace(/,/g, ""));
+  if (isNaN(numeric)) return distance;
+  return (numeric * 2).toFixed(2);
+}

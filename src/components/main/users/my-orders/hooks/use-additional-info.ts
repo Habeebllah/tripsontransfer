@@ -13,6 +13,10 @@ import { handleSuccess } from "@/helpers/status";
 import { getDistanceUnit } from "./use-distance-conversion";
 import { useAuthentication } from "@/context/authenticaion-context";
 import { useApplication } from "@/context/application-context";
+import {
+  multiplyDistanceValueByTwo,
+  multiplyEstimatedTimeByTwo,
+} from "@/helpers/string";
 
 export default function useAdditionalInfo({
   currentTab,
@@ -71,6 +75,17 @@ export default function useAdditionalInfo({
     return () => subscription.unsubscribe();
   }, [watch, setFlightNumber, setNameOnSign, setAdditionalComment]);
 
+  const isReturnRide = Boolean(rideEndsDate && rideEndsTime);
+  const distanceValue = parseFloat(distance.replace(/,/g, "")).toFixed(2);
+
+  const finalDistance = isReturnRide
+    ? multiplyDistanceValueByTwo(distance)
+    : distanceValue;
+
+  const finalDuration = isReturnRide
+    ? multiplyEstimatedTimeByTwo(duration ?? "")
+    : duration;
+
   const onSubmit = async (data: AdditionalInfoSchemaType) => {
     if (!isAuthenticated) {
       openAuthModal();
@@ -109,9 +124,8 @@ export default function useAdditionalInfo({
           flight_number: data.flightNumber || "",
           name_to_hold: data.nameOnSign || "",
           comment: data.additionalComment || "",
-          distance:
-            parseFloat(distance.replace(/,/g, "")).toFixed(2).toString() || "",
-          estimated_time: duration,
+          distance: finalDistance,
+          estimated_time: finalDuration,
           distance_unit: getDistanceUnit(distance) || "km",
           currency: currency.code as CurrencyCode,
         };
@@ -160,9 +174,8 @@ export default function useAdditionalInfo({
           flight_number: data.flightNumber || "",
           name_to_hold: data.nameOnSign || "",
           comment: data.additionalComment || "",
-          distance:
-            parseFloat(distance.replace(/,/g, "")).toFixed(2).toString() || "",
-          estimated_time: duration,
+          distance: finalDistance,
+          estimated_time: finalDuration,
           distance_unit: getDistanceUnit(distance) || "km",
           currency: currency.code as CurrencyCode,
         };

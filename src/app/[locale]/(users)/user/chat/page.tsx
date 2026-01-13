@@ -49,16 +49,6 @@ export default async function page({ searchParams }: PageProps) {
   if (!chat) {
     return (
       <section className="flex size-full flex-col bg-white pb-20 lg:flex-row lg:pb-0">
-        <ChatList
-          initialNext={next}
-          initialRooms={rooms}
-          type="passenger"
-          className={
-            chat
-              ? "hidden lg:flex lg:flex-col"
-              : "flex w-full flex-col lg:w-auto"
-          }
-        />
         <div className="col-center h-full w-full md:w-2/3">
           <EmptyUI
             iconSource="/svgs/no-chat.svg"
