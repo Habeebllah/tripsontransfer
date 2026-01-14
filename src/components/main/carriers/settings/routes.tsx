@@ -46,6 +46,11 @@ export const settingsTabs = [
   },
   {
     icon: UsersIcon,
+    query: "personal-info",
+    text: "Personal Details",
+  },
+  {
+    icon: UsersIcon,
     query: "users",
     text: "Drivers under me (If applicable)",
   },
