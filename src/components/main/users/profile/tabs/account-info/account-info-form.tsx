@@ -75,7 +75,7 @@ export default function AccountInfoForm() {
             className="bg-Grey-75! text-Grey-900! px-4 py-2! text-sm! md:w-fit!"
             onClick={handleButtonClick}
           >
-            Upload profile picture
+            Upload Profile Digital Photo
           </BaseButton>
           <p className="text-Grey-300 text-xs font-normal">
             (100X100) JPG, PNG. 1MB Max.

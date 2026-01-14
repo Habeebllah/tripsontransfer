@@ -3,7 +3,7 @@ import { DocumentDisplayWithKey } from "../document-schema";
 export const mockDocuments: DocumentDisplayWithKey[] = [
   {
     id: "1",
-    name: "Upload a digital passport photo",
+    name: "Upload Profile Digital Photo",
     status: "Pending",
     type: "image",
     serverKey: "digitalPassport",

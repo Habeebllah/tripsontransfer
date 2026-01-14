@@ -10,7 +10,7 @@ export default async function CarrierProfileTab() {
 
   return (
     <div className="col-center gap-5">
-      <h2 className="text-xl font-semibold text-black">Service Provider&apos;s Profile</h2>
+      <h2 className="text-xl font-semibold text-black"> Carrier Profile</h2>
       <CarrierProfileForm
         individualProfile={individualRsp.ok ? individualRsp.body : null}
         legalProfile={legalRsp.ok ? legalRsp.body : null}
