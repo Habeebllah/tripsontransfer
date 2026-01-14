@@ -7,6 +7,15 @@ type PaymentInfoPayload = {
   amount: number;
 };
 
+type PaypalPaymentInfoPayload = {
+  request_type: RequestType;
+  request_id: number;
+  offer_id: number;
+  payment_reference: string;
+  currency: string;
+  amount: number;
+};
+
 type PaymentInfoResponse = {
   message: string;
   request_type: RequestType;

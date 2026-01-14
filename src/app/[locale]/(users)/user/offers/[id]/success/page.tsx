@@ -68,6 +68,7 @@ export default async function page({
         requestId={Number(id)}
         provider={paymentProvider!}
         orderId={token}
+        currency={data.currency}
       />
       <div className="container py-16 md:py-24">
         <div className="col-center gap-5 md:gap-8">

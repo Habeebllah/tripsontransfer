@@ -10,7 +10,10 @@ import {
 } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
 import { Loader2 } from "lucide-react";
-import { createPaymentValidationAction } from "@/lib/actions/payment.action";
+import {
+  createPaymentPayPalValidationAction,
+  createPaymentValidationAction,
+} from "@/lib/actions/payment.action";
 import { useRouter } from "next/navigation";
 
 type SubmitPaymentVerificationProps = {
@@ -21,6 +24,7 @@ type SubmitPaymentVerificationProps = {
   requestType: RequestType;
   offerId: number;
   requestId: number;
+  currency: string;
 };
 
 export default function SubmitPaymentVerification({
@@ -31,6 +35,7 @@ export default function SubmitPaymentVerification({
   requestId,
   orderId,
   provider,
+  currency,
 }: SubmitPaymentVerificationProps) {
   const { push } = useRouter();
   const [open, setOpen] = useState(true);
@@ -71,31 +76,60 @@ export default function SubmitPaymentVerification({
     try {
       const { paymentReference, paymentMethod } = await fetchPaymentDetails();
 
-      const payload: PaymentInfoPayload = {
-        amount,
-        request_type: requestType,
-        offer_id: offerId,
-        payment_reference: paymentReference,
-        payment_method: paymentMethod,
-        request_id: requestId,
-      };
+      if (provider === "stripe") {
+        const payload: PaymentInfoPayload = {
+          amount,
+          request_type: requestType,
+          offer_id: offerId,
+          payment_reference: paymentReference,
+          payment_method: paymentMethod,
+          request_id: requestId,
+        };
 
-      const response = await createPaymentValidationAction(payload);
+        const response = await createPaymentValidationAction(payload);
 
-      if (response.error) {
-        setStatus("error");
-        setMessage(response.message || "Payment validation failed.");
+        if (response.error) {
+          setStatus("error");
+          setMessage(response.message || "Payment validation failed.");
+        } else {
+          setOpen(false);
+          setStatus("success");
+          setMessage("Payment validated successfully!");
+        }
       } else {
-        setOpen(false);
-        setStatus("success");
-        setMessage("Payment validated successfully!");
+        const payload: PaypalPaymentInfoPayload = {
+          request_type: requestType,
+          request_id: requestId,
+          offer_id: offerId,
+          payment_reference: paymentReference,
+          currency: currency.toLocaleLowerCase() ?? "usd",
+          amount,
+        };
+        const response = await createPaymentPayPalValidationAction(payload);
+
+        if (response.error) {
+          setStatus("error");
+          setMessage(response.message || "Payment validation failed.");
+        } else {
+          setOpen(false);
+          setStatus("success");
+          setMessage("Payment validated successfully!");
+        }
       }
     } catch (err) {
       console.error(err);
       setStatus("error");
       setMessage("An error occurred during payment validation.");
     }
-  }, [amount, requestType, offerId, requestId, fetchPaymentDetails]);
+  }, [
+    amount,
+    requestType,
+    offerId,
+    requestId,
+    fetchPaymentDetails,
+    currency,
+    provider,
+  ]);
 
   useEffect(() => {
     if (!open) return;
