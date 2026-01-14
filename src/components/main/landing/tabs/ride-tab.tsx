@@ -127,7 +127,13 @@ export default function RideTab() {
             <Button
               type="button"
               variant="outline"
-              onClick={() => setShowReturn(false)}
+              onClick={() => {
+                setShowReturn(false);
+
+                // Clear form values
+                setValue("rideEndsDate", undefined);
+                setValue("rideEndsTime", "");
+              }}
               className="h-12 w-12 p-0"
             >
               <X className="size-4" />
@@ -140,11 +146,7 @@ export default function RideTab() {
             type="button"
             variant="outline"
             onClick={() => {
-              setShowReturn(false);
-
-              // Clear form values
-              setValue("rideEndsDate", undefined);
-              setValue("rideEndsTime", "");
+              setShowReturn(true);
             }}
             className="h-12 w-full border-dashed"
           >

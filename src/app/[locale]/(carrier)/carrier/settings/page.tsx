@@ -1,4 +1,5 @@
 import SettingsTab from "@/components/main/carriers/settings/settings-tab";
+import AccountProfileTab from "@/components/main/carriers/settings/tabs/account-profile-tab";
 import CarrierProfileTab from "@/components/main/carriers/settings/tabs/carrier-profile-tab";
 import DocumentsTab from "@/components/main/carriers/settings/tabs/documents-tab";
 import NotificationTab from "@/components/main/carriers/settings/tabs/notification-tab";
@@ -20,13 +21,15 @@ export default function Page(props: {
 }) {
   const { tab, query, page } = use(props.searchParams);
 
-  const currentTab = tab || "carrier-profile";
+  const currentTab = tab || "personal-info";
   const currentQuery = query || "overview";
 
   const renderTabContent = () => {
     switch (currentTab) {
       case "carrier-profile":
         return <CarrierProfileTab />;
+      case "personal-info":
+        return <AccountProfileTab />;
       case "vehicle":
         return <VehicleTab page={Number(page ?? 1)} />;
       case "documents":

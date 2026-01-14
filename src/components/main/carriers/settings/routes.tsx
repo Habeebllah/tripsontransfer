@@ -32,7 +32,7 @@ export const settingsTabs = [
   {
     icon: DollarIcon,
     query: "payment",
-    text: "Payout details",
+    text: "Payout Methods",
   },
   {
     icon: NotificationBell,
@@ -43,6 +43,11 @@ export const settingsTabs = [
     icon: ReviewIcon,
     query: "reviews",
     text: "Reviews",
+  },
+  {
+    icon: UsersIcon,
+    query: "personal-info",
+    text: "Personal Details",
   },
   {
     icon: UsersIcon,
