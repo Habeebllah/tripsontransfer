@@ -178,7 +178,7 @@ export default async function page({ params, searchParams }: PageParams) {
           {["ride_offer", "hourly_ride"].includes(request_type) && (
             <div className="col-start gap-2">
               <h4 className="text-Grey-900 text-sm font-medium">
-                Transport types
+                Vehicle type
               </h4>
               <span className="bg-Aqua-0 border-Aqua-25 rounded-full border px-4 py-2 text-xs font-semibold">
                 {vehicle_category_name}
