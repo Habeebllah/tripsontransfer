@@ -7,3 +7,13 @@ export const createPaymentValidationApi = async (body: PaymentInfoPayload) => {
     true,
   );
 };
+
+export const createPaymentPayPalValidationApi = async (
+  body: PaypalPaymentInfoPayload,
+) => {
+  return Api.post<PaypalPaymentInfoPayload, PaymentInfoResponse>(
+    `/ride/payment/validate-paypal/`,
+    body,
+    true,
+  );
+};
