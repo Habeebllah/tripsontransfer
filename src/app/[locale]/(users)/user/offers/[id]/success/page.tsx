@@ -158,7 +158,7 @@ export default async function page({
                   <span className="text-Grey-600 text-sm font-normal md:text-base">
                     Transaction ID
                   </span>
-                  <span className="text-end text-sm font-medium md:text-base">
+                  <span className="max-w-[100px] truncate text-end text-sm font-medium md:max-w-fit md:text-base">
                     {paymentData.id ?? session_id}
                   </span>
                 </div>

@@ -21,7 +21,7 @@ export default function Page(props: {
 }) {
   const { tab, query, page } = use(props.searchParams);
 
-  const currentTab = tab || "personal-info";
+  const currentTab = tab || "carrier-profile";
   const currentQuery = query || "overview";
 
   const renderTabContent = () => {
