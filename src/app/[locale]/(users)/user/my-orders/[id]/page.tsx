@@ -107,36 +107,44 @@ export default async function page({
     dropoff_time,
   } = rsp.body;
 
-  const offer = offers[0];
+  const offer = offers?.[0];
 
-  const vehicleInfo = isTripRequestOffer(offer)
-    ? offer.vehicle_details
-    : isDeliveryTripRequestOffer(offer) || isHourlyTripRequestOffer(offer)
-      ? offer.vehicle_info
-      : null;
+  const vehicleInfo =
+    offer && isTripRequestOffer(offer)
+      ? offer.vehicle_details
+      : offer &&
+          (isDeliveryTripRequestOffer(offer) || isHourlyTripRequestOffer(offer))
+        ? offer.vehicle_info
+        : null;
 
-  const driverInfo = isTripRequestOffer(offer)
-    ? {
-        fullname: offer.driver_fullname,
-        email: offer.driver_email,
-        phone: offer.driver_phone,
-        languages: offer.driver_languages,
-      }
-    : isDeliveryTripRequestOffer(offer) || isHourlyTripRequestOffer(offer)
-      ? offer.driver_info
-      : null;
+  const driverInfo =
+    offer && isTripRequestOffer(offer)
+      ? {
+          fullname: offer.driver_fullname,
+          email: offer.driver_email,
+          phone: offer.driver_phone,
+          languages: offer.driver_languages,
+        }
+      : offer &&
+          (isDeliveryTripRequestOffer(offer) || isHourlyTripRequestOffer(offer))
+        ? offer.driver_info
+        : null;
 
-  const primaryPicture = isTripRequestOffer(offer)
-    ? offer.vehicle_pictures.find((pic) => pic.is_primary)
-    : isDeliveryTripRequestOffer(offer) || isHourlyTripRequestOffer(offer)
-      ? offer.vehicle_info.pictures.find((pic) => pic.is_primary)
-      : null;
+  const primaryPicture =
+    offer && isTripRequestOffer(offer)
+      ? offer.vehicle_pictures.find((pic) => pic.is_primary)
+      : offer &&
+          (isDeliveryTripRequestOffer(offer) || isHourlyTripRequestOffer(offer))
+        ? offer.vehicle_info.pictures.find((pic) => pic.is_primary)
+        : null;
 
-  const amenities = isTripRequestOffer(offer)
-    ? offer
-    : isDeliveryTripRequestOffer(offer) || isHourlyTripRequestOffer(offer)
-      ? offer.vehicle_info.amenities?.details
-      : {};
+  const amenities =
+    offer && isTripRequestOffer(offer)
+      ? offer
+      : offer &&
+          (isDeliveryTripRequestOffer(offer) || isHourlyTripRequestOffer(offer))
+        ? offer.vehicle_info.amenities?.details
+        : {};
 
   return (
     <main className="px-6">
@@ -350,7 +358,8 @@ export default async function page({
                           Paid & Confirmed
                         </h4>
                         <p className="text-Grey-400 text-xs md:text-sm">
-                          {formatDateWithoutTime(pickup_date ?? date)} {pickup_time ?? time}
+                          {formatDateWithoutTime(pickup_date ?? date)}{" "}
+                          {pickup_time ?? time}
                         </p>
                       </div>
                       <div className="col-start text-Grey-400 gap-1 font-medium">
@@ -404,12 +413,14 @@ export default async function page({
                         <RenderCallDialog
                           phoneNumber={driverInfo?.phone ?? ""}
                         />
-                        <StartChat
-                          offer_id={offer.id}
-                          request_id={Number(id)}
-                          request_type={requestTypeMap[request_type]}
-                          type="passenger"
-                        />
+                        {offer && (
+                          <StartChat
+                            offer_id={offer.id}
+                            request_id={Number(id)}
+                            request_type={requestTypeMap[request_type]}
+                            type="passenger"
+                          />
+                        )}
                       </div>
                     </div>
                   </div>
