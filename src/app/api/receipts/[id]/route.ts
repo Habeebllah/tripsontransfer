@@ -8,17 +8,16 @@ export async function GET(
   { params }: { params: Promise<{ id: string }> },
 ) {
   const { id } = await params;
-  const tripId = id;
   const { searchParams } = new URL(req.url);
   const request_type = searchParams.get("request_type");
 
-  if (!tripId || !request_type) {
+  if (!id || !request_type) {
     return NextResponse.json({ error: "Missing field" }, { status: 400 });
   }
 
   try {
     const rsp = await getSingleTripRequestsApi(
-      tripId,
+      id,
       request_type as OriginalRequestType,
     );
 
@@ -32,7 +31,11 @@ export async function GET(
     const booking = rsp.body;
     const offer = booking.offers?.[0];
 
-    // 🔹 Create PDF
+    const hasReturn =
+      Boolean(booking.dropoff_date) && Boolean(booking.dropoff_time);
+
+    /* ================= PDF SETUP ================= */
+
     const pdfDoc = await PDFDocument.create();
     const page = pdfDoc.addPage([595, 842]);
     const font = await pdfDoc.embedFont(StandardFonts.Helvetica);
@@ -74,7 +77,8 @@ export async function GET(
       return offsetY;
     };
 
-    // ================= HEADER =================
+    /* ================= HEADER ================= */
+
     page.drawRectangle({
       x: 0,
       y: 780,
@@ -91,39 +95,10 @@ export async function GET(
       color: rgb(1, 1, 1),
     });
 
-    try {
-      const origin = new URL(req.url).origin;
-      const logoUrl =
-        process.env.NODE_ENV === "development"
-          ? `${origin}/images/logo.png`
-          : "https://gettranzport.com/images/logo.png";
-
-      const logoRes = await fetch(logoUrl);
-      if (!logoRes.ok) throw new Error("Failed to fetch logo");
-      const logoBytes = await logoRes.arrayBuffer();
-      const logo = await pdfDoc.embedPng(logoBytes);
-      const dims = logo.scale(40 / logo.height);
-
-      page.drawImage(logo, {
-        x: 40,
-        y: 790,
-        width: dims.width,
-        height: dims.height,
-      });
-    } catch {
-      page.drawText("GetTranzport", {
-        x: 50,
-        y,
-        size: 22,
-        font: bold,
-        color: rgb(0.1, 0.5, 0.6),
-      });
-      y -= 30;
-    }
-
     y = 720;
 
-    // ================= STATUS BADGE =================
+    /* ================= STATUS ================= */
+
     const statusColor =
       booking.status === "cancelled" ? rgb(0.8, 0.2, 0.2) : rgb(0.2, 0.6, 0.3);
 
@@ -144,6 +119,7 @@ export async function GET(
     });
 
     /* ================= BOOKING DETAILS ================= */
+
     const leftX = 50;
     const rightX = 310;
     const columnWidth = 220;
@@ -165,21 +141,19 @@ export async function GET(
         font: bold,
       });
 
-    // Row 1
     label(leftX, "Booking ID");
     value(leftX, booking.book_id);
 
     label(rightX, "Trip date & time");
-    value(rightX, formatDate(booking.pickup_date));
+    value(rightX, formatDate(booking.pickup_date ?? booking.date));
 
     y -= 45;
 
-    // Row 2 (WRAPPED)
     label(leftX, "Pick-up location");
     label(rightX, "Drop-off location");
 
     const pickupHeight = drawWrappedText(
-      booking.pickup_address ?? "-",
+      booking.pickup_address ?? booking.pickup ?? "-",
       leftX,
       y - 14,
       columnWidth,
@@ -189,7 +163,7 @@ export async function GET(
     );
 
     const dropoffHeight = drawWrappedText(
-      booking.dropoff_address ?? "-",
+      booking.dropoff_address ?? booking.dropoff ?? "-",
       rightX,
       y - 14,
       columnWidth,
@@ -198,10 +172,8 @@ export async function GET(
       11,
     );
 
-    // move y based on tallest column
     y -= Math.max(pickupHeight, dropoffHeight) + 25;
 
-    /* ================= DIVIDER ================= */
     page.drawLine({
       start: { x: 50, y },
       end: { x: 545, y },
@@ -211,7 +183,38 @@ export async function GET(
 
     y -= 30;
 
-    /* ================= BILLING SUMMARY ================= */
+    /* ================= RETURN DETAILS (AUTO) ================= */
+
+    if (hasReturn) {
+      page.drawText("Return Details", {
+        x: 50,
+        y,
+        size: 14,
+        font: bold,
+      });
+
+      y -= 25;
+
+      label(leftX, "Return date");
+      value(leftX, formatDate(booking.dropoff_date));
+
+      label(rightX, "Return time");
+      value(rightX, booking.dropoff_time);
+
+      y -= 45;
+
+      page.drawLine({
+        start: { x: 50, y },
+        end: { x: 545, y },
+        thickness: 1,
+        color: rgb(0.9, 0.9, 0.9),
+      });
+
+      y -= 30;
+    }
+
+    /* ================= BILLING ================= */
+
     page.drawText("Billing Summary", {
       x: 50,
       y,
@@ -237,9 +240,9 @@ export async function GET(
     const currency = booking.currency;
     const total = offer?.total_price ?? "0.00";
 
-    const row = (label: string, value: string) => {
-      page.drawText(label, { x: 60, y, size: 11, font });
-      page.drawText(value, { x: 450, y, size: 11, font });
+    const row = (labelText: string, valueText: string) => {
+      page.drawText(labelText, { x: 60, y, size: 11, font });
+      page.drawText(valueText, { x: 450, y, size: 11, font });
       y -= 26;
     };
 
@@ -251,7 +254,6 @@ export async function GET(
 
     y -= 20;
 
-    /* ================= TOTAL PAID ================= */
     page.drawRectangle({
       x: 50,
       y: y - 10,
@@ -274,7 +276,6 @@ export async function GET(
       font: bold,
     });
 
-    /* ================= WATERMARK ================= */
     if (booking.status === "cancelled") {
       page.drawText("CANCELLED", {
         x: 120,
@@ -286,9 +287,8 @@ export async function GET(
       });
     }
 
-    /* ================= FOOTER ================= */
     page.drawText(
-      "This receipt was generated automated, so it doesn't require signature.\nSupport: support@gettranzport.com",
+      "This receipt was generated automatically.\nSupport: support@gettranzport.com",
       {
         x: 50,
         y: 60,
