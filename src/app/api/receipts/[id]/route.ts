@@ -1,7 +1,8 @@
 import { NextResponse } from "next/server";
 import { PDFDocument, PDFFont, StandardFonts, rgb } from "pdf-lib";
+import { encryptPDF } from "@pdfsmaller/pdf-encrypt-lite";
 import { getSingleTripRequestsApi } from "@/services/apis/ride.api";
-import { formatDate } from "@/helpers/date";
+import { formatDateWithoutTime } from "@/helpers/date";
 
 export async function GET(
   req: Request,
@@ -33,8 +34,6 @@ export async function GET(
 
     const hasReturn =
       Boolean(booking.dropoff_date) && Boolean(booking.dropoff_time);
-
-    /* ================= PDF SETUP ================= */
 
     const pdfDoc = await PDFDocument.create();
     const page = pdfDoc.addPage([595, 842]);
@@ -95,6 +94,36 @@ export async function GET(
       color: rgb(1, 1, 1),
     });
 
+    try {
+      const origin = new URL(req.url).origin;
+      const logoUrl =
+        process.env.NODE_ENV === "development"
+          ? `${origin}/images/logo.png`
+          : "https://gettranzport.com/images/logo.png";
+
+      const logoRes = await fetch(logoUrl);
+      if (!logoRes.ok) throw new Error("Failed to fetch logo");
+
+      const logoBytes = await logoRes.arrayBuffer();
+      const logo = await pdfDoc.embedPng(logoBytes);
+      const dims = logo.scale(40 / logo.height);
+
+      page.drawImage(logo, {
+        x: 40,
+        y: 790,
+        width: dims.width,
+        height: dims.height,
+      });
+    } catch {
+      page.drawText("GetTranzport", {
+        x: 50,
+        y: 795,
+        size: 22,
+        font: bold,
+        color: rgb(1, 1, 1),
+      });
+    }
+
     y = 720;
 
     /* ================= STATUS ================= */
@@ -145,7 +174,10 @@ export async function GET(
     value(leftX, booking.book_id);
 
     label(rightX, "Trip date & time");
-    value(rightX, formatDate(booking.pickup_date ?? booking.date));
+    value(
+      rightX,
+      `${formatDateWithoutTime(booking.pickup_date ?? booking.date)} ${booking.pickup_time ?? booking.time}`,
+    );
 
     y -= 45;
 
@@ -183,7 +215,7 @@ export async function GET(
 
     y -= 30;
 
-    /* ================= RETURN DETAILS (AUTO) ================= */
+    /* ================= RETURN DETAILS ================= */
 
     if (hasReturn) {
       page.drawText("Return Details", {
@@ -196,7 +228,7 @@ export async function GET(
       y -= 25;
 
       label(leftX, "Return date");
-      value(leftX, formatDate(booking.dropoff_date));
+      value(leftX, formatDateWithoutTime(booking.dropoff_date));
 
       label(rightX, "Return time");
       value(rightX, booking.dropoff_time);
@@ -213,7 +245,7 @@ export async function GET(
       y -= 30;
     }
 
-    /* ================= BILLING ================= */
+    /* ================= BILLING SUMMARY ================= */
 
     page.drawText("Billing Summary", {
       x: 50,
@@ -300,7 +332,13 @@ export async function GET(
 
     const pdfBytes = await pdfDoc.save();
 
-    return new NextResponse(Buffer.from(pdfBytes), {
+    const encryptedPdfBytes = await encryptPDF(
+      pdfBytes,
+      "",
+      process.env.SECRET_KEY || "gettranzport-secure",
+    );
+
+    return new NextResponse(Buffer.from(encryptedPdfBytes), {
       headers: {
         "Content-Type": "application/pdf",
         "Content-Disposition": `attachment; filename="receipt-${booking.book_id}.pdf"`,
