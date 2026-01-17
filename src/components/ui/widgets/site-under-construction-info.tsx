@@ -4,8 +4,9 @@ export default function SiteUnderConstructionInfo() {
   return (
     <Alert variant="info" className="border-none">
       <AlertDescription>
-        We are currently in partial operations, because our site is under
-        construction, coming fully very soon!
+        GetTranzport is now fully operational on web. Book rides seamlessly on
+        desktop and mobile while our apps complete final approval on Google Play
+        & the App stores.
       </AlertDescription>
     </Alert>
   );
