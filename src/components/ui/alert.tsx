@@ -9,7 +9,7 @@ const alertVariants = cva(
     variants: {
       variant: {
         default: "bg-card text-card-foreground",
-        info: "bg-card text-card-foreground bg-Yellow-100",
+        info: "bg-[#bf2f2f]",
         destructive:
           "text-destructive bg-card [&>svg]:text-current *:data-[slot=alert-description]:text-destructive/90",
       },
@@ -56,7 +56,7 @@ function AlertDescription({
     <div
       data-slot="alert-description"
       className={cn(
-        "text-Grey-900 col-start-2 grid justify-items-center gap-1 text-center text-sm [&_p]:leading-relaxed",
+        "col-start-2 grid justify-items-center gap-1 text-center text-sm text-white [&_p]:leading-relaxed",
         className,
       )}
       {...props}
