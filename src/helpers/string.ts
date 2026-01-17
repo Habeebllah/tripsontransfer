@@ -159,16 +159,6 @@ export function multiplyDistanceValueByTwo(distance: string): string {
   return (numeric * 2).toFixed(2);
 }
 
-export function matchesCountryFromText(
-  text: string,
-  countryCode: string,
-  countryName: string,
-) {
-  const nameRegex = new RegExp(`\\b${countryName}\\b`, "i");
-  const codeRegex = new RegExp(`\\b${countryCode}\\b`, "i");
-  return nameRegex.test(text) || codeRegex.test(text);
-}
-
 export function dedupeById<T extends { id: number }>(items: T[]): T[] {
   const map = new Map<number, T>();
   for (const item of items) {
