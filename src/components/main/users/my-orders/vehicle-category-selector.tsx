@@ -5,32 +5,41 @@ import { cn } from "@/lib/utils";
 import { useFetchVehicleCategory } from "./hooks/use-fetch-vehicle-category";
 import { useApplication } from "@/context/application-context";
 import { getCurrencySymbol } from "@/lib/currency";
+import { useMemo } from "react";
+import { dedupeById, resolveCountryFromAddress } from "@/helpers/string";
 
 export default function VehicleCategorySelector({
   vehicleCategories,
 }: {
   vehicleCategories: VehicleCategory[];
 }) {
-  const { currency } = useApplication();
+  const { currency, userInfo } = useApplication();
 
-  const { handleVehicleSelect, from, to, vehicleCategory } =
+  const { handleVehicleSelect, from, vehicleCategory } =
     useFetchVehicleCategory();
 
-  if (from.length === 0 || to.length === 0) {
-    return null;
-  }
+  /**
+   * Normalize "from" string once
+   */
+  const normalizedFrom = from?.toLowerCase() ?? "";
 
-  // Filter by selected currency
-  let filteredVehicleCategories = vehicleCategories.filter(
-    (category) => category.currency === currency.code,
-  );
-
-  // Fallback to USD if none found
-  if (filteredVehicleCategories.length === 0) {
-    filteredVehicleCategories = vehicleCategories.filter(
-      (category) => category.currency === "USD",
+  const resolvedCountry = useMemo(() => {
+    return resolveCountryFromAddress(
+      normalizedFrom,
+      vehicleCategories,
+      userInfo?.country,
     );
-  }
+  }, [normalizedFrom, userInfo?.country, vehicleCategories]);
+
+  const filteredVehicleCategories = useMemo(() => {
+    if (!resolvedCountry) return [];
+
+    const filtered = vehicleCategories.filter(
+      (c) => c.country === resolvedCountry && c.currency === currency.code,
+    );
+
+    return dedupeById(filtered);
+  }, [vehicleCategories, resolvedCountry, currency.code]);
 
   return (
     <div className="col-start w-full">

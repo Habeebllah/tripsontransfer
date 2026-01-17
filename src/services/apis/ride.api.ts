@@ -8,11 +8,18 @@ export const getSingleRideDeliveryRequestsApi = async (id: string) => {
   return Api.get<DeliveryRequest>(`/ride/delivery-requests/${id}/`, true);
 };
 
-export const getAllVehicleCategoriesApi = async (currency?: string) => {
+export const getAllVehicleCategoriesApi = async (
+  currency?: string,
+  page?: number,
+) => {
   let reqUrl = `/ride/vehicle-categories/`;
 
+  if (page) {
+    reqUrl += `?page=${encodeURIComponent(page)}`;
+  }
+  
   if (currency) {
-    reqUrl += `?currency=${encodeURIComponent(currency)}`;
+    reqUrl += `&currency=${encodeURIComponent(currency)}`;
   }
 
   return Api.get<VehicleCateoryResponse>(reqUrl, true);

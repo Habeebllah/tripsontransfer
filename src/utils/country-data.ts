@@ -1,3 +1,5 @@
+import COUNTRIES from "@/utils/country.json";
+
 export const countryData = [
   { code: "AF", name: "Afghanistan", dial_code: "+93", flag: "🇦🇫" },
   { code: "AL", name: "Albania", dial_code: "+355", flag: "🇦🇱" },
@@ -224,3 +226,7 @@ export const countryData = [
   { code: "ZM", name: "Zambia", dial_code: "+260", flag: "🇿🇲" },
   { code: "ZW", name: "Zimbabwe", dial_code: "+263", flag: "🇿🇼" },
 ];
+
+export const LOWERCASE_COUNTRY_MAP: Record<string, string> = Object.fromEntries(
+  Object.entries(COUNTRIES).map(([code, name]) => [name.toLowerCase(), code]),
+);

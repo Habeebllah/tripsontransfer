@@ -1,3 +1,4 @@
+import { LOWERCASE_COUNTRY_MAP } from "@/utils/country-data";
 import languageData from "@/utils/languages.json";
 
 export const getInitials = (name: string) => {
@@ -156,4 +157,62 @@ export function multiplyDistanceValueByTwo(distance: string): string {
   const numeric = parseFloat(distance.replace(/,/g, ""));
   if (isNaN(numeric)) return distance;
   return (numeric * 2).toFixed(2);
+}
+
+export function matchesCountryFromText(
+  text: string,
+  countryCode: string,
+  countryName: string,
+) {
+  const nameRegex = new RegExp(`\\b${countryName}\\b`, "i");
+  const codeRegex = new RegExp(`\\b${countryCode}\\b`, "i");
+  return nameRegex.test(text) || codeRegex.test(text);
+}
+
+export function dedupeById<T extends { id: number }>(items: T[]): T[] {
+  const map = new Map<number, T>();
+  for (const item of items) {
+    map.set(item.id, item);
+  }
+  return Array.from(map.values());
+}
+
+export function resolveCountryFromAddress(
+  address: string,
+  vehicleCategories: { country: string; country_display: string }[],
+  userCountry?: string,
+): string | null {
+  if (!address && !userCountry) return null;
+
+  // Normalize address
+  const tokens = address?.split(",").map((t) => t.trim().toLowerCase()) ?? [];
+
+  // Try each token from last to first
+  for (let i = tokens.length - 1; i >= 0; i--) {
+    const token = tokens[i];
+
+    // Check if token matches a country code directly
+    const byCode = vehicleCategories.find(
+      (c) => c.country.toLowerCase() === token,
+    );
+    if (byCode) return byCode.country;
+
+    // Check if token matches a country display name
+    const mappedCode = LOWERCASE_COUNTRY_MAP[token];
+    if (mappedCode) {
+      const matchedCategory = vehicleCategories.find(
+        (c) => c.country === mappedCode,
+      );
+      if (matchedCategory) return matchedCategory.country;
+    }
+  }
+
+  // Fallback to user country
+  if (userCountry) {
+    const match = vehicleCategories.find((c) => c.country === userCountry);
+    if (match) return match.country;
+  }
+
+  // Fallback to first available
+  return vehicleCategories[0]?.country ?? null;
 }
