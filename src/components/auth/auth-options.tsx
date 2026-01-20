@@ -71,7 +71,7 @@ export default function AuthOptions({ setStep }: AuthOptionsProps) {
         />
         <span>{t("auth_options_email")}</span>
       </Button>
-      <Button
+      {/* <Button
         className="border-Grey-100! flex-center text-Grey-900! relative min-h-12 w-full border bg-white! text-sm font-semibold shadow-[0px_1px_2px_0px_#0D0D120F] disabled:cursor-not-allowed disabled:opacity-90 md:text-base"
         onClick={() => setStep("phone")}
       >
@@ -81,7 +81,7 @@ export default function AuthOptions({ setStep }: AuthOptionsProps) {
           className="absolute left-3 size-6 object-contain"
         />
         <span>{t("auth_options_phone")}</span>
-      </Button>
+      </Button> */}
     </div>
   );
 }

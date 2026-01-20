@@ -6,7 +6,7 @@ export default function SiteUnderConstructionInfo() {
       <AlertDescription>
         GetTranzport is now fully operational on web. Book rides seamlessly on
         desktop and mobile while our apps complete final approval on Google Play
-        & the App stores.
+        & the Apple stores.
       </AlertDescription>
     </Alert>
   );
