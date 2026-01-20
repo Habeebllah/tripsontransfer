@@ -1,4 +1,4 @@
-import { LOWERCASE_COUNTRY_MAP } from "@/utils/country-data";
+import { COUNTRY_LOOKUP } from "@/utils/country-data";
 import languageData from "@/utils/languages.json";
 
 export const getInitials = (name: string) => {
@@ -169,40 +169,27 @@ export function dedupeById<T extends { id: number }>(items: T[]): T[] {
 
 export function resolveCountryFromAddress(
   address: string,
-  vehicleCategories: { country: string; country_display: string }[],
-  userCountry?: string,
+  vehicleCategories: { country: string }[],
 ): string | null {
-  if (!address && !userCountry) return null;
+  if (!address) return null;
 
-  // Normalize address
-  const tokens = address?.split(",").map((t) => t.trim().toLowerCase()) ?? [];
+  // ONLY last comma-separated value
+  const lastToken = address.split(",").pop()?.trim();
+  if (!lastToken) return null;
 
-  // Try each token from last to first
-  for (let i = tokens.length - 1; i >= 0; i--) {
-    const token = tokens[i];
+  const normalized = lastToken.toLowerCase().replace(/[^a-z]/g, "");
 
-    // Check if token matches a country code directly
-    const byCode = vehicleCategories.find(
-      (c) => c.country.toLowerCase() === token,
-    );
-    if (byCode) return byCode.country;
+  const resolvedCode = COUNTRY_LOOKUP[normalized];
 
-    // Check if token matches a country display name
-    const mappedCode = LOWERCASE_COUNTRY_MAP[token];
-    if (mappedCode) {
-      const matchedCategory = vehicleCategories.find(
-        (c) => c.country === mappedCode,
-      );
-      if (matchedCategory) return matchedCategory.country;
-    }
-  }
+  // 🚨 STRICT MODE: if not found, return null
+  if (!resolvedCode) return null;
 
-  // Fallback to user country
-  if (userCountry) {
-    const match = vehicleCategories.find((c) => c.country === userCountry);
-    if (match) return match.country;
-  }
+  // 🚨 STRICT MODE: if no vehicle data for this country, return null
+  const exists = vehicleCategories.some((c) => c.country === resolvedCode);
 
-  // Fallback to first available
-  return vehicleCategories[0]?.country ?? null;
+  return exists ? resolvedCode : null;
+}
+
+export function normalize(value: string): string {
+  return value.toLowerCase().replace(/[^a-z]/g, "");
 }

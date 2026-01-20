@@ -1,8 +1,6 @@
 import AdditionalInfo from "@/components/main/users/my-orders/additional-info";
 import BookingInfo from "@/components/main/users/my-orders/booking-info";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
-import { getCurrencyFromCookie } from "@/lib/currency-cookie";
-import { CURRENCIES } from "@/mocks/constants";
 import { getAllVehicleCategoriesApi } from "@/services/apis/ride.api";
 import { Metadata } from "next";
 
@@ -15,8 +13,6 @@ export default async function page(props: {
 }) {
   const { tab } = await props.searchParams;
   const currentTab = tab || "ride";
-  const currencyCode = await getCurrencyFromCookie();
-  const currency = currencyCode ? CURRENCIES[currencyCode] : CURRENCIES.USD;
 
   let allVehicleCategories: VehicleCategory[] = [];
   let currentPage = 1;
@@ -24,7 +20,7 @@ export default async function page(props: {
   let error = null;
 
   while (hasNext) {
-    const rsp = await getAllVehicleCategoriesApi(currency.code, currentPage);
+    const rsp = await getAllVehicleCategoriesApi("", currentPage);
 
     if (!rsp.ok) {
       if (currentPage === 1) {

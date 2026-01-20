@@ -1,3 +1,4 @@
+import { normalize } from "@/helpers/string";
 import COUNTRIES from "@/utils/country.json";
 
 export const countryData = [
@@ -227,6 +228,24 @@ export const countryData = [
   { code: "ZW", name: "Zimbabwe", dial_code: "+263", flag: "🇿🇼" },
 ];
 
-export const LOWERCASE_COUNTRY_MAP: Record<string, string> = Object.fromEntries(
-  Object.entries(COUNTRIES).map(([code, name]) => [name.toLowerCase(), code]),
-);
+const COUNTRY_ALIASES: Record<string, string> = {
+  usa: "US",
+  "u.s.a": "US",
+  america: "US",
+};
+
+export const COUNTRY_LOOKUP: Record<string, string> = {
+  ...Object.entries(COUNTRIES).reduce(
+    (acc, [code, name]) => {
+      const lowerName = name.toLowerCase();
+
+      acc[normalize(lowerName)] = code; // unitedstates
+      acc[code.toLowerCase()] = code; // us
+
+      return acc;
+    },
+    {} as Record<string, string>,
+  ),
+
+  ...COUNTRY_ALIASES,
+};

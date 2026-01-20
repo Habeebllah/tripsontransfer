@@ -11,7 +11,7 @@ const WhatsAppButton = () => {
       rel="noopener noreferrer"
       style={{
         position: "fixed",
-        bottom: "20px",
+        bottom: "60px",
         right: "20px",
         zIndex: 1000,
         backgroundColor: "#25D366",

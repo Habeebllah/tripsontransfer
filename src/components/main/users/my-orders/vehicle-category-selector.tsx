@@ -3,7 +3,6 @@ import BriefCase from "/public/svgs/briefcase.svg";
 import User from "/public/svgs/user.svg";
 import { cn } from "@/lib/utils";
 import { useFetchVehicleCategory } from "./hooks/use-fetch-vehicle-category";
-import { useApplication } from "@/context/application-context";
 import { getCurrencySymbol } from "@/lib/currency";
 import { useMemo } from "react";
 import { dedupeById, resolveCountryFromAddress } from "@/helpers/string";
@@ -13,33 +12,24 @@ export default function VehicleCategorySelector({
 }: {
   vehicleCategories: VehicleCategory[];
 }) {
-  const { currency, userInfo } = useApplication();
-
   const { handleVehicleSelect, from, vehicleCategory } =
     useFetchVehicleCategory();
 
-  /**
-   * Normalize "from" string once
-   */
   const normalizedFrom = from?.toLowerCase() ?? "";
 
   const resolvedCountry = useMemo(() => {
-    return resolveCountryFromAddress(
-      normalizedFrom,
-      vehicleCategories,
-      userInfo?.country,
-    );
-  }, [normalizedFrom, userInfo?.country, vehicleCategories]);
+    return resolveCountryFromAddress(normalizedFrom, vehicleCategories);
+  }, [normalizedFrom, vehicleCategories]);
 
   const filteredVehicleCategories = useMemo(() => {
     if (!resolvedCountry) return [];
 
     const filtered = vehicleCategories.filter(
-      (c) => c.country === resolvedCountry && c.currency === currency.code,
+      (c) => c.country === resolvedCountry,
     );
 
     return dedupeById(filtered);
-  }, [vehicleCategories, resolvedCountry, currency.code]);
+  }, [vehicleCategories, resolvedCountry]);
 
   return (
     <div className="col-start w-full">
