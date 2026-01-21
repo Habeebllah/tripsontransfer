@@ -37,10 +37,8 @@ export const createPaymentValidationAction = async (
 export const createPaymentPayPalValidationAction = async (
   body: PaypalPaymentInfoPayload,
 ) => {
-  console.log("🚀 ~ createPaymentPayPalValidationAction ~ body:", body);
   try {
     const rsp = await createPaymentPayPalValidationApi(body);
-    console.log("🚀 ~ createPaymentPayPalValidationAction ~ rsp:", rsp);
 
     if (!rsp.ok) {
       return {

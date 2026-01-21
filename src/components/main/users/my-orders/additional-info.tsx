@@ -12,7 +12,7 @@ export default function AdditionalInfo({
   currentTab: RideTab;
   vehicleCategories: VehicleCategory[];
 }) {
-  const { register, onSubmit, formState, vehicleCategoryId } =
+  const { register, onSubmit, formState, vehicleCategoryId, vehicleCategory } =
     useAdditionalInfo({ currentTab });
   const { errors, isSubmitting } = formState;
 
@@ -57,7 +57,10 @@ export default function AdditionalInfo({
         />
         <SubmitButton
           disabled={
-            ["ride", "hour"].includes(currentTab) ? !vehicleCategoryId : false
+            ["ride", "hour"].includes(currentTab)
+              ? !vehicleCategoryId ||
+                (vehicleCategory && vehicleCategory.id === -1)
+              : false
           }
           isSubmitting={isSubmitting}
         >

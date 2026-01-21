@@ -9,7 +9,8 @@ import { useAuthentication } from "@/context/authenticaion-context";
 import { createRideDeliveryRequestAction } from "@/lib/actions/ride.action";
 import { handleSuccess } from "@/helpers/status";
 import { getDistanceUnit } from "@/components/main/users/my-orders/hooks/use-distance-conversion";
-import { useApplication } from "@/context/application-context";
+import { getCountryCodeFromAddress } from "@/utils/country-data";
+import { COUNTRY_TO_CURRENCY_MAP } from "@/mocks/constants";
 
 export default function useDelivery() {
   const { openAuthModal, isAuthenticated } = useAuthentication();
@@ -46,7 +47,6 @@ export default function useDelivery() {
     distance,
     duration,
   } = useBooking();
-  const { currency } = useApplication();
 
   // Sync form values with context
   useEffect(() => {
@@ -84,6 +84,11 @@ export default function useDelivery() {
       return;
     }
 
+    const fromCountryCode = getCountryCodeFromAddress(data.from || "");
+    const currency = fromCountryCode
+      ? COUNTRY_TO_CURRENCY_MAP[fromCountryCode] || "USD"
+      : "USD"; // fallback if unknown
+
     try {
       const deliveryPayload = {
         pickup_address: data.from,
@@ -94,12 +99,10 @@ export default function useDelivery() {
         comment: data.comment ?? "",
         package_type: data.packageType,
         distance:
-          parseFloat(distance.replace(/,/g, ""))
-            .toFixed(2)
-            .toString() || "",
+          parseFloat(distance.replace(/,/g, "")).toFixed(2).toString() || "",
         estimated_time: duration,
         distance_unit: getDistanceUnit(distance) || "km",
-        currency: currency.code as CurrencyCode,
+        currency,
       };
 
       const response = await createRideDeliveryRequestAction(deliveryPayload);

@@ -1,4 +1,3 @@
-import { COUNTRY_LOOKUP } from "@/utils/country-data";
 import languageData from "@/utils/languages.json";
 
 export const getInitials = (name: string) => {
@@ -165,31 +164,4 @@ export function dedupeById<T extends { id: number }>(items: T[]): T[] {
     map.set(item.id, item);
   }
   return Array.from(map.values());
-}
-
-export function resolveCountryFromAddress(
-  address: string,
-  vehicleCategories: { country: string }[],
-): string | null {
-  if (!address) return null;
-
-  // ONLY last comma-separated value
-  const lastToken = address.split(",").pop()?.trim();
-  if (!lastToken) return null;
-
-  const normalized = lastToken.toLowerCase().replace(/[^a-z]/g, "");
-
-  const resolvedCode = COUNTRY_LOOKUP[normalized];
-
-  // 🚨 STRICT MODE: if not found, return null
-  if (!resolvedCode) return null;
-
-  // 🚨 STRICT MODE: if no vehicle data for this country, return null
-  const exists = vehicleCategories.some((c) => c.country === resolvedCode);
-
-  return exists ? resolvedCode : null;
-}
-
-export function normalize(value: string): string {
-  return value.toLowerCase().replace(/[^a-z]/g, "");
 }

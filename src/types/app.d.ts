@@ -81,6 +81,7 @@ type CurrencyCode =
   | "TRY"
   | "TZS"
   | "UGX"
+  | "UAH"
   | "USD"
   | "VND"
   | "XAF"
@@ -88,7 +89,6 @@ type CurrencyCode =
   | "ZAR"
   | "ZMW"
   | "ZWL";
-
 
 type CurrencyType = {
   code: string;

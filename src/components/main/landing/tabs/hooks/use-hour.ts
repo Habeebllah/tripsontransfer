@@ -6,6 +6,7 @@ import { zodResolver } from "@hookform/resolvers/zod";
 import { HourSchema, HourSchemaType } from "../schemas";
 import { useBooking } from "@/context/booking-context";
 import { useAuthentication } from "@/context/authenticaion-context";
+import { getCountryNameFromAddress } from "@/utils/country-data";
 
 export default function useHour() {
   const { openAuthModal, isAuthenticated } = useAuthentication();
@@ -163,6 +164,10 @@ export default function useHour() {
       return;
     }
 
+    const normalizedFrom = from.trim().toLowerCase();
+    const countryName =
+      getCountryNameFromAddress(normalizedFrom) || "United States";
+
     try {
       setFrom(data.from);
       setTo(data.to ?? "");
@@ -173,7 +178,7 @@ export default function useHour() {
       setRideEndsDate(data.rideEndsDate?.toISOString() || "");
       setRideEndsTime(data.rideEndsTime);
 
-      push("/my-booking?tab=hour");
+      push(`/my-booking?tab=hour&country=${encodeURIComponent(countryName)}`);
     } catch (error: unknown) {
       let errorMessage = "Something went wrong";
       if (error instanceof Error) {

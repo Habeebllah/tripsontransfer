@@ -1,4 +1,3 @@
-import { normalize } from "@/helpers/string";
 import COUNTRIES from "@/utils/country.json";
 
 export const countryData = [
@@ -228,7 +227,20 @@ export const countryData = [
   { code: "ZW", name: "Zimbabwe", dial_code: "+263", flag: "🇿🇼" },
 ];
 
+function normalize(value: string): string {
+  return value.toLowerCase().replace(/[^a-z]/g, "");
+}
+
 const COUNTRY_ALIASES: Record<string, string> = {
+  uk: "GB",
+  "u.k": "GB",
+  gb: "GB",
+  gbr: "GB",
+  england: "GB",
+  scotland: "GB",
+  wales: "GB",
+  "united kingdom": "GB",
+
   usa: "US",
   "u.s.a": "US",
   america: "US",
@@ -249,3 +261,29 @@ export const COUNTRY_LOOKUP: Record<string, string> = {
 
   ...COUNTRY_ALIASES,
 };
+
+export function getCountryNameFromAddress(fromAddress: string): string | null {
+  if (!fromAddress) return null;
+
+  const lastToken = fromAddress.split(",").pop()?.trim();
+  if (!lastToken) return null;
+
+  const normalized = normalize(lastToken);
+
+  const countryCode = COUNTRY_LOOKUP[normalized];
+  if (!countryCode) return null;
+
+  return COUNTRIES[countryCode as keyof typeof COUNTRIES] || null;
+}
+
+export function getCountryCodeFromAddress(address: string): string | null {
+  if (!address) return null;
+  const lastToken = address.split(",").pop()?.trim().toLowerCase();
+  if (!lastToken) return null;
+
+  // Normalize token and lookup
+  const normalized = lastToken.replace(/\./g, "").replace(/\s+/g, "");
+  const code = COUNTRY_LOOKUP[normalized] || null;
+
+  return code || null;
+}

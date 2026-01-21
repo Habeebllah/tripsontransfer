@@ -1,6 +1,5 @@
 import AppLogo from "@/components/ui/app-logo/app-logo";
 import AuthStatus from "./auth-status";
-// import CurrencyModal from "./modals/currency-modal";
 import LanguageModal from "./modals/language-modal";
 import MenuDrawer from "./menu-drawer";
 
@@ -13,7 +12,6 @@ export default async function Header() {
             <AppLogo />
           </div>
           <div className="flex flex-wrap items-center justify-end gap-2 sm:gap-5">
-            {/* <CurrencyModal /> */}
             <LanguageModal />
 
             <AuthStatus />

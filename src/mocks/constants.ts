@@ -502,6 +502,7 @@ export const CURRENCIES: Record<CurrencyCode, CurrencyType> = {
 
   TZS: { code: "TZS", symbol: "TSh", name: "Tanzanian Shilling" },
 
+  UAH: { code: "UAH", symbol: "UAH₴", name: "Ukrainian Hryvnia (₴)" },
   UGX: { code: "UGX", symbol: "USh", name: "Ugandan Shilling" },
   USD: { code: "USD", symbol: "$", name: "US Dollar" },
 
@@ -516,3 +517,116 @@ export const CURRENCIES: Record<CurrencyCode, CurrencyType> = {
 };
 
 export const CURRENCY_LIST = Object.values(CURRENCIES);
+
+export const COUNTRY_TO_CURRENCY_MAP: Record<string, CurrencyCode> = {
+  AE: "AED",
+  AF: "AFN",
+  AL: "ALL",
+  AM: "AMD",
+  CW: "ANG",
+  AO: "AOA",
+  AR: "ARS",
+  AU: "AUD",
+  AW: "AWG",
+  AZ: "AZN",
+
+  BA: "BAM",
+  BB: "BBD",
+  BD: "BDT",
+  BG: "BGN",
+  BH: "BHD",
+  BI: "BIF",
+  BM: "BMD",
+  BN: "BND",
+  BO: "BOB",
+  BR: "BRL",
+  BS: "BSD",
+  BT: "BTN",
+  BW: "BWP",
+  BY: "BYN",
+  BZ: "BZD",
+
+  CA: "CAD",
+  CD: "CDF",
+  CH: "CHF",
+  CL: "CLP",
+  CN: "CNY",
+  CO: "COP",
+  CR: "CRC",
+  CU: "CUP",
+  CV: "CVE",
+  CZ: "CZK",
+
+  DK: "DKK",
+  DO: "DOP",
+  DZ: "DZD",
+
+  EG: "EGP",
+  ET: "ETB",
+  EU: "EUR",
+
+  FJ: "FJD",
+  FK: "FKP",
+
+  GB: "GBP",
+  GE: "GEL",
+  GH: "GHS",
+  GI: "GIP",
+  GM: "GMD",
+  GN: "GNF",
+
+  HK: "HKD",
+  HU: "HUF",
+
+  ID: "IDR",
+  IL: "ILS",
+  IN: "INR",
+
+  JP: "JPY",
+
+  KE: "KES",
+  KR: "KRW",
+  KW: "KWD",
+
+  MA: "MAD",
+  MX: "MXN",
+  MY: "MYR",
+
+  NG: "NGN",
+  NO: "NOK",
+  NZ: "NZD",
+
+  PH: "PHP",
+  PK: "PKR",
+  PL: "PLN",
+
+  QA: "QAR",
+
+  RU: "RUB",
+
+  SA: "SAR",
+  SE: "SEK",
+  SG: "SGD",
+
+  TH: "THB",
+  TR: "TRY",
+  TZ: "TZS",
+
+  UA: "UAH",
+  UG: "UGX",
+  US: "USD",
+
+  VN: "VND",
+
+  CM: "XAF",
+  GA: "XAF",
+  TD: "XAF",
+
+  BJ: "XOF",
+  CI: "XOF",
+  SN: "XOF",
+
+  ZA: "ZAR",
+  ZM: "ZMW",
+  ZW: "ZWL",
+};

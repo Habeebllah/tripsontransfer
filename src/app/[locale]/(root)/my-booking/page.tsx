@@ -9,10 +9,11 @@ export const metadata: Metadata = {
 };
 
 export default async function page(props: {
-  searchParams: Promise<{ tab: RideTab }>;
+  searchParams: Promise<{ tab: RideTab; country?: string }>;
 }) {
-  const { tab } = await props.searchParams;
+  const { tab, country } = await props.searchParams;
   const currentTab = tab || "ride";
+  const selectedCountry = country || "";
 
   let allVehicleCategories: VehicleCategory[] = [];
   let currentPage = 1;
@@ -20,7 +21,7 @@ export default async function page(props: {
   let error = null;
 
   while (hasNext) {
-    const rsp = await getAllVehicleCategoriesApi("", currentPage);
+    const rsp = await getAllVehicleCategoriesApi(selectedCountry, currentPage);
 
     if (!rsp.ok) {
       if (currentPage === 1) {

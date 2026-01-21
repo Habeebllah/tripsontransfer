@@ -87,7 +87,6 @@ export const useSocialHooks = ({
         nonce: "nonce",
       },
       onSuccess: async (response: AppleSignInResponse) => {
-        console.log("🚀 ~ loginApple ~ response:", response);
         if (!response) return;
         try {
           setIsSubmittingApple(true);

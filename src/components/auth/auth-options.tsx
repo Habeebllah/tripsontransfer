@@ -1,9 +1,7 @@
 import Image from "next/image";
 import { Button } from "../ui/button";
 import Google from "/public/svgs/auth/google.svg";
-import Apple from "/public/svgs/auth/apple.svg";
 import Mail from "/public/svgs/auth/mail.svg";
-import Phone from "/public/svgs/auth/phone.svg";
 import { handleError, handleSuccess } from "@/helpers/status";
 import { useSocialHooks } from "@/hooks/use-social-hooks";
 import { useAuthentication } from "@/context/authenticaion-context";
@@ -17,7 +15,7 @@ interface AuthOptionsProps {
 export default function AuthOptions({ setStep }: AuthOptionsProps) {
   const { t } = useTranslation();
   const { closeAuthModal } = useAuthentication();
-  const { loginGoogle, loginApple, isSubmittingGoogle, isSubmittingApple } =
+  const { loginGoogle, isSubmittingGoogle } =
     useSocialHooks({
       onSuccess: (message) => {
         handleSuccess(message);

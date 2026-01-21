@@ -81,7 +81,6 @@ export async function POST(request: Request) {
     });
 
     const order = await res.json();
-    console.log("🚀 ~ POST ~ order:", order);
 
     const approvalUrl = order.links.find(
       (link: PayPalLink) => link.rel === "approve",

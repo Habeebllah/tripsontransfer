@@ -12,7 +12,6 @@ import {
 import { handleSuccess } from "@/helpers/status";
 import { getDistanceUnit } from "./use-distance-conversion";
 import { useAuthentication } from "@/context/authenticaion-context";
-import { useApplication } from "@/context/application-context";
 import {
   multiplyDistanceValueByTwo,
   multiplyEstimatedTimeByTwo,
@@ -56,8 +55,8 @@ export default function useAdditionalInfo({
     resetBookingProvider,
     isInstant,
     duration,
+    vehicleCategory,
   } = useBooking();
-  const { currency } = useApplication();
 
   useEffect(() => {
     setValue("flightNumber", flightNumber);
@@ -127,7 +126,7 @@ export default function useAdditionalInfo({
           distance: finalDistance,
           estimated_time: finalDuration,
           distance_unit: getDistanceUnit(distance) || "km",
-          currency: currency.code as CurrencyCode,
+          currency: vehicleCategory.currency as CurrencyCode,
         };
 
         const response = await createRidesRequestAction(ridePayload);
@@ -177,7 +176,7 @@ export default function useAdditionalInfo({
           distance: finalDistance,
           estimated_time: finalDuration,
           distance_unit: getDistanceUnit(distance) || "km",
-          currency: currency.code as CurrencyCode,
+          currency: vehicleCategory.currency as CurrencyCode,
         };
 
         const response = await createRideHourlyRequestAction(hourlyPayload);
@@ -216,5 +215,6 @@ export default function useAdditionalInfo({
     nameOnSign,
     additionalComment,
     vehicleCategoryId,
+    vehicleCategory,
   };
 }
