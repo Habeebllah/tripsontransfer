@@ -56,7 +56,7 @@ function AlertDescription({
     <div
       data-slot="alert-description"
       className={cn(
-        "text-Grey-900 col-start-2 grid justify-items-center gap-1 text-center text-sm [&_p]:leading-relaxed",
+        "text-Grey-900 col-start-2 grid justify-items-center text-sm gap-1 text-center font-medium [&_p]:leading-relaxed",
         className,
       )}
       {...props}
