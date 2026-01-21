@@ -14,7 +14,11 @@ import ConfirmedModal from "@/components/main/carriers/rides/modals/confirmed-mo
 import InProgressModal from "@/components/main/carriers/rides/modals/in-progress-modal";
 import CompletedModal from "@/components/main/carriers/rides/modals/completed-modal";
 import ErrorUI from "@/components/ui/error-ui/error-ui";
-import { formatDate, formattedShortDate } from "@/helpers/date";
+import {
+  formatDate,
+  formatDateWithoutTime,
+  formattedShortDate,
+} from "@/helpers/date";
 import { formatLabel, getFirstName } from "@/helpers/string";
 import {
   getSingleDriverCompletedOfferApi,
@@ -87,6 +91,7 @@ export default async function page({
     pickup_date,
     pickup_time,
     date,
+    time,
     distance,
     distance_unit,
     estimated_time,
@@ -179,12 +184,21 @@ export default async function page({
             <div className="col-start text-Grey-900 w-full gap-4 text-sm font-medium">
               <div className="flex-start gap-3">
                 <Calendar className="text-Grey-400 size-5" />
-                <p>{formatDate(pickup_date ?? date)}</p>
+                <p>
+                  {formatDateWithoutTime(pickup_date ?? date)}{" "}
+                  {pickup_time ?? time}
+                </p>
               </div>
               {dropoff_date && (
                 <div className="flex-start gap-3">
                   <Calendar className="text-Grey-400 size-5" />
-                  <p>Return {formatDate(dropoff_date ?? date)}</p>
+                  <p>
+                    <span className="text-Grey-400 text-xs font-normal">
+                      Return
+                    </span>{" "}
+                    {formatDateWithoutTime(dropoff_date ?? date)}{" "}
+                    {dropoff_time ?? time}
+                  </p>
                 </div>
               )}
               <div className="flex-start gap-3">

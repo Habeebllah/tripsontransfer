@@ -4,12 +4,9 @@ import BaseButton from "@/components/ui/buttons/base-button";
 import { StatusColorsMap } from "@/helpers/status";
 import { cn } from "@/lib/utils";
 import { Calendar, Clock4, Map } from "lucide-react";
-import { formatDate } from "@/helpers/date";
+import { formatDateWithoutTime } from "@/helpers/date";
 import { getCurrencySymbol } from "@/lib/currency";
-import {
-  formatLabel,
-  getFirstName,
-} from "@/helpers/string";
+import { formatLabel, getFirstName } from "@/helpers/string";
 import StartChat from "./actions/start-chat";
 import GetUserName from "../../header/get-user-name";
 import RenderCallDialog from "@/components/ui/widgets/render-call-dialog";
@@ -26,7 +23,9 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
     pickup_address,
     dropoff_address,
     pickup_date,
+    pickup_time,
     date,
+    time,
     distance,
     distance_unit,
     estimated_time,
@@ -34,6 +33,7 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
     label,
     request_status,
     dropoff_date,
+    dropoff_time,
     passenger_phone,
   } = ride;
 
@@ -103,16 +103,24 @@ const RideCard: React.FC<{ ride: DriverOffer }> = ({ ride }) => {
         </div>
       </div>
       <div className="flex-start flex-wrap gap-3 px-5 py-5 text-sm font-medium">
-        <div className="flex items-center gap-2">
-          <Calendar className="text-Grey-400 size-4" />
-          <span>{formatDate(pickup_date ?? date)}</span>
-        </div>
-        {dropoff_date && (
-          <div className="flex-start gap-3">
-            <Calendar className="text-Grey-400 size-5" />
-            <p>Return {formatDate(dropoff_date ?? date)}</p>
+        <div className="col-start gap-1">
+          <div className="flex items-center gap-2">
+            <Calendar className="text-Grey-400 size-4" />
+            <span>
+              {formatDateWithoutTime(pickup_date ?? date)} {pickup_time ?? time}
+            </span>
           </div>
-        )}
+          {dropoff_date && (
+            <div className="flex-start gap-3">
+              <Calendar className="text-Grey-400 size-5" />
+              <p>
+                <span className="text-Grey-400 text-xs">Return</span>{" "}
+                {formatDateWithoutTime(dropoff_date ?? date)}{" "}
+                {dropoff_time ?? time}
+              </p>
+            </div>
+          )}
+        </div>
         <div className="text-Aqua-300 flex items-center gap-4 text-xs font-semibold sm:text-sm">
           <span className="flex-start gap-1">
             <Map className="size-3 sm:size-4" />{" "}

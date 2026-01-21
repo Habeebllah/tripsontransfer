@@ -18,23 +18,27 @@ import { cn } from "@/lib/utils";
 import Image from "next/image";
 import RadioButton from "@/components/ui/form/radio-button";
 import MakeOfferSuccess from "./make-offer-success";
-import { LIMITED_TIME_OFFERS, VEHICLES_OFFERS } from "@/mocks/constants";
+import { COUNTRY_TO_CURRENCY_MAP, LIMITED_TIME_OFFERS, VEHICLES_OFFERS } from "@/mocks/constants";
 import { useCarrier } from "@/context/carrier-context";
 import EmptyUI from "@/components/ui/empty-ui/empty-ui";
 import React from "react";
 import { useAuthentication } from "@/context/authenticaion-context";
 import { getPriceStatus, parsePriceRange } from "@/helpers/string";
+import { getCountryCodeFromAddress } from "@/utils/country-data";
+import { getCurrencySymbol } from "@/lib/currency";
 
 type MakeOfferFormProps = {
   id: number;
   recommededPrice: string;
   request_type: string;
+  pickup: string;
 };
 
 export default function MakeOfferForm({
   id,
   recommededPrice,
   request_type,
+  pickup,
 }: MakeOfferFormProps) {
   const {
     onSubmit,
@@ -76,6 +80,11 @@ export default function MakeOfferForm({
 
   const offerPrice = watch("offer_price");
   const priceStatus = getPriceStatus(offerPrice ?? "", priceRange);
+
+  const fromCountryCode = getCountryCodeFromAddress(pickup || "");
+  const currency = fromCountryCode
+    ? COUNTRY_TO_CURRENCY_MAP[fromCountryCode] || "USD"
+    : "USD"; // fallback if unknown
 
   return (
     <form onSubmit={onSubmit} className="space-y-4 p-4">
@@ -443,11 +452,11 @@ export default function MakeOfferForm({
 
             if (priceRange) {
               if (numericValue < priceRange.min) {
-                return `Price must be at least $${priceRange.min}`;
+                return `Price must be at least ${getCurrencySymbol(currency)}${priceRange.min}`;
               }
 
               if (numericValue > priceRange.max) {
-                return `Price must not exceed $${priceRange.max}`;
+                return `Price must not exceed ${getCurrencySymbol(currency)}${priceRange.max}`;
               }
             }
 

@@ -217,6 +217,7 @@ export default async function page({ params, searchParams }: PageParams) {
             request_type={request_type}
             recommededPrice={recommended_price}
             id={Number(id)}
+            pickup={pickup}
           />
         </div>
       </div>
