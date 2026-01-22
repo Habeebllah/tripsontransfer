@@ -17,7 +17,7 @@ export default function PaginatedPickupAreaClient({
     <div className="space-y-6 w-full">
       {paginatedData.data.map((area) => (
         <div key={area.id} className="col-start w-full gap-5">
-          <div className="border-Grey-100 mb-4 grid w-full grid-cols-2 gap-4 rounded-xl border px-3 py-4">
+          <div className="border-Grey-100 mb-4 grid w-full grid-cols-3 gap-4 rounded-xl border px-3 py-4">
             <div className="col-start">
               <h3 className="text-Grey-600 text-sm font-normal">Country</h3>
               <span className="text-Grey-900 text-base font-semibold">
@@ -30,7 +30,7 @@ export default function PaginatedPickupAreaClient({
                 {getStateName(area.country, area.state)}
               </h2>
             </div>
-            <div className="col-start w-full gap-1">
+            {/* <div className="col-start w-full gap-1">
               <h3 className="text-Grey-600 text-sm font-normal">Cities</h3>
               <div className="flex flex-wrap items-start justify-start gap-2 sm:items-center">
                 {mapCities(area.cities).map((city) => (
@@ -42,7 +42,7 @@ export default function PaginatedPickupAreaClient({
                   </h4>
                 ))}
               </div>
-            </div>
+            </div> */}
             <div className="flex w-full items-center justify-end gap-2">
               <EditPreferredPickupModal area={area} />
               <DeletePreferredPickUpModal

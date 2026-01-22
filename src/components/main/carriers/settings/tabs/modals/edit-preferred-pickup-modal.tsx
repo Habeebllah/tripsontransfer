@@ -47,8 +47,8 @@ export default function EditPreferredPickupModal({
         className="max-h-[98vh] overflow-x-hidden overflow-y-auto p-0"
       >
         <DialogHeader className="border-Grey-50 w-full border-b p-2">
-          <DialogTitle className="text-Grey-900 text-start text-xl font-semibold md:text-2xl">
-            Edit Preferred Pickup Area
+          <DialogTitle className="text-Grey-900 text-start text-lg font-semibold md:text-2xl">
+            Edit Preferred Operating Country & Provinces/States:
           </DialogTitle>
         </DialogHeader>
         <form onSubmit={onSubmit} className="w-full space-y-6 px-5 pt-2 pb-8">
@@ -76,7 +76,7 @@ export default function EditPreferredPickupModal({
             render={({ field }) => (
               <SelectField
                 {...field}
-                label="State of operation"
+                label="Preferred Provinces/States of Operation"
                 placeholder="Select state"
                 options={stateOptions}
                 disabled={!selectedCountry}
@@ -89,7 +89,7 @@ export default function EditPreferredPickupModal({
             )}
           />
 
-          <Controller
+          {/* <Controller
             name="cities"
             control={control}
             render={({ field }) => (
@@ -132,7 +132,7 @@ export default function EditPreferredPickupModal({
                 ))}
               </div>
             )}
-          </div>
+          </div> */}
 
           <SubmitButton
             isSubmitting={isSubmitting}

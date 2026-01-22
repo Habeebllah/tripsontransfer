@@ -26,7 +26,7 @@ export const settingsTabs = [
   {
     icon: PickupIcon,
     query: "preferred-pickup-areas",
-    text: "Preferred Pickup Cities",
+    text: "Preferred Pick-up Country & Provinces/States",
   },
 
   {

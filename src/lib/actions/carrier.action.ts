@@ -123,7 +123,7 @@ export const createCarrierPreferredPickupAction = async (
 
     return {
       error: false,
-      message: "Preferred Pickup Area Saved Successfully!",
+      message: "Preferred Operating Country & Provinces/States Saved Successfully!",
       data: rsp.body,
     };
   } catch (error) {
@@ -556,7 +556,7 @@ export const editCarrierPreferredPickupAction = async (
 
     return {
       error: false,
-      message: "Preferred Pickup Area Updated Successfully!",
+      message: "Preferred Operating Country & Provinces/States Updated Successfully!",
       data: rsp.body,
     };
   } catch (error) {

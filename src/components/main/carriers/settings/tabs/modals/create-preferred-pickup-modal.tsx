@@ -35,7 +35,7 @@ export default function CreatePreferredPickupModal() {
     <Dialog open={openModal} onOpenChange={setOpenModal}>
       <DialogTrigger asChild>
         <BaseButton className="bg-Grey-900! hover:bg-Grey-90! w-full">
-          Add New Preferred Pickup Area
+          Add New
         </BaseButton>
       </DialogTrigger>
       <DialogContent
@@ -43,8 +43,8 @@ export default function CreatePreferredPickupModal() {
         className="max-h-[98vh] overflow-x-hidden overflow-y-auto p-0"
       >
         <DialogHeader className="border-Grey-50 w-full border-b p-2">
-          <DialogTitle className="text-Grey-900 text-start text-xl font-semibold md:text-2xl">
-            Add Preferred Pickup Area
+          <DialogTitle className="text-Grey-900 text-start text-xl font-semibold text-lg md:text-2xl">
+          Add Preferred Operating Country & Provinces/States:
           </DialogTitle>
         </DialogHeader>
         <form onSubmit={onSubmit} className="w-full space-y-6 px-5 pt-2 pb-8">
@@ -72,7 +72,7 @@ export default function CreatePreferredPickupModal() {
             render={({ field }) => (
               <SelectField
                 {...field}
-                label="State of operation"
+                label="Preferred Provinces/States of Operation"
                 placeholder="Select state"
                 options={stateOptions}
                 disabled={!selectedCountry}
@@ -85,7 +85,7 @@ export default function CreatePreferredPickupModal() {
             )}
           />
 
-          <Controller
+          {/* <Controller
             name="cities"
             control={control}
             render={({ field }) => (
@@ -128,7 +128,7 @@ export default function CreatePreferredPickupModal() {
                 ))}
               </div>
             )}
-          </div>
+          </div> */}
 
           <SubmitButton
             isSubmitting={isSubmitting}
