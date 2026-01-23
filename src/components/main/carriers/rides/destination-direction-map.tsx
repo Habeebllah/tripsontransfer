@@ -17,6 +17,7 @@ import { handleError, handleSuccess } from "@/helpers/status";
 import { rideRequestTypeMap } from "@/mocks/constants";
 import { cn } from "@/lib/utils";
 import { useRouter } from "next/navigation";
+import usePersistentCountdown from "@/hooks/use-persistent-countdown";
 
 type DirectionMapProps = {
   rideId: string;
@@ -26,6 +27,7 @@ type DirectionMapProps = {
 };
 
 export default function DestinationDirectionMap({
+  rideId,
   from,
   to,
   data,
@@ -47,7 +49,9 @@ export default function DestinationDirectionMap({
   const [sheetCollapsed, setSheetCollapsed] = useState(false);
   const [vehiclePosition, setVehiclePosition] =
     useState<google.maps.LatLngLiteral | null>(null);
-  const [remainingDuration, setRemainingDuration] = useState(0);
+
+  const { timeLeft, startCountdown, hasFinished, formatDuration } =
+    usePersistentCountdown(`trip-timer-${rideId}`);
 
   // Keep origin/destination positions for custom markers
   const [originLocation, setOriginLocation] =
@@ -98,11 +102,24 @@ export default function DestinationDirectionMap({
 
           const path = route.overview_path;
           const durationInSeconds = leg.duration?.value ?? 0;
-          setRemainingDuration(durationInSeconds);
+          startCountdown(durationInSeconds);
+
+          // Calculate elapsed time to sync animation with countdown
+          const storageKey = `trip-timer-${rideId}`;
+          const expiry = localStorage.getItem(storageKey);
+          let initialElapsedMs = 0;
+
+          if (expiry) {
+            const remainingMs = Number(expiry) - Date.now();
+            initialElapsedMs = Math.max(
+              0,
+              durationInSeconds * 1000 - remainingMs,
+            );
+          }
 
           let startTime: number;
           const animate = (timestamp: number) => {
-            if (!startTime) startTime = timestamp;
+            if (!startTime) startTime = timestamp - initialElapsedMs;
             const progress = (timestamp - startTime) / 1000; // in seconds
             const percentage = progress / durationInSeconds;
 
@@ -130,17 +147,6 @@ export default function DestinationDirectionMap({
 
           requestAnimationFrame(animate);
 
-          // Update countdown
-          const countdownInterval = setInterval(() => {
-            setRemainingDuration((prev) => {
-              if (prev <= 1) {
-                clearInterval(countdownInterval);
-                return 0;
-              }
-              return prev - 1;
-            });
-          }, 1000);
-
           // Fit camera to route
           const bounds = new google.maps.LatLngBounds();
           leg.steps.forEach((step) => {
@@ -156,7 +162,7 @@ export default function DestinationDirectionMap({
           });
         }
       });
-  }, [directionsService, directionsRenderer, map, from, to, geometryLib]);
+  }, [directionsService, directionsRenderer, map, from, to, geometryLib, startCountdown, rideId]);
 
   /* ---------------- Route switching ---------------- */
   const handleSelectRoute = (index: number) => {
@@ -171,20 +177,11 @@ export default function DestinationDirectionMap({
     if (!leg?.distance?.value) return;
   }, [routes, activeRouteIndex]);
 
-  const formatDuration = (seconds: number) => {
-    const hours = Math.floor(seconds / 3600);
-    const minutes = Math.floor((seconds % 3600) / 60);
-    const remainingSeconds = Math.floor(seconds % 60);
-
-    const parts = [];
-    if (hours > 0) {
-      parts.push(String(hours).padStart(2, "0"));
+  useEffect(() => {
+    if (hasFinished) {
+      setHasArrived(true);
     }
-    parts.push(String(minutes).padStart(2, "0"));
-    parts.push(String(remainingSeconds).padStart(2, "0"));
-
-    return parts.join(":");
-  };
+  }, [hasFinished]);
 
   const handleCompleteTrip = async () => {
     if (!data.offer_id) {
@@ -209,7 +206,7 @@ export default function DestinationDirectionMap({
   };
 
   return (
-    <div className="relative h-dvh w-full">
+    <div className="relative mb-24 lg:mb-0 h-dvh w-full">
       <Map
         mapId={process.env.NEXT_PUBLIC_GOOGLE_MAPS_MAPID}
         fullscreenControl={false}
@@ -274,7 +271,7 @@ export default function DestinationDirectionMap({
                 ETA:
                 <span className="ml-2 flex items-center gap-1 rounded-full bg-yellow-50 px-2 py-1 font-semibold">
                   <Clock4 className="size-4 text-yellow-500" />
-                  {formatDuration(remainingDuration)}
+                  {formatDuration(timeLeft)}
                 </span>
               </div>
 
