@@ -50,7 +50,7 @@ export default async function page({
   const { pickup, dropoff, pickup_address, dropoff_address } = rsp.body;
 
   return (
-    <section className="col-start relative h-dvh w-full bg-white pb-20 lg:pb-0">
+    <section className="col-start relative h-dvh w-full bg-white pb-42 lg:pb-0">
       <nav className="border-Grey-100 mb-6 w-full border-b px-4 py-4 md:px-6">
         <BackButton className="rounded-full" />
       </nav>
