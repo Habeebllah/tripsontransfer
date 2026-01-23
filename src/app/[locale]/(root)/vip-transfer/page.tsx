@@ -3,12 +3,6 @@ import Routine from "@/components/main/landing/routine";
 import Testimony from "@/components/main/landing/testimony";
 import { Metadata } from "next";
 import Image from "next/image";
-import WhyImage from "/public/images/vip-why.png";
-import Vehicle from "/public/images/car.png";
-import Why1 from "/public/svgs/airport-1.svg";
-import Why2 from "/public/svgs/vip.svg";
-import Why3 from "/public/svgs/business-3.svg";
-import Why4 from "/public/svgs/agent-4.svg";
 import { use } from "react";
 import VipTransferHero from "@/components/main/landing/vip-transfer/vip-transfer-hero";
 import Disclaimer from "@/components/main/landing/disclaimer";
@@ -83,7 +77,7 @@ export default function Page(props: {
           <div className="grid w-full gap-6 lg:grid-cols-3">
             <div className="col-start gap-6">
               <div className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6">
-                <Image src={Why1} alt="icon" />
+                <Image src="/svgs/airport-1.svg" alt="icon" width={80} height={80} />
                 <div className="col-start gap-4">
                   <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
                     Top-Tier Fleet
@@ -95,7 +89,7 @@ export default function Page(props: {
                 </div>
               </div>
               <div className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6">
-                <Image src={Why2} alt="icon" />
+                <Image src="/svgs/vip.svg" alt="icon" width={80} height={80} />
                 <div className="col-start gap-4">
                   <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
                     Professional Chauffeurs
@@ -108,11 +102,11 @@ export default function Page(props: {
               </div>
             </div>
             <div className="w-full">
-              <Image src={WhyImage} alt="why image" className="rounded-lg" />
+              <Image src="/images/vip-why.png" alt="why image" className="rounded-lg" width={600} height={400} />
             </div>
             <div className="col-start gap-6">
               <div className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6">
-                <Image src={Why3} alt="icon" />
+                <Image src="/svgs/business-3.svg" alt="icon" width={80} height={80} />
                 <div className="col-start gap-4">
                   <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
                     Reliable & Premium Service
@@ -124,7 +118,7 @@ export default function Page(props: {
                 </div>
               </div>
               <div className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6">
-                <Image src={Why4} alt="icon" />
+                <Image src="/svgs/agent-4.svg" alt="icon" width={80} height={80} />
                 <div className="col-start gap-4">
                   <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
                     Support in Your Language
@@ -142,7 +136,7 @@ export default function Page(props: {
       </section>
       <section className="w-full">
         <div className="container py-12 md:py-16">
-          <Image src={Vehicle} alt="vehicle icon" />
+          <Image src="/images/car.png" alt="vehicle icon" width={800} height={400} />
         </div>
       </section>
       <Routine />

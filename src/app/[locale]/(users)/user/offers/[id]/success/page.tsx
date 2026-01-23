@@ -2,7 +2,6 @@ import ErrorUI from "@/components/ui/error-ui/error-ui";
 import { getSingleTripRequestsApi } from "@/services/apis/ride.api";
 import { Metadata } from "next";
 import Image from "next/image";
-import SucessIcon from "/public/svgs/success.svg";
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
 import { StatusColorsMap } from "@/helpers/status";
@@ -73,7 +72,7 @@ export default async function page({
       <div className="container py-16 md:py-24">
         <div className="col-center gap-5 md:gap-8">
           <div className="bg-Aqua-0 flex-center size-28 md:size-36">
-            <Image src={SucessIcon} alt="Success icon" />
+            <Image src="/svgs/success.svg" alt="Success icon" width={80} height={80} />
           </div>
           <div className="col-center gap-2">
             <h1 className="text-center text-3xl font-semibold md:text-4xl">

@@ -1,7 +1,6 @@
 "use client";
 import { useState, useEffect } from "react";
 import { Trash } from "lucide-react";
-import Upload from "/public/svgs/upload.svg";
 import { DocumentDisplayWithKey } from "../document-schema";
 import {
   Dialog,
@@ -119,7 +118,7 @@ const RejectedDocumentModal = ({
               htmlFor="file-upload"
               className="flex cursor-pointer flex-col items-center justify-center p-6"
             >
-              <Image src={Upload} alt="upload icon" />
+              <Image src="/svgs/upload.svg" alt="upload icon" width={48} height={48} />
               <p className="text-Aqua-300 mt-2 max-w-[175px] text-center text-base font-medium hover:underline md:text-lg">
                 {" "}
                 No photo added, click here to upload

@@ -2,12 +2,6 @@ import Faq from "@/components/main/landing/faq";
 import Testimony from "@/components/main/landing/testimony";
 import { Metadata } from "next";
 import Image from "next/image";
-import WhyImage from "/public/images/agent-why.png";
-import BusinessVehicle from "/public/images/business-vehicle.png";
-import Why1 from "/public/svgs/agent-1.svg";
-import Why2 from "/public/svgs/agent-2.svg";
-import Why3 from "/public/svgs/business-3.svg";
-import Why4 from "/public/svgs/agent-4.svg";
 import Disclaimer from "@/components/main/landing/disclaimer";
 
 export const metadata: Metadata = {
@@ -106,7 +100,7 @@ export default function page() {
           <div className="grid w-full gap-6 lg:grid-cols-3">
             <div className="col-start gap-6">
               <div className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6">
-                <Image src={Why1} alt="icon" />
+                <Image src="/svgs/agent-1.svg" alt="icon" width={80} height={80} />
                 <div className="col-start gap-4">
                   <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
                     Customised Travel & Billing
@@ -118,7 +112,7 @@ export default function page() {
                 </div>
               </div>
               <div className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6">
-                <Image src={Why2} alt="icon" />
+                <Image src="/svgs/agent-2.svg" alt="icon" width={80} height={80} />
                 <div className="col-start gap-4">
                   <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
                     Scale with Ease
@@ -131,11 +125,11 @@ export default function page() {
               </div>
             </div>
             <div className="w-full">
-              <Image src={WhyImage} alt="why image" className="rounded-lg" />
+              <Image src="/images/agent-why.png" alt="why image" className="rounded-lg" width={600} height={400} />
             </div>
             <div className="col-start gap-6">
               <div className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6">
-                <Image src={Why3} alt="icon" />
+                <Image src="/svgs/business-3.svg" alt="icon" width={80} height={80} />
                 <div className="col-start gap-4">
                   <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
                     Reliable & Premium Service
@@ -148,7 +142,7 @@ export default function page() {
                 </div>
               </div>
               <div className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6">
-                <Image src={Why4} alt="icon" />
+                <Image src="/svgs/agent-4.svg" alt="icon" width={80} height={80} />
                 <div className="col-start gap-4">
                   <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
                     Dedicated Support & Technology
@@ -166,7 +160,7 @@ export default function page() {
       </section>
       <section className="w-full">
         <div className="container py-12 md:py-16">
-          <Image src={BusinessVehicle} alt="business vehicle icon" />
+          <Image src="/images/business-vehicle.png" alt="business vehicle icon" width={800} height={400} />
         </div>
       </section>
       <Testimony

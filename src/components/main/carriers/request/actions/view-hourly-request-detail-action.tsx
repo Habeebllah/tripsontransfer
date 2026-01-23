@@ -13,8 +13,6 @@ import { Clock4, Luggage, PlaneLanding, Users, X } from "lucide-react";
 import CancelOfferAction from "./cancel-offer-action";
 import DownIcon from "@/components/icons/down-icon";
 import Image from "next/image";
-import KidSeat from "/public/svgs/kid-seat.svg";
-import Chat from "/public/svgs/chat.svg";
 import { formattedShortDate, formatTime } from "@/helpers/date";
 import useTimeLeft, {
   parseOfferValidityToSeconds,
@@ -161,7 +159,7 @@ export default function ViewHourlyRequestDetailAction({
             <p>Adult {adults}</p>
           </div>
           <div className="flex-start gap-3">
-            <Image src={KidSeat} alt="kid-seat icon" />
+            <Image src="/svgs/kid-seat.svg" alt="kid-seat icon" width={24} height={24} />
 
             <p>Kids {kids}</p>
           </div>
@@ -179,7 +177,7 @@ export default function ViewHourlyRequestDetailAction({
           )}
           {comment.length > 0 && (
             <div className="flex-start gap-3">
-              <Image className="size-5" src={Chat} alt="chat seat" />
+              <Image className="size-5" src="/svgs/chat.svg" alt="chat seat" width={20} height={20} />
 
               <p>{comment ?? "-"}</p>
             </div>

@@ -1,10 +1,5 @@
 "use client";
 import Image from "next/image";
-import WhyImage from "/public/images/why.png";
-import Why1 from "/public/svgs/why1.svg";
-import Why2 from "/public/svgs/why2.svg";
-import Why3 from "/public/svgs/why3.svg";
-import Why4 from "/public/svgs/why4.svg";
 import { useTranslation } from "react-i18next";
 
 export default function Why() {
@@ -44,7 +39,7 @@ export default function Why() {
         <div className="grid w-full gap-6 lg:grid-cols-3">
           <div className="col-start gap-6">
             <div className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6">
-              <Image src={Why1} alt="icon" />
+              <Image src="/svgs/why1.svg" alt="icon" width={80} height={80} />
               <div className="col-start gap-4">
                 <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
                   {t("why_1_title")}
@@ -55,7 +50,7 @@ export default function Why() {
               </div>
             </div>
             <div className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6">
-              <Image src={Why2} alt="icon" />
+              <Image src="/svgs/why2.svg" alt="icon" width={80} height={80} />
               <div className="col-start gap-4">
                 <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
                   {t("why_2_title")}
@@ -65,11 +60,11 @@ export default function Why() {
             </div>
           </div>
           <div className="w-full">
-            <Image src={WhyImage} alt="why image" className="rounded-lg" />
+            <Image src="/images/why.png" alt="why image" className="rounded-lg" width={600} height={400} />
           </div>
           <div className="col-start gap-6">
             <div className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6">
-              <Image src={Why3} alt="icon" />
+              <Image src="/svgs/why3.svg" alt="icon" width={80} height={80} />
               <div className="col-start gap-4">
                 <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
                   {t("why_3_title")}
@@ -80,7 +75,7 @@ export default function Why() {
               </div>
             </div>
             <div className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6">
-              <Image src={Why4} alt="icon" />
+              <Image src="/svgs/why4.svg" alt="icon" width={80} height={80} />
               <div className="col-start gap-4">
                 <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
                   {t("why_4_title")}

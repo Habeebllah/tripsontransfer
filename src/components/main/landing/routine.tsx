@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import RouteImage from "/public/images/route.png";
 import { useState } from "react";
 import { cn } from "@/lib/utils";
 import { TFunction } from "i18next";
@@ -84,7 +83,7 @@ export default function Routine() {
             ))}
           </div>
           <div className="flex w-full items-end justify-end">
-            <Image src={RouteImage} alt="route image" className="rounded-lg" />
+            <Image src="/images/route.png" alt="route image" className="rounded-lg" width={600} height={400} />
           </div>
         </div>
       </div>

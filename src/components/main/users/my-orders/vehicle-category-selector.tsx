@@ -1,6 +1,4 @@
 import Image from "next/image";
-import BriefCase from "/public/svgs/briefcase.svg";
-import User from "/public/svgs/user.svg";
 import { cn } from "@/lib/utils";
 import { useFetchVehicleCategory } from "./hooks/use-fetch-vehicle-category";
 import { getCurrencySymbol } from "@/lib/currency";
@@ -57,9 +55,9 @@ export default function VehicleCategorySelector({
                   <div className="col-start text-Grey-900 gap-1 text-sm">
                     <p className="font-medium">{category.name}</p>
                     <div className="flex items-center gap-1">
-                      <Image src={User} alt="passengers" />
+                      <Image src="/svgs/user.svg" alt="passengers" width={16} height={16} />
                       <span>x {category.no_of_passengers}</span>
-                      <Image src={BriefCase} alt="icon" />
+                      <Image src="/svgs/briefcase.svg" alt="icon" width={16} height={16} />
                       <span>x {category.no_of_bags}</span>
                     </div>
                   </div>
@@ -104,9 +102,9 @@ export default function VehicleCategorySelector({
                   <div className="col-start text-Grey-900 gap-1 text-sm">
                     <p className="font-medium">{category.name}</p>
                     <div className="flex items-center gap-1">
-                      <Image src={User} alt="passengers" />
+                      <Image src="/svgs/user.svg" alt="passengers" width={16} height={16} />
                       <span>x {category.no_of_passengers}</span>
-                      <Image src={BriefCase} alt="icon" />
+                      <Image src="/svgs/briefcase.svg" alt="icon" width={16} height={16} />
                       <span>x {category.no_of_bags}</span>
                     </div>
                   </div>

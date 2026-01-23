@@ -2,12 +2,7 @@
 
 import { useBooking } from "@/context/booking-context";
 import Image from "next/image";
-import User from "/public/svgs/user.svg";
-import BriefCase from "/public/svgs/briefcase.svg";
 import { format } from "date-fns";
-import Chat from "/public/svgs/chat.svg";
-import Edit from "/public/svgs/edit.svg";
-import KidSeat from "/public/svgs/kid-seat.svg";
 import { Calendar, Luggage, Users } from "lucide-react";
 import { useRouter } from "next/navigation";
 import GuageIcon from "../../icons/guage-icon";
@@ -62,7 +57,7 @@ export default function BookingInfo({
       <div className="border-Grey-50 flex-between w-full border-b px-4 py-2">
         <h2 className="text-Grey-900 text-base font-semibold">Your Booking</h2>
         <button onClick={() => back()} type="button">
-          <Image src={Edit} alt="edit" />
+          <Image src="/svgs/edit.svg" alt="edit" width={20} height={20} />
         </button>
       </div>
       <div className="w-full space-y-4 p-4">
@@ -121,9 +116,9 @@ export default function BookingInfo({
             <div className="col-start text-Grey-900 gap-1 text-sm">
               <p className="font-medium">{vehicleDetails.name}</p>
               <div className="flex items-center gap-1">
-                <Image src={User} alt="passengers" />
+                <Image src="/svgs/user.svg" alt="passengers" width={16} height={16} />
                 <span>x {vehicleDetails.no_of_passengers}</span>
-                <Image src={BriefCase} alt="icon" />
+                <Image src="/svgs/briefcase.svg" alt="icon" width={16} height={16} />
                 <span>x {vehicleDetails.no_of_bags}</span>
               </div>
             </div>
@@ -175,7 +170,7 @@ export default function BookingInfo({
                 <p>Adult {adults}</p>
               </div>
               <div className="flex-start gap-3">
-                <Image src={KidSeat} alt="kid-seat icon" />
+                <Image src="/svgs/kid-seat.svg" alt="kid-seat icon" width={24} height={24} />
 
                 <p>Kids {kids.infant + kids.convertible + kids.booster}</p>
               </div>
@@ -188,7 +183,7 @@ export default function BookingInfo({
           )}
 
           <div className="flex-start gap-3">
-            <Image className="size-5" src={Chat} alt="chat seat" />
+            <Image className="size-5" src="/svgs/chat.svg" alt="chat seat" width={20} height={20} />
 
             <p>{comment || "-"}</p>
           </div>

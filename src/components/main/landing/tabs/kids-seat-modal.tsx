@@ -13,9 +13,6 @@ import { Minus, Plus } from "lucide-react";
 import Image from "next/image";
 import { useBooking } from "@/context/booking-context";
 import BaseButton from "@/components/ui/buttons/base-button";
-import Infant from "/public/svgs/infant.svg";
-import Convertable from "/public/svgs/convertable.svg";
-import Booster from "/public/svgs/booster.svg";
 
 interface KidsSeatModalProps {
   children: React.ReactNode;
@@ -51,8 +48,10 @@ export default function KidsSeatModal({ children }: KidsSeatModalProps) {
             <div className="flex items-center gap-2">
               <Image
                 className="size-6 md:size-14"
-                src={Infant}
+                src="/svgs/infant.svg"
                 alt="Infant carrier"
+                width={56}
+                height={56}
               />
               <div>
                 <p className="text-sm font-medium sm:text-base">
@@ -91,8 +90,10 @@ export default function KidsSeatModal({ children }: KidsSeatModalProps) {
             <div className="flex items-center gap-2">
               <Image
                 className="size-6 md:size-14"
-                src={Convertable}
+                src="/svgs/convertable.svg"
                 alt="Convertible seat"
+                width={56}
+                height={56}
               />
               <div>
                 <p className="text-sm font-medium sm:text-base">
@@ -131,8 +132,10 @@ export default function KidsSeatModal({ children }: KidsSeatModalProps) {
             <div className="flex items-center gap-2">
               <Image
                 className="size-6 md:size-14"
-                src={Booster}
+                src="/svgs/booster.svg"
                 alt="Booster seat"
+                width={56}
+                height={56}
               />
               <div>
                 <p className="text-sm font-medium sm:text-base">Booster seat</p>

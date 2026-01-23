@@ -1,6 +1,5 @@
 "use client";
 import Image from "next/image";
-import AboutImage from "/public/images/about.png";
 import { useTranslation } from "react-i18next";
 
 export default function AboutUsHero() {
@@ -22,7 +21,7 @@ export default function AboutUsHero() {
             </p>
           </div>
           <div className="w-full">
-            <Image src={AboutImage} alt="about image" />
+            <Image src="/images/about.png" alt="about image" width={600} height={400} />
           </div>
         </div>
       </div>

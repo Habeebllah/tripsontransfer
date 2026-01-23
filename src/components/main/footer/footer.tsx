@@ -1,8 +1,6 @@
 "use client";
 import { getFooterLinks, socialLinks } from "./routes";
 import Image from "next/image";
-import AppleStore from "/public/svgs/apple-store.svg";
-import PlayStore from "/public/svgs/google-play.svg";
 import Link from "next/link";
 import CountryChanger from "@/components/ui/options/country-changer";
 import { useTranslation } from "react-i18next";
@@ -30,14 +28,18 @@ export default function Footer() {
                     </span>
                     <div className="flex flex-row gap-2 mt-1 md:gap-3 md:grid md:grid-cols-2 md:mt-2 lg:gap-4">
                       <Image
-                        src={AppleStore}
+                        src="/svgs/apple-store.svg"
                         alt="Download on App Store"
                         className="w-24 h-auto sm:w-28 md:w-32 lg:w-36"
+                        width={144}
+                        height={48}
                       />
                       <Image
-                        src={PlayStore}
+                        src="/svgs/google-play.svg"
                         alt="Get it on Google Play"
                         className="w-24 h-auto sm:w-28 md:w-32 lg:w-36"
+                        width={144}
+                        height={48}
                       />
                     </div>
                   </li>
@@ -47,14 +49,18 @@ export default function Footer() {
                     </span>
                     <div className="flex flex-row gap-2 mt-1 md:gap-3 md:grid md:grid-cols-2 md:mt-2 lg:gap-4">
                       <Image
-                        src={AppleStore}
+                        src="/svgs/apple-store.svg"
                         alt="Download on App Store"
                         className="w-24 h-auto sm:w-28 md:w-32 lg:w-36"
+                        width={144}
+                        height={48}
                       />
                       <Image
-                        src={PlayStore}
+                        src="/svgs/google-play.svg"
                         alt="Get it on Google Play"
                         className="w-24 h-auto sm:w-28 md:w-32 lg:w-36"
+                        width={144}
+                        height={48}
                       />
                     </div>
                   </li>

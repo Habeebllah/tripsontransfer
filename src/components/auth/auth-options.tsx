@@ -1,7 +1,5 @@
 import Image from "next/image";
 import { Button } from "../ui/button";
-import Google from "/public/svgs/auth/google.svg";
-import Mail from "/public/svgs/auth/mail.svg";
 import { handleError, handleSuccess } from "@/helpers/status";
 import { useSocialHooks } from "@/hooks/use-social-hooks";
 import { useAuthentication } from "@/context/authenticaion-context";
@@ -35,9 +33,11 @@ export default function AuthOptions({ setStep }: AuthOptionsProps) {
           <Loader2 className="text-Secondary-900 size-6 animate-spin" />
         ) : (
           <Image
-            src={Google}
+            src="/svgs/auth/google.svg"
             alt="google icon"
             className="absolute left-3 size-6 object-contain"
+            width={24}
+            height={24}
           />
         )}
         <span>{t("auth_options_google")}</span>
@@ -63,9 +63,11 @@ export default function AuthOptions({ setStep }: AuthOptionsProps) {
         onClick={() => setStep("email")}
       >
         <Image
-          src={Mail}
+          src="/svgs/auth/mail.svg"
           alt="Mail icon"
           className="absolute left-3 size-6 object-contain"
+          width={24}
+          height={24}
         />
         <span>{t("auth_options_email")}</span>
       </Button>

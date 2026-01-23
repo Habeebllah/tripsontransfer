@@ -1,6 +1,5 @@
 "use client";
 import Image from "next/image";
-import MissionImage from "/public/images/about-mission.png";
 import { useTranslation } from "react-i18next";
 
 export default function AboutUsMission() {
@@ -47,7 +46,7 @@ export default function AboutUsMission() {
             </div>
           </div>
           <div className="col-start w-full gap-5">
-            <Image src={MissionImage} alt="mission image" />
+            <Image src="/images/about-mission.png" alt="mission image" width={600} height={400} />
             <div className="col-start border-Grey-100 w-full gap-5 rounded-2xl border px-4 py-5 transition-colors duration-300 md:px-6">
               <Image
                 src={"/svgs/airport-1.svg"}

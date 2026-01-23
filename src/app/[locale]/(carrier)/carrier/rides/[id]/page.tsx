@@ -9,7 +9,6 @@ import { cn } from "@/lib/utils";
 import { Calendar, TriangleAlert, User } from "lucide-react";
 import { Metadata } from "next";
 import Image from "next/image";
-import Chat from "/public/svgs/chat.svg";
 import ConfirmedModal from "@/components/main/carriers/rides/modals/confirmed-modal";
 import InProgressModal from "@/components/main/carriers/rides/modals/in-progress-modal";
 import CompletedModal from "@/components/main/carriers/rides/modals/completed-modal";
@@ -213,7 +212,7 @@ export default async function page({
                 <p>Distance {`${distance} ${distance_unit}`}</p>
               </div>
               <div className="flex-start gap-3">
-                <Image className="size-5" src={Chat} alt="chat seat" />
+                <Image className="size-5" src="/svgs/chat.svg" alt="chat seat" width={20} height={20} />
 
                 <p>{comment ?? "-"}</p>
               </div>

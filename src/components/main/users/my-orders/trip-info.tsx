@@ -1,8 +1,4 @@
 import Image from "next/image";
-import User from "/public/svgs/user.svg";
-import BriefCase from "/public/svgs/briefcase.svg";
-import Chat from "/public/svgs/chat.svg";
-import KidSeat from "/public/svgs/kid-seat.svg";
 import { Calendar, IdCard, Luggage, PlaneLanding, Users } from "lucide-react";
 import GuageIcon from "../../icons/guage-icon";
 import DistanceIcon from "../../icons/distance-icon";
@@ -100,9 +96,9 @@ export default function TripInfo({ data }: TripInfoProps) {
           <div className="flex-between text-Grey-900 w-full gap-1 text-sm">
             <p className="font-medium">{vehicle_category_name}</p>
             <div className="flex items-center gap-1">
-              <Image src={User} alt="passengers" />
+              <Image src="/svgs/user.svg" alt="passengers" width={16} height={16} />
               <span>x {vehicle_category_details.no_of_passengers}</span>
-              <Image src={BriefCase} alt="icon" />
+              <Image src="/svgs/briefcase.svg" alt="icon" width={16} height={16} />
               <span>x {vehicle_category_details.no_of_bags}</span>
             </div>
           </div>
@@ -144,7 +140,7 @@ export default function TripInfo({ data }: TripInfoProps) {
             <p>Adult {adults}</p>
           </div>
           <div className="flex-start gap-3">
-            <Image src={KidSeat} alt="kid-seat icon" />
+            <Image src="/svgs/kid-seat.svg" alt="kid-seat icon" width={24} height={24} />
 
             <p>Kids {kids}</p>
           </div>
@@ -170,7 +166,7 @@ export default function TripInfo({ data }: TripInfoProps) {
 
           {comment && comment.length > 0 && (
             <div className="flex-start gap-3">
-              <Image className="size-5" src={Chat} alt="chat seat" />
+              <Image className="size-5" src="/svgs/chat.svg" alt="chat seat" width={20} height={20} />
 
               <p>{comment || "-"}</p>
             </div>

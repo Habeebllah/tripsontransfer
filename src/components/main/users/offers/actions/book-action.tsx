@@ -23,8 +23,6 @@ import { useState } from "react";
 import languageToCountryCodeMap from "@/utils/language-country-map";
 import { showToast } from "@/lib/toast";
 import { getLanguageName } from "@/helpers/string";
-import StripeIcon from "/public/svgs/stripe.svg";
-import PaypalIcon from "/public/svgs/paypal.svg";
 
 export default function BookAction({
   offer,
@@ -326,7 +324,7 @@ export default function BookAction({
               )}
             >
               <div className="flex items-center gap-3">
-                <Image src={StripeIcon} alt="stripe icon" />
+                <Image src="/svgs/stripe.svg" alt="stripe icon" width={24} height={24} />
                 <span className="text-Grey-900 font-semibold">Stripe</span>
               </div>
               <div
@@ -354,7 +352,7 @@ export default function BookAction({
               )}
             >
               <div className="flex items-center gap-3">
-                <Image src={PaypalIcon} alt="paypal icon" />
+                <Image src="/svgs/paypal.svg" alt="paypal icon" width={24} height={24} />
                 <span className="text-Grey-900 font-semibold">Paypal</span>
                 {/* <span className="bg-Grey-100 text-Grey-600 rounded-full px-2 py-0.5 text-xs font-medium">
                   Coming Soon

@@ -1,5 +1,4 @@
 import Image from "next/image";
-import NetworkErrorIcon from "/public/svgs/reload.svg";
 import ReloadButton from "./reload-button";
 import { getErrorMessage } from "@/utils/error";
 import { stripHtml } from "@/helpers/string";
@@ -20,7 +19,7 @@ export default function ErrorUI({
     <div className="flex h-full w-full items-center justify-center bg-white py-9">
       <div className="mx-auto flex w-full max-w-[352px] flex-col items-center">
         <div className="mb-4">
-          <Image src={NetworkErrorIcon} alt="network error icon" />
+          <Image src="/svgs/reload.svg" alt="network error icon" width={48} height={48} />
         </div>
 
         <div className="mb-6 space-y-2 text-center">

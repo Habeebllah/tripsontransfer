@@ -1,6 +1,4 @@
 import Image from "next/image";
-import BriefCase from "/public/svgs/briefcase.svg";
-import User from "/public/svgs/user.svg";
 import BookAction from "./actions/book-action";
 import EmptyUI from "@/components/ui/empty-ui/empty-ui";
 import { OFFER_FEATURE_MAP, VEHICLES_OFFERS } from "@/mocks/constants";
@@ -69,9 +67,9 @@ export default function RenderingAvailableOffers({
                   </h3>
                   <div className="flex-start flex-wrap gap-2 text-sm font-bold">
                     <h5 className="text-sm">{vehicle_category_details.name}</h5>
-                    <Image src={User} alt="passengers" />
+                    <Image src="/svgs/user.svg" alt="passengers" width={16} height={16} />
                     <span>x {passengers}</span>
-                    <Image src={BriefCase} alt="icon" />
+                    <Image src="/svgs/briefcase.svg" alt="icon" width={16} height={16} />
                     <span>x {luggage}</span>
                   </div>
                   <div className="flex-start gap-3">

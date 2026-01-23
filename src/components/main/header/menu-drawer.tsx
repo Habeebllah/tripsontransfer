@@ -8,8 +8,6 @@ import {
   DrawerTitle,
   DrawerTrigger,
 } from "@/components/ui/drawer";
-import AppleStore from "/public/svgs/apple-store.svg";
-import PlayStore from "/public/svgs/google-play.svg";
 import Image from "next/image";
 import Link from "next/link";
 import { useTranslation } from "react-i18next";
@@ -138,8 +136,8 @@ export default function MenuDrawer() {
               <h3 className="text-base font-semibold md:text-lg">
                 {t("footer_company_title")}
               </h3>
-              <Image src={AppleStore} alt="applestore" />
-              <Image src={PlayStore} alt="playstore" />
+              <Image src="/svgs/apple-store.svg" alt="applestore" width={120} height={40} />
+              <Image src="/svgs/google-play.svg" alt="playstore" width={120} height={40} />
             </div>
           </div>
         </div>
