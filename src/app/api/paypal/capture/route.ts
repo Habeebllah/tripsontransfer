@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 
 const PAYPAL_API_URL =
-  process.env.PAYPAL_API_URL || "https://api-m.sandbox.paypal.com";
+  process.env.PAYPAL_API_URL || "https://api-m.paypal.com";
 
 async function getPayPalAccessToken() {
   const auth = Buffer.from(

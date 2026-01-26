@@ -44,7 +44,7 @@ export default function CreatePreferredPickupModal() {
       >
         <DialogHeader className="border-Grey-50 w-full border-b p-2">
           <DialogTitle className="text-Grey-900 text-start text-xl font-semibold text-lg md:text-2xl">
-          Add Preferred Operating Country & Provinces/States:
+          Add Preferred Operating Countries & Provinces/States:
           </DialogTitle>
         </DialogHeader>
         <form onSubmit={onSubmit} className="w-full space-y-6 px-5 pt-2 pb-8">

@@ -43,7 +43,7 @@ export default async function PreferredPickupAreasTab({
   return (
     <div className="col-center gap-5 rounded-lg">
       <h2 className="text-lg font-bold text-gray-800">
-        Preferred Operating Country & Provinces/States
+        Preferred Operating Countries & Provinces/States
       </h2>
       {paginatedPreferredPickupAreasData.data.length === 0 ? (
         <div className="w-full rounded-lg bg-white">

@@ -30,7 +30,7 @@ export const useDeletePreferredPickup = ({ id }: { id: string }) => {
       if (rsp?.error) {
         handleError("Something when wrong");
       } else {
-        handleSuccess("Preferred Operating Country & Provinces/States Deleted Successfully");
+        handleSuccess("Preferred Operating Countries & Provinces/States Deleted Successfully");
         setOpenModal(false);
         refresh();
       }

@@ -48,7 +48,7 @@ export default function EditPreferredPickupModal({
       >
         <DialogHeader className="border-Grey-50 w-full border-b p-2">
           <DialogTitle className="text-Grey-900 text-start text-lg font-semibold md:text-2xl">
-            Edit Preferred Operating Country & Provinces/States:
+            Edit Preferred Operating Countries & Provinces/States:
           </DialogTitle>
         </DialogHeader>
         <form onSubmit={onSubmit} className="w-full space-y-6 px-5 pt-2 pb-8">
