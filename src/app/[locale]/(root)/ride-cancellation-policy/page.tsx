@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Ride Cancellation, No-Show & Compensation Policy",
+  title: "Ride Cancellation, No-Show & Compensation Guidelines",
 };
 
 export default function page() {
@@ -10,8 +10,7 @@ export default function page() {
       <section className="text-Grey-900 w-full py-16">
         <div className="col-start container gap-6">
           <h1 className="text-3xl font-bold md:text-4xl lg:text-5xl">
-            GETTRANZPORT.COM — RIDE CANCELLATION, NO-SHOW & COMPENSATION POLICY
-            GUIDELINES
+            GETTRANZPORT.COM — RIDE CANCELLATION, NO-SHOW & COMPENSATION GUIDELINES
           </h1>
           <p className="text-lg font-normal">
             (For Passengers and Drivers)
