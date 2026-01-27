@@ -103,6 +103,11 @@ export const getFooterLinks = (t: TFunction) => [
         text: t("link_terms_and_condition"),
         href: "/terms-of-use",
       },
+      {
+        // text: t("link_ride_cancellation_policy"),
+        text: "Ride Cancellation, No-Show & Compensation Policy",
+        href: "/ride-cancellation-policy",
+      },
     ],
   },
   {
