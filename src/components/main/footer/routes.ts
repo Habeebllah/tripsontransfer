@@ -87,10 +87,10 @@ export const getFooterLinks = (t: TFunction) => [
       //   text: "Cookies Policy",
       //   href: "/cookies-policy",
       // },
-      {
-        text: t("link_cancellation_policy"),
-        href: "/cancellation-policy",
-      },
+      // {
+      //   text: t("link_cancellation_policy"),
+      //   href: "/cancellation-policy",
+      // },
       {
         text: t("link_operations_articles"),
         href: "/operations-articles",
@@ -105,7 +105,7 @@ export const getFooterLinks = (t: TFunction) => [
       },
       {
         // text: t("link_ride_cancellation_policy"),
-        text: "Ride Cancellation, No-Show & Compensation Guidelines",
+        text: "Ride Cancellation Policy & Guidelines",
         href: "/ride-cancellation-policy",
       },
     ],
