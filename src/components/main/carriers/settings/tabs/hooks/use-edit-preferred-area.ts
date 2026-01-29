@@ -87,11 +87,11 @@ export function useEditPreferredArea(area: CarrierPreferredPickupArea) {
   /** OPTIONS */
   const countryOptions = Country.getAllCountries()
     .sort((a, b) => a.name.localeCompare(b.name))
-    .map((c) => ({ name: c.name, value: c.isoCode }));
+    .map((c) => ({ name: c.name, value: c.name }));
 
   const stateOptions = availableStates.map((s) => ({
     name: s.name,
-    value: s.isoCode,
+    value: s.name,
   }));
 
   const cityOptions = availableCities.map((c) => ({

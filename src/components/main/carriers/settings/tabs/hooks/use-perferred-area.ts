@@ -25,6 +25,25 @@ export default function usePreferredArea() {
   const { userInfo } = useApplication();
   const [openModal, setOpenModal] = useState(false);
 
+  /** HELPER: Get country ISO code from country name */
+  const getCountryIsoCode = (countryName: string): string | undefined => {
+    const country = Country.getAllCountries().find(
+      (c) => c.name === countryName,
+    );
+    return country?.isoCode;
+  };
+
+  /** HELPER: Get country name from ISO code */
+  const getCountryNameFromIsoCode = (isoCode: string): string | undefined => {
+    const country = Country.getCountryByCode(isoCode);
+    return country?.name;
+  };
+
+  // Get default country name from userInfo (which contains ISO code)
+  const defaultCountryName = userInfo?.country
+    ? getCountryNameFromIsoCode(userInfo.country) ?? ""
+    : "";
+
   const {
     control,
     handleSubmit,
@@ -34,7 +53,7 @@ export default function usePreferredArea() {
   } = useForm<PreferredPickupAreasFormValues>({
     resolver: zodResolver(preferredPickupAreasSchema),
     defaultValues: {
-      country: userInfo?.country ?? "",
+      country: defaultCountryName,
       state: "",
       cities: [],
     },
@@ -58,7 +77,16 @@ export default function usePreferredArea() {
       return;
     }
 
-    const states: IState[] = State.getStatesOfCountry(selectedCountry).sort(
+    // Convert country name to ISO code for lookup
+    const countryIsoCode = getCountryIsoCode(selectedCountry);
+    if (!countryIsoCode) {
+      setAvailableStates([]);
+      setValue("state", "");
+      setValue("cities", []);
+      return;
+    }
+
+    const states: IState[] = State.getStatesOfCountry(countryIsoCode).sort(
       (a, b) => a.name.localeCompare(b.name),
     );
 
@@ -75,9 +103,25 @@ export default function usePreferredArea() {
       return;
     }
 
+    // Convert country name to ISO code for lookup
+    const countryIsoCode = getCountryIsoCode(selectedCountry);
+    if (!countryIsoCode) {
+      setAvailableCities([]);
+      setValue("cities", []);
+      return;
+    }
+
+    // Get state ISO code from state name
+    const stateData = availableStates.find((s) => s.name === selectedState);
+    if (!stateData) {
+      setAvailableCities([]);
+      setValue("cities", []);
+      return;
+    }
+
     const cities: ICity[] = City.getCitiesOfState(
-      selectedCountry,
-      selectedState,
+      countryIsoCode,
+      stateData.isoCode,
     ).sort((a, b) => a.name.localeCompare(b.name));
 
     setAvailableCities(cities);
@@ -87,7 +131,7 @@ export default function usePreferredArea() {
       "cities",
       (selectedCities || []).filter((c) => cities.some((ct) => ct.name === c)),
     );
-  }, [selectedCountry, selectedState]);
+  }, [selectedCountry, selectedState, availableStates]);
 
   /** REMOVE A CITY */
   const handleRemoveCity = (cityToRemove: string) => {
@@ -102,13 +146,13 @@ export default function usePreferredArea() {
     .sort((a, b) => a.name.localeCompare(b.name))
     .map((country) => ({
       name: country.name,
-      value: country.isoCode,
+      value: country.name,
     }));
 
   /** STATE OPTIONS */
   const stateOptions = availableStates.map((state) => ({
     name: state.name,
-    value: state.isoCode,
+    value: state.name,
   }));
 
   /** CITY OPTIONS */
