@@ -26,7 +26,7 @@ export default function useShareExperienceForm({
     useForm<ShareExperienceSchemaType>({
       resolver: zodResolver(ShareExperienceSchema),
       defaultValues: {
-        rating: 0,
+        rating: 5,
         comments: "",
       },
     });

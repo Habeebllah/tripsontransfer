@@ -83,7 +83,8 @@ export default function InProgressModal({ data }: { data: TripPageOffer }) {
                 How is your trip?
               </h2>
               <p className="text-Grey-300 text-center text-sm md:text-base">
-                Your feedback will help improve driving experience
+                Your feedback is very important to us, as it&apos;s the
+                yardstick to improve in your ride experience all the times
               </p>
             </div>
             <Controller
