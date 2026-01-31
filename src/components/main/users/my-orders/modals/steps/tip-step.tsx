@@ -83,7 +83,7 @@ export default function TipStep({ data }: StepProps) {
           className="bg-Aqua-25! size-20 text-2xl"
         />
         <h2 className="text-Grey-800 text-center text-xl font-bold md:text-2xl">
-          A 5 star ! <br /> Wanna add tip for{" "}
+          A 5 star ! <br /> Don&apos;t you like to tip your {" "}
           {driverInfo ? getFirstName(driverInfo.fullname) : "Driver"}?
         </h2>
       </div>
