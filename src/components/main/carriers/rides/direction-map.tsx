@@ -268,7 +268,7 @@ export default function DirectionMap({
       ) : (
         <div className="absolute inset-x-0 bottom-0 rounded-t-2xl bg-white p-4 shadow-lg">
           <h3 className="mb-1 text-xl font-semibold">
-            You have arrived at pickup
+            You have arrived at destination
           </h3>
           <p className="mb-4 text-sm text-gray-500">
             Tap below to start the trip.
