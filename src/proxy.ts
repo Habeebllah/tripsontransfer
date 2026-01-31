@@ -3,7 +3,7 @@ import i18nConfig from "./i18nConfig";
 import { NextRequest, NextResponse } from "next/server";
 import { updateSession, getUserSession } from "./services/sessions";
 
-export async function middleware(request: NextRequest) {
+export async function proxy(request: NextRequest) {
   const path = request.nextUrl.pathname;
   const user = await getUserSession();
 

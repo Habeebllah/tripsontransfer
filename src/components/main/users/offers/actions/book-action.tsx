@@ -127,6 +127,7 @@ export default function BookAction({
       });
 
       const data = await res.json();
+      console.log("🚀 ~ handlePaypalCheckout ~ data:", data)
 
       if (data?.url) {
         window.location.href = data.url;
@@ -134,6 +135,7 @@ export default function BookAction({
         showToast("Paypal checkout failed", "error");
       }
     } catch (err) {
+      console.log("🚀 ~ handlePaypalCheckout ~ err:", err)
       showToast(`Paypal error: ${err}`, "error");
     } finally {
       setLoading(false);
