@@ -11,15 +11,22 @@ import {
 } from "@vis.gl/react-google-maps";
 import { cn } from "@/lib/utils";
 import DirectionHUD from "@/components/ui/widgets/map/direction-hud";
-import BaseButton from "@/components/ui/buttons/base-button";
+import SubmitButton from "@/components/ui/buttons/submit-button";
 
 type DirectionMapProps = {
   rideId: string;
   from: string;
   to: string;
+  handleStartTrip: () => Promise<void>;
+  isSubmitting: boolean;
 };
 
-export default function DirectionMap({ from, to }: DirectionMapProps) {
+export default function DirectionMap({
+  from,
+  to,
+  handleStartTrip,
+  isSubmitting,
+}: DirectionMapProps) {
   const map = useMap();
   const routesLib = useMapsLibrary("routes");
   const geometryLib = useMapsLibrary("geometry");
@@ -168,7 +175,7 @@ export default function DirectionMap({ from, to }: DirectionMapProps) {
   };
 
   return (
-    <div className="relative h-dvh w-full">
+    <div className="relative mb-24 h-dvh w-full lg:mb-0">
       <Map
         mapId={process.env.NEXT_PUBLIC_GOOGLE_MAPS_MAPID}
         fullscreenControl={false}
@@ -266,9 +273,14 @@ export default function DirectionMap({ from, to }: DirectionMapProps) {
           <p className="mb-4 text-sm text-gray-500">
             Tap below to start the trip.
           </p>
-          <BaseButton className="bg-Grey-900! w-full">
-            Arrived at pickup
-          </BaseButton>
+          <SubmitButton
+            onClick={handleStartTrip}
+            isSubmitting={isSubmitting}
+            disabled={isSubmitting}
+            className="bg-Grey-900! w-full"
+          >
+            Arrived at Destination
+          </SubmitButton>
         </div>
       )}
     </div>

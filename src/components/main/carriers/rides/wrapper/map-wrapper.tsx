@@ -3,12 +3,18 @@
 import { useEffect, useState } from "react";
 import { showToast } from "@/lib/toast";
 import DirectionMap from "../direction-map";
+import { startTripRequestAction } from "@/lib/actions/ride-status.action";
+import { rideRequestTypeMap } from "@/mocks/constants";
+import { handleError, handleSuccess } from "@/helpers/status";
+import { useRouter } from "next/navigation";
 
 type Props = {
   rideId: string;
   pickupAddress: string;
   dropoffAddress?: string;
   mode: "pickup";
+  request_id?: string;
+  offer_type?: string;
 };
 
 export default function MapWrapperClient({
@@ -16,10 +22,36 @@ export default function MapWrapperClient({
   pickupAddress,
   dropoffAddress,
   mode,
+  request_id,
+  offer_type,
 }: Props) {
   const [from, setFrom] = useState<string | null>(null);
   const [to, setTo] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
+  const { refresh, push } = useRouter();
+
+  const [isSubmitting, setIsSubmitting] = useState(false);
+
+  const handleStartTrip = async () => {
+    setIsSubmitting(true);
+    try {
+      const rsp = await startTripRequestAction(String(request_id), {
+        request_type: rideRequestTypeMap[offer_type as RequestType],
+      });
+
+      if (rsp?.error) {
+        handleError(rsp?.message);
+      } else {
+        handleSuccess(rsp.message, push, `/carrier/rides?tab=scheduled-rides`);
+        refresh();
+      }
+    } catch (error) {
+      console.error("Error during email sign up:", error);
+      handleError("Something went wrong during email sign up.");
+    } finally {
+      setIsSubmitting(false);
+    }
+  };
 
   /* ---------------- Get current location ---------------- */
   useEffect(() => {
@@ -77,5 +109,13 @@ export default function MapWrapperClient({
     );
   }
 
-  return <DirectionMap rideId={rideId} from={from} to={to} />;
+  return (
+    <DirectionMap
+      rideId={rideId}
+      from={from}
+      to={to}
+      handleStartTrip={handleStartTrip}
+      isSubmitting={isSubmitting}
+    />
+  );
 }

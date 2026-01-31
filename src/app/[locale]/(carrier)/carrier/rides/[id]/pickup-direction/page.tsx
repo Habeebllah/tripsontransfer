@@ -13,10 +13,10 @@ export default async function page({
   searchParams,
 }: {
   params: Promise<{ id: string }>;
-  searchParams: Promise<{ offer_type: RequestType }>;
+  searchParams: Promise<{ offer_type: RequestType; request_id: string }>;
 }) {
   const { id } = await params;
-  const { offer_type } = await searchParams;
+  const { offer_type, request_id } = await searchParams;
   const rsp = await getSingleDriverScheduledOfferApi(id, offer_type);
 
   if (!rsp.ok) {
@@ -61,6 +61,8 @@ export default async function page({
             rideId={id}
             pickupAddress={pickup_address ?? pickup}
             dropoffAddress={dropoff_address ?? dropoff}
+            request_id={request_id}
+            offer_type={offer_type}
           />
         </div>
       )}

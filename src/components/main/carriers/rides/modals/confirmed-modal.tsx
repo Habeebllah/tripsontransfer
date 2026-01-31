@@ -39,7 +39,7 @@ export default function ConfirmedModal({ data }: { data: DriverOffer }) {
       navigator.geolocation.getCurrentPosition(
         () => {
           push(
-            `/carrier/rides/${rideId}/pickup-direction?offer_type=${data.offer_type}`,
+            `/carrier/rides/${rideId}/pickup-direction?offer_type=${data.offer_type}&request_id=${encodeURIComponent(data.request_id)}`,
           );
         },
         (error) => {
@@ -69,20 +69,20 @@ export default function ConfirmedModal({ data }: { data: DriverOffer }) {
         </p>
       </div>
       <div className="flex-between w-full gap-4">
-        <SubmitButton
-          onClick={handleStartTrip}
-          isSubmitting={isSubmitting}
-          disabled={isSubmitting}
-          className="bg-Grey-900! hover:bg-Grey-900/70!"
-        >
-          At pickup location
-        </SubmitButton>
         <BaseButton
-          className="text-Grey-900! border-Grey-100 border bg-white!"
+          className="text-white! border-Grey-100 border bg-[#028b1e]! hover:bg-[#026914]!"
           onClick={() => handleDirectionToPickup(String(data.offer_id))}
         >
           Direction to pickup
         </BaseButton>
+         <SubmitButton
+          onClick={handleStartTrip}
+          isSubmitting={isSubmitting}
+          disabled={isSubmitting}
+          className="bg-[#bf2424]! text-white! hover:bg-[#a61c1c]!"
+        >
+          At pickup location
+        </SubmitButton>
       </div>
     </div>
   );
