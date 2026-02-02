@@ -26,6 +26,8 @@ const DirectionsRendererComponent = ({
   from,
   to,
   onLocationsChanged,
+  onLoadingChange, // ✅ NEW
+  onError, // ✅ NEW
 }: {
   directionsService: google.maps.DirectionsService | null;
   directionsRenderer: google.maps.DirectionsRenderer | null;
@@ -36,14 +38,16 @@ const DirectionsRendererComponent = ({
     start: google.maps.LatLng | null,
     end: google.maps.LatLng | null,
   ) => void;
+  onLoadingChange: (loading: boolean) => void; // ✅ NEW
+  onError: (error: boolean) => void; // ✅ NEW
 }) => {
-  const [routes, setRoutes] = useState<google.maps.DirectionsRoute[]>([]);
-  console.log("🚀 ~ DirectionsRendererComponent ~ routes:", routes);
-
   useEffect(() => {
     if (!directionsService || !directionsRenderer || !map) return;
 
     if (from && to && from.trim() !== "" && to.trim() !== "") {
+      onLoadingChange(true); // ✅ NEW
+      onError(false); // ✅ NEW
+
       directionsService
         .route({
           origin: from,
@@ -52,9 +56,9 @@ const DirectionsRendererComponent = ({
           provideRouteAlternatives: true,
         })
         .then((response) => {
-          setRoutes(response.routes);
           directionsRenderer.setMap(map);
           directionsRenderer.setDirections(response);
+
           const leg = response.routes[0]?.legs[0];
           if (leg) {
             onLocationsChanged(leg.start_location, leg.end_location);
@@ -63,15 +67,17 @@ const DirectionsRendererComponent = ({
           }
         })
         .catch(() => {
-          // console.error("Directions request failed:", error);
           directionsRenderer.setDirections(null);
-          setRoutes([]);
           onLocationsChanged(null, null);
+          onError(true); // ✅ NEW
+        })
+        .finally(() => {
+          onLoadingChange(false); // ✅ NEW
         });
     } else {
       directionsRenderer.setDirections(null);
-      setRoutes([]);
       onLocationsChanged(null, null);
+      onLoadingChange(false); // ✅ NEW
     }
   }, [
     directionsService,
@@ -80,6 +86,8 @@ const DirectionsRendererComponent = ({
     from,
     to,
     onLocationsChanged,
+    onLoadingChange,
+    onError,
   ]);
 
   return null;
@@ -88,16 +96,26 @@ const DirectionsRendererComponent = ({
 export function RequestMapDisplay({ className, from, to }: MapDisplayProps) {
   const map = useMap();
   const routesLib = useMapsLibrary("routes");
+
+  // ✅ NEW: stable map instance for production refresh
+  const [mapReady, setMapReady] = useState<google.maps.Map | null>(null);
+
   const [directionsService, setDirectionsService] =
     useState<google.maps.DirectionsService | null>(null);
   const [directionsRenderer, setDirectionsRenderer] =
     useState<google.maps.DirectionsRenderer | null>(null);
+
   const [cameraProps, setCameraProps] =
     useState<MapCameraProps>(INITIAL_CAMERA);
+
   const [originLocation, setOriginLocation] =
     useState<google.maps.LatLng | null>(null);
   const [destinationLocation, setDestinationLocation] =
     useState<google.maps.LatLng | null>(null);
+
+  // ✅ NEW: loading + error state for directions
+  const [loadingDirections, setLoadingDirections] = useState(true);
+  const [directionsError, setDirectionsError] = useState(false);
 
   const handleLocationsChanged = useCallback(
     (start: google.maps.LatLng | null, end: google.maps.LatLng | null) => {
@@ -112,7 +130,14 @@ export function RequestMapDisplay({ className, from, to }: MapDisplayProps) {
     [],
   );
 
-  // Initialize DirectionsService and DirectionsRenderer
+  // ✅ NEW: ensure map is ready after production refresh
+  useEffect(() => {
+    if (map && !mapReady) {
+      setMapReady(map);
+    }
+  }, [map, mapReady]);
+
+  // Initialize DirectionsService and DirectionsRenderer (UNCHANGED)
   useEffect(() => {
     if (!routesLib) return;
     setDirectionsService(new routesLib.DirectionsService());
@@ -128,6 +153,18 @@ export function RequestMapDisplay({ className, from, to }: MapDisplayProps) {
         className,
       )}
     >
+      {/* ✅ NEW: Skeleton loader */}
+      {loadingDirections && (
+        <div className="absolute inset-0 z-10 animate-pulse bg-gray-300" />
+      )}
+
+      {/* ✅ NEW: Error UI */}
+      {directionsError && (
+        <div className="absolute inset-0 z-10 flex items-center justify-center bg-gray-100 text-sm text-gray-600">
+          Unable to load route
+        </div>
+      )}
+
       <Map
         {...cameraProps}
         onCameraChanged={handleCameraChange}
@@ -138,11 +175,14 @@ export function RequestMapDisplay({ className, from, to }: MapDisplayProps) {
         <DirectionsRendererComponent
           directionsService={directionsService}
           directionsRenderer={directionsRenderer}
-          map={map}
+          map={mapReady} // ✅ UPDATED: use stable map
           from={from}
           to={to}
           onLocationsChanged={handleLocationsChanged}
+          onLoadingChange={setLoadingDirections} // ✅ NEW
+          onError={setDirectionsError} // ✅ NEW
         />
+
         {originLocation && (
           <AdvancedMarker position={originLocation} title={"Pick-up point"}>
             <Pin
@@ -152,6 +192,7 @@ export function RequestMapDisplay({ className, from, to }: MapDisplayProps) {
             />
           </AdvancedMarker>
         )}
+
         {destinationLocation && (
           <AdvancedMarker
             position={destinationLocation}
