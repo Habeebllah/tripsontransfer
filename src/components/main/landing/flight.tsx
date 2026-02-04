@@ -15,7 +15,7 @@ export default function Flight() {
     { name: t("flight_car_7"), value: "Van" },
     { name: t("flight_car_8"), value: "Minibus" },
     { name: t("flight_car_9"), value: "Bus" },
-    { name: t("flight_car_10"), value: "Parcel" },
+    { name: t("flight_car_10"), value: "Delivery" },
   ];
 
   return (
