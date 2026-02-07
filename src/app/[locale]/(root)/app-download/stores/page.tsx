@@ -11,7 +11,7 @@ export default function page() {
       <section className="text-Grey-900 w-full py-16">
         <div className="col-start container gap-6">
           <h1 className="text-3xl font-bold md:text-4xl lg:text-5xl">
-            Download the &quot;Tranzport&quot; App
+            Download the &quot;GetTranzport&quot; App
           </h1>
           <p className="text-sm font-normal md:text-base">
             The Tranzport app by GetTranzport lets passengers book rides and
@@ -40,8 +40,7 @@ export default function page() {
                 <ul className="ml-4 list-inside list-disc text-sm font-normal md:text-base">
                   <li>Open Google Play Store on your Android device</li>
                   <li>
-                    Search for “Tranzport Passenger&quot; or &quot;Tranzport
-                    Driver&quot;
+                    Search for “GetTranzport - Ubiquitous Ride &quot; or &quot;GetTranzport - Ubiquitous Driver&quot;
                   </li>
                   <li>Tap Install</li>
                   <li>Open the app once installation is complete</li>
@@ -69,8 +68,7 @@ export default function page() {
                 <ul className="ml-4 list-inside list-disc text-sm font-normal md:text-base">
                   <li>Open the Apple App Store</li>
                   <li>
-                    Search for “Tranzport Passenger&quot; or &quot;Tranzport
-                    Driver&quot;
+                    Search for “GetTranzport - Ubiquitous Ride &quot; or &quot;GetTranzport - Ubiquitous Driver&quot;
                   </li>
                   <li>Tap Get and authenticate if required</li>
                   <li>Open the app after installation</li>
@@ -114,7 +112,7 @@ export default function page() {
                     href="https://gettranzport.com/"
                     className="text-blue-600 hover:underline"
                   >
-                    Use Tranzport on the Web.
+                    Use GetTranzport on the Web.
                   </Link>
                 </p>
               </div>
@@ -126,7 +124,7 @@ export default function page() {
               👤 Choose Your Role in the App
             </h3>
             <p className="text-sm font-normal md:text-base">
-              After installation, select how you want to use Tranzport:
+              After installation, select how you want to use GetTranzport:
             </p>
             <ul className="ml-4 list-inside list-disc text-sm font-normal md:text-base">
               <li>
@@ -166,7 +164,7 @@ export default function page() {
           <div className="col-start gap-2">
             <h3 className="text-lg font-bold">Start Your Journey Today</h3>
             <p className="text-sm font-normal md:text-base">
-              Download the &quot;Tranzport&quot; app and enjoy fair,
+              Download the &quot;GetTranzport&quot; app and enjoy fair,
               transparent, and flexible transportation fares—globally.
             </p>
             <p className="mt-2 text-sm font-normal md:text-base">
