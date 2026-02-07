@@ -74,6 +74,14 @@ export const getFooterLinks = (t: TFunction) => [
         href: "/faqs",
         text: t("link_faqs"),
       },
+      {
+        href: "/driver-manual",
+        text: "Driver Manual",
+      },
+      {
+        href: "/passenger-manual",
+        text: "Passenger Manual",
+      },
     ],
   },
   {
