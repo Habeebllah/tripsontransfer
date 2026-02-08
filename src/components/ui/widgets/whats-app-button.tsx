@@ -2,7 +2,7 @@
 
 const WhatsAppButton = () => {
   const whatsappLink =
-    "https://wa.me/14313342841?text=Hello%20GetTranzport%20-%20Ubiquitous%20Ride.%0AI%20want%20to%20book%20a%20ride-hire%20service.%0APickup:%20%0ADestination:%20%0ADate:%20%0ATime:%20%0AHow%20many%20Passengers:%20%0AHow%20many%20luggage:%20";
+    "https://wa.me/14313342841?text=Hello%20GetTranzport.com%20-%20Ubiquitous%20Ride.%20%20%0AI%20want%20to%20book%20a%20ride-hire%20service%20on%20you%20platform.%20%0APickup%20Address:%20%0ADestination%20Address:%20%0ARide%20Date:%20%0ARide%20Time:%20%0AHow%20many%20Passengers:%20%0AHow%20many%20luggage:%20%0AIs%20it%20a%20return%20ride?,%20if%20yes,%20then%20provide%20same%20details%20as%20above.%20%20%0AThank%20you%20for%20your%20patronage.";
 
   return (
     <a
