@@ -57,6 +57,7 @@
   "flight_car_8": "Minibus",
   "flight_car_9": "Bus",
   "flight_title": "Ons wagenpark bestaat uit verschillende soorten voertuigen.",
+  "footer": "{ \"s\": { \"0\": { \"t\": \"Kernservices\", \"i\": [ \"Luchthaventransfer\", \"VIP-transfer\", \"Ritverhuur voor lange afstanden\", \"Ritverhuur tussen steden\", \"Ophalen en afzetten op de luchthaven\", \"Passagierstransfer\", \"Artikelbezorging\", \"Busverhuur\" ] }, \"1\": { \"t\": \"Bedrijf\", \"i\": [ \"Over ons\", \"Landen waar we actief zijn\", \"Voor chauffeurs\", \"Voor bedrijven\", \"Voor agenten\" ] }, \"2\": { \"t\": \"Ondersteuning\", \"i\": [\"Hulp nodig?\", \"Veelgestelde vragen\", \"Handleiding voor chauffeurs\", \"Handleiding voor passagiers\"] }, \"3\": { \"t\": \"Juridisch\", \"i\": [ \"Privacybeleid\", \"Bedrijfsreglement\", \"Serviceovereenkomst\", \"Algemene voorwaarden\", \"Beleid voor annulering en niet-verschijnen met richtlijnen\" ] }, \"4\": { \"t\": \"Contact\", \"i\": [ \"info@GetTranzport.com\", \"support@GetTranzport.com\", \"+1 812-365-1362 (alleen bellen en sms'en)\", \"+1 431-334-2841 (alleen WhatsApp-chat)\" ] }, \"5\": { \"t\": \"Download onze mobiele apps:\", \"p\": \"\\\"GetTranzport\\\" - Ubiquitous Ride (voor passagiers)\", \"d\": \"\\\"GetTranzport\\\" - Ubiquitous Driver (voor chauffeurs)\" }, \"6\": \"Maak contact met ons op onze sociale mediaplatformen\" } }\n",
   "footer_airport_pickup_dropoff_text": "Vervoer van en naar de luchthaven",
   "footer_city_to_city_ride_hire_text": "Rit huren tussen steden",
   "footer_company_text": "Bedrijf",
@@ -85,28 +86,55 @@
   "langing_faq_3_title": "Kan ik mijn boeking wijzigen of annuleren?",
   "langing_faq_4_desc": "Alle chauffeurs zijn geverifieerde professionals met geldige rijbewijzen en goed onderhouden voertuigen om veiligheid, betrouwbaarheid en comfort te garanderen.",
   "langing_faq_4_title": "Hoe worden chauffeurs geselecteerd?",
-  "link_about_us": "Over ons",
-  "link_airport_transfer": "Luchthaventransfer",
-  "link_bus_rental": "Busverhuur",
-  "link_cancellation_policy": "Annuleringsbeleid",
-  "link_car_rental": "Voor chauffeurs",
-  "link_contact_support": "Steun",
-  "link_contact_us": "Contact",
-  "link_faqs": "Veelgestelde vragen",
-  "link_for_agent": "Voor agenten",
-  "link_for_business": "Voor zaken",
-  "link_get_help": "Krijg hulp",
-  "link_operations_articles": "Operationele artikelen",
-  "link_our_destinations": "Landen van operatie",
-  "link_privacy_policy": "Privacybeleid",
-  "link_service_agreement": "Serviceovereenkomst",
-  "link_terms_and_condition": "Algemene voorwaarden",
-  "link_vip_transfer": "VIP-overdracht",
   "long_distance_ride_hire_desc": "Ontworpen voor reizen tussen steden, staten en het hele land. Passagiers kunnen kiezen uit verschillende chauffeursopties, wat zorgt voor persoonlijk comfort en transparante prijzen voor lange afstanden.",
   "long_distance_ride_hire_feature_1": "Transparante tarieven die door de chauffeur worden doorgegeven.",
   "long_distance_ride_hire_feature_2": "Comfortabele voertuigen, geschikt voor lange ritten.",
   "long_distance_ride_hire_feature_3": "Vrijheid om uw voorkeurschauffeur en prijs te kiezen",
   "long_distance_ride_hire_feature_4": "Ideaal voor zakenreizen, verhuizingen of lange privéreizen.",
+  "menu_drawer": {
+    "s": {
+      "0": {
+        "t": "Kernservices",
+        "i": [
+          "Luchthaventransfer",
+          "VIP-transfer",
+          "Vervoer over lange afstand",
+          "Vervoer tussen steden",
+          "Ophalen en afzetten op de luchthaven",
+          "Passagierstransfer",
+          "Bezorging van artikelen",
+          "Busverhuur"
+        ]
+      },
+      "1": {
+        "t": "Bedrijf",
+        "i": [
+          "Over ons",
+          "Landen waar we actief zijn",
+          "Voor chauffeurs",
+          "Voor bedrijven",
+          "Voor agenten"
+        ]
+      },
+      "2": {
+        "t": "Blogs",
+        "i": [
+          "Artikelen",
+          "Bronnen"
+        ]
+      },
+      "3": {
+        "t": "Ondersteuning",
+        "i": [
+          "Veelgestelde vragen",
+          "Ondersteuning"
+        ]
+      },
+      "4": {
+        "t": "Download de app"
+      }
+    }
+  },
   "mission_desc": "Het doel is om langeafstandsreizen eerlijk, betaalbaar, transparant en wereldwijd toegankelijk te maken door passagiers de mogelijkheid te geven hun voorkeurstarieven en -dienstverleners te kiezen.",
   "mission_title": "Missie",
   "not_tab_info": "Geen tabblad geselecteerd",

@@ -57,6 +57,7 @@
   "flight_car_8": "Mikoko",
   "flight_car_9": "Basi",
   "flight_title": "Meli yetu ya aina za magari",
+  "footer": "{\n  \"footer\": {\n    \"s\": {\n      \"0\": {\n        \"t\": \"Huduma za Msingi\",\n        \"i\": [\n          \"Usafiri wa Uwanja wa Ndege\",\n          \"Usafiri wa VIP\",\n          \"Kukodisha kwa Umbali Mrefu\",\n          \"Kukodisha kutoka Jiji hadi Jiji\",\n          \"Uchukuzi wa Uwanja wa Ndege & Kuacha\",\n          \"Usafiri wa Abiria\",\n          \"Uwasilishaji wa Vitu\",\n          \"Kukodisha Basi\"\n        ]\n      },\n      \"1\": {\n        \"t\": \"Kampuni\",\n        \"i\": [\n          \"Kuhusu Sisi\",\n          \"Nchi za Uendeshaji\",\n          \"Kwa Madereva\",\n          \"Kwa Biashara\",\n          \"Kwa Wakala\"\n        ]\n      },\n      \"2\": {\n        \"t\": \"Msaada\",\n        \"i\": [\"Pata Msaada\", \"Maswali Yanayoulizwa Mara kwa Mara\", \"Mwongozo wa Dereva\", \"Mwongozo wa Abiria\"]\n      },\n      \"3\": {\n        \"t\": \"Kisheria\",\n        \"i\": [\n          \"Sera ya Faragha\",\n          \"Makala za Uendeshaji\",\n          \"Mkataba wa Huduma\",\n          \"Masharti & Masharti\",\n          \"Sera ya Kufuta Safari & Sera ya Kutokuwepo na Miongozo\"\n        ]\n      },\n      \"4\": {\n        \"t\": \"Wasiliana\",\n        \"i\": [\n          \"info@GetTranzport.com\",\n          \"support@GetTranzport.com\",\n          \"+1 812-365-1362 (Piga & SMS tu)\",\n          \"+1 431-334-2841 (Chat ya WhatsApp tu)\"\n        ]\n      },\n      \"5\": {\n        \"t\": \"Pakua programu zetu za simu:\",\n        \"p\": \"\\\"GetTranzport\\\" - Usafiri wa Kila Mahali (kwa abiria)\",\n        \"d\": \"\\\"GetTranzport\\\" - Dereva wa Kila Mahali (kwa madereva)\"\n      },\n      \"6\": \"Ungana nasi kwenye majukwaa yetu ya kijamii\"\n    }\n  }\n}",
   "footer_airport_pickup_dropoff_text": "Uchukuzi wa Ndege & Kuacha",
   "footer_city_to_city_ride_hire_text": "Kukodisha Safari kutoka Jiji hadi Jiji",
   "footer_company_text": "Kampuni",
@@ -85,28 +86,55 @@
   "langing_faq_3_title": "Naweza kubadilisha au kufuta booking yangu?",
   "langing_faq_4_desc": "Madereva wote ni wataalamu waliothibitishwa wenye leseni halali na magari yaliyotunzwa vizuri ili kuhakikisha usalama, uaminifu, na faraja.",
   "langing_faq_4_title": "Madereva wanachaguliwa vipi?",
-  "link_about_us": "Kuhusu sisi",
-  "link_airport_transfer": "Usafiri wa Uwanja wa Ndege",
-  "link_bus_rental": "Kodi ya Basi",
-  "link_cancellation_policy": "Sera ya Kufuta",
-  "link_car_rental": "Kwa Madereva",
-  "link_contact_support": "Msaada",
-  "link_contact_us": "Wasiliana",
-  "link_faqs": "Maswali Yanayoulizwa Mara kwa Mara",
-  "link_for_agent": "Kwa Wakala",
-  "link_for_business": "Kwa biashara",
-  "link_get_help": "Pata Msaada",
-  "link_operations_articles": "Makala za Operesheni",
-  "link_our_destinations": "Nchi za shughuli",
-  "link_privacy_policy": "Sera ya Faragha",
-  "link_service_agreement": "Makubaliano ya Huduma",
-  "link_terms_and_condition": "Masharti na Masharti",
-  "link_vip_transfer": "Uhamisho wa VIP",
   "long_distance_ride_hire_desc": "Imeundwa kwa ajili ya kusafiri kati ya miji, majimbo, na nchi. Abiria wanachagua kutoka kwa ofa nyingi za madereva, wakiruhusu faraja ya kibinafsi na bei wazi za umbali mrefu.",
   "long_distance_ride_hire_feature_1": "Bei za wazi zilizowasilishwa na madereva",
   "long_distance_ride_hire_feature_2": "Magari ya faraja yanayofaa kwa safari ndefu",
   "long_distance_ride_hire_feature_3": "Uhuru wa kuchagua dereva anayependelea na bei",
   "long_distance_ride_hire_feature_4": "Inafaa kwa biashara, uhamiaji, au safari ndefu za kibinafsi.",
+  "menu_drawer": {
+    "s": {
+      "0": {
+        "t": "Huduma za Msingi",
+        "i": [
+          "Usafiri wa Uwanja wa Ndege",
+          "Usafiri wa VIP",
+          "Kukodisha Safari Ndefu",
+          "Kukodisha Safari kutoka Jiji hadi Jiji",
+          "Uchukuzi wa Uwanja wa Ndege & Kuangusha",
+          "Uhamisho wa Abiria",
+          "Uwasilishaji wa Vitu",
+          "Kukodisha Basi"
+        ]
+      },
+      "1": {
+        "t": "Kampuni",
+        "i": [
+          "Kuhusu Sisi",
+          "Nchi za Uendeshaji",
+          "Kwa Madereva",
+          "Kwa Biashara",
+          "Kwa Wakala"
+        ]
+      },
+      "2": {
+        "t": "Blogu",
+        "i": [
+          "Makala",
+          "Rasilimali"
+        ]
+      },
+      "3": {
+        "t": "Msaada",
+        "i": [
+          "Maswali Yanayoulizwa Mara kwa Mara",
+          "Msaada"
+        ]
+      },
+      "4": {
+        "t": "Pata Programu"
+      }
+    }
+  },
   "mission_desc": "Kufanya usafiri wa umbali mrefu kuwa wa haki, wa bei nafuu, wazi, na kufikiwa kimataifa kwa kuwapa abiria nguvu ya kuchagua bei za safari wanazopendelea na watoa huduma.",
   "mission_title": "Misheni",
   "not_tab_info": "Hakuna Tab iliyochaguliwa",

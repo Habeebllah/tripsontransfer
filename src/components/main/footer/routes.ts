@@ -1,137 +1,57 @@
+import { FooterSchema } from "@/types/translation";
 import { TFunction } from "i18next";
 
-export const getFooterLinks = (t: TFunction) => [
-  {
-    title: t("footer_core_services_text"),
-    links: [
-      {
-        href: "?query=airport_transfer",
-        text: t("link_airport_transfer"),
-      },
-      {
-        href: "?query=vip_transfer",
-        text: t("link_vip_transfer"),
-      },
-      {
-        href: "?query=long_distance_ride_hire",
-        text: t("footer_long_distance_ride_hire_text"),
-      },
-      {
-        href: "?query=city_to_city_ride_hire",
-        text: t("footer_city_to_city_ride_hire_text"),
-      },
-      {
-        href: "?query=airport_pickup_dropoff",
-        text: t("footer_airport_pickup_dropoff_text"),
-      },
-      {
-        href: "?query=passenger_transfer",
-        text: t("footer_passenger_transfer_text"),
-      },
-      {
-        href: "?query=item_delivery",
-        text: t("footer_item_delivery_text"),
-      },
-      {
-        href: "?query=bus_rental",
-        text: t("link_bus_rental"),
-      },
-    ],
-  },
-  {
-    title: t("footer_company_text"),
-    links: [
-      {
-        href: "/about",
-        text: t("link_about_us"),
-      },
-      {
-        href: "/destinations",
-        text: t("link_our_destinations"),
-      },
-      {
-        href: "/drivers",
-        text: t("link_car_rental"),
-      },
-      {
-        href: "/business",
-        text: t("link_for_business"),
-      },
-      {
-        href: "/agents",
-        text: t("link_for_agent"),
-      },
-    ],
-  },
-  {
-    title: t("link_contact_support"),
-    links: [
-      {
-        href: "/support",
-        text: t("link_get_help"),
-      },
-      {
-        href: "/faqs",
-        text: t("link_faqs"),
-      },
-    ],
-  },
-  {
-    title: t("footer_legal_text"),
-    links: [
-      {
-        text: t("link_privacy_policy"),
-        href: "/privacy-policy",
-      },
-      // {
-      //   text: "Cookies Policy",
-      //   href: "/cookies-policy",
-      // },
-      // {
-      //   text: t("link_cancellation_policy"),
-      //   href: "/cancellation-policy",
-      // },
-      {
-        text: t("link_operations_articles"),
-        href: "/operations-articles",
-      },
-      {
-        text: t("link_service_agreement"),
-        href: "/service-agreement",
-      },
-      {
-        text: t("link_terms_and_condition"),
-        href: "/terms-of-use",
-      },
-      {
-        // text: t("link_ride_cancellation_policy"),
-        text: "Ride Cancellation & No-Show Policy with Guidelines",
-        href: "/ride-cancellation-policy",
-      },
-    ],
-  },
-  {
-    title: t("link_contact_us"),
-    links: [
-      {
-        href: "mailto:info@GetTranzport.com",
-        text: "info@GetTranzport.com",
-      },
-      {
-        href: "mailto:support@GetTranzport.com",
-        text: "support@GetTranzport.com",
-      },
-      {
-        href: "tel:+14313342841",
-        text: "+1 812-365-1362 (Call & SMS only)",
-      },
-      {
-        href: "https://wa.me/14378710939",
-        text: "+1 431-334-2841 (WhatsApp chat only)",
-      },
-    ],
-  },
-];
+export const getFooterLinks = (t: TFunction) => {
+  const rawFooter = t("footer", { returnObjects: false });
+
+  // If i18next isn't ready, it returns "footer".
+  // If it is ready, it's returning that big JSON string.
+  if (!rawFooter || rawFooter === "footer") return [];
+
+  try {
+    const parsed = JSON.parse(rawFooter);
+    const data = parsed.s as FooterSchema;
+
+    const URLS = [
+      [
+        "?query=airport_transfer",
+        "?query=vip_transfer",
+        "?query=long_distance_ride_hire",
+        "?query=city_to_city_ride_hire",
+        "?query=airport_pickup_dropoff",
+        "?query=passenger_transfer",
+        "?query=item_delivery",
+        "?query=bus_rental",
+      ],
+      ["/about", "/destinations", "/drivers", "/business", "/agents"],
+      ["/support", "/faqs", "/driver-manual", "/passenger-manual"],
+      [
+        "/privacy-policy",
+        "/operations-articles",
+        "/service-agreement",
+        "/terms-of-use",
+        "/ride-cancellation-policy",
+      ],
+      [
+        "mailto:info@GetTranzport.com",
+        "mailto:support@GetTranzport.com",
+        "tel:+18123651362",
+        "https://wa.me/14313342841",
+      ],
+    ];
+
+    return (["0", "1", "2", "3", "4"] as const).map((key, idx) => ({
+      title: data[key].t,
+      links: data[key].i.map((text, i) => ({
+        href: URLS[idx][i] || "#",
+        text,
+      })),
+    }));
+  } catch (e) {
+    console.error("Footer JSON Parse Error:", e);
+    return [];
+  }
+};
 
 export const socialLinks = [
   {

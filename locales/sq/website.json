@@ -57,6 +57,7 @@
   "flight_car_8": "Minibusi",
   "flight_car_9": "Autobus",
   "flight_title": "Flota jonë e llojeve të automjeteve",
+  "footer": "{\n  \"footer\": {\n    \"s\": {\n      \"0\": {\n        \"t\": \"Shërbimet Kryesore\",\n        \"i\": [\n          \"Transferi nga Aeroporti\",\n          \"Transferi VIP\",\n          \"Qira për Udhëtime të Gjatë\",\n          \"Qira nga Qyteti në Qytet\",\n          \"Marrja dhe Lënia në Aeroport\",\n          \"Transferi i Pasagjerëve\",\n          \"Dorëzimi i Artikujve\",\n          \"Qiraja e Autobusëve\"\n        ]\n      },\n      \"1\": {\n        \"t\": \"Kompania\",\n        \"i\": [\n          \"Rreth Nesh\",\n          \"Vendet e operimit\",\n          \"Për Shoferët\",\n          \"Për Biznesin\",\n          \"Për Agjentët\"\n        ]\n      },\n      \"2\": {\n        \"t\": \"Mbështetje\",\n        \"i\": [\"Merr Ndihmë\", \"Pyetje të Shpeshta\", \"Manuali i Shoferit\", \"Manuali i Pasagjerit\"]\n      },\n      \"3\": {\n        \"t\": \"Ligji\",\n        \"i\": [\n          \"Politika e Privatësisë\",\n          \"Artikujt e Operacioneve\",\n          \"Marrëveshja e Shërbimit\",\n          \"Kushtet & Rregullat\",\n          \"Politika e Anulimit të Udhëtimit & Politika e Mos-Shfaqjes me Udhëzime\"\n        ]\n      },\n      \"4\": {\n        \"t\": \"Kontakti\",\n        \"i\": [\n          \"info@GetTranzport.com\",\n          \"support@GetTranzport.com\",\n          \"+1 812-365-1362 (Thirrje & SMS vetëm)\",\n          \"+1 431-334-2841 (Bisedë WhatsApp vetëm)\"\n        ]\n      },\n      \"5\": {\n        \"t\": \"Shkarko aplikacionet tona mobile:\",\n        \"p\": \"\\\"GetTranzport\\\" - Udhëtim i Pranishëm (për pasagjerët)\",\n        \"d\": \"\\\"GetTranzport\\\" - Shofer i Pranishëm (për shoferët)\"\n      },\n      \"6\": \"Lidhu me ne në platformat tona sociale\"\n    }\n  }\n}",
   "footer_airport_pickup_dropoff_text": "Marrja dhe Dërgimi në Aeroport",
   "footer_city_to_city_ride_hire_text": "Qira udhëtimi nga qyteti në qytet",
   "footer_company_text": "Kompania",
@@ -85,28 +86,55 @@
   "langing_faq_3_title": "A mund të modifikoj ose anuloj rezervimin tim?",
   "langing_faq_4_desc": "Të gjithë shoferët janë profesionistë të verifikuar me licenca të vlefshme dhe mjete të mirëmbajtura për të siguruar sigurinë, besueshmërinë dhe komoditetin.",
   "langing_faq_4_title": "Si zgjidhen shoferët?",
-  "link_about_us": "Rreth nesh",
-  "link_airport_transfer": "Transferi në aeroport",
-  "link_bus_rental": "Qira Autobusësh",
-  "link_cancellation_policy": "Politika e Anulimit",
-  "link_car_rental": "Për Shoferët",
-  "link_contact_support": "Mbështetje",
-  "link_contact_us": "Kontaktoni",
-  "link_faqs": "FAQS",
-  "link_for_agent": "Për Agjentët",
-  "link_for_business": "Për biznesin",
-  "link_get_help": "Merr Ndihmë",
-  "link_operations_articles": "Artikujt e Operacioneve",
-  "link_our_destinations": "Vendet e operacioneve",
-  "link_privacy_policy": "Politika e Privatësisë",
-  "link_service_agreement": "Marrëveshja e Shërbimit",
-  "link_terms_and_condition": "Kushtet dhe Kushtet",
-  "link_vip_transfer": "Transfer VIP",
   "long_distance_ride_hire_desc": "E dizajnuar për udhëtime ndërqytet, ndër-shtet dhe përmes vendit. Pasagjerët zgjedhin nga shumë oferta shoferësh, duke lejuar komoditet të personalizuar dhe çmime transparente për udhëtime të gjata.",
   "long_distance_ride_hire_feature_1": "Tarifat e paraqitura nga shoferët të transparencës",
   "long_distance_ride_hire_feature_2": "Mjetet e rehatshme të përshtatshme për udhëtime të gjata",
   "long_distance_ride_hire_feature_3": "Liria për të zgjedhur shoferin dhe çmimin e preferuar",
   "long_distance_ride_hire_feature_4": "Ideal për biznes, zhvendosje, ose udhëtime personale me distanca të gjata.",
+  "menu_drawer": {
+    "s": {
+      "0": {
+        "t": "Shërbimet Kryesore",
+        "i": [
+          "Transferi nga Aeroporti",
+          "Transferi VIP",
+          "Marrje me Qira për Distanca të Gjatë",
+          "Marrje me Qira nga Qyteti në Qytet",
+          "Marrja dhe Dërgimi nga Aeroporti",
+          "Transferi i Pasagjerëve",
+          "Dërgimi i Artikujve",
+          "Qiraja e Autobusëve"
+        ]
+      },
+      "1": {
+        "t": "Kompania",
+        "i": [
+          "Rreth Nesh",
+          "Vendet e Operacioneve",
+          "Për Shoferët",
+          "Për Biznesin",
+          "Për Agjentët"
+        ]
+      },
+      "2": {
+        "t": "Bloget",
+        "i": [
+          "Artikuj",
+          "Burime"
+        ]
+      },
+      "3": {
+        "t": "Mbështetje",
+        "i": [
+          "Pyetje të Shpeshta",
+          "Mbështetje"
+        ]
+      },
+      "4": {
+        "t": "Merrni Aplikacionin"
+      }
+    }
+  },
   "mission_desc": "Të bëjmë udhëtimet me distanca të gjata të drejta, të përballueshme, transparente dhe globalisht të aksesueshme duke u dhënë pasagjerëve fuqinë për të zgjedhur çmimet e preferuara të udhëtimit dhe ofruesit e shërbimeve.",
   "mission_title": "Misioni",
   "not_tab_info": "Asnjë Tab i Zgjedhur",

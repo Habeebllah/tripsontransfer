@@ -57,6 +57,7 @@
   "flight_car_8": "Autocarro",
   "flight_car_9": "Autocarro",
   "flight_title": "A nossa frota de tipos de veículos",
+  "footer": "{ \"s\": { \"0\": { \"t\": \"Serviços principais\", \"i\": [ \"Airport Transfer\", \"VIP Transfer\", \"Long Distance Ride-Hire\", \"City-to-City Ride-Hire\", \"Airport Pick-Up & Drop-Off\", \"Passenger Transfer\", \"Item Delivery\", \"Bus Rental\" ] }, \"1\": { \"t\": \"Empresa\", \"i\": [ \"Sobre nós\", \"Países de operações\", \"Para motoristas\", \"Para empresas\", \"Para agentes\" ] }, \"2\": { \"t\": \"Suporte\", \"i\": [\"Obter Ajuda\", \"FAQS\", \"Manual do Condutor\", \"Manual do Passageiro\"] }, \"3\": { \"t\": \"Legal\", \"i\": [ \"Política de Privacidade\", \"Artigos de Operações\", \"Contrato de Serviço\", \"Termos e Condições\", \"Política de Cancelamento de Viagens e No-Show com Diretrizes\" ] }, \"4\": { \"t\": \"Contacto\", \"i\": [ \"info@GetTranzport.com\", \"support@GetTranzport.com\", \"+1 812-365-1362 (Apenas chamada e SMS)\", \"+1 431-334-2841 (Apenas chat WhatsApp)\" ] }, \"5\": { \"t\": \"Descarregar as nossas aplicações móveis:\", \"p\": \"\\\"GetTranzport\\\" - Ubiquitous Ride (para passageiros)\", \"d\": \"\\\"GetTranzport\\\" - Ubiquitous Driver (para condutores)\" }, \"6\": \"Ligue-se a nós nas nossas plataformas sociais\" } }",
   "footer_airport_pickup_dropoff_text": "Recolha e entrega no aeroporto",
   "footer_city_to_city_ride_hire_text": "Aluguer de boleias de cidade para cidade",
   "footer_company_text": "Empresa",
@@ -85,28 +86,55 @@
   "langing_faq_3_title": "Posso modificar ou cancelar a minha reserva?",
   "langing_faq_4_desc": "Todos os motoristas são profissionais verificados com licenças válidas e veículos bem conservados para garantir segurança, fiabilidade e conforto.",
   "langing_faq_4_title": "Como são selecionados os condutores?",
-  "link_about_us": "Sobre nós",
-  "link_airport_transfer": "Transfer do aeroporto",
-  "link_bus_rental": "Aluguer de autocarros",
-  "link_cancellation_policy": "Política de cancelamento",
-  "link_car_rental": "Para condutores",
-  "link_contact_support": "Apoio",
-  "link_contact_us": "Contacto",
-  "link_faqs": "FAQS",
-  "link_for_agent": "Para agentes",
-  "link_for_business": "Para empresas",
-  "link_get_help": "Obter ajuda",
-  "link_operations_articles": "Artigos sobre operações",
-  "link_our_destinations": "Países de atividade",
-  "link_privacy_policy": "Política de privacidade",
-  "link_service_agreement": "Contrato de serviço",
-  "link_terms_and_condition": "Termos e condições",
-  "link_vip_transfer": "Transferência VIP",
   "long_distance_ride_hire_desc": "Concebido para viagens interurbanas, interestaduais e entre países. Os passageiros escolhem entre várias ofertas de condutores, permitindo um conforto personalizado e preços transparentes para viagens de longo curso.",
   "long_distance_ride_hire_feature_1": "Tarifas transparentes apresentadas pelos condutores",
   "long_distance_ride_hire_feature_2": "Veículos confortáveis e adequados para viagens longas",
   "long_distance_ride_hire_feature_3": "Liberdade para escolher o condutor e o preço preferidos",
   "long_distance_ride_hire_feature_4": "Ideal para viagens de negócios, deslocações ou viagens pessoais de longa distância.",
+  "menu_drawer": {
+    "s": {
+      "0": {
+        "t": "Core Services",
+        "i": [
+          "Airport Transfer",
+          "VIP Transfer",
+          "Long Distance Ride Hire",
+          "City to City Ride Hire",
+          "Airport Pickup & Dropoff",
+          "Passenger Transfer",
+          "Item Delivery",
+          "Bus Rental"
+        ]
+      },
+      "1": {
+        "t": "Company",
+        "i": [
+          "About Us",
+          "Countries of operations",
+          "For drivers",
+          "For business",
+          "For Agents"
+        ]
+      },
+      "2": {
+        "t": "Blogs",
+        "i": [
+          "Articles",
+          "Resources"
+        ]
+      },
+      "3": {
+        "t": "Support",
+        "i": [
+          "FAQs",
+          "Support"
+        ]
+      },
+      "4": {
+        "t": "Get the App"
+      }
+    }
+  },
   "mission_desc": "Tornar as viagens de longa distância justas, económicas, transparentes e globalmente acessíveis, dando aos passageiros o poder de escolher os preços das viagens e os prestadores de serviços da sua preferência.",
   "mission_title": "Missão",
   "not_tab_info": "Nenhum separador selecionado",

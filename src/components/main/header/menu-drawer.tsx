@@ -11,21 +11,14 @@ import {
 import Image from "next/image";
 import Link from "next/link";
 import { useTranslation } from "react-i18next";
-import {
-  getBlogMenuDrawerLinks,
-  getCompanyMenuDrawerLinks,
-  getServiceMenuDrawerLinks,
-  getSupportMenuDrawerLinks,
-} from "./routes";
 import { X } from "lucide-react";
 import InfoModal from "./modals/info-modal";
+import { useMenuDrawerI18n } from "@/hooks/use-application-translation";
+import { SERVICE_ICON_MAP, SERVICE_QUERY_MAP } from "./routes";
 
 export default function MenuDrawer() {
   const { t } = useTranslation();
-  const companyLinks = getCompanyMenuDrawerLinks(t);
-  const supportLinks = getSupportMenuDrawerLinks(t);
-  const blogLinks = getBlogMenuDrawerLinks(t);
-  const serviceLinks = getServiceMenuDrawerLinks(t);
+  const menu = useMenuDrawerI18n(t);
 
   return (
     <Drawer direction="right">
@@ -46,7 +39,7 @@ export default function MenuDrawer() {
       </DrawerTrigger>
       <DrawerContent
         aria-describedby={undefined}
-        className="h-screen min-w-[90%] overflow-x-hidden overflow-y-auto rounded-lg p-0 pb-20 md:right-8! md:my-auto md:max-h-[90vh] md:min-w-[644px] md:pb-0"
+        className="h-screen min-w-[90%] overflow-x-hidden overflow-y-auto rounded-lg p-0 pb-20 md:right-8! md:my-auto md:max-h-[90vh] md:min-w-161 md:pb-0"
       >
         <DrawerHeader className="w-full p-0!">
           <DrawerTitle className="flex-between w-full"></DrawerTitle>
@@ -54,61 +47,68 @@ export default function MenuDrawer() {
         <div className="grid size-full grid-cols-1 gap-3 overflow-y-auto p-2 md:grid-cols-[1fr_240px]">
           <div className="col-start gap-3 py-3 md:h-full md:overflow-hidden md:hover:overflow-x-hidden md:hover:overflow-y-auto">
             <h3 className="flex-between w-full text-base font-semibold md:text-lg">
-              <span>{t("footer_core_services_text")}</span>
+              <span>{menu.sections.services.title}</span>
               <DrawerClose className="md:hidden">
                 <X />
               </DrawerClose>
             </h3>
             <nav className="border-Grey-50 col-start w-full gap-2 rounded-lg border bg-white px-4 py-3">
-              {serviceLinks.map((link) => (
-                <DrawerClose key={link.text} asChild>
-                  <Link
-                    href={link.href}
-                    className="hover:text-Aqua-300 text-Grey-900 flex items-center justify-start gap-2 text-xs font-medium sm:text-sm md:text-base"
-                  >
-                    <div className="flex-center size-10 rounded-lg border-[#F3F3F5] bg-[#F9F9FA] sm:size-12">
-                      <link.icon />
-                    </div>
-                    <span>{link.text}</span>
-                    {/* {link.isNew && (
+              {menu.sections.services.items.map((link) => {
+                const Icon = SERVICE_ICON_MAP[link.key];
+                const href = SERVICE_QUERY_MAP[link.key];
+
+                return (
+                  <DrawerClose key={link.label} asChild>
+                    <Link
+                      href={href}
+                      className="hover:text-Aqua-300 text-Grey-900 flex items-center justify-start gap-2 text-xs font-medium sm:text-sm md:text-base"
+                    >
+                      <div className="flex-center size-10 rounded-lg border-[#F3F3F5] bg-[#F9F9FA] sm:size-12">
+                        <Icon />
+                      </div>
+                      <span>{link.label}</span>
+                      {/* {link.isNew && (
                       <span className="bg-Primary-0 border-Primary-25 flex-center text-Primary-300 gap-1 rounded-full px-1.5 py-0.5 text-xs font-bold uppercase">
                         <span>New</span>
                         <ChevronRight className="size-4" />
                       </span>
                     )} */}
-                  </Link>
-                </DrawerClose>
-              ))}
+                    </Link>
+                  </DrawerClose>
+                );
+              })}
             </nav>
           </div>
           <div className="bg-Grey-25 flex flex-col items-start justify-start gap-12 rounded-lg px-2 py-4 md:h-full md:justify-between md:overflow-hidden md:hover:overflow-x-hidden md:hover:overflow-y-auto">
             <div className="col-start gap-3">
               <h3 className="text-base font-semibold md:text-lg">
-                {t("footer_company_text")}
+                {menu.sections.company.title}
               </h3>
               <nav className="col-start gap-4">
-                {companyLinks.map((link) => (
-                  <DrawerClose key={link.text} asChild>
+                {menu.sections.company.items.map((link) => (
+                  <DrawerClose key={link.label} asChild>
                     <Link
                       href={link.href}
                       className="hover:text-Aqua-300 text-Grey-600 text-sm font-medium"
                     >
-                      {link.text}
+                      {link.label}
                     </Link>
                   </DrawerClose>
                 ))}
               </nav>
             </div>
             <div className="col-start gap-3">
-              <h3 className="text-base font-semibold md:text-lg">Blogs</h3>
+              <h3 className="text-base font-semibold md:text-lg">
+                {menu.sections.blogs.title}
+              </h3>
               <nav className="col-start gap-4">
-                {blogLinks.map((link) => (
-                  <DrawerClose key={link.text} asChild>
+                {menu.sections.blogs.items.map((link) => (
+                  <DrawerClose key={link.label} asChild>
                     <Link
                       href={link.href}
                       className="hover:text-Aqua-300 text-Grey-600 text-sm font-medium"
                     >
-                      {link.text}
+                      {link.label}
                     </Link>
                   </DrawerClose>
                 ))}
@@ -117,16 +117,16 @@ export default function MenuDrawer() {
 
             <div className="col-start gap-3">
               <h3 className="text-base font-semibold md:text-lg">
-                {t("link_contact_support")}
+                {menu.sections.support.title}
               </h3>
               <nav className="col-start gap-4">
-                {supportLinks.map((link) => (
-                  <DrawerClose key={link.text} asChild>
+                {menu.sections.support.items.map((link) => (
+                  <DrawerClose key={link.label} asChild>
                     <Link
                       href={link.href}
                       className="hover:text-Aqua-300 text-Grey-600 text-sm font-medium"
                     >
-                      {link.text}
+                      {link.label}
                     </Link>
                   </DrawerClose>
                 ))}
@@ -134,10 +134,20 @@ export default function MenuDrawer() {
             </div>
             <div className="col-start gap-3">
               <h3 className="text-base font-semibold md:text-lg">
-                {t("footer_company_title")}
+                {menu.sections.apps.title}
               </h3>
-              <Image src="/svgs/apple-store.svg" alt="applestore" width={120} height={40} />
-              <Image src="/svgs/google-play.svg" alt="playstore" width={120} height={40} />
+              <Image
+                src="/svgs/apple-store.svg"
+                alt="applestore"
+                width={120}
+                height={40}
+              />
+              <Image
+                src="/svgs/google-play.svg"
+                alt="playstore"
+                width={120}
+                height={40}
+              />
             </div>
           </div>
         </div>

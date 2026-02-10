@@ -57,6 +57,7 @@
   "flight_car_8": "Minibus",
   "flight_car_9": "Autobus",
   "flight_title": "Naša flota tipova vozila",
+  "footer": "{\n  \"footer\": {\n    \"s\": {\n      \"0\": {\n        \"t\": \"Osnovne usluge\",\n        \"i\": [\n          \"Transfer sa aerodroma\",\n          \"VIP transfer\",\n          \"Dugoročna vožnja\",\n          \"Vožnja između gradova\",\n          \"Preuzimanje i isporuka na aerodromu\",\n          \"Transfer putnika\",\n          \"Isporuka predmeta\",\n          \"Iznajmljivanje autobusa\"\n        ]\n      },\n      \"1\": {\n        \"t\": \"Kompanija\",\n        \"i\": [\n          \"O nama\",\n          \"Zemlje poslovanja\",\n          \"Za vozače\",\n          \"Za preduzeća\",\n          \"Za agente\"\n        ]\n      },\n      \"2\": {\n        \"t\": \"Podrška\",\n        \"i\": [\"Pomoć\", \"Često postavljana pitanja\", \"Priručnik za vozače\", \"Priručnik za putnike\"]\n      },\n      \"3\": {\n        \"t\": \"Pravno\",\n        \"i\": [\n          \"Politika privatnosti\",\n          \"Članci o poslovanju\",\n          \"Ugovor o uslugama\",\n          \"Uslovi i odredbe\",\n          \"Politika otkazivanja vožnje i pravila o nepojavljivanju\"\n        ]\n      },\n      \"4\": {\n        \"t\": \"Kontakt\",\n        \"i\": [\n          \"info@GetTranzport.com\",\n          \"support@GetTranzport.com\",\n          \"+1 812-365-1362 (Samo pozivi i SMS)\",\n          \"+1 431-334-2841 (Samo WhatsApp chat)\"\n        ]\n      },\n      \"5\": {\n        \"t\": \"Preuzmite naše mobilne aplikacije:\",\n        \"p\": \"\\\"GetTranzport\\\" - Sveprisutna vožnja (za putnike)\",\n        \"d\": \"\\\"GetTranzport\\\" - Sveprisutni vozač (za vozače)\"\n      },\n      \"6\": \"Povežite se s nama na našim društvenim platformama\"\n    }\n  }\n}",
   "footer_airport_pickup_dropoff_text": "Preuzimanje i ostavljanje na aerodromu",
   "footer_city_to_city_ride_hire_text": "Vožnja između gradova",
   "footer_company_text": "Kompanija",
@@ -85,28 +86,55 @@
   "langing_faq_3_title": "Mogu li da izmenim ili otkažem svoju rezervaciju?",
   "langing_faq_4_desc": "Svi vozači su provereni profesionalci sa važećim dozvolama i dobro održavanim vozilima kako bi se obezbedila sigurnost, pouzdanost i udobnost.",
   "langing_faq_4_title": "Kako se biraju vozači?",
-  "link_about_us": "O nama",
-  "link_airport_transfer": "Transfer na aerodrom",
-  "link_bus_rental": "Iznajmljivanje autobusa",
-  "link_cancellation_policy": "Politika otkazivanja",
-  "link_car_rental": "Za vozače",
-  "link_contact_support": "Podrška",
-  "link_contact_us": "Kontakt",
-  "link_faqs": "Česta pitanja",
-  "link_for_agent": "Za agente",
-  "link_for_business": "Za poslovanje",
-  "link_get_help": "Dobijte pomoć",
-  "link_operations_articles": "Operativni članci",
-  "link_our_destinations": "Zemlje delovanja",
-  "link_privacy_policy": "Politika privatnosti",
-  "link_service_agreement": "Ugovor o uslugama",
-  "link_terms_and_condition": "Uslovi i odredbe",
-  "link_vip_transfer": "VIP Transfer",
   "long_distance_ride_hire_desc": "Dizajnirano za međugradska, međudržavna i putovanja širom zemlje. Putnici biraju između više ponuda vozača, omogućavajući personalizovanu udobnost i transparentno određivanje cena za dugotrajna putovanja.",
   "long_distance_ride_hire_feature_1": "Transparentne cene koje su dostavili vozači",
   "long_distance_ride_hire_feature_2": "Udobna vozila pogodna za duža putovanja",
   "long_distance_ride_hire_feature_3": "Sloboda da izaberete preferiranog vozača i cenu",
   "long_distance_ride_hire_feature_4": "Idealno za poslovne, selidbe ili lična putovanja na velike udaljenosti.",
+  "menu_drawer": {
+    "s": {
+      "0": {
+        "t": "Osnovne usluge",
+        "i": [
+          "Transfer sa aerodroma",
+          "VIP transfer",
+          "Iznajmljivanje dugih vožnji",
+          "Vožnja od grada do grada",
+          "Preuzimanje i isporuka na aerodromu",
+          "Transfer putnika",
+          "Isporuka predmeta",
+          "Iznajmljivanje autobusa"
+        ]
+      },
+      "1": {
+        "t": "Kompanija",
+        "i": [
+          "O nama",
+          "Zemlje poslovanja",
+          "Za vozače",
+          "Za preduzeća",
+          "Za agente"
+        ]
+      },
+      "2": {
+        "t": "Blogovi",
+        "i": [
+          "Članci",
+          "Resursi"
+        ]
+      },
+      "3": {
+        "t": "Podrška",
+        "i": [
+          "Česta pitanja",
+          "Podrška"
+        ]
+      },
+      "4": {
+        "t": "Preuzmite aplikaciju"
+      }
+    }
+  },
   "mission_desc": "Da se dugoročna putovanja učine pravednim, pristupačnim, transparentnim i globalno dostupnim, dajući putnicima moć da izaberu cene vožnje i pružaoce usluga koje preferiraju.",
   "mission_title": "Misija",
   "not_tab_info": "Nema odabranog taba",

@@ -57,6 +57,7 @@
   "flight_car_8": "小巴",
   "flight_car_9": "公交车",
   "flight_title": "我们的车辆类型车队",
+  "footer": "{\n  \"footer\": {\n    \"s\": {\n      \"0\": {\n        \"t\": \"核心服务\",\n        \"i\": [\n          \"机场接送\",\n          \"VIP接送\",\n          \"长途租车\",\n          \"城市间租车\",\n          \"机场接送\",\n          \"乘客转移\",\n          \"物品递送\",\n          \"巴士租赁\"\n        ]\n      },\n      \"1\": {\n        \"t\": \"公司\",\n        \"i\": [\n          \"关于我们\",\n          \"运营国家\",\n          \"为司机\",\n          \"为企业\",\n          \"为代理\"\n        ]\n      },\n      \"2\": {\n        \"t\": \"支持\",\n        \"i\": [\"获取帮助\", \"常见问题\", \"司机手册\", \"乘客手册\"]\n      },\n      \"3\": {\n        \"t\": \"法律\",\n        \"i\": [\n          \"隐私政策\",\n          \"运营条款\",\n          \"服务协议\",\n          \"条款与条件\",\n          \"乘车取消与未出现政策及指南\"\n        ]\n      },\n      \"4\": {\n        \"t\": \"联系方式\",\n        \"i\": [\n          \"info@GetTranzport.com\",\n          \"support@GetTranzport.com\",\n          \"+1 812-365-1362 (仅限电话和短信)\",\n          \"+1 431-334-2841 (仅限WhatsApp聊天)\"\n        ]\n      },\n      \"5\": {\n        \"t\": \"下载我们的移动应用：\",\n        \"p\": \"\\\"GetTranzport\\\" - 无处不在的乘车（乘客使用）\",\n        \"d\": \"\\\"GetTranzport\\\" - 无处不在的司机（司机使用）\"\n      },\n      \"6\": \"在我们的社交平台上与我们联系\"\n    }\n  }\n}",
   "footer_airport_pickup_dropoff_text": "机场接送",
   "footer_city_to_city_ride_hire_text": "城市间乘车租赁",
   "footer_company_text": "公司",
@@ -85,28 +86,55 @@
   "langing_faq_3_title": "我可以修改或取消我的预订吗？",
   "langing_faq_4_desc": "所有司机都是经过验证的专业人士，持有有效的执照，并且车辆维护良好，以确保安全、可靠和舒适。",
   "langing_faq_4_title": "司机是如何被选中的？",
-  "link_about_us": "关于我们",
-  "link_airport_transfer": "机场接送",
-  "link_bus_rental": "巴士租赁",
-  "link_cancellation_policy": "取消政策",
-  "link_car_rental": "司机须知",
-  "link_contact_support": "支持",
-  "link_contact_us": "联系",
-  "link_faqs": "常见问题",
-  "link_for_agent": "代理人",
-  "link_for_business": "用于商业",
-  "link_get_help": "获取帮助",
-  "link_operations_articles": "操作文章",
-  "link_our_destinations": "运营国家",
-  "link_privacy_policy": "隐私政策",
-  "link_service_agreement": "服务协议",
-  "link_terms_and_condition": "条款与条件",
-  "link_vip_transfer": "VIP 转移",
   "long_distance_ride_hire_desc": "专为城市间、州际和跨国旅行而设计。乘客可以从多个司机报价中选择，享受个性化的舒适和透明的长途定价。",
   "long_distance_ride_hire_feature_1": "透明的司机提交费用",
   "long_distance_ride_hire_feature_2": "适合长途旅行的舒适车辆",
   "long_distance_ride_hire_feature_3": "选择首选司机和价格的自由",
   "long_distance_ride_hire_feature_4": "适合商务、搬迁或个人长途旅行。",
+  "menu_drawer": {
+    "s": {
+      "0": {
+        "t": "核心服务",
+        "i": [
+          "机场接送",
+          "VIP接送",
+          "长途出租车",
+          "城市间出租车",
+          "机场接送",
+          "乘客转移",
+          "物品递送",
+          "巴士租赁"
+        ]
+      },
+      "1": {
+        "t": "公司",
+        "i": [
+          "关于我们",
+          "运营国家",
+          "为司机",
+          "为企业",
+          "为代理"
+        ]
+      },
+      "2": {
+        "t": "博客",
+        "i": [
+          "文章",
+          "资源"
+        ]
+      },
+      "3": {
+        "t": "支持",
+        "i": [
+          "常见问题",
+          "支持"
+        ]
+      },
+      "4": {
+        "t": "获取应用程序"
+      }
+    }
+  },
   "mission_desc": "通过让乘客选择他们喜欢的乘车价格和服务提供商，使长途旅行变得公平、实惠、透明和全球可及。",
   "mission_title": "使命",
   "not_tab_info": "未选择标签",

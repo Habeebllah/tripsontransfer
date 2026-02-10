@@ -57,6 +57,7 @@
   "flight_car_8": "Kleinbus",
   "flight_car_9": "Bus",
   "flight_title": "Unsere Fahrzeugflotte",
+  "footer": "{ \"s\": { \"0\": { \"t\": \"Kernleistungen\", \"i\": [ \"Flughafentransfer\", \"VIP-Transfer\", \"Langstreckenfahrten\", \"Fahrten zwischen Städten\", \"Flughafenabholung & -rückgabe\", \"Personentransfer\", \"Lieferung von Gegenständen\", \"Busvermietung\" ] }, \"1\": { \"t\": \"Unternehmen\", \"i\": [ \"Über uns\", \"Länder, in denen wir tätig sind\", \"Für Fahrer\", \"Für Unternehmen\", \"Für Agenten\" ] }, \"2\": { \"t\": \"Support\", \"i\": [\"Hilfe\", \"FAQ\", \"Fahrerhandbuch\", \"Passagierhandbuch\"] }, \"3\": { \"t\": \"Rechtliches\", \"i\": [ \"Datenschutzrichtlinie\", \"Betriebsbestimmungen\", \"Servicevertrag\", \"Allgemeine Geschäftsbedingungen\", \"Richtlinien für Stornierungen und Nichterscheinen\" ] }, \"4\": { \"t\": \"Kontakt\", \"i\": [ \"info@GetTranzport.com\", \"support@GetTranzport.com\", \"+1 812-365-1362 (nur Anrufe & SMS)\", \"+1 431-334-2841 (nur WhatsApp-Chat)\" ] }, \"5\": { \"t\": \"Laden Sie unsere mobilen Apps herunter:\", \"p\": \"GetTranzport - Ubiquitous Ride (für Fahrgäste)\", \"d\": \"GetTranzport - Ubiquitous Driver (für Fahrer)\" }, \"6\": \"Verbinden Sie sich mit uns auf unseren sozialen Plattformen\" } }\n",
   "footer_airport_pickup_dropoff_text": "Flughafentransfer",
   "footer_city_to_city_ride_hire_text": "Fahrtenvermittlung zwischen Städten",
   "footer_company_text": "Unternehmen",
@@ -85,28 +86,55 @@
   "langing_faq_3_title": "Kann ich meine Buchung ändern oder stornieren?",
   "langing_faq_4_desc": "Alle Fahrer sind geprüfte Fachkräfte mit gültigen Lizenzen und gut gewarteten Fahrzeugen, um Sicherheit, Zuverlässigkeit und Komfort zu gewährleisten.",
   "langing_faq_4_title": "Wie werden die Fahrer ausgewählt?",
-  "link_about_us": "Über uns",
-  "link_airport_transfer": "Flughafentransfer",
-  "link_bus_rental": "Busvermietung",
-  "link_cancellation_policy": "Stornierungsbedingungen",
-  "link_car_rental": "Für Fahrer",
-  "link_contact_support": "Unterstützung",
-  "link_contact_us": "Kontakt",
-  "link_faqs": "Häufig gestellte Fragen",
-  "link_for_agent": "Für Agenten",
-  "link_for_business": "Für geschäftliche Zwecke",
-  "link_get_help": "Hilfe erhalten",
-  "link_operations_articles": "Betriebsartikel",
-  "link_our_destinations": "Einsatzländer",
-  "link_privacy_policy": "Datenschutzrichtlinie",
-  "link_service_agreement": "Servicevertrag",
-  "link_terms_and_condition": "Allgemeine Geschäftsbedingungen",
-  "link_vip_transfer": "VIP-Transfer",
   "long_distance_ride_hire_desc": "Konzipiert für Reisen zwischen Städten, Bundesstaaten und über Land. Fahrgäste können aus verschiedenen Fahrerangeboten wählen, was personalisierten Komfort und transparente Preise für Langstreckenfahrten ermöglicht.",
   "long_distance_ride_hire_feature_1": "Transparente, vom Fahrer übermittelte Fahrpreise",
   "long_distance_ride_hire_feature_2": "Komfortable Fahrzeuge, geeignet für lange Reisen",
   "long_distance_ride_hire_feature_3": "Freiheit, den bevorzugten Fahrer und Preis zu wählen",
   "long_distance_ride_hire_feature_4": "Ideal für Geschäftsreisen, Umzüge oder private Fernreisen.",
+  "menu_drawer": {
+    "s": {
+      "0": {
+        "t": "Kernleistungen",
+        "i": [
+          "Flughafentransfer",
+          "VIP-Transfer",
+          "Fernfahrten",
+          "Stadt-zu-Stadt-Fahrten",
+          "Flughafenabholung & -rückgabe",
+          "Personentransfer",
+          "Lieferung",
+          "Busvermietung"
+        ]
+      },
+      "1": {
+        "t": "Unternehmen",
+        "i": [
+          "Über uns",
+          "Länder, in denen wir tätig sind",
+          "Für Fahrer",
+          "Für Unternehmen",
+          "Für Agenten"
+        ]
+      },
+      "2": {
+        "t": "Blogs",
+        "i": [
+          "Artikel",
+          "Ressourcen"
+        ]
+      },
+      "3": {
+        "t": "Support",
+        "i": [
+          "FAQs",
+          "Support"
+        ]
+      },
+      "4": {
+        "t": "App herunterladen"
+      }
+    }
+  },
   "mission_desc": "Um Fernreisen fair, erschwinglich, transparent und weltweit zugänglich zu machen, indem den Fahrgästen die Möglichkeit gegeben wird, ihre bevorzugten Fahrpreise und Dienstleistungsanbieter auszuwählen.",
   "mission_title": "Mission",
   "not_tab_info": "Kein Tab ausgewählt",

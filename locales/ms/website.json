@@ -57,6 +57,7 @@
   "flight_car_8": "Minibus",
   "flight_car_9": "Bas",
   "flight_title": "Armada jenis kenderaan kami",
+  "footer": "{\n  \"footer\": {\n    \"s\": {\n      \"0\": {\n        \"t\": \"Perkhidmatan Teras\",\n        \"i\": [\n          \"Pemindahan Lapangan Terbang\",\n          \"Pemindahan VIP\",\n          \"Sewa Jarak Jauh\",\n          \"Sewa Dari Bandar Ke Bandar\",\n          \"Pengambilan & Penurunan Lapangan Terbang\",\n          \"Pemindahan Penumpang\",\n          \"Penghantaran Barang\",\n          \"Sewa Bas\"\n        ]\n      },\n      \"1\": {\n        \"t\": \"Syarikat\",\n        \"i\": [\n          \"Tentang Kami\",\n          \"Negara Operasi\",\n          \"Untuk Pemandu\",\n          \"Untuk Perniagaan\",\n          \"Untuk Ejen\"\n        ]\n      },\n      \"2\": {\n        \"t\": \"Sokongan\",\n        \"i\": [\"Dapatkan Bantuan\", \"Soalan Lazim\", \"Manual Pemandu\", \"Manual Penumpang\"]\n      },\n      \"3\": {\n        \"t\": \"Undang-Undang\",\n        \"i\": [\n          \"Dasar Privasi\",\n          \"Artikel Operasi\",\n          \"Perjanjian Perkhidmatan\",\n          \"Terma & Syarat\",\n          \"Dasar Pembatalan Perjalanan & Tidak Hadir dengan Garis Panduan\"\n        ]\n      },\n      \"4\": {\n        \"t\": \"Hubungi\",\n        \"i\": [\n          \"info@GetTranzport.com\",\n          \"support@GetTranzport.com\",\n          \"+1 812-365-1362 (Panggilan & SMS sahaja)\",\n          \"+1 431-334-2841 (Hanya sembang WhatsApp)\"\n        ]\n      },\n      \"5\": {\n        \"t\": \"Muat turun aplikasi mudah alih kami:\",\n        \"p\": \"\\\"GetTranzport\\\" - Perjalanan Ubiquitous (untuk penumpang)\",\n        \"d\": \"\\\"GetTranzport\\\" - Pemandu Ubiquitous (untuk pemandu)\"\n      },\n      \"6\": \"Sambungkan dengan kami di platform sosial kami\"\n    }\n  }\n}",
   "footer_airport_pickup_dropoff_text": "Pengambilan & Penurunan di Lapangan Terbang",
   "footer_city_to_city_ride_hire_text": "Sewa Perjalanan Dari Bandar Ke Bandar",
   "footer_company_text": "Syarikat",
@@ -85,28 +86,55 @@
   "langing_faq_3_title": "Bolehkah saya mengubah atau membatalkan tempahan saya?",
   "langing_faq_4_desc": "Semua pemandu adalah profesional yang disahkan dengan lesen yang sah dan kenderaan yang diselenggara dengan baik untuk memastikan keselamatan, kebolehpercayaan, dan keselesaan.",
   "langing_faq_4_title": "Bagaimana pemandu dipilih?",
-  "link_about_us": "Tentang kami",
-  "link_airport_transfer": "Penghantaran Lapangan Terbang",
-  "link_bus_rental": "Sewa Bas",
-  "link_cancellation_policy": "Dasar Pembatalan",
-  "link_car_rental": "Untuk Pemandu",
-  "link_contact_support": "Sokongan",
-  "link_contact_us": "Hubungi",
-  "link_faqs": "Soalan Lazim",
-  "link_for_agent": "Untuk Ejen",
-  "link_for_business": "Untuk perniagaan",
-  "link_get_help": "Dapatkan Bantuan",
-  "link_operations_articles": "Artikel Operasi",
-  "link_our_destinations": "Negara operasi",
-  "link_privacy_policy": "Dasar Privasi",
-  "link_service_agreement": "Perjanjian Perkhidmatan",
-  "link_terms_and_condition": "Terma & Syarat",
-  "link_vip_transfer": "Pemindahan VIP",
   "long_distance_ride_hire_desc": "Direka untuk perjalanan antara bandar, antara negeri, dan merentasi negara. Penumpang memilih daripada pelbagai tawaran pemandu, membolehkan keselesaan peribadi dan harga jarak jauh yang telus.",
   "long_distance_ride_hire_feature_1": "Kadar yang dihantar oleh pemandu yang telus",
   "long_distance_ride_hire_feature_2": "Kenderaan yang selesa sesuai untuk perjalanan jauh",
   "long_distance_ride_hire_feature_3": "Kebebasan untuk memilih pemandu dan harga yang diingini",
   "long_distance_ride_hire_feature_4": "Sesuai untuk perniagaan, pemindahan, atau perjalanan jarak jauh peribadi.",
+  "menu_drawer": {
+    "s": {
+      "0": {
+        "t": "Perkhidmatan Teras",
+        "i": [
+          "Pemindahan Lapangan Terbang",
+          "Pemindahan VIP",
+          "Sewa Perjalanan Jarak Jauh",
+          "Sewa Perjalanan Dari Bandar ke Bandar",
+          "Pengambilan & Penurunan Lapangan Terbang",
+          "Pemindahan Penumpang",
+          "Penghantaran Barang",
+          "Sewa Bas"
+        ]
+      },
+      "1": {
+        "t": "Syarikat",
+        "i": [
+          "Tentang Kami",
+          "Negara Operasi",
+          "Untuk Pemandu",
+          "Untuk Perniagaan",
+          "Untuk Ejen"
+        ]
+      },
+      "2": {
+        "t": "Blog",
+        "i": [
+          "Artikel",
+          "Sumber"
+        ]
+      },
+      "3": {
+        "t": "Sokongan",
+        "i": [
+          "Soalan Lazim",
+          "Sokongan"
+        ]
+      },
+      "4": {
+        "t": "Dapatkan Aplikasi"
+      }
+    }
+  },
   "mission_desc": "Untuk menjadikan perjalanan jarak jauh adil, mampu milik, telus, dan boleh diakses secara global dengan memberikan penumpang kuasa untuk memilih harga perjalanan dan penyedia perkhidmatan yang mereka suka.",
   "mission_title": "Misi",
   "not_tab_info": "Tiada Tab Dipilih",

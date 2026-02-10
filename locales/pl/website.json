@@ -57,6 +57,7 @@
   "flight_car_8": "Minibus",
   "flight_car_9": "Autobus",
   "flight_title": "Nasza flota typów pojazdów",
+  "footer": "{\n  \"footer\": {\n    \"s\": {\n      \"0\": {\n        \"t\": \"Usługi podstawowe\",\n        \"i\": [\n          \"Transfer z lotniska\",\n          \"Transfer VIP\",\n          \"Długodystansowa jazda na wynajem\",\n          \"Jazda między miastami na wynajem\",\n          \"Odbiór i dowóz na lotnisko\",\n          \"Transfer pasażerski\",\n          \"Dostawa przedmiotów\",\n          \"Wynajem autobusu\"\n        ]\n      },\n      \"1\": {\n        \"t\": \"Firma\",\n        \"i\": [\n          \"O nas\",\n          \"Kraje działalności\",\n          \"Dla kierowców\",\n          \"Dla firm\",\n          \"Dla agentów\"\n        ]\n      },\n      \"2\": {\n        \"t\": \"Wsparcie\",\n        \"i\": [\"Uzyskaj pomoc\", \"FAQ\", \"Podręcznik dla kierowców\", \"Podręcznik dla pasażerów\"]\n      },\n      \"3\": {\n        \"t\": \"Prawo\",\n        \"i\": [\n          \"Polityka prywatności\",\n          \"Artykuły operacyjne\",\n          \"Umowa serwisowa\",\n          \"Warunki & zasady\",\n          \"Polityka anulowania przejazdów & polityka braku obecności z wytycznymi\"\n        ]\n      },\n      \"4\": {\n        \"t\": \"Kontakt\",\n        \"i\": [\n          \"info@GetTranzport.com\",\n          \"support@GetTranzport.com\",\n          \"+1 812-365-1362 (tylko połączenia i SMS)\",\n          \"+1 431-334-2841 (tylko czat WhatsApp)\"\n        ]\n      },\n      \"5\": {\n        \"t\": \"Pobierz nasze aplikacje mobilne:\",\n        \"p\": \"\\\"GetTranzport\\\" - Wszechobecna jazda (dla pasażerów)\",\n        \"d\": \"\\\"GetTranzport\\\" - Wszechobecny kierowca (dla kierowców)\"\n      },\n      \"6\": \"Połącz się z nami na naszych platformach społecznościowych\"\n    }\n  }\n}",
   "footer_airport_pickup_dropoff_text": "Odbiór i dowóz na lotnisko",
   "footer_city_to_city_ride_hire_text": "Wynajem przejazdów między miastami",
   "footer_company_text": "Firma",
@@ -85,28 +86,55 @@
   "langing_faq_3_title": "Czy mogę zmienić lub anulować moją rezerwację?",
   "langing_faq_4_desc": "Wszyscy kierowcy to zweryfikowani profesjonaliści z ważnymi licencjami i dobrze utrzymywanymi pojazdami, aby zapewnić bezpieczeństwo, niezawodność i komfort.",
   "langing_faq_4_title": "Jak są wybierani kierowcy?",
-  "link_about_us": "O nas",
-  "link_airport_transfer": "Transfer na lotnisko",
-  "link_bus_rental": "Wynajem autobusów",
-  "link_cancellation_policy": "Polityka anulowania",
-  "link_car_rental": "Dla kierowców",
-  "link_contact_support": "Wsparcie",
-  "link_contact_us": "Kontakt",
-  "link_faqs": "FAQ",
-  "link_for_agent": "Dla agentów",
-  "link_for_business": "Dla biznesu",
-  "link_get_help": "Uzyskaj pomoc",
-  "link_operations_articles": "Artykuły operacyjne",
-  "link_our_destinations": "Kraje działalności",
-  "link_privacy_policy": "Polityka prywatności",
-  "link_service_agreement": "Umowa serwisowa",
-  "link_terms_and_condition": "Warunki & Zasady",
-  "link_vip_transfer": "Transfer VIP",
   "long_distance_ride_hire_desc": "Zaprojektowane z myślą o podróżach między miastami, stanami i krajami. Pasażerowie mogą wybierać spośród wielu ofert kierowców, co pozwala na spersonalizowany komfort i przejrzyste ceny na długich trasach.",
   "long_distance_ride_hire_feature_1": "Przejrzyste opłaty zgłoszone przez kierowców",
   "long_distance_ride_hire_feature_2": "Wygodne pojazdy odpowiednie do długich podróży",
   "long_distance_ride_hire_feature_3": "Wolność wyboru preferowanego kierowcy i ceny",
   "long_distance_ride_hire_feature_4": "Idealne do biznesu, przeprowadzki lub osobistych podróży na długie dystanse.",
+  "menu_drawer": {
+    "s": {
+      "0": {
+        "t": "Usługi podstawowe",
+        "i": [
+          "Transfer z lotniska",
+          "Transfer VIP",
+          "Wynajem długodystansowy",
+          "Wynajem między miastami",
+          "Odbiór i dowóz z lotniska",
+          "Transfer pasażerski",
+          "Dostawa przedmiotów",
+          "Wynajem autobusów"
+        ]
+      },
+      "1": {
+        "t": "Firma",
+        "i": [
+          "O nas",
+          "Kraje działalności",
+          "Dla kierowców",
+          "Dla firm",
+          "Dla agentów"
+        ]
+      },
+      "2": {
+        "t": "Blogi",
+        "i": [
+          "Artykuły",
+          "Zasoby"
+        ]
+      },
+      "3": {
+        "t": "Wsparcie",
+        "i": [
+          "Najczęściej zadawane pytania",
+          "Wsparcie"
+        ]
+      },
+      "4": {
+        "t": "Pobierz aplikację"
+      }
+    }
+  },
   "mission_desc": "Aby uczynić podróże na dużą odległość sprawiedliwymi, przystępnymi, przejrzystymi i globalnie dostępnymi, dając pasażerom możliwość wyboru preferowanych cen przejazdów i dostawców usług.",
   "mission_title": "Misja",
   "not_tab_info": "Brak wybranego zakładki",

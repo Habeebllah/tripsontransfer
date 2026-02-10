@@ -57,6 +57,7 @@
   "flight_car_8": "미니버스",
   "flight_car_9": "버스",
   "flight_title": "다양한 차량 유형",
+  "footer": "{ \"s\": { \"0\": { \"t\": \"핵심 서비스\", \"i\": [ \"공항 픽업\", \"VIP 픽업\", \"장거리 차량 서비스\", \"도시 간 차량 서비스\", \"공항 픽업 & 드롭오프\", \"승객 이동\", \"물품 배송\", \"버스 대여\" ] }, \"1\": { \"t\": \"회사\", \"i\": [ \"회사 소개\", \"운영 국가\", \"드라이버용\", \"비즈니스용\", \"에이전트용\" ] }, \"2\": { \"t\": \"지원\", \"i\": [\"도움 받기\", \"FAQ\", \"운전자 매뉴얼\", \"승객 매뉴얼\"] }, \"3\": { \"t\": \"Legal\", \"i\": [\"개인정보처리방침\", \"운영 조항\", \"서비스 계약\", \"이용약관\", \"가이드라인이 포함된 승차 취소 및 노쇼 정책\" ] }, \"4\": { \"t\": \"연락처\", \"i\": [ \"info@GetTranzport.com\", \"support@GetTranzport.com\", \"+1 812-365-1362 (전화 및 SMS 전용)\", \"+1 431-334-2841 (WhatsApp 채팅 전용)\" ] }, \"5\": { \"t\": \"모바일 앱 다운로드:\", \"p\": \"\\\"GetTranzport\\\" - 유비쿼터스 라이드(승객용)\", \"d\": \"\\\"GetTranzport\\\" - 유비쿼터스 드라이버 (운전자용)\" }, \"6\": \"소셜 플랫폼에서 우리와 연결하세요\" } }",
   "footer_airport_pickup_dropoff_text": "공항 픽업 및 드롭오프",
   "footer_city_to_city_ride_hire_text": "도시 간 차량 서비스",
   "footer_company_text": "회사",
@@ -85,28 +86,55 @@
   "langing_faq_3_title": "예약을 변경하거나 취소할 수 있나요?",
   "langing_faq_4_desc": "모든 드라이버는 안전, 신뢰성, 편안함을 보장하기 위해 유효한 면허와 잘 관리된 차량을 갖춘 검증된 전문가입니다.",
   "langing_faq_4_title": "드라이버는 어떻게 선정되나요?",
-  "link_about_us": "회사 소개",
-  "link_airport_transfer": "공항 교통편",
-  "link_bus_rental": "버스 대여",
-  "link_cancellation_policy": "취소 정책",
-  "link_car_rental": "드라이버용",
-  "link_contact_support": "지원",
-  "link_contact_us": "연락처",
-  "link_faqs": "자주 묻는 질문",
-  "link_for_agent": "상담원용",
-  "link_for_business": "비즈니스용",
-  "link_get_help": "도움 받기",
-  "link_operations_articles": "운영 기사",
-  "link_our_destinations": "운영 국가",
-  "link_privacy_policy": "개인정보 보호정책",
-  "link_service_agreement": "서비스 계약",
-  "link_terms_and_condition": "이용 약관",
-  "link_vip_transfer": "VIP 전송",
   "long_distance_ride_hire_desc": "도시 간, 주간 및 대륙 횡단 여행을 위해 설계되었습니다. 승객은 여러 운전자 옵션 중에서 선택할 수 있어 개인화된 편안함과 투명한 장거리 요금이 가능합니다.",
   "long_distance_ride_hire_feature_1": "투명한 운전자 제출 요금",
   "long_distance_ride_hire_feature_2": "장거리 여행에 적합한 편안한 차량",
   "long_distance_ride_hire_feature_3": "선호하는 드라이버와 가격을 자유롭게 선택할 수 있습니다.",
   "long_distance_ride_hire_feature_4": "비즈니스, 이사 또는 개인 장거리 여행에 이상적입니다.",
+  "menu_drawer": {
+    "s": {
+      "0": {
+        "t": "핵심 서비스",
+        "i": [
+          "공항 픽업",
+          "VIP 픽업",
+          "장거리 차량 서비스",
+          "도시 간 차량 서비스",
+          "공항 픽업 & 드롭오프",
+          "승객 이동",
+          "물품 배송",
+          "버스 렌탈"
+        ]
+      },
+      "1": {
+        "t": "회사",
+        "i": [
+          "회사 소개",
+          "운영 국가",
+          "드라이버용",
+          "비즈니스용",
+          "에이전트용"
+        ]
+      },
+      "2": {
+        "t": "블로그",
+        "i": [
+          "기사",
+          "리소스"
+        ]
+      },
+      "3": {
+        "t": "지원",
+        "i": [
+          "FAQs",
+          "Support"
+        ]
+      },
+      "4": {
+        "t": "앱 받기"
+      }
+    }
+  },
   "mission_desc": "승객에게 선호하는 차량 서비스 가격과 서비스 제공업체를 선택할 수 있는 권한을 부여하여 장거리 여행을 공정하고 저렴하며 투명하고 전 세계적으로 이용할 수 있도록 합니다.",
   "mission_title": "미션",
   "not_tab_info": "선택한 탭 없음",

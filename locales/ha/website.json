@@ -57,6 +57,7 @@
   "flight_car_8": "Minibus",
   "flight_car_9": "Bas",
   "flight_title": "Nau'ikan motocinmu",
+  "footer": "{ \"s\": { \"0\": { \"t\": \"Ayyukan Musamman\", \"i\": [ \"Canja Filin Jirgin Sama\", \"Canja VIP\", \"Hayar Hayar Nisa Mai Nisa\", \"Hayar Hayar Jirgin Sama zuwa Birni\", \"Ɗaukar Jirgin Sama da Saukewa\", \"Canja Fasinja\", \"Isar da Kaya\", \"Hayar Bas\" ] }, \"1\": { \"t\": \"Kamfani\", \"i\": [ \"Game da Mu\", \"Ƙasashen Ayyuka\", \"Ga Direbobi\", \"Ga Kasuwanci\", \"Ga Wakilai\" ] }, \"2\": { \"t\": \"Tallafi\", \"i\": [\"Nemi Taimako\", \"Tambayoyin da Ake Yawan Yi\", \"Littafin Jagorar Direba\", \"Littafin Jagorar Fasinja\"] }, \"3\": { \"t\": \"Shari'a\", \"i\": [ \"Manufar Sirri\", \"Labarun Ayyuka\", \"Yarjejeniyar Sabis\", \"Sharuɗɗa & Ka'idoji\", \"Soke Hayar Haya & Dokar Ba a Nunawa Tare da Jagorori\" ] }, \"4\": { \"t\": \"Tuntuɓi\", \"i\": [ \"info@GetTranzport.com\", \"support@GetTranzport.com\", \"+1 812-365-1362 (Kira & SMS kawai)\", \"+1 431-334-2841 (Tattaunawar WhatsApp kawai)\" ] }, \"5\": { \"t\": \"Sauke manhajojin wayar mu:\", \"p\": \"\\\"GetTranzport\\\" - Ubiquitous Ride (ga fasinjoji)\", \"d\": \"\\\"GetTranzport\\\" - Ubiquitous Driver (ga direbobi)\" }, \"6\": \"Haɗa tare da mu a dandamalin sada zumunta\" } }\n",
   "footer_airport_pickup_dropoff_text": "Daukewar Filin Jirgin Sama & Kashewa",
   "footer_city_to_city_ride_hire_text": "Ride-Biri-zuwa Birni",
   "footer_company_text": "Kamfanin",
@@ -85,28 +86,55 @@
   "langing_faq_3_title": "Zan iya gyara ko soke yin rajista na?",
   "langing_faq_4_desc": "Dukkan direbobi an tabbatar da ƙwararrun ƙwararru tare da ingantattun lasisi da motoci masu inganci don tabbatar da aminci, aminci, da kwanciyar hankali.",
   "langing_faq_4_title": "Ta yaya ake zabar direbobi?",
-  "link_about_us": "Game da mu",
-  "link_airport_transfer": "Canja wurin filin jirgin sama",
-  "link_bus_rental": "Hayar bas",
-  "link_cancellation_policy": "Manufar Sokewa",
-  "link_car_rental": "Ga Direbobi",
-  "link_contact_support": "Taimako",
-  "link_contact_us": "Tuntuɓar",
-  "link_faqs": "FAQS",
-  "link_for_agent": "Domin Agents",
-  "link_for_business": "Don kasuwanci",
-  "link_get_help": "Samu Taimako",
-  "link_operations_articles": "Labaran Ayyuka",
-  "link_our_destinations": "Ƙasashen ayyuka",
-  "link_privacy_policy": "takardar kebantawa",
-  "link_service_agreement": "Yarjejeniyar sabis",
-  "link_terms_and_condition": "Sharuɗɗa & Sharadi",
-  "link_vip_transfer": "VIP Transfer",
   "long_distance_ride_hire_desc": "An tsara shi don tafiye-tafiye tsakanin birane, jihohi, da kuma tsakanin ƙasashe. Fasinjoji suna zaɓar daga cikin tayin direbobi da yawa, wanda ke ba da damar jin daɗi na musamman da farashi mai kyau na nesa.",
   "long_distance_ride_hire_feature_1": "Farashin farashi na direba na gaskiya",
   "long_distance_ride_hire_feature_2": "Motoci masu daɗi waɗanda suka dace da dogayen tafiye-tafiye",
   "long_distance_ride_hire_feature_3": "'Yancin zaɓin fitaccen direba da farashi",
   "long_distance_ride_hire_feature_4": "Mafi dacewa don kasuwanci, ƙaura, ko tafiye-tafiye mai nisa na sirri.",
+  "menu_drawer": {
+    "s": {
+      "0": {
+        "t": "Ayyukan Muhimmi",
+        "i": [
+          "Canja Filin Jirgin Sama",
+          "Canja VIP",
+          "Hayar Tafiya Mai Nisa",
+          "Hayar Hayar Birni Zuwa Birni",
+          "Ɗaukar Filin Jirgin Sama & Saukewa",
+          "Canja Fasinja",
+          "Isar da Kaya",
+          "Hayar Bas"
+        ]
+      },
+      "1": {
+        "t": "Kamfani",
+        "i": [
+          "Game da Mu",
+          "Ƙasashen Ayyuka",
+          "Ga Direbobi",
+          "Ga Kasuwanci",
+          "Ga Wakilai"
+        ]
+      },
+      "2": {
+        "t": "Blogs",
+        "i": [
+          "Labarai",
+          "Abubuwan Albarkatu"
+        ]
+      },
+      "3": {
+        "t": "Tallafi",
+        "i": [
+          "Tambayoyi akai-akai",
+          "Tallafi"
+        ]
+      },
+      "4": {
+        "t": "Sami Manhajar"
+      }
+    }
+  },
   "mission_desc": "Don yin tafiye-tafiye mai nisa mai adalci, mai araha, a bayyane, da kuma samun dama ga duniya ta hanyar baiwa fasinjoji ikon zaɓar farashin hawan da suka fi so da masu ba da sabis.",
   "mission_title": "Manufar",
   "not_tab_info": "Babu Tab da aka zaɓa",

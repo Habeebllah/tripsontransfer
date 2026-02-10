@@ -57,6 +57,7 @@
   "flight_car_8": "Minibus",
   "flight_car_9": "Λεωφορείο",
   "flight_title": "Ο στόλος των τύπων οχημάτων μας",
+  "footer": "{ \"s\": { \"0\": { \"t\": Τ: \"Core Services\", \"i\": [ \"Airport Transfer\", \"VIP Transfer\", \"Long Distance Ride-Hire\", \"City-to-City Ride-Hire\", \"Airport Pick-Up & Drop-Off\", \"Passenger Transfer\", \"Item Delivery\", \"Bus Rental\" ] }, \"1\": { \"t\": Τ: \"Company\", \"i\": [\n          \"About Us\",\n          \"Countries of operations\",\n          \"For Drivers\",\n          \"For business\",\n          \"For Agents\"\n        ]\n      },\n      \"2\": { \"t\": Τ: \"Support\", \"i\": [\"Get Help\", \"FAQS\", \"Driver Manual\", \"Passenger Manual\"]\n      },\n      \"3\": { \"t\": Τ: \"Legal\", \"i\": [\n          \"Privacy Policy\",\n          \"Operations Articles\",\n          \"Service Agreement\",\n          \"Terms & Conditions\",\n          \"Ride Cancellation & No-Show Policy with Guidelines\"\n        ]\n      },\n      \"4\": { \"t\": Τ: \"Contact\", \"i\": [ \"info@GetTranzport.com\", \"support@GetTranzport.com\", \"+1 812-365-1362 (μόνο κλήση και SMS)\", \"+1 431-334-2841 (μόνο WhatsApp chat)\" ] } }, \"5\": { \"t\": \"Download our mobile apps:\", \"p\": \"\\\"GetTranzport\\\" - Ubiquitous Ride (για επιβάτες)\", \"d\": \"\\\"GetTranzport\\\" - Ubiquitous Driver (για τους οδηγούς)\" }, \"6\": \"Συνδεθείτε μαζί μας στις κοινωνικές μας πλατφόρμες\" } } }",
   "footer_airport_pickup_dropoff_text": "Παραλαβή και παράδοση από το αεροδρόμιο",
   "footer_city_to_city_ride_hire_text": "Ενοικίαση οχημάτων από πόλη σε πόλη",
   "footer_company_text": "Εταιρεία",
@@ -85,28 +86,55 @@
   "langing_faq_3_title": "Μπορώ να τροποποιήσω ή να ακυρώσω την κράτησή μου;",
   "langing_faq_4_desc": "Όλοι οι οδηγοί είναι εξακριβωμένοι επαγγελματίες με έγκυρες άδειες οδήγησης και καλά συντηρημένα οχήματα για να εξασφαλίζουν ασφάλεια, αξιοπιστία και άνεση.",
   "langing_faq_4_title": "Πώς επιλέγονται οι οδηγοί;",
-  "link_about_us": "Σχετικά με εμάς",
-  "link_airport_transfer": "Μεταφορά αεροδρομίου",
-  "link_bus_rental": "Ενοικίαση λεωφορείου",
-  "link_cancellation_policy": "Πολιτική ακύρωσης",
-  "link_car_rental": "Για οδηγούς",
-  "link_contact_support": "Υποστήριξη",
-  "link_contact_us": "Επικοινωνία",
-  "link_faqs": "ΣΥΧΝΈΣ ΕΡΩΤΉΣΕΙΣ",
-  "link_for_agent": "Για πράκτορες",
-  "link_for_business": "Για επιχειρήσεις",
-  "link_get_help": "Ζητήστε βοήθεια",
-  "link_operations_articles": "Άρθρα επιχειρήσεων",
-  "link_our_destinations": "Χώρες δραστηριοποίησης",
-  "link_privacy_policy": "Πολιτική απορρήτου",
-  "link_service_agreement": "Συμφωνία παροχής υπηρεσιών",
-  "link_terms_and_condition": "Όροι & προϋποθέσεις",
-  "link_vip_transfer": "Μεταφορά VIP",
   "long_distance_ride_hire_desc": "Σχεδιασμένο για υπεραστικά, διακρατικά και διακρατικά ταξίδια. Οι επιβάτες επιλέγουν από πολλαπλές προσφορές οδηγών, επιτρέποντας εξατομικευμένη άνεση και διαφανή τιμολόγηση υπεραστικών διαδρομών.",
   "long_distance_ride_hire_feature_1": "Διαφανείς ναύλοι που υποβάλλονται από τον οδηγό",
   "long_distance_ride_hire_feature_2": "Άνετα οχήματα κατάλληλα για μακρινά ταξίδια",
   "long_distance_ride_hire_feature_3": "Ελευθερία επιλογής προτιμώμενου οδηγού και τιμής",
   "long_distance_ride_hire_feature_4": "Ιδανικό για επαγγελματικά ταξίδια, μετεγκατάσταση ή προσωπικά ταξίδια μεγάλων αποστάσεων.",
+  "menu_drawer": {
+    "s": {
+      "0": {
+        "t": "Core Services",
+        "i": [
+          "Airport Transfer",
+          "VIP Transfer",
+          "Long Distance Ride Hire",
+          "City to City Ride Hire",
+          "Airport Pickup & Dropoff",
+          "Passenger Transfer",
+          "Item Delivery",
+          "Bus Rental"
+        ]
+      },
+      "1": {
+        "t": "Company",
+        "i": [
+          "About Us",
+          "Countries of operations",
+          "For drivers",
+          "For business",
+          "For Agents"
+        ]
+      },
+      "2": {
+        "t": "Blogs",
+        "i": [
+          "Articles",
+          "Resources"
+        ]
+      },
+      "3": {
+        "t": "Support",
+        "i": [
+          "FAQs",
+          "Support"
+        ]
+      },
+      "4": {
+        "t": "Get the App"
+      }
+    }
+  },
   "mission_desc": "Να καταστήσουμε τα υπεραστικά ταξίδια δίκαια, οικονομικά προσιτά, διαφανή και παγκοσμίως προσβάσιμα, δίνοντας στους επιβάτες τη δυνατότητα να επιλέγουν τις τιμές και τους παρόχους υπηρεσιών που προτιμούν.",
   "mission_title": "Αποστολή",
   "not_tab_info": "Δεν έχει επιλεγεί καρτέλα",

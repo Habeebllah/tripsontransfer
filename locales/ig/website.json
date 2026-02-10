@@ -57,6 +57,7 @@
   "flight_car_8": "Obere ụgbọ ala",
   "flight_car_9": "Ụgbọ ala",
   "flight_title": "Ụdị ụgbọ ala anyị",
+  "footer": "{ \"s\": { \"0\": { \"t\": \"Ọrụ Isi\", \"i\": [ \"Nnyefe Ọdụ Ụgbọelu\", \"Nnyefe VIP\", \"Ịgbazite Ụgbọelu Ogologo Anya\", \"Ịgbazite Ụgbọelu Obodo-site na Obodo\", \"Ịgbazite Ụgbọelu na Ịkwụsị\", \"Nnyefe Ndị Njem\", \"Nnyefe Ihe\", \"Ịgbazite Ụgbọala\" ] }, \"1\": { \"t\": \"Ụlọ ọrụ\", \"i\": [ \"Gbasara Anyị\", \"Mba Ọrụ\", \"Maka Ndị Ọkwọ Ụgbọala\", \"Maka Azụmaahịa\", \"Maka Ndị Nnọchiteanya\" ] }, \"2\": { \"t\": \"Nkwado\", \"i\": [\"Nweta Enyemaka\", \"Ajụjụ Ndị A Na-ajụkarị\", \"Akwụkwọ Ntuziaka Ọkwọ Ụgbọala\", \"Akwụkwọ Ntuziaka Ndị Njem\"] }, \"3\": { \"t\": \"Iwu\", \"i\": [ \"Amụma Nzuzo\", \"Akụkọ Ọrụ\", \"Nkwekọrịta Ọrụ\", \"Usoro na Ọnọdụ\", \"Mkagbu Ụgbọelu na Amụma Enweghị Ngosipụta na Ntuziaka\" ] }, \"4\": { \"t\": \"Kpọtụrụ\", \"i\": [ \"info@GetTranzport.com\", \"support@GetTranzport.com\", \"+1 812-365-1362 (Oku na SMS naanị)\", \"+1 431-334-2841 (Nkata WhatsApp naanị)\" ] }, \"5\": { \"t\": \"Budata ngwa mkpanaka anyị:\", \"p\": \"\\\"GetTranzport\\\" - Ubiquitous Ride (maka ndị njem)\", \"d\": \"\\\"GetTranzport\\\" - Ubiquitous Driver (maka ndị ọkwọ ụgbọala)\" }, \"6\": \"Jikọọ na anyị na nyiwe mmekọrịta anyị\" } }\n",
   "footer_airport_pickup_dropoff_text": "Nbudata ọdụ ụgbọ elu & nkwụsị",
   "footer_city_to_city_ride_hire_text": "Ịnya ụgbọ elu nke obodo-ba-Obodo",
   "footer_company_text": "Ụlọ ọrụ",
@@ -85,28 +86,55 @@
   "langing_faq_3_title": "Enwere m ike ịgbanwe ma ọ bụ kagbuo ntinye akwụkwọ m?",
   "langing_faq_4_desc": "Ndị ọkwọ ụgbọ ala niile bụ ndị ọkachamara akwadoro nwere akwụkwọ ikike na ụgbọ ala echekwara nke ọma iji hụ na nchekwa, ntụkwasị obi na nkasi obi.",
   "langing_faq_4_title": "Kedu otu esi ahọpụta ndị ọkwọ ụgbọ ala?",
-  "link_about_us": "Gbasara anyị",
-  "link_airport_transfer": "Nyefee ọdụ ụgbọ elu",
-  "link_bus_rental": "Mgbazinye ụgbọ ala",
-  "link_cancellation_policy": "Amụma ịkagbu",
-  "link_car_rental": "Maka ndị ọkwọ ụgbọ ala",
-  "link_contact_support": "Nkwado",
-  "link_contact_us": "Kpọtụrụ",
-  "link_faqs": "FAQS",
-  "link_for_agent": "Maka ndị nnọchi anya",
-  "link_for_business": "Maka azụmahịa",
-  "link_get_help": "Nweta Enyemaka",
-  "link_operations_articles": "Edemede arụmọrụ",
-  "link_our_destinations": "Mba ndị na-arụ ọrụ",
-  "link_privacy_policy": "amụma nzuzo",
-  "link_service_agreement": "Nkwekọrịta ọrụ",
-  "link_terms_and_condition": "Usoro & Ọnọdụ",
-  "link_vip_transfer": "Nyefee VIP",
   "long_distance_ride_hire_desc": "Ezubere maka ime obodo, etiti steeti na njem mba. Ndị njem na-ahọrọ site n'ọtụtụ ihe ndị ọkwọ ụgbọ ala na-enye, na-enye nkasi obi ahaziri onwe ya na ọnụahịa ogologo anya doro anya.",
   "long_distance_ride_hire_feature_1": "Ụgwọ ụgbọ ala ezigara onye ọkwọ ụgbọ ala",
   "long_distance_ride_hire_feature_2": "Ụgbọ ala dị mma kwesịrị ekwesị maka ogologo njem",
   "long_distance_ride_hire_feature_3": "Nnwere onwe ịhọrọ ọkwọ ụgbọ ala masịrị na ọnụahịa",
   "long_distance_ride_hire_feature_4": "Ọ dị mma maka azụmahịa, ịkwaga ebe ọzọ, ma ọ bụ njem ndị mmadụ na-eme n'ebe dị anya.",
+  "menu_drawer": {
+    "s": {
+      "0": {
+        "t": "Ọrụ Isi",
+        "i": [
+          "Nnyefe Ọdụ Ụgbọelu",
+          "Nnyefe VIP",
+          "Ịgbazite Ụgbọ Ogologo Anya",
+          "Ịgbazite Ụgbọ Obodo ruo Obodo",
+          "Ịnweta na Ịkwụsị Ọdụ Ụgbọelu",
+          "Nnyefe Ndị Njem",
+          "Nnyefe Ihe",
+          "Ịgbazite Ụgbọala"
+        ]
+      },
+      "1": {
+        "t": "Ụlọ ọrụ",
+        "i": [
+          "Gbasara Anyị",
+          "Mba ọrụ",
+          "Maka ndị ọkwọ ụgbọala",
+          "Maka azụmahịa",
+          "Maka Ndị Nnọchiteanya"
+        ]
+      },
+      "2": {
+        "t": "Blọọgụ",
+        "i": [
+          "Isiokwu",
+          "Akụkụ"
+        ]
+      },
+      "3": {
+        "t": "Nkwado",
+        "i": [
+          "Ajụjụ Ndị A Na-ajụkarị",
+          "Nkwado"
+        ]
+      },
+      "4": {
+        "t": "Nweta Ngwa"
+      }
+    }
+  },
   "mission_desc": "Iji mee ka njem dị anya dị mma, dị ọnụ ala, nke doro anya na nke zuru ụwa ọnụ site n'inye ndị njem ikike ịhọrọ ọnụ ahịa ịnya ụgbọ ala masịrị ha na ndị na-eweta ọrụ.",
   "mission_title": "Ozi",
   "not_tab_info": "Enweghị tab ahọpụtara",

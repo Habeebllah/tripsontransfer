@@ -57,6 +57,7 @@
   "flight_car_8": "Minibus",
   "flight_car_9": "Buss",
   "flight_title": "Vår flotta av fordonstyper",
+  "footer": "{ \"s\": { \"0\": { \"t\": \"Kärntjänster\", \"i\": [ \"Flygplatstransfer\", \"VIP-transfer\", \"Långdistanstransport\", \"Transport mellan städer\", \"Upphämtning och avlämning på flygplats\", \"Passagerartransfer\", \"Leverans av varor\", \"Bussuthyrning\" ] }, \"1\": { \"t\": \"Företag\", \"i\": [ \"Om oss\", \"Verksamhetsland\", \"För förare\", \"För företag\", \"För agenter\" ] }, \"2\": { \"t\": \"Support\", \"i\": [\"Få hjälp\", \"Vanliga frågor\", \"Förarmanual\", \"Passagerarmanual\"] }, \"3\": { \"t\": \"Juridisk information\", \"i\": [ \"Integritetspolicy\", \"Verksamhetartiklar\", \"Serviceavtal\", \"Villkor\", \"Avboknings- och utebliven resa-policy med riktlinjer\" ] }, \"4\": { \"t\": \"Kontakt\", \"i\": [ \"info@GetTranzport.com\", \"support@GetTranzport.com\", \"+1 812-365-1362 (Endast samtal och sms)\", \"+1 431-334-2841 (Endast WhatsApp-chatt)\" ] }, \"5\": { \"t\": \"Ladda ner våra mobilappar:\", \"p\": \"\\\"GetTranzport\\\" - Ubiquitous Ride (för passagerare)\", \"d\": \"\\\"GetTranzport\\\" - Ubiquitous Driver (för förare)\" }, \"6\": \"Håll kontakt med oss på våra sociala plattformar\" } }\n",
   "footer_airport_pickup_dropoff_text": "Upphämtning och avlämning på flygplatsen",
   "footer_city_to_city_ride_hire_text": "Hyrbil från stad till stad",
   "footer_company_text": "Företag",
@@ -85,28 +86,55 @@
   "langing_faq_3_title": "Kan jag ändra eller avboka min bokning?",
   "langing_faq_4_desc": "Alla förare är verifierade yrkesmän med giltiga körkort och väl underhållna fordon för att garantera säkerhet, tillförlitlighet och komfort.",
   "langing_faq_4_title": "Hur väljs förare ut?",
-  "link_about_us": "Om oss",
-  "link_airport_transfer": "Flygplatstransfer",
-  "link_bus_rental": "Bussuthyrning",
-  "link_cancellation_policy": "Avbokningsregler",
-  "link_car_rental": "För förare",
-  "link_contact_support": "Stöd",
-  "link_contact_us": "Kontakta",
-  "link_faqs": "Vanliga frågor",
-  "link_for_agent": "För ombud",
-  "link_for_business": "För företag",
-  "link_get_help": "Få hjälp",
-  "link_operations_articles": "Verksamhetsartiklar",
-  "link_our_destinations": "Länder där verksamheten sker",
-  "link_privacy_policy": "Integritetspolicy",
-  "link_service_agreement": "Serviceavtal",
-  "link_terms_and_condition": "Villkor",
-  "link_vip_transfer": "VIP-transfer",
   "long_distance_ride_hire_desc": "Utformad för resor mellan städer, delstater och landsvägar. Passagerare väljer mellan flera olika förarerbjudanden, vilket möjliggör personlig komfort och transparenta priser för långa sträckor.",
   "long_distance_ride_hire_feature_1": "Transparenta priser inlämnade av förare",
   "long_distance_ride_hire_feature_2": "Bekväma fordon lämpliga för långa resor",
   "long_distance_ride_hire_feature_3": "Frihet att välja önskad förare och pris",
   "long_distance_ride_hire_feature_4": "Perfekt för affärsresor, flytt eller långa privata resor.",
+  "menu_drawer": {
+    "s": {
+      "0": {
+        "t": "Kärntjänster",
+        "i": [
+          "Flygplatstransfer",
+          "VIP-transfer",
+          "Långdistansbussuthyrning",
+          "Stad-till-stad-bussuthyrning",
+          "Upphämtning och avlämning på flygplats",
+          "Passagerartransfer",
+          "Leverans av varor",
+          "Bussuthyrning"
+        ]
+      },
+      "1": {
+        "t": "Företag",
+        "i": [
+          "Om oss",
+          "Verksamhetsländer",
+          "För förare",
+          "För företag",
+          "För agenter"
+        ]
+      },
+      "2": {
+        "t": "Bloggar",
+        "i": [
+          "Artiklar",
+          "Resurser"
+        ]
+      },
+      "3": {
+        "t": "Support",
+        "i": [
+          "Vanliga frågor",
+          "Support"
+        ]
+      },
+      "4": {
+        "t": "Skaffa appen"
+      }
+    }
+  },
   "mission_desc": "Att göra långväga resor rättvisa, prisvärda, transparenta och globalt tillgängliga genom att ge passagerare möjlighet att välja sina föredragna resepriser och tjänsteleverantörer.",
   "mission_title": "Uppdrag",
   "not_tab_info": "Ingen flik vald",

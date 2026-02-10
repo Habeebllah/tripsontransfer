@@ -57,6 +57,7 @@
   "flight_car_8": "Minibus",
   "flight_car_9": "Ọkọ akero",
   "flight_title": "Wa titobi ti ọkọ orisi",
+  "footer": "{ \"s\": { \"0\": { \"t\": \"Awọn Iṣẹ Pataki\", \"i\": [ \"Gbigbe Papa Ofurufu\", \"Gbigbe VIP\", \"Gbigbe Gigun-Jijin\", \"Gbigbe Irin-ajo ... \"support@GetTranzport.com\", \"+1 812-365-1362 (Ìpè àti SMS nìkan)\", \"+1 431-334-2841 (Ìfọ̀rọ̀wérọ̀ WhatsApp nìkan)\" ] }, \"5\": { \"t\": \"Ṣe ìgbàsílẹ̀ àwọn àpù alágbèéká wa:\", \"p\": \"\\\"GetTranzport\\\" - Ìrìn Àjò Ubiquitous (fún àwọn arìnrìn-àjò)\", \"d\": \"\\\"GetTranzport\\\" - Awakọ̀ Ubiquitous (fún àwọn awakọ̀)\" }, \"6\": \"Sopọ̀ pẹ̀lú wa lórí àwọn ìkànnì àwùjọ wa\" } }\n",
   "footer_airport_pickup_dropoff_text": "Papa Gbe-Up & Ju-Pa",
   "footer_city_to_city_ride_hire_text": "Ilu-si-City Ride-Hire",
   "footer_company_text": "Ile-iṣẹ",
@@ -85,28 +86,55 @@
   "langing_faq_3_title": "Ṣe Mo le yipada tabi fagile gbigba silẹ mi?",
   "langing_faq_4_desc": "Gbogbo awọn awakọ jẹ awọn alamọdaju ti o ni idaniloju pẹlu awọn iwe-aṣẹ ti o wulo ati awọn ọkọ ayọkẹlẹ ti o ni itọju daradara lati rii daju aabo, igbẹkẹle, ati itunu.",
   "langing_faq_4_title": "Báwo ni a ṣe ń yan àwọn awakọ̀?",
-  "link_about_us": "Nipa re",
-  "link_airport_transfer": "Papa Gbigbe",
-  "link_bus_rental": "Yiyalo akero",
-  "link_cancellation_policy": "Ifagile Afihan",
-  "link_car_rental": "Fun Awakọ",
-  "link_contact_support": "Atilẹyin",
-  "link_contact_us": "Olubasọrọ",
-  "link_faqs": "FAQS",
-  "link_for_agent": "Fun Awọn Aṣoju",
-  "link_for_business": "Fun iṣowo",
-  "link_get_help": "Gba Iranlọwọ",
-  "link_operations_articles": "mosi Articles",
-  "link_our_destinations": "Awọn orilẹ-ede ti mosi",
-  "link_privacy_policy": "Asiri Afihan",
-  "link_service_agreement": "Adehun Iṣẹ",
-  "link_terms_and_condition": "Awọn ofin & Ipo",
-  "link_vip_transfer": "VIP Gbigbe",
   "long_distance_ride_hire_desc": "Apẹrẹ fun intercity, interstate, ati agbelebu-orilẹ-ede irin ajo. Awọn arinrin-ajo yan lati awọn ipese awakọ lọpọlọpọ, gbigba itunu ti ara ẹni ati idiyele idiyele jijinna gbangba.",
   "long_distance_ride_hire_feature_1": "Sihin awakọ-silẹ owo",
   "long_distance_ride_hire_feature_2": "Awọn ọkọ itunu ti o dara fun awọn irin-ajo gigun",
   "long_distance_ride_hire_feature_3": "Ominira lati yan awakọ ti o fẹ ati idiyele",
   "long_distance_ride_hire_feature_4": "Apẹrẹ fun iṣowo, iṣipopada, tabi awọn irin-ajo jijin ti ara ẹni.",
+  "menu_drawer": {
+    "s": {
+      "0": {
+        "t": "Core Services",
+        "i": [
+          "Airport Transfer",
+          "VIP Transfer",
+          "Long Distance Ride Hire",
+          "City to City Ride Hire",
+          "Airport Pickup & Dropoff",
+          "Passenger Transfer",
+          "Item Delivery",
+          "Bus Rental"
+        ]
+      },
+      "1": {
+        "t": "Company",
+        "i": [
+          "About Us",
+          "Countries of operations",
+          "For drivers",
+          "For business",
+          "For Agents"
+        ]
+      },
+      "2": {
+        "t": "Blogs",
+        "i": [
+          "Articles",
+          "Resources"
+        ]
+      },
+      "3": {
+        "t": "Support",
+        "i": [
+          "FAQs",
+          "Support"
+        ]
+      },
+      "4": {
+        "t": "Get the App"
+      }
+    }
+  },
   "mission_desc": "Lati ṣe deede irin-ajo gigun, ti ifarada, sihin, ati wiwọle si agbaye nipa fifun awọn ero inu agbara lati yan awọn idiyele gigun ti wọn fẹ ati awọn olupese iṣẹ.",
   "mission_title": "Iṣẹ́ ajé",
   "not_tab_info": "Ko si Taabu ti a yan",

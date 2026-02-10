@@ -4,9 +4,27 @@ import Image from "next/image";
 import Link from "next/link";
 import CountryChanger from "@/components/ui/options/country-changer";
 import { useTranslation } from "react-i18next";
+import { FooterSchema } from "@/types/translation";
 
 export default function Footer() {
   const { t } = useTranslation();
+  const rawFooter = t("footer", { returnObjects: false });
+
+  // Use a helper to parse safely
+  const getParsedData = () => {
+    if (!rawFooter || rawFooter === "footer") return null;
+    try {
+      return JSON.parse(rawFooter).s as FooterSchema;
+    } catch {
+      return null;
+    }
+  };
+
+  const data = getParsedData();
+
+  // Guard: If parsing failed or not ready, show nothing (prevents crash)
+  if (!data) return <footer className="min-h-25 bg-white" />;
+
   const footerOptionLinks = getFooterLinks(t);
 
   return (
@@ -14,51 +32,43 @@ export default function Footer() {
       <div className="container mx-0! md:mx-auto!">
         <div className="grid w-full grid-cols-2 gap-5 pb-14 md:grid-cols-3 lg:grid-cols-6">
           <div className="col-span-2 flex w-full flex-col items-start justify-start gap-4 md:col-span-1">
-            <h3 className="text-sm font-semibold md:text-lg">
-              {/* {t("footer_company_title")} */}
-              Download our mobile apps:
-            </h3>
+            <h3 className="text-sm font-semibold md:text-lg">{data["5"].t}</h3>
             <div className="col-start gap-4">
               <div className="col-start gap-2">
-                
-                <ul className="col-start gap-4 text-xs font-normal text-Grey-600 md:text-sm">
+                <ul className="col-start text-Grey-600 gap-4 text-xs font-normal md:text-sm">
                   <li className="flex flex-col gap-1">
-                    <span>
-                      <span className="font-semibold">&quot;GetTranzport&quot;</span> - Ubiquitous Ride (for passengers)
-                    </span>
-                    <div className="flex flex-row gap-2 mt-1 md:gap-3 md:grid md:grid-cols-2 md:mt-2 lg:gap-4">
+                    <span>{data["5"].p}</span>
+                    <div className="mt-1 flex flex-row gap-2 md:mt-2 md:grid md:grid-cols-2 md:gap-3 lg:gap-4">
                       <Image
                         src="/svgs/apple-store.svg"
                         alt="Download on App Store"
-                        className="w-24 h-auto sm:w-28 md:w-32 lg:w-36"
+                        className="h-auto w-24 sm:w-28 md:w-32 lg:w-36"
                         width={144}
                         height={48}
                       />
                       <Image
                         src="/svgs/google-play.svg"
                         alt="Get it on Google Play"
-                        className="w-24 h-auto sm:w-28 md:w-32 lg:w-36"
+                        className="h-auto w-24 sm:w-28 md:w-32 lg:w-36"
                         width={144}
                         height={48}
                       />
                     </div>
                   </li>
-                  <li className="flex flex-col gap-1 mt-4">
-                    <span>
-                      <span className="font-semibold">&quot;GetTranzport&quot;</span> - Ubiquitous Driver (for drivers)
-                    </span>
-                    <div className="flex flex-row gap-2 mt-1 md:gap-3 md:grid md:grid-cols-2 md:mt-2 lg:gap-4">
+                  <li className="mt-4 flex flex-col gap-1">
+                    <span>{data["5"].d}</span>
+                    <div className="mt-1 flex flex-row gap-2 md:mt-2 md:grid md:grid-cols-2 md:gap-3 lg:gap-4">
                       <Image
                         src="/svgs/apple-store.svg"
                         alt="Download on App Store"
-                        className="w-24 h-auto sm:w-28 md:w-32 lg:w-36"
+                        className="h-auto w-24 sm:w-28 md:w-32 lg:w-36"
                         width={144}
                         height={48}
                       />
                       <Image
                         src="/svgs/google-play.svg"
                         alt="Get it on Google Play"
-                        className="w-24 h-auto sm:w-28 md:w-32 lg:w-36"
+                        className="h-auto w-24 sm:w-28 md:w-32 lg:w-36"
                         width={144}
                         height={48}
                       />
@@ -95,9 +105,7 @@ export default function Footer() {
               <CountryChanger />
             </div>
             <nav className="col-start mt-4 gap-2 md:mt-0">
-              <h6 className="text-xs font-medium md:hidden">
-                Connect with us on our social platforms
-              </h6>
+              <h6 className="text-xs font-medium md:hidden">{data["6"]}</h6>
               <div className="flex flex-wrap gap-2">
                 {socialLinks.map((social, idx) => (
                   <Link

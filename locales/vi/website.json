@@ -57,6 +57,7 @@
   "flight_car_8": "Xe buýt nhỏ",
   "flight_car_9": "Xe buýt",
   "flight_title": "Đội xe của chúng tôi gồm các loại phương tiện",
+  "footer": "{\n  \"footer\": {\n    \"s\": {\n      \"0\": {\n        \"t\": \"Dịch vụ cốt lõi\",\n        \"i\": [\n          \"Chuyển sân bay\",\n          \"Chuyển VIP\",\n          \"Thuê xe đường dài\",\n          \"Thuê xe giữa các thành phố\",\n          \"Đón và tiễn sân bay\",\n          \"Chuyển hành khách\",\n          \"Giao hàng\",\n          \"Thuê xe buýt\"\n        ]\n      },\n      \"1\": {\n        \"t\": \"Công ty\",\n        \"i\": [\n          \"Về chúng tôi\",\n          \"Các quốc gia hoạt động\",\n          \"Dành cho tài xế\",\n          \"Dành cho doanh nghiệp\",\n          \"Dành cho đại lý\"\n        ]\n      },\n      \"2\": {\n        \"t\": \"Hỗ trợ\",\n        \"i\": [\"Nhận trợ giúp\", \"Câu hỏi thường gặp\", \"Sổ tay tài xế\", \"Sổ tay hành khách\"]\n      },\n      \"3\": {\n        \"t\": \"Pháp lý\",\n        \"i\": [\n          \"Chính sách bảo mật\",\n          \"Các điều khoản hoạt động\",\n          \"Thỏa thuận dịch vụ\",\n          \"Điều khoản và điều kiện\",\n          \"Chính sách hủy chuyến và không xuất hiện với hướng dẫn\"\n        ]\n      },\n      \"4\": {\n        \"t\": \"Liên hệ\",\n        \"i\": [\n          \"info@GetTranzport.com\",\n          \"support@GetTranzport.com\",\n          \"+1 812-365-1362 (Chỉ gọi và SMS)\",\n          \"+1 431-334-2841 (Chỉ chat WhatsApp)\"\n        ]\n      },\n      \"5\": {\n        \"t\": \"Tải xuống ứng dụng di động của chúng tôi:\",\n        \"p\": \"\\\"GetTranzport\\\" - Chuyến đi phổ biến (dành cho hành khách)\",\n        \"d\": \"\\\"GetTranzport\\\" - Tài xế phổ biến (dành cho tài xế)\"\n      },\n      \"6\": \"Kết nối với chúng tôi trên các nền tảng xã hội\"\n    }\n  }\n}",
   "footer_airport_pickup_dropoff_text": "Đón và trả khách tại sân bay",
   "footer_city_to_city_ride_hire_text": "Dịch vụ thuê xe giữa các thành phố",
   "footer_company_text": "Công ty",
@@ -85,28 +86,55 @@
   "langing_faq_3_title": "Tôi có thể sửa đổi hoặc hủy đặt chỗ của mình không?",
   "langing_faq_4_desc": "Tất cả các tài xế đều là những chuyên gia được xác minh với giấy phép hợp lệ và phương tiện được bảo trì tốt để đảm bảo an toàn, độ tin cậy và sự thoải mái.",
   "langing_faq_4_title": "Làm thế nào để chọn tài xế?",
-  "link_about_us": "Về chúng tôi",
-  "link_airport_transfer": "Chuyển sân bay",
-  "link_bus_rental": "Cho thuê xe buýt",
-  "link_cancellation_policy": "Chính sách hủy bỏ",
-  "link_car_rental": "Dành cho tài xế",
-  "link_contact_support": "Hỗ trợ",
-  "link_contact_us": "Liên hệ",
-  "link_faqs": "Câu hỏi thường gặp",
-  "link_for_agent": "Dành cho Đại lý",
-  "link_for_business": "Dành cho doanh nghiệp",
-  "link_get_help": "Nhận trợ giúp",
-  "link_operations_articles": "Bài viết về Hoạt động",
-  "link_our_destinations": "Các quốc gia hoạt động",
-  "link_privacy_policy": "Chính sách bảo mật",
-  "link_service_agreement": "Hợp đồng dịch vụ",
-  "link_terms_and_condition": "Điều khoản & Điều kiện",
-  "link_vip_transfer": "Chuyển nhượng VIP",
   "long_distance_ride_hire_desc": "Được thiết kế cho việc di chuyển giữa các thành phố, tiểu bang và xuyên quốc gia. Hành khách có thể chọn từ nhiều đề nghị của tài xế, cho phép sự thoải mái cá nhân hóa và giá cả minh bạch cho các chuyến đi dài.",
   "long_distance_ride_hire_feature_1": "Giá cước do tài xế tự báo cáo minh bạch",
   "long_distance_ride_hire_feature_2": "Những phương tiện thoải mái phù hợp cho những chuyến đi dài",
   "long_distance_ride_hire_feature_3": "Tự do chọn tài xế và giá cả ưa thích",
   "long_distance_ride_hire_feature_4": "Lý tưởng cho các chuyến đi dài hạn cho công việc, di chuyển, hoặc cá nhân.",
+  "menu_drawer": {
+    "s": {
+      "0": {
+        "t": "Dịch vụ cốt lõi",
+        "i": [
+          "Chuyển sân bay",
+          "Chuyển VIP",
+          "Thuê xe đường dài",
+          "Thuê xe giữa các thành phố",
+          "Đón và trả khách tại sân bay",
+          "Chuyển hành khách",
+          "Giao hàng",
+          "Thuê xe buýt"
+        ]
+      },
+      "1": {
+        "t": "Công ty",
+        "i": [
+          "Về chúng tôi",
+          "Các quốc gia hoạt động",
+          "Dành cho tài xế",
+          "Dành cho doanh nghiệp",
+          "Dành cho đại lý"
+        ]
+      },
+      "2": {
+        "t": "Blog",
+        "i": [
+          "Bài viết",
+          "Tài nguyên"
+        ]
+      },
+      "3": {
+        "t": "Hỗ trợ",
+        "i": [
+          "Câu hỏi thường gặp",
+          "Hỗ trợ"
+        ]
+      },
+      "4": {
+        "t": "Tải ứng dụng"
+      }
+    }
+  },
   "mission_desc": "Để làm cho việc di chuyển đường dài công bằng, phải chăng, minh bạch và dễ tiếp cận toàn cầu bằng cách trao cho hành khách quyền lựa chọn giá cả chuyến đi và nhà cung cấp dịch vụ mà họ ưa thích.",
   "mission_title": "Nhiệm vụ",
   "not_tab_info": "Không có tab nào được chọn",

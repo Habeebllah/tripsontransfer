@@ -57,6 +57,7 @@
   "flight_car_8": "Mikrobuso",
   "flight_car_9": "Buso",
   "flight_title": "Nia aro de veturiltipoj",
+  "footer": "{ \"s\": { \"0\": { \"t\": \"Kernaj Servoj\", \"i\": [ \"Flughavena Transporto\", \"VIP-Transporto\", \"Longdistanca Veturluado\", \"Urbo-al-Urba Veturluado\", \"Flughavena Preno kaj Depono\", \"Pasaĝera Transporto\", \"Liverado de Aĵoj\", \"Busluado\" ] }, \"1\": { \"t\": \"Firmao\", \"i\": [ \"Pri Ni\", \"Landoj de Operacioj\", \"Por Ŝoforoj\", \"Por Komercoj\", \"Por Agentoj\" ] }, \"2\": { \"t\": \"Subteno\", \"i\": [\"Akiri Helpon\", \"Oftaj Demandoj\", \"Ŝofora Manlibro\", \"Pasaĝera Manlibro\"] }, \"3\": { \"t\": \"Leĝa\", \"i\": [ \"Privateca Politiko\", \"Operaciaj Artikoloj\", \"Serva Interkonsento\", \"Kondiĉoj\", \"Politiko pri Veturnuligo kaj Neapero kun Gvidlinioj\" ] }, \"4\": { \"t\": \"Kontakto\", \"i\": [ \"info@GetTranzport.com\", \"support@GetTranzport.com\", \"+1 812-365-1362 (Nur vokoj kaj SMS-oj)\", \"+1 431-334-2841 (Nur WhatsApp-babilejo)\" ] }, \"5\": { \"t\": \"Elŝutu niajn poŝtelefonajn aplikaĵojn:\", \"p\": \"\\\"GetTranzport\\\" - Ĉiea veturo (por pasaĝeroj)\", \"d\": \"\\\"GetTranzport\\\" - Ĉiea ŝoforo (por ŝoforoj)\" }, \"6\": \"Konektiĝu kun ni en niaj sociaj platformoj\" } }\n",
   "footer_airport_pickup_dropoff_text": "Flughavena Preno kaj Depono",
   "footer_city_to_city_ride_hire_text": "Urb-al-Urba Vetur-Luo",
   "footer_company_text": "Firmao",
@@ -85,28 +86,55 @@
   "langing_faq_3_title": "Ĉu mi povas modifi aŭ nuligi mian rezervon?",
   "langing_faq_4_desc": "Ĉiuj ŝoforoj estas konfirmitaj profesiuloj kun validaj permesiloj kaj bone prizorgataj veturiloj por certigi sekurecon, fidindecon kaj komforton.",
   "langing_faq_4_title": "Kiel ŝoforoj estas elektitaj?",
-  "link_about_us": "Pri ni",
-  "link_airport_transfer": "Flughavena Translokigo",
-  "link_bus_rental": "Busa Luado",
-  "link_cancellation_policy": "Nuliga Politiko",
-  "link_car_rental": "Por Ŝoforoj",
-  "link_contact_support": "Subteno",
-  "link_contact_us": "Kontakto",
-  "link_faqs": "Oftaj Demandoj",
-  "link_for_agent": "Por Agentoj",
-  "link_for_business": "Por komerco",
-  "link_get_help": "Akiri Helpon",
-  "link_operations_articles": "Artikoloj pri Operacioj",
-  "link_our_destinations": "Landoj de operacioj",
-  "link_privacy_policy": "Regularo pri Privateco",
-  "link_service_agreement": "Servo-interkonsento",
-  "link_terms_and_condition": "Kondiĉoj kaj Regularoj",
-  "link_vip_transfer": "VIP-Translokigo",
   "long_distance_ride_hire_desc": "Destinita por interurbaj, interŝtataj kaj translandaj vojaĝoj. Pasaĝeroj elektas el pluraj ŝoforaj ofertoj, permesante personigitan komforton kaj travideblan prezon por longdistancaj veturoj.",
   "long_distance_ride_hire_feature_1": "Travideblaj ŝoforo-submetitaj tarifoj",
   "long_distance_ride_hire_feature_2": "Komfortaj veturiloj taŭgaj por longaj vojaĝoj",
   "long_distance_ride_hire_feature_3": "Libereco elekti preferatan ŝoforon kaj prezon",
   "long_distance_ride_hire_feature_4": "Ideala por komerco, translokiĝo aŭ personaj longdistancaj vojaĝoj.",
+  "menu_drawer": {
+    "s": {
+      "0": {
+        "t": "Kernaj Servoj",
+        "i": [
+          "Flughavena Translokigo",
+          "VIP-Translokigo",
+          "Longdistanca Veturluado",
+          "Urbo al Urbo Veturluado",
+          "Flughavena Preno kaj Depono",
+          "Pasaĝera Translokigo",
+          "Liverado de Aĵoj",
+          "Busluado"
+        ]
+      },
+      "1": {
+        "t": "Firmao",
+        "i": [
+          "Pri Ni",
+          "Landoj de Operacioj",
+          "Por ŝoforoj",
+          "Por entreprenoj",
+          "Por Agentoj"
+        ]
+      },
+      "2": {
+        "t": "Blogoj",
+        "i": [
+          "Artikoloj",
+          "Rimedoj"
+        ]
+      },
+      "3": {
+        "t": "Subteno",
+        "i": [
+          "Oftaj Demandoj",
+          "Subteno"
+        ]
+      },
+      "4": {
+        "t": "Elŝutu la Aplikaĵon"
+      }
+    }
+  },
   "mission_desc": "Igi longdistancan vojaĝadon justa, pagebla, travidebla kaj tutmonde alirebla donante al pasaĝeroj la povon elekti siajn preferatajn veturprezojn kaj servoprovizantojn.",
   "mission_title": "Misio",
   "not_tab_info": "Neniu langeto elektita",

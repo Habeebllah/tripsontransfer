@@ -57,6 +57,7 @@
   "flight_car_8": "Minibús",
   "flight_car_9": "Bus",
   "flight_title": "Ár gconairí de chineálacha feithiclí",
+  "footer": "{\n  \"footer\": {\n    \"s\": {\n      \"0\": {\n        \"t\": \"Seirbhísí Lárnacha\",\n        \"i\": [\n          \"Aistriú Aerfoirt\",\n          \"Aistriú VIP\",\n          \"Fad-Distainse Tógáil-Arenda\",\n          \"Tógáil-Arenda ó Chathair go Cathair\",\n          \"Pick-Up & Drop-Off Aerfoirt\",\n          \"Aistriú Paisinéirí\",\n          \"Seachadadh Míreanna\",\n          \"Cíos Bus\"\n        ]\n      },\n      \"1\": {\n        \"t\": \"Cuideachta\",\n        \"i\": [\n          \"Fúinn\",\n          \"Tíortha oibríochta\",\n          \"Do Chóid\",\n          \"Do ghnó\",\n          \"Do Gníomhaire\"\n        ]\n      },\n      \"2\": {\n        \"t\": \"Tacaíocht\",\n        \"i\": [\"Faigh Cabhair\", \"Ceisteanna Coitianta\", \"Lámhleabhar Tiománaí\", \"Lámhleabhar Paisinéirí\"]\n      },\n      \"3\": {\n        \"t\": \"Dlí\",\n        \"i\": [\n          \"Polasaí Príobháideachta\",\n          \"Conarthaí Oibríochta\",\n          \"Conradh Seirbhíse\",\n          \"Téarmaí & Coinníollacha\",\n          \"Polasaí Cealaithe Tógaidh & No-Show le Treoirlínte\"\n        ]\n      },\n      \"4\": {\n        \"t\": \"Teagmháil\",\n        \"i\": [\n          \"info@GetTranzport.com\",\n          \"support@GetTranzport.com\",\n          \"+1 812-365-1362 (Glao & SMS amháin)\",\n          \"+1 431-334-2841 (Comhrá WhatsApp amháin)\"\n        ]\n      },\n      \"5\": {\n        \"t\": \"Íoslódáil ár n-aip gutháin:\",\n        \"p\": \"\\\"GetTranzport\\\" - Tógáil Uilíoch (do phaisinéirí)\",\n        \"d\": \"\\\"GetTranzport\\\" - Tógáil Uilíoch (do thiománaithe)\"\n      },\n      \"6\": \"Conect le linn ar ár n-ardáin shóisialta\"\n    }\n  }\n}",
   "footer_airport_pickup_dropoff_text": "Tógáil agus Tuirlingt ag an Aerfort",
   "footer_city_to_city_ride_hire_text": "Turas ar cíos ó chathair go cathair",
   "footer_company_text": "Comhlacht",
@@ -85,28 +86,55 @@
   "langing_faq_3_title": "An féidir liom mo leabhar a mhodhnú nó a chealú?",
   "langing_faq_4_desc": "Tá gach tiománaí fíoraithe mar ghairmithe le ceadúnas bailí agus le feithiclí a choinnítear go maith chun sábháilteachta, iontaofachta, agus compord a chinntiú.",
   "langing_faq_4_title": "Conas a roghnaítear tiománaithe?",
-  "link_about_us": "Fúinn",
-  "link_airport_transfer": "Aistriú Aerfoirt",
-  "link_bus_rental": "Cíos Bus",
-  "link_cancellation_policy": "Polasaí Cealaigh",
-  "link_car_rental": "Do na Tiománaithe",
-  "link_contact_support": "Tacaíocht",
-  "link_contact_us": "Teagmháil",
-  "link_faqs": "Ceisteanna Coitianta",
-  "link_for_agent": "Do na Gníomhaire",
-  "link_for_business": "Do ghnó",
-  "link_get_help": "Faigh Cabhair",
-  "link_operations_articles": "Airteagail Oibríochtaí",
-  "link_our_destinations": "Tíortha oibríochta",
-  "link_privacy_policy": "Polasaí Príobháideachta",
-  "link_service_agreement": "Conradh Seirbhíse",
-  "link_terms_and_condition": "Téarmaí & Coinníollacha",
-  "link_vip_transfer": "Aistriú VIP",
   "long_distance_ride_hire_desc": "Deartha do thaisteal idirchathrach, idir stát, agus trasna tíre. Roghnaíonn paisinéirí ó go leor tairiscintí tiomána, ag ligean do chompord pearsanta agus praghsáil shoiléir ar thaisteal fada.",
   "long_distance_ride_hire_feature_1": "Táillí a chuirtear isteach ag tiománaithe le feiceáil go soiléir",
   "long_distance_ride_hire_feature_2": "Feithiclí compordach oiriúnach do thurais fhada",
   "long_distance_ride_hire_feature_3": "Saor in aisce chun tiománaí agus praghas roghnaithe a roghnú",
   "long_distance_ride_hire_feature_4": "Oiriúnach do ghnó, aistriú, nó turais fhada pearsanta.",
+  "menu_drawer": {
+    "s": {
+      "0": {
+        "t": "Seirbhísí Lárnacha",
+        "i": [
+          "Aistriú Aerfoirt",
+          "Aistriú VIP",
+          "Fad-Distainse Cíos",
+          "Cíos ó Chathair go Cathair",
+          "Pickup & Dropoff Aerfoirt",
+          "Aistriú Paisinéirí",
+          "Seachadadh Míre",
+          "Cíos Bus"
+        ]
+      },
+      "1": {
+        "t": "Cuideachta",
+        "i": [
+          "Fúinn",
+          "Tíortha oibríochta",
+          "Do thiománaithe",
+          "Do ghnó",
+          "Do gníomhairí"
+        ]
+      },
+      "2": {
+        "t": "Blaganna",
+        "i": [
+          "Altanna",
+          "Acmhainní"
+        ]
+      },
+      "3": {
+        "t": "Tacaíocht",
+        "i": [
+          "Ceisteanna Coitianta",
+          "Tacaíocht"
+        ]
+      },
+      "4": {
+        "t": "Faigh an App"
+      }
+    }
+  },
   "mission_desc": "Chun taisteal fada a dhéanamh cothrom, inacmhainne, trédhearcach, agus ar fáil go domhanda trí na paisinéirí a thabhairt an chumhacht chun a bpraghsanna turas agus soláthraithe seirbhíse is fearr leo a roghnú.",
   "mission_title": "Misean",
   "not_tab_info": "Níl aon táb roghnaithe",

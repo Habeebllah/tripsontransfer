@@ -57,6 +57,7 @@
   "flight_car_8": "Minibus",
   "flight_car_9": "Bus",
   "flight_title": "Ons vloot van voertuigtipes",
+  "footer": "{\n  \"footer\": {\n    \"s\": {\n      \"0\": {\n        \"t\": \"Kern Dienste\",\n        \"i\": [\n          \"Lughawe Oordrag\",\n          \"VIP Oordrag\",\n          \"Langafstand Rit-Huur\",\n          \"Stad-tot-Stad Rit-Huur\",\n          \"Lughawe Afhaal & Aflewering\",\n          \"Passasier Oordrag\",\n          \"Item Aflewering\",\n          \"Bus Huur\"\n        ]\n      },\n      \"1\": {\n        \"t\": \"Maatskappy\",\n        \"i\": [\n          \"Oor Ons\",\n          \"Lande van werking\",\n          \"Vir Bestuurders\",\n          \"Vir besigheid\",\n          \"Vir Agente\"\n        ]\n      },\n      \"2\": {\n        \"t\": \"Ondersteuning\",\n        \"i\": [\"Kry Hulp\", \"FAQS\", \"Bestuurder Handleiding\", \"Passasier Handleiding\"]\n      },\n      \"3\": {\n        \"t\": \"Regshulp\",\n        \"i\": [\n          \"Privaatheidsbeleid\",\n          \"Operasionele Artikels\",\n          \"Diensooreenkoms\",\n          \"Voorwaardes & Voorwaardes\",\n          \"Rit Kansellasie & Geen Vertoning Beleid met Riglyne\"\n        ]\n      },\n      \"4\": {\n        \"t\": \"Kontak\",\n        \"i\": [\n          \"info@GetTranzport.com\",\n          \"support@GetTranzport.com\",\n          \"+1 812-365-1362 (Bel & SMS net)\",\n          \"+1 431-334-2841 (WhatsApp klets net)\"\n        ]\n      },\n      \"5\": {\n        \"t\": \"Laai ons mobiele programme af:\",\n        \"p\": \"\\\"GetTranzport\\\" - Ubiquitous Rit (vir passasiers)\",\n        \"d\": \"\\\"GetTranzport\\\" - Ubiquitous Bestuurder (vir bestuurders)\"\n      },\n      \"6\": \"Verbind met ons op ons sosiale platforms\"\n    }\n  }\n}",
   "footer_airport_pickup_dropoff_text": "Lughawe Optel & Aflewering",
   "footer_city_to_city_ride_hire_text": "Stad-tot-Stad Huur-Rit",
   "footer_company_text": "Maatskappy",
@@ -85,28 +86,55 @@
   "langing_faq_3_title": "Kan ek my bespreking wysig of kanselleer?",
   "langing_faq_4_desc": "Alle bestuurders is geverifieerde professionele persone met geldige lisensies en goed onderhoude voertuie om veiligheid, betroubaarheid en gerief te verseker.",
   "langing_faq_4_title": "Hoe word bestuurders gekies?",
-  "link_about_us": "Oor ons",
-  "link_airport_transfer": "Lughawe Oordrag",
-  "link_bus_rental": "Bus Huur",
-  "link_cancellation_policy": "Kansellasiebeleid",
-  "link_car_rental": "Vir Bestuurders",
-  "link_contact_support": "Ondersteuning",
-  "link_contact_us": "Kontak",
-  "link_faqs": "VRAE",
-  "link_for_agent": "Vir Agente",
-  "link_for_business": "Vir besigheid",
-  "link_get_help": "Kry Hulp",
-  "link_operations_articles": "Operasionele Artikels",
-  "link_our_destinations": "Lande van werking",
-  "link_privacy_policy": "Privaatheidsbeleid",
-  "link_service_agreement": "Diensooreenkoms",
-  "link_terms_and_condition": "Voorwaardes & Voorwaarde",
-  "link_vip_transfer": "VIP Oordrag",
   "long_distance_ride_hire_desc": "Ontwerp vir interstad, tussenstate en oorland reis. Passasiers kies uit verskeie bestuurder aanbiedinge, wat persoonlike gemak en deursigtige langafstand prysstelling toelaat.",
   "long_distance_ride_hire_feature_1": "Deursigtige bestuurder-ingediende tariewe",
   "long_distance_ride_hire_feature_2": "Gerieflike voertuie geskik vir lang reise",
   "long_distance_ride_hire_feature_3": "Vryheid om verkiesde bestuurder en prys te kies",
   "long_distance_ride_hire_feature_4": "Ideaal vir besigheid, verhuizing, of persoonlike langafstand reise.",
+  "menu_drawer": {
+    "s": {
+      "0": {
+        "t": "Kern Dienste",
+        "i": [
+          "Lughawe Oordrag",
+          "VIP Oordrag",
+          "Langafstand Rit Huur",
+          "Stad tot Stad Rit Huur",
+          "Lughawe Afhaal & Aflewering",
+          "Passasiers Oordrag",
+          "Item Aflewering",
+          "Bus Huur"
+        ]
+      },
+      "1": {
+        "t": "Maatskappy",
+        "i": [
+          "Oor Ons",
+          "Lande van werking",
+          "Vir bestuurders",
+          "Vir besigheid",
+          "Vir Agente"
+        ]
+      },
+      "2": {
+        "t": "Blogs",
+        "i": [
+          "Artikels",
+          "Hulpbronne"
+        ]
+      },
+      "3": {
+        "t": "Ondersteuning",
+        "i": [
+          "Gereelde Vrae",
+          "Ondersteuning"
+        ]
+      },
+      "4": {
+        "t": "Kry die App"
+      }
+    }
+  },
   "mission_desc": "Om langafstand reis regverdig, bekostigbaar, deursigtig en wêreldwyd toeganklik te maak deur passasiers die mag te gee om hul voorkeur ritpryse en diensverskaffers te kies.",
   "mission_title": "Missie",
   "not_tab_info": "Geen Tab Gekoos",

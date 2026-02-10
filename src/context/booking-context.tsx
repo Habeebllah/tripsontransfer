@@ -237,7 +237,6 @@ export const BookingProvider = ({
           duration,
         };
         localStorage.setItem(LOCAL_STORAGE_KEY, JSON.stringify(dataToStore));
-        console.log("Booking data saved to localStorage:", dataToStore);
       } catch (error) {
         console.error("Failed to save booking data to local storage", error);
       }

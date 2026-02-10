@@ -57,6 +57,7 @@
   "flight_car_8": "Minibus",
   "flight_car_9": "Autobus",
   "flight_title": "Náš vozový park",
+  "footer": "{ \"s\": { \"0\": { \"t\": \"Core Services\", \"i\": [\"Airport Transfer\", \"VIP Transfer\", \"Long Distance Ride-Hire\", \"City-to-City Ride-Hire\", \"Airport Pick-Up & Drop-Off\", \"Passenger Transfer\", \"Item Delivery\", \"Bus Rental\" ] }, \"1\": { \"t\": \"Company\", \"i\": [\"O nás\", \"Země působení\", \"Pro řidiče\", \"Pro podnikatele\", \"Pro zprostředkovatele\" ] }, \"2\": {\n        \"t\": \"Support\", \"i\": [\"Získat nápovědu\", \"Často kladené dotazy\", \"Příručka pro řidiče\", \"Příručka pro cestující\"] }, \"3\": \"T\": \"T\": { \"t\": \"Legal\", \"i\": [ \"Zásady ochrany osobních údajů\", \"Provozní články\", \"Smlouva o poskytování služeb\", \"Obchodní podmínky\", \"Zásady zrušení jízdy a zákazu jízdy s pokyny\" ] }, \"4\": \"i\": [ \"Zásady ochrany osobních údajů\", \"Provozní články\", \"Smlouva o poskytování služeb\", \"Obchodní podmínky\", \"Zásady zrušení jízdy a zákazu jízdy s pokyny\" ] { \"t\": \"Contact\", \"i\": [ \"info@GetTranzport.com\", \"support@GetTranzport.com\", \"+1 812-365-1362 (pouze volání a SMS)\", \"+1 431-334-2841 (pouze chat přes WhatsApp)\" ] }, \"5\": \"Kontakt\": \"5\": { \"t\": \"Stáhněte si naše mobilní aplikace:\", \"p\": \"\\\"GetTranzport\\\" - všudypřítomná jízda (pro cestující)\", \"d\": \"GetTranzport\\\" - všudypřítomná jízda (pro cestující)\": (pro řidiče)\" }, \"6\": \"\\\"GetTranzport\\\" - Ubiquitous Driver (pro řidiče)\": \"Spojte se s námi na našich sociálních platformách\" } } }",
   "footer_airport_pickup_dropoff_text": "Vyzvednutí a předání na letišti",
   "footer_city_to_city_ride_hire_text": "Pronájem vozidel z města do města",
   "footer_company_text": "Společnost",
@@ -85,28 +86,55 @@
   "langing_faq_3_title": "Mohu svou rezervaci změnit nebo zrušit?",
   "langing_faq_4_desc": "Všichni řidiči jsou prověření profesionálové s platným řidičským průkazem a dobře udržovanými vozidly, aby byla zajištěna bezpečnost, spolehlivost a pohodlí.",
   "langing_faq_4_title": "Jak se vybírají řidiči?",
-  "link_about_us": "O nás",
-  "link_airport_transfer": "Transfer z letiště",
-  "link_bus_rental": "Pronájem autobusů",
-  "link_cancellation_policy": "Storno podmínky",
-  "link_car_rental": "Pro řidiče",
-  "link_contact_support": "Podpora",
-  "link_contact_us": "Kontakt",
-  "link_faqs": "ČASTO KLADENÉ DOTAZY",
-  "link_for_agent": "Pro agenty",
-  "link_for_business": "Pro podniky",
-  "link_get_help": "Získejte pomoc",
-  "link_operations_articles": "Provozní články",
-  "link_our_destinations": "Země operací",
-  "link_privacy_policy": "Zásady ochrany osobních údajů",
-  "link_service_agreement": "Smlouva o poskytování služeb",
-  "link_terms_and_condition": "Podmínky a pravidla",
-  "link_vip_transfer": "VIP Transfer",
   "long_distance_ride_hire_desc": "Určeno pro meziměstské, mezistátní a terénní cesty. Cestující si mohou vybrat z několika nabídek řidičů, což umožňuje individuální pohodlí a transparentní ceny na dlouhé vzdálenosti.",
   "long_distance_ride_hire_feature_1": "Transparentní jízdné předkládané řidiči",
   "long_distance_ride_hire_feature_2": "Pohodlná vozidla vhodná pro dlouhé cesty",
   "long_distance_ride_hire_feature_3": "Svoboda volby preferovaného řidiče a ceny",
   "long_distance_ride_hire_feature_4": "Ideální pro podnikání, stěhování nebo osobní cesty na dlouhé vzdálenosti.",
+  "menu_drawer": {
+    "s": {
+      "0": {
+        "t": "Core Services",
+        "i": [
+          "Airport Transfer",
+          "VIP Transfer",
+          "Long Distance Ride Hire",
+          "City to City Ride Hire",
+          "Airport Pickup & Dropoff",
+          "Passenger Transfer",
+          "Item Delivery",
+          "Bus Rental"
+        ]
+      },
+      "1": {
+        "t": "Company",
+        "i": [
+          "About Us",
+          "Countries of operations",
+          "For drivers",
+          "For business",
+          "For Agents"
+        ]
+      },
+      "2": {
+        "t": "Blogs",
+        "i": [
+          "Articles",
+          "Resources"
+        ]
+      },
+      "3": {
+        "t": "Support",
+        "i": [
+          "FAQs",
+          "Support"
+        ]
+      },
+      "4": {
+        "t": "Get the App"
+      }
+    }
+  },
   "mission_desc": "Učinit dálkovou dopravu spravedlivou, cenově dostupnou, transparentní a celosvětově přístupnou tím, že cestující budou mít možnost zvolit si preferované ceny jízd a poskytovatele služeb.",
   "mission_title": "Mise",
   "not_tab_info": "Není vybrána žádná karta",

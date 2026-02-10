@@ -57,6 +57,7 @@
   "flight_car_8": "Minibus",
   "flight_car_9": "Bahi",
   "flight_title": "Ko mākou mau ʻano kaʻa",
+  "footer": "{\n  \"footer\": {\n    \"s\": {\n      \"0\": {\n        \"t\": \"Nā Pūerto Kumu\",\n        \"i\": [\n          \"Hoʻokomo ʻĀkau\",\n          \"Hoʻokomo VIP\",\n          \"Lōʻihi ʻĀkau-Hiki\",\n          \"Kākoʻo i ke kūlana i ke kūlana\",\n          \"Hoʻokomo ʻĀkau & Hoʻokuʻu\",\n          \"Hoʻokomo poʻe\",\n          \"Hoʻouna ʻĀkau\",\n          \"Kālepa Busa\"\n        ]\n      },\n      \"1\": {\n        \"t\": \"Kampani\",\n        \"i\": [\n          \"E pili ana iā mākou\",\n          \"Nā ʻāina o nā hana\",\n          \"No nā mea hoʻokele\",\n          \"No nā ʻoihana\",\n          \"No nā ʻāpana\"\n        ]\n      },\n      \"2\": {\n        \"t\": \"Kōkua\",\n        \"i\": [\"E kiʻi i ke kōkua\", \"Nā Nīnau Pāʻoihana\", \"Kauoha ʻĀkau no nā mea hoʻokele\", \"Kauoha ʻĀkau no nā poʻe\"]\n      },\n      \"3\": {\n        \"t\": \"Kānāwai\",\n        \"i\": [\n          \"Kauoha Pāʻoihana\",\n          \"Nā ʻĀkau Hana\",\n          \"Kākoʻo Kālā\",\n          \"Nā Kānāwai & Nā Kūlana\",\n          \"Nā Kānāwai Hoʻokuʻu & Nā Kānāwai No-Show me nā Kumu\"\n        ]\n      },\n      \"4\": {\n        \"t\": \"Kāhea\",\n        \"i\": [\n          \"info@GetTranzport.com\",\n          \"support@GetTranzport.com\",\n          \"+1 812-365-1362 (Kāhea & SMS wale nō)\",\n          \"+1 431-334-2841 (Kāhea WhatsApp wale nō)\"\n        ]\n      },\n      \"5\": {\n        \"t\": \"E hoʻoiho i kā mākou mau polokalamu mobile:\",\n        \"p\": \"\\\"GetTranzport\\\" - ʻO nā ʻĀkau ʻĀkau (no nā poʻe)\",\n        \"d\": \"\\\"GetTranzport\\\" - ʻO nā ʻĀkau ʻĀkau (no nā mea hoʻokele)\"\n      },\n      \"6\": \"E pili pū me mākou ma nā papahana social\"\n    }\n  }\n}",
   "footer_airport_pickup_dropoff_text": "Kipa a me ka waiho ʻana i ke alanui",
   "footer_city_to_city_ride_hire_text": "Ka Holo ʻana i ke kūlana i ke kūlana",
   "footer_company_text": "Kākoʻo",
@@ -85,28 +86,55 @@
   "langing_faq_3_title": "Hiki iaʻu ke hoʻololi a i ʻole ke hoʻokuʻu i kaʻu booking?",
   "langing_faq_4_desc": "He mau mea hoʻokele kākoʻo i nā mea ʻike a me nā lāʻau kūlana kūpono e hōʻoia i ka palena, ka ʻike, a me ka noho ʻana i ka noho.",
   "langing_faq_4_title": "Pehea e koho ai i nā mea hoʻokele?",
-  "link_about_us": "E pili ana iā mākou",
-  "link_airport_transfer": "Kipa Mokupuni",
-  "link_bus_rental": "Kākoʻo Kaʻa",
-  "link_cancellation_policy": "Ke Kānāwai Hoʻopau",
-  "link_car_rental": "No nā mea hoʻokele",
-  "link_contact_support": "Kōkua",
-  "link_contact_us": "Kipa",
-  "link_faqs": "Nīnau a me nā ʻōlelo",
-  "link_for_agent": "No nā ʻĀkau",
-  "link_for_business": "No ka ʻoihana",
-  "link_get_help": "E kōkua",
-  "link_operations_articles": "Nā ʻĀkau Hana",
-  "link_our_destinations": "Nā ʻāina o nā hana",
-  "link_privacy_policy": "Kauoha Pākuʻi",
-  "link_service_agreement": "Kākoʻo Kālā",
-  "link_terms_and_condition": "Nā Kānāwai a me nā Kūlana",
-  "link_vip_transfer": "Hoʻololi VIP",
   "long_distance_ride_hire_desc": "Noho i hoʻokumu ʻia no nā huakaʻi kūloko, kūloko, a me nā huakaʻi ʻāina. E koho nā mea hoʻokele i nā koho ʻelua o nā mea hoʻokele, e hāʻawi ana i ke kūlana kūpono a me ke kumukūʻai ʻākau o nā huakaʻi lōʻihi.",
   "long_distance_ride_hire_feature_1": "Nā kumukūʻai i hāʻawi ʻia e nā mea hoʻokele i ʻike ʻia",
   "long_distance_ride_hire_feature_2": "Nā kaʻa kūpono no nā huakaʻi lōʻihi",
   "long_distance_ride_hire_feature_3": "Ke koho ʻana i ka mea hoʻokele a me ka kumukūʻai i makemake ʻia",
   "long_distance_ride_hire_feature_4": "He mea kūpono no ka ʻoihana, ka hoʻololi, a i ʻole nā ​​huakaʻi lōʻihi no ka poʻe.",
+  "menu_drawer": {
+    "s": {
+      "0": {
+        "t": "Nā Pūerto Kumu",
+        "i": [
+          "Hoʻololi ʻĀkau",
+          "Hoʻololi VIP",
+          "Kipa Lōʻihi",
+          "Kipa Kū ʻĀkau",
+          "Hoʻokomo a me ka hoʻokuʻu ʻana i nā mea hoʻokipa",
+          "Hoʻololi poʻe",
+          "Hoʻouna i nā mea",
+          "Kākoʻo Busa"
+        ]
+      },
+      "1": {
+        "t": "Kampani",
+        "i": [
+          "E pili ana iā mākou",
+          "Nā ʻāina o nā hana",
+          "No nā mea hoʻokele",
+          "No nā ʻoihana",
+          "No nā ʻāina"
+        ]
+      },
+      "2": {
+        "t": "Nā Bloku",
+        "i": [
+          "Nā ʻĀkau",
+          "Nā Kumukūʻai"
+        ]
+      },
+      "3": {
+        "t": "Kākoʻo",
+        "i": [
+          "Nā Nīnau Pāʻoihana",
+          "Kākoʻo"
+        ]
+      },
+      "4": {
+        "t": "E kiʻi i ka polokalamu"
+      }
+    }
+  },
   "mission_desc": "E hoʻokumu i ka nohona o nā huakaʻi lōʻihi e kūpono, e loaʻa i nā mea kūʻai, e ʻike ʻia, a me ka loaʻa ʻana o nā mea a pau ma ke ao, e hāʻawi ana i nā mea hoʻokele i ka mana e koho i nā kumukūʻai a me nā mea hāʻawi lawelawe e makemake ai.",
   "mission_title": "Kipa",
   "not_tab_info": "Aʻohe Tab i koho ʻia",

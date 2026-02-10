@@ -57,6 +57,7 @@
   "flight_car_8": "Minibus",
   "flight_car_9": "Avtobus",
   "flight_title": "Nəqliyyat vasitələrinin növləri flotumuz",
+  "footer": "{\n  \"footer\": {\n    \"s\": {\n      \"0\": {\n        \"t\": \"Əsas Xidmətlər\",\n        \"i\": [\n          \"Hava Limanı Transferi\",\n          \"VIP Transfer\",\n          \"Uzun Məsafəli Səyahət\",\n          \"Şəhərdən-Şəhərə Səyahət\",\n          \"Hava Limanı Qarşılama və Buraxma\",\n          \"Sərnişin Transferi\",\n          \"Məhsul Təslimatı\",\n          \"Avtobus Kirayəsi\"\n        ]\n      },\n      \"1\": {\n        \"t\": \"Şirkət\",\n        \"i\": [\n          \"Bizim haqqımızda\",\n          \"Fəaliyyət göstərdiyimiz ölkələr\",\n          \"Sürücülər üçün\",\n          \"Biznes üçün\",\n          \"Agentlər üçün\"\n        ]\n      },\n      \"2\": {\n        \"t\": \"Dəstək\",\n        \"i\": [\"Kömək Alın\", \"Tez-tez verilən suallar\", \"Sürücü Təlimatı\", \"Sərnişin Təlimatı\"]\n      },\n      \"3\": {\n        \"t\": \"Hüquqi\",\n        \"i\": [\n          \"Məxfilik Siyasəti\",\n          \"Fəaliyyət Məqalələri\",\n          \"Xidmət Müqaviləsi\",\n          \"Şərtlər və Qaydalar\",\n          \"Səyahət Ləğvi və Gözlənilməz Hal Siyasəti ilə Təlimatlar\"\n        ]\n      },\n      \"4\": {\n        \"t\": \"Əlaqə\",\n        \"i\": [\n          \"info@GetTranzport.com\",\n          \"support@GetTranzport.com\",\n          \"+1 812-365-1362 (Yalnız zəng və SMS üçün)\",\n          \"+1 431-334-2841 (Yalnız WhatsApp söhbəti üçün)\"\n        ]\n      },\n      \"5\": {\n        \"t\": \"Mobil tətbiqlərimizi yükləyin:\",\n        \"p\": \"\\\"GetTranzport\\\" - Hər Yerdə Səyahət (sərnişinlər üçün)\",\n        \"d\": \"\\\"GetTranzport\\\" - Hər Yerdə Sürücü (sürücülər üçün)\"\n      },\n      \"6\": \"Sosial platformalarımızda bizimlə əlaqə saxlayın\"\n    }\n  }\n}",
   "footer_airport_pickup_dropoff_text": "Hava limanı qarşılama və buraxma",
   "footer_city_to_city_ride_hire_text": "Şəhərdən-Şəhərə Sürmə  İcarəsi",
   "footer_company_text": "Şirkət",
@@ -85,28 +86,55 @@
   "langing_faq_3_title": "Rezervasiyamı dəyişə bilərəmmi və ya ləğv edə bilərəmmi?",
   "langing_faq_4_desc": "Bütün sürücülər etibarlı, peşəkar və təhlükəsizlik, etibarlılıq və rahatlığı təmin etmək üçün etibarlı lisenziyalara və yaxşı saxlanılan nəqliyyat vasitələrinə malikdir.",
   "langing_faq_4_title": "Sürücülər necə seçilir?",
-  "link_about_us": "Haqqımızda",
-  "link_airport_transfer": "Hava limanı transferi",
-  "link_bus_rental": "Avtobus icarəsi",
-  "link_cancellation_policy": "Ləğv Siyasəti",
-  "link_car_rental": "Sürücülər üçün",
-  "link_contact_support": "Dəstək",
-  "link_contact_us": "Əlaqə",
-  "link_faqs": "Tez-tez verilən suallar",
-  "link_for_agent": "Agentlər üçün",
-  "link_for_business": "Biznes üçün",
-  "link_get_help": "Kömək Alın",
-  "link_operations_articles": "Əməliyyat Məqalələri",
-  "link_our_destinations": "Fəaliyyət göstərilən ölkələr",
-  "link_privacy_policy": "Məxfilik Siyasəti",
-  "link_service_agreement": "Xidmət Müqaviləsi",
-  "link_terms_and_condition": "Şərtlər və Qaydalar",
-  "link_vip_transfer": "VIP Transfer",
   "long_distance_ride_hire_desc": "Şəhərlərarası, dövlətlərarası və ölkə daxilində səyahət üçün hazırlanmışdır. Sərnişinlər bir neçə sürücü təklifindən seçərək, fərdi rahatlıq və şəffaf uzun məsafəli qiymətləri təmin edirlər.",
   "long_distance_ride_hire_feature_1": "Şəffaf sürücü tərəfindən təqdim olunan tariflər",
   "long_distance_ride_hire_feature_2": "Uzun səyahətlər üçün uyğun rahat nəqliyyat vasitələri",
   "long_distance_ride_hire_feature_3": "Seçdiyiniz sürücünü və qiyməti seçmək azadlığı",
   "long_distance_ride_hire_feature_4": "Biznes, köç və ya şəxsi uzun məsafəli səyahətlər üçün idealdır.",
+  "menu_drawer": {
+    "s": {
+      "0": {
+        "t": "Əsas Xidmətlər",
+        "i": [
+          "Hava Limanı Transferi",
+          "VIP Transferi",
+          "Uzun Məsafəli Səyahət",
+          "Şəhərdən Şəhərə Səyahət",
+          "Hava Limanı Qarşılama və Buraxılış",
+          "Sərnişin Transferi",
+          "Məhsul Təslimi",
+          "Avtobus Kirayəsi"
+        ]
+      },
+      "1": {
+        "t": "Şirkət",
+        "i": [
+          "Haqqımızda",
+          "Fəaliyyət Göstərdiyimiz Ölkələr",
+          "Sürücülər Üçün",
+          "Biznes Üçün",
+          "Agentlər Üçün"
+        ]
+      },
+      "2": {
+        "t": "Bloqlar",
+        "i": [
+          "Məqalələr",
+          "Resurslar"
+        ]
+      },
+      "3": {
+        "t": "Dəstək",
+        "i": [
+          "Tez-tez Verilən Suallar",
+          "Dəstək"
+        ]
+      },
+      "4": {
+        "t": "Tətbiqi Yükləyin"
+      }
+    }
+  },
   "mission_desc": "Uzaq məsafəli səyahəti ədalətli, sərfəli, şəffaf və qlobal şəkildə əlçatan etmək üçün sərnişinlərə istədikləri sürüş qiymətlərini və xidmət təminatçılarını seçmək imkanı vermək.",
   "mission_title": "Missiya",
   "not_tab_info": "Heç bir sekme seçilməyib",

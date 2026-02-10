@@ -57,6 +57,7 @@
   "flight_car_8": "Minibus",
   "flight_car_9": "Bus",
   "flight_title": "Nostra classis generum vehiculorum",
+  "footer": "{\n  \"footer\": {\n    \"s\": {\n      \"0\": {\n        \"t\": \"Servitia Core\",\n        \"i\": [\n          \"Translatio Aeriportus\",\n          \"Translatio VIP\",\n          \"Longa Distantia Vehiculum-Conducere\",\n          \"Urbs-Ad-Urbanum Vehiculum-Conducere\",\n          \"Aeriportus Sumpseris & Dimissio\",\n          \"Translatio Passagerei\",\n          \"Traditio Rerum\",\n          \"Conductio Bus\"\n        ]\n      },\n      \"1\": {\n        \"t\": \"Societas\",\n        \"i\": [\n          \"De Nobis\",\n          \"Nationes operationum\",\n          \"Pro Conductoribus\",\n          \"Pro negotiis\",\n          \"Pro Agentibus\"\n        ]\n      },\n      \"2\": {\n        \"t\": \"Auxilium\",\n        \"i\": [\"Auxilium Accipe\", \"FAQS\", \"Manualis Conductoris\", \"Manualis Passagerei\"]\n      },\n      \"3\": {\n        \"t\": \"Legalia\",\n        \"i\": [\n          \"Politica Secretorum\",\n          \"Articuli Operationum\",\n          \"Pactum Servitii\",\n          \"Termini & Conditiones\",\n          \"Politica Cancellationis Vehiculi & Non-Apparitionis cum Directivis\"\n        ]\n      },\n      \"4\": {\n        \"t\": \"Contactus\",\n        \"i\": [\n          \"info@GetTranzport.com\",\n          \"support@GetTranzport.com\",\n          \"+1 812-365-1362 (Vocare & SMS tantum)\",\n          \"+1 431-334-2841 (WhatsApp chat tantum)\"\n        ]\n      },\n      \"5\": {\n        \"t\": \"Descarga nostra mobilia app:\",\n        \"p\": \"\\\"GetTranzport\\\" - Ubiquitous Ride (pro passageris)\",\n        \"d\": \"\\\"GetTranzport\\\" - Ubiquitous Driver (pro conductoribus)\"\n      },\n      \"6\": \"Coniunge nobiscum in nostris socialibus platformis\"\n    }\n  }\n}",
   "footer_airport_pickup_dropoff_text": "Suscitatio et Depositio Aeriportus",
   "footer_city_to_city_ride_hire_text": "Urbs ad Urbem Vehiculum Conductum",
   "footer_company_text": "Societas",
@@ -85,28 +86,55 @@
   "langing_faq_3_title": "Possumne mutare aut cancellare meum conventum?",
   "langing_faq_4_desc": "Omnes agendi sunt periti professionales cum licentiis validis et vehiculis bene conservatis ad salutem, fiduciam, et commoditatem assecurandam.",
   "langing_faq_4_title": "Quomodo eliguntur agitores?",
-  "link_about_us": "De nobis",
-  "link_airport_transfer": "Translatio Aeriportus",
-  "link_bus_rental": "Conlocatio Bus",
-  "link_cancellation_policy": "Politica Cancellationis",
-  "link_car_rental": "Pro Agitatoribus",
-  "link_contact_support": "Sustentatio",
-  "link_contact_us": "Contactus",
-  "link_faqs": "FAQS",
-  "link_for_agent": "Pro Agentes",
-  "link_for_business": "Pro negotio",
-  "link_get_help": "Auxilium Accipe",
-  "link_operations_articles": "Articuli Operationum",
-  "link_our_destinations": "Regiones operationum",
-  "link_privacy_policy": "Politica Privacy",
-  "link_service_agreement": "Pactum Servitii",
-  "link_terms_and_condition": "Termini et Conditio",
-  "link_vip_transfer": "Translatio VIP",
   "long_distance_ride_hire_desc": "Designatum pro itinere interurbano, interstatali, et transnationali. Viatores ex pluribus offerentibus aurigae eligunt, permittentes commoditatem personalem et pretium longi itineris apertum.",
   "long_distance_ride_hire_feature_1": "Transparens vecturae a submittentibus conductorum",
   "long_distance_ride_hire_feature_2": "Vehicula commoda apta pro longis itineribus",
   "long_distance_ride_hire_feature_3": "Libertas eligendi praefectum et pretium",
   "long_distance_ride_hire_feature_4": "Ideale pro negotiis, relocatione, vel personalibus longis itineribus.",
+  "menu_drawer": {
+    "s": {
+      "0": {
+        "t": "Servitia Core",
+        "i": [
+          "Transfer Aeris",
+          "Transfer VIP",
+          "Longa Distantia Conductio Conductio",
+          "Urbs ad Urbem Conductio Conductio",
+          "Aeris Sumpseris & Deposito",
+          "Transfer Passengerium",
+          "Item Traditio",
+          "Bus Conductio"
+        ]
+      },
+      "1": {
+        "t": "Societas",
+        "i": [
+          "De Nobis",
+          "Regiones operationum",
+          "Pro aurigis",
+          "Pro negotiis",
+          "Pro Agentibus"
+        ]
+      },
+      "2": {
+        "t": "Blogs",
+        "i": [
+          "Articuli",
+          "Resources"
+        ]
+      },
+      "3": {
+        "t": "Support",
+        "i": [
+          "FAQs",
+          "Support"
+        ]
+      },
+      "4": {
+        "t": "Accipe App"
+      }
+    }
+  },
   "mission_desc": "Ut longinquas itinera aequa, parabilis, perspicua, et globaliter accessibilia faciamus, viatoribus potestatem dantes eligendi suas praeferendas pretia vehiculorum et praebitores servitii.",
   "mission_title": "Missio",
   "not_tab_info": "Nulla Tab Electa",

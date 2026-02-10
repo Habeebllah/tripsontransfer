@@ -57,6 +57,7 @@
   "flight_car_8": "Bas minibus",
   "flight_car_9": "Bas",
   "flight_title": "Dhaqdhaqaaqa noocyada gaadiidka",
+  "footer": "{\n  \"footer\": {\n    \"s\": {\n      \"0\": {\n        \"t\": \"Adeegyada Aasaasiga ah\",\n        \"i\": [\n          \"Gadiidka Garoonka\",\n          \"Gadiidka VIP\",\n          \"Gadiidka Masaafada Dheer\",\n          \"Gadiidka Magaalada ilaa Magaalada\",\n          \"Qaado & Dhigista Garoonka\",\n          \"Gadiidka Passengers\",\n          \"Gaadiidka Shayga\",\n          \"Kirada Basaska\"\n        ]\n      },\n      \"1\": {\n        \"t\": \"Shirkadda\",\n        \"i\": [\n          \"Nagu Saabsan\",\n          \"Dalalka Hawlgalka\",\n          \"Darawalada\",\n          \"Ganacsiga\",\n          \"Wakiilada\"\n        ]\n      },\n      \"2\": {\n        \"t\": \"Taageero\",\n        \"i\": [\"Caawimaad Hel\", \"Su'aalaha Badan\", \"Buugga Darawalka\", \"Buugga Passenger\"]\n      },\n      \"3\": {\n        \"t\": \"Sharci\",\n        \"i\": [\n          \"Hannaanka Asturnaanta\",\n          \"Maqaallada Hawlgalka\",\n          \"Heshiiska Adeegga\",\n          \"Shuruudaha & Xaaladaha\",\n          \"Soo-celinta Gadiidka & Siyaasadda Maqan oo leh Tilmaamo\"\n        ]\n      },\n      \"4\": {\n        \"t\": \"La Xiriir\",\n        \"i\": [\n          \"info@GetTranzport.com\",\n          \"support@GetTranzport.com\",\n          \"+1 812-365-1362 (Wac & SMS kaliya)\",\n          \"+1 431-334-2841 (Kaliya sheekaysiga WhatsApp)\"\n        ]\n      },\n      \"5\": {\n        \"t\": \"Soo degso barnaamijyadeena moobilka:\",\n        \"p\": \"\\\"GetTranzport\\\" - Gadiidka Guud (passengers-ka)\",\n        \"d\": \"\\\"GetTranzport\\\" - Gadiidka Guud (darawalada)\"\n      },\n      \"6\": \"Nala soo xiriir baraha bulshada\"\n    }\n  }\n}",
   "footer_airport_pickup_dropoff_text": "Qaadista iyo dejinta garoonka diyaaradaha",
   "footer_city_to_city_ride_hire_text": "Safar Magaalada ilaa Magaalada",
   "footer_company_text": "Shirkad",
@@ -85,28 +86,55 @@
   "langing_faq_3_title": "Ma beddeli karaa ama baajinin karaa ballantayda?",
   "langing_faq_4_desc": "Dhammaan darawallada waa xirfadlayaal la xaqiijiyay oo leh rukhsado sax ah iyo gaadiid si wanaagsan loo ilaaliyay si loo hubiyo amniga, kalsoonida, iyo raaxada.",
   "langing_faq_4_title": "Sidee ayaa darawallada loo doortaa?",
-  "link_about_us": "Nagu saabsan",
-  "link_airport_transfer": "Dhaqdhaqaaqa Garoonka",
-  "link_bus_rental": "Kirada Baska",
-  "link_cancellation_policy": "Xeerka Kansalka",
-  "link_car_rental": "Darawalada",
-  "link_contact_support": "Taageero",
-  "link_contact_us": "La xiriir",
-  "link_faqs": "Su'aalaha Badan La Isweydiiyo",
-  "link_for_agent": "Wakiilada",
-  "link_for_business": "Ganacsi",
-  "link_get_help": "Caawimaad Hel",
-  "link_operations_articles": "Maqaallada Hawlaha",
-  "link_our_destinations": "Dalka hawlgallada",
-  "link_privacy_policy": "Habaynta Asturnaanta",
-  "link_service_agreement": "Heshiiska Adeegga",
-  "link_terms_and_condition": "Shuruudaha & Xaaladaha",
-  "link_vip_transfer": "Gadiid VIP",
   "long_distance_ride_hire_desc": "Waxaa loogu talagalay safarada magaalooyinka dhexdiisa, gobollada dhexdiisa, iyo dalalka kala duwan. Rakaabku waxay ka dooran karaan dalabyo badan oo darawallo ah, taasoo u oggolaaneysa raaxo shaqsiyadeed iyo qiimeyn furan oo safar dheer ah.",
   "long_distance_ride_hire_feature_1": "Qiimaha la soo gudbiyay ee darawalka oo hufan",
   "long_distance_ride_hire_feature_2": "Gawaarida raaxada leh ee ku habboon safarada dheer",
   "long_distance_ride_hire_feature_3": "Xorriyadda in la doorto darawalka iyo qiimaha la doorbido",
   "long_distance_ride_hire_feature_4": "Ku habboon ganacsiga, guuritaanka, ama safarada dheer ee shaqsiga ah.",
+  "menu_drawer": {
+    "s": {
+      "0": {
+        "t": "Adeegyada Aasaasiga ah",
+        "i": [
+          "Gadiidka Garoonka",
+          "Gadiidka VIP",
+          "Kirada Safarka Dheer",
+          "Gadiidka Magaalo ilaa Magaalo",
+          "Qaado & Dhiib Garoonka",
+          "Gadiidka Pasiga",
+          "Gaadiidka Shayga",
+          "Kireynta Basaska"
+        ]
+      },
+      "1": {
+        "t": "Shirkadda",
+        "i": [
+          "Nagu Saabsan",
+          "Dalalka Hawlgalka",
+          "Darawallada",
+          "Ganacsiga",
+          "Wakiilada"
+        ]
+      },
+      "2": {
+        "t": "Blogyada",
+        "i": [
+          "Maqaallada",
+          "Khayraadka"
+        ]
+      },
+      "3": {
+        "t": "Taageero",
+        "i": [
+          "Su'aalaha Badan La Is Weydiiyo",
+          "Taageero"
+        ]
+      },
+      "4": {
+        "t": "Hel App-ka"
+      }
+    }
+  },
   "mission_desc": "Si loo sameeyo safar masaafo dheer oo cadaalad ah, raqiis ah, hufan, iyo si caalami ah loo heli karo iyadoo la siinayo rakaabka awoodda ay ku doortaan qiimaha safarka ee ay jecel yihiin iyo bixiyeyaasha adeegga.",
   "mission_title": "Hawlgal",
   "not_tab_info": "Tab lama doortay",
