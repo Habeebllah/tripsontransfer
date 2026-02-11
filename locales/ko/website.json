@@ -89,27 +89,27 @@
   "agent": {
     "a_0": {
       "s": {
-        "t": "Earn More with GetTranzport Agents",
-        "d_01": "Partner with us — get up to 70% commission, full support,",
-        "d_02": "and fast payouts across global markets.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "겟트랜스포트 에이전트로 더 많은 수익을 올리세요",
+        "d_01": "우리와 파트너가 되세요 - 최대 70%의 수수료와 전폭적인 지원을 받으세요.",
+        "d_02": "그리고 글로벌 시장에서 빠른 지불금.",
+        "w_t0": "왜 겟트랜스포트인가",
+        "w_t1": "왜 우리와 파트너가 되어야 하는가",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "맞춤형 여행 및 청구",
+            "d": "명확한 청구, 유연한 결제 조건 등 조직의 필요에 맞게 설계된 요금 및 인보이스를 받으세요."
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "간편한 확장",
+            "d": "일일 이벤트든 직원 및 고객을 위한 지속적인 운송이든 상관없이 전 세계적으로 용량과 네트워크를 갖추고 있습니다."
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "신뢰할 수 있는 프리미엄 서비스",
+            "d": "검증된 차량, 전문 드라이버, 브랜드 명성에 부합하는 서비스 등 높은 기준을 유지합니다."
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "전담 지원 및 기술",
+            "d": "계정 관리부터 실시간 승차 추적 및 보고 도구까지, 효율적이고 투명하게 전송을 관리하세요."
           }
         ]
       }
@@ -122,35 +122,35 @@
   "business": {
     "b_0": {
       "s": {
-        "t": "Seamless Transport Solutions for Your Business",
-        "d_01": "Corporate travel simplified — reliable transfers, custom",
-        "d_02": "pricing, and dedicated support.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "비즈니스를 위한 원활한 운송 솔루션",
+        "d_01": "기업 출장 간소화 - 안정적인 환승, 맞춤",
+        "d_02": "가격 및 전담 지원.",
+        "w_t0": "왜 겟트랜스포트인가",
+        "w_t1": "왜 우리와 파트너가 되어야 하는가",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "맞춤형 여행 및 청구",
+            "d": "명확한 청구, 유연한 결제 조건 등 조직의 필요에 맞게 설계된 요금 및 인보이스를 받으세요."
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "간편한 확장",
+            "d": "일일 이벤트든 직원 및 고객을 위한 지속적인 운송이든 상관없이 전 세계적으로 용량과 네트워크를 갖추고 있습니다."
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "신뢰할 수 있는 프리미엄 서비스",
+            "d": "검증된 차량, 전문 드라이버, 브랜드 명성에 부합하는 서비스 등 높은 기준을 유지합니다."
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "전담 지원 및 기술",
+            "d": "계정 관리부터 실시간 승차 추적 및 보고 도구까지 효율적이고 투명하게 송금을 관리하세요."
           }
         ],
-        "q_01": "Can I set up payments on invoice?",
-        "a_01": "Yes — for approved business partners, we offer monthly invoicing or scheduled billing as needed.",
-        "q_02": "What if I need multiple transfers at once?",
-        "a_02": "We support bulk bookings and recurring reservations, ideal for corporate shuttles, events, or airport transfers.",
-        "q_03": "Are there volume discounts or special rates?",
-        "a_03": "Absolutely — the more you travel, the better the pricing. Custom rates are possible based on partnership scale."
+        "q_01": "인보이스로 결제를 설정할 수 있나요?",
+        "a_01": "예 - 승인된 비즈니스 파트너의 경우 필요에 따라 월별 인보이스 또는 예약 청구를 제공합니다.",
+        "q_02": "한 번에 여러 번 송금해야 하는 경우 어떻게 해야 하나요?",
+        "a_02": "기업 셔틀, 이벤트 또는 공항 교통편에 이상적인 대량 예약 및 반복 예약을 지원합니다.",
+        "q_03": "대량 할인이나 특별 요금이 있나요?",
+        "a_03": "물론입니다 - 여행이 많을수록 더 좋은 요금이 적용됩니다. 제휴사 규모에 따라 맞춤형 요금이 가능합니다."
       }
     }
   },
@@ -158,33 +158,93 @@
   "driver": {
     "d_0": {
       "s": {
-        "t": "Drive with GetTranzport. Maximize Your Earnings.",
-        "d_01": "Join our partner network, get bookings in your area, and",
-        "d_02": "create your own flexible schedule - all with no hidden fees.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "GetTransport로 운전하세요. 수익을 극대화하세요.",
+        "d_01": "파트너 네트워크에 가입하여 해당 지역에서 예약을 받고",
+        "d_02": "숨겨진 수수료 없이 나만의 유연한 일정을 만드세요.",
+        "w_t0": "왜 겟트랜스포트인가",
+        "w_t1": "왜 우리와 파트너가 되어야 하는가",
         "f": [
           {
-            "t": "Choose Your Hours",
-            "d": "Work when it suits you—day, night, weekends. Accept rides that match your own routine without minimum or maximum limits."
+            "t": "근무 시간 선택",
+            "d": "낮, 밤, 주말 등 자신에게 맞는 시간에 일하세요. 최소 또는 최대 제한 없이 자신의 일과에 맞는 승차 요청을 수락하세요."
           },
           {
-            "t": "Transparent & Fair Pay",
-            "d": "We guarantee clear rates—what you see is what you earn. No surprises or phantom deductions."
+            "t": "투명하고 공정한 급여",
+            "d": "저희는 투명한 요금을 보장합니다. 보이는 요금이 곧 수입입니다. 놀라움이나 유령 공제는 없습니다."
           },
           {
-            "t": "More Rides, More Income",
-            "d": "Tap into our growing user base. Receive ride requests automatically in your preferred geofenced area."
+            "t": "더 많은 라이드, 더 많은 수입",
+            "d": "증가하는 사용자 기반을 활용하세요. 선호하는 지오펜스 지역에서 자동으로 차량 서비스 요청을 받으세요."
           },
           {
-            "t": "Tools & Support You Can Trust",
-            "d": "Access real-time trip tracking, driver ratings, local support, and a dashboard that makes managing rides easy."
+            "t": "신뢰할 수 있는 도구 및 지원",
+            "d": "실시간 운행 추적, 드라이버 평점, 지역 지원, 차량 서비스를 쉽게 관리할 수 있는 대시보드에 액세스하세요."
           }
         ]
       }
     }
   },
-  "footer": "{ \"s\": { \"0\": { \"t\": \"핵심 서비스\", \"i\": [ \"공항 픽업\", \"VIP 픽업\", \"장거리 차량 서비스\", \"도시 간 차량 서비스\", \"공항 픽업 & 드롭오프\", \"승객 이동\", \"물품 배송\", \"버스 대여\" ] }, \"1\": { \"t\": \"회사\", \"i\": [ \"회사 소개\", \"운영 국가\", \"드라이버용\", \"비즈니스용\", \"에이전트용\" ] }, \"2\": { \"t\": \"지원\", \"i\": [\"도움 받기\", \"FAQ\", \"운전자 매뉴얼\", \"승객 매뉴얼\"] }, \"3\": { \"t\": \"Legal\", \"i\": [\"개인정보처리방침\", \"운영 조항\", \"서비스 계약\", \"이용약관\", \"가이드라인이 포함된 승차 취소 및 노쇼 정책\" ] }, \"4\": { \"t\": \"연락처\", \"i\": [ \"info@GetTranzport.com\", \"support@GetTranzport.com\", \"+1 812-365-1362 (전화 및 SMS 전용)\", \"+1 431-334-2841 (WhatsApp 채팅 전용)\" ] }, \"5\": { \"t\": \"모바일 앱 다운로드:\", \"p\": \"\\\"GetTranzport\\\" - 유비쿼터스 라이드(승객용)\", \"d\": \"\\\"GetTranzport\\\" - 유비쿼터스 드라이버 (운전자용)\" }, \"6\": \"소셜 플랫폼에서 우리와 연결하세요\" } }",
+  "footer": {
+    "s": {
+      "0": {
+        "t": "핵심 서비스",
+        "i": [
+          "공항 픽업",
+          "VIP 픽업",
+          "장거리 차량 서비스",
+          "도시 간 차량 서비스",
+          "공항 픽업 & 드롭오프",
+          "승객 이동",
+          "물품 배송",
+          "버스 대여"
+        ]
+      },
+      "1": {
+        "t": "회사",
+        "i": [
+          "회사 소개",
+          "운영 국가",
+          "드라이버용",
+          "비즈니스용",
+          "에이전트용"
+        ]
+      },
+      "2": {
+        "t": "지원",
+        "i": [
+          "도움 받기",
+          "FAQ",
+          "운전자 매뉴얼",
+          "승객 매뉴얼"
+        ]
+      },
+      "3": {
+        "t": "Legal",
+        "i": [
+          "개인정보처리방침",
+          "운영 조항",
+          "서비스 계약",
+          "이용약관",
+          "가이드라인이 포함된 승차 취소 및 노쇼 정책"
+        ]
+      },
+      "4": {
+        "t": "연락처",
+        "i": [
+          "info@GetTranzport.com",
+          "support@GetTranzport.com",
+          "+1 812-365-1362 (전화 및 SMS 전용)",
+          "+1 431-334-2841 (WhatsApp 채팅 전용)"
+        ]
+      },
+      "5": {
+        "t": "모바일 앱 다운로드:",
+        "p": "GetTransport - 유비쿼터스 라이드 (승객용)",
+        "d": "GetTransport - 유비쿼터스 드라이버 (운전자용)"
+      },
+      "6": "소셜 플랫폼에서 우리와 연결하세요"
+    }
+  },
   "get_offer_text": "오퍼 받기",
   "header_auth_title": "등록하기",
   "header_currency_title": "통화",
@@ -375,109 +435,109 @@
       "s": {
         "ht_1": "Explore",
         "ht_2": "Where We",
-        "ht_3": "Serve You Best",
-        "p_0": "Check popular routes, fares & travel times — discover your",
-        "p_1": "next seamless transfer experience.",
-        "ga_1": "Get The App",
-        "oa_1": "or",
-        "su_2": "Sign up",
-        "wt_01": "Why GetTranzport",
-        "wp_01": "Our Extensive Coverage",
-        "dis_01": "DISCLAIMER:",
-        "dis_c_02": "GetTranzport, together with its mobile app, operates as a booking platform that connects passengers with independent transport service providers. All transportation services are delivered directly by these providers to clients and are independent of the GetTranzport platform. GetTranzport does not control or dictate the terms and conditions under which transport services are offered. Our role is solely that of an intermediary — facilitating the booking process, not delivering the transport services themselves.",
-        "q_01": "How often do I get paid?",
-        "a_01": "Payments are processed weekly (or more often, depending on region) once your earnings reach a minimum threshold.",
-        "q_02": "Is there a loyalty or bonus plan?",
-        "a_02": "Yes — agents who reach performance milestones unlock higher commission rates and bonuses.",
-        "q_03": "Can I promote multiple vehicle types?",
-        "a_03": "Absolutely. You can refer rides across all vehicle classes available in your region.",
-        "q_04": "What support do I get?",
-        "a_04": "You’ll have access to multilingual support, training resources, and a dedicated partner manager."
+        "ht_3": "최고의 서비스",
+        "p_0": "인기 노선, 요금 및 소요 시간 확인 - 알아보세요",
+        "p_1": "다음 원활한 환승 경험.",
+        "ga_1": "앱 다운로드",
+        "oa_1": "또는",
+        "su_2": "가입",
+        "wt_01": "왜 겟트랜스포트인가",
+        "wp_01": "우리의 광범위한 커버리지",
+        "dis_01": "면책 조항:",
+        "dis_c_02": "겟트랜스포트는 모바일 앱과 함께 승객을 독립적인 운송 서비스 제공업체와 연결하는 예약 플랫폼으로 운영됩니다. 모든 운송 서비스는 이러한 제공업체가 고객에게 직접 제공하며 GetTranzport 플랫폼과는 독립적입니다. 겟트랜스포트는 운송 서비스가 제공되는 이용 약관을 통제하거나 지시하지 않습니다. 당사의 역할은 오로지 중개자의 역할이며, 운송 서비스 자체를 제공하는 것이 아니라 예약 프로세스를 촉진하는 것입니다.",
+        "q_01": "대금은 얼마나 자주 지급되나요?",
+        "a_01": "수입이 최소 임계값에 도달하면 매주(또는 지역에 따라 더 자주) 지급이 처리됩니다.",
+        "q_02": "로열티 또는 보너스 플랜이 있나요?",
+        "a_02": "예 - 성과 마일스톤에 도달한 상담원은 더 높은 수수료율과 보너스를 받을 수 있습니다.",
+        "q_03": "여러 차량 유형을 홍보할 수 있나요?",
+        "a_03": "물론입니다. 해당 지역에서 이용 가능한 모든 차량 클래스의 차량 서비스를 추천할 수 있습니다.",
+        "q_04": "어떤 지원을 받을 수 있나요?",
+        "a_04": "다국어 지원, 교육 리소스, 전담 파트너 매니저를 이용할 수 있습니다."
       }
     }
   },
   "others": {
     "c_01n": {
       "s": {
-        "t": "GetTranzport is now operational on the web. Passengers can book rides and drivers can register while our apps await final approval.",
-        "ucl_01": "Use Current Location"
+        "t": "GetTransport가 이제 웹에서 작동합니다. 앱의 최종 승인을 기다리는 동안 승객은 차량 서비스를 예약하고 드라이버는 등록할 수 있습니다.",
+        "ucl_01": "현재 위치 사용"
       }
     },
     "ci_01": {
       "s": {
-        "t": "Using this site you accept our",
-        "cp_0": "Cookies Policy",
-        "ct_1": "Contact"
+        "t": "이 사이트를 사용하면 당사의",
+        "cp_0": "쿠키 정책",
+        "ct_1": "연락처"
       }
     },
     "i_n0": {
       "s": {
-        "t_0": "Airport Transfer",
-        "td_0": "GetTranzport.com provides seamless airport transportation across the world. Our service ensures smooth, stress-free movement between airports and destinations with real-time flight monitoring, experienced drivers, and fully transparent pricing.",
+        "t_0": "공항 교통편",
+        "td_0": "GetTransport.com은 전 세계에서 원활한 공항 교통편을 제공합니다. 당사의 서비스는 실시간 항공편 모니터링, 숙련 된 운전자, 완전히 투명한 가격을 통해 공항과 목적지 간의 원활하고 스트레스없는 이동을 보장합니다.",
         "td_f0": [
-          "Real-time flight tracking",
-          "On-time pickup and drop-off",
-          "Professional, airport-trained drivers",
-          "Upfront pricing with no hidden fees",
-          "Suitable for international travelers."
+          "실시간 항공편 추적",
+          "정시 픽업 및 하차",
+          "공항 교육을 받은 전문 드라이버",
+          "숨겨진 수수료가 없는 선불 가격",
+          "해외 여행객에게 적합"
         ],
         "t_1": "VIP Transfer",
-        "td_1": "Our VIP Transfer service offers premium, private, and luxury mobility for executives, celebrities, diplomats, and high-profile individuals.",
+        "td_1": "당사의 VIP 이동 서비스는 임원, 유명인, 외교관 및 유명 인사에게 프리미엄, 개인 및 고급 이동 수단을 제공합니다.",
         "td_f1": [
-          "Luxury vehicles (Premium sedans, SUVs, executive cars)",
-          "Discreet, professional drivers",
-          "Priority handling and swift movement",
-          "Comfortable and secure travel",
-          "Ideal for corporate events, business travel, and high-status guests."
+          "고급 차량(프리미엄 세단, SUV, 임원용 차량)",
+          "신중하고 전문적인 운전자",
+          "우선 처리 및 신속한 이동",
+          "편안하고 안전한 이동",
+          "기업 행사, 출장 및 고위급 손님에게 이상적"
         ],
-        "t_2": "Long-Distance Ride-Hire",
-        "td_2": "Designed for intercity, interstate, and cross-country travel. Passengers choose from multiple driver offers, allowing personalized comfort and transparent long-distance pricing.",
+        "t_2": "장거리 차량 서비스",
+        "td_2": "도시 간, 주간 및 대륙 횡단 여행을 위해 설계되었습니다. 승객은 여러 운전자 제안 중에서 선택하여 개인화 된 편안함과 투명한 장거리 가격을 허용합니다.",
         "td_f2": [
-          "Transparent driver-submitted fares",
-          "Comfortable vehicles suitable for long trips",
-          "Freedom to choose preferred driver and price",
-          "Ideal for business, relocation, or personal long-distance journeys."
+          "투명한 드라이버 제출 요금",
+          "장거리 여행에 적합한 편안한 차량",
+          "선호하는 드라이버와 가격을 자유롭게 선택할 수 있음",
+          "비즈니스, 재배치 또는 개인 장거리 여행에 이상적"
         ],
-        "t_3": "City-to-City Ride-Hire",
-        "td_3": "Reliable transportation between cities within the same country. This service gives passengers flexibility, comfort, and full control over travel schedule—unlike fixed bus or flight times.",
+        "t_3": "도시 간 차량 서비스",
+        "td_3": "같은 국가 내 도시 간 안정적인 교통 수단. 이 서비스는 승객에게 고정 된 버스 나 비행 시간과 달리 유연성, 편안함 및 여행 일정에 대한 완전한 제어를 제공합니다.",
         "td_f3": [
-          "Work and business travel",
-          "Visiting family or friends",
-          "Medical appointments",
-          "Shopping trips."
+          "업무 및 출장",
+          "가족 또는 친구 방문",
+          "의료 약속",
+          "쇼핑 여행"
         ],
-        "t_4": "Airport Pick-Up & Drop-Off",
-        "td_4": "Door-to-door airport mobility service guaranteeing timely arrival and ease of movement. Drivers pick passengers from any location and drop them directly at their departure terminal.",
+        "t_4": "공항 픽업 & 드롭오프",
+        "td_4": "정시 도착과 이동 편의성을 보장하는 방문 공항 모빌리티 서비스. 드라이버가 어느 위치에서든 승객을 픽업하여 출발 터미널에 직접 내려줍니다.",
         "td_f4": [
-          "Immediate pickup from home, hotel, or office",
-          "Direct terminal drop-off",
-          "Real-time driver tracking",
-          "Multiple vehicle options for individuals and groups."
+          "집, 호텔 또는 사무실에서 즉시 픽업",
+          "터미널 직접 하차",
+          "실시간 운전자 추적",
+          "개인 및 그룹을 위한 여러 차량 옵션"
         ],
-        "t_5": "Passenger Transfer",
-        "td_5": "Our general passenger mobility service for everyday transport needs or special private trips. Highly flexible and suitable for short, medium, or long-distance travel.",
+        "t_5": "승객 환승",
+        "td_5": "일상적인 교통수단이나 특별한 개인 여행을 위한 일반 승객 이동 서비스입니다. 매우 유연하며 단거리, 중거리 또는 장거리 여행에 적합합니다.",
         "td_f5": [
-          "Vetted professional drivers",
-          "Multiple vehicle categories",
-          "Safe and reliable point-to-point travel",
-          "Ideal for personal, family, or corporate use"
+          "검증된 전문 드라이버",
+          "다양한 차량 카테고리",
+          "안전하고 신뢰할 수 있는 지점 간 이동",
+          "개인, 가족 또는 기업용으로 이상적"
         ],
-        "t_6": "Item Delivery",
-        "td_6": "Secure transportation of parcels, documents, fragile goods, personal items, and business materials. Suitable for both short and long-distance delivery.",
+        "t_6": "물품 배송",
+        "td_6": "소포, 문서, 깨지기 쉬운 물품, 개인 물품 및 비즈니스 자료의 안전한 운송. 단거리 및 장거리 배송 모두에 적합합니다.",
         "td_f6": [
-          "Secure and safe handling",
-          "Real-time tracking",
-          "Fast door-to-door delivery",
-          "Ideal for urgent or same-day transport"
+          "안전하고 안전한 취급",
+          "실시간 추적",
+          "빠른 방문 배송",
+          "긴급 또는 당일 운송에 이상적"
         ],
-        "t_7": "Bus Rental",
-        "td_7": "Large-capacity transportation service for events, tours, schools, weddings, and corporate gatherings. Available in multiple seating capacities depending on region.",
+        "t_7": "버스 렌탈",
+        "td_7": "이벤트, 투어, 학교, 결혼식 및 기업 모임을 위한 대용량 교통 서비스입니다. 지역에 따라 여러 좌석 용량으로 제공됩니다.",
         "td_f7": [
-          "Tourist groups",
-          "Event attendees",
-          "Corporate teams",
-          "School outings",
-          "Large families"
+          "관광객 단체",
+          "행사 참석자",
+          "기업 팀",
+          "학교 소풍",
+          "대가족"
         ]
       }
     }

@@ -5,39 +5,25 @@ import Link from "next/link";
 import CountryChanger from "@/components/ui/options/country-changer";
 import { useTranslation } from "react-i18next";
 import { FooterSchema } from "@/types/translation";
+import { getI18nData } from "@/helpers/i18n-helper";
 
 export default function Footer() {
   const { t } = useTranslation();
-  const rawFooter = t("footer", { returnObjects: false });
+  const data = getI18nData<FooterSchema>(t, "footer", "s");
 
-  // Use a helper to parse safely
-  const getParsedData = () => {
-    if (!rawFooter || rawFooter === "footer") return null;
-    try {
-      return JSON.parse(rawFooter).s as FooterSchema;
-    } catch {
-      return null;
-    }
-  };
-
-  const data = getParsedData();
-
-  // Guard: If parsing failed or not ready, show nothing (prevents crash)
-  if (!data) return <footer className="min-h-25 bg-white" />;
-
-  const footerOptionLinks = getFooterLinks(t);
+  const footerOptionLinks = getFooterLinks(data!);
 
   return (
     <footer className="text-Grey-900 bg-white px-4 py-12">
       <div className="container mx-0! md:mx-auto!">
         <div className="grid w-full grid-cols-2 gap-5 pb-14 md:grid-cols-3 lg:grid-cols-6">
           <div className="col-span-2 flex w-full flex-col items-start justify-start gap-4 md:col-span-1">
-            <h3 className="text-sm font-semibold md:text-lg">{data["5"].t}</h3>
+            <h3 className="text-sm font-semibold md:text-lg">{data!["5"].t}</h3>
             <div className="col-start gap-4">
               <div className="col-start gap-2">
                 <ul className="col-start text-Grey-600 gap-4 text-xs font-normal md:text-sm">
                   <li className="flex flex-col gap-1">
-                    <span>{data["5"].p}</span>
+                    <span>{data!["5"].p}</span>
                     <div className="mt-1 flex flex-row gap-2 md:mt-2 md:grid md:grid-cols-2 md:gap-3 lg:gap-4">
                       <Image
                         src="/svgs/apple-store.svg"
@@ -56,7 +42,7 @@ export default function Footer() {
                     </div>
                   </li>
                   <li className="mt-4 flex flex-col gap-1">
-                    <span>{data["5"].d}</span>
+                    <span>{data!["5"].d}</span>
                     <div className="mt-1 flex flex-row gap-2 md:mt-2 md:grid md:grid-cols-2 md:gap-3 lg:gap-4">
                       <Image
                         src="/svgs/apple-store.svg"
@@ -105,7 +91,7 @@ export default function Footer() {
               <CountryChanger />
             </div>
             <nav className="col-start mt-4 gap-2 md:mt-0">
-              <h6 className="text-xs font-medium md:hidden">{data["6"]}</h6>
+              <h6 className="text-xs font-medium md:hidden">{data!["6"]}</h6>
               <div className="flex flex-wrap gap-2">
                 {socialLinks.map((social, idx) => (
                   <Link

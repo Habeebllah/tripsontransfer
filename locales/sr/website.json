@@ -2,84 +2,84 @@
   "about": {
     "ab_01": {
       "s": {
-        "h1": "About us",
-        "p_0": "GetTranzport.com is a world-wide long-distance ride-hiring and intercity mobility platform created to transform the global transportation landscape. Registered on August 20, 2024, GetTranzport.com was founded by Mr. Adewale Raheem with a clear mission to end the era of transportation companies dictating unfair fare prices to passengers.",
-        "p_1": "The platform introduces a revolutionary model where professional drivers set their own fare prices, and passengers instantly receive multiple quotes to choose from. This transparent pricing method is known as a private-sector-driven marketplace, where GetTranzport.com acts purely as an intermediary, ensuring fairness and balance without interfering in fare decisions.",
-        "mi_t": "Mission",
-        "mi_d": "To make long-distance travel fair, affordable, transparent, and globally accessible by giving passengers the power to choose their preferred ride prices and service providers.",
-        "vi_t": "Vision",
-        "vi_d": "To become the world’s leading long-distance ride-hiring marketplace—operating across all cities, languages, and currencies—connecting people to safe, professional, and reliable transport anywhere on Earth.",
-        "t_0w": "Why we exist",
-        "t_0d": "The platform was created to address global concerns about unfair and inflated transportation fares. Public complaints from passengers demanding transparency inspired the creation of GetTranzport.com. By enabling drivers to set competitive rates, passengers enjoy freedom of choice and an open, balanced marketplace.",
-        "w_h1": "What we offer",
+        "h1": "O nama",
+        "p_0": "GetTranzport.com je svetska platforma za iznajmljivanje vožnji na dugim relacijama i međugradsku mobilnost, stvorena da transformiše globalni transportni pejzaž. Registrovana 20. avgusta 2024. godine, GetTranzport.com je osnovao gospodin Adewale Raheem sa jasnom misijom da okonča eru transportnih kompanija koje nameću nepravedne cene karata putnicima.",
+        "p_1": "Platforma uvodi revolucionarni model gde profesionalni vozači postavljaju svoje cene, a putnici odmah dobijaju više ponuda za izbor. Ova transparentna metoda određivanja cena poznata je kao tržište vođeno privatnim sektorom, gde GetTranzport.com deluje isključivo kao posrednik, obezbeđujući pravednost i ravnotežu bez ometanja u odlukama o cenama.",
+        "mi_t": "Misija",
+        "mi_d": "Da učinimo putovanje na dugim relacijama pravednim, pristupačnim, transparentnim i globalno dostupnim dajući putnicima moć da biraju svoje preferirane cene vožnji i pružaoce usluga.",
+        "vi_t": "Vizija",
+        "vi_d": "Da postanemo vodeće tržište za iznajmljivanje vožnji na dugim relacijama u svetu—delujući u svim gradovima, jezicima i valutama—povezujući ljude sa sigurnim, profesionalnim i pouzdanim prevozom bilo gde na Zemlji.",
+        "t_0w": "Zašto postojimo",
+        "t_0d": "Platforma je stvorena da se bavi globalnim problemima nepravednih i naduvanih cena prevoza. Javne žalbe putnika koji zahtevaju transparentnost inspirisale su stvaranje GetTranzport.com. Omogućavanjem vozačima da postavljaju konkurentne cene, putnici uživaju u slobodi izbora i otvorenom, uravnoteženom tržištu.",
+        "w_h1": "Šta nudimo",
         "wo": [
           {
-            "t": "Instant-Response Ride-Hiring",
-            "d": "Immediate driver offers for urgent trips."
+            "t": "Instant-odgovor na iznajmljivanje vožnji",
+            "d": "Odmah dostupne ponude vozača za hitne vožnje."
           },
           {
-            "t": "Multiple Fare Quotes",
-            "d": "Passengers choose the best price offered by drivers."
+            "t": "Više ponuda za cene",
+            "d": "Putnici biraju najbolju cenu koju nude vozači."
           },
           {
-            "t": "Worldwide Operations",
-            "d": "Available in all cities, languages, and currencies."
+            "t": "Svetske operacije",
+            "d": "Dostupno u svim gradovima, jezicima i valutama."
           },
           {
-            "t": "Long-Distance & Intercity Rides",
-            "d": "City-to-city and cross-regional travel."
+            "t": "Vožnje na dugim relacijama i međugradskim",
+            "d": "Putovanja od grada do grada i prekogranična putovanja."
           },
           {
-            "t": "Airport Transfers",
-            "d": "Reliable pickup and drop-off worldwide."
+            "t": "Aerodromski transferi",
+            "d": "Pouzdano preuzimanje i ostavljanje širom sveta."
           },
           {
-            "t": "Chauffeur & Executive Services",
-            "d": "Corporate-level and VIP transportation."
+            "t": "Chauffeur i izvršne usluge",
+            "d": "Prevoz na korporativnom nivou i VIP prevoz."
           },
           {
-            "t": "Shared Rides",
-            "d": "Cost-effective options through ride-sharing."
+            "t": "Deljene vožnje",
+            "d": "Opcije koje štede troškove kroz deljenje vožnji."
           },
           {
-            "t": "Delivery & Light Cargo Transport",
-            "d": "For approved goods."
+            "t": "Dostava i prevoz lakog tereta",
+            "d": "Za odobrene robe."
           }
         ],
         "oo": [
           {
-            "t": "Core values",
+            "t": "Osnovne vrednosti",
             "l": [
-              "Transparency",
-              "Fairness",
-              "Innovation",
-              "Global Access",
-              "Safety",
-              "Professionalism",
-              "Empowerment"
+              "Transparentnost",
+              "Pravednost",
+              "Inovacija",
+              "Globalna dostupnost",
+              "Sigurnost",
+              "Profesionalnost",
+              "Osnaživanje"
             ]
           },
           {
-            "t": "Who we serve",
+            "t": "Koga služimo",
             "l": [
-              "Long-distance travelers",
-              "Intercity commuters",
-              "Students",
-              "Business professionals",
-              "Families",
-              "Tourists",
-              "Budget-conscious riders",
-              "Emergency travelers",
-              "Drivers seeking fair earning opportunities"
+              "Putnici na dugim relacijama",
+              "Međugradski putnici",
+              "Studenti",
+              "Poslovni profesionalci",
+              "Porodice",
+              "Turisti",
+              "Putnici sa budžetom",
+              "Putnici u hitnim slučajevima",
+              "Vozači koji traže pravedne mogućnosti zarade"
             ]
           },
           {
-            "t": "Global advantage",
-            "d": "GetTranzport.com operates in all cities of every country, supports every major global language, and transacts in all currencies. This makes the platform universally accessible and adaptable to passengers and drivers around the world."
+            "t": "Globalna prednost",
+            "d": "GetTranzport.com deluje u svim gradovima svake zemlje, podržava svaki glavni globalni jezik i transakcije u svim valutama. Ovo čini platformu univerzalno dostupnom i prilagodljivom putnicima i vozačima širom sveta."
           },
           {
-            "t": "A NEW ERA OF LONG-DISTANCE MOBILITY",
-            "d": "GetTranzport.com is redefining transportation with fairness, innovation, and customer choice at its core. Your journey, your driver, your price — worldwide."
+            "t": "NOVA ERA DUGOROČNE MOBILNOSTI",
+            "d": "GetTranzport.com redefiniše prevoz sa pravednošću, inovacijama i izborom kupaca u svom središtu. Vaše putovanje, vaš vozač, vaša cena — širom sveta."
           }
         ]
       }
@@ -89,27 +89,27 @@
   "agent": {
     "a_0": {
       "s": {
-        "t": "Earn More with GetTranzport Agents",
-        "d_01": "Partner with us — get up to 70% commission, full support,",
-        "d_02": "and fast payouts across global markets.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "Zarađujte više sa GetTranzport agentima",
+        "d_01": "Partnerišite sa nama — dobijate do 70% provizije, punu podršku,",
+        "d_02": "i brze isplate na globalnim tržištima.",
+        "w_t0": "Zašto GetTranzport",
+        "w_t1": "Zašto partnerisati sa nama",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "Prilagođeno putovanje i fakturisanje",
+            "d": "Dobijate cene i fakturisanje prilagođene potrebama vaše organizacije — jasna faktura, fleksibilni uslovi plaćanja."
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "Jednostavno skaliranje",
+            "d": "Bilo da se radi o jednodnevnim događajima ili kontinuiranom prevozu za osoblje i klijente, imamo kapacitet i mrežu globalno."
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "Pouzdana i premium usluga",
+            "d": "Održavajte visoke standarde: proverena vozila, profesionalni vozači i usluga koja je u skladu sa reputacijom vašeg brenda."
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "Posvećena podrška i tehnologija",
+            "d": "Od upravljanja računima do praćenja vožnji u realnom vremenu i alata za izveštavanje — efikasno i transparentno upravljajte svojim transferima."
           }
         ]
       }
@@ -122,35 +122,35 @@
   "business": {
     "b_0": {
       "s": {
-        "t": "Seamless Transport Solutions for Your Business",
-        "d_01": "Corporate travel simplified — reliable transfers, custom",
-        "d_02": "pricing, and dedicated support.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "Besprekorno rešenje transporta za vaše poslovanje",
+        "d_01": "Korporativna putovanja pojednostavljena — pouzdani transferi, prilagođene",
+        "d_02": "cene i posvećena podrška.",
+        "w_t0": "Zašto GetTranzport",
+        "w_t1": "Zašto se partnerisati sa nama",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "Prilagođena putovanja i fakturisanje",
+            "d": "Dobijte cene i fakturisanje dizajnirane za potrebe vaše organizacije — jasna faktura, fleksibilni uslovi plaćanja."
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "Jednostavno skaliranje",
+            "d": "Bilo da se radi o jednodnevnim događajima ili kontinuiranom transportu za osoblje i klijente, imamo kapacitet i mrežu širom sveta."
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "Pouzdana i premium usluga",
+            "d": "Održavajte visoke standarde: proverena vozila, profesionalni vozači i usluga koja je u skladu sa reputacijom vašeg brenda."
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "Posvećena podrška i tehnologija",
+            "d": "Od upravljanja računima do praćenja vožnji u realnom vremenu i alata za izveštavanje — efikasno i transparentno upravljajte svojim transferima."
           }
         ],
-        "q_01": "Can I set up payments on invoice?",
-        "a_01": "Yes — for approved business partners, we offer monthly invoicing or scheduled billing as needed.",
-        "q_02": "What if I need multiple transfers at once?",
-        "a_02": "We support bulk bookings and recurring reservations, ideal for corporate shuttles, events, or airport transfers.",
-        "q_03": "Are there volume discounts or special rates?",
-        "a_03": "Absolutely — the more you travel, the better the pricing. Custom rates are possible based on partnership scale."
+        "q_01": "Mogu li postaviti plaćanja na fakturu?",
+        "a_01": "Da — za odobrene poslovne partnere, nudimo mesečno fakturisanje ili planirano naplaćivanje po potrebi.",
+        "q_02": "Šta ako mi je potrebno više transfera odjednom?",
+        "a_02": "Podržavamo grupne rezervacije i ponavljajuće rezervacije, idealno za korporativne prevoze, događaje ili aerodromske transfere.",
+        "q_03": "Da li postoje popusti za količinu ili posebne cene?",
+        "a_03": "Apsolutno — što više putujete, to su bolje cene. Prilagođene cene su moguće na osnovu obima partnerstva."
       }
     }
   },
@@ -158,33 +158,93 @@
   "driver": {
     "d_0": {
       "s": {
-        "t": "Drive with GetTranzport. Maximize Your Earnings.",
-        "d_01": "Join our partner network, get bookings in your area, and",
-        "d_02": "create your own flexible schedule - all with no hidden fees.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "Vozite sa GetTranzportom. Maksimizujte svoje zarade.",
+        "d_01": "Pridružite se našoj mreži partnera, dobijajte rezervacije u vašem području, i",
+        "d_02": "napravite svoj fleksibilan raspored - sve bez skrivenih troškova.",
+        "w_t0": "Zašto GetTranzport",
+        "w_t1": "Zašto postati naš partner",
         "f": [
           {
-            "t": "Choose Your Hours",
-            "d": "Work when it suits you—day, night, weekends. Accept rides that match your own routine without minimum or maximum limits."
+            "t": "Izaberite svoje sate",
+            "d": "Radite kada vam odgovara - danju, noću, vikendom. Prihvatite vožnje koje se uklapaju u vašu rutinu bez minimalnih ili maksimalnih ograničenja."
           },
           {
-            "t": "Transparent & Fair Pay",
-            "d": "We guarantee clear rates—what you see is what you earn. No surprises or phantom deductions."
+            "t": "Transparentna i fer isplata",
+            "d": "Garantujemo jasne cene - ono što vidite je ono što zarađujete. Bez iznenađenja ili fantomskih odbitaka."
           },
           {
-            "t": "More Rides, More Income",
-            "d": "Tap into our growing user base. Receive ride requests automatically in your preferred geofenced area."
+            "t": "Više vožnji, više prihoda",
+            "d": "Iskoristite našu rastuću bazu korisnika. Automatski primajte zahteve za vožnju u vašem omiljenom geofenciranom području."
           },
           {
-            "t": "Tools & Support You Can Trust",
-            "d": "Access real-time trip tracking, driver ratings, local support, and a dashboard that makes managing rides easy."
+            "t": "Alati i podrška kojima možete verovati",
+            "d": "Pristupite praćenju vožnji u realnom vremenu, ocenama vozača, lokalnoj podršci i kontrolnoj tabli koja olakšava upravljanje vožnjama."
           }
         ]
       }
     }
   },
-  "footer": "{\n  \"footer\": {\n    \"s\": {\n      \"0\": {\n        \"t\": \"Osnovne usluge\",\n        \"i\": [\n          \"Transfer sa aerodroma\",\n          \"VIP transfer\",\n          \"Dugoročna vožnja\",\n          \"Vožnja između gradova\",\n          \"Preuzimanje i isporuka na aerodromu\",\n          \"Transfer putnika\",\n          \"Isporuka predmeta\",\n          \"Iznajmljivanje autobusa\"\n        ]\n      },\n      \"1\": {\n        \"t\": \"Kompanija\",\n        \"i\": [\n          \"O nama\",\n          \"Zemlje poslovanja\",\n          \"Za vozače\",\n          \"Za preduzeća\",\n          \"Za agente\"\n        ]\n      },\n      \"2\": {\n        \"t\": \"Podrška\",\n        \"i\": [\"Pomoć\", \"Često postavljana pitanja\", \"Priručnik za vozače\", \"Priručnik za putnike\"]\n      },\n      \"3\": {\n        \"t\": \"Pravno\",\n        \"i\": [\n          \"Politika privatnosti\",\n          \"Članci o poslovanju\",\n          \"Ugovor o uslugama\",\n          \"Uslovi i odredbe\",\n          \"Politika otkazivanja vožnje i pravila o nepojavljivanju\"\n        ]\n      },\n      \"4\": {\n        \"t\": \"Kontakt\",\n        \"i\": [\n          \"info@GetTranzport.com\",\n          \"support@GetTranzport.com\",\n          \"+1 812-365-1362 (Samo pozivi i SMS)\",\n          \"+1 431-334-2841 (Samo WhatsApp chat)\"\n        ]\n      },\n      \"5\": {\n        \"t\": \"Preuzmite naše mobilne aplikacije:\",\n        \"p\": \"\\\"GetTranzport\\\" - Sveprisutna vožnja (za putnike)\",\n        \"d\": \"\\\"GetTranzport\\\" - Sveprisutni vozač (za vozače)\"\n      },\n      \"6\": \"Povežite se s nama na našim društvenim platformama\"\n    }\n  }\n}",
+  "footer": {
+    "s": {
+      "0": {
+        "t": "Core Services",
+        "i": [
+          "Airport Transfer",
+          "VIP Transfer",
+          "Long Distance Ride-Hire",
+          "City-to-City Ride-Hire",
+          "Airport Pick-Up & Drop-Off",
+          "Passenger Transfer",
+          "Item Delivery",
+          "Bus Rental"
+        ]
+      },
+      "1": {
+        "t": "Company",
+        "i": [
+          "About Us",
+          "Countries of operations",
+          "For Drivers",
+          "For business",
+          "For Agents"
+        ]
+      },
+      "2": {
+        "t": "Support",
+        "i": [
+          "Get Help",
+          "FAQS",
+          "Driver Manual",
+          "Passenger Manual"
+        ]
+      },
+      "3": {
+        "t": "Legal",
+        "i": [
+          "Privacy Policy",
+          "Operations Articles",
+          "Service Agreement",
+          "Terms & Conditions",
+          "Ride Cancellation & No-Show Policy with Guidelines"
+        ]
+      },
+      "4": {
+        "t": "Contact",
+        "i": [
+          "info@GetTranzport.com",
+          "support@GetTranzport.com",
+          "+1 812-365-1362 (Call & SMS only)",
+          "+1 431-334-2841 (WhatsApp chat only)"
+        ]
+      },
+      "5": {
+        "t": "Download our mobile apps:",
+        "p": "GetTranzport - Ubiquitous Ride (for passengers)",
+        "d": "GetTranzport - Ubiquitous Driver (for drivers)"
+      },
+      "6": "Connect with us on our social platforms"
+    }
+  },
   "get_offer_text": "Dobijte ponude",
   "header_auth_title": "Registruj se",
   "header_currency_title": "Valuta",
@@ -198,131 +258,131 @@
   "landing_page": {
     "hero": {
       "s": {
-        "h01": "Ride/Km",
-        "h02": "Ride/Hr",
-        "h03": "Delivery/Kg",
-        "h04": "Please select a valid service tab.",
-        "rft_01": "From",
-        "rt_02": "To",
-        "rfplt_03": "Address, airport, hotel",
-        "rpu_01": "Pick Up",
-        "irt_12": "Instant Ride",
-        "ret_02": "Ride ends",
-        "t1_0": "Add Return",
-        "ta_01": "Adult",
-        "tk_02": "Kids",
-        "tl_01": "Luggage",
-        "tk_001": "Infant carrier",
-        "tkd_001": "Up to 10 kg, 6 months",
-        "tk_002": "Convertible seat",
-        "tkd_002": "9-10 kg, 0-7 years",
-        "tk_003": "Booster seat",
-        "tkd_003": "22-36 kg, 6-12 years",
-        "gt__10": "Get Offers",
-        "gd__10": "Done",
-        "hr_01": "End at another location",
-        "hrw_01": "When to pick up",
-        "hrd_01": "for 1hour",
-        "hrd_02": "for 2hours",
-        "hrd_03": "for 3hours",
-        "hrd_04": "for 4hours",
-        "hrd_05": "for 5hours",
-        "dl_01": "Instant Delivery",
-        "dl_pt_01": "Package Type",
-        "dl_com_01": "Comment",
-        "dl_com_01_pl": "Select",
-        "dl_com_01_dp": "Please specify weight, dimensions and contents of your deliv...",
-        "dt_01": "Food",
-        "dt_02": "Groceries",
-        "dt_03": "Documents",
-        "dt_04": "Electronics",
-        "dt_05": "Clothing & Accessories",
-        "dt_06": "Medicines / Pharmacy",
-        "dt_07": "Fragile Items",
-        "dt_08": "Small Parcel",
-        "dt_09": "Medium Parcel",
-        "dt_10": "Large Parcel",
-        "dt_11": "Furniture / Bulky Item",
-        "dt_12": "Flowers & Gifts",
-        "dt_13": "Pet Supplies",
-        "dt_14": "Personal Items",
-        "dt_15": "Stationery / Office Supplies"
+        "h01": "Vožnja/Km",
+        "h02": "Vožnja/Čas",
+        "h03": "Isporuka/Kg",
+        "h04": "Molimo izaberite važeću uslugu.",
+        "rft_01": "Od",
+        "rt_02": "Do",
+        "rfplt_03": "Adresa, aerodrom, hotel",
+        "rpu_01": "Preuzimanje",
+        "irt_12": "Instant Vožnja",
+        "ret_02": "Vožnja završava",
+        "t1_0": "Dodaj Povratak",
+        "ta_01": "Odrasli",
+        "tk_02": "Deca",
+        "tl_01": "Prtljag",
+        "tk_001": "Nosiljka za bebe",
+        "tkd_001": "Do 10 kg, 6 meseci",
+        "tk_002": "Konvertibilno sedište",
+        "tkd_002": "9-10 kg, 0-7 godina",
+        "tk_003": "Povišeno sedište",
+        "tkd_003": "22-36 kg, 6-12 godina",
+        "gt__10": "Dobijte Ponude",
+        "gd__10": "Završeno",
+        "hr_01": "Kraj na drugoj lokaciji",
+        "hrw_01": "Kada preuzeti",
+        "hrd_01": "za 1 sat",
+        "hrd_02": "za 2 sata",
+        "hrd_03": "za 3 sata",
+        "hrd_04": "za 4 sata",
+        "hrd_05": "za 5 sati",
+        "dl_01": "Instant Isporuka",
+        "dl_pt_01": "Tip Paketa",
+        "dl_com_01": "Komentar",
+        "dl_com_01_pl": "Izaberite",
+        "dl_com_01_dp": "Molimo navedite težinu, dimenzije i sadržaj vaše isporuke...",
+        "dt_01": "Hrana",
+        "dt_02": "Namirnice",
+        "dt_03": "Dokumenti",
+        "dt_04": "Elektronika",
+        "dt_05": "Odeća i Dodaci",
+        "dt_06": "Lekovi / Apoteka",
+        "dt_07": "Krhki Predmeti",
+        "dt_08": "Mali Paket",
+        "dt_09": "Srednji Paket",
+        "dt_10": "Veliki Paket",
+        "dt_11": "Nameštaj / Glomazni Predmet",
+        "dt_12": "Cveće i Pokloni",
+        "dt_13": "Potrepštine za Kućne Ljubimce",
+        "dt_14": "Lični Predmeti",
+        "dt_15": "Papirna i Uredska Oprema"
       }
     },
     "w_1": {
       "s": {
-        "h01": "Travel Made Simple & Reliable",
-        "h06": "Why GetTranzport",
-        "p_01": "At GetTranzport.com, our mission is to redefine long-distance travel by making every journey easier, safer, and more transparent for both passengers and drivers. We operate in all cities and all countries of the world — speaking every language and transacting in every currency — to give you a reliable ride-hiring experience anywhere you go.",
-        "ct_1": "Reliable Every Time",
-        "cd_1": "We ensure timely pickups and smooth rides, so you never worry about delays or missed appointments.",
-        "ct_2": "Transparent Pricing",
-        "cd_2": "No hidden costs or surprise fees — get clear, upfront fares you can trust before you book.",
-        "ct_3": "Comfort & Choice",
-        "cd_3": "From economy cars to luxury vans, choose the ride that fits your style, group size, or occasion.",
-        "ct_4": "Safety First Always",
-        "cd_4": "All drivers are verified professionals, vehicles well-maintained, and your journey secured with strict safety standards."
+        "h01": "Putovanje je jednostavno i pouzdano",
+        "h06": "Zašto GetTranzport",
+        "p_01": "Na GetTranzport.com, naša misija je da redefinišemo dugoročna putovanja čineći svako putovanje lakšim, sigurnijim i transparentnijim za putnike i vozače. Radimo u svim gradovima i svim zemljama sveta — govoreći svaki jezik i transakcije u svakoj valuti — kako bismo vam pružili pouzdano iskustvo iznajmljivanja vožnje gde god da idete.",
+        "ct_1": "Pouzdano Svaki Put",
+        "cd_1": "Osiguravamo pravovremena preuzimanja i glatke vožnje, tako da se nikada ne brinete o kašnjenjima ili propuštenim sastancima.",
+        "ct_2": "Transparentno Cena",
+        "cd_2": "Nema skrivenih troškova ili iznenađenja — dobijate jasne, unapred cene kojima možete verovati pre nego što rezervišete.",
+        "ct_3": "Udobnost i Izbor",
+        "cd_3": "Od ekonomskih automobila do luksuznih kombija, izaberite vožnju koja odgovara vašem stilu, veličini grupe ili prilikama.",
+        "ct_4": "Sigurnost Prvo Uvek",
+        "cd_4": "Svi vozači su provereni profesionalci, vozila su dobro održavana, a vaše putovanje je osigurano strogo postavljenim standardima sigurnosti."
       }
     },
     "ov_2": {
       "s": {
-        "t_01": "Our fleet of vehicle types",
-        "v_01": "Economy",
-        "v_02": "Comfort",
-        "v_03": "Business",
+        "t_01": "Naša flota tipova vozila",
+        "v_01": "Ekonomičan",
+        "v_02": "Udoban",
+        "v_03": "Poslovni",
         "v_04": "Premium",
         "v_05": "VIP",
         "v_06": "SUV",
-        "v_07": "Van",
+        "v_07": "Kombi",
         "v_08": "Minibus",
-        "v_09": "Bus",
-        "v_10": "Delivery"
+        "v_09": "Autobus",
+        "v_10": "Isporuka"
       }
     },
     "u_03": {
       "s": {
-        "h01": "Who uses GetTranzport",
-        "u_01": "As Carrier",
-        "ud_01": "A GetTranzport carrier is an independent transportation company or driver who partners with the GetTranzport.com online marketplace to offer their services for private transfers, long-distance trips, airport pick-up & drop-off services, and chauffeured rides. GetTranzport acts as an intermediary, connecting passengers with these carriers who provide a range of vehicles, from economy to premium classes of vehicles, and set their own prices. Passengers can view each carrier's profiles, driver's vehicle's photo, and driver's ratings before booking to find a suitable and safe ride according to his/her budget.",
-        "u_02": "As Driver",
-        "ud_02": "A GetTranzport driver is an independent contractor who uses the GetTranzport app to find and complete Passenger's transport requests, which are booked instantly or in advance. <br> Drivers can register through the app or website to receive ride requests, bid on them, and choose which ones to accept to maximize earnings on weekly basis. Drivers are responsible for their own vehicle maintenance and must adhere to GetTranzport's safety guidelines on professionalism and compliance to maintain their rating and avoid penalties.",
-        "u_03": "As Passenger",
-        "ud_03": "A GetTranzport passenger is a customer who uses the GetTranzport.com online marketplace to book private transfers, long-distance trips, airport pick-up & drop-off services, chauffeur-driven rides. <br> These passengers can book various services, such as airport transfers, city rides, or longer intercity journeys, and can view vehicle details, photos, and driver ratings before booking. The platform also allows for features like live location sharing & messaging with the driver and customer support.",
-        "u_04": "As Business Agent",
-        "ud_04": "A GetTranzport business agent is a term that can refer to a driver or transportation company that is partnered with GetTranzport.com, a global online marketplace for passenger trip transfers and chauffeured car rentals. <br> These agents act as the service providers, connecting with passengers through the platform to offer their vehicles and services for airport transfers, hourly car rentals, and other transportation needs. The platform connects them with passengers who can then book rides at competitive prices."
+        "h01": "Ko koristi GetTranzport",
+        "u_01": "Kao Prevoznik",
+        "ud_01": "GetTranzport prevoznik je nezavisna transportna kompanija ili vozač koji se udružuje sa GetTranzport.com online tržištem kako bi ponudio svoje usluge za privatne transfere, dugoročna putovanja, usluge preuzimanja i ostavljanja na aerodromu, i vožnje sa vozačem. GetTranzport deluje kao posrednik, povezujući putnike sa ovim prevoznicima koji nude različite tipove vozila, od ekonomskih do premium klasa, i postavljaju svoje cene. Putnici mogu pregledati profile svakog prevoznika, fotografije vozila vozača i ocene vozača pre rezervacije kako bi pronašli odgovarajuću i sigurnu vožnju prema svom budžetu.",
+        "u_02": "Kao Vozač",
+        "ud_02": "GetTranzport vozač je nezavisni izvođač koji koristi GetTranzport aplikaciju da pronađe i ispuni zahteve za transport putnika, koji se rezervišu odmah ili unapred. <br> Vozači se mogu registrovati putem aplikacije ili veb sajta kako bi primali zahteve za vožnju, licitirali za njih i birali koje žele da prihvate kako bi maksimizovali zaradu na nedeljnom nivou. Vozači su odgovorni za održavanje svog vozila i moraju se pridržavati GetTranzport-ovih smernica o sigurnosti i profesionalizmu kako bi održali svoju ocenu i izbegli kazne.",
+        "u_03": "Kao Putnik",
+        "ud_03": "GetTranzport putnik je kupac koji koristi GetTranzport.com online tržište za rezervaciju privatnih transfere, dugoročna putovanja, usluge preuzimanja i ostavljanja na aerodromu, vožnje sa vozačem. <br> Ovi putnici mogu rezervisati različite usluge, kao što su aerodromski transferi, gradske vožnje ili duža međugradska putovanja, i mogu pregledati detalje vozila, fotografije i ocene vozača pre rezervacije. Platforma takođe omogućava funkcije kao što su deljenje lokacije u realnom vremenu i poruke sa vozačem i korisničkom podrškom.",
+        "u_04": "Kao Poslovni Agent",
+        "ud_04": "GetTranzport poslovni agent je termin koji se može odnositi na vozača ili transportnu kompaniju koja je partner sa GetTranzport.com, globalnim online tržištem za transfere putnika i iznajmljivanje automobila sa vozačem. <br> Ovi agenti deluju kao pružaoci usluga, povezujući se sa putnicima putem platforme kako bi ponudili svoja vozila i usluge za aerodromske transfere, iznajmljivanje automobila po satu i druge potrebe transporta. Platforma ih povezuje sa putnicima koji zatim mogu rezervisati vožnje po konkurentnim cenama."
       }
     },
     "r_04": {
       "s": {
-        "t_01": "Enter your route and select car",
-        "t_02": "Complete booking form",
-        "t_03": "Meet your driver",
-        "td_01": "Enter all the required data in the search field and then choose the desired vehicle.",
-        "td_02": "Enter the details of the lead passenger, add extras if you wish. Proceed to payment and receive your voucher.",
-        "td_03": "You will receive your driver's details 6 hours prior to pickup and he will be waiting for you on-site with a Name Sign."
+        "t_01": "Unesite svoju rutu i izaberite auto",
+        "t_02": "Popunite obrazac za rezervaciju",
+        "t_03": "Upoznajte svog vozača",
+        "td_01": "Unesite sve potrebne podatke u pretraživač i zatim izaberite željeno vozilo.",
+        "td_02": "Unesite podatke o glavnom putniku, dodajte dodatke ako želite. Nastavite do plaćanja i primite svoj vaučer.",
+        "td_03": "Dobijaćete podatke o svom vozaču 6 sati pre preuzimanja i on će vas čekati na licu mesta sa oznakom imena."
       }
     },
     "t_05": {
       "s": {
-        "t_h_t_01": "Stories From the Road",
-        "t_h_t_06": "Testimonies"
+        "t_h_t_01": "Priče sa Puta",
+        "t_h_t_06": "Svedočenja"
       }
     },
     "f_06": {
       "s": {
-        "h06": "common questions",
-        "h01": "Frequently asked questions",
-        "hp1": "Help desk",
-        "lv1": "LIVE CHAT",
-        "lv_d1": "Contact with customer services.",
-        "q_01": "How do I book a transfer?",
-        "a_01": "Simply enter your pickup and drop-off details, select your vehicle type, review the fare, and confirm your booking in minutes.",
-        "q_02": "Are prices fixed or subject to change?",
-        "a_02": "All prices shown are upfront and fixed. There are no hidden charges — what you see is what you pay.",
-        "q_03": "Can I modify or cancel my booking?",
-        "a_03": "Yes. You can easily modify or cancel a booking through your account dashboard. Cancellation policies may vary by trip type.",
-        "q_04": "How are drivers selected?",
-        "a_04": "All drivers are verified professionals with valid licenses and well-maintained vehicles to ensure safety, reliability, and comfort."
+        "h06": "česta pitanja",
+        "h01": "Često postavljana pitanja",
+        "hp1": "Pomoćna služba",
+        "lv1": "ŽIVI ČAT",
+        "lv_d1": "Kontakt sa korisničkom službom.",
+        "q_01": "Kako da rezervišem transfer?",
+        "a_01": "Jednostavno unesite svoje podatke o preuzimanju i ostavljanju, izaberite tip vozila, pregledajte cenu i potvrdite svoju rezervaciju za nekoliko minuta.",
+        "q_02": "Da li su cene fiksne ili podložne promeni?",
+        "a_02": "Sve cene su unapred i fiksne. Nema skrivenih troškova — ono što vidite je ono što plaćate.",
+        "q_03": "Mogu li da izmenim ili otkažem svoju rezervaciju?",
+        "a_03": "Da. Možete lako izmeniti ili otkazati rezervaciju putem kontrolne table vašeg naloga. Politike otkazivanja mogu se razlikovati u zavisnosti od tipa putovanja.",
+        "q_04": "Kako se biraju vozači?",
+        "a_04": "Svi vozači su provereni profesionalci sa važećim licencama i dobro održavanim vozilima kako bi se osigurala sigurnost, pouzdanost i udobnost."
       }
     }
   },
@@ -373,111 +433,111 @@
   "operation": {
     "des_01": {
       "s": {
-        "ht_1": "Explore",
-        "ht_2": "Where We",
-        "ht_3": "Serve You Best",
-        "p_0": "Check popular routes, fares & travel times — discover your",
-        "p_1": "next seamless transfer experience.",
-        "ga_1": "Get The App",
-        "oa_1": "or",
-        "su_2": "Sign up",
-        "wt_01": "Why GetTranzport",
-        "wp_01": "Our Extensive Coverage",
-        "dis_01": "DISCLAIMER:",
-        "dis_c_02": "GetTranzport, together with its mobile app, operates as a booking platform that connects passengers with independent transport service providers. All transportation services are delivered directly by these providers to clients and are independent of the GetTranzport platform. GetTranzport does not control or dictate the terms and conditions under which transport services are offered. Our role is solely that of an intermediary — facilitating the booking process, not delivering the transport services themselves.",
-        "q_01": "How often do I get paid?",
-        "a_01": "Payments are processed weekly (or more often, depending on region) once your earnings reach a minimum threshold.",
-        "q_02": "Is there a loyalty or bonus plan?",
-        "a_02": "Yes — agents who reach performance milestones unlock higher commission rates and bonuses.",
-        "q_03": "Can I promote multiple vehicle types?",
-        "a_03": "Absolutely. You can refer rides across all vehicle classes available in your region.",
-        "q_04": "What support do I get?",
-        "a_04": "You’ll have access to multilingual support, training resources, and a dedicated partner manager."
+        "ht_1": "Istraži",
+        "ht_2": "Gde Vas",
+        "ht_3": "Najbolje Služimo",
+        "p_0": "Proverite popularne rute, cene i vreme putovanja — otkrijte svoje",
+        "p_1": "sledeće besprekorno iskustvo transfera.",
+        "ga_1": "Preuzmite Aplikaciju",
+        "oa_1": "ili",
+        "su_2": "Prijavite se",
+        "wt_01": "Zašto GetTranzport",
+        "wp_01": "Naša Opsežna Pokrivenost",
+        "dis_01": "ODRICANJE OD ODGOVORNOSTI:",
+        "dis_c_02": "GetTranzport, zajedno sa svojom mobilnom aplikacijom, funkcioniše kao platforma za rezervaciju koja povezuje putnike sa nezavisnim pružateljima transportnih usluga. Sve transportne usluge pružaju direktno ovi pružatelji klijentima i nezavisne su od GetTranzport platforme. GetTranzport ne kontroliše niti postavlja uslove pod kojima se transportne usluge nude. Naša uloga je isključivo posrednička — olakšavanje procesa rezervacije, a ne pružanje samih transportnih usluga.",
+        "q_01": "Koliko često dobijam isplatu?",
+        "a_01": "Isplate se obrađuju nedeljno (ili češće, u zavisnosti od regiona) kada vaša zarada dostigne minimalni prag.",
+        "q_02": "Postoji li plan lojalnosti ili bonusa?",
+        "a_02": "Da — agenti koji dostignu ciljeve performansi otključavaju više stope provizije i bonuse.",
+        "q_03": "Mogu li promovisati više tipova vozila?",
+        "a_03": "Apsolutno. Možete preporučiti vožnje kroz sve klase vozila dostupne u vašem regionu.",
+        "q_04": "Kakvu podršku dobijam?",
+        "a_04": "Imate pristup višejzičkoj podršci, resursima za obuku i posvećenom menadžeru partnera."
       }
     }
   },
   "others": {
     "c_01n": {
       "s": {
-        "t": "GetTranzport is now operational on the web. Passengers can book rides and drivers can register while our apps await final approval.",
-        "ucl_01": "Use Current Location"
+        "t": "GetTranzport je sada operativan na mreži. Putnici mogu rezervisati vožnje, a vozači se mogu registrovati dok naši aplikacije čekaju konačno odobrenje.",
+        "ucl_01": "Koristi trenutnu lokaciju"
       }
     },
     "ci_01": {
       "s": {
-        "t": "Using this site you accept our",
-        "cp_0": "Cookies Policy",
-        "ct_1": "Contact"
+        "t": "Korišćenjem ovog sajta prihvatate naš",
+        "cp_0": "Politiku kolačića",
+        "ct_1": "Kontakt"
       }
     },
     "i_n0": {
       "s": {
-        "t_0": "Airport Transfer",
-        "td_0": "GetTranzport.com provides seamless airport transportation across the world. Our service ensures smooth, stress-free movement between airports and destinations with real-time flight monitoring, experienced drivers, and fully transparent pricing.",
+        "t_0": "Transfer sa aerodroma",
+        "td_0": "GetTranzport.com pruža besprekornu transportaciju sa aerodroma širom sveta. Naša usluga osigurava glatko, bezstresno kretanje između aerodroma i destinacija uz praćenje letova u realnom vremenu, iskusne vozače i potpuno transparentne cene.",
         "td_f0": [
-          "Real-time flight tracking",
-          "On-time pickup and drop-off",
-          "Professional, airport-trained drivers",
-          "Upfront pricing with no hidden fees",
-          "Suitable for international travelers."
+          "Praćenje letova u realnom vremenu",
+          "Tačno preuzimanje i ispuštanje",
+          "Profesionalni vozači obučeni za rad na aerodromu",
+          "Cene unapred bez skrivenih troškova",
+          "Pogodno za međunarodne putnike."
         ],
         "t_1": "VIP Transfer",
-        "td_1": "Our VIP Transfer service offers premium, private, and luxury mobility for executives, celebrities, diplomats, and high-profile individuals.",
+        "td_1": "Naša VIP Transfer usluga nudi premium, privatnu i luksuznu mobilnost za izvršne, poznate ličnosti, diplomate i visoke zvaničnike.",
         "td_f1": [
-          "Luxury vehicles (Premium sedans, SUVs, executive cars)",
-          "Discreet, professional drivers",
-          "Priority handling and swift movement",
-          "Comfortable and secure travel",
-          "Ideal for corporate events, business travel, and high-status guests."
+          "Luksuzna vozila (premium limuzine, SUV-ovi, izvršna vozila)",
+          "Diskretni, profesionalni vozači",
+          "Prioritetno rukovanje i brzo kretanje",
+          "Udobno i sigurno putovanje",
+          "Idealno za korporativne događaje, poslovna putovanja i visoke goste."
         ],
-        "t_2": "Long-Distance Ride-Hire",
-        "td_2": "Designed for intercity, interstate, and cross-country travel. Passengers choose from multiple driver offers, allowing personalized comfort and transparent long-distance pricing.",
+        "t_2": "Vožnja na duže relacije",
+        "td_2": "Dizajnirano za međugradska, međudržavna i prekogranična putovanja. Putnici biraju između više ponuda vozača, omogućavajući personalizovanu udobnost i transparentne cene za duže relacije.",
         "td_f2": [
-          "Transparent driver-submitted fares",
-          "Comfortable vehicles suitable for long trips",
-          "Freedom to choose preferred driver and price",
-          "Ideal for business, relocation, or personal long-distance journeys."
+          "Transparentne cene koje dostavljaju vozači",
+          "Udobna vozila pogodna za duža putovanja",
+          "Sloboda da izaberete preferiranog vozača i cenu",
+          "Idealno za poslovna putovanja, preseljenja ili lična putovanja na duže relacije."
         ],
-        "t_3": "City-to-City Ride-Hire",
-        "td_3": "Reliable transportation between cities within the same country. This service gives passengers flexibility, comfort, and full control over travel schedule—unlike fixed bus or flight times.",
+        "t_3": "Vožnja između gradova",
+        "td_3": "Pouzdana transportacija između gradova unutar iste zemlje. Ova usluga pruža putnicima fleksibilnost, udobnost i potpunu kontrolu nad rasporedom putovanja—za razliku od fiksnih vremena autobusa ili letova.",
         "td_f3": [
-          "Work and business travel",
-          "Visiting family or friends",
-          "Medical appointments",
-          "Shopping trips."
+          "Poslovna putovanja",
+          "Posete porodici ili prijateljima",
+          "Medicinski pregledi",
+          "Kupovine."
         ],
-        "t_4": "Airport Pick-Up & Drop-Off",
-        "td_4": "Door-to-door airport mobility service guaranteeing timely arrival and ease of movement. Drivers pick passengers from any location and drop them directly at their departure terminal.",
+        "t_4": "Preuzimanje i ispuštanje na aerodromu",
+        "td_4": "Usluga mobilnosti od vrata do vrata koja garantuje pravovremeni dolazak i lako kretanje. Vozači preuzimaju putnike sa bilo koje lokacije i ispuštaju ih direktno na terminalu za odlazak.",
         "td_f4": [
-          "Immediate pickup from home, hotel, or office",
-          "Direct terminal drop-off",
-          "Real-time driver tracking",
-          "Multiple vehicle options for individuals and groups."
+          "Odmah preuzimanje sa kuće, hotela ili kancelarije",
+          "Direktno ispuštanje na terminalu",
+          "Praćenje vozača u realnom vremenu",
+          "Više opcija vozila za pojedince i grupe."
         ],
-        "t_5": "Passenger Transfer",
-        "td_5": "Our general passenger mobility service for everyday transport needs or special private trips. Highly flexible and suitable for short, medium, or long-distance travel.",
+        "t_5": "Transfer putnika",
+        "td_5": "Naša opšta usluga mobilnosti za svakodnevne transportne potrebe ili posebne privatne izlete. Veoma fleksibilna i pogodna za kratka, srednja ili duga putovanja.",
         "td_f5": [
-          "Vetted professional drivers",
-          "Multiple vehicle categories",
-          "Safe and reliable point-to-point travel",
-          "Ideal for personal, family, or corporate use"
+          "Provereni profesionalni vozači",
+          "Više kategorija vozila",
+          "Sigurno i pouzdano putovanje od tačke do tačke",
+          "Idealno za ličnu, porodičnu ili korporativnu upotrebu"
         ],
-        "t_6": "Item Delivery",
-        "td_6": "Secure transportation of parcels, documents, fragile goods, personal items, and business materials. Suitable for both short and long-distance delivery.",
+        "t_6": "Dostava paketa",
+        "td_6": "Siguran transport paketa, dokumenata, krhkih dobara, ličnih stvari i poslovnog materijala. Pogodno za kratke i duge isporuke.",
         "td_f6": [
-          "Secure and safe handling",
-          "Real-time tracking",
-          "Fast door-to-door delivery",
-          "Ideal for urgent or same-day transport"
+          "Sigurno i bezbedno rukovanje",
+          "Praćenje u realnom vremenu",
+          "Brza dostava od vrata do vrata",
+          "Idealno za hitne ili isporuke istog dana"
         ],
-        "t_7": "Bus Rental",
-        "td_7": "Large-capacity transportation service for events, tours, schools, weddings, and corporate gatherings. Available in multiple seating capacities depending on region.",
+        "t_7": "Iznajmljivanje autobusa",
+        "td_7": "Usluga transporta velike zapremine za događaje, ture, škole, venčanja i korporativna okupljanja. Dostupna u više kapaciteta sedišta u zavisnosti od regiona.",
         "td_f7": [
-          "Tourist groups",
-          "Event attendees",
-          "Corporate teams",
-          "School outings",
-          "Large families"
+          "Turističke grupe",
+          "Učesnici događaja",
+          "Korporativni timovi",
+          "Školski izleti",
+          "Velike porodice"
         ]
       }
     }

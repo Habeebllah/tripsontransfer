@@ -2,84 +2,84 @@
   "about": {
     "ab_01": {
       "s": {
-        "h1": "About us",
-        "p_0": "GetTranzport.com is a world-wide long-distance ride-hiring and intercity mobility platform created to transform the global transportation landscape. Registered on August 20, 2024, GetTranzport.com was founded by Mr. Adewale Raheem with a clear mission to end the era of transportation companies dictating unfair fare prices to passengers.",
-        "p_1": "The platform introduces a revolutionary model where professional drivers set their own fare prices, and passengers instantly receive multiple quotes to choose from. This transparent pricing method is known as a private-sector-driven marketplace, where GetTranzport.com acts purely as an intermediary, ensuring fairness and balance without interfering in fare decisions.",
-        "mi_t": "Mission",
-        "mi_d": "To make long-distance travel fair, affordable, transparent, and globally accessible by giving passengers the power to choose their preferred ride prices and service providers.",
-        "vi_t": "Vision",
-        "vi_d": "To become the world’s leading long-distance ride-hiring marketplace—operating across all cities, languages, and currencies—connecting people to safe, professional, and reliable transport anywhere on Earth.",
-        "t_0w": "Why we exist",
-        "t_0d": "The platform was created to address global concerns about unfair and inflated transportation fares. Public complaints from passengers demanding transparency inspired the creation of GetTranzport.com. By enabling drivers to set competitive rates, passengers enjoy freedom of choice and an open, balanced marketplace.",
-        "w_h1": "What we offer",
+        "h1": "Про нас",
+        "p_0": "GetTranzport.com — це всесвітня платформа для прокату поїздок на далекі відстані та міжміської мобільності, створена для трансформації світового транспортного ландшафту. Зареєстрована 20 серпня 2024 року, GetTranzport.com була заснована паном Адевале Рахімом з чіткою місією покласти край ері транспортних компаній, які диктують пасажирам несправедливі ціни на проїзд.",
+        "p_1": "Платформа запроваджує революційну модель, де професійні водії встановлюють власні ціни на проїзд, а пасажири миттєво отримують кілька пропозицій на вибір. Цей прозорий метод ціноутворення відомий як ринок, керований приватним сектором, де GetTranzport.com діє виключно як посередник, забезпечуючи справедливість та баланс, не втручаючись у рішення щодо тарифів.",
+        "mi_t": "Місія",
+        "mi_d": "Зробити подорожі на далекі відстані справедливими, доступними, прозорими та глобально доступними, надаючи пасажирам можливість вибирати бажані ціни на поїздки та постачальників послуг.",
+        "vi_t": "Бачення",
+        "vi_d": "Стати провідним світовим ринком послуг з прокату транспорту на далекі відстані, що працює у всіх містах, різними мовами та валютами, з'єднуючи людей з безпечним, професійним та надійним транспортом у будь-якій точці Землі.",
+        "t_0w": "Чому ми існуємо",
+        "t_0d": "Платформу було створено для вирішення глобальних проблем щодо несправедливих та завищених тарифів на транспорт. Скарги пасажирів, які вимагають прозорості, надихнули на створення GetTranzport.com. Дозволяючи водіям встановлювати конкурентні тарифи, пасажири користуються свободою вибору та відкритим, збалансованим ринком.",
+        "w_h1": "Що ми пропонуємо",
         "wo": [
           {
-            "t": "Instant-Response Ride-Hiring",
-            "d": "Immediate driver offers for urgent trips."
+            "t": "Прокат транспорту з миттєвим реагуванням",
+            "d": "Негайні пропозиції водіїв для термінових поїздок."
           },
           {
-            "t": "Multiple Fare Quotes",
-            "d": "Passengers choose the best price offered by drivers."
+            "t": "Кілька цінових пропозицій",
+            "d": "Пасажири обирають найкращу ціну, запропоновану водіями."
           },
           {
-            "t": "Worldwide Operations",
-            "d": "Available in all cities, languages, and currencies."
+            "t": "Операції по всьому світу",
+            "d": "Доступно у всіх містах, різними мовами та валютами."
           },
           {
-            "t": "Long-Distance & Intercity Rides",
-            "d": "City-to-city and cross-regional travel."
+            "t": "Міжміські та міжміські поїздки",
+            "d": "Подорожі між містами та між регіонами."
           },
           {
-            "t": "Airport Transfers",
-            "d": "Reliable pickup and drop-off worldwide."
+            "t": "Трансфери з/до аеропорту",
+            "d": "Надійна посадка та висадка по всьому світу."
           },
           {
-            "t": "Chauffeur & Executive Services",
-            "d": "Corporate-level and VIP transportation."
+            "t": "Послуги шофера та керівника",
+            "d": "Корпоративні та VIP-перевезення."
           },
           {
-            "t": "Shared Rides",
-            "d": "Cost-effective options through ride-sharing."
+            "t": "Спільні поїздки",
+            "d": "Економічно ефективні варіанти завдяки спільним поїздкам."
           },
           {
-            "t": "Delivery & Light Cargo Transport",
-            "d": "For approved goods."
+            "t": "Доставка та перевезення легких вантажів",
+            "d": "Для схвалених товарів."
           }
         ],
         "oo": [
           {
-            "t": "Core values",
+            "t": "Основні цінності",
             "l": [
-              "Transparency",
-              "Fairness",
-              "Innovation",
-              "Global Access",
-              "Safety",
-              "Professionalism",
-              "Empowerment"
+              "Прозорість",
+              "Справедливість",
+              "Інновації",
+              "Глобальний доступ",
+              "Безпека",
+              "Професіоналізм",
+              "Розширення можливостей"
             ]
           },
           {
-            "t": "Who we serve",
+            "t": "Кому ми служимо",
             "l": [
-              "Long-distance travelers",
-              "Intercity commuters",
-              "Students",
-              "Business professionals",
-              "Families",
-              "Tourists",
-              "Budget-conscious riders",
-              "Emergency travelers",
-              "Drivers seeking fair earning opportunities"
+              "Мандрівники на далекі відстані",
+              "Міжміські пасажири",
+              "Студенти",
+              "Бізнес-професіонали",
+              "Сім'ї",
+              "Туристи",
+              "Бюджетні пасажири",
+              "Мандрівники в екстрених ситуаціях",
+              "Водії, які шукають справедливі можливості заробітку"
             ]
           },
           {
-            "t": "Global advantage",
-            "d": "GetTranzport.com operates in all cities of every country, supports every major global language, and transacts in all currencies. This makes the platform universally accessible and adaptable to passengers and drivers around the world."
+            "t": "Глобальна перевага",
+            "d": "GetTranzport.com працює в усіх містах кожної країни, підтримує всі основні світові мови та здійснює транзакції в усіх валютах. Це робить платформу універсально доступною та адаптованою для пасажирів і водіїв у всьому світі."
           },
           {
-            "t": "A NEW ERA OF LONG-DISTANCE MOBILITY",
-            "d": "GetTranzport.com is redefining transportation with fairness, innovation, and customer choice at its core. Your journey, your driver, your price — worldwide."
+            "t": "НОВА ЕРА МОБІЛЬНОСТІ НА МІЖМІСЦЯ",
+            "d": "GetTranzport.com переосмислює транспорт, ґрунтуючись на справедливості, інноваціях та виборі клієнта. Ваша подорож, ваш водій, ваша ціна — у всьому світі."
           }
         ]
       }
@@ -89,27 +89,27 @@
   "agent": {
     "a_0": {
       "s": {
-        "t": "Earn More with GetTranzport Agents",
-        "d_01": "Partner with us — get up to 70% commission, full support,",
-        "d_02": "and fast payouts across global markets.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "Заробляйте більше з агентами GetTranzport",
+        "d_01": "Співпрацюйте з нами — отримайте до 70% комісії, повну підтримку",
+        "d_02": "та швидкі виплати на світових ринках.",
+        "w_t0": "Чому GetTranzport",
+        "w_t1": "Чому співпрацювати з нами",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "Індивідуальні подорожі та виставлення рахунків",
+            "d": "Отримайте тарифи та рахунки, розроблені відповідно до потреб вашої організації — чітке виставлення рахунків, гнучкі умови оплати."
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "Легко масштабуйтеся",
+            "d": "Незалежно від того, чи це одноденні заходи, чи постійне перевезення для персоналу та клієнтів, ми маємо можливості та мережу по всьому світу."
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "Надійний та преміальний сервіс",
+            "d": "Підтримуйте високі стандарти: перевірені транспортні засоби, професійні водії та сервіс, що відповідає репутації вашого бренду."
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "Спеціальна підтримка та технології",
+            "d": "Від управління обліковими записами до інструментів відстеження поїздок та звітності в режимі реального часу — керуйте своїми переказами ефективно та прозоро."
           }
         ]
       }
@@ -122,35 +122,35 @@
   "business": {
     "b_0": {
       "s": {
-        "t": "Seamless Transport Solutions for Your Business",
-        "d_01": "Corporate travel simplified — reliable transfers, custom",
-        "d_02": "pricing, and dedicated support.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "Безперешкодні транспортні рішення для вашого бізнесу",
+        "d_01": "Спрощені корпоративні подорожі — надійні трансфери, індивідуальні рішення",
+        "d_02": "ціноутворення та спеціальна підтримка.",
+        "w_t0": "Чому GetTranzport",
+        "w_t1": "Чому варто співпрацювати з нами",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "Індивідуальні подорожі та виставлення рахунків",
+            "d": "Отримайте тарифи та рахунки, розроблені відповідно до потреб вашої організації — чітке виставлення рахунків, гнучкі умови оплати."
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "Легке масштабування",
+            "d": "Незалежно від того, чи це одноденні заходи, чи постійні перевезення для персоналу та клієнтів, ми маємо можливості та мережу по всьому світу."
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "Надійний та преміальний сервіс",
+            "d": "Підтримуйте високі стандарти: перевірені транспортні засоби, професійні водії та сервіс, що відповідає репутації вашого бренду."
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "Спеціальна підтримка та технології",
+            "d": "Від управління обліковими записами до інструментів відстеження поїздок та звітності в режимі реального часу — керуйте своїми переказами ефективно та прозоро."
           }
         ],
-        "q_01": "Can I set up payments on invoice?",
-        "a_01": "Yes — for approved business partners, we offer monthly invoicing or scheduled billing as needed.",
-        "q_02": "What if I need multiple transfers at once?",
-        "a_02": "We support bulk bookings and recurring reservations, ideal for corporate shuttles, events, or airport transfers.",
-        "q_03": "Are there volume discounts or special rates?",
-        "a_03": "Absolutely — the more you travel, the better the pricing. Custom rates are possible based on partnership scale."
+        "q_01": "Чи можу я налаштувати платежі за рахунком?",
+        "a_01": "Так — для схвалених бізнес-партнерів ми пропонуємо щомісячне виставлення рахунків або планове виставлення рахунків за потреби.",
+        "q_02": "Що робити, якщо мені потрібно кілька переказів одночасно?",
+        "a_02": "Ми підтримуємо масові бронювання та повторювані бронювання, що ідеально підходить для корпоративних трансферів, заходів або трансферів з/до аеропорту.",
+        "q_03": "Чи є знижки на обсяг або спеціальні тарифи?",
+        "a_03": "Абсолютно — чим більше ви подорожуєте, тим кращі ціни. Можливі індивідуальні тарифи залежно від масштабу партнерства."
       }
     }
   },
@@ -158,33 +158,93 @@
   "driver": {
     "d_0": {
       "s": {
-        "t": "Drive with GetTranzport. Maximize Your Earnings.",
-        "d_01": "Join our partner network, get bookings in your area, and",
-        "d_02": "create your own flexible schedule - all with no hidden fees.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "Їздіть з GetTranzport. Максимізуйте свій заробіток.",
+        "d_01": "Приєднуйтесь до нашої партнерської мережі, отримуйте бронювання у вашому регіоні та",
+        "d_02": "створюйте власний гнучкий графік – і все це без прихованих платежів.",
+        "w_t0": "Чому GetTranzport",
+        "w_t1": "Чому співпрацювати з нами",
         "f": [
           {
-            "t": "Choose Your Hours",
-            "d": "Work when it suits you—day, night, weekends. Accept rides that match your own routine without minimum or maximum limits."
+            "t": "Виберіть свій графік",
+            "d": "Працюйте, коли вам зручно – вдень, вночі, у вихідні. Приймайте поїздки, які відповідають вашому розпорядку дня, без мінімальних або максимальних обмежень."
           },
           {
-            "t": "Transparent & Fair Pay",
-            "d": "We guarantee clear rates—what you see is what you earn. No surprises or phantom deductions."
+            "t": "Прозора та справедлива оплата",
+            "d": "Ми гарантуємо чіткі тарифи – ви заробляєте те, що бачите. Без сюрпризів чи фантомних відрахувань."
           },
           {
-            "t": "More Rides, More Income",
-            "d": "Tap into our growing user base. Receive ride requests automatically in your preferred geofenced area."
+            "t": "Більше поїздок, більше доходу",
+            "d": "Скористайтеся нашою зростаючою базою користувачів. Отримуйте запити на поїздки автоматично у вашій вибраній геозонованій зоні."
           },
           {
-            "t": "Tools & Support You Can Trust",
-            "d": "Access real-time trip tracking, driver ratings, local support, and a dashboard that makes managing rides easy."
+            "t": "Інструменти та підтримка, яким ви можете довіряти",
+            "d": "Отримайте доступ до відстеження поїздок у режимі реального часу, оцінок водіїв, місцевої підтримки та панелі інструментів, яка спрощує керування поїздками."
           }
         ]
       }
     }
   },
-  "footer": "{ \"s\": { \"0\": { \"t\": \"Основні послуги\", \"i\": [ \"Трансфер з аеропорту\", \"VIP-трансфер\", \"Оренда поїздок на далекі відстані\", \"Оренда поїздок з міста в місто\", \"Зустріч та висадка з аеропорту\", \"Трансфер пасажирів\", \"Доставка речей\", \"Оренда автобуса\" ] }, \"1\": { \"t\": \"Компанія\", \"i\": [ \"Про нас\", \"Країни діяльності\", \"Для водіїв\", \"Для бізнесу\", \"Для агентів\" ] }, \"2\": { \"t\": \"Підтримка\", \"i\": [\"Довідка\", \"FAQs\", \"Посібник водія\", \"Посібник пасажира\"] }, \"3\": { \"t\": \"Юридична інформація\", \"i\": [ \"Політика конфіденційності\", \"Статті про діяльність\", \"Угода про надання послуг\", \"Умови та положення\", \"Політика скасування поїздок та неявки з інструкціями\" ] }, \"4\": { \"t\": \"Контакти\", \"i\": [ \"info@GetTranzport.com\", \"support@GetTranzport.com\", \"+1 812-365-1362 (лише дзвінки та SMS)\", \"+1 431-334-2841 (лише чат WhatsApp)\" ] }, \"5\": { \"t\": \"Завантажте наші мобільні додатки:\", \"p\": \"\\\"GetTranzport\\\" - Ubiquitous Ride (для пасажирів)\", \"d\": \"\\\"GetTranzport\\\" - Ubiquitous Driver (для водіїв)\" }, \"6\": \"Зв'яжіться з нами на наших соціальних платформах\" } }\n",
+  "footer": {
+    "s": {
+      "0": {
+        "t": "Основні послуги",
+        "i": [
+          "Трансфер з аеропорту",
+          "VIP-трансфер",
+          "Оренда поїздок на далекі відстані",
+          "Оренда поїздок з міста в місто",
+          "Зустріч та висадка з аеропорту",
+          "Трансфер пасажирів",
+          "Доставка речей",
+          "Оренда автобуса"
+        ]
+      },
+      "1": {
+        "t": "Компанія",
+        "i": [
+          "Про нас",
+          "Країни діяльності",
+          "Для водіїв",
+          "Для бізнесу",
+          "Для агентів"
+        ]
+      },
+      "2": {
+        "t": "Підтримка",
+        "i": [
+          "Довідка",
+          "FAQs",
+          "Посібник водія",
+          "Посібник пасажира"
+        ]
+      },
+      "3": {
+        "t": "Юридична інформація",
+        "i": [
+          "Політика конфіденційності",
+          "Статті про діяльність",
+          "Угода про надання послуг",
+          "Умови та положення",
+          "Політика скасування поїздок та неявки з інструкціями"
+        ]
+      },
+      "4": {
+        "t": "Контакти",
+        "i": [
+          "info@GetTranzport.com",
+          "support@GetTranzport.com",
+          "+1 812-365-1362 (лише дзвінки та SMS)",
+          "+1 431-334-2841 (лише чат WhatsApp)"
+        ]
+      },
+      "5": {
+        "t": "Завантажте наші мобільні додатки:",
+        "p": "GetTranzport - Ubiquitous Ride (для пасажирів)",
+        "d": "GetTranzport - Ubiquitous Driver (для водіїв)"
+      },
+      "6": "Зв'яжіться з нами на наших соціальних платформах"
+    }
+  },
   "get_offer_text": "Отримати пропозиції",
   "header_auth_title": "Зареєструватися",
   "header_currency_title": "Валюта",
@@ -198,131 +258,131 @@
   "landing_page": {
     "hero": {
       "s": {
-        "h01": "Ride/Km",
-        "h02": "Ride/Hr",
-        "h03": "Delivery/Kg",
-        "h04": "Please select a valid service tab.",
-        "rft_01": "From",
-        "rt_02": "To",
-        "rfplt_03": "Address, airport, hotel",
-        "rpu_01": "Pick Up",
-        "irt_12": "Instant Ride",
-        "ret_02": "Ride ends",
-        "t1_0": "Add Return",
-        "ta_01": "Adult",
-        "tk_02": "Kids",
-        "tl_01": "Luggage",
-        "tk_001": "Infant carrier",
-        "tkd_001": "Up to 10 kg, 6 months",
-        "tk_002": "Convertible seat",
-        "tkd_002": "9-10 kg, 0-7 years",
-        "tk_003": "Booster seat",
-        "tkd_003": "22-36 kg, 6-12 years",
-        "gt__10": "Get Offers",
-        "gd__10": "Done",
-        "hr_01": "End at another location",
-        "hrw_01": "When to pick up",
-        "hrd_01": "for 1hour",
-        "hrd_02": "for 2hours",
-        "hrd_03": "for 3hours",
-        "hrd_04": "for 4hours",
-        "hrd_05": "for 5hours",
-        "dl_01": "Instant Delivery",
-        "dl_pt_01": "Package Type",
-        "dl_com_01": "Comment",
-        "dl_com_01_pl": "Select",
-        "dl_com_01_dp": "Please specify weight, dimensions and contents of your deliv...",
-        "dt_01": "Food",
-        "dt_02": "Groceries",
-        "dt_03": "Documents",
-        "dt_04": "Electronics",
-        "dt_05": "Clothing & Accessories",
-        "dt_06": "Medicines / Pharmacy",
-        "dt_07": "Fragile Items",
-        "dt_08": "Small Parcel",
-        "dt_09": "Medium Parcel",
-        "dt_10": "Large Parcel",
-        "dt_11": "Furniture / Bulky Item",
-        "dt_12": "Flowers & Gifts",
-        "dt_13": "Pet Supplies",
-        "dt_14": "Personal Items",
-        "dt_15": "Stationery / Office Supplies"
+        "h01": "Поїздка/км",
+        "h02": "Поїздка/год",
+        "h03": "Доставка/кг",
+        "h04": "Будь ласка, виберіть дійсний пункт послуги.",
+        "rft_01": "Звідки",
+        "rt_02": "Куди",
+        "rfplt_03": "Адреса, аеропорт, готель",
+        "rpu_01": "Місце посадки",
+        "irt_12": "Миттєва поїздка",
+        "ret_02": "Поїздка закінчується",
+        "t1_0": "Додати повернення",
+        "ta_01": "Дорослий",
+        "tk_02": "Дітий",
+        "tl_01": "Багаж",
+        "tk_001": "Рюкзак-переноска для немовлят",
+        "tkd_001": "До 10 кг, 6 місяців",
+        "tk_002": "Трансформоване сидіння",
+        "tkd_002": "9-10 кг, 0-7 років",
+        "tk_003": "Автокрісло-бустер",
+        "tkd_003": "22-36 кг, 6-12 років",
+        "gt__10": "Отримати пропозиції",
+        "gd__10": "Готово",
+        "hr_01": "Кінець в іншому місці",
+        "hrw_01": "Коли забрати",
+        "hrd_01": "протягом 1 години",
+        "hrd_02": "протягом 2 годин",
+        "hrd_03": "протягом 3 годин",
+        "hrd_04": "протягом 4 годин",
+        "hrd_05": "протягом 5 годин",
+        "dl_01": "Миттєва доставка",
+        "dl_pt_01": "Тип посилки",
+        "dl_com_01": "Коментар",
+        "dl_com_01_pl": "Вибрати",
+        "dl_com_01_dp": "Будь ласка, вкажіть вагу, розміри та вміст вашої доставки...",
+        "dt_01": "Їжа",
+        "dt_02": "Продукти харчування",
+        "dt_03": "Документи",
+        "dt_04": "Електроніка",
+        "dt_05": "Одяг та аксесуари",
+        "dt_06": "Ліки / Аптека",
+        "dt_07": "Крихкі предмети",
+        "dt_08": "Маленька посилка",
+        "dt_09": "Середня посилка",
+        "dt_10": "Велика посилка",
+        "dt_11": "Меблі / Габаритний предмет",
+        "dt_12": "Квіти та подарунки",
+        "dt_13": "Товари для домашніх тварин",
+        "dt_14": "Особисті речі",
+        "dt_15": "Канцелярське приладдя / Офісне приладдя"
       }
     },
     "w_1": {
       "s": {
-        "h01": "Travel Made Simple & Reliable",
-        "h06": "Why GetTranzport",
-        "p_01": "At GetTranzport.com, our mission is to redefine long-distance travel by making every journey easier, safer, and more transparent for both passengers and drivers. We operate in all cities and all countries of the world — speaking every language and transacting in every currency — to give you a reliable ride-hiring experience anywhere you go.",
-        "ct_1": "Reliable Every Time",
-        "cd_1": "We ensure timely pickups and smooth rides, so you never worry about delays or missed appointments.",
-        "ct_2": "Transparent Pricing",
-        "cd_2": "No hidden costs or surprise fees — get clear, upfront fares you can trust before you book.",
-        "ct_3": "Comfort & Choice",
-        "cd_3": "From economy cars to luxury vans, choose the ride that fits your style, group size, or occasion.",
-        "ct_4": "Safety First Always",
-        "cd_4": "All drivers are verified professionals, vehicles well-maintained, and your journey secured with strict safety standards."
+        "h01": "Подорожі стали простими та надійними",
+        "h06": "Чому GetTranzport",
+        "p_01": "На GetTranzport.com наша місія полягає в тому, щоб переосмислити подорожі на далекі відстані, зробивши кожну поїздку простішою, безпечнішою та прозорішою як для пасажирів, так і для водіїв. Ми працюємо в усіх містах та країнах світу — розмовляємо всіма мовами та здійснюємо транзакції в усіх валютах — щоб забезпечити вам надійний досвід оренди транспорту, куди б ви не поїхали.",
+        "ct_1": "Надійно щоразу",
+        "cd_1": "Ми забезпечуємо своєчасну посадку та безперебійні поїздки, тому ви ніколи не турбуєтеся про затримки чи пропущені зустрічі.",
+        "ct_2": "Прозоре ціноутворення",
+        "cd_2": "Без прихованих витрат чи несподіваних комісій — отримайте чіткі, відкриті тарифи, яким ви можете довіряти, перш ніж бронювати.",
+        "ct_3": "Комфорт та вибір",
+        "cd_3": "Від економ-автомобілів до розкішних фургонів, оберіть транспорт, який відповідає вашому стилю, розміру групи чи випадок.",
+        "ct_4": "Безпека понад усе",
+        "cd_4": "Усі водії – перевірені професіонали, транспортні засоби перебувають у належному стані, а ваша подорож захищена суворими стандартами безпеки."
       }
     },
     "ov_2": {
       "s": {
-        "t_01": "Our fleet of vehicle types",
-        "v_01": "Economy",
-        "v_02": "Comfort",
-        "v_03": "Business",
-        "v_04": "Premium",
+        "t_01": "Наш автопарк типів транспортних засобів",
+        "v_01": "Економ",
+        "v_02": "Комфорт",
+        "v_03": "Бізнес",
+        "v_04": "Преміум",
         "v_05": "VIP",
-        "v_06": "SUV",
-        "v_07": "Van",
-        "v_08": "Minibus",
-        "v_09": "Bus",
-        "v_10": "Delivery"
+        "v_06": "Позашляховик",
+        "v_07": "Фургон",
+        "v_08": "Мікроавтобус",
+        "v_09": "Автобус",
+        "v_10": "Доставка"
       }
     },
     "u_03": {
       "s": {
-        "h01": "Who uses GetTranzport",
-        "u_01": "As Carrier",
-        "ud_01": "A GetTranzport carrier is an independent transportation company or driver who partners with the GetTranzport.com online marketplace to offer their services for private transfers, long-distance trips, airport pick-up & drop-off services, and chauffeured rides. GetTranzport acts as an intermediary, connecting passengers with these carriers who provide a range of vehicles, from economy to premium classes of vehicles, and set their own prices. Passengers can view each carrier's profiles, driver's vehicle's photo, and driver's ratings before booking to find a suitable and safe ride according to his/her budget.",
-        "u_02": "As Driver",
-        "ud_02": "A GetTranzport driver is an independent contractor who uses the GetTranzport app to find and complete Passenger's transport requests, which are booked instantly or in advance. <br> Drivers can register through the app or website to receive ride requests, bid on them, and choose which ones to accept to maximize earnings on weekly basis. Drivers are responsible for their own vehicle maintenance and must adhere to GetTranzport's safety guidelines on professionalism and compliance to maintain their rating and avoid penalties.",
-        "u_03": "As Passenger",
-        "ud_03": "A GetTranzport passenger is a customer who uses the GetTranzport.com online marketplace to book private transfers, long-distance trips, airport pick-up & drop-off services, chauffeur-driven rides. <br> These passengers can book various services, such as airport transfers, city rides, or longer intercity journeys, and can view vehicle details, photos, and driver ratings before booking. The platform also allows for features like live location sharing & messaging with the driver and customer support.",
-        "u_04": "As Business Agent",
-        "ud_04": "A GetTranzport business agent is a term that can refer to a driver or transportation company that is partnered with GetTranzport.com, a global online marketplace for passenger trip transfers and chauffeured car rentals. <br> These agents act as the service providers, connecting with passengers through the platform to offer their vehicles and services for airport transfers, hourly car rentals, and other transportation needs. The platform connects them with passengers who can then book rides at competitive prices."
+        "h01": "Хто користується GetTranzport",
+        "u_01": "Як перевізник",
+        "ud_01": "Перевізник GetTranzport — це незалежна транспортна компанія або водій, який співпрацює з онлайн-майданчиком GetTranzport.com, щоб пропонувати свої послуги для приватних трансферів, поїздок на далекі відстані, послуг зустрічі та висадки в аеропорту, і поїздки з водієм. GetTranzport виступає посередником, з'єднуючи пасажирів з цими перевізниками, які пропонують широкий спектр транспортних засобів, від економ-класу до преміум-класу, та встановлюють власні ціни. Пасажири можуть переглядати профілі кожного перевізника, фотографію автомобіля водія та оцінки водія перед бронюванням, щоб знайти підходящу та безпечну поїздку відповідно до свого бюджету.",
+        "u_02": "Як водій",
+        "ud_02": "Водій GetTranzport — це незалежний підрядник, який використовує додаток GetTranzport для пошуку та виконання транспортних запитів пасажирів, які бронюються миттєво або заздалегідь.<br> Водії можуть зареєструватися через додаток або веб-сайт, щоб отримувати запити на поїздки, робити ставки на них та вибирати, які з них прийняти, щоб максимізувати заробіток щотижня. Водії несуть відповідальність за власне технічне обслуговування власних транспортних засобів та повинні дотримуватися правил безпеки GetTranzport щодо професіоналізму та відповідності, щоб підтримувати свій рейтинг та уникати штрафів.",
+        "u_03": "Як пасажир",
+        "ud_03": "Пасажир GetTranzport – це клієнт, який використовує онлайн-майданчик GetTranzport.com для бронювання приватних трансферів, поїздок на далекі відстані, послуг зустрічі та висадки в аеропорту, поїздок з водієм.<br> Ці пасажири можуть бронювати різні послуги, такі як трансфери з/до аеропорту, поїздки містом або триваліші міжміські поїздки, а також переглядати інформацію про транспортний засіб, фотографії та оцінки водіїв перед бронюванням. Платформа також дозволяє використовувати такі функції, як обмін місцезнаходженням у реальному часі та обмін повідомленнями з водієм і службою підтримки клієнтів.",
+        "u_04": "Як бізнес-агент",
+        "ud_04": "Бізнес-агент GetTranzport – це термін, який може стосуватися водія або транспортної компанії, що співпрацює з GetTranzport.com, глобальним онлайн-майданчиком для пасажирських трансферів та оренди автомобілів з водієм.<br> Ці агенти виступають постачальниками послуг, зв'язуючись з пасажирами через платформу, щоб пропонувати свої транспортні засоби та послуги для трансферу з/до аеропорту, погодинної оренди автомобілів та інших транспортних потреб. Платформа з'єднує їх з пасажирами, які потім можуть бронювати поїздки за конкурентними цінами."
       }
     },
     "r_04": {
       "s": {
-        "t_01": "Enter your route and select car",
-        "t_02": "Complete booking form",
-        "t_03": "Meet your driver",
-        "td_01": "Enter all the required data in the search field and then choose the desired vehicle.",
-        "td_02": "Enter the details of the lead passenger, add extras if you wish. Proceed to payment and receive your voucher.",
-        "td_03": "You will receive your driver's details 6 hours prior to pickup and he will be waiting for you on-site with a Name Sign."
+        "t_01": "Введіть свій маршрут і виберіть автомобіль",
+        "t_02": "Заповніть форму бронювання",
+        "t_03": "Зустріньте свого водія",
+        "td_01": "Введіть усі необхідні дані в поле пошуку, а потім виберіть потрібний транспортний засіб.",
+        "td_02": "Введіть дані головного пасажира, додайте додаткові опції, якщо бажаєте. Перейдіть до оплати та отримайте свій ваучер.",
+        "td_03": "Ви отримаєте дані вашого водія за 6 годин до посадки, і він чекатиме на вас на місці з табличкою з іменем."
       }
     },
     "t_05": {
       "s": {
-        "t_h_t_01": "Stories From the Road",
-        "t_h_t_06": "Testimonies"
+        "t_h_t_01": "Історії з дороги",
+        "t_h_t_06": "Відгуки"
       }
     },
     "f_06": {
       "s": {
-        "h06": "common questions",
-        "h01": "Frequently asked questions",
-        "hp1": "Help desk",
-        "lv1": "LIVE CHAT",
-        "lv_d1": "Contact with customer services.",
-        "q_01": "How do I book a transfer?",
-        "a_01": "Simply enter your pickup and drop-off details, select your vehicle type, review the fare, and confirm your booking in minutes.",
-        "q_02": "Are prices fixed or subject to change?",
-        "a_02": "All prices shown are upfront and fixed. There are no hidden charges — what you see is what you pay.",
-        "q_03": "Can I modify or cancel my booking?",
-        "a_03": "Yes. You can easily modify or cancel a booking through your account dashboard. Cancellation policies may vary by trip type.",
-        "q_04": "How are drivers selected?",
-        "a_04": "All drivers are verified professionals with valid licenses and well-maintained vehicles to ensure safety, reliability, and comfort."
+        "h06": "поширені запитання",
+        "h01": "Часті запитання",
+        "hp1": "Служба підтримки",
+        "lv1": "ЖИВИЙ ЧАТ",
+        "lv_d1": "Зв'яжіться зі службою підтримки клієнтів.",
+        "q_01": "Як забронювати трансфер?",
+        "a_01": "Просто введіть дані посадки та посадки, виберіть тип транспортного засобу, перегляньте вартість проїзду та підтвердьте бронювання за лічені хвилини.",
+        "q_02": "Ціни фіксовані чи можуть змінюватися змінити?",
+        "a_02": "Усі вказані ціни є фіксованими та фіксованими. Немає прихованих платежів — що ви бачите, те й платите.",
+        "q_03": "Чи можу я змінити або скасувати своє бронювання?",
+        "a_03": "Так. Ви можете легко змінити або скасувати бронювання через панель керування своїм обліковим записом. Правила скасування можуть відрізнятися залежно від типу поїздки.",
+        "q_04": "Як відбираються водії?",
+        "a_04": "Усі водії — перевірені професіонали з дійсними ліцензіями та добре обслуговуваними транспортними засобами, що забезпечує безпеку, надійність та комфорт."
       }
     }
   },
@@ -373,26 +433,26 @@
   "operation": {
     "des_01": {
       "s": {
-        "ht_1": "Explore",
-        "ht_2": "Where We",
-        "ht_3": "Serve You Best",
-        "p_0": "Check popular routes, fares & travel times — discover your",
-        "p_1": "next seamless transfer experience.",
-        "ga_1": "Get The App",
-        "oa_1": "or",
-        "su_2": "Sign up",
-        "wt_01": "Why GetTranzport",
-        "wp_01": "Our Extensive Coverage",
-        "dis_01": "DISCLAIMER:",
-        "dis_c_02": "GetTranzport, together with its mobile app, operates as a booking platform that connects passengers with independent transport service providers. All transportation services are delivered directly by these providers to clients and are independent of the GetTranzport platform. GetTranzport does not control or dictate the terms and conditions under which transport services are offered. Our role is solely that of an intermediary — facilitating the booking process, not delivering the transport services themselves.",
-        "q_01": "How often do I get paid?",
-        "a_01": "Payments are processed weekly (or more often, depending on region) once your earnings reach a minimum threshold.",
-        "q_02": "Is there a loyalty or bonus plan?",
-        "a_02": "Yes — agents who reach performance milestones unlock higher commission rates and bonuses.",
-        "q_03": "Can I promote multiple vehicle types?",
-        "a_03": "Absolutely. You can refer rides across all vehicle classes available in your region.",
-        "q_04": "What support do I get?",
-        "a_04": "You’ll have access to multilingual support, training resources, and a dedicated partner manager."
+        "ht_1": "Досліджуйте",
+        "ht_2": "Де ми",
+        "ht_3": "Обслуговуємо вас найкраще",
+        "p_0": "Перевірте популярні маршрути, тарифи та час подорожі — відкрийте для себе",
+        "p_1": "наступний безперешкодний досвід пересадки.",
+        "ga_1": "Завантажте застосунок",
+        "oa_1": "або",
+        "su_2": "Зареєструватися",
+        "wt_01": "Чому GetTranzport",
+        "wp_01": "Наше широке покриття",
+        "dis_01": "ВІДМОВА ВІД ВІДПОВІДАЛЬНОСТІ:",
+        "dis_c_02": "GetTranzport разом зі своїм мобільним застосунком працює як платформа бронювання, яка з'єднує пасажирів з незалежними постачальниками транспортних послуг. Усі транспортні послуги надаються безпосередньо цими постачальниками клієнтам і не залежать від платформи GetTranzport. GetTranzport не контролює та не диктує умови, за якими пропонуються транспортні послуги. Наша роль полягає виключно в посередництві — сприянні процес бронювання, а не надання самих транспортних послуг.",
+        "q_01": "Як часто мені платять?",
+        "a_01": "Платежі обробляються щотижня (або частіше, залежно від регіону), як тільки ваш заробіток досягає мінімального порогу.",
+        "q_02": "Чи є програма лояльності або бонусів?",
+        "a_02": "Так — агенти, які досягають певних етапів ефективності, отримують вищі комісійні та бонуси.",
+        "q_03": "Чи можу я просувати кілька типів транспортних засобів?",
+        "a_03": "Абсолютно. Ви можете запрошувати поїздки на всі класи транспортних засобів, доступні у вашому регіоні.",
+        "q_04": "Яку підтримку я отримаю?",
+        "a_04": "Ви матимете доступ до багатомовної підтримки, навчальних ресурсів та спеціального менеджера з роботи з партнерами."
       }
     }
   },

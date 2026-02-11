@@ -34,7 +34,7 @@ export default function VerifyEmailAddress({
         <h2 className="text-Grey-900 relative text-2xl font-medium">
           {t("verify_email_title")}
         </h2>
-        <p className="text-Grey-500 max-w-[420px] text-sm font-normal md:text-base">
+        <p className="text-Grey-500 max-w-105 text-sm font-normal md:text-base">
           {t("verify_email_text")}{" "}
           {!email ? t("sign_up_phone_label") : t("sign_up_email_label")},{" "}
           {t("verify_email_text_2")}

@@ -91,7 +91,7 @@ export default function loading() {
               <div className="h-5 w-24 rounded bg-gray-200" />
             </div>
 
-            <div className="flex h-[200px] gap-5 px-4 py-5">
+            <div className="flex h-50 gap-5 px-4 py-5">
               {/* Status bullets */}
               <div className="flex flex-col items-center justify-between">
                 {Array.from({ length: 3 }).map((_, idx) => (

@@ -89,27 +89,27 @@
   "agent": {
     "a_0": {
       "s": {
-        "t": "Earn More with GetTranzport Agents",
-        "d_01": "Partner with us — get up to 70% commission, full support,",
-        "d_02": "and fast payouts across global markets.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "اربح المزيد مع وكلاء GetTranzport",
+        "d_01": "انضم إلينا كشريك - احصل على عمولة تصل إلى 70%، ودعم كامل,",
+        "d_02": "ومدفوعات سريعة في جميع الأسواق العالمية.",
+        "w_t0": "لماذا GetTranzport؟",
+        "w_t1": "لماذا تنضم إلينا كشريك؟",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "خدمات سفر وفواتير مخصصة",
+            "d": "احصل على أسعار وفواتير مصممة خصيصًا لتلبية احتياجات مؤسستك - فواتير واضحة، وشروط دفع مرنة."
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "توسع بسهولة",
+            "d": "سواء كانت فعاليات ليوم واحد أو نقل مستمر للموظفين والعملاء، لدينا القدرة والشبكة على مستوى العالم."
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "خدمة موثوقة ومميزة",
+            "d": "نحافظ على معايير عالية: مركبات معتمدة، وسائقون محترفون، وخدمة تتوافق مع سمعة علامتك التجارية."
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "دعم وتقنية مخصصة",
+            "d": "من إدارة الحساب إلى أدوات تتبع الرحلات وإعداد التقارير في الوقت الفعلي - إدارة تحويلاتك بكفاءة وشفافية."
           }
         ]
       }
@@ -122,35 +122,35 @@
   "business": {
     "b_0": {
       "s": {
-        "t": "Seamless Transport Solutions for Your Business",
-        "d_01": "Corporate travel simplified — reliable transfers, custom",
-        "d_02": "pricing, and dedicated support.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "حلول نقل سلسة لشركتك",
+        "d_01": "تبسيط سفر الشركات - خدمات نقل موثوقة، وخيارات مخصصة",
+        "d_02": "أسعار واضحة، ودعم مخصص.",
+        "w_t0": "لماذا GetTranzport؟",
+        "w_t1": "لماذا الشراكة معنا؟",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "خدمات سفر وفواتير مخصصة",
+            "d": "احصل على أسعار وفواتير مصممة خصيصًا لتلبية احتياجات مؤسستك - فواتير واضحة، وشروط دفع مرنة."
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "توسع بسهولة",
+            "d": "سواء كانت فعاليات ليوم واحد أو نقل مستمر للموظفين والعملاء، لدينا القدرة والشبكة على مستوى العالم."
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "خدمة موثوقة ومميزة",
+            "d": "الحفاظ على معايير عالية: مركبات معتمدة، وسائقون محترفون، وخدمة تتناسب مع سمعة علامتك التجارية."
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "دعم وتقنية مخصصة",
+            "d": "من إدارة الحساب إلى أدوات تتبع الرحلات وإعداد التقارير في الوقت الفعلي - يمكنك إدارة عمليات النقل بكفاءة وشفافية."
           }
         ],
-        "q_01": "Can I set up payments on invoice?",
-        "a_01": "Yes — for approved business partners, we offer monthly invoicing or scheduled billing as needed.",
-        "q_02": "What if I need multiple transfers at once?",
-        "a_02": "We support bulk bookings and recurring reservations, ideal for corporate shuttles, events, or airport transfers.",
-        "q_03": "Are there volume discounts or special rates?",
-        "a_03": "Absolutely — the more you travel, the better the pricing. Custom rates are possible based on partnership scale."
+        "q_01": "هل يمكنني إعداد الدفعات على الفاتورة؟",
+        "a_01": "نعم - بالنسبة لشركاء الأعمال المعتمدين، نقدم فواتير شهرية أو فوترة مجدولة حسب الحاجة.",
+        "q_02": "ماذا لو احتجت إلى عدة عمليات نقل في وقت واحد؟",
+        "a_02": "ندعم الحجوزات الجماعية والحجوزات المتكررة، وهي مثالية لخدمات النقل الخاصة بالشركات أو الفعاليات أو خدمات النقل من وإلى المطار.",
+        "q_03": "هل هناك خصومات على الكميات أو أسعار خاصة؟",
+        "a_03": "بالتأكيد - كلما زاد سفرك، كان السعر أفضل. تتوفر أسعار مخصصة بناءً على حجم الشراكة."
       }
     }
   },
@@ -158,33 +158,93 @@
   "driver": {
     "d_0": {
       "s": {
-        "t": "Drive with GetTranzport. Maximize Your Earnings.",
-        "d_01": "Join our partner network, get bookings in your area, and",
-        "d_02": "create your own flexible schedule - all with no hidden fees.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "قد مع GetTranzport. ضاعف أرباحك.",
+        "d_01": "انضم إلى شبكة شركائنا، واحصل على حجوزات في منطقتك، و",
+        "d_02": "أنشئ جدولك الزمني المرن - كل ذلك بدون رسوم خفية.",
+        "w_t0": "لماذا GetTranzport؟",
+        "w_t1": "لماذا الشراكة معنا؟",
         "f": [
           {
-            "t": "Choose Your Hours",
-            "d": "Work when it suits you—day, night, weekends. Accept rides that match your own routine without minimum or maximum limits."
+            "t": "اختر ساعات عملك.",
+            "d": "اعمل في الوقت الذي يناسبك - ليلاً، نهاراً، في عطلات نهاية الأسبوع. اقبل الرحلات التي تتناسب مع روتينك الخاص دون حدود دنيا أو قصوى."
           },
           {
-            "t": "Transparent & Fair Pay",
-            "d": "We guarantee clear rates—what you see is what you earn. No surprises or phantom deductions."
+            "t": "أجور شفافة وعادلة.",
+            "d": "نضمن لك أسعاراً واضحة - ما تراه هو ما تربحه. لا مفاجآت أو خصومات وهمية."
           },
           {
-            "t": "More Rides, More Income",
-            "d": "Tap into our growing user base. Receive ride requests automatically in your preferred geofenced area."
+            "t": "رحلات أكثر، دخل أكثر.",
+            "d": "استفد من قاعدة مستخدمينا المتنامية. استقبل طلبات الرحلات تلقائياً في منطقتك الجغرافية المفضلة."
           },
           {
-            "t": "Tools & Support You Can Trust",
-            "d": "Access real-time trip tracking, driver ratings, local support, and a dashboard that makes managing rides easy."
+            "t": "أدوات ودعم يمكنك الوثوق به",
+            "d": "الوصول إلى تتبع الرحلات في الوقت الفعلي، وتقييمات السائقين، والدعم المحلي، ولوحة تحكم تجعل إدارة الرحلات سهلة."
           }
         ]
       }
     }
   },
-  "footer": "{ \"s\": { \"0\": { \"t\": \"الخدمات الأساسية\", \"i\": [ \"نقل من وإلى المطار\", \"نقل الشخصيات المهمة\", \"رحلات المسافات الطويلة\", \"رحلات بين المدن\", \"الاستقبال والتوصيل من وإلى المطار\", \"نقل الركاب\", \"توصيل البضائع\", \"تأجير الحافلات\" ] }, \"1\": { \"t\": \"الشركة\", \"i\": [ \"نبذة عنا\", \"دول العمل\", \"للسائقين\", \"للأعمال\", \"للوكلاء\" ] }, \"2\": { \"t\": \"الدعم\", \"i\": [ \"الحصول على المساعدة\", \"الأسئلة الشائعة\", \"دليل السائق\", \"دليل الراكب\"] }, \"3\": { \"t\": \"الشؤون القانونية\", \"i\": [ \"سياسة الخصوصية\", \"بنود التشغيل\", \"اتفاقية الخدمة\", \"الشروط والأحكام\", \"سياسة إلغاء الرحلة وعدم الحضور مع الإرشادات\" ] }, \"4\": { \"t\": { \"للتواصل\", \"i\": [ \"info@GetTranzport.com\", \"support@GetTranzport.com\", \"+1 812-365-1362 (للمكالمات والرسائل النصية فقط)\", \"+1 431-334-2841 (للتواصل عبر واتساب فقط)\" ] }, \"5\": { \"t\": \"حمّل تطبيقاتنا للهواتف المحمولة:\", \"p\": \"GetTranzport - خدمة نقل متاحة (للركاب)\", \"d\": \"GetTranzport - خدمة سائق متاحة (للسائقين)\" }, \"6\": \"تواصل معنا عبر منصات التواصل الاجتماعي\" } }\n",
+  "footer": {
+    "s": {
+      "0": {
+        "t": "Core Services",
+        "i": [
+          "Airport Transfer",
+          "VIP Transfer",
+          "Long Distance Ride-Hire",
+          "City-to-City Ride-Hire",
+          "Airport Pick-Up & Drop-Off",
+          "Passenger Transfer",
+          "Item Delivery",
+          "Bus Rental"
+        ]
+      },
+      "1": {
+        "t": "Company",
+        "i": [
+          "About Us",
+          "Countries of operations",
+          "For Drivers",
+          "For business",
+          "For Agents"
+        ]
+      },
+      "2": {
+        "t": "Support",
+        "i": [
+          "Get Help",
+          "FAQS",
+          "Driver Manual",
+          "Passenger Manual"
+        ]
+      },
+      "3": {
+        "t": "Legal",
+        "i": [
+          "Privacy Policy",
+          "Operations Articles",
+          "Service Agreement",
+          "Terms & Conditions",
+          "Ride Cancellation & No-Show Policy with Guidelines"
+        ]
+      },
+      "4": {
+        "t": "Contact",
+        "i": [
+          "info@GetTranzport.com",
+          "support@GetTranzport.com",
+          "+1 812-365-1362 (Call & SMS only)",
+          "+1 431-334-2841 (WhatsApp chat only)"
+        ]
+      },
+      "5": {
+        "t": "Download our mobile apps:",
+        "p": "GetTranzport - Ubiquitous Ride (for passengers)",
+        "d": "GetTranzport - Ubiquitous Driver (for drivers)"
+      },
+      "6": "Connect with us on our social platforms"
+    }
+  },
   "get_offer_text": "احصل على العروض",
   "header_auth_title": "يسجل",
   "header_currency_title": "عملة",

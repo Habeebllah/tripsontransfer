@@ -41,7 +41,7 @@ export default function loading() {
           </div>
 
           <div className="flex w-full items-center justify-end pt-5">
-            <div className="bg-Grey-200 h-10 w-[138px] rounded" />
+            <div className="bg-Grey-200 h-10 w-34.5 rounded" />
           </div>
         </div>
       </div>

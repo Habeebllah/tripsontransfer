@@ -90,7 +90,7 @@ export default function ChatList({
               <h3 className="font-medium">
                 {getFirstName(room.passenger_fullname ?? "")}
               </h3>
-              <p className="w-[180px] truncate text-sm text-gray-500">
+              <p className="w-45 truncate text-sm text-gray-500">
                 {room.last_message_preview?.content ?? ""}
               </p>
             </div>

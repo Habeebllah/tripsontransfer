@@ -2,84 +2,84 @@
   "about": {
     "ab_01": {
       "s": {
-        "h1": "About us",
-        "p_0": "GetTranzport.com is a world-wide long-distance ride-hiring and intercity mobility platform created to transform the global transportation landscape. Registered on August 20, 2024, GetTranzport.com was founded by Mr. Adewale Raheem with a clear mission to end the era of transportation companies dictating unfair fare prices to passengers.",
-        "p_1": "The platform introduces a revolutionary model where professional drivers set their own fare prices, and passengers instantly receive multiple quotes to choose from. This transparent pricing method is known as a private-sector-driven marketplace, where GetTranzport.com acts purely as an intermediary, ensuring fairness and balance without interfering in fare decisions.",
-        "mi_t": "Mission",
-        "mi_d": "To make long-distance travel fair, affordable, transparent, and globally accessible by giving passengers the power to choose their preferred ride prices and service providers.",
-        "vi_t": "Vision",
-        "vi_d": "To become the world’s leading long-distance ride-hiring marketplace—operating across all cities, languages, and currencies—connecting people to safe, professional, and reliable transport anywhere on Earth.",
-        "t_0w": "Why we exist",
-        "t_0d": "The platform was created to address global concerns about unfair and inflated transportation fares. Public complaints from passengers demanding transparency inspired the creation of GetTranzport.com. By enabling drivers to set competitive rates, passengers enjoy freedom of choice and an open, balanced marketplace.",
-        "w_h1": "What we offer",
+        "h1": "Kuhusu sisi",
+        "p_0": "GetTranzport.com ni jukwaa la kukodisha safari za umbali mrefu na usafiri wa ndani ya miji duniani kote lililoundwa kubadilisha mandhari ya usafiri wa kimataifa. Imeandikishwa tarehe 20 Agosti 2024, GetTranzport.com ilianzishwa na Bwana Adewale Raheem kwa dhamira wazi ya kumaliza enzi ya kampuni za usafiri zinazodiktisha bei zisizo za haki kwa abiria.",
+        "p_1": "Jukwaa linaanzisha mfano wa mapinduzi ambapo madereva wa kitaalamu wanaweka bei zao za usafiri, na abiria wanapata mara moja nukuu nyingi za kuchagua. Njia hii ya bei wazi inajulikana kama soko linaloendeshwa na sekta binafsi, ambapo GetTranzport.com inafanya kazi kama katikati tu, kuhakikisha haki na usawa bila kuingilia maamuzi ya bei.",
+        "mi_t": "Dhamira",
+        "mi_d": "Kufanya usafiri wa umbali mrefu kuwa wa haki, wa bei nafuu, wazi, na kufikiwa duniani kote kwa kuwapa abiria nguvu ya kuchagua bei zao za usafiri na watoa huduma.",
+        "vi_t": "Maono",
+        "vi_d": "Kuwa soko linaloongoza duniani la kukodisha safari za umbali mrefu—likiendesha katika miji yote, lugha, na sarafu—kuunganisha watu na usafiri salama, wa kitaalamu, na wa kuaminika popote duniani.",
+        "t_0w": "Kwa nini tunakuwepo",
+        "t_0d": "Jukwaa hili lilianzishwa ili kushughulikia wasiwasi wa kimataifa kuhusu bei zisizo za haki na za kupandishwa za usafiri. Malalamiko ya umma kutoka kwa abiria wanaohitaji uwazi yalihamasisha kuanzishwa kwa GetTranzport.com. Kwa kuwapa madereva uwezo wa kuweka viwango vya ushindani, abiria wanapata uhuru wa kuchagua na soko wazi, lililo sawa.",
+        "w_h1": "Tunachotoa",
         "wo": [
           {
-            "t": "Instant-Response Ride-Hiring",
-            "d": "Immediate driver offers for urgent trips."
+            "t": "Kukodisha Safari kwa Majibu ya Haraka",
+            "d": "Madaraja ya dereva ya papo hapo kwa safari za dharura."
           },
           {
-            "t": "Multiple Fare Quotes",
-            "d": "Passengers choose the best price offered by drivers."
+            "t": "Nukuu nyingi za Bei",
+            "d": "Abiria wanachagua bei bora inayotolewa na madereva."
           },
           {
-            "t": "Worldwide Operations",
-            "d": "Available in all cities, languages, and currencies."
+            "t": "Uendeshaji wa Kimaataifa",
+            "d": "Inapatikana katika miji yote, lugha, na sarafu."
           },
           {
-            "t": "Long-Distance & Intercity Rides",
-            "d": "City-to-city and cross-regional travel."
+            "t": "Safari za Umbali Mrefu na za Ndani ya Miji",
+            "d": "Safari kutoka mji mmoja hadi mwingine na kusafiri kati ya maeneo."
           },
           {
-            "t": "Airport Transfers",
-            "d": "Reliable pickup and drop-off worldwide."
+            "t": "Uhamisho wa Ndege",
+            "d": "Uchukuzi wa kuaminika wa kuchukua na kuacha duniani kote."
           },
           {
-            "t": "Chauffeur & Executive Services",
-            "d": "Corporate-level and VIP transportation."
+            "t": "Huduma za Chauffeur na za Wateja wa Kijamii",
+            "d": "Usafiri wa kiwango cha kampuni na wa VIP."
           },
           {
-            "t": "Shared Rides",
-            "d": "Cost-effective options through ride-sharing."
+            "t": "Safari za Kushiriki",
+            "d": "Chaguzi za gharama nafuu kupitia ushirikiano wa safari."
           },
           {
-            "t": "Delivery & Light Cargo Transport",
-            "d": "For approved goods."
+            "t": "Usafiri wa Uwasilishaji na Mizigo Nyepesi",
+            "d": "Kwa bidhaa zilizothibitishwa."
           }
         ],
         "oo": [
           {
-            "t": "Core values",
+            "t": "Thamani za Msingi",
             "l": [
-              "Transparency",
-              "Fairness",
-              "Innovation",
-              "Global Access",
-              "Safety",
-              "Professionalism",
-              "Empowerment"
+              "Uwazi",
+              "Haki",
+              "Ubunifu",
+              "Upatikanaji wa Kimataifa",
+              "Usalama",
+              "Utaalamu",
+              "Uwezeshaji"
             ]
           },
           {
-            "t": "Who we serve",
+            "t": "Tunawatumia Nani",
             "l": [
-              "Long-distance travelers",
-              "Intercity commuters",
-              "Students",
-              "Business professionals",
-              "Families",
-              "Tourists",
-              "Budget-conscious riders",
-              "Emergency travelers",
-              "Drivers seeking fair earning opportunities"
+              "Wasafiri wa umbali mrefu",
+              "Wanaosafiri kati ya miji",
+              "Wanafunzi",
+              "Wataalamu wa biashara",
+              "Familia",
+              "Watalii",
+              "Wanaosafiri kwa bajeti",
+              "Wasafiri wa dharura",
+              "Madereva wanaotafuta fursa za kupata kipato cha haki"
             ]
           },
           {
-            "t": "Global advantage",
-            "d": "GetTranzport.com operates in all cities of every country, supports every major global language, and transacts in all currencies. This makes the platform universally accessible and adaptable to passengers and drivers around the world."
+            "t": "Faida ya Kimataifa",
+            "d": "GetTranzport.com inafanya kazi katika miji yote ya kila nchi, inasaidia kila lugha kuu ya kimataifa, na inafanya biashara katika sarafu zote. Hii inafanya jukwaa kuwa la kupatikana na kubadilika kwa abiria na madereva duniani kote."
           },
           {
-            "t": "A NEW ERA OF LONG-DISTANCE MOBILITY",
-            "d": "GetTranzport.com is redefining transportation with fairness, innovation, and customer choice at its core. Your journey, your driver, your price — worldwide."
+            "t": "ENZI MPYA YA USAFIRI WA UMBALI MREFU",
+            "d": "GetTranzport.com inarejelea usafiri kwa haki, ubunifu, na uchaguzi wa mteja kama msingi wake. Safari yako, dereva wako, bei yako — duniani kote."
           }
         ]
       }
@@ -89,27 +89,27 @@
   "agent": {
     "a_0": {
       "s": {
-        "t": "Earn More with GetTranzport Agents",
-        "d_01": "Partner with us — get up to 70% commission, full support,",
-        "d_02": "and fast payouts across global markets.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "Pata Zaidi na Wakala wa GetTranzport",
+        "d_01": "Shirikiana nasi — pata hadi 70% ya tume, msaada kamili,",
+        "d_02": "na malipo ya haraka katika masoko ya kimataifa.",
+        "w_t0": "Kwa Nini GetTranzport",
+        "w_t1": "Kwa Nini Ushirikiane Nasi",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "Usafiri na Malipo ya Kitaalamu",
+            "d": "Pata viwango na ankara zilizoundwa kwa mahitaji ya shirika lako — ankara wazi, masharti ya malipo ya kubadilika."
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "Panua kwa Urahisi",
+            "d": "Iwe ni matukio ya siku moja au usafiri wa kudumu kwa wafanyakazi na wateja, tuna uwezo na mtandao wa kimataifa."
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "Huduma ya Kuaminika na ya Kitaalamu",
+            "d": "Hifadhi viwango vya juu: magari yaliyothibitishwa, madereva wa kitaalamu, na huduma inayolingana na sifa ya chapa yako."
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "Msaada wa Kipekee na Teknolojia",
+            "d": "Kuanzia usimamizi wa akaunti hadi kufuatilia safari kwa wakati halisi na zana za kuripoti — simamia usafirishaji wako kwa ufanisi na uwazi."
           }
         ]
       }
@@ -158,33 +158,93 @@
   "driver": {
     "d_0": {
       "s": {
-        "t": "Drive with GetTranzport. Maximize Your Earnings.",
-        "d_01": "Join our partner network, get bookings in your area, and",
-        "d_02": "create your own flexible schedule - all with no hidden fees.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "Endesha na GetTranzport. Ongeza Mapato Yako.",
+        "d_01": "Jiunge na mtandao wetu wa washirika, pata uhifadhi katika eneo lako, na",
+        "d_02": "unda ratiba yako ya kubadilika - yote bila ada za siri.",
+        "w_t0": "Kwa Nini GetTranzport",
+        "w_t1": "Kwa Nini Ushirikiane Nasi",
         "f": [
           {
-            "t": "Choose Your Hours",
-            "d": "Work when it suits you—day, night, weekends. Accept rides that match your own routine without minimum or maximum limits."
+            "t": "Chagua Saa Zako",
+            "d": "Fanya kazi wakati inakufaa—siku, usiku, wikendi. Kubali safari zinazolingana na ratiba yako bila mipaka ya chini au juu."
           },
           {
-            "t": "Transparent & Fair Pay",
-            "d": "We guarantee clear rates—what you see is what you earn. No surprises or phantom deductions."
+            "t": "Malipo ya Uwazi & Haki",
+            "d": "Tunaahidi viwango wazi—kile unachokiona ndicho unachopata. Hakuna mshangao au makato yasiyoonekana."
           },
           {
-            "t": "More Rides, More Income",
-            "d": "Tap into our growing user base. Receive ride requests automatically in your preferred geofenced area."
+            "t": "Safari Zaidi, Mapato Zaidi",
+            "d": "Fikia msingi wetu wa watumiaji unaokua. Pata maombi ya safari moja kwa moja katika eneo lako ulilochagua."
           },
           {
-            "t": "Tools & Support You Can Trust",
-            "d": "Access real-time trip tracking, driver ratings, local support, and a dashboard that makes managing rides easy."
+            "t": "Zana & Msaada Unaoweza Kuamini",
+            "d": "Fikia ufuatiliaji wa safari kwa wakati halisi, viwango vya madereva, msaada wa ndani, na dashibodi inayofanya usimamizi wa safari kuwa rahisi."
           }
         ]
       }
     }
   },
-  "footer": "{\n  \"footer\": {\n    \"s\": {\n      \"0\": {\n        \"t\": \"Huduma za Msingi\",\n        \"i\": [\n          \"Usafiri wa Uwanja wa Ndege\",\n          \"Usafiri wa VIP\",\n          \"Kukodisha kwa Umbali Mrefu\",\n          \"Kukodisha kutoka Jiji hadi Jiji\",\n          \"Uchukuzi wa Uwanja wa Ndege & Kuacha\",\n          \"Usafiri wa Abiria\",\n          \"Uwasilishaji wa Vitu\",\n          \"Kukodisha Basi\"\n        ]\n      },\n      \"1\": {\n        \"t\": \"Kampuni\",\n        \"i\": [\n          \"Kuhusu Sisi\",\n          \"Nchi za Uendeshaji\",\n          \"Kwa Madereva\",\n          \"Kwa Biashara\",\n          \"Kwa Wakala\"\n        ]\n      },\n      \"2\": {\n        \"t\": \"Msaada\",\n        \"i\": [\"Pata Msaada\", \"Maswali Yanayoulizwa Mara kwa Mara\", \"Mwongozo wa Dereva\", \"Mwongozo wa Abiria\"]\n      },\n      \"3\": {\n        \"t\": \"Kisheria\",\n        \"i\": [\n          \"Sera ya Faragha\",\n          \"Makala za Uendeshaji\",\n          \"Mkataba wa Huduma\",\n          \"Masharti & Masharti\",\n          \"Sera ya Kufuta Safari & Sera ya Kutokuwepo na Miongozo\"\n        ]\n      },\n      \"4\": {\n        \"t\": \"Wasiliana\",\n        \"i\": [\n          \"info@GetTranzport.com\",\n          \"support@GetTranzport.com\",\n          \"+1 812-365-1362 (Piga & SMS tu)\",\n          \"+1 431-334-2841 (Chat ya WhatsApp tu)\"\n        ]\n      },\n      \"5\": {\n        \"t\": \"Pakua programu zetu za simu:\",\n        \"p\": \"\\\"GetTranzport\\\" - Usafiri wa Kila Mahali (kwa abiria)\",\n        \"d\": \"\\\"GetTranzport\\\" - Dereva wa Kila Mahali (kwa madereva)\"\n      },\n      \"6\": \"Ungana nasi kwenye majukwaa yetu ya kijamii\"\n    }\n  }\n}",
+  "footer": {
+    "s": {
+      "0": {
+        "t": "Core Services",
+        "i": [
+          "Airport Transfer",
+          "VIP Transfer",
+          "Long Distance Ride-Hire",
+          "City-to-City Ride-Hire",
+          "Airport Pick-Up & Drop-Off",
+          "Passenger Transfer",
+          "Item Delivery",
+          "Bus Rental"
+        ]
+      },
+      "1": {
+        "t": "Company",
+        "i": [
+          "About Us",
+          "Countries of operations",
+          "For Drivers",
+          "For business",
+          "For Agents"
+        ]
+      },
+      "2": {
+        "t": "Support",
+        "i": [
+          "Get Help",
+          "FAQS",
+          "Driver Manual",
+          "Passenger Manual"
+        ]
+      },
+      "3": {
+        "t": "Legal",
+        "i": [
+          "Privacy Policy",
+          "Operations Articles",
+          "Service Agreement",
+          "Terms & Conditions",
+          "Ride Cancellation & No-Show Policy with Guidelines"
+        ]
+      },
+      "4": {
+        "t": "Contact",
+        "i": [
+          "info@GetTranzport.com",
+          "support@GetTranzport.com",
+          "+1 812-365-1362 (Call & SMS only)",
+          "+1 431-334-2841 (WhatsApp chat only)"
+        ]
+      },
+      "5": {
+        "t": "Download our mobile apps:",
+        "p": "GetTranzport - Ubiquitous Ride (for passengers)",
+        "d": "GetTranzport - Ubiquitous Driver (for drivers)"
+      },
+      "6": "Connect with us on our social platforms"
+    }
+  },
   "get_offer_text": "Pata Ofa",
   "header_auth_title": "Jisajili",
   "header_currency_title": "Sarafu",
@@ -198,131 +258,131 @@
   "landing_page": {
     "hero": {
       "s": {
-        "h01": "Ride/Km",
-        "h02": "Ride/Hr",
-        "h03": "Delivery/Kg",
-        "h04": "Please select a valid service tab.",
-        "rft_01": "From",
-        "rt_02": "To",
-        "rfplt_03": "Address, airport, hotel",
-        "rpu_01": "Pick Up",
-        "irt_12": "Instant Ride",
-        "ret_02": "Ride ends",
-        "t1_0": "Add Return",
-        "ta_01": "Adult",
-        "tk_02": "Kids",
-        "tl_01": "Luggage",
-        "tk_001": "Infant carrier",
-        "tkd_001": "Up to 10 kg, 6 months",
-        "tk_002": "Convertible seat",
-        "tkd_002": "9-10 kg, 0-7 years",
-        "tk_003": "Booster seat",
-        "tkd_003": "22-36 kg, 6-12 years",
-        "gt__10": "Get Offers",
-        "gd__10": "Done",
-        "hr_01": "End at another location",
-        "hrw_01": "When to pick up",
-        "hrd_01": "for 1hour",
-        "hrd_02": "for 2hours",
-        "hrd_03": "for 3hours",
-        "hrd_04": "for 4hours",
-        "hrd_05": "for 5hours",
-        "dl_01": "Instant Delivery",
-        "dl_pt_01": "Package Type",
-        "dl_com_01": "Comment",
-        "dl_com_01_pl": "Select",
-        "dl_com_01_dp": "Please specify weight, dimensions and contents of your deliv...",
-        "dt_01": "Food",
-        "dt_02": "Groceries",
-        "dt_03": "Documents",
+        "h01": "Safari/Km",
+        "h02": "Safari/Saa",
+        "h03": "Uwasilishaji/Kg",
+        "h04": "Tafadhali chagua kichupo halali cha huduma.",
+        "rft_01": "Kutoka",
+        "rt_02": "Kwenda",
+        "rfplt_03": "Anwani, uwanja wa ndege, hoteli",
+        "rpu_01": "Chukua",
+        "irt_12": "Safari ya Haraka",
+        "ret_02": "Safari inaisha",
+        "t1_0": "Ongeza Kurudi",
+        "ta_01": "Mtu mzima",
+        "tk_02": "Watoto",
+        "tl_01": "Mizigo",
+        "tk_001": "Mwanakondoo",
+        "tkd_001": "Hadi kilo 10, miezi 6",
+        "tk_002": "Kiti kinachoweza kubadilishwa",
+        "tkd_002": "Kilo 9-10, miaka 0-7",
+        "tk_003": "Kiti cha kuongeza",
+        "tkd_003": "Kilo 22-36, miaka 6-12",
+        "gt__10": "Pata Ofa",
+        "gd__10": "Imekamilika",
+        "hr_01": "Maliza katika eneo lingine",
+        "hrw_01": "Wakati wa kuchukua",
+        "hrd_01": "kwa saa 1",
+        "hrd_02": "kwa saa 2",
+        "hrd_03": "kwa saa 3",
+        "hrd_04": "kwa saa 4",
+        "hrd_05": "kwa saa 5",
+        "dl_01": "Uwasilishaji wa Haraka",
+        "dl_pt_01": "Aina ya Kifurushi",
+        "dl_com_01": "Maoni",
+        "dl_com_01_pl": "Chagua",
+        "dl_com_01_dp": "Tafadhali eleza uzito, vipimo na maudhui ya uwasilishaji wako...",
+        "dt_01": "Chakula",
+        "dt_02": "Vyakula vya nyumbani",
+        "dt_03": "Hati",
         "dt_04": "Electronics",
-        "dt_05": "Clothing & Accessories",
-        "dt_06": "Medicines / Pharmacy",
-        "dt_07": "Fragile Items",
-        "dt_08": "Small Parcel",
-        "dt_09": "Medium Parcel",
-        "dt_10": "Large Parcel",
-        "dt_11": "Furniture / Bulky Item",
-        "dt_12": "Flowers & Gifts",
-        "dt_13": "Pet Supplies",
-        "dt_14": "Personal Items",
-        "dt_15": "Stationery / Office Supplies"
+        "dt_05": "Mavazi na Vifaa",
+        "dt_06": "Dawa / Duka la Dawa",
+        "dt_07": "Vitu vya Kudarurika",
+        "dt_08": "Kifurushi Kidogo",
+        "dt_09": "Kifurushi Kati",
+        "dt_10": "Kifurushi Kubwa",
+        "dt_11": "Samani / Kitu Kikubwa",
+        "dt_12": "Maua na Zawadi",
+        "dt_13": "Vifaa vya Wanyama",
+        "dt_14": "Vitu vya Kibinafsi",
+        "dt_15": "Vifaa vya Ofisi / Vifaa vya Ofisi"
       }
     },
     "w_1": {
       "s": {
-        "h01": "Travel Made Simple & Reliable",
-        "h06": "Why GetTranzport",
-        "p_01": "At GetTranzport.com, our mission is to redefine long-distance travel by making every journey easier, safer, and more transparent for both passengers and drivers. We operate in all cities and all countries of the world — speaking every language and transacting in every currency — to give you a reliable ride-hiring experience anywhere you go.",
-        "ct_1": "Reliable Every Time",
-        "cd_1": "We ensure timely pickups and smooth rides, so you never worry about delays or missed appointments.",
-        "ct_2": "Transparent Pricing",
-        "cd_2": "No hidden costs or surprise fees — get clear, upfront fares you can trust before you book.",
-        "ct_3": "Comfort & Choice",
-        "cd_3": "From economy cars to luxury vans, choose the ride that fits your style, group size, or occasion.",
-        "ct_4": "Safety First Always",
-        "cd_4": "All drivers are verified professionals, vehicles well-maintained, and your journey secured with strict safety standards."
+        "h01": "Safari Iliyofanywa Rahisi na Iliyotegemewa",
+        "h06": "Kwa Nini GetTranzport",
+        "p_01": "Katika GetTranzport.com, dhamira yetu ni kubadilisha safari za umbali mrefu kwa kufanya kila safari iwe rahisi, salama, na wazi kwa abiria na madereva. Tunafanya kazi katika miji yote na nchi zote za ulimwengu — tukizungumza kila lugha na kufanya biashara kwa kila sarafu — ili kukupa uzoefu wa kuajiri safari unaotegemea popote unapoenda.",
+        "ct_1": "Inategemewa Kila Wakati",
+        "cd_1": "Tunahakikisha kuchukuliwa kwa wakati na safari laini, hivyo huwezi kuwa na wasiwasi kuhusu kuchelewa au kukosa miadi.",
+        "ct_2": "Bei Zenye Uwazi",
+        "cd_2": "Hakuna gharama zilizofichwa au ada za kushangaza — pata bei wazi, za mbele unazoweza kuamini kabla ya kuhifadhi.",
+        "ct_3": "Faraja na Chaguo",
+        "cd_3": "Kutoka magari ya kiuchumi hadi magari ya kifahari, chagua safari inayofaa mtindo wako, ukubwa wa kikundi, au tukio.",
+        "ct_4": "Usalama Kwanza Kila Wakati",
+        "cd_4": "Madereva wote ni wataalamu waliothibitishwa, magari yanatunzwa vizuri, na safari yako inalindwa kwa viwango vya usalama vya juu."
       }
     },
     "ov_2": {
       "s": {
-        "t_01": "Our fleet of vehicle types",
-        "v_01": "Economy",
-        "v_02": "Comfort",
-        "v_03": "Business",
-        "v_04": "Premium",
+        "t_01": "Kikosi chetu cha aina za magari",
+        "v_01": "Kiuchumi",
+        "v_02": "Faraja",
+        "v_03": "Biashara",
+        "v_04": "Kiwango cha Juu",
         "v_05": "VIP",
         "v_06": "SUV",
         "v_07": "Van",
         "v_08": "Minibus",
-        "v_09": "Bus",
-        "v_10": "Delivery"
+        "v_09": "Basi",
+        "v_10": "Uwasilishaji"
       }
     },
     "u_03": {
       "s": {
-        "h01": "Who uses GetTranzport",
-        "u_01": "As Carrier",
-        "ud_01": "A GetTranzport carrier is an independent transportation company or driver who partners with the GetTranzport.com online marketplace to offer their services for private transfers, long-distance trips, airport pick-up & drop-off services, and chauffeured rides. GetTranzport acts as an intermediary, connecting passengers with these carriers who provide a range of vehicles, from economy to premium classes of vehicles, and set their own prices. Passengers can view each carrier's profiles, driver's vehicle's photo, and driver's ratings before booking to find a suitable and safe ride according to his/her budget.",
-        "u_02": "As Driver",
-        "ud_02": "A GetTranzport driver is an independent contractor who uses the GetTranzport app to find and complete Passenger's transport requests, which are booked instantly or in advance. <br> Drivers can register through the app or website to receive ride requests, bid on them, and choose which ones to accept to maximize earnings on weekly basis. Drivers are responsible for their own vehicle maintenance and must adhere to GetTranzport's safety guidelines on professionalism and compliance to maintain their rating and avoid penalties.",
-        "u_03": "As Passenger",
-        "ud_03": "A GetTranzport passenger is a customer who uses the GetTranzport.com online marketplace to book private transfers, long-distance trips, airport pick-up & drop-off services, chauffeur-driven rides. <br> These passengers can book various services, such as airport transfers, city rides, or longer intercity journeys, and can view vehicle details, photos, and driver ratings before booking. The platform also allows for features like live location sharing & messaging with the driver and customer support.",
-        "u_04": "As Business Agent",
-        "ud_04": "A GetTranzport business agent is a term that can refer to a driver or transportation company that is partnered with GetTranzport.com, a global online marketplace for passenger trip transfers and chauffeured car rentals. <br> These agents act as the service providers, connecting with passengers through the platform to offer their vehicles and services for airport transfers, hourly car rentals, and other transportation needs. The platform connects them with passengers who can then book rides at competitive prices."
+        "h01": "Nani anatumia GetTranzport",
+        "u_01": "Kama Mtoaji",
+        "ud_01": "Mtoaji wa GetTranzport ni kampuni huru ya usafiri au dereva anayeshirikiana na soko la mtandaoni la GetTranzport.com kutoa huduma zao za usafiri wa kibinafsi, safari za umbali mrefu, huduma za kuchukua na kuacha uwanja wa ndege, na safari za nauli. GetTranzport inafanya kazi kama kiungo, ikiwakutanisha abiria na hawa watoa huduma wanaotoa aina mbalimbali za magari, kutoka kwa magari ya kiuchumi hadi madaraja ya juu ya magari, na kuweka bei zao wenyewe. Abiria wanaweza kuona wasifu wa kila mtoaji, picha ya gari la dereva, na viwango vya dereva kabla ya kuhifadhi ili kupata safari inayofaa na salama kulingana na bajeti yake.",
+        "u_02": "Kama Dereva",
+        "ud_02": "Dereva wa GetTranzport ni mkataba huru anayatumia programu ya GetTranzport kupata na kukamilisha maombi ya usafiri wa Abiria, ambayo yanahifadhiwa mara moja au mapema. <br> Madereva wanaweza kujiandikisha kupitia programu au tovuti ili kupokea maombi ya safari, kuwasilisha zabuni juu yao, na kuchagua ni zipi za kukubali ili kuongeza mapato kila wiki. Madereva wanawajibika kwa matengenezo ya magari yao wenyewe na lazima wafuate miongozo ya usalama ya GetTranzport kuhusu taaluma na kufuata ili kudumisha kiwango chao na kuepuka adhabu.",
+        "u_03": "Kama Abiria",
+        "ud_03": "Abiria wa GetTranzport ni mteja anayatumia soko la mtandaoni la GetTranzport.com kuhifadhi usafiri wa kibinafsi, safari za umbali mrefu, huduma za kuchukua na kuacha uwanja wa ndege, safari zinazodhaminiwa na dereva. <br> Abiria hawa wanaweza kuhifadhi huduma mbalimbali, kama vile usafiri wa uwanja wa ndege, safari za jiji, au safari ndefu za kati ya miji, na wanaweza kuona maelezo ya gari, picha, na viwango vya dereva kabla ya kuhifadhi. Jukwaa pia linaruhusu vipengele kama vile kushiriki eneo la moja kwa moja na ujumbe na dereva na huduma kwa wateja.",
+        "u_04": "Kama Wakala wa Biashara",
+        "ud_04": "Wakala wa biashara wa GetTranzport ni neno ambalo linaweza kumaanisha dereva au kampuni ya usafiri ambayo imeunganishwa na GetTranzport.com, soko la mtandaoni la kimataifa kwa usafiri wa abiria na kukodisha magari yanayodhaminiwa. <br> Wakala hawa hufanya kazi kama watoa huduma, wakijihusisha na abiria kupitia jukwaa ili kutoa magari yao na huduma kwa usafiri wa uwanja wa ndege, kukodisha magari kwa saa, na mahitaji mengine ya usafiri. Jukwaa linawachanganya na abiria ambao wanaweza kuhifadhi safari kwa bei za ushindani."
       }
     },
     "r_04": {
       "s": {
-        "t_01": "Enter your route and select car",
-        "t_02": "Complete booking form",
-        "t_03": "Meet your driver",
-        "td_01": "Enter all the required data in the search field and then choose the desired vehicle.",
-        "td_02": "Enter the details of the lead passenger, add extras if you wish. Proceed to payment and receive your voucher.",
-        "td_03": "You will receive your driver's details 6 hours prior to pickup and he will be waiting for you on-site with a Name Sign."
+        "t_01": "Ingiza njia yako na chagua gari",
+        "t_02": "Kamilisha fomu ya kuhifadhi",
+        "t_03": "Kutana na dereva wako",
+        "td_01": "Ingiza data zote zinazohitajika katika uwanja wa utafutaji na kisha chagua gari unalotaka.",
+        "td_02": "Ingiza maelezo ya abiria mkuu, ongeza ziada ikiwa unataka. Endelea na malipo na upokee vocha yako.",
+        "td_03": "Utapokea maelezo ya dereva wako masaa 6 kabla ya kuchukuliwa na atakuwa akikusubiri kwenye eneo hilo akiwa na Kichapo cha Jina."
       }
     },
     "t_05": {
       "s": {
-        "t_h_t_01": "Stories From the Road",
-        "t_h_t_06": "Testimonies"
+        "t_h_t_01": "Hadithi Kutoka Barabarani",
+        "t_h_t_06": "Ushuhuda"
       }
     },
     "f_06": {
       "s": {
-        "h06": "common questions",
-        "h01": "Frequently asked questions",
-        "hp1": "Help desk",
-        "lv1": "LIVE CHAT",
-        "lv_d1": "Contact with customer services.",
-        "q_01": "How do I book a transfer?",
-        "a_01": "Simply enter your pickup and drop-off details, select your vehicle type, review the fare, and confirm your booking in minutes.",
-        "q_02": "Are prices fixed or subject to change?",
-        "a_02": "All prices shown are upfront and fixed. There are no hidden charges — what you see is what you pay.",
-        "q_03": "Can I modify or cancel my booking?",
-        "a_03": "Yes. You can easily modify or cancel a booking through your account dashboard. Cancellation policies may vary by trip type.",
-        "q_04": "How are drivers selected?",
-        "a_04": "All drivers are verified professionals with valid licenses and well-maintained vehicles to ensure safety, reliability, and comfort."
+        "h06": "maswali ya kawaida",
+        "h01": "Maswali yanayoulizwa mara kwa mara",
+        "hp1": "Kituo cha msaada",
+        "lv1": "MAWASILIANO YA MOJA KWA MOJA",
+        "lv_d1": "Wasiliana na huduma kwa wateja.",
+        "q_01": "Ninavyoweza kuhifadhi usafiri?",
+        "a_01": "Ingiza tu maelezo yako ya kuchukua na kuacha, chagua aina ya gari, angalia bei, na thibitisha uhifadhi wako kwa dakika chache.",
+        "q_02": "Je, bei ni za kudumu au zinaweza kubadilika?",
+        "a_02": "Bei zote zilizonyeshwa ni wazi na za kudumu. Hakuna ada zilizofichwa — kile unachokiona ndicho unacholipa.",
+        "q_03": "Naweza kubadilisha au kufuta uhifadhi wangu?",
+        "a_03": "Ndio. Unaweza kwa urahisi kubadilisha au kufuta uhifadhi kupitia dashibodi yako ya akaunti. Sera za kufuta zinaweza kutofautiana kulingana na aina ya safari.",
+        "q_04": "Madereva wanachaguliwa vipi?",
+        "a_04": "Madereva wote ni wataalamu waliothibitishwa wenye leseni halali na magari yanayotunzwa vizuri ili kuhakikisha usalama, kutegemewa, na faraja."
       }
     }
   },
@@ -373,111 +433,111 @@
   "operation": {
     "des_01": {
       "s": {
-        "ht_1": "Explore",
-        "ht_2": "Where We",
-        "ht_3": "Serve You Best",
-        "p_0": "Check popular routes, fares & travel times — discover your",
-        "p_1": "next seamless transfer experience.",
-        "ga_1": "Get The App",
-        "oa_1": "or",
-        "su_2": "Sign up",
-        "wt_01": "Why GetTranzport",
-        "wp_01": "Our Extensive Coverage",
-        "dis_01": "DISCLAIMER:",
-        "dis_c_02": "GetTranzport, together with its mobile app, operates as a booking platform that connects passengers with independent transport service providers. All transportation services are delivered directly by these providers to clients and are independent of the GetTranzport platform. GetTranzport does not control or dictate the terms and conditions under which transport services are offered. Our role is solely that of an intermediary — facilitating the booking process, not delivering the transport services themselves.",
-        "q_01": "How often do I get paid?",
-        "a_01": "Payments are processed weekly (or more often, depending on region) once your earnings reach a minimum threshold.",
-        "q_02": "Is there a loyalty or bonus plan?",
-        "a_02": "Yes — agents who reach performance milestones unlock higher commission rates and bonuses.",
-        "q_03": "Can I promote multiple vehicle types?",
-        "a_03": "Absolutely. You can refer rides across all vehicle classes available in your region.",
-        "q_04": "What support do I get?",
-        "a_04": "You’ll have access to multilingual support, training resources, and a dedicated partner manager."
+        "ht_1": "Chunguza",
+        "ht_2": "Mahali Tunap",
+        "ht_3": "Kuhudumia Bora",
+        "p_0": "Angalia njia maarufu, nauli & wakati wa kusafiri — gundua",
+        "p_1": "uzoefu wako wa uhamisho usio na mshono.",
+        "ga_1": "Pata Programu",
+        "oa_1": "au",
+        "su_2": "Jisajili",
+        "wt_01": "Kwa Nini GetTranzport",
+        "wp_01": "Kufunika Kwetu Kukuwa Kote",
+        "dis_01": "KUTANGULIZI:",
+        "dis_c_02": "GetTranzport, pamoja na programu yake ya simu, inafanya kazi kama jukwaa la kuhifadhi linalounganisha abiria na watoa huduma za usafiri huru. Huduma zote za usafiri zinatolewa moja kwa moja na watoa huduma hawa kwa wateja na hazihusiani na jukwaa la GetTranzport. GetTranzport haili na wala haisimami masharti na hali ambazo huduma za usafiri zinatolewa. Jukumu letu ni la kati tu — kuwezesha mchakato wa uhifadhi, si kutoa huduma za usafiri wenyewe.",
+        "q_01": "Ninapata malipo mara ngapi?",
+        "a_01": "Malipo yanashughulikiwa kila wiki (au mara nyingi zaidi, kulingana na eneo) mara tu mapato yako yanapofikia kiwango cha chini.",
+        "q_02": "Je, kuna mpango wa uaminifu au bonasi?",
+        "a_02": "Ndio — mawakala wanaofikia vigezo vya utendaji wanafungua viwango vya juu vya tume na bonasi.",
+        "q_03": "Naweza kutangaza aina nyingi za magari?",
+        "a_03": "Hakika. Unaweza kuelekeza safari katika madaraja yote ya magari yanayopatikana katika eneo lako.",
+        "q_04": "Ninaweza kupata msaada gani?",
+        "a_04": "Utakuwa na ufikiaji wa msaada wa lugha nyingi, rasilimali za mafunzo, na meneja wa washirika aliyejitolea."
       }
     }
   },
   "others": {
     "c_01n": {
       "s": {
-        "t": "GetTranzport is now operational on the web. Passengers can book rides and drivers can register while our apps await final approval.",
-        "ucl_01": "Use Current Location"
+        "t": "GetTranzport sasa inafanya kazi kwenye wavuti. Abiria wanaweza kuhifadhi safari na madereva wanaweza kujiandikisha wakati programu zetu zinangojea idhini ya mwisho.",
+        "ucl_01": "Tumia Mahali Pako Papo Hapo"
       }
     },
     "ci_01": {
       "s": {
-        "t": "Using this site you accept our",
-        "cp_0": "Cookies Policy",
-        "ct_1": "Contact"
+        "t": "Kwa kutumia tovuti hii unakubali",
+        "cp_0": "Sera ya Kuki",
+        "ct_1": "Wasiliana"
       }
     },
     "i_n0": {
       "s": {
-        "t_0": "Airport Transfer",
-        "td_0": "GetTranzport.com provides seamless airport transportation across the world. Our service ensures smooth, stress-free movement between airports and destinations with real-time flight monitoring, experienced drivers, and fully transparent pricing.",
+        "t_0": "Uhamisho wa Uwanja wa Ndege",
+        "td_0": "GetTranzport.com inatoa usafiri wa uwanja wa ndege bila mshono duniani kote. Huduma yetu inahakikisha mwendo laini, usio na msongo kati ya viwanja vya ndege na maeneo ya mwisho huku ikifuatilia ndege kwa wakati halisi, madereva wenye uzoefu, na bei wazi kabisa.",
         "td_f0": [
-          "Real-time flight tracking",
-          "On-time pickup and drop-off",
-          "Professional, airport-trained drivers",
-          "Upfront pricing with no hidden fees",
-          "Suitable for international travelers."
+          "Ufuatiliaji wa ndege kwa wakati halisi",
+          "Uchukuzi wa wakati muafaka na kuacha",
+          "Madereva wenye taaluma, waliotreniwa uwanjani",
+          "Bei za mbele bila ada zilizofichwa",
+          "Inafaa kwa wasafiri wa kimataifa."
         ],
-        "t_1": "VIP Transfer",
-        "td_1": "Our VIP Transfer service offers premium, private, and luxury mobility for executives, celebrities, diplomats, and high-profile individuals.",
+        "t_1": "Uhamisho wa VIP",
+        "td_1": "Huduma yetu ya Uhamisho wa VIP inatoa usafiri wa hali ya juu, wa kibinafsi, na wa kifahari kwa wakurugenzi, maarufu, mabalozi, na watu wenye hadhi kubwa.",
         "td_f1": [
-          "Luxury vehicles (Premium sedans, SUVs, executive cars)",
-          "Discreet, professional drivers",
-          "Priority handling and swift movement",
-          "Comfortable and secure travel",
-          "Ideal for corporate events, business travel, and high-status guests."
+          "Magari ya kifahari (Sedani za hali ya juu, SUVs, magari ya wakurugenzi)",
+          "Madereva wa kitaalamu, wasio na kelele",
+          "Kushughulikia kwa kipaumbele na mwendo wa haraka",
+          "Safari za faraja na salama",
+          "Inafaa kwa matukio ya kampuni, safari za biashara, na wageni wa hadhi kubwa."
         ],
-        "t_2": "Long-Distance Ride-Hire",
-        "td_2": "Designed for intercity, interstate, and cross-country travel. Passengers choose from multiple driver offers, allowing personalized comfort and transparent long-distance pricing.",
+        "t_2": "Kukodisha Safari za Mbali",
+        "td_2": "Imepangwa kwa usafiri wa kati ya miji, kati ya majimbo, na nchi. Abiria wanachagua kutoka kwa ofa nyingi za madereva, wakiruhusu faraja ya kibinafsi na bei wazi za umbali mrefu.",
         "td_f2": [
-          "Transparent driver-submitted fares",
-          "Comfortable vehicles suitable for long trips",
-          "Freedom to choose preferred driver and price",
-          "Ideal for business, relocation, or personal long-distance journeys."
+          "Bei wazi zilizowasilishwa na madereva",
+          "Magari ya faraja yanayofaa kwa safari ndefu",
+          "Uhuru wa kuchagua dereva na bei unayopendelea",
+          "Inafaa kwa biashara, uhamisho, au safari za kibinafsi za umbali mrefu."
         ],
-        "t_3": "City-to-City Ride-Hire",
-        "td_3": "Reliable transportation between cities within the same country. This service gives passengers flexibility, comfort, and full control over travel schedule—unlike fixed bus or flight times.",
+        "t_3": "Kukodisha Safari za Jiji hadi Jiji",
+        "td_3": "Usafiri wa kuaminika kati ya miji ndani ya nchi moja. Huduma hii inawapa abiria uhuru, faraja, na udhibiti kamili juu ya ratiba ya safari—kinyume na nyakati za basi au ndege zilizowekwa.",
         "td_f3": [
-          "Work and business travel",
-          "Visiting family or friends",
-          "Medical appointments",
-          "Shopping trips."
+          "Safari za kazi na biashara",
+          "Kutembelea familia au marafiki",
+          "Mikutano ya matibabu",
+          "Safari za ununuzi."
         ],
-        "t_4": "Airport Pick-Up & Drop-Off",
-        "td_4": "Door-to-door airport mobility service guaranteeing timely arrival and ease of movement. Drivers pick passengers from any location and drop them directly at their departure terminal.",
+        "t_4": "Uchukuzi wa Uwanja wa Ndege & Kuacha",
+        "td_4": "Huduma ya usafiri wa uwanja wa ndege kutoka mlango hadi mlango inahakikisha kuwasili kwa wakati na urahisi wa mwendo. Madereva wanachukua abiria kutoka eneo lolote na kuwacha moja kwa moja kwenye terminal yao ya kuondoka.",
         "td_f4": [
-          "Immediate pickup from home, hotel, or office",
-          "Direct terminal drop-off",
-          "Real-time driver tracking",
-          "Multiple vehicle options for individuals and groups."
+          "Uchukuzi wa papo hapo kutoka nyumbani, hoteli, au ofisi",
+          "Kuacha moja kwa moja kwenye terminal",
+          "Ufuatiliaji wa dereva kwa wakati halisi",
+          "Chaguzi nyingi za magari kwa watu binafsi na vikundi."
         ],
-        "t_5": "Passenger Transfer",
-        "td_5": "Our general passenger mobility service for everyday transport needs or special private trips. Highly flexible and suitable for short, medium, or long-distance travel.",
+        "t_5": "Uhamisho wa Abiria",
+        "td_5": "Huduma yetu ya usafiri wa abiria kwa mahitaji ya usafiri ya kila siku au safari maalum za kibinafsi. Inafaa sana na inafaa kwa safari fupi, za kati, au ndefu.",
         "td_f5": [
-          "Vetted professional drivers",
-          "Multiple vehicle categories",
-          "Safe and reliable point-to-point travel",
-          "Ideal for personal, family, or corporate use"
+          "Madereva wa kitaalamu waliochunguzwa",
+          "Kategoria nyingi za magari",
+          "Usafiri salama na wa kuaminika kutoka sehemu hadi sehemu",
+          "Inafaa kwa matumizi ya kibinafsi, familia, au kampuni"
         ],
-        "t_6": "Item Delivery",
-        "td_6": "Secure transportation of parcels, documents, fragile goods, personal items, and business materials. Suitable for both short and long-distance delivery.",
+        "t_6": "Uwasilishaji wa Vitu",
+        "td_6": "Usafiri salama wa vifurushi, nyaraka, bidhaa nyepesi, vitu vya kibinafsi, na vifaa vya biashara. Inafaa kwa uwasilishaji wa umbali mfupi na mrefu.",
         "td_f6": [
-          "Secure and safe handling",
-          "Real-time tracking",
-          "Fast door-to-door delivery",
-          "Ideal for urgent or same-day transport"
+          "Kushughulikia salama na salama",
+          "Ufuatiliaji wa wakati halisi",
+          "Uwasilishaji wa haraka kutoka mlango hadi mlango",
+          "Inafaa kwa usafiri wa dharura au wa siku hiyo hiyo"
         ],
-        "t_7": "Bus Rental",
-        "td_7": "Large-capacity transportation service for events, tours, schools, weddings, and corporate gatherings. Available in multiple seating capacities depending on region.",
+        "t_7": "Kukodisha Basi",
+        "td_7": "Huduma ya usafiri wa uwezo mkubwa kwa matukio, ziara, shule, harusi, na mikutano ya kampuni. Inapatikana kwa uwezo tofauti wa viti kulingana na eneo.",
         "td_f7": [
-          "Tourist groups",
-          "Event attendees",
-          "Corporate teams",
-          "School outings",
-          "Large families"
+          "Vikundi vya watalii",
+          "Wanaohudhuria matukio",
+          "Timu za kampuni",
+          "Safari za shule",
+          "Familia kubwa"
         ]
       }
     }

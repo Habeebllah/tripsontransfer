@@ -1,0 +1,56 @@
+{
+  "s": {
+    "0": {
+      "t": "Core Services",
+      "i": [
+        "Airport Transfer",
+        "VIP Transfer",
+        "Long Distance Ride-Hire",
+        "City-to-City Ride-Hire",
+        "Airport Pick-Up & Drop-Off",
+        "Passenger Transfer",
+        "Item Delivery",
+        "Bus Rental"
+      ]
+    },
+    "1": {
+      "t": "Company",
+      "i": [
+        "About Us",
+        "Countries of operations",
+        "For Drivers",
+        "For business",
+        "For Agents"
+      ]
+    },
+    "2": {
+      "t": "Support",
+      "i": ["Get Help", "FAQS", "Driver Manual", "Passenger Manual"]
+    },
+    "3": {
+      "t": "Legal",
+      "i": [
+        "Privacy Policy",
+        "Operations Articles",
+        "Service Agreement",
+        "Terms & Conditions",
+        "Ride Cancellation & No-Show Policy with Guidelines"
+      ]
+    },
+    "4": {
+      "t": "Contact",
+      "i": [
+        "info@GetTranzport.com",
+        "support@GetTranzport.com",
+        "+1 812-365-1362 (Call & SMS only)",
+        "+1 431-334-2841 (WhatsApp chat only)"
+      ]
+    },
+    "5": {
+      "t": "Download our mobile apps:",
+      "p": "GetTranzport - Ubiquitous Ride (for passengers)",
+      "d": "GetTranzport - Ubiquitous Driver (for drivers)"
+    },
+    "6": "Connect with us on our social platforms"
+  }
+}

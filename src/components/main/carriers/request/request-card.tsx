@@ -89,15 +89,15 @@ const RequestCard: React.FC<{
           {dropoff_time && dropoff_time.length > 0 ? (
             <div className="flex-start gap-3">
               <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
-                <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
+                <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-1.75" />
               </div>
               <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
-                <DownIcon className="text-Aqua-300 absolute -top-2 -left-[7px] rotate-180" />
+                <DownIcon className="text-Aqua-300 absolute -top-2 -left-1.75 rotate-180" />
               </div>
             </div>
           ) : (
             <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
-              <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
+              <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-1.75" />
             </div>
           )}
           <div className="flex-center size-6 rounded-full bg-[#bf2424] text-xs font-bold text-white">

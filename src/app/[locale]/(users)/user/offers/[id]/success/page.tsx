@@ -82,7 +82,7 @@ export default async function page({
               A confirmation email has been sent to your email address
             </p>
           </div>
-          <div className="border-Grey-50 w-full max-w-[720px] rounded-lg border">
+          <div className="border-Grey-50 w-full max-w-180 rounded-lg border">
             <div className="flex-between border-Grey-100 w-full border-b px-4 py-3">
               <span className="text-sm font-normal sm:text-base">
                 Book id: <strong>{data.book_id}</strong>
@@ -157,7 +157,7 @@ export default async function page({
                   <span className="text-Grey-600 text-sm font-normal md:text-base">
                     Transaction ID
                   </span>
-                  <span className="max-w-[100px] truncate text-end text-sm font-medium md:max-w-fit md:text-base">
+                  <span className="max-w-25 truncate text-end text-sm font-medium md:max-w-fit md:text-base">
                     {paymentData.id ?? session_id}
                   </span>
                 </div>
@@ -172,7 +172,7 @@ export default async function page({
               </div>
             </div>
           </div>
-          <BaseButton href="/user/my-orders" className="max-w-[720px]">
+          <BaseButton href="/user/my-orders" className="max-w-180">
             Done
           </BaseButton>
         </div>

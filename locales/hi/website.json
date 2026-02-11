@@ -122,35 +122,35 @@
   "business": {
     "b_0": {
       "s": {
-        "t": "Seamless Transport Solutions for Your Business",
-        "d_01": "Corporate travel simplified — reliable transfers, custom",
-        "d_02": "pricing, and dedicated support.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "आपके व्यवसाय के लिए निर्बाध परिवहन समाधान",
+        "d_01": "कॉर्पोरेट यात्रा को सरल बनाया गया - विश्वसनीय स्थानांतरण, अनुकूलित",
+        "d_02": "मूल्य निर्धारण और समर्पित समर्थन।",
+        "w_t0": "GetTranzport क्यों चुनें",
+        "w_t1": "हमारे साथ साझेदारी क्यों करें",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "अनुकूलित यात्रा और बिलिंग",
+            "d": "अपने संगठन की आवश्यकताओं के लिए डिज़ाइन की गई दरें और बिलिंग प्राप्त करें - स्पष्ट बिलिंग, लचीली भुगतान शर्तें।"
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "आसानी से विस्तार करें",
+            "d": "चाहे यह एक दिवसीय कार्यक्रम हो या कर्मचारियों और ग्राहकों के लिए निरंतर परिवहन, हमारे पास वैश्विक स्तर पर क्षमता और नेटवर्क है।"
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "विश्वसनीय और प्रीमियम सेवा",
+            "d": "उच्च मानकों को बनाए रखें: सत्यापित वाहन, पेशेवर ड्राइवर और आपके ब्रांड की प्रतिष्ठा के अनुरूप सेवा।"
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "समर्पित सहायता और प्रौद्योगिकी",
+            "d": "खाता प्रबंधन से लेकर रीयल-टाइम राइड ट्रैकिंग और रिपोर्टिंग टूल तक — अपने स्थानांतरणों को कुशलतापूर्वक और पारदर्शी रूप से प्रबंधित करें।"
           }
         ],
-        "q_01": "Can I set up payments on invoice?",
-        "a_01": "Yes — for approved business partners, we offer monthly invoicing or scheduled billing as needed.",
-        "q_02": "What if I need multiple transfers at once?",
-        "a_02": "We support bulk bookings and recurring reservations, ideal for corporate shuttles, events, or airport transfers.",
-        "q_03": "Are there volume discounts or special rates?",
-        "a_03": "Absolutely — the more you travel, the better the pricing. Custom rates are possible based on partnership scale."
+        "q_01": "क्या मैं इनवॉइस पर भुगतान सेट कर सकता हूँ?",
+        "a_01": "हाँ — अनुमोदित व्यावसायिक भागीदारों के लिए, हम आवश्यकतानुसार मासिक इनवॉइसिंग या निर्धारित बिलिंग की सुविधा प्रदान करते हैं।",
+        "q_02": "अगर मुझे एक साथ कई स्थानांतरणों की आवश्यकता हो तो क्या होगा?",
+        "a_02": "हम बल्क बुकिंग और आवर्ती आरक्षण का समर्थन करते हैं, जो कॉर्पोरेट शटल, कार्यक्रमों या हवाई अड्डे के स्थानांतरणों के लिए आदर्श है।",
+        "q_03": "क्या वॉल्यूम छूट या विशेष दरें हैं?",
+        "a_03": "बिल्कुल — आप जितना अधिक यात्रा करेंगे, मूल्य निर्धारण उतना ही बेहतर होगा। साझेदारी के पैमाने के आधार पर अनुकूलित दरें संभव हैं।"
       }
     }
   },
@@ -158,33 +158,93 @@
   "driver": {
     "d_0": {
       "s": {
-        "t": "Drive with GetTranzport. Maximize Your Earnings.",
-        "d_01": "Join our partner network, get bookings in your area, and",
-        "d_02": "create your own flexible schedule - all with no hidden fees.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "GetTranzport के साथ ड्राइव करें। अपनी कमाई को अधिकतम करें।",
+        "d_01": "हमारे पार्टनर नेटवर्क से जुड़ें, अपने क्षेत्र में बुकिंग प्राप्त करें, और",
+        "d_02": "अपना खुद का लचीला शेड्यूल बनाएं - बिना किसी छिपे शुल्क के।",
+        "w_t0": "GetTranzport क्यों?",
+        "w_t1": "हमारे साथ पार्टनरशिप क्यों करें?",
         "f": [
           {
-            "t": "Choose Your Hours",
-            "d": "Work when it suits you—day, night, weekends. Accept rides that match your own routine without minimum or maximum limits."
+            "t": "अपने घंटे चुनें",
+            "d": "जब आपको सुविधा हो तब काम करें—दिन, रात, सप्ताहांत। न्यूनतम या अधिकतम सीमा के बिना अपनी दिनचर्या के अनुसार राइड स्वीकार करें।"
           },
           {
-            "t": "Transparent & Fair Pay",
-            "d": "We guarantee clear rates—what you see is what you earn. No surprises or phantom deductions."
+            "t": "पारदर्शी और उचित भुगतान",
+            "d": "हम स्पष्ट दरों की गारंटी देते हैं—जो आप देखते हैं वही आप कमाते हैं। कोई आश्चर्य या फर्जी कटौती नहीं।"
           },
           {
-            "t": "More Rides, More Income",
-            "d": "Tap into our growing user base. Receive ride requests automatically in your preferred geofenced area."
+            "t": "अधिक राइड, अधिक आय",
+            "d": "हमारे बढ़ते उपयोगकर्ता आधार का लाभ उठाएं। अपने पसंदीदा भौगोलिक क्षेत्र में स्वचालित रूप से राइड अनुरोध प्राप्त करें।"
           },
           {
-            "t": "Tools & Support You Can Trust",
-            "d": "Access real-time trip tracking, driver ratings, local support, and a dashboard that makes managing rides easy."
+            "t": "भरोसेमंद उपकरण और सहायता",
+            "d": "रीयल-टाइम ट्रिप ट्रैकिंग, ड्राइवर रेटिंग, स्थानीय सहायता और एक डैशबोर्ड तक पहुंचें जो राइड्स को प्रबंधित करना आसान बनाता है।"
           }
         ]
       }
     }
   },
-  "footer": "{ \"s\": { \"0\": { \"t\": \"मुख्य सेवाएं\", \"i\": [ \"हवाई अड्डा स्थानांतरण\", \"वीआईपी स्थानांतरण\", \"लंबी दूरी की सवारी किराए पर लेना\", \"शहर-से-शहर सवारी किराए पर लेना\", \"हवाई अड्डे से पिक-अप और ड्रॉप-ऑफ\", \"यात्री स्थानांतरण\", \"सामान वितरण\", \"बस किराया\" ] }, \"1\": { \"t\": \"कंपनी\", \"i\": [ \"हमारे बारे में\", \"संचालन के देश\", \"ड्राइवरों के लिए\", \"व्यवसाय के लिए\", \"एजेंटों के लिए\" ] }, \"2\": { \"t\": \"समर्थन\", \"i\": [\"सहायता प्राप्त करें\", \"अक्सर पूछे जाने वाले प्रश्न\", \"ड्राइवर मैनुअल\", \"यात्री मैनुअल\"] }, \"3\": { \"t\": \"कानूनी\", \"i\": [ \"गोपनीयता नीति\", \"संचालन लेख\", \"सेवा समझौता\", \"नियम और शर्तें\", \"राइड रद्द करने और अनुपस्थिति नीति और दिशानिर्देश\" ] } }, \"4\": { \"t\": \"संपर्क करें\", \"i\": [ \"info@GetTranzport.com\", \"support@GetTranzport.com\", \"+1 812-365-1362 (केवल कॉल और एसएमएस)\", \"+1 431-334-2841 (केवल व्हाट्सएप चैट)\" ] }, \"5\": { \"t\": \"हमारे मोबाइल ऐप डाउनलोड करें:\", \"p\": \"\\\"GetTranzport\\\" - सर्वव्यापी सवारी (यात्रियों के लिए)\", \"d\": \"\\\"GetTranzport\\\" - सर्वव्यापी ड्राइवर (ड्राइवरों के लिए)\" }, \"6\": \"हमारे सोशल प्लेटफॉर्म पर हमसे जुड़ें\" } }\n",
+  "footer": {
+    "s": {
+      "0": {
+        "t": "Core Services",
+        "i": [
+          "Airport Transfer",
+          "VIP Transfer",
+          "Long Distance Ride-Hire",
+          "City-to-City Ride-Hire",
+          "Airport Pick-Up & Drop-Off",
+          "Passenger Transfer",
+          "Item Delivery",
+          "Bus Rental"
+        ]
+      },
+      "1": {
+        "t": "Company",
+        "i": [
+          "About Us",
+          "Countries of operations",
+          "For Drivers",
+          "For business",
+          "For Agents"
+        ]
+      },
+      "2": {
+        "t": "Support",
+        "i": [
+          "Get Help",
+          "FAQS",
+          "Driver Manual",
+          "Passenger Manual"
+        ]
+      },
+      "3": {
+        "t": "Legal",
+        "i": [
+          "Privacy Policy",
+          "Operations Articles",
+          "Service Agreement",
+          "Terms & Conditions",
+          "Ride Cancellation & No-Show Policy with Guidelines"
+        ]
+      },
+      "4": {
+        "t": "Contact",
+        "i": [
+          "info@GetTranzport.com",
+          "support@GetTranzport.com",
+          "+1 812-365-1362 (Call & SMS only)",
+          "+1 431-334-2841 (WhatsApp chat only)"
+        ]
+      },
+      "5": {
+        "t": "Download our mobile apps:",
+        "p": "GetTranzport - Ubiquitous Ride (for passengers)",
+        "d": "GetTranzport - Ubiquitous Driver (for drivers)"
+      },
+      "6": "Connect with us on our social platforms"
+    }
+  },
   "get_offer_text": "ऑफ़र प्राप्त करें",
   "header_auth_title": "पंजीकरण करवाना",
   "header_currency_title": "मुद्रा",

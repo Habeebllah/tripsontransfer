@@ -2,84 +2,84 @@
   "about": {
     "ab_01": {
       "s": {
-        "h1": "About us",
-        "p_0": "GetTranzport.com is a world-wide long-distance ride-hiring and intercity mobility platform created to transform the global transportation landscape. Registered on August 20, 2024, GetTranzport.com was founded by Mr. Adewale Raheem with a clear mission to end the era of transportation companies dictating unfair fare prices to passengers.",
-        "p_1": "The platform introduces a revolutionary model where professional drivers set their own fare prices, and passengers instantly receive multiple quotes to choose from. This transparent pricing method is known as a private-sector-driven marketplace, where GetTranzport.com acts purely as an intermediary, ensuring fairness and balance without interfering in fare decisions.",
-        "mi_t": "Mission",
-        "mi_d": "To make long-distance travel fair, affordable, transparent, and globally accessible by giving passengers the power to choose their preferred ride prices and service providers.",
-        "vi_t": "Vision",
-        "vi_d": "To become the world’s leading long-distance ride-hiring marketplace—operating across all cities, languages, and currencies—connecting people to safe, professional, and reliable transport anywhere on Earth.",
-        "t_0w": "Why we exist",
-        "t_0d": "The platform was created to address global concerns about unfair and inflated transportation fares. Public complaints from passengers demanding transparency inspired the creation of GetTranzport.com. By enabling drivers to set competitive rates, passengers enjoy freedom of choice and an open, balanced marketplace.",
-        "w_h1": "What we offer",
+        "h1": "Haqqımızda",
+        "p_0": "GetTranzport.com, qlobal nəqliyyat mənzərəsini dəyişdirmək məqsədilə yaradılmış dünya miqyaslı uzun məsafəli sürücü icarəsi və şəhərlərarası hərəkətlilik platformasıdır. 20 avqust 2024-cü ildə qeydiyyatdan keçmiş GetTranzport.com, sərnişinlərə ədalətsiz tarif qiymətləri diktə edən nəqliyyat şirkətlərinin dövrünü sona çatdırmaq məqsədilə cənab Adewale Raheem tərəfindən təsis edilmişdir.",
+        "p_1": "Platforma, peşəkar sürücülərin öz tarif qiymətlərini müəyyən etdiyi və sərnişinlərin dərhal seçmək üçün bir neçə təklif aldığı inqilabi bir modeli təqdim edir. Bu şəffaf qiymət təyini metodu, GetTranzport.com-un yalnız vasitəçi rolunu oynadığı, tarif qərarlarına müdaxilə etmədən ədalət və tarazlığı təmin etdiyi özəl sektor tərəfindən idarə olunan bazar kimi tanınır.",
+        "mi_t": "Missiya",
+        "mi_d": "Sərnişinlərə öz seçdikləri sürücü qiymətlərini və xidmət təminatçılarını seçmək imkanı verərək uzun məsafəli səyahəti ədalətli, əlverişli, şəffaf və qlobal şəkildə əlçatan etmək.",
+        "vi_t": "Vizyon",
+        "vi_d": "Dünyanın aparıcı uzun məsafəli sürücü icarəsi bazarı olmaq — bütün şəhərlərdə, dillərdə və valyutalarda fəaliyyət göstərərək, insanları dünyanın hər yerində təhlükəsiz, peşəkar və etibarlı nəqliyyatla birləşdirmək.",
+        "t_0w": "Niyə varıq",
+        "t_0d": "Platforma, ədalətsiz və şişirdilmiş nəqliyyat tarifləri ilə bağlı qlobal narahatlıqları aradan qaldırmaq üçün yaradılmışdır. Sərnişinlərin şəffaflıq tələb edən ictimai şikayətləri, GetTranzport.com-un yaradılmasına ilham vermişdir. Sürücülərə rəqabətli qiymətlər təyin etməyə imkan verərək, sərnişinlər seçim azadlığı və açıq, balanslı bir bazar əldə edirlər.",
+        "w_h1": "Təklif etdiklərimiz",
         "wo": [
           {
-            "t": "Instant-Response Ride-Hiring",
-            "d": "Immediate driver offers for urgent trips."
+            "t": "Dərhal Cavab Verən Sürücü İcarəsi",
+            "d": "Təcili səyahətlər üçün dərhal sürücü təklifləri."
           },
           {
-            "t": "Multiple Fare Quotes",
-            "d": "Passengers choose the best price offered by drivers."
+            "t": "Bir neçə Tarif Təklifi",
+            "d": "Sərnişinlər sürücülər tərəfindən təklif olunan ən yaxşı qiyməti seçirlər."
           },
           {
-            "t": "Worldwide Operations",
-            "d": "Available in all cities, languages, and currencies."
+            "t": "Dünya Miqyaslı Fəaliyyətlər",
+            "d": "Bütün şəhərlərdə, dillərdə və valyutalarda mövcuddur."
           },
           {
-            "t": "Long-Distance & Intercity Rides",
-            "d": "City-to-city and cross-regional travel."
+            "t": "Uzun Məsafəli və Şəhərlərarası Səyahətlər",
+            "d": "Şəhərdən şəhərə və bölgələrarası səyahət."
           },
           {
-            "t": "Airport Transfers",
-            "d": "Reliable pickup and drop-off worldwide."
+            "t": "Hava Limanı Transferləri",
+            "d": "Dünyada etibarlı götürmə və endirmə."
           },
           {
-            "t": "Chauffeur & Executive Services",
-            "d": "Corporate-level and VIP transportation."
+            "t": "Şöför və İcra Xidmətləri",
+            "d": "Korporativ səviyyədə və VIP nəqliyyat."
           },
           {
-            "t": "Shared Rides",
-            "d": "Cost-effective options through ride-sharing."
+            "t": "Paylaşılan Səyahətlər",
+            "d": "Səyahət paylaşımı vasitəsilə sərfəli seçimlər."
           },
           {
-            "t": "Delivery & Light Cargo Transport",
-            "d": "For approved goods."
+            "t": "Göndərmə və Yüngül Yük Nəqliyyatı",
+            "d": "Təsdiq edilmiş mallar üçün."
           }
         ],
         "oo": [
           {
-            "t": "Core values",
+            "t": "Əsas dəyərlər",
             "l": [
-              "Transparency",
-              "Fairness",
-              "Innovation",
-              "Global Access",
-              "Safety",
-              "Professionalism",
-              "Empowerment"
+              "Şəffaflıq",
+              "Ədalət",
+              "İnnovasiya",
+              "Qlobal Əlçatanlıq",
+              "Təhlükəsizlik",
+              "Peşəkarlıq",
+              "İmkanların artırılması"
             ]
           },
           {
-            "t": "Who we serve",
+            "t": "Kimə xidmət edirik",
             "l": [
-              "Long-distance travelers",
-              "Intercity commuters",
-              "Students",
-              "Business professionals",
-              "Families",
-              "Tourists",
-              "Budget-conscious riders",
-              "Emergency travelers",
-              "Drivers seeking fair earning opportunities"
+              "Uzun məsafəli səyahət edənlər",
+              "Şəhərlərarası işçilər",
+              "Tələbələr",
+              "Biznes peşəkarları",
+              "Ailələr",
+              "Turistlər",
+              "Büdcəyə uyğun sürücülər",
+              "Təcili səyahət edənlər",
+              "Ədalətli qazanc imkanları axtaran sürücülər"
             ]
           },
           {
-            "t": "Global advantage",
-            "d": "GetTranzport.com operates in all cities of every country, supports every major global language, and transacts in all currencies. This makes the platform universally accessible and adaptable to passengers and drivers around the world."
+            "t": "Qlobal üstünlük",
+            "d": "GetTranzport.com, hər ölkənin bütün şəhərlərində fəaliyyət göstərir, hər əsas qlobal dili dəstəkləyir və bütün valyutalarda əməliyyat aparır. Bu, platformanı sərnişinlər və sürücülər üçün qlobal şəkildə əlçatan və uyğunlaşdırılabilir edir."
           },
           {
-            "t": "A NEW ERA OF LONG-DISTANCE MOBILITY",
-            "d": "GetTranzport.com is redefining transportation with fairness, innovation, and customer choice at its core. Your journey, your driver, your price — worldwide."
+            "t": "UZUN MƏSAFƏLİ HƏRƏKƏTİN YENİ DÖVRÜ",
+            "d": "GetTranzport.com, ədalət, innovasiya və müştəri seçimi ilə nəqliyyatı yenidən müəyyən edir. Sizin səyahətiniz, sizin sürücünüz, sizin qiymətiniz — dünya miqyasında."
           }
         ]
       }
@@ -122,35 +122,35 @@
   "business": {
     "b_0": {
       "s": {
-        "t": "Seamless Transport Solutions for Your Business",
-        "d_01": "Corporate travel simplified — reliable transfers, custom",
-        "d_02": "pricing, and dedicated support.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "Biznesiniz üçün Problemsiz Nəqliyyat Həlləri",
+        "d_01": "Korporativ səyahət sadələşdirilmişdir — etibarlı transferlər, xüsusi",
+        "d_02": "qiymətlər və xüsusi dəstək.",
+        "w_t0": "Niyə GetTranzport",
+        "w_t1": "Niyə Bizimlə Tərəfdaşlıq Etməlisiniz",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "Xüsusi Səyahət & Faktura",
+            "d": "Təşkilatınızın ehtiyaclarına uyğun qiymət və faktura alın — aydın faktura, çevik ödəniş şərtləri."
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "Asan Ölçülmə",
+            "d": "Tək günlük tədbirlərdən tutmuş işçi & müştərilər üçün davamlı nəqliyyata qədər, qlobal miqyasda imkanlarımız və şəbəkəmiz var."
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "Etibarlı & Premium Xidmət",
+            "d": "Yüksək standartları qoruyun: təsdiqlənmiş nəqliyyat vasitələri, peşəkar sürücülər və markanızın reputasiyasına uyğun xidmət."
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "Xüsusi Dəstək & Texnologiya",
+            "d": "Hesab idarəçiliyindən tutmuş real vaxtda sürüş izləmə və hesabat alətlərinə qədər — transferlərinizi səmərəli və şəffaf şəkildə idarə edin."
           }
         ],
-        "q_01": "Can I set up payments on invoice?",
-        "a_01": "Yes — for approved business partners, we offer monthly invoicing or scheduled billing as needed.",
-        "q_02": "What if I need multiple transfers at once?",
-        "a_02": "We support bulk bookings and recurring reservations, ideal for corporate shuttles, events, or airport transfers.",
-        "q_03": "Are there volume discounts or special rates?",
-        "a_03": "Absolutely — the more you travel, the better the pricing. Custom rates are possible based on partnership scale."
+        "q_01": "Faktura üzrə ödənişləri necə qura bilərəm?",
+        "a_01": "Bəli — təsdiqlənmiş biznes tərəfdaşları üçün, aylıq faktura və ya lazım olduqda cədvəl üzrə ödəniş təklif edirik.",
+        "q_02": "Eyni anda bir neçə transferə ehtiyacım olarsa nə etməliyəm?",
+        "a_02": "Biz kütləvi rezervasiyaları və təkrarlanan sifarişləri dəstəkləyirik, korporativ avtobuslar, tədbirlər və ya hava limanı transferləri üçün idealdır.",
+        "q_03": "Həcmi endirimlər və ya xüsusi qiymətlər varmı?",
+        "a_03": "Tamamilə — nə qədər çox səyahət etsəniz, qiymət o qədər yaxşıdır. Tərəfdaşlıq miqyasına əsaslanaraq xüsusi qiymətlər mümkündür."
       }
     }
   },
@@ -158,33 +158,93 @@
   "driver": {
     "d_0": {
       "s": {
-        "t": "Drive with GetTranzport. Maximize Your Earnings.",
-        "d_01": "Join our partner network, get bookings in your area, and",
-        "d_02": "create your own flexible schedule - all with no hidden fees.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "GetTranzport ilə sürün. Qazancınızı maksimuma çatdırın.",
+        "d_01": "Tərəfdaş şəbəkəmizə qoşulun, bölgənizdə sifarişlər alın və",
+        "d_02": "öz elastik cədvəlinizi yaradın - hamısı gizli ödənişlər olmadan.",
+        "w_t0": "Niyə GetTranzport",
+        "w_t1": "Niyə Bizimlə Tərəfdaş Olmalısınız",
         "f": [
           {
-            "t": "Choose Your Hours",
-            "d": "Work when it suits you—day, night, weekends. Accept rides that match your own routine without minimum or maximum limits."
+            "t": "Saatlarınızı Seçin",
+            "d": "İstədiyiniz vaxt işləyin - gündüz, gecə, həftə sonları. Minimum və maksimum limit olmadan öz rutininizə uyğun olan gedişləri qəbul edin."
           },
           {
-            "t": "Transparent & Fair Pay",
-            "d": "We guarantee clear rates—what you see is what you earn. No surprises or phantom deductions."
+            "t": "Şəffaf və ədalətli ödəniş",
+            "d": "Aydın tariflərə zəmanət veririk - gördüyünüz, qazandığınızdır. Heç bir sürpriz və ya görünməz kəsintilər yoxdur."
           },
           {
-            "t": "More Rides, More Income",
-            "d": "Tap into our growing user base. Receive ride requests automatically in your preferred geofenced area."
+            "t": "Daha çox gediş, daha çox gəlir",
+            "d": "Artan istifadəçi bazamızdan faydalanın. Seçdiyiniz geofensdə avtomatik gediş tələbləri alın."
           },
           {
-            "t": "Tools & Support You Can Trust",
-            "d": "Access real-time trip tracking, driver ratings, local support, and a dashboard that makes managing rides easy."
+            "t": "Etibar edə biləcəyiniz alətlər və dəstək",
+            "d": "Real vaxtda səyahət izləmə, sürücü reytinqləri, yerli dəstək və gedişləri asan idarə etməyə imkan verən bir panelə daxil olun."
           }
         ]
       }
     }
   },
-  "footer": "{\n  \"footer\": {\n    \"s\": {\n      \"0\": {\n        \"t\": \"Əsas Xidmətlər\",\n        \"i\": [\n          \"Hava Limanı Transferi\",\n          \"VIP Transfer\",\n          \"Uzun Məsafəli Səyahət\",\n          \"Şəhərdən-Şəhərə Səyahət\",\n          \"Hava Limanı Qarşılama və Buraxma\",\n          \"Sərnişin Transferi\",\n          \"Məhsul Təslimatı\",\n          \"Avtobus Kirayəsi\"\n        ]\n      },\n      \"1\": {\n        \"t\": \"Şirkət\",\n        \"i\": [\n          \"Bizim haqqımızda\",\n          \"Fəaliyyət göstərdiyimiz ölkələr\",\n          \"Sürücülər üçün\",\n          \"Biznes üçün\",\n          \"Agentlər üçün\"\n        ]\n      },\n      \"2\": {\n        \"t\": \"Dəstək\",\n        \"i\": [\"Kömək Alın\", \"Tez-tez verilən suallar\", \"Sürücü Təlimatı\", \"Sərnişin Təlimatı\"]\n      },\n      \"3\": {\n        \"t\": \"Hüquqi\",\n        \"i\": [\n          \"Məxfilik Siyasəti\",\n          \"Fəaliyyət Məqalələri\",\n          \"Xidmət Müqaviləsi\",\n          \"Şərtlər və Qaydalar\",\n          \"Səyahət Ləğvi və Gözlənilməz Hal Siyasəti ilə Təlimatlar\"\n        ]\n      },\n      \"4\": {\n        \"t\": \"Əlaqə\",\n        \"i\": [\n          \"info@GetTranzport.com\",\n          \"support@GetTranzport.com\",\n          \"+1 812-365-1362 (Yalnız zəng və SMS üçün)\",\n          \"+1 431-334-2841 (Yalnız WhatsApp söhbəti üçün)\"\n        ]\n      },\n      \"5\": {\n        \"t\": \"Mobil tətbiqlərimizi yükləyin:\",\n        \"p\": \"\\\"GetTranzport\\\" - Hər Yerdə Səyahət (sərnişinlər üçün)\",\n        \"d\": \"\\\"GetTranzport\\\" - Hər Yerdə Sürücü (sürücülər üçün)\"\n      },\n      \"6\": \"Sosial platformalarımızda bizimlə əlaqə saxlayın\"\n    }\n  }\n}",
+  "footer": {
+    "s": {
+      "0": {
+        "t": "Core Services",
+        "i": [
+          "Airport Transfer",
+          "VIP Transfer",
+          "Long Distance Ride-Hire",
+          "City-to-City Ride-Hire",
+          "Airport Pick-Up & Drop-Off",
+          "Passenger Transfer",
+          "Item Delivery",
+          "Bus Rental"
+        ]
+      },
+      "1": {
+        "t": "Company",
+        "i": [
+          "About Us",
+          "Countries of operations",
+          "For Drivers",
+          "For business",
+          "For Agents"
+        ]
+      },
+      "2": {
+        "t": "Support",
+        "i": [
+          "Get Help",
+          "FAQS",
+          "Driver Manual",
+          "Passenger Manual"
+        ]
+      },
+      "3": {
+        "t": "Legal",
+        "i": [
+          "Privacy Policy",
+          "Operations Articles",
+          "Service Agreement",
+          "Terms & Conditions",
+          "Ride Cancellation & No-Show Policy with Guidelines"
+        ]
+      },
+      "4": {
+        "t": "Contact",
+        "i": [
+          "info@GetTranzport.com",
+          "support@GetTranzport.com",
+          "+1 812-365-1362 (Call & SMS only)",
+          "+1 431-334-2841 (WhatsApp chat only)"
+        ]
+      },
+      "5": {
+        "t": "Download our mobile apps:",
+        "p": "GetTranzport - Ubiquitous Ride (for passengers)",
+        "d": "GetTranzport - Ubiquitous Driver (for drivers)"
+      },
+      "6": "Connect with us on our social platforms"
+    }
+  },
   "get_offer_text": "Təklifləri əldə et",
   "header_auth_title": "Qeydiyyat",
   "header_currency_title": "Valyuta",
@@ -198,131 +258,131 @@
   "landing_page": {
     "hero": {
       "s": {
-        "h01": "Ride/Km",
-        "h02": "Ride/Hr",
-        "h03": "Delivery/Kg",
-        "h04": "Please select a valid service tab.",
-        "rft_01": "From",
-        "rt_02": "To",
-        "rfplt_03": "Address, airport, hotel",
-        "rpu_01": "Pick Up",
-        "irt_12": "Instant Ride",
-        "ret_02": "Ride ends",
-        "t1_0": "Add Return",
-        "ta_01": "Adult",
-        "tk_02": "Kids",
-        "tl_01": "Luggage",
-        "tk_001": "Infant carrier",
-        "tkd_001": "Up to 10 kg, 6 months",
-        "tk_002": "Convertible seat",
-        "tkd_002": "9-10 kg, 0-7 years",
-        "tk_003": "Booster seat",
-        "tkd_003": "22-36 kg, 6-12 years",
-        "gt__10": "Get Offers",
-        "gd__10": "Done",
-        "hr_01": "End at another location",
-        "hrw_01": "When to pick up",
-        "hrd_01": "for 1hour",
-        "hrd_02": "for 2hours",
-        "hrd_03": "for 3hours",
-        "hrd_04": "for 4hours",
-        "hrd_05": "for 5hours",
-        "dl_01": "Instant Delivery",
-        "dl_pt_01": "Package Type",
-        "dl_com_01": "Comment",
-        "dl_com_01_pl": "Select",
-        "dl_com_01_dp": "Please specify weight, dimensions and contents of your deliv...",
-        "dt_01": "Food",
-        "dt_02": "Groceries",
-        "dt_03": "Documents",
-        "dt_04": "Electronics",
-        "dt_05": "Clothing & Accessories",
-        "dt_06": "Medicines / Pharmacy",
-        "dt_07": "Fragile Items",
-        "dt_08": "Small Parcel",
-        "dt_09": "Medium Parcel",
-        "dt_10": "Large Parcel",
-        "dt_11": "Furniture / Bulky Item",
-        "dt_12": "Flowers & Gifts",
-        "dt_13": "Pet Supplies",
-        "dt_14": "Personal Items",
-        "dt_15": "Stationery / Office Supplies"
+        "h01": "Səyahət/Km",
+        "h02": "Səyahət/Saat",
+        "h03": "Çatdırılma/Kg",
+        "h04": "Zəhmət olmasa, etibarlı xidmət tabını seçin.",
+        "rft_01": "Haradan",
+        "rt_02": "Haraya",
+        "rfplt_03": "Ünvan, hava limanı, otel",
+        "rpu_01": "Yığma",
+        "irt_12": "Ani Səyahət",
+        "ret_02": "Səyahət bitir",
+        "t1_0": "Qayıdışı əlavə et",
+        "ta_01": "Böyüklər",
+        "tk_02": "Uşaqlar",
+        "tl_01": "Bağaj",
+        "tk_001": "Bebek daşıyıcısı",
+        "tkd_001": "10 kg-a qədər, 6 ay",
+        "tk_002": "Dönüşən oturacaq",
+        "tkd_002": "9-10 kg, 0-7 yaş",
+        "tk_003": "Booster oturacağı",
+        "tkd_003": "22-36 kg, 6-12 yaş",
+        "gt__10": "Təkliflər alın",
+        "gd__10": "Tamamlandı",
+        "hr_01": "Başqa bir yerdə bitirin",
+        "hrw_01": "Nə vaxt yığmalısınız",
+        "hrd_01": "1 saat üçün",
+        "hrd_02": "2 saat üçün",
+        "hrd_03": "3 saat üçün",
+        "hrd_04": "4 saat üçün",
+        "hrd_05": "5 saat üçün",
+        "dl_01": "Ani Çatdırılma",
+        "dl_pt_01": "Paket Növü",
+        "dl_com_01": "Şərh",
+        "dl_com_01_pl": "Seçin",
+        "dl_com_01_dp": "Zəhmət olmasa, çatdırılma üçün çəki, ölçülər və məzmunu göstərin...",
+        "dt_01": "Qida",
+        "dt_02": "Qida məhsulları",
+        "dt_03": "Sənədlər",
+        "dt_04": "Elektronika",
+        "dt_05": "Geyim və Aksesuarlar",
+        "dt_06": "Dərmanlar / Aptek",
+        "dt_07": "Qırılacaq Əşyalar",
+        "dt_08": "Kiçik Paket",
+        "dt_09": "Orta Paket",
+        "dt_10": "Böyük Paket",
+        "dt_11": "Mebel / Həcmli Əşya",
+        "dt_12": "Güllər və Hədiyyələr",
+        "dt_13": "Ev heyvanları üçün təchizatlar",
+        "dt_14": "Şəxsi Əşyalar",
+        "dt_15": "Kanzler / Ofis Təchizatları"
       }
     },
     "w_1": {
       "s": {
-        "h01": "Travel Made Simple & Reliable",
-        "h06": "Why GetTranzport",
-        "p_01": "At GetTranzport.com, our mission is to redefine long-distance travel by making every journey easier, safer, and more transparent for both passengers and drivers. We operate in all cities and all countries of the world — speaking every language and transacting in every currency — to give you a reliable ride-hiring experience anywhere you go.",
-        "ct_1": "Reliable Every Time",
-        "cd_1": "We ensure timely pickups and smooth rides, so you never worry about delays or missed appointments.",
-        "ct_2": "Transparent Pricing",
-        "cd_2": "No hidden costs or surprise fees — get clear, upfront fares you can trust before you book.",
-        "ct_3": "Comfort & Choice",
-        "cd_3": "From economy cars to luxury vans, choose the ride that fits your style, group size, or occasion.",
-        "ct_4": "Safety First Always",
-        "cd_4": "All drivers are verified professionals, vehicles well-maintained, and your journey secured with strict safety standards."
+        "h01": "Səyahət Asan və Etibarlıdır",
+        "h06": "Niyə GetTranzport",
+        "p_01": "GetTranzport.com-da bizim missiyamız uzun məsafəli səyahəti yenidən tərtib etməkdir, hər bir səyahəti sərnişinlər və sürücülər üçün daha asan, təhlükəsiz və daha şəffaf etməkdir. Biz bütün şəhərlərdə və bütün ölkələrdə fəaliyyət göstəririk - hər dili danışırıq və hər valyutada əməliyyat aparırıq - sizə istədiyiniz yerdə etibarlı səyahət təcrübəsi təqdim etmək üçün.",
+        "ct_1": "Hər Zaman Etibarlı",
+        "cd_1": "Biz vaxtında yığma və hamar səyahət təmin edirik, beləliklə, gecikmələr və ya qaçırılmış görüşlər barədə narahat olmayacaqsınız.",
+        "ct_2": "Şəffaf Qiymətləndirmə",
+        "cd_2": "Gizli xərclər və sürpriz ödənişlər yoxdur - sifariş etmədən əvvəl etibar edə biləcəyiniz aydın, əvvəlcədən qiymətlər alın.",
+        "ct_3": "Rahatlıq və Seçim",
+        "cd_3": "İqtisadi avtomobillərdən lüks furgonlara qədər, stilinizə, qrup ölçüsünə və ya tədbirə uyğun səyahəti seçin.",
+        "ct_4": "Həmişə Təhlükəsizlik Birinci",
+        "cd_4": "Bütün sürücülər təsdiqlənmiş peşəkarlardır, nəqliyyat vasitələri yaxşı saxlanılır və səyahətiniz ciddi təhlükəsizlik standartları ilə təmin edilir."
       }
     },
     "ov_2": {
       "s": {
-        "t_01": "Our fleet of vehicle types",
-        "v_01": "Economy",
-        "v_02": "Comfort",
-        "v_03": "Business",
+        "t_01": "Nəqliyyat vasitələrinin növləri",
+        "v_01": "İqtisadi",
+        "v_02": "Rahat",
+        "v_03": "Biznes",
         "v_04": "Premium",
         "v_05": "VIP",
         "v_06": "SUV",
-        "v_07": "Van",
+        "v_07": "Furgon",
         "v_08": "Minibus",
-        "v_09": "Bus",
-        "v_10": "Delivery"
+        "v_09": "Avtobus",
+        "v_10": "Çatdırılma"
       }
     },
     "u_03": {
       "s": {
-        "h01": "Who uses GetTranzport",
-        "u_01": "As Carrier",
-        "ud_01": "A GetTranzport carrier is an independent transportation company or driver who partners with the GetTranzport.com online marketplace to offer their services for private transfers, long-distance trips, airport pick-up & drop-off services, and chauffeured rides. GetTranzport acts as an intermediary, connecting passengers with these carriers who provide a range of vehicles, from economy to premium classes of vehicles, and set their own prices. Passengers can view each carrier's profiles, driver's vehicle's photo, and driver's ratings before booking to find a suitable and safe ride according to his/her budget.",
-        "u_02": "As Driver",
-        "ud_02": "A GetTranzport driver is an independent contractor who uses the GetTranzport app to find and complete Passenger's transport requests, which are booked instantly or in advance. <br> Drivers can register through the app or website to receive ride requests, bid on them, and choose which ones to accept to maximize earnings on weekly basis. Drivers are responsible for their own vehicle maintenance and must adhere to GetTranzport's safety guidelines on professionalism and compliance to maintain their rating and avoid penalties.",
-        "u_03": "As Passenger",
-        "ud_03": "A GetTranzport passenger is a customer who uses the GetTranzport.com online marketplace to book private transfers, long-distance trips, airport pick-up & drop-off services, chauffeur-driven rides. <br> These passengers can book various services, such as airport transfers, city rides, or longer intercity journeys, and can view vehicle details, photos, and driver ratings before booking. The platform also allows for features like live location sharing & messaging with the driver and customer support.",
-        "u_04": "As Business Agent",
-        "ud_04": "A GetTranzport business agent is a term that can refer to a driver or transportation company that is partnered with GetTranzport.com, a global online marketplace for passenger trip transfers and chauffeured car rentals. <br> These agents act as the service providers, connecting with passengers through the platform to offer their vehicles and services for airport transfers, hourly car rentals, and other transportation needs. The platform connects them with passengers who can then book rides at competitive prices."
+        "h01": "GetTranzportu kim istifadə edir",
+        "u_01": "Daşıyıcı kimi",
+        "ud_01": "GetTranzport daşıyıcısı müstəqil nəqliyyat şirkəti və ya sürücüdür ki, GetTranzport.com onlayn bazarı ilə tərəfdaşlıq edərək öz xidmətlərini özəl transferlər, uzun məsafəli səyahətlər, hava limanı yığma və düşmə xidmətləri və şoförlü səyahətlər üçün təqdim edir. GetTranzport vasitəçi rolunu oynayır, sərnişinləri bu daşıyıcılarla birləşdirir ki, onlar iqtisadi sinifdən premium sinifə qədər müxtəlif nəqliyyat vasitələri təqdim edirlər və öz qiymətlərini müəyyən edirlər. Sərnişinlər hər bir daşıyıcının profillərini, sürücünün nəqliyyat vasitəsinin fotosunu və sürücünün reytinqlərini sifariş etmədən əvvəl görə bilərlər ki, büdcələrinə uyğun təhlükəsiz və uyğun bir səyahət tapsınlar.",
+        "u_02": "Sürücü kimi",
+        "ud_02": "GetTranzport sürücüsü müstəqil podratçıdır ki, GetTranzport tətbiqini sərnişinlərin nəqliyyat tələblərini tapmaq və yerinə yetirmək üçün istifadə edir, bunlar dərhal və ya əvvəlcədən sifariş edilə bilər. <br> Sürücülər tətbiq və ya veb sayt vasitəsilə qeydiyyatdan keçərək səyahət tələblərini almaq, onlara təklif vermək və qazancını maksimuma çatdırmaq üçün hansılarını qəbul edəcəklərini seçmək imkanına malikdirlər. Sürücülər öz nəqliyyat vasitələrinin saxlanmasından məsuldurlar və reytinqlərini qorumaq və cəzaları önləmək üçün GetTranzportun peşəkarlıq və uyğunluq üzrə təhlükəsizlik qaydalarına riayət etməlidirlər.",
+        "u_03": "Sərnişin kimi",
+        "ud_03": "GetTranzport sərnişini GetTranzport.com onlayn bazarını istifadə edərək özəl transferlər, uzun məsafəli səyahətlər, hava limanı yığma və düşmə xidmətləri, şoförlü səyahətlər sifariş edən müştəridir. <br> Bu sərnişinlər hava limanı transferləri, şəhər səyahətləri və ya daha uzun şəhərlərarası səyahətlər kimi müxtəlif xidmətləri sifariş edə bilərlər və sifariş etmədən əvvəl nəqliyyat vasitəsinin detalları, fotoları və sürücü reytinqlərini görə bilərlər. Platforma həmçinin sürücü ilə canlı yer paylaşımı və mesajlaşma, müştəri dəstəyi kimi xüsusiyyətlərə imkan verir.",
+        "u_04": "Biznes Agent kimi",
+        "ud_04": "GetTranzport biznes agenti GetTranzport.com ilə tərəfdaş olan sürücü və ya nəqliyyat şirkətini ifadə edən bir termindir, sərnişin səyahət transferləri və şoförlü avtomobil kirayəsi üçün qlobal onlayn bazardır. <br> Bu agentlər xidmət təminatçıları kimi fəaliyyət göstərir, sərnişinlərlə platforma vasitəsilə əlaqə quraraq hava limanı transferləri, saatlıq avtomobil kirayəsi və digər nəqliyyat ehtiyacları üçün nəqliyyat vasitələrini və xidmətlərini təqdim edirlər. Platforma onları sərnişinlərlə birləşdirir ki, sərnişinlər də sonra rəqabətli qiymətlərlə səyahət sifariş edə bilərlər."
       }
     },
     "r_04": {
       "s": {
-        "t_01": "Enter your route and select car",
-        "t_02": "Complete booking form",
-        "t_03": "Meet your driver",
-        "td_01": "Enter all the required data in the search field and then choose the desired vehicle.",
-        "td_02": "Enter the details of the lead passenger, add extras if you wish. Proceed to payment and receive your voucher.",
-        "td_03": "You will receive your driver's details 6 hours prior to pickup and he will be waiting for you on-site with a Name Sign."
+        "t_01": "Marşrutunuzu daxil edin və avtomobili seçin",
+        "t_02": "Sifariş formasını tamamlayın",
+        "t_03": "Sürücünüzlə görüşün",
+        "td_01": "Axtarış sahəsində bütün tələb olunan məlumatları daxil edin və sonra istədiyiniz nəqliyyat vasitəsini seçin.",
+        "td_02": "Baş sərnişinin detalları daxil edin, istəsəniz əlavə xidmətlər əlavə edin. Ödənişə keçin və kuponunuzu alın.",
+        "td_03": "Sürücünüzün detalları 6 saat əvvəl sizə təqdim ediləcək və o, sizin üçün yerində ad nişanı ilə gözləyəcək."
       }
     },
     "t_05": {
       "s": {
-        "t_h_t_01": "Stories From the Road",
-        "t_h_t_06": "Testimonies"
+        "t_h_t_01": "Yolda Hekayələr",
+        "t_h_t_06": "Şahidliklər"
       }
     },
     "f_06": {
       "s": {
-        "h06": "common questions",
-        "h01": "Frequently asked questions",
-        "hp1": "Help desk",
-        "lv1": "LIVE CHAT",
-        "lv_d1": "Contact with customer services.",
-        "q_01": "How do I book a transfer?",
-        "a_01": "Simply enter your pickup and drop-off details, select your vehicle type, review the fare, and confirm your booking in minutes.",
-        "q_02": "Are prices fixed or subject to change?",
-        "a_02": "All prices shown are upfront and fixed. There are no hidden charges — what you see is what you pay.",
-        "q_03": "Can I modify or cancel my booking?",
-        "a_03": "Yes. You can easily modify or cancel a booking through your account dashboard. Cancellation policies may vary by trip type.",
-        "q_04": "How are drivers selected?",
-        "a_04": "All drivers are verified professionals with valid licenses and well-maintained vehicles to ensure safety, reliability, and comfort."
+        "h06": "ümumi suallar",
+        "h01": "Tez-tez verilən suallar",
+        "hp1": "Yardım masası",
+        "lv1": "CANLI SÖHBƏT",
+        "lv_d1": "Müştəri xidmətləri ilə əlaqə saxlayın.",
+        "q_01": "Transferi necə sifariş edə bilərəm?",
+        "a_01": "Sadəcə yığma və düşmə detalları daxil edin, nəqliyyat vasitəsi növünü seçin, qiyməti nəzərdən keçirin və sifarişinizi dəqiqələr içində təsdiqləyin.",
+        "q_02": "Qiymətlər sabitdir, yoxsa dəyişə bilər?",
+        "a_02": "Göstərilən bütün qiymətlər əvvəlcədən və sabitdir. Gizli xərclər yoxdur - gördüyünüz şey ödədiyinizdir.",
+        "q_03": "Sifarişimi dəyişdirə və ya ləğv edə bilərəm?",
+        "a_03": "Bəli. Sifarişi asanlıqla hesab paneliniz vasitəsilə dəyişdirə və ya ləğv edə bilərsiniz. Ləğv siyasətləri səyahət növünə görə dəyişə bilər.",
+        "q_04": "Sürücülər necə seçilir?",
+        "a_04": "Bütün sürücülər etibarlı, peşəkar lisenziyalara malik və təhlükəsizlik, etibarlılıq və rahatlığı təmin etmək üçün yaxşı saxlanılan nəqliyyat vasitələridir."
       }
     }
   },
@@ -373,111 +433,111 @@
   "operation": {
     "des_01": {
       "s": {
-        "ht_1": "Explore",
-        "ht_2": "Where We",
-        "ht_3": "Serve You Best",
-        "p_0": "Check popular routes, fares & travel times — discover your",
-        "p_1": "next seamless transfer experience.",
-        "ga_1": "Get The App",
-        "oa_1": "or",
-        "su_2": "Sign up",
-        "wt_01": "Why GetTranzport",
-        "wp_01": "Our Extensive Coverage",
-        "dis_01": "DISCLAIMER:",
-        "dis_c_02": "GetTranzport, together with its mobile app, operates as a booking platform that connects passengers with independent transport service providers. All transportation services are delivered directly by these providers to clients and are independent of the GetTranzport platform. GetTranzport does not control or dictate the terms and conditions under which transport services are offered. Our role is solely that of an intermediary — facilitating the booking process, not delivering the transport services themselves.",
-        "q_01": "How often do I get paid?",
-        "a_01": "Payments are processed weekly (or more often, depending on region) once your earnings reach a minimum threshold.",
-        "q_02": "Is there a loyalty or bonus plan?",
-        "a_02": "Yes — agents who reach performance milestones unlock higher commission rates and bonuses.",
-        "q_03": "Can I promote multiple vehicle types?",
-        "a_03": "Absolutely. You can refer rides across all vehicle classes available in your region.",
-        "q_04": "What support do I get?",
-        "a_04": "You’ll have access to multilingual support, training resources, and a dedicated partner manager."
+        "ht_1": "Kəşf et",
+        "ht_2": "Harada Biz",
+        "ht_3": "Sizə Ən Yaxşı Xidmət Edirik",
+        "p_0": "Məşhur marşrutları, tarifləri və səyahət vaxtlarını yoxlayın — sizin üçün kəşf edin",
+        "p_1": "növbəti problemsiz transfer təcrübəsi.",
+        "ga_1": "Tətbiqi əldə et",
+        "oa_1": "və ya",
+        "su_2": "Qeydiyyatdan keç",
+        "wt_01": "Niyə GetTranzport",
+        "wp_01": "Geniş Əhatəmiz",
+        "dis_01": "İKİNCİLİK:",
+        "dis_c_02": "GetTranzport, mobil tətbiqi ilə birlikdə, sərnişinləri müstəqil nəqliyyat xidmətləri təminatçıları ilə birləşdirən bir rezervasiya platforması kimi fəaliyyət göstərir. Bütün nəqliyyat xidmətləri bu təminatçılar tərəfindən müştərilərə birbaşa təqdim edilir və GetTranzport platformasından müstəqildir. GetTranzport, nəqliyyat xidmətlərinin təklif edildiyi şərtləri idarə etmir və ya müəyyən etmir. Bizim rolumuz yalnız vasitəçi olmaqdır — rezervasiya prosesini asanlaşdırmaq, nəqliyyat xidmətlərini özləri təqdim etmək deyil.",
+        "q_01": "Mən nə qədər tez-tez ödəniş alıram?",
+        "a_01": "Ödənişlər həftəlik (və ya bölgəyə görə daha tez-tez) sizin qazancınız minimum həddə çatdıqda işlənir.",
+        "q_02": "Sadiqlik və ya bonus planı varmı?",
+        "a_02": "Bəli — performans mərhələlərini keçən agentlər daha yüksək komissiya dərəcələri və bonuslar açır.",
+        "q_03": "Müxtəlif nəqliyyat vasitələrini tanıtdıra bilərəmmi?",
+        "a_03": "Tamamilə. Siz bölgənizdə mövcud olan bütün nəqliyyat vasitələri sinifləri üzrə gedişləri yönləndirə bilərsiniz.",
+        "q_04": "Hansı dəstəyi alıram?",
+        "a_04": "Siz çoxdilli dəstək, təlim resursları və xüsusi tərəfdaş meneceri ilə təmin olunacaqsınız."
       }
     }
   },
   "others": {
     "c_01n": {
       "s": {
-        "t": "GetTranzport is now operational on the web. Passengers can book rides and drivers can register while our apps await final approval.",
-        "ucl_01": "Use Current Location"
+        "t": "GetTranzport indi vebdə fəaliyyət göstərir. Sərnişinlər gedişləri rezerv edə bilər və sürücülər qeydiyyatdan keçə bilər, tətbiqlərimiz son təsdiqi gözləyir.",
+        "ucl_01": "Cari Yerləşməni İstifadə Et"
       }
     },
     "ci_01": {
       "s": {
-        "t": "Using this site you accept our",
-        "cp_0": "Cookies Policy",
-        "ct_1": "Contact"
+        "t": "Bu saytı istifadə edərək, bizim",
+        "cp_0": "Çərəzlər Siyasəti",
+        "ct_1": "Əlaqə"
       }
     },
     "i_n0": {
       "s": {
-        "t_0": "Airport Transfer",
-        "td_0": "GetTranzport.com provides seamless airport transportation across the world. Our service ensures smooth, stress-free movement between airports and destinations with real-time flight monitoring, experienced drivers, and fully transparent pricing.",
+        "t_0": "Hava Limanı Transferi",
+        "td_0": "GetTranzport.com dünyanın hər yerində problemsiz hava limanı nəqliyyatı təqdim edir. Xidmətimiz hava limanları və təyinatlar arasında real vaxt uçuş izləmə, təcrübəli sürücülər və tam şəffaf qiymətləndirmə ilə rahat, stressiz hərəkəti təmin edir.",
         "td_f0": [
-          "Real-time flight tracking",
-          "On-time pickup and drop-off",
-          "Professional, airport-trained drivers",
-          "Upfront pricing with no hidden fees",
-          "Suitable for international travelers."
+          "Real vaxt uçuş izləmə",
+          "Vaxtında götürmə və buraxma",
+          "Peşəkar, hava limanı təlimli sürücülər",
+          "Gizli ödənişlər olmadan əvvəlcədən qiymət",
+          "Beynəlxalq səyahətçilər üçün uyğundur."
         ],
         "t_1": "VIP Transfer",
-        "td_1": "Our VIP Transfer service offers premium, private, and luxury mobility for executives, celebrities, diplomats, and high-profile individuals.",
+        "td_1": "VIP Transfer xidmətimiz icraçılar, məşhurlar, diplomatlar və yüksək statuslu şəxslər üçün premium, özəl və lüks hərəkət təqdim edir.",
         "td_f1": [
-          "Luxury vehicles (Premium sedans, SUVs, executive cars)",
-          "Discreet, professional drivers",
-          "Priority handling and swift movement",
-          "Comfortable and secure travel",
-          "Ideal for corporate events, business travel, and high-status guests."
+          "Lüks nəqliyyat vasitələri (Premium sedanlar, SUV-lar, icraçı avtomobillər)",
+          "Gizli, peşəkar sürücülər",
+          "Prioritet müalicə və sürətli hərəkət",
+          "Rahat və təhlükəsiz səyahət",
+          "Korporativ tədbirlər, iş səyahətləri və yüksək statuslu qonaqlar üçün idealdır."
         ],
-        "t_2": "Long-Distance Ride-Hire",
-        "td_2": "Designed for intercity, interstate, and cross-country travel. Passengers choose from multiple driver offers, allowing personalized comfort and transparent long-distance pricing.",
+        "t_2": "Uzun Məsafəli Gediş",
+        "td_2": "Şəhərlərarası, ştatlararası və ölkələrarası səyahət üçün nəzərdə tutulmuşdur. Sərnişinlər bir neçə sürücü təklifindən seçərək, fərdi rahatlıq və şəffaf uzun məsafəli qiymətləndirmə əldə edirlər.",
         "td_f2": [
-          "Transparent driver-submitted fares",
-          "Comfortable vehicles suitable for long trips",
-          "Freedom to choose preferred driver and price",
-          "Ideal for business, relocation, or personal long-distance journeys."
+          "Şəffaf sürücü tərəfindən təqdim olunan tariflər",
+          "Uzun səyahətlər üçün uyğun rahat nəqliyyat vasitələri",
+          "Seçim azadlığı, arzu olunan sürücü və qiymət",
+          "İş, köç və ya şəxsi uzun məsafəli səyahətlər üçün idealdır."
         ],
-        "t_3": "City-to-City Ride-Hire",
-        "td_3": "Reliable transportation between cities within the same country. This service gives passengers flexibility, comfort, and full control over travel schedule—unlike fixed bus or flight times.",
+        "t_3": "Şəhərdən-Şəhərə Gediş",
+        "td_3": "Eyni ölkə daxilində şəhərlər arasında etibarlı nəqliyyat. Bu xidmət sərnişinlərə səyahət cədvəlində tam nəzarət, rahatlıq və çeviklik təqdim edir—sabit avtobus və ya uçuş vaxtlarından fərqli olaraq.",
         "td_f3": [
-          "Work and business travel",
-          "Visiting family or friends",
-          "Medical appointments",
-          "Shopping trips."
+          "İş və biznes səyahətləri",
+          "Ailə və dostları ziyarət etmək",
+          "Tibbi görüşlər",
+          "Alış-veriş səfərləri."
         ],
-        "t_4": "Airport Pick-Up & Drop-Off",
-        "td_4": "Door-to-door airport mobility service guaranteeing timely arrival and ease of movement. Drivers pick passengers from any location and drop them directly at their departure terminal.",
+        "t_4": "Hava Limanı Götürmə və Buraxma",
+        "td_4": "Vaxtında gəlmə və rahat hərəkət təmin edən qapıdan-qapıya hava limanı nəqliyyatı xidməti. Sürücülər sərnişinləri istənilən yerdən götürür və birbaşa yola düşmə terminalına buraxır.",
         "td_f4": [
-          "Immediate pickup from home, hotel, or office",
-          "Direct terminal drop-off",
-          "Real-time driver tracking",
-          "Multiple vehicle options for individuals and groups."
+          "Evdən, oteldən və ya ofisdən dərhal götürmə",
+          "Birbaşa terminala buraxma",
+          "Real vaxt sürücü izləmə",
+          "Fərdi və qruplar üçün bir neçə nəqliyyat vasitəsi seçimi."
         ],
-        "t_5": "Passenger Transfer",
-        "td_5": "Our general passenger mobility service for everyday transport needs or special private trips. Highly flexible and suitable for short, medium, or long-distance travel.",
+        "t_5": "Sərnişin Transferi",
+        "td_5": "Gündəlik nəqliyyat ehtiyacları və ya xüsusi özəl səfərlər üçün ümumi sərnişin nəqliyyatı xidmətimiz. Yüksək dərəcədə çevikdir və qısa, orta və ya uzun məsafəli səyahətlər üçün uyğundur.",
         "td_f5": [
-          "Vetted professional drivers",
-          "Multiple vehicle categories",
-          "Safe and reliable point-to-point travel",
-          "Ideal for personal, family, or corporate use"
+          "Təsdiqlənmiş peşəkar sürücülər",
+          "Bir neçə nəqliyyat vasitəsi kateqoriyası",
+          "Təhlükəsiz və etibarlı nöqtədən-nöqtəyə səyahət",
+          "Şəxsi, ailə və ya korporativ istifadə üçün idealdır"
         ],
-        "t_6": "Item Delivery",
-        "td_6": "Secure transportation of parcels, documents, fragile goods, personal items, and business materials. Suitable for both short and long-distance delivery.",
+        "t_6": "Məhsul Göndərmə",
+        "td_6": "Parsel, sənəd, həssas əşyalar, şəxsi əşyalar və iş materiallarının təhlükəsiz nəqliyyatı. Həm qısa, həm də uzun məsafəli göndərmə üçün uyğundur.",
         "td_f6": [
-          "Secure and safe handling",
-          "Real-time tracking",
-          "Fast door-to-door delivery",
-          "Ideal for urgent or same-day transport"
+          "Təhlükəsiz və etibarlı idarəetmə",
+          "Real vaxt izləmə",
+          "Tez qapıdan-qapıya göndərmə",
+          "Təcili və ya eyni gün nəqliyyatı üçün idealdır"
         ],
-        "t_7": "Bus Rental",
-        "td_7": "Large-capacity transportation service for events, tours, schools, weddings, and corporate gatherings. Available in multiple seating capacities depending on region.",
+        "t_7": "Avtobus Kirayəsi",
+        "td_7": "Tədbirlər, turlar, məktəblər, toylar və korporativ yığıncaqlar üçün böyük tutumlu nəqliyyat xidməti. Regiona görə bir neçə oturacaq tutumu ilə mövcuddur.",
         "td_f7": [
-          "Tourist groups",
-          "Event attendees",
-          "Corporate teams",
-          "School outings",
-          "Large families"
+          "Turist qrupları",
+          "Tədbir iştirakçıları",
+          "Korporativ komandalar",
+          "Məktəb gəzintiləri",
+          "Böyük ailələr"
         ]
       }
     }

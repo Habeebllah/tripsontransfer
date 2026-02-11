@@ -192,7 +192,7 @@ export default async function page({
                       <div className="flex items-center gap-3">
                         <div className="col-start gap-1">
                           <span className="text-Grey-400 text-sm">Pickup</span>
-                          <p className="max-w-[280px] text-sm">
+                          <p className="max-w-70 text-sm">
                             {(pickup ?? pickup_address) || "N/A"}
                           </p>
                         </div>
@@ -201,15 +201,15 @@ export default async function page({
                     {dropoff_date && dropoff_date.length > 0 ? (
                       <div className="flex-start ml-2 gap-3">
                         <div className="bg-Aqua-300 relative h-20 w-0.5">
-                          <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
+                          <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-1.75" />
                         </div>
                         <div className="bg-Aqua-300 relative h-20 w-0.5">
-                          <DownIcon className="text-Aqua-300 absolute -top-2 -left-[7px] rotate-180" />
+                          <DownIcon className="text-Aqua-300 absolute -top-2 -left-1.75 rotate-180" />
                         </div>
                       </div>
                     ) : (
                       <div className="bg-Aqua-300 relative ml-2 h-20 w-0.5">
-                        <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
+                        <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-1.75" />
                       </div>
                     )}
                     {(dropoff ?? dropoff_address) && (
@@ -309,7 +309,7 @@ export default async function page({
                   </h2>
                 </div>
                 <div className="w-full px-4 pb-5">
-                  <div className="flex-start h-[200px] gap-5">
+                  <div className="flex-start h-50 gap-5">
                     <div className="flex h-full flex-col items-center justify-between">
                       <div
                         className={cn(
@@ -435,7 +435,7 @@ export default async function page({
                   </div>
                   <div className="grid w-full grid-cols-1 gap-4 px-4 pb-5 md:grid-cols-[327px_1fr]">
                     <div className="col-start w-full gap-4">
-                      <div className="bg-Grey-25 flex-center relative min-h-[200px] w-full rounded-lg">
+                      <div className="bg-Grey-25 flex-center relative min-h-50 w-full rounded-lg">
                         <Image
                           src={primaryPicture?.url ?? "/svgs/no-ride.svg"}
                           alt="car image"

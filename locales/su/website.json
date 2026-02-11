@@ -2,84 +2,84 @@
   "about": {
     "ab_01": {
       "s": {
-        "h1": "About us",
-        "p_0": "GetTranzport.com is a world-wide long-distance ride-hiring and intercity mobility platform created to transform the global transportation landscape. Registered on August 20, 2024, GetTranzport.com was founded by Mr. Adewale Raheem with a clear mission to end the era of transportation companies dictating unfair fare prices to passengers.",
-        "p_1": "The platform introduces a revolutionary model where professional drivers set their own fare prices, and passengers instantly receive multiple quotes to choose from. This transparent pricing method is known as a private-sector-driven marketplace, where GetTranzport.com acts purely as an intermediary, ensuring fairness and balance without interfering in fare decisions.",
-        "mi_t": "Mission",
-        "mi_d": "To make long-distance travel fair, affordable, transparent, and globally accessible by giving passengers the power to choose their preferred ride prices and service providers.",
-        "vi_t": "Vision",
-        "vi_d": "To become the world’s leading long-distance ride-hiring marketplace—operating across all cities, languages, and currencies—connecting people to safe, professional, and reliable transport anywhere on Earth.",
-        "t_0w": "Why we exist",
-        "t_0d": "The platform was created to address global concerns about unfair and inflated transportation fares. Public complaints from passengers demanding transparency inspired the creation of GetTranzport.com. By enabling drivers to set competitive rates, passengers enjoy freedom of choice and an open, balanced marketplace.",
-        "w_h1": "What we offer",
+        "h1": "حولنا",
+        "p_0": "GetTranzport.com هي منصة عالمية لتأجير الرحلات لمسافات طويلة والتنقل بين المدن تم إنشاؤها لتحويل مشهد النقل العالمي. تم تسجيلها في 20 أغسطس 2024، أسسها السيد أديwale رحيم بمهمة واضحة لإنهاء عصر شركات النقل التي تفرض أسعار أجور غير عادلة على الركاب.",
+        "p_1": "تقدم المنصة نموذجًا ثوريًا حيث يقوم السائقون المحترفون بتحديد أسعار أجورهم الخاصة، ويتلقى الركاب على الفور عدة عروض للاختيار من بينها. تُعرف هذه الطريقة الشفافة في التسعير بسوق مدفوع بالقطاع الخاص، حيث تعمل GetTranzport.com كوسيط بحت، مما يضمن العدالة والتوازن دون التدخل في قرارات الأجرة.",
+        "mi_t": "المهمة",
+        "mi_d": "جعل السفر لمسافات طويلة عادلاً، ومتاحًا، وشفافًا، وقابلًا للوصول عالميًا من خلال منح الركاب القدرة على اختيار أسعار رحلاتهم المفضلة ومقدمي الخدمات.",
+        "vi_t": "الرؤية",
+        "vi_d": "أن نصبح السوق الرائدة عالميًا لتأجير الرحلات لمسافات طويلة - تعمل عبر جميع المدن، واللغات، والعملات - تربط الناس بالنقل الآمن، والمحترف، والموثوق في أي مكان على الأرض.",
+        "t_0w": "لماذا نحن موجودون",
+        "t_0d": "تم إنشاء المنصة لمعالجة المخاوف العالمية بشأن أسعار النقل غير العادلة والمبالغ فيها. ألهمت الشكاوى العامة من الركاب الذين يطالبون بالشفافية إنشاء GetTranzport.com. من خلال تمكين السائقين من تحديد أسعار تنافسية، يتمتع الركاب بحرية الاختيار وسوق مفتوحة ومتوازنة.",
+        "w_h1": "ما نقدمه",
         "wo": [
           {
-            "t": "Instant-Response Ride-Hiring",
-            "d": "Immediate driver offers for urgent trips."
+            "t": "تأجير الرحلات مع استجابة فورية",
+            "d": "عروض سائق فورية للرحلات العاجلة."
           },
           {
-            "t": "Multiple Fare Quotes",
-            "d": "Passengers choose the best price offered by drivers."
+            "t": "عروض أسعار متعددة",
+            "d": "يختار الركاب أفضل سعر يقدمه السائقون."
           },
           {
-            "t": "Worldwide Operations",
-            "d": "Available in all cities, languages, and currencies."
+            "t": "عمليات عالمية",
+            "d": "متاحة في جميع المدن، واللغات، والعملات."
           },
           {
-            "t": "Long-Distance & Intercity Rides",
-            "d": "City-to-city and cross-regional travel."
+            "t": "رحلات لمسافات طويلة والتنقل بين المدن",
+            "d": "السفر من مدينة إلى أخرى وعبر المناطق."
           },
           {
-            "t": "Airport Transfers",
-            "d": "Reliable pickup and drop-off worldwide."
+            "t": "نقل المطار",
+            "d": "استلام وتسليم موثوق في جميع أنحاء العالم."
           },
           {
-            "t": "Chauffeur & Executive Services",
-            "d": "Corporate-level and VIP transportation."
+            "t": "خدمات السائقين والتنفيذيين",
+            "d": "نقل على مستوى الشركات وVIP."
           },
           {
-            "t": "Shared Rides",
-            "d": "Cost-effective options through ride-sharing."
+            "t": "رحلات مشتركة",
+            "d": "خيارات اقتصادية من خلال مشاركة الرحلات."
           },
           {
-            "t": "Delivery & Light Cargo Transport",
-            "d": "For approved goods."
+            "t": "نقل البضائع الخفيفة والتوصيل",
+            "d": "للأشياء المعتمدة."
           }
         ],
         "oo": [
           {
-            "t": "Core values",
+            "t": "القيم الأساسية",
             "l": [
-              "Transparency",
-              "Fairness",
-              "Innovation",
-              "Global Access",
-              "Safety",
-              "Professionalism",
-              "Empowerment"
+              "الشفافية",
+              "العدالة",
+              "الابتكار",
+              "الوصول العالمي",
+              "السلامة",
+              "الاحترافية",
+              "تمكين"
             ]
           },
           {
-            "t": "Who we serve",
+            "t": "من نخدم",
             "l": [
-              "Long-distance travelers",
-              "Intercity commuters",
-              "Students",
-              "Business professionals",
-              "Families",
-              "Tourists",
-              "Budget-conscious riders",
-              "Emergency travelers",
-              "Drivers seeking fair earning opportunities"
+              "المسافرون لمسافات طويلة",
+              "المترددون بين المدن",
+              "الطلاب",
+              "المحترفون في الأعمال",
+              "العائلات",
+              "السياح",
+              "الركاب ذوو الميزانية المحدودة",
+              "المسافرون في حالات الطوارئ",
+              "السائقون الذين يبحثون عن فرص كسب عادلة"
             ]
           },
           {
-            "t": "Global advantage",
-            "d": "GetTranzport.com operates in all cities of every country, supports every major global language, and transacts in all currencies. This makes the platform universally accessible and adaptable to passengers and drivers around the world."
+            "t": "الميزة العالمية",
+            "d": "تعمل GetTranzport.com في جميع مدن كل دولة، وتدعم كل لغة عالمية رئيسية، وتتعامل بجميع العملات. وهذا يجعل المنصة متاحة عالميًا وقابلة للتكيف مع الركاب والسائقين في جميع أنحاء العالم."
           },
           {
-            "t": "A NEW ERA OF LONG-DISTANCE MOBILITY",
-            "d": "GetTranzport.com is redefining transportation with fairness, innovation, and customer choice at its core. Your journey, your driver, your price — worldwide."
+            "t": "عصر جديد من التنقل لمسافات طويلة",
+            "d": "تقوم GetTranzport.com بإعادة تعريف النقل مع العدالة، والابتكار، واختيار العملاء في جوهرها. رحلتك، سائقك، سعرك - في جميع أنحاء العالم."
           }
         ]
       }
@@ -89,27 +89,27 @@
   "agent": {
     "a_0": {
       "s": {
-        "t": "Earn More with GetTranzport Agents",
-        "d_01": "Partner with us — get up to 70% commission, full support,",
-        "d_02": "and fast payouts across global markets.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "اكسب المزيد مع وكلاء GetTranzport",
+        "d_01": "تعاون معنا - احصل على عمولة تصل إلى 70%، دعم كامل،",
+        "d_02": "ودفعات سريعة عبر الأسواق العالمية.",
+        "w_t0": "لماذا GetTranzport",
+        "w_t1": "لماذا تتعاون معنا",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "سفر مخصص وفوترة",
+            "d": "احصل على أسعار وفوترة مصممة لاحتياجات مؤسستك - فوترة واضحة، شروط دفع مرنة."
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "توسع بسهولة",
+            "d": "سواء كانت أحداث ليوم واحد أو نقل مستمر للموظفين والعملاء، لدينا القدرة والشبكة عالميًا."
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "خدمة موثوقة ومتميزة",
+            "d": "حافظ على معايير عالية: مركبات موثوقة، سائقون محترفون، وخدمة تتماشى مع سمعة علامتك التجارية."
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "دعم مخصص وتكنولوجيا",
+            "d": "من إدارة الحسابات إلى تتبع الرحلات في الوقت الحقيقي وأدوات التقارير - إدارة تحويلاتك بكفاءة وشفافية."
           }
         ]
       }
@@ -122,35 +122,35 @@
   "business": {
     "b_0": {
       "s": {
-        "t": "Seamless Transport Solutions for Your Business",
-        "d_01": "Corporate travel simplified — reliable transfers, custom",
-        "d_02": "pricing, and dedicated support.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "حلول النقل السلسة لعملك",
+        "d_01": "تسهيل السفر المؤسسي - تحويلات موثوقة، تسعير مخصص،",
+        "d_02": "ودعم مخصص.",
+        "w_t0": "لماذا GetTranzport",
+        "w_t1": "لماذا الشراكة معنا",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "سفر مخصص وفوترة",
+            "d": "احصل على الأسعار والفوترة المصممة لاحتياجات مؤسستك - فوترة واضحة، شروط دفع مرنة."
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "التوسع بسهولة",
+            "d": "سواء كانت أحداث ليوم واحد أو نقل مستمر للموظفين والعملاء، لدينا القدرة والشبكة عالميًا."
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "خدمة موثوقة ومتميزة",
+            "d": "الحفاظ على معايير عالية: مركبات موثوقة، سائقون محترفون، وخدمة تتماشى مع سمعة علامتك التجارية."
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "دعم مخصص وتكنولوجيا",
+            "d": "من إدارة الحسابات إلى تتبع الرحلات في الوقت الحقيقي وأدوات التقارير - إدارة تحويلاتك بكفاءة وشفافية."
           }
         ],
-        "q_01": "Can I set up payments on invoice?",
-        "a_01": "Yes — for approved business partners, we offer monthly invoicing or scheduled billing as needed.",
-        "q_02": "What if I need multiple transfers at once?",
-        "a_02": "We support bulk bookings and recurring reservations, ideal for corporate shuttles, events, or airport transfers.",
-        "q_03": "Are there volume discounts or special rates?",
-        "a_03": "Absolutely — the more you travel, the better the pricing. Custom rates are possible based on partnership scale."
+        "q_01": "هل يمكنني إعداد المدفوعات على الفاتورة؟",
+        "a_01": "نعم - للشركاء التجاريين المعتمدين، نقدم الفوترة الشهرية أو الفوترة المجدولة حسب الحاجة.",
+        "q_02": "ماذا لو كنت بحاجة إلى تحويلات متعددة في وقت واحد؟",
+        "a_02": "ندعم الحجوزات الكبيرة والحجوزات المتكررة، مثالية للحافلات المؤسسية، الأحداث، أو تحويلات المطار.",
+        "q_03": "هل هناك خصومات على الحجم أو أسعار خاصة؟",
+        "a_03": "بالتأكيد - كلما سافرت أكثر، كانت الأسعار أفضل. الأسعار المخصصة ممكنة بناءً على حجم الشراكة."
       }
     }
   },
@@ -158,33 +158,93 @@
   "driver": {
     "d_0": {
       "s": {
-        "t": "Drive with GetTranzport. Maximize Your Earnings.",
-        "d_01": "Join our partner network, get bookings in your area, and",
-        "d_02": "create your own flexible schedule - all with no hidden fees.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "قدّم مع GetTranzport. زوّد أرباحك.",
+        "d_01": "انضم إلى شبكة شركائنا، احصل على حجوزات في منطقتك، و",
+        "d_02": "أنشئ جدولك المرن الخاص - كل ذلك بدون رسوم خفية.",
+        "w_t0": "لماذا GetTranzport",
+        "w_t1": "لماذا الشراكة معنا",
         "f": [
           {
-            "t": "Choose Your Hours",
-            "d": "Work when it suits you—day, night, weekends. Accept rides that match your own routine without minimum or maximum limits."
+            "t": "اختر ساعاتك",
+            "d": "اعمل عندما يناسبك - نهارًا، ليلًا، في عطلات نهاية الأسبوع. اقبل الرحلات التي تتناسب مع روتينك دون حدود دنيا أو قصوى."
           },
           {
-            "t": "Transparent & Fair Pay",
-            "d": "We guarantee clear rates—what you see is what you earn. No surprises or phantom deductions."
+            "t": "أجر شفاف وعادل",
+            "d": "نضمن أسعارًا واضحة - ما تراه هو ما تكسبه. لا مفاجآت أو خصومات وهمية."
           },
           {
-            "t": "More Rides, More Income",
-            "d": "Tap into our growing user base. Receive ride requests automatically in your preferred geofenced area."
+            "t": "المزيد من الرحلات، المزيد من الدخل",
+            "d": "استفد من قاعدة مستخدمينا المتزايدة. استقبل طلبات الرحلات تلقائيًا في منطقتك المفضلة المحددة جغرافيًا."
           },
           {
-            "t": "Tools & Support You Can Trust",
-            "d": "Access real-time trip tracking, driver ratings, local support, and a dashboard that makes managing rides easy."
+            "t": "أدوات ودعم يمكنك الوثوق به",
+            "d": "احصل على تتبع الرحلات في الوقت الحقيقي، تقييمات السائقين، دعم محلي، ولوحة تحكم تجعل إدارة الرحلات سهلة."
           }
         ]
       }
     }
   },
-  "footer": "{\n  \"footer\": {\n    \"s\": {\n      \"0\": {\n        \"t\": \"الخدمات الأساسية\",\n        \"i\": [\n          \"نقل المطار\",\n          \"نقل VIP\",\n          \"استئجار رحلة لمسافات طويلة\",\n          \"استئجار رحلة من مدينة إلى مدينة\",\n          \"استقبال وتوصيل المطار\",\n          \"نقل الركاب\",\n          \"توصيل العناصر\",\n          \"تأجير الحافلات\"\n        ]\n      },\n      \"1\": {\n        \"t\": \"الشركة\",\n        \"i\": [\n          \"معلومات عنا\",\n          \"دول العمليات\",\n          \"للسائقين\",\n          \"للأعمال\",\n          \"للوكلاء\"\n        ]\n      },\n      \"2\": {\n        \"t\": \"الدعم\",\n        \"i\": [\"احصل على المساعدة\", \"الأسئلة الشائعة\", \"دليل السائق\", \"دليل الركاب\"]\n      },\n      \"3\": {\n        \"t\": \"القانوني\",\n        \"i\": [\n          \"سياسة الخصوصية\",\n          \"مقالات العمليات\",\n          \"اتفاقية الخدمة\",\n          \"الشروط والأحكام\",\n          \"سياسة إلغاء الرحلات وعدم الحضور مع الإرشادات\"\n        ]\n      },\n      \"4\": {\n        \"t\": \"الاتصال\",\n        \"i\": [\n          \"info@GetTranzport.com\",\n          \"support@GetTranzport.com\",\n          \"+1 812-365-1362 (اتصال ورسائل نصية فقط)\",\n          \"+1 431-334-2841 (دردشة واتساب فقط)\"\n        ]\n      },\n      \"5\": {\n        \"t\": \"قم بتنزيل تطبيقاتنا المحمولة:\",\n        \"p\": \"\\\"GetTranzport\\\" - رحلة شاملة (للركاب)\",\n        \"d\": \"\\\"GetTranzport\\\" - سائق شامل (للسائقين)\"\n      },\n      \"6\": \"تواصل معنا على منصاتنا الاجتماعية\"\n    }\n  }\n}",
+  "footer": {
+    "s": {
+      "0": {
+        "t": "Core Services",
+        "i": [
+          "Airport Transfer",
+          "VIP Transfer",
+          "Long Distance Ride-Hire",
+          "City-to-City Ride-Hire",
+          "Airport Pick-Up & Drop-Off",
+          "Passenger Transfer",
+          "Item Delivery",
+          "Bus Rental"
+        ]
+      },
+      "1": {
+        "t": "Company",
+        "i": [
+          "About Us",
+          "Countries of operations",
+          "For Drivers",
+          "For business",
+          "For Agents"
+        ]
+      },
+      "2": {
+        "t": "Support",
+        "i": [
+          "Get Help",
+          "FAQS",
+          "Driver Manual",
+          "Passenger Manual"
+        ]
+      },
+      "3": {
+        "t": "Legal",
+        "i": [
+          "Privacy Policy",
+          "Operations Articles",
+          "Service Agreement",
+          "Terms & Conditions",
+          "Ride Cancellation & No-Show Policy with Guidelines"
+        ]
+      },
+      "4": {
+        "t": "Contact",
+        "i": [
+          "info@GetTranzport.com",
+          "support@GetTranzport.com",
+          "+1 812-365-1362 (Call & SMS only)",
+          "+1 431-334-2841 (WhatsApp chat only)"
+        ]
+      },
+      "5": {
+        "t": "Download our mobile apps:",
+        "p": "GetTranzport - Ubiquitous Ride (for passengers)",
+        "d": "GetTranzport - Ubiquitous Driver (for drivers)"
+      },
+      "6": "Connect with us on our social platforms"
+    }
+  },
   "get_offer_text": "احصل على العروض",
   "header_auth_title": "سجل",
   "header_currency_title": "عملة",
@@ -198,131 +258,131 @@
   "landing_page": {
     "hero": {
       "s": {
-        "h01": "Ride/Km",
-        "h02": "Ride/Hr",
-        "h03": "Delivery/Kg",
-        "h04": "Please select a valid service tab.",
-        "rft_01": "From",
-        "rt_02": "To",
-        "rfplt_03": "Address, airport, hotel",
-        "rpu_01": "Pick Up",
-        "irt_12": "Instant Ride",
-        "ret_02": "Ride ends",
-        "t1_0": "Add Return",
-        "ta_01": "Adult",
-        "tk_02": "Kids",
-        "tl_01": "Luggage",
-        "tk_001": "Infant carrier",
-        "tkd_001": "Up to 10 kg, 6 months",
-        "tk_002": "Convertible seat",
-        "tkd_002": "9-10 kg, 0-7 years",
-        "tk_003": "Booster seat",
-        "tkd_003": "22-36 kg, 6-12 years",
-        "gt__10": "Get Offers",
-        "gd__10": "Done",
-        "hr_01": "End at another location",
-        "hrw_01": "When to pick up",
-        "hrd_01": "for 1hour",
-        "hrd_02": "for 2hours",
-        "hrd_03": "for 3hours",
-        "hrd_04": "for 4hours",
-        "hrd_05": "for 5hours",
-        "dl_01": "Instant Delivery",
-        "dl_pt_01": "Package Type",
-        "dl_com_01": "Comment",
-        "dl_com_01_pl": "Select",
-        "dl_com_01_dp": "Please specify weight, dimensions and contents of your deliv...",
-        "dt_01": "Food",
-        "dt_02": "Groceries",
-        "dt_03": "Documents",
-        "dt_04": "Electronics",
-        "dt_05": "Clothing & Accessories",
-        "dt_06": "Medicines / Pharmacy",
-        "dt_07": "Fragile Items",
-        "dt_08": "Small Parcel",
-        "dt_09": "Medium Parcel",
-        "dt_10": "Large Parcel",
-        "dt_11": "Furniture / Bulky Item",
-        "dt_12": "Flowers & Gifts",
-        "dt_13": "Pet Supplies",
-        "dt_14": "Personal Items",
-        "dt_15": "Stationery / Office Supplies"
+        "h01": "ركوب/كم",
+        "h02": "ركوب/ساعة",
+        "h03": "توصيل/كجم",
+        "h04": "يرجى اختيار علامة الخدمة الصحيحة.",
+        "rft_01": "من",
+        "rt_02": "إلى",
+        "rfplt_03": "عنوان، مطار، فندق",
+        "rpu_01": "استلام",
+        "irt_12": "ركوب فوري",
+        "ret_02": "تنتهي الرحلة",
+        "t1_0": "أضف عودة",
+        "ta_01": "بالغ",
+        "tk_02": "أطفال",
+        "tl_01": "أمتعة",
+        "tk_001": "حامل رضيع",
+        "tkd_001": "حتى 10 كجم، 6 أشهر",
+        "tk_002": "مقعد قابل للتحويل",
+        "tkd_002": "9-10 كجم، 0-7 سنوات",
+        "tk_003": "مقعد معزز",
+        "tkd_003": "22-36 كجم، 6-12 سنة",
+        "gt__10": "احصل على العروض",
+        "gd__10": "تم",
+        "hr_01": "انتهى في موقع آخر",
+        "hrw_01": "متى يتم الاستلام",
+        "hrd_01": "لمدة ساعة واحدة",
+        "hrd_02": "لمدة ساعتين",
+        "hrd_03": "لمدة ثلاث ساعات",
+        "hrd_04": "لمدة أربع ساعات",
+        "hrd_05": "لمدة خمس ساعات",
+        "dl_01": "توصيل فوري",
+        "dl_pt_01": "نوع الطرد",
+        "dl_com_01": "تعليق",
+        "dl_com_01_pl": "اختر",
+        "dl_com_01_dp": "يرجى تحديد الوزن والأبعاد ومحتويات توصيلك...",
+        "dt_01": "طعام",
+        "dt_02": "بقالة",
+        "dt_03": "مستندات",
+        "dt_04": "إلكترونيات",
+        "dt_05": "ملابس وإكسسوارات",
+        "dt_06": "أدوية / صيدلية",
+        "dt_07": "أشياء هشة",
+        "dt_08": "طرد صغير",
+        "dt_09": "طرد متوسط",
+        "dt_10": "طرد كبير",
+        "dt_11": "أثاث / عنصر ضخم",
+        "dt_12": "زهور وهدايا",
+        "dt_13": "لوازم الحيوانات الأليفة",
+        "dt_14": "أشياء شخصية",
+        "dt_15": "قرطاسية / لوازم مكتبية"
       }
     },
     "w_1": {
       "s": {
-        "h01": "Travel Made Simple & Reliable",
-        "h06": "Why GetTranzport",
-        "p_01": "At GetTranzport.com, our mission is to redefine long-distance travel by making every journey easier, safer, and more transparent for both passengers and drivers. We operate in all cities and all countries of the world — speaking every language and transacting in every currency — to give you a reliable ride-hiring experience anywhere you go.",
-        "ct_1": "Reliable Every Time",
-        "cd_1": "We ensure timely pickups and smooth rides, so you never worry about delays or missed appointments.",
-        "ct_2": "Transparent Pricing",
-        "cd_2": "No hidden costs or surprise fees — get clear, upfront fares you can trust before you book.",
-        "ct_3": "Comfort & Choice",
-        "cd_3": "From economy cars to luxury vans, choose the ride that fits your style, group size, or occasion.",
-        "ct_4": "Safety First Always",
-        "cd_4": "All drivers are verified professionals, vehicles well-maintained, and your journey secured with strict safety standards."
+        "h01": "السفر أصبح بسيطًا وموثوقًا",
+        "h06": "لماذا GetTranzport",
+        "p_01": "في GetTranzport.com، مهمتنا هي إعادة تعريف السفر لمسافات طويلة من خلال جعل كل رحلة أسهل وأكثر أمانًا وشفافية لكل من الركاب والسائقين. نحن نعمل في جميع المدن وجميع دول العالم - نتحدث كل لغة ونتعامل بكل عملة - لنقدم لك تجربة موثوقة لاستئجار الرحلات أينما كنت.",
+        "ct_1": "موثوق في كل مرة",
+        "cd_1": "نحن نضمن استلامات في الوقت المحدد وركوب سلس، لذا لن تقلق أبدًا بشأن التأخيرات أو المواعيد الفائتة.",
+        "ct_2": "أسعار شفافة",
+        "cd_2": "لا تكاليف خفية أو رسوم مفاجئة - احصل على أسعار واضحة ومباشرة يمكنك الوثوق بها قبل الحجز.",
+        "ct_3": "راحة واختيار",
+        "cd_3": "من السيارات الاقتصادية إلى الفانات الفاخرة، اختر الرحلة التي تناسب أسلوبك أو حجم مجموعتك أو المناسبة.",
+        "ct_4": "السلامة أولاً دائمًا",
+        "cd_4": "جميع السائقين محترفون موثوقون، والمركبات جيدة الصيانة، ورحلتك مؤمنة بمعايير سلامة صارمة."
       }
     },
     "ov_2": {
       "s": {
-        "t_01": "Our fleet of vehicle types",
-        "v_01": "Economy",
-        "v_02": "Comfort",
-        "v_03": "Business",
-        "v_04": "Premium",
+        "t_01": "أسطولنا من أنواع المركبات",
+        "v_01": "اقتصادي",
+        "v_02": "مريح",
+        "v_03": "عمل",
+        "v_04": "فاخر",
         "v_05": "VIP",
         "v_06": "SUV",
-        "v_07": "Van",
-        "v_08": "Minibus",
-        "v_09": "Bus",
-        "v_10": "Delivery"
+        "v_07": "فان",
+        "v_08": "مينيباص",
+        "v_09": "حافلة",
+        "v_10": "توصيل"
       }
     },
     "u_03": {
       "s": {
-        "h01": "Who uses GetTranzport",
-        "u_01": "As Carrier",
-        "ud_01": "A GetTranzport carrier is an independent transportation company or driver who partners with the GetTranzport.com online marketplace to offer their services for private transfers, long-distance trips, airport pick-up & drop-off services, and chauffeured rides. GetTranzport acts as an intermediary, connecting passengers with these carriers who provide a range of vehicles, from economy to premium classes of vehicles, and set their own prices. Passengers can view each carrier's profiles, driver's vehicle's photo, and driver's ratings before booking to find a suitable and safe ride according to his/her budget.",
-        "u_02": "As Driver",
-        "ud_02": "A GetTranzport driver is an independent contractor who uses the GetTranzport app to find and complete Passenger's transport requests, which are booked instantly or in advance. <br> Drivers can register through the app or website to receive ride requests, bid on them, and choose which ones to accept to maximize earnings on weekly basis. Drivers are responsible for their own vehicle maintenance and must adhere to GetTranzport's safety guidelines on professionalism and compliance to maintain their rating and avoid penalties.",
-        "u_03": "As Passenger",
-        "ud_03": "A GetTranzport passenger is a customer who uses the GetTranzport.com online marketplace to book private transfers, long-distance trips, airport pick-up & drop-off services, chauffeur-driven rides. <br> These passengers can book various services, such as airport transfers, city rides, or longer intercity journeys, and can view vehicle details, photos, and driver ratings before booking. The platform also allows for features like live location sharing & messaging with the driver and customer support.",
-        "u_04": "As Business Agent",
-        "ud_04": "A GetTranzport business agent is a term that can refer to a driver or transportation company that is partnered with GetTranzport.com, a global online marketplace for passenger trip transfers and chauffeured car rentals. <br> These agents act as the service providers, connecting with passengers through the platform to offer their vehicles and services for airport transfers, hourly car rentals, and other transportation needs. The platform connects them with passengers who can then book rides at competitive prices."
+        "h01": "من يستخدم GetTranzport",
+        "u_01": "كناقل",
+        "ud_01": "ناقل GetTranzport هو شركة نقل مستقلة أو سائق يتعاون مع سوق GetTranzport.com عبر الإنترنت لتقديم خدماته للنقل الخاص، والرحلات الطويلة، وخدمات الاستلام والتوصيل من وإلى المطار، والرحلات مع سائق. تعمل GetTranzport كوسيط، تربط الركاب بهؤلاء الناقلين الذين يقدمون مجموعة من المركبات، من الاقتصادية إلى الفئات الفاخرة، ويحددون أسعارهم الخاصة. يمكن للركاب عرض ملفات تعريف كل ناقل، وصورة مركبة السائق، وتقييمات السائق قبل الحجز للعثور على رحلة مناسبة وآمنة وفقًا لميزانيتهم.",
+        "u_02": "كسائق",
+        "ud_02": "سائق GetTranzport هو مقاول مستقل يستخدم تطبيق GetTranzport للعثور على طلبات نقل الركاب وإكمالها، والتي يتم حجزها على الفور أو مسبقًا. <br> يمكن للسائقين التسجيل من خلال التطبيق أو الموقع الإلكتروني لتلقي طلبات الرحلات، والمزايدة عليها، واختيار أي منها لقبولها لتعظيم الأرباح على أساس أسبوعي. السائقون مسؤولون عن صيانة مركباتهم الخاصة ويجب عليهم الالتزام بإرشادات السلامة الخاصة بـ GetTranzport بشأن الاحتراف والامتثال للحفاظ على تقييمهم وتجنب العقوبات.",
+        "u_03": "كراكب",
+        "ud_03": "راكب GetTranzport هو عميل يستخدم سوق GetTranzport.com عبر الإنترنت لحجز النقل الخاص، والرحلات الطويلة، وخدمات الاستلام والتوصيل من وإلى المطار، والرحلات مع سائق. <br> يمكن لهؤلاء الركاب حجز خدمات متنوعة، مثل النقل من وإلى المطار، أو الرحلات داخل المدينة، أو الرحلات الطويلة بين المدن، ويمكنهم عرض تفاصيل المركبة، والصور، وتقييمات السائق قبل الحجز. تتيح المنصة أيضًا ميزات مثل مشاركة الموقع المباشر & المراسلة مع السائق ودعم العملاء.",
+        "u_04": "كوكيل أعمال",
+        "ud_04": "وكيل أعمال GetTranzport هو مصطلح يمكن أن يشير إلى سائق أو شركة نقل تتعاون مع GetTranzport.com، وهو سوق عالمي عبر الإنترنت لنقل رحلات الركاب وتأجير السيارات مع سائق. <br> هؤلاء الوكلاء يعملون كمقدمي الخدمة، ويتواصلون مع الركاب من خلال المنصة لتقديم مركباتهم وخدماتهم لنقل المطار، وتأجير السيارات بالساعة، واحتياجات النقل الأخرى. تربط المنصة بينهم وبين الركاب الذين يمكنهم بعد ذلك حجز الرحلات بأسعار تنافسية."
       }
     },
     "r_04": {
       "s": {
-        "t_01": "Enter your route and select car",
-        "t_02": "Complete booking form",
-        "t_03": "Meet your driver",
-        "td_01": "Enter all the required data in the search field and then choose the desired vehicle.",
-        "td_02": "Enter the details of the lead passenger, add extras if you wish. Proceed to payment and receive your voucher.",
-        "td_03": "You will receive your driver's details 6 hours prior to pickup and he will be waiting for you on-site with a Name Sign."
+        "t_01": "أدخل مسارك واختر السيارة",
+        "t_02": "أكمل نموذج الحجز",
+        "t_03": "التقِ بسائقك",
+        "td_01": "أدخل جميع البيانات المطلوبة في حقل البحث ثم اختر المركبة المرغوبة.",
+        "td_02": "أدخل تفاصيل الراكب الرئيسي، أضف إضافات إذا رغبت. تابع إلى الدفع واستلم قسيمتك.",
+        "td_03": "ستتلقى تفاصيل سائقك قبل 6 ساعات من الاستلام وسيكون في انتظارك في الموقع مع لافتة باسمك."
       }
     },
     "t_05": {
       "s": {
-        "t_h_t_01": "Stories From the Road",
-        "t_h_t_06": "Testimonies"
+        "t_h_t_01": "قصص من الطريق",
+        "t_h_t_06": "شهادات"
       }
     },
     "f_06": {
       "s": {
-        "h06": "common questions",
-        "h01": "Frequently asked questions",
-        "hp1": "Help desk",
-        "lv1": "LIVE CHAT",
-        "lv_d1": "Contact with customer services.",
-        "q_01": "How do I book a transfer?",
-        "a_01": "Simply enter your pickup and drop-off details, select your vehicle type, review the fare, and confirm your booking in minutes.",
-        "q_02": "Are prices fixed or subject to change?",
-        "a_02": "All prices shown are upfront and fixed. There are no hidden charges — what you see is what you pay.",
-        "q_03": "Can I modify or cancel my booking?",
-        "a_03": "Yes. You can easily modify or cancel a booking through your account dashboard. Cancellation policies may vary by trip type.",
-        "q_04": "How are drivers selected?",
-        "a_04": "All drivers are verified professionals with valid licenses and well-maintained vehicles to ensure safety, reliability, and comfort."
+        "h06": "أسئلة شائعة",
+        "h01": "أسئلة متكررة",
+        "hp1": "مكتب المساعدة",
+        "lv1": "دردشة مباشرة",
+        "lv_d1": "الاتصال بخدمات العملاء.",
+        "q_01": "كيف أحجز نقل؟",
+        "a_01": "ببساطة أدخل تفاصيل الاستلام والتوصيل، اختر نوع المركبة، راجع الأجرة، وأكد حجزك في دقائق.",
+        "q_02": "هل الأسعار ثابتة أم قابلة للتغيير؟",
+        "a_02": "جميع الأسعار المعروضة هي مقدمة وثابتة. لا توجد رسوم خفية - ما تراه هو ما تدفعه.",
+        "q_03": "هل يمكنني تعديل أو إلغاء حجزي؟",
+        "a_03": "نعم. يمكنك بسهولة تعديل أو إلغاء حجز من خلال لوحة التحكم الخاصة بحسابك. قد تختلف سياسات الإلغاء حسب نوع الرحلة.",
+        "q_04": "كيف يتم اختيار السائقين؟",
+        "a_04": "جميع السائقين محترفون موثوقون مع تراخيص سارية ومركبات جيدة الصيانة لضمان السلامة والموثوقية والراحة."
       }
     }
   },
@@ -373,111 +433,111 @@
   "operation": {
     "des_01": {
       "s": {
-        "ht_1": "Explore",
-        "ht_2": "Where We",
-        "ht_3": "Serve You Best",
-        "p_0": "Check popular routes, fares & travel times — discover your",
-        "p_1": "next seamless transfer experience.",
-        "ga_1": "Get The App",
-        "oa_1": "or",
-        "su_2": "Sign up",
-        "wt_01": "Why GetTranzport",
-        "wp_01": "Our Extensive Coverage",
-        "dis_01": "DISCLAIMER:",
-        "dis_c_02": "GetTranzport, together with its mobile app, operates as a booking platform that connects passengers with independent transport service providers. All transportation services are delivered directly by these providers to clients and are independent of the GetTranzport platform. GetTranzport does not control or dictate the terms and conditions under which transport services are offered. Our role is solely that of an intermediary — facilitating the booking process, not delivering the transport services themselves.",
-        "q_01": "How often do I get paid?",
-        "a_01": "Payments are processed weekly (or more often, depending on region) once your earnings reach a minimum threshold.",
-        "q_02": "Is there a loyalty or bonus plan?",
-        "a_02": "Yes — agents who reach performance milestones unlock higher commission rates and bonuses.",
-        "q_03": "Can I promote multiple vehicle types?",
-        "a_03": "Absolutely. You can refer rides across all vehicle classes available in your region.",
-        "q_04": "What support do I get?",
-        "a_04": "You’ll have access to multilingual support, training resources, and a dedicated partner manager."
+        "ht_1": "استكشاف",
+        "ht_2": "أين نحن",
+        "ht_3": "نخدمك بأفضل شكل",
+        "p_0": "تحقق من الطرق الشائعة، الأسعار وأوقات السفر — اكتشف تجربتك",
+        "p_1": "التحويل السلس التالي.",
+        "ga_1": "احصل على التطبيق",
+        "oa_1": "أو",
+        "su_2": "سجل الآن",
+        "wt_01": "لماذا GetTranzport",
+        "wp_01": "تغطيتنا الواسعة",
+        "dis_01": "إشعار:",
+        "dis_c_02": "تعمل GetTranzport، مع تطبيقها المحمول، كمنصة حجز تربط الركاب بمقدمي خدمات النقل المستقلين. جميع خدمات النقل يتم تقديمها مباشرة من قبل هؤلاء المزودين للعملاء وهي مستقلة عن منصة GetTranzport. لا تتحكم GetTranzport أو تحدد الشروط والأحكام التي يتم بموجبها تقديم خدمات النقل. دورنا هو فقط كوسيط — تسهيل عملية الحجز، وليس تقديم خدمات النقل نفسها.",
+        "q_01": "كم مرة أتلقى المدفوعات؟",
+        "a_01": "تتم معالجة المدفوعات أسبوعيًا (أو أكثر تكرارًا، حسب المنطقة) بمجرد أن تصل أرباحك إلى حد أدنى معين.",
+        "q_02": "هل هناك خطة ولاء أو مكافآت؟",
+        "a_02": "نعم — الوكلاء الذين يصلون إلى معالم الأداء يفتحون معدلات عمولة أعلى ومكافآت.",
+        "q_03": "هل يمكنني الترويج لعدة أنواع من المركبات؟",
+        "a_03": "بالتأكيد. يمكنك الإشارة إلى الرحلات عبر جميع فئات المركبات المتاحة في منطقتك.",
+        "q_04": "ما الدعم الذي أحصل عليه؟",
+        "a_04": "ستحصل على دعم متعدد اللغات، موارد تدريب، ومدير شريك مخصص."
       }
     }
   },
   "others": {
     "c_01n": {
       "s": {
-        "t": "GetTranzport is now operational on the web. Passengers can book rides and drivers can register while our apps await final approval.",
-        "ucl_01": "Use Current Location"
+        "t": "GetTranzport الآن يعمل على الويب. يمكن للركاب حجز الرحلات ويمكن للسائقين التسجيل بينما تنتظر تطبيقاتنا الموافقة النهائية.",
+        "ucl_01": "استخدم الموقع الحالي"
       }
     },
     "ci_01": {
       "s": {
-        "t": "Using this site you accept our",
-        "cp_0": "Cookies Policy",
-        "ct_1": "Contact"
+        "t": "باستخدام هذا الموقع، أنت تقبل",
+        "cp_0": "سياسة الكوكيز",
+        "ct_1": "الاتصال"
       }
     },
     "i_n0": {
       "s": {
-        "t_0": "Airport Transfer",
-        "td_0": "GetTranzport.com provides seamless airport transportation across the world. Our service ensures smooth, stress-free movement between airports and destinations with real-time flight monitoring, experienced drivers, and fully transparent pricing.",
+        "t_0": "نقل المطار",
+        "td_0": "GetTranzport.com يوفر خدمات النقل من وإلى المطار بسلاسة في جميع أنحاء العالم. تضمن خدمتنا حركة سلسة وخالية من التوتر بين المطارات والوجهات مع مراقبة الرحلات في الوقت الحقيقي، وسائقين ذوي خبرة، وتسعير شفاف بالكامل.",
         "td_f0": [
-          "Real-time flight tracking",
-          "On-time pickup and drop-off",
-          "Professional, airport-trained drivers",
-          "Upfront pricing with no hidden fees",
-          "Suitable for international travelers."
+          "تتبع الرحلات في الوقت الحقيقي",
+          "استلام وتسليم في الوقت المحدد",
+          "سائقون محترفون مدربون في المطار",
+          "تسعير مسبق بدون رسوم خفية",
+          "مناسب للمسافرين الدوليين."
         ],
-        "t_1": "VIP Transfer",
-        "td_1": "Our VIP Transfer service offers premium, private, and luxury mobility for executives, celebrities, diplomats, and high-profile individuals.",
+        "t_1": "نقل VIP",
+        "td_1": "تقدم خدمتنا لنقل VIP تنقلًا خاصًا وفاخرًا للمسؤولين، والمشاهير، والدبلوماسيين، والأفراد ذوي المكانة العالية.",
         "td_f1": [
-          "Luxury vehicles (Premium sedans, SUVs, executive cars)",
-          "Discreet, professional drivers",
-          "Priority handling and swift movement",
-          "Comfortable and secure travel",
-          "Ideal for corporate events, business travel, and high-status guests."
+          "مركبات فاخرة (سيارات سيدان فاخرة، سيارات الدفع الرباعي، سيارات تنفيذية)",
+          "سائقون محترفون ومتميزون",
+          "معالجة أولوية وحركة سريعة",
+          "سفر مريح وآمن",
+          "مثالي للفعاليات الشركات، والسفر التجاري، والضيوف ذوي المكانة العالية."
         ],
-        "t_2": "Long-Distance Ride-Hire",
-        "td_2": "Designed for intercity, interstate, and cross-country travel. Passengers choose from multiple driver offers, allowing personalized comfort and transparent long-distance pricing.",
+        "t_2": "استئجار رحلة لمسافات طويلة",
+        "td_2": "مصمم للسفر بين المدن، والولايات، والدول. يمكن للركاب اختيار من بين عدة عروض من السائقين، مما يسمح بالراحة الشخصية والتسعير الشفاف لمسافات طويلة.",
         "td_f2": [
-          "Transparent driver-submitted fares",
-          "Comfortable vehicles suitable for long trips",
-          "Freedom to choose preferred driver and price",
-          "Ideal for business, relocation, or personal long-distance journeys."
+          "أسعار شفافة يقدمها السائقون",
+          "مركبات مريحة مناسبة للرحلات الطويلة",
+          "حرية اختيار السائق والسعر المفضل",
+          "مثالي للأعمال، أو الانتقال، أو الرحلات الشخصية لمسافات طويلة."
         ],
-        "t_3": "City-to-City Ride-Hire",
-        "td_3": "Reliable transportation between cities within the same country. This service gives passengers flexibility, comfort, and full control over travel schedule—unlike fixed bus or flight times.",
+        "t_3": "استئجار رحلة من مدينة إلى مدينة",
+        "td_3": "نقل موثوق بين المدن داخل نفس البلد. توفر هذه الخدمة للركاب المرونة والراحة والسيطرة الكاملة على جدول السفر - على عكس أوقات الحافلات أو الرحلات الثابتة.",
         "td_f3": [
-          "Work and business travel",
-          "Visiting family or friends",
-          "Medical appointments",
-          "Shopping trips."
+          "السفر للعمل والأعمال",
+          "زيارة العائلة أو الأصدقاء",
+          "المواعيد الطبية",
+          "رحلات التسوق."
         ],
-        "t_4": "Airport Pick-Up & Drop-Off",
-        "td_4": "Door-to-door airport mobility service guaranteeing timely arrival and ease of movement. Drivers pick passengers from any location and drop them directly at their departure terminal.",
+        "t_4": "استلام وتسليم المطار",
+        "td_4": "خدمة تنقل من الباب إلى الباب للمطار تضمن الوصول في الوقت المحدد وسهولة الحركة. يقوم السائقون باستلام الركاب من أي موقع وإيصالهم مباشرة إلى محطة المغادرة الخاصة بهم.",
         "td_f4": [
-          "Immediate pickup from home, hotel, or office",
-          "Direct terminal drop-off",
-          "Real-time driver tracking",
-          "Multiple vehicle options for individuals and groups."
+          "استلام فوري من المنزل أو الفندق أو المكتب",
+          "تسليم مباشر إلى المحطة",
+          "تتبع السائق في الوقت الحقيقي",
+          "خيارات متعددة من المركبات للأفراد والمجموعات."
         ],
-        "t_5": "Passenger Transfer",
-        "td_5": "Our general passenger mobility service for everyday transport needs or special private trips. Highly flexible and suitable for short, medium, or long-distance travel.",
+        "t_5": "نقل الركاب",
+        "td_5": "خدمتنا العامة لنقل الركاب لتلبية احتياجات النقل اليومية أو الرحلات الخاصة. مرنة للغاية ومناسبة للسفر القصير أو المتوسط أو الطويل.",
         "td_f5": [
-          "Vetted professional drivers",
-          "Multiple vehicle categories",
-          "Safe and reliable point-to-point travel",
-          "Ideal for personal, family, or corporate use"
+          "سائقون محترفون تم التحقق منهم",
+          "فئات متعددة من المركبات",
+          "سفر آمن وموثوق من نقطة إلى نقطة",
+          "مثالي للاستخدام الشخصي أو العائلي أو الشركات"
         ],
-        "t_6": "Item Delivery",
-        "td_6": "Secure transportation of parcels, documents, fragile goods, personal items, and business materials. Suitable for both short and long-distance delivery.",
+        "t_6": "توصيل العناصر",
+        "td_6": "نقل آمن للطرود، والمستندات، والبضائع الهشة، والأشياء الشخصية، والمواد التجارية. مناسب للتوصيل القصير والطويل. ",
         "td_f6": [
-          "Secure and safe handling",
-          "Real-time tracking",
-          "Fast door-to-door delivery",
-          "Ideal for urgent or same-day transport"
+          "معالجة آمنة وموثوقة",
+          "تتبع في الوقت الحقيقي",
+          "توصيل سريع من الباب إلى الباب",
+          "مثالي للنقل العاجل أو في نفس اليوم"
         ],
-        "t_7": "Bus Rental",
-        "td_7": "Large-capacity transportation service for events, tours, schools, weddings, and corporate gatherings. Available in multiple seating capacities depending on region.",
+        "t_7": "تأجير الحافلات",
+        "td_7": "خدمة نقل بسعة كبيرة للفعاليات، والجولات، والمدارس، وحفلات الزفاف، والتجمعات الشركات. متاحة بسعات جلوس متعددة حسب المنطقة.",
         "td_f7": [
-          "Tourist groups",
-          "Event attendees",
-          "Corporate teams",
-          "School outings",
-          "Large families"
+          "مجموعات سياحية",
+          "حضور الفعاليات",
+          "فرق الشركات",
+          "رحلات مدرسية",
+          "عائلات كبيرة"
         ]
       }
     }

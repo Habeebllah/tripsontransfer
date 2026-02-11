@@ -48,7 +48,7 @@ export default async function page({ params }: PageParams) {
             {article.excerpt}
           </p>
         </div>
-        <div className="flex-center bg-Grey-25 relative h-60 w-full max-w-7xl overflow-hidden rounded-2xl md:h-[400px]">
+        <div className="flex-center bg-Grey-25 relative h-60 w-full max-w-7xl overflow-hidden rounded-2xl md:h-100">
           <Image
             src={article.featured_image_url}
             alt={`${article.title} image`}

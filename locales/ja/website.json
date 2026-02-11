@@ -2,84 +2,84 @@
   "about": {
     "ab_01": {
       "s": {
-        "h1": "About us",
-        "p_0": "GetTranzport.com is a world-wide long-distance ride-hiring and intercity mobility platform created to transform the global transportation landscape. Registered on August 20, 2024, GetTranzport.com was founded by Mr. Adewale Raheem with a clear mission to end the era of transportation companies dictating unfair fare prices to passengers.",
-        "p_1": "The platform introduces a revolutionary model where professional drivers set their own fare prices, and passengers instantly receive multiple quotes to choose from. This transparent pricing method is known as a private-sector-driven marketplace, where GetTranzport.com acts purely as an intermediary, ensuring fairness and balance without interfering in fare decisions.",
-        "mi_t": "Mission",
-        "mi_d": "To make long-distance travel fair, affordable, transparent, and globally accessible by giving passengers the power to choose their preferred ride prices and service providers.",
-        "vi_t": "Vision",
-        "vi_d": "To become the world’s leading long-distance ride-hiring marketplace—operating across all cities, languages, and currencies—connecting people to safe, professional, and reliable transport anywhere on Earth.",
-        "t_0w": "Why we exist",
-        "t_0d": "The platform was created to address global concerns about unfair and inflated transportation fares. Public complaints from passengers demanding transparency inspired the creation of GetTranzport.com. By enabling drivers to set competitive rates, passengers enjoy freedom of choice and an open, balanced marketplace.",
-        "w_h1": "What we offer",
+        "h1": "私たちについて",
+        "p_0": "GetTranzport.comは、世界中の長距離ライドハイヤーおよび都市間モビリティプラットフォームであり、グローバルな交通の風景を変革するために作られました。2024年8月20日に登録されたGetTranzport.comは、アデワレ・ラヒーム氏によって設立され、運賃を不当に決定する交通会社の時代を終わらせるという明確な使命を持っています。",
+        "p_1": "このプラットフォームは、プロのドライバーが自分の運賃を設定し、乗客が即座に複数の見積もりを受け取って選択できる革命的なモデルを導入しています。この透明な価格設定方法は、GetTranzport.comが運賃の決定に干渉せず、公平性とバランスを確保する仲介者として機能する民間主導の市場として知られています。",
+        "mi_t": "ミッション",
+        "mi_d": "乗客が好みのライド価格とサービスプロバイダーを選択できるようにすることで、長距離旅行を公平で手頃、透明、そして世界中でアクセス可能にすること。",
+        "vi_t": "ビジョン",
+        "vi_d": "世界中のすべての都市、言語、通貨で運営され、安全でプロフェッショナルかつ信頼できる輸送を地球上のどこでも人々に結びつける、世界のリーディングな長距離ライドハイヤー市場になること。",
+        "t_0w": "私たちの存在理由",
+        "t_0d": "このプラットフォームは、不公平で高騰した交通運賃に関する世界的な懸念に対処するために作られました。透明性を求める乗客からの公の苦情がGetTranzport.comの創設を促しました。ドライバーが競争力のある料金を設定できるようにすることで、乗客は選択の自由とオープンでバランスの取れた市場を享受します。",
+        "w_h1": "私たちが提供するもの",
         "wo": [
           {
-            "t": "Instant-Response Ride-Hiring",
-            "d": "Immediate driver offers for urgent trips."
+            "t": "即時応答ライドハイヤー",
+            "d": "緊急の旅行のための即時ドライバーオファー。"
           },
           {
-            "t": "Multiple Fare Quotes",
-            "d": "Passengers choose the best price offered by drivers."
+            "t": "複数の運賃見積もり",
+            "d": "乗客はドライバーが提供する最良の価格を選択します。"
           },
           {
-            "t": "Worldwide Operations",
-            "d": "Available in all cities, languages, and currencies."
+            "t": "世界的な運営",
+            "d": "すべての都市、言語、通貨で利用可能。"
           },
           {
-            "t": "Long-Distance & Intercity Rides",
-            "d": "City-to-city and cross-regional travel."
+            "t": "長距離および都市間ライド",
+            "d": "都市間および地域を越えた旅行。"
           },
           {
-            "t": "Airport Transfers",
-            "d": "Reliable pickup and drop-off worldwide."
+            "t": "空港送迎",
+            "d": "世界中で信頼できるピックアップとドロップオフ。"
           },
           {
-            "t": "Chauffeur & Executive Services",
-            "d": "Corporate-level and VIP transportation."
+            "t": " chauffeurおよびエグゼクティブサービス",
+            "d": "企業レベルおよびVIP輸送。"
           },
           {
-            "t": "Shared Rides",
-            "d": "Cost-effective options through ride-sharing."
+            "t": "共有ライド",
+            "d": "ライドシェアを通じたコスト効果の高いオプション。"
           },
           {
-            "t": "Delivery & Light Cargo Transport",
-            "d": "For approved goods."
+            "t": "配送および軽貨物輸送",
+            "d": "承認された商品用。"
           }
         ],
         "oo": [
           {
-            "t": "Core values",
+            "t": "コアバリュー",
             "l": [
-              "Transparency",
-              "Fairness",
-              "Innovation",
-              "Global Access",
-              "Safety",
-              "Professionalism",
-              "Empowerment"
+              "透明性",
+              "公平性",
+              "革新",
+              "グローバルアクセス",
+              "安全性",
+              "プロフェッショナリズム",
+              "エンパワーメント"
             ]
           },
           {
-            "t": "Who we serve",
+            "t": "私たちが提供するサービス",
             "l": [
-              "Long-distance travelers",
-              "Intercity commuters",
-              "Students",
-              "Business professionals",
-              "Families",
-              "Tourists",
-              "Budget-conscious riders",
-              "Emergency travelers",
-              "Drivers seeking fair earning opportunities"
+              "長距離旅行者",
+              "都市間通勤者",
+              "学生",
+              "ビジネスプロフェッショナル",
+              "家族",
+              "観光客",
+              "予算を意識したライダー",
+              "緊急旅行者",
+              "公平な収入機会を求めるドライバー"
             ]
           },
           {
-            "t": "Global advantage",
-            "d": "GetTranzport.com operates in all cities of every country, supports every major global language, and transacts in all currencies. This makes the platform universally accessible and adaptable to passengers and drivers around the world."
+            "t": "グローバルな利点",
+            "d": "GetTranzport.comは、すべての国のすべての都市で運営され、すべての主要なグローバル言語をサポートし、すべての通貨で取引を行います。これにより、プラットフォームは世界中の乗客とドライバーにとって普遍的にアクセス可能で適応可能になります。"
           },
           {
-            "t": "A NEW ERA OF LONG-DISTANCE MOBILITY",
-            "d": "GetTranzport.com is redefining transportation with fairness, innovation, and customer choice at its core. Your journey, your driver, your price — worldwide."
+            "t": "新しい長距離モビリティの時代",
+            "d": "GetTranzport.comは、公平性、革新、顧客の選択を中心に据えた交通を再定義しています。あなたの旅、あなたのドライバー、あなたの価格 — 世界中で。"
           }
         ]
       }
@@ -89,27 +89,27 @@
   "agent": {
     "a_0": {
       "s": {
-        "t": "Earn More with GetTranzport Agents",
-        "d_01": "Partner with us — get up to 70% commission, full support,",
-        "d_02": "and fast payouts across global markets.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "GetTranzportエージェントでより多くを稼ぐ",
+        "d_01": "私たちと提携してください — 最大70%のコミッション、完全なサポート、",
+        "d_02": "そして、世界市場での迅速な支払い。",
+        "w_t0": "GetTranzportの理由",
+        "w_t1": "私たちと提携する理由",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "カスタマイズされた旅行と請求",
+            "d": "あなたの組織のニーズに合わせた料金と請求書を取得 — 明確な請求、柔軟な支払い条件。"
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "簡単にスケールアップ",
+            "d": "単日のイベントでも、スタッフやクライアントのための継続的な輸送でも、私たちは世界的にキャパシティとネットワークを持っています。"
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "信頼性の高いプレミアムサービス",
+            "d": "高い基準を維持：確認済みの車両、プロのドライバー、そしてあなたのブランドの評判に一致するサービス。"
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "専用サポートとテクノロジー",
+            "d": "アカウント管理からリアルタイムの乗車追跡、報告ツールまで — あなたの移動を効率的かつ透明に管理。"
           }
         ]
       }
@@ -122,35 +122,35 @@
   "business": {
     "b_0": {
       "s": {
-        "t": "Seamless Transport Solutions for Your Business",
-        "d_01": "Corporate travel simplified — reliable transfers, custom",
-        "d_02": "pricing, and dedicated support.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "ビジネスのためのシームレスな輸送ソリューション",
+        "d_01": "法人旅行を簡素化 — 信頼できる送迎、カスタム",
+        "d_02": "料金、専用サポート。",
+        "w_t0": "GetTranzportを選ぶ理由",
+        "w_t1": "私たちと提携する理由",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "カスタマイズされた旅行と請求",
+            "d": "組織のニーズに合わせた料金と請求書を取得 — 明確な請求、柔軟な支払い条件。"
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "簡単にスケールアップ",
+            "d": "単日のイベントからスタッフやクライアントの継続的な輸送まで、私たちは世界中にキャパシティとネットワークを持っています。"
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "信頼性の高いプレミアムサービス",
+            "d": "高い基準を維持：確認済みの車両、プロのドライバー、ブランドの評判に一致したサービス。"
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "専用サポートとテクノロジー",
+            "d": "アカウント管理からリアルタイムの乗車追跡、報告ツールまで — 効率的かつ透明に送迎を管理。"
           }
         ],
-        "q_01": "Can I set up payments on invoice?",
-        "a_01": "Yes — for approved business partners, we offer monthly invoicing or scheduled billing as needed.",
-        "q_02": "What if I need multiple transfers at once?",
-        "a_02": "We support bulk bookings and recurring reservations, ideal for corporate shuttles, events, or airport transfers.",
-        "q_03": "Are there volume discounts or special rates?",
-        "a_03": "Absolutely — the more you travel, the better the pricing. Custom rates are possible based on partnership scale."
+        "q_01": "請求書での支払いを設定できますか？",
+        "a_01": "はい — 承認されたビジネスパートナーには、必要に応じて月次請求またはスケジュールされた請求を提供しています。",
+        "q_02": "複数の送迎が必要な場合はどうなりますか？",
+        "a_02": "私たちは一括予約と定期予約をサポートしており、法人シャトル、イベント、空港送迎に最適です。",
+        "q_03": "ボリュームディスカウントや特別料金はありますか？",
+        "a_03": "もちろん — 旅行すればするほど、料金が良くなります。パートナーシップの規模に基づいてカスタム料金が可能です。"
       }
     }
   },
@@ -158,33 +158,93 @@
   "driver": {
     "d_0": {
       "s": {
-        "t": "Drive with GetTranzport. Maximize Your Earnings.",
-        "d_01": "Join our partner network, get bookings in your area, and",
-        "d_02": "create your own flexible schedule - all with no hidden fees.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "GetTranzportで運転して、収入を最大化しましょう。",
+        "d_01": "私たちのパートナーネットワークに参加し、あなたの地域で予約を受け取り、",
+        "d_02": "自分の柔軟なスケジュールを作成できます - すべて隠れた手数料なしで。",
+        "w_t0": "なぜGetTranzportなのか",
+        "w_t1": "なぜ私たちと提携するのか",
         "f": [
           {
-            "t": "Choose Your Hours",
-            "d": "Work when it suits you—day, night, weekends. Accept rides that match your own routine without minimum or maximum limits."
+            "t": "自分の時間を選べる",
+            "d": "自分に合った時間に働けます - 日中、夜間、週末。最小限または最大限の制限なしで、自分のルーチンに合った乗車を受け入れましょう。"
           },
           {
-            "t": "Transparent & Fair Pay",
-            "d": "We guarantee clear rates—what you see is what you earn. No surprises or phantom deductions."
+            "t": "透明で公正な報酬",
+            "d": "明確な料金を保証します - あなたが見るものがあなたの収入です。驚きや不明瞭な控除はありません。"
           },
           {
-            "t": "More Rides, More Income",
-            "d": "Tap into our growing user base. Receive ride requests automatically in your preferred geofenced area."
+            "t": "より多くの乗車、より多くの収入",
+            "d": "私たちの成長するユーザーベースにアクセスしましょう。希望するジオフェンスエリアで自動的に乗車リクエストを受け取ります。"
           },
           {
-            "t": "Tools & Support You Can Trust",
-            "d": "Access real-time trip tracking, driver ratings, local support, and a dashboard that makes managing rides easy."
+            "t": "信頼できるツールとサポート",
+            "d": "リアルタイムの旅行追跡、ドライバー評価、地域サポート、乗車管理を簡単にするダッシュボードにアクセスできます。"
           }
         ]
       }
     }
   },
-  "footer": "{\n  \"footer\": {\n    \"s\": {\n      \"0\": {\n        \"t\": \"コアサービス\",\n        \"i\": [\n          \"空港送迎\",\n          \"VIP送迎\",\n          \"長距離乗車・雇用\",\n          \"都市間乗車・雇用\",\n          \"空港ピックアップ＆ドロップオフ\",\n          \"乗客送迎\",\n          \"アイテム配達\",\n          \"バスレンタル\"\n        ]\n      },\n      \"1\": {\n        \"t\": \"会社\",\n        \"i\": [\n          \"私たちについて\",\n          \"運営国\",\n          \"ドライバー向け\",\n          \"ビジネス向け\",\n          \"エージェント向け\"\n        ]\n      },\n      \"2\": {\n        \"t\": \"サポート\",\n        \"i\": [\"ヘルプを得る\", \"よくある質問\", \"ドライバーマニュアル\", \"乗客マニュアル\"]\n      },\n      \"3\": {\n        \"t\": \"法的情報\",\n        \"i\": [\n          \"プライバシーポリシー\",\n          \"運営記事\",\n          \"サービス契約\",\n          \"利用規約＆条件\",\n          \"乗車キャンセル＆ノーショーポリシーとガイドライン\"\n        ]\n      },\n      \"4\": {\n        \"t\": \"お問い合わせ\",\n        \"i\": [\n          \"info@GetTranzport.com\",\n          \"support@GetTranzport.com\",\n          \"+1 812-365-1362 (通話＆SMSのみ)\",\n          \"+1 431-334-2841 (WhatsAppチャットのみ)\"\n        ]\n      },\n      \"5\": {\n        \"t\": \"モバイルアプリをダウンロード:\",\n        \"p\": \"\\\"GetTranzport\\\" - ユビキタスライド（乗客向け）\",\n        \"d\": \"\\\"GetTranzport\\\" - ユビキタスドライバー（ドライバー向け）\"\n      },\n      \"6\": \"私たちのソーシャルプラットフォームでつながりましょう\"\n    }\n  }\n}",
+  "footer": {
+    "s": {
+      "0": {
+        "t": "Core Services",
+        "i": [
+          "Airport Transfer",
+          "VIP Transfer",
+          "Long Distance Ride-Hire",
+          "City-to-City Ride-Hire",
+          "Airport Pick-Up & Drop-Off",
+          "Passenger Transfer",
+          "Item Delivery",
+          "Bus Rental"
+        ]
+      },
+      "1": {
+        "t": "Company",
+        "i": [
+          "About Us",
+          "Countries of operations",
+          "For Drivers",
+          "For business",
+          "For Agents"
+        ]
+      },
+      "2": {
+        "t": "Support",
+        "i": [
+          "Get Help",
+          "FAQS",
+          "Driver Manual",
+          "Passenger Manual"
+        ]
+      },
+      "3": {
+        "t": "Legal",
+        "i": [
+          "Privacy Policy",
+          "Operations Articles",
+          "Service Agreement",
+          "Terms & Conditions",
+          "Ride Cancellation & No-Show Policy with Guidelines"
+        ]
+      },
+      "4": {
+        "t": "Contact",
+        "i": [
+          "info@GetTranzport.com",
+          "support@GetTranzport.com",
+          "+1 812-365-1362 (Call & SMS only)",
+          "+1 431-334-2841 (WhatsApp chat only)"
+        ]
+      },
+      "5": {
+        "t": "Download our mobile apps:",
+        "p": "GetTranzport - Ubiquitous Ride (for passengers)",
+        "d": "GetTranzport - Ubiquitous Driver (for drivers)"
+      },
+      "6": "Connect with us on our social platforms"
+    }
+  },
   "get_offer_text": "オファーを取得",
   "header_auth_title": "登録",
   "header_currency_title": "通貨",
@@ -373,111 +433,111 @@
   "operation": {
     "des_01": {
       "s": {
-        "ht_1": "Explore",
-        "ht_2": "Where We",
-        "ht_3": "Serve You Best",
-        "p_0": "Check popular routes, fares & travel times — discover your",
-        "p_1": "next seamless transfer experience.",
-        "ga_1": "Get The App",
-        "oa_1": "or",
-        "su_2": "Sign up",
-        "wt_01": "Why GetTranzport",
-        "wp_01": "Our Extensive Coverage",
-        "dis_01": "DISCLAIMER:",
-        "dis_c_02": "GetTranzport, together with its mobile app, operates as a booking platform that connects passengers with independent transport service providers. All transportation services are delivered directly by these providers to clients and are independent of the GetTranzport platform. GetTranzport does not control or dictate the terms and conditions under which transport services are offered. Our role is solely that of an intermediary — facilitating the booking process, not delivering the transport services themselves.",
-        "q_01": "How often do I get paid?",
-        "a_01": "Payments are processed weekly (or more often, depending on region) once your earnings reach a minimum threshold.",
-        "q_02": "Is there a loyalty or bonus plan?",
-        "a_02": "Yes — agents who reach performance milestones unlock higher commission rates and bonuses.",
-        "q_03": "Can I promote multiple vehicle types?",
-        "a_03": "Absolutely. You can refer rides across all vehicle classes available in your region.",
-        "q_04": "What support do I get?",
-        "a_04": "You’ll have access to multilingual support, training resources, and a dedicated partner manager."
+        "ht_1": "探検する",
+        "ht_2": "私たちの提供する場所",
+        "ht_3": "あなたに最適なサービス",
+        "p_0": "人気のルート、運賃、旅行時間を確認し、あなたの",
+        "p_1": "次のシームレスな移動体験を発見してください。",
+        "ga_1": "アプリを取得する",
+        "oa_1": "または",
+        "su_2": "サインアップ",
+        "wt_01": "なぜGetTranzportなのか",
+        "wp_01": "私たちの広範なカバレッジ",
+        "dis_01": "免責事項:",
+        "dis_c_02": "GetTranzportは、そのモバイルアプリと共に、乗客と独立した交通サービスプロバイダーを結ぶ予約プラットフォームとして機能します。すべての交通サービスは、これらのプロバイダーによって直接クライアントに提供され、GetTranzportプラットフォームとは独立しています。GetTranzportは、交通サービスが提供される条件を制御または指示することはありません。私たちの役割は、予約プロセスを促進する仲介者としてのみです。交通サービス自体を提供することではありません。",
+        "q_01": "支払いはどのくらいの頻度で行われますか？",
+        "a_01": "収入が最低限の閾値に達すると、支払いは週単位（または地域によってはそれ以上の頻度）で処理されます。",
+        "q_02": "ロイヤリティやボーナスプランはありますか？",
+        "a_02": "はい — パフォーマンスのマイルストーンに達したエージェントは、より高いコミッション率とボーナスをアンロックします。",
+        "q_03": "複数の車両タイプを宣伝できますか？",
+        "a_03": "もちろんです。あなたの地域で利用可能なすべての車両クラスの乗車を紹介できます。",
+        "q_04": "どのようなサポートを受けられますか？",
+        "a_04": "多言語サポート、トレーニングリソース、専任のパートナーマネージャーにアクセスできます。"
       }
     }
   },
   "others": {
     "c_01n": {
       "s": {
-        "t": "GetTranzport is now operational on the web. Passengers can book rides and drivers can register while our apps await final approval.",
-        "ucl_01": "Use Current Location"
+        "t": "GetTranzportは現在ウェブ上で運営されています。乗客は乗車を予約でき、ドライバーはアプリが最終承認を待っている間に登録できます。",
+        "ucl_01": "現在地を使用"
       }
     },
     "ci_01": {
       "s": {
-        "t": "Using this site you accept our",
-        "cp_0": "Cookies Policy",
-        "ct_1": "Contact"
+        "t": "このサイトを使用することで、あなたは私たちの",
+        "cp_0": "クッキーポリシー",
+        "ct_1": "お問い合わせ"
       }
     },
     "i_n0": {
       "s": {
-        "t_0": "Airport Transfer",
-        "td_0": "GetTranzport.com provides seamless airport transportation across the world. Our service ensures smooth, stress-free movement between airports and destinations with real-time flight monitoring, experienced drivers, and fully transparent pricing.",
+        "t_0": "空港送迎",
+        "td_0": "GetTranzport.comは、世界中でシームレスな空港輸送を提供します。私たちのサービスは、リアルタイムのフライト監視、経験豊富なドライバー、完全に透明な料金で、空港と目的地間のスムーズでストレスのない移動を保証します。",
         "td_f0": [
-          "Real-time flight tracking",
-          "On-time pickup and drop-off",
-          "Professional, airport-trained drivers",
-          "Upfront pricing with no hidden fees",
-          "Suitable for international travelers."
+          "リアルタイムのフライト追跡",
+          "時間通りのピックアップとドロップオフ",
+          "プロフェッショナルで空港訓練を受けたドライバー",
+          "隠れた料金のない前払い料金",
+          "国際旅行者に適しています。"
         ],
-        "t_1": "VIP Transfer",
-        "td_1": "Our VIP Transfer service offers premium, private, and luxury mobility for executives, celebrities, diplomats, and high-profile individuals.",
+        "t_1": "VIP送迎",
+        "td_1": "私たちのVIP送迎サービスは、エグゼクティブ、セレブリティ、外交官、高名な個人のためのプレミアム、プライベート、ラグジュアリーな移動を提供します。",
         "td_f1": [
-          "Luxury vehicles (Premium sedans, SUVs, executive cars)",
-          "Discreet, professional drivers",
-          "Priority handling and swift movement",
-          "Comfortable and secure travel",
-          "Ideal for corporate events, business travel, and high-status guests."
+          "ラグジュアリー車両（プレミアムセダン、SUV、エグゼクティブカー）",
+          "控えめでプロフェッショナルなドライバー",
+          "優先的な取り扱いと迅速な移動",
+          "快適で安全な旅行",
+          "企業イベント、ビジネス旅行、高ステータスのゲストに最適。"
         ],
-        "t_2": "Long-Distance Ride-Hire",
-        "td_2": "Designed for intercity, interstate, and cross-country travel. Passengers choose from multiple driver offers, allowing personalized comfort and transparent long-distance pricing.",
+        "t_2": "長距離ライドハイヤー",
+        "td_2": "都市間、州間、国内旅行向けに設計されています。乗客は複数のドライバーオファーから選択でき、個別の快適さと透明な長距離料金を実現します。",
         "td_f2": [
-          "Transparent driver-submitted fares",
-          "Comfortable vehicles suitable for long trips",
-          "Freedom to choose preferred driver and price",
-          "Ideal for business, relocation, or personal long-distance journeys."
+          "透明なドライバー提出料金",
+          "長距離旅行に適した快適な車両",
+          "好みのドライバーと料金を選ぶ自由",
+          "ビジネス、移転、または個人的な長距離旅行に最適。"
         ],
-        "t_3": "City-to-City Ride-Hire",
-        "td_3": "Reliable transportation between cities within the same country. This service gives passengers flexibility, comfort, and full control over travel schedule—unlike fixed bus or flight times.",
+        "t_3": "都市間ライドハイヤー",
+        "td_3": "同じ国の都市間の信頼できる輸送。 このサービスは、乗客に柔軟性、快適さ、旅行スケジュールの完全なコントロールを提供します—固定されたバスやフライトの時間とは異なります。",
         "td_f3": [
-          "Work and business travel",
-          "Visiting family or friends",
-          "Medical appointments",
-          "Shopping trips."
+          "仕事やビジネス旅行",
+          "家族や友人の訪問",
+          "医療の予約",
+          "ショッピング旅行。"
         ],
-        "t_4": "Airport Pick-Up & Drop-Off",
-        "td_4": "Door-to-door airport mobility service guaranteeing timely arrival and ease of movement. Drivers pick passengers from any location and drop them directly at their departure terminal.",
+        "t_4": "空港ピックアップ＆ドロップオフ",
+        "td_4": "時間通りの到着と移動の容易さを保証するドアツードアの空港移動サービス。ドライバーは、任意の場所から乗客をピックアップし、出発ターミナルに直接ドロップします。",
         "td_f4": [
-          "Immediate pickup from home, hotel, or office",
-          "Direct terminal drop-off",
-          "Real-time driver tracking",
-          "Multiple vehicle options for individuals and groups."
+          "自宅、ホテル、オフィスからの即時ピックアップ",
+          "直接ターミナルへのドロップオフ",
+          "リアルタイムのドライバー追跡",
+          "個人およびグループ向けの複数の車両オプション。"
         ],
-        "t_5": "Passenger Transfer",
-        "td_5": "Our general passenger mobility service for everyday transport needs or special private trips. Highly flexible and suitable for short, medium, or long-distance travel.",
+        "t_5": "乗客送迎",
+        "td_5": "日常の輸送ニーズや特別なプライベート旅行のための一般的な乗客移動サービス。非常に柔軟で、短距離、中距離、または長距離旅行に適しています。",
         "td_f5": [
-          "Vetted professional drivers",
-          "Multiple vehicle categories",
-          "Safe and reliable point-to-point travel",
-          "Ideal for personal, family, or corporate use"
+          "審査済みのプロフェッショナルドライバー",
+          "複数の車両カテゴリ",
+          "安全で信頼できるポイントツーポイント旅行",
+          "個人、家族、または企業利用に最適"
         ],
-        "t_6": "Item Delivery",
-        "td_6": "Secure transportation of parcels, documents, fragile goods, personal items, and business materials. Suitable for both short and long-distance delivery.",
+        "t_6": "アイテム配達",
+        "td_6": "小包、文書、壊れやすい商品、個人アイテム、ビジネスマテリアルの安全な輸送。短距離および長距離配達の両方に適しています。",
         "td_f6": [
-          "Secure and safe handling",
-          "Real-time tracking",
-          "Fast door-to-door delivery",
-          "Ideal for urgent or same-day transport"
+          "安全で確実な取り扱い",
+          "リアルタイム追跡",
+          "迅速なドアツードア配達",
+          "緊急または当日輸送に最適"
         ],
-        "t_7": "Bus Rental",
-        "td_7": "Large-capacity transportation service for events, tours, schools, weddings, and corporate gatherings. Available in multiple seating capacities depending on region.",
+        "t_7": "バスレンタル",
+        "td_7": "イベント、ツアー、学校、結婚式、企業の集まりのための大容量輸送サービス。地域に応じて複数の座席数が利用可能です。",
         "td_f7": [
-          "Tourist groups",
-          "Event attendees",
-          "Corporate teams",
-          "School outings",
-          "Large families"
+          "観光グループ",
+          "イベント参加者",
+          "企業チーム",
+          "学校の遠足",
+          "大家族"
         ]
       }
     }

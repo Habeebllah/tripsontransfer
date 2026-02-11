@@ -2,84 +2,84 @@
   "about": {
     "ab_01": {
       "s": {
-        "h1": "About us",
-        "p_0": "GetTranzport.com is a world-wide long-distance ride-hiring and intercity mobility platform created to transform the global transportation landscape. Registered on August 20, 2024, GetTranzport.com was founded by Mr. Adewale Raheem with a clear mission to end the era of transportation companies dictating unfair fare prices to passengers.",
-        "p_1": "The platform introduces a revolutionary model where professional drivers set their own fare prices, and passengers instantly receive multiple quotes to choose from. This transparent pricing method is known as a private-sector-driven marketplace, where GetTranzport.com acts purely as an intermediary, ensuring fairness and balance without interfering in fare decisions.",
-        "mi_t": "Mission",
-        "mi_d": "To make long-distance travel fair, affordable, transparent, and globally accessible by giving passengers the power to choose their preferred ride prices and service providers.",
+        "h1": "Om oss",
+        "p_0": "GetTranzport.com är en global plattform för långväga transportuthyrning och intercitymobilitet, skapad för att förändra det globala transportlandskapet. GetTranzport.com registrerades den 20 augusti 2024 och grundades av Mr. Adewale Raheem med ett tydligt uppdrag att avsluta eran då transportföretag dikterar orättvisa biljettpriser för passagerare.",
+        "p_1": "Plattformen introducerar en revolutionerande modell där yrkesförare sätter sina egna biljettpriser och passagerare omedelbart får flera offerter att välja mellan. Denna transparenta prissättningsmetod är känd som en privatsektordriven marknadsplats, där GetTranzport.com agerar enbart som en mellanhand och säkerställer rättvisa och balans utan att blanda sig i biljettbeslut.",
+        "mi_t": "Uppdrag",
+        "mi_d": "Att göra långväga resor rättvisa, prisvärda, transparenta och globalt tillgängliga genom att ge passagerare möjligheten att välja sina föredragna transportpriser och tjänsteleverantörer.",
         "vi_t": "Vision",
-        "vi_d": "To become the world’s leading long-distance ride-hiring marketplace—operating across all cities, languages, and currencies—connecting people to safe, professional, and reliable transport anywhere on Earth.",
-        "t_0w": "Why we exist",
-        "t_0d": "The platform was created to address global concerns about unfair and inflated transportation fares. Public complaints from passengers demanding transparency inspired the creation of GetTranzport.com. By enabling drivers to set competitive rates, passengers enjoy freedom of choice and an open, balanced marketplace.",
-        "w_h1": "What we offer",
+        "vi_d": "Att bli den världens ledande marknadsplats för långdistanstransporter – verksam i alla städer, språk och valutor – och kopplar samman människor med säker, professionell och pålitlig transport var som helst på jorden.",
+        "t_0w": "Varför vi finns",
+        "t_0d": "Plattformen skapades för att ta itu med globala farhågor om orättvisa och uppblåsta transportpriser. Offentliga klagomål från passagerare som kräver transparens inspirerade skapandet av GetTranzport.com. Genom att göra det möjligt för förare att sätta konkurrenskraftiga priser, njuter passagerare av valfrihet och en öppen, balanserad marknadsplats.",
+        "w_h1": "Vad vi erbjuder",
         "wo": [
           {
-            "t": "Instant-Response Ride-Hiring",
-            "d": "Immediate driver offers for urgent trips."
+            "t": "Omedelbar respons på transporter",
+            "d": "Omedelbara förarerbjudanden för brådskande resor."
           },
           {
-            "t": "Multiple Fare Quotes",
-            "d": "Passengers choose the best price offered by drivers."
+            "t": "Flera prisofferter",
+            "d": "Passagerare väljer det bästa priset som erbjuds av förarna."
           },
           {
-            "t": "Worldwide Operations",
-            "d": "Available in all cities, languages, and currencies."
+            "t": "Verksamhet över hela världen",
+            "d": "Tillgänglig i alla städer, språk och valutor."
           },
           {
-            "t": "Long-Distance & Intercity Rides",
-            "d": "City-to-city and cross-regional travel."
+            "t": "Långdistansresor och resor mellan städer",
+            "d": "Resor mellan städer och mellan regioner."
           },
           {
-            "t": "Airport Transfers",
-            "d": "Reliable pickup and drop-off worldwide."
+            "t": "Flygplatstransfer",
+            "d": "Pålitlig upphämtning och avlämning över hela världen."
           },
           {
-            "t": "Chauffeur & Executive Services",
-            "d": "Corporate-level and VIP transportation."
+            "t": "Chaufför- och chefstjänster",
+            "d": "Transport på företagsnivå och VIP-transport."
           },
           {
-            "t": "Shared Rides",
-            "d": "Cost-effective options through ride-sharing."
+            "t": "Delade resor",
+            "d": "Kostnadseffektiva alternativ genom samåkning."
           },
           {
-            "t": "Delivery & Light Cargo Transport",
-            "d": "For approved goods."
+            "t": "Leverans och lätt godstransport",
+            "d": "För godkända varor."
           }
         ],
         "oo": [
           {
-            "t": "Core values",
+            "t": "Kärnvärden",
             "l": [
-              "Transparency",
-              "Fairness",
+              "Transparens",
+              "Rättvisa",
               "Innovation",
-              "Global Access",
-              "Safety",
+              "Global åtkomst",
+              "Säkerhet",
               "Professionalism",
               "Empowerment"
             ]
           },
           {
-            "t": "Who we serve",
+            "t": "Vilka vi betjänar",
             "l": [
-              "Long-distance travelers",
-              "Intercity commuters",
-              "Students",
-              "Business professionals",
-              "Families",
-              "Tourists",
-              "Budget-conscious riders",
-              "Emergency travelers",
-              "Drivers seeking fair earning opportunities"
+              "Långdistansresenärer",
+              "Intercitypendlare",
+              "Studenter",
+              "Affärsproffs",
+              "Familjer",
+              "Turister",
+              "Budgetmedvetna resenärer",
+              "Nödresenärer",
+              "Förare som söker rättvisa intjäningsmöjligheter"
             ]
           },
           {
-            "t": "Global advantage",
-            "d": "GetTranzport.com operates in all cities of every country, supports every major global language, and transacts in all currencies. This makes the platform universally accessible and adaptable to passengers and drivers around the world."
+            "t": "Global fördel",
+            "d": "GetTranzport.com är verksamt i alla städer i alla länder, stöder alla större globala språk och gör transaktioner i alla valutor. Detta gör plattformen universellt tillgänglig och anpassningsbar för passagerare och förare runt om i världen."
           },
           {
-            "t": "A NEW ERA OF LONG-DISTANCE MOBILITY",
-            "d": "GetTranzport.com is redefining transportation with fairness, innovation, and customer choice at its core. Your journey, your driver, your price — worldwide."
+            "t": "EN NY ERA AV LÅNGDISTANSRÖRLIGHET",
+            "d": "GetTranzport.com omdefinierar transporter med rättvisa, innovation och kundval i centrum. Din resa, din förare, ditt pris – över hela världen."
           }
         ]
       }
@@ -89,27 +89,27 @@
   "agent": {
     "a_0": {
       "s": {
-        "t": "Earn More with GetTranzport Agents",
-        "d_01": "Partner with us — get up to 70% commission, full support,",
-        "d_02": "and fast payouts across global markets.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "Tjäna mer med GetTranzport Agents",
+        "d_01": "Samarbeta med oss — få upp till 70 % provision, full support",
+        "d_02": "och snabba utbetalningar över globala marknader.",
+        "w_t0": "Varför GetTranzport",
+        "w_t1": "Varför samarbeta med oss",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "Anpassade resor och fakturering",
+            "d": "Få priser och fakturering utformade för din organisations behov — tydlig fakturering, flexibla betalningsvillkor."
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "Skala enkelt",
+            "d": "Oavsett om det är endagsevenemang eller löpande transporter för personal och kunder, har vi kapaciteten och nätverket globalt."
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "Pålitlig och premiumservice",
+            "d": "Upprätthåll höga standarder: verifierade fordon, professionella förare och service som överensstämmer med ditt varumärkes rykte."
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "Dedikerad support och teknik",
+            "d": "Från kontohantering till verktyg för spårning och rapportering av resor i realtid – hantera dina överföringar effektivt och transparent."
           }
         ]
       }
@@ -122,35 +122,35 @@
   "business": {
     "b_0": {
       "s": {
-        "t": "Seamless Transport Solutions for Your Business",
-        "d_01": "Corporate travel simplified — reliable transfers, custom",
-        "d_02": "pricing, and dedicated support.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "Sömlösa transportlösningar för ditt företag",
+        "d_01": "Förenklade företagsresor — pålitliga transferer, anpassade",
+        "d_02": "prissättning och dedikerad support.",
+        "w_t0": "Varför GetTranzport",
+        "w_t1": "Varför samarbeta med oss",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "Anpassade resor och fakturering",
+            "d": "Få priser och fakturering utformade för din organisations behov — tydlig fakturering, flexibla betalningsvillkor."
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "Skala enkelt",
+            "d": "Oavsett om det är endagsevenemang eller löpande transporter för personal och kunder, har vi kapaciteten och nätverket globalt."
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "Pålitlig och premiumservice",
+            "d": "Upprätthåll höga standarder: verifierade fordon, professionella förare och service som överensstämmer med ditt varumärkes rykte."
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "Dedikerad support och teknik",
+            "d": "Från kontohantering till verktyg för spårning och rapportering av resor i realtid – hantera dina transfer effektivt och transparent."
           }
         ],
-        "q_01": "Can I set up payments on invoice?",
-        "a_01": "Yes — for approved business partners, we offer monthly invoicing or scheduled billing as needed.",
-        "q_02": "What if I need multiple transfers at once?",
-        "a_02": "We support bulk bookings and recurring reservations, ideal for corporate shuttles, events, or airport transfers.",
-        "q_03": "Are there volume discounts or special rates?",
-        "a_03": "Absolutely — the more you travel, the better the pricing. Custom rates are possible based on partnership scale."
+        "q_01": "Kan jag ställa in betalningar på faktura?",
+        "a_01": "Ja – för godkända affärspartners erbjuder vi månadsfakturering eller schemalagd fakturering efter behov.",
+        "q_02": "Vad händer om jag behöver flera transferer samtidigt?",
+        "a_02": "Vi stöder bulkbokningar och återkommande reservationer, perfekt för företagstransfer, evenemang eller flygplatstransfer.",
+        "q_03": "Finns det volymrabatter eller specialpriser?",
+        "a_03": "Absolut – ju mer du reser, desto bättre prissättning. Anpassade priser är möjliga baserat på partnerskapets skala."
       }
     }
   },
@@ -158,33 +158,93 @@
   "driver": {
     "d_0": {
       "s": {
-        "t": "Drive with GetTranzport. Maximize Your Earnings.",
-        "d_01": "Join our partner network, get bookings in your area, and",
-        "d_02": "create your own flexible schedule - all with no hidden fees.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "Kör med GetTranzport. Maximera dina inkomster.",
+        "d_01": "Gå med i vårt partnernätverk, få bokningar i ditt område och",
+        "d_02": "skapa ditt eget flexibla schema - allt utan dolda avgifter.",
+        "w_t0": "Varför GetTranzport",
+        "w_t1": "Varför samarbeta med oss",
         "f": [
           {
-            "t": "Choose Your Hours",
-            "d": "Work when it suits you—day, night, weekends. Accept rides that match your own routine without minimum or maximum limits."
+            "t": "Välj dina timmar",
+            "d": "Arbeta när det passar dig - dag, natt, helger. Acceptera resor som matchar din egen rutin utan minimi- eller maximigränser."
           },
           {
-            "t": "Transparent & Fair Pay",
-            "d": "We guarantee clear rates—what you see is what you earn. No surprises or phantom deductions."
+            "t": "Transparent och rättvis lön",
+            "d": "Vi garanterar tydliga priser - det du ser är vad du tjänar. Inga överraskningar eller fantomavdrag."
           },
           {
-            "t": "More Rides, More Income",
-            "d": "Tap into our growing user base. Receive ride requests automatically in your preferred geofenced area."
+            "t": "Fler resor, mer inkomst",
+            "d": "Utnyttja vår växande användarbas. Få resaförfrågningar automatiskt i ditt föredragna geofence-område."
           },
           {
-            "t": "Tools & Support You Can Trust",
-            "d": "Access real-time trip tracking, driver ratings, local support, and a dashboard that makes managing rides easy."
+            "t": "Verktyg och support du kan lita på",
+            "d": "Få tillgång till resespårning i realtid, förarbetyg, lokal support och en instrumentpanel som gör det enkelt att hantera resor."
           }
         ]
       }
     }
   },
-  "footer": "{ \"s\": { \"0\": { \"t\": \"Kärntjänster\", \"i\": [ \"Flygplatstransfer\", \"VIP-transfer\", \"Långdistanstransport\", \"Transport mellan städer\", \"Upphämtning och avlämning på flygplats\", \"Passagerartransfer\", \"Leverans av varor\", \"Bussuthyrning\" ] }, \"1\": { \"t\": \"Företag\", \"i\": [ \"Om oss\", \"Verksamhetsland\", \"För förare\", \"För företag\", \"För agenter\" ] }, \"2\": { \"t\": \"Support\", \"i\": [\"Få hjälp\", \"Vanliga frågor\", \"Förarmanual\", \"Passagerarmanual\"] }, \"3\": { \"t\": \"Juridisk information\", \"i\": [ \"Integritetspolicy\", \"Verksamhetartiklar\", \"Serviceavtal\", \"Villkor\", \"Avboknings- och utebliven resa-policy med riktlinjer\" ] }, \"4\": { \"t\": \"Kontakt\", \"i\": [ \"info@GetTranzport.com\", \"support@GetTranzport.com\", \"+1 812-365-1362 (Endast samtal och sms)\", \"+1 431-334-2841 (Endast WhatsApp-chatt)\" ] }, \"5\": { \"t\": \"Ladda ner våra mobilappar:\", \"p\": \"\\\"GetTranzport\\\" - Ubiquitous Ride (för passagerare)\", \"d\": \"\\\"GetTranzport\\\" - Ubiquitous Driver (för förare)\" }, \"6\": \"Håll kontakt med oss på våra sociala plattformar\" } }\n",
+  "footer": {
+    "s": {
+      "0": {
+        "t": "Kärntjänster",
+        "i": [
+          "Flygplatstransfer",
+          "VIP-transfer",
+          "Långdistanstransport",
+          "Transport mellan städer",
+          "Upphämtning och avlämning på flygplats",
+          "Passagerartransfer",
+          "Leverans av varor",
+          "Bussuthyrning"
+        ]
+      },
+      "1": {
+        "t": "Företag",
+        "i": [
+          "Om oss",
+          "Verksamhetsland",
+          "För förare",
+          "För företag",
+          "För agenter"
+        ]
+      },
+      "2": {
+        "t": "Support",
+        "i": [
+          "Få hjälp",
+          "Vanliga frågor",
+          "Förarmanual",
+          "Passagerarmanual"
+        ]
+      },
+      "3": {
+        "t": "Juridisk information",
+        "i": [
+          "Integritetspolicy",
+          "Verksamhetartiklar",
+          "Serviceavtal",
+          "Villkor",
+          "Avboknings- och utebliven resa-policy med riktlinjer"
+        ]
+      },
+      "4": {
+        "t": "Kontakt",
+        "i": [
+          "info@GetTranzport.com",
+          "support@GetTranzport.com",
+          "+1 812-365-1362 (Endast samtal och sms)",
+          "+1 431-334-2841 (Endast WhatsApp-chatt)"
+        ]
+      },
+      "5": {
+        "t": "Ladda ner våra mobilappar:",
+        "p": "GetTranzport - Ubiquitous Ride (för passagerare)",
+        "d": "GetTranzport - Ubiquitous Driver (för förare)"
+      },
+      "6": "Håll kontakt med oss på våra sociala plattformar"
+    }
+  },
   "get_offer_text": "Få erbjudanden",
   "header_auth_title": "Register",
   "header_currency_title": "Valuta",
@@ -399,85 +459,85 @@
   "others": {
     "c_01n": {
       "s": {
-        "t": "GetTranzport is now operational on the web. Passengers can book rides and drivers can register while our apps await final approval.",
-        "ucl_01": "Use Current Location"
+        "t": "GetTranzport är nu tillgängligt på webben. Passagerare kan boka resor och förare kan registrera sig medan våra appar väntar på slutgiltigt godkännande.",
+        "ucl_01": "Använd nuvarande plats"
       }
     },
     "ci_01": {
       "s": {
-        "t": "Using this site you accept our",
-        "cp_0": "Cookies Policy",
-        "ct_1": "Contact"
+        "t": "Genom att använda den här webbplatsen accepterar du vår",
+        "cp_0": "Cookiepolicy",
+        "ct_1": "Kontakt"
       }
     },
     "i_n0": {
       "s": {
-        "t_0": "Airport Transfer",
-        "td_0": "GetTranzport.com provides seamless airport transportation across the world. Our service ensures smooth, stress-free movement between airports and destinations with real-time flight monitoring, experienced drivers, and fully transparent pricing.",
+        "t_0": "Flygplatstransfer",
+        "td_0": "GetTranzport.com erbjuder sömlös flygplatstransport över hela världen. Vår tjänst säkerställer smidig och stressfri förflyttning mellan flygplatser och destinationer med flygövervakning i realtid, erfarna förare och helt transparent prissättning.",
         "td_f0": [
-          "Real-time flight tracking",
-          "On-time pickup and drop-off",
-          "Professional, airport-trained drivers",
-          "Upfront pricing with no hidden fees",
-          "Suitable for international travelers."
+          "Flygspårning i realtid",
+          "Upphämtning och avlämning i tid",
+          "Professionella, flygplatsutbildade förare",
+          "Förskottspriser utan dolda avgifter",
+          "Lämplig för internationella resenärer."
         ],
-        "t_1": "VIP Transfer",
-        "td_1": "Our VIP Transfer service offers premium, private, and luxury mobility for executives, celebrities, diplomats, and high-profile individuals.",
+        "t_1": "VIP-transfer",
+        "td_1": "Vår VIP-transfertjänst erbjuder premium-, privat- och lyxmobilitet för chefer, kändisar, diplomater och högprofilerade individer.",
         "td_f1": [
-          "Luxury vehicles (Premium sedans, SUVs, executive cars)",
-          "Discreet, professional drivers",
-          "Priority handling and swift movement",
-          "Comfortable and secure travel",
-          "Ideal for corporate events, business travel, and high-status guests."
+          "Lyxfordon (Premiumsedaner, SUV:ar, executivebilar)",
+          "Diskreta professionella förare",
+          "Prioriterad hantering och snabb förflyttning",
+          "Bekväm och säker resa",
+          "Perfekt för företagsevenemang, affärsresor och gäster med hög status."
         ],
-        "t_2": "Long-Distance Ride-Hire",
-        "td_2": "Designed for intercity, interstate, and cross-country travel. Passengers choose from multiple driver offers, allowing personalized comfort and transparent long-distance pricing.",
+        "t_2": "Långdistansresor",
+        "td_2": "Utformad för resor mellan städer, mellan stater och tvärs över landet. Passagerare kan välja mellan flera förarerbjudanden, vilket möjliggör personlig komfort och transparenta priser för långa sträckor.",
         "td_f2": [
-          "Transparent driver-submitted fares",
-          "Comfortable vehicles suitable for long trips",
-          "Freedom to choose preferred driver and price",
-          "Ideal for business, relocation, or personal long-distance journeys."
+          "Transparenta priser som anges av föraren",
+          "Bekväma fordon lämpliga för långa resor",
+          "Frihet att välja önskad förare och pris",
+          "Perfekt för affärs-, flytt- eller personliga långa sträckor."
         ],
-        "t_3": "City-to-City Ride-Hire",
-        "td_3": "Reliable transportation between cities within the same country. This service gives passengers flexibility, comfort, and full control over travel schedule—unlike fixed bus or flight times.",
+        "t_3": "Hyrbil mellan städer",
+        "td_3": "Pålitlig transport mellan städer inom samma land. Denna tjänst ger passagerare flexibilitet, komfort och full kontroll över reseschemat – till skillnad från fasta buss- eller flygtider.",
         "td_f3": [
-          "Work and business travel",
-          "Visiting family or friends",
-          "Medical appointments",
-          "Shopping trips."
+          "Arbets- och affärsresor",
+          "Besök hos familj eller vänner",
+          "Medicinska möten",
+          "Shoppingresor."
         ],
-        "t_4": "Airport Pick-Up & Drop-Off",
-        "td_4": "Door-to-door airport mobility service guaranteeing timely arrival and ease of movement. Drivers pick passengers from any location and drop them directly at their departure terminal.",
+        "t_4": "Upphämtning och avlämning på flygplatsen",
+        "td_4": "Dörr-till-dörr-transporttjänst på flygplatsen som garanterar punktlig ankomst och enkel förflyttning. Förare hämtar passagerare från valfri plats och släpper av dem direkt vid deras avgångsterminal.",
         "td_f4": [
-          "Immediate pickup from home, hotel, or office",
-          "Direct terminal drop-off",
-          "Real-time driver tracking",
-          "Multiple vehicle options for individuals and groups."
+          "Omedelbar upphämtning hemifrån, hotell eller kontor",
+          "Direkt avlämning vid terminalen",
+          "Spårning av förare i realtid",
+          "Flera fordonsalternativ för individer och grupper."
         ],
-        "t_5": "Passenger Transfer",
-        "td_5": "Our general passenger mobility service for everyday transport needs or special private trips. Highly flexible and suitable for short, medium, or long-distance travel.",
+        "t_5": "Passagerartransfer",
+        "td_5": "Vår allmänna persontransporttjänst för vardagliga transportbehov eller speciella privata resor. Mycket flexibel och lämplig för korta, medellånga eller långa resor.",
         "td_f5": [
-          "Vetted professional drivers",
-          "Multiple vehicle categories",
-          "Safe and reliable point-to-point travel",
-          "Ideal for personal, family, or corporate use"
+          "Godkända yrkesförare",
+          "Flera fordonskategorier",
+          "Säker och pålitlig punkt-till-punkt-resa",
+          "Perfekt för personligt bruk, familje- eller företagsbruk"
         ],
-        "t_6": "Item Delivery",
-        "td_6": "Secure transportation of parcels, documents, fragile goods, personal items, and business materials. Suitable for both short and long-distance delivery.",
+        "t_6": "Leverans av varor",
+        "td_6": "Säker transport av paket, dokument, ömtåliga varor, personliga tillhörigheter och affärsmaterial. Lämplig för både korta och långa leveranser.",
         "td_f6": [
-          "Secure and safe handling",
-          "Real-time tracking",
-          "Fast door-to-door delivery",
-          "Ideal for urgent or same-day transport"
+          "Säker och trygg hantering",
+          "Spårning i realtid",
+          "Snabb dörr-till-dörr-leverans",
+          "Perfekt för brådskande eller samma-dagstransporter"
         ],
-        "t_7": "Bus Rental",
-        "td_7": "Large-capacity transportation service for events, tours, schools, weddings, and corporate gatherings. Available in multiple seating capacities depending on region.",
+        "t_7": "Bussuthyrning",
+        "td_7": "Transporttjänst med stor kapacitet för evenemang, turer, skolor, bröllop och företagssammankomster. Tillgänglig med flera sittplatser beroende på region.",
         "td_f7": [
-          "Tourist groups",
-          "Event attendees",
-          "Corporate teams",
-          "School outings",
-          "Large families"
+          "Turistgrupper",
+          "Evenemangsdeltagare",
+          "Företagsteam",
+          "Skolutflykter",
+          "Stora familjer"
         ]
       }
     }

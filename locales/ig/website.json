@@ -2,84 +2,84 @@
   "about": {
     "ab_01": {
       "s": {
-        "h1": "About us",
-        "p_0": "GetTranzport.com is a world-wide long-distance ride-hiring and intercity mobility platform created to transform the global transportation landscape. Registered on August 20, 2024, GetTranzport.com was founded by Mr. Adewale Raheem with a clear mission to end the era of transportation companies dictating unfair fare prices to passengers.",
-        "p_1": "The platform introduces a revolutionary model where professional drivers set their own fare prices, and passengers instantly receive multiple quotes to choose from. This transparent pricing method is known as a private-sector-driven marketplace, where GetTranzport.com acts purely as an intermediary, ensuring fairness and balance without interfering in fare decisions.",
-        "mi_t": "Mission",
-        "mi_d": "To make long-distance travel fair, affordable, transparent, and globally accessible by giving passengers the power to choose their preferred ride prices and service providers.",
-        "vi_t": "Vision",
-        "vi_d": "To become the world’s leading long-distance ride-hiring marketplace—operating across all cities, languages, and currencies—connecting people to safe, professional, and reliable transport anywhere on Earth.",
-        "t_0w": "Why we exist",
-        "t_0d": "The platform was created to address global concerns about unfair and inflated transportation fares. Public complaints from passengers demanding transparency inspired the creation of GetTranzport.com. By enabling drivers to set competitive rates, passengers enjoy freedom of choice and an open, balanced marketplace.",
-        "w_h1": "What we offer",
+        "h1": "Gbasara anyị",
+        "p_0": "GetTranzport.com bụ ikpo okwu njem ụgbọ njem dị anya n'ụwa niile nke e mepụtara iji gbanwee ọdịdị njem ụwa. Edebara aha ya na Ọgọst 20, 2024, Maazị Adewale Raheem hiwere GetTranzport.com site n'ọrụ doro anya iji kwụsị oge ụlọ ọrụ njem na-agwa ndị njem ọnụahịa ụgwọ na-ezighị ezi.",
+        "p_1": "Ikpo okwu a na-ewebata ụdị mgbanwe ebe ndị ọkwọ ụgbọala ọkachamara na-edobe ọnụ ahịa ụgwọ ụgbọ njem nke ha, ndị njem na-enwetakwa ọtụtụ ọnụahịa ozugbo ịhọrọ. A maara usoro ọnụahịa doro anya a dị ka ahịa nkeonwe na-eduzi, ebe GetTranzport.com na-arụ ọrụ naanị dị ka onye ogbugbo, na-ahụ na ikpe ziri ezi na nguzozi na-enweghị itinye aka na mkpebi ụgwọ ụgbọ.",
+        "mi_t": "Ọrụ",
+        "mi_d": "Iji mee ka njem dị anya dị mma, dị ọnụ ala, doo anya, na nke zuru ụwa ọnụ site n'inye ndị njem ike ịhọrọ ọnụ ahịa njem ha na ndị na-enye ọrụ ha kacha amasị.",
+        "vi_t": "Ọhụụ",
+        "vi_d": "Iji bụrụ Ahịa ọrụ ịnya ụgbọala n'ebe dị anya n'ụwa—na-arụ ọrụ n'obodo niile, asụsụ, na ego—na-ejikọ ndị mmadụ na njem dị nchebe, ọkachamara, na nke a pụrụ ịtụkwasị obi ebe ọ bụla n'ụwa.",
+        "t_0w": "Ihe mere anyị ji dịrị ndụ",
+        "t_0d": "E kere ikpo okwu a iji lebara nchegbu ụwa niile gbasara ụgwọ njem na-ezighị ezi na nke na-abawanye ụba anya. Mkpesa ọha na eze sitere n'aka ndị njem na-achọ nghọta kpaliri imepụta GetTranzport.com. Site n'inyere ndị ọkwọ ụgbọala aka ịtọ ọnụego asọmpi, ndị njem na-enwe nnwere onwe ịhọrọ ihe na ahịa mepere emepe, nke kwesịrị ekwesị.",
+        "w_h1": "Ihe anyị na-enye",
         "wo": [
           {
-            "t": "Instant-Response Ride-Hiring",
-            "d": "Immediate driver offers for urgent trips."
+            "t": "Ịnya Ụgbọala Ngwa-Nzaghachi",
+            "d": "Ọnụ ahịa ọkwọ ụgbọala ozugbo maka njem ngwa ngwa."
           },
           {
-            "t": "Multiple Fare Quotes",
-            "d": "Passengers choose the best price offered by drivers."
+            "t": "Okwu Ọnụego Ọtụtụ",
+            "d": "Ndị njem na-ahọrọ ọnụahịa kacha mma nke ndị ọkwọ ụgbọala na-enye."
           },
           {
-            "t": "Worldwide Operations",
-            "d": "Available in all cities, languages, and currencies."
+            "t": "Ọrụ Ụwa Nile",
+            "d": "Dị na obodo niile, asụsụ, na ego."
           },
           {
-            "t": "Long-Distance & Intercity Rides",
-            "d": "City-to-city and cross-regional travel."
+            "t": "Njem Ogologo na Njem Obodo",
+            "d": "Njem Obodo-site-obodo na mpaghara dị iche iche."
           },
           {
-            "t": "Airport Transfers",
-            "d": "Reliable pickup and drop-off worldwide."
+            "t": "Nnyefe Ọdụ Ụgbọelu",
+            "d": "Nbuli na mbupu a pụrụ ịdabere na ya n'ụwa niile."
           },
           {
-            "t": "Chauffeur & Executive Services",
-            "d": "Corporate-level and VIP transportation."
+            "t": "Ọrụ Onye Na-anya Ụgbọelu na Ndị Isi",
+            "d": "Njem Ọkwa Ụlọọrụ na VIP."
           },
           {
-            "t": "Shared Rides",
-            "d": "Cost-effective options through ride-sharing."
+            "t": "Njem A Na-ekerịta",
+            "d": "Nhọrọ dị ọnụ ala site na ịkekọrịta ịnya ụgbọ."
           },
           {
-            "t": "Delivery & Light Cargo Transport",
-            "d": "For approved goods."
+            "t": "Nnyefe na Njem Ibu Dị Mfe",
+            "d": "Maka ngwa ahịa akwadoro."
           }
         ],
         "oo": [
           {
-            "t": "Core values",
+            "t": "Ụkpụrụ Isi",
             "l": [
-              "Transparency",
-              "Fairness",
-              "Innovation",
-              "Global Access",
-              "Safety",
-              "Professionalism",
-              "Empowerment"
+              "Ịghọta Ihe",
+              "Ịdị Mma",
+              "Ihe Ọhụrụ",
+              "Nnweta Ụwa Nile",
+              "Nchekwa",
+              "Ọkachamara",
+              "Inye Ike"
             ]
           },
           {
-            "t": "Who we serve",
+            "t": "Onye anyị na-ejere ozi",
             "l": [
-              "Long-distance travelers",
-              "Intercity commuters",
-              "Students",
-              "Business professionals",
-              "Families",
-              "Tourists",
-              "Budget-conscious riders",
-              "Emergency travelers",
-              "Drivers seeking fair earning opportunities"
+              "Ndị njem dị anya",
+              "Ndị njem n'etiti obodo",
+              "Ụmụ akwụkwọ",
+              "Ndị ọkachamara azụmaahịa",
+              "Ezinụlọ",
+              "Ndị njem nleta",
+              "Ndị na-agba ịnyịnya na-echebara mmefu ego echiche",
+              "Ndị njem mberede",
+              "Ndị ọkwọ ụgbọala na-achọ ohere inweta ego ziri ezi"
             ]
           },
           {
-            "t": "Global advantage",
-            "d": "GetTranzport.com operates in all cities of every country, supports every major global language, and transacts in all currencies. This makes the platform universally accessible and adaptable to passengers and drivers around the world."
+            "t": "Uru zuru ụwa ọnụ",
+            "d": "GetTranzport.com na-arụ ọrụ n'obodo niile nke mba ọ bụla, na-akwado asụsụ zuru ụwa ọnụ niile, ma na-eme azụmahịa n'ego niile. Nke a na-eme ka ikpo okwu ahụ dị mfe ịnweta ma nwee ike ịgbanwe ya nye ndị njem na ndị ọkwọ ụgbọala gburugburu ụwa."
           },
           {
-            "t": "A NEW ERA OF LONG-DISTANCE MOBILITY",
-            "d": "GetTranzport.com is redefining transportation with fairness, innovation, and customer choice at its core. Your journey, your driver, your price — worldwide."
+            "t": "OGE ỌHỤRỤ NKE ỊKWỤSỊ MGBE N'ELU MGBE N'ELU",
+            "d": "GetTranzport.com na-akọwagharị njem site n'izi ezi, ihe ọhụrụ, na nhọrọ ndị ahịa dị mkpa. Njem gị, onye ọkwọ ụgbọala gị, ọnụahịa gị - n'ụwa niile."
           }
         ]
       }
@@ -89,27 +89,27 @@
   "agent": {
     "a_0": {
       "s": {
-        "t": "Earn More with GetTranzport Agents",
-        "d_01": "Partner with us — get up to 70% commission, full support,",
-        "d_02": "and fast payouts across global markets.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "Rụta ihe karịa na ndị nnọchi anya GetTranzport",
+        "d_01": "Soro anyị kpakọrịta — nweta ọrụ ruru 70%, nkwado zuru oke,",
+        "d_02": "na ụgwọ ngwa ngwa n'ahịa ụwa niile.",
+        "w_t0": "Gịnị Mere GetTranzport",
+        "w_t1": "Gịnị Mere Ị Ji Soro Anyị Kpakọrịta",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "Njem na Ịkwụ Ụgwọ Emebere",
+            "d": "Nweta ọnụego na akwụkwọ ọnụahịa emere maka mkpa nzukọ gị - ịkwụ ụgwọ doro anya, usoro ịkwụ ụgwọ na-agbanwe agbanwe."
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "Ọnụọgụ dị mfe",
+            "d": "Ma ọ bụ ihe omume otu ụbọchị ma ọ bụ njem na-aga n'ihu maka ndị ọrụ na ndị ahịa, anyị nwere ikike na netwọk n'ụwa niile."
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "Ọrụ a pụrụ ịtụkwasị obi na nke dị elu",
+            "d": "Debe ụkpụrụ dị elu: ụgbọ ala akwadoro, ndị ọkwọ ụgbọala ọkachamara, na ọrụ kwekọrọ na aha njirimara nke akara gị."
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "Nkwado na Teknụzụ raara onwe ya nye",
+            "d": "Site na njikwa akaụntụ ruo na ngwaọrụ nledo na ịkọ akụkọ ozugbo - jikwaa mbufe gị nke ọma na nke doro anya."
           }
         ]
       }
@@ -122,35 +122,35 @@
   "business": {
     "b_0": {
       "s": {
-        "t": "Seamless Transport Solutions for Your Business",
-        "d_01": "Corporate travel simplified — reliable transfers, custom",
-        "d_02": "pricing, and dedicated support.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "Ngwọta Njem Na-enweghị Nsogbu Maka Azụmaahịa Gị",
+        "d_01": "Njem ụlọ ọrụ dị mfe — nnyefe a pụrụ ịtụkwasị obi, ahaziri ahazi",
+        "d_02": "ọnụ ahịa, na nkwado raara onwe ya nye.",
+        "w_t0": "Gịnị Mere GetTranzport",
+        "w_t1": "Gịnị Mere Ị Ji Soro Anyị Na-akpakọrịta",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "Njem na Ịkwụ Ụgwọ Emebere",
+            "d": "Nweta ọnụego na akwụkwọ ọnụahịa emere maka mkpa nzukọ gị — ịkwụ ụgwọ doro anya, usoro ịkwụ ụgwọ na-agbanwe agbanwe."
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "Ọnụọgụ dị mfe",
+            "d": "Ma ọ bụ ihe omume otu ụbọchị ma ọ bụ njem na-aga n'ihu maka ndị ọrụ na ndị ahịa, anyị nwere ikike na netwọk n'ụwa niile."
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "Ọrụ a pụrụ ịtụkwasị obi na nke dị elu",
+            "d": "Debe ụkpụrụ dị elu: ụgbọ ala akwadoro, ndị ọkwọ ụgbọala ọkachamara, na ọrụ kwekọrọ na aha njirimara nke akara gị."
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "Nkwado na Teknụzụ raara onwe ya nye",
+            "d": "Site na njikwa akaụntụ ruo na ngwaọrụ nlekota njem na akụkọ ozugbo - jikwaa mbufe gị nke ọma na nke doro anya."
           }
         ],
-        "q_01": "Can I set up payments on invoice?",
-        "a_01": "Yes — for approved business partners, we offer monthly invoicing or scheduled billing as needed.",
-        "q_02": "What if I need multiple transfers at once?",
-        "a_02": "We support bulk bookings and recurring reservations, ideal for corporate shuttles, events, or airport transfers.",
-        "q_03": "Are there volume discounts or special rates?",
-        "a_03": "Absolutely — the more you travel, the better the pricing. Custom rates are possible based on partnership scale."
+        "q_01": "Enwere m ike ịtọlite ụgwọ na akwụkwọ ọnụahịa?",
+        "a_01": "Ee - maka ndị mmekọ azụmaahịa akwadoro, anyị na-enye akwụkwọ ọnụahịa kwa ọnwa ma ọ bụ ụgwọ a haziri ahazi dịka ọ dị mkpa.",
+        "q_02": "Gịnị ma ọ bụrụ na achọrọ m mbufe ọtụtụ ugboro n'otu oge?",
+        "a_02": "Anyị na-akwado ndoputa buru ibu na ndoputa ugboro ugboro, nke dị mma maka ụgbọ elu ụlọ ọrụ, ihe omume, ma ọ bụ mbufe ọdụ ụgbọ elu.",
+        "q_03": "Enwere mbelata olu ma ọ bụ ọnụego pụrụ iche?",
+        "a_03": "N'ezie - ka ị na-eme njem, otú ahụ ka ọnụahịa ahụ ka mma. Enwere ike ịkwụ ụgwọ ahaziri ahazi dabere na nha mmekọrịta."
       }
     }
   },
@@ -158,33 +158,93 @@
   "driver": {
     "d_0": {
       "s": {
-        "t": "Drive with GetTranzport. Maximize Your Earnings.",
-        "d_01": "Join our partner network, get bookings in your area, and",
-        "d_02": "create your own flexible schedule - all with no hidden fees.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "Jiri GetTranzport mee ka ego gị bawanye. Mee ka uru gị bawanye.",
+        "d_01": "Soro na netwọk ndị mmekọ anyị, nweta ndoputa n'ógbè gị, na",
+        "d_02": "mepụta usoro ihe omume nke gị - niile na-enweghị ụgwọ zoro ezo.",
+        "w_t0": "Gịnị mere ị ga-eji nweta Tranzport",
+        "w_t1": "Gịnị mere ị ga-eji soro anyị na-akpakọrịta",
         "f": [
           {
-            "t": "Choose Your Hours",
-            "d": "Work when it suits you—day, night, weekends. Accept rides that match your own routine without minimum or maximum limits."
+            "t": "Họrọ awa gị",
+            "d": "Rụọ ọrụ mgbe ọ dabara gị—ehihie, abalị, izu ụka. Nabata njem ndị dabara na usoro gị na-enweghị oke kacha nta ma ọ bụ oke kachasị."
           },
           {
-            "t": "Transparent & Fair Pay",
-            "d": "We guarantee clear rates—what you see is what you earn. No surprises or phantom deductions."
+            "t": "Ụgwọ Na-apụta ìhè na Ụgwọ Ziri Ezi",
+            "d": "Anyị na-ekwe nkwa ọnụego doro anya—ihe ị na-ahụ bụ ihe ị na-enweta. Enweghị ihe ijuanya ma ọ bụ mwepu phantom."
           },
           {
-            "t": "More Rides, More Income",
-            "d": "Tap into our growing user base. Receive ride requests automatically in your preferred geofenced area."
+            "t": "Njem Ndị Ọzọ, Ego Ndị Ọzọ",
+            "d": "Pịa na ndị ọrụ anyị na-eto eto. Nata arịrịọ njem na akpaghị aka na mpaghara geofen kachasị amasị gị."
           },
           {
-            "t": "Tools & Support You Can Trust",
-            "d": "Access real-time trip tracking, driver ratings, local support, and a dashboard that makes managing rides easy."
+            "t": "Ngwaọrụ na Nkwado Ị Pụrụ Ịtụkwasị Obi",
+            "d": "Nweta nleba anya njem ozugbo, ọkwa ndị ọkwọ ụgbọala, nkwado mpaghara, na dashboard nke na-eme ka ijikwa njem dị mfe."
           }
         ]
       }
     }
   },
-  "footer": "{ \"s\": { \"0\": { \"t\": \"Ọrụ Isi\", \"i\": [ \"Nnyefe Ọdụ Ụgbọelu\", \"Nnyefe VIP\", \"Ịgbazite Ụgbọelu Ogologo Anya\", \"Ịgbazite Ụgbọelu Obodo-site na Obodo\", \"Ịgbazite Ụgbọelu na Ịkwụsị\", \"Nnyefe Ndị Njem\", \"Nnyefe Ihe\", \"Ịgbazite Ụgbọala\" ] }, \"1\": { \"t\": \"Ụlọ ọrụ\", \"i\": [ \"Gbasara Anyị\", \"Mba Ọrụ\", \"Maka Ndị Ọkwọ Ụgbọala\", \"Maka Azụmaahịa\", \"Maka Ndị Nnọchiteanya\" ] }, \"2\": { \"t\": \"Nkwado\", \"i\": [\"Nweta Enyemaka\", \"Ajụjụ Ndị A Na-ajụkarị\", \"Akwụkwọ Ntuziaka Ọkwọ Ụgbọala\", \"Akwụkwọ Ntuziaka Ndị Njem\"] }, \"3\": { \"t\": \"Iwu\", \"i\": [ \"Amụma Nzuzo\", \"Akụkọ Ọrụ\", \"Nkwekọrịta Ọrụ\", \"Usoro na Ọnọdụ\", \"Mkagbu Ụgbọelu na Amụma Enweghị Ngosipụta na Ntuziaka\" ] }, \"4\": { \"t\": \"Kpọtụrụ\", \"i\": [ \"info@GetTranzport.com\", \"support@GetTranzport.com\", \"+1 812-365-1362 (Oku na SMS naanị)\", \"+1 431-334-2841 (Nkata WhatsApp naanị)\" ] }, \"5\": { \"t\": \"Budata ngwa mkpanaka anyị:\", \"p\": \"\\\"GetTranzport\\\" - Ubiquitous Ride (maka ndị njem)\", \"d\": \"\\\"GetTranzport\\\" - Ubiquitous Driver (maka ndị ọkwọ ụgbọala)\" }, \"6\": \"Jikọọ na anyị na nyiwe mmekọrịta anyị\" } }\n",
+  "footer": {
+    "s": {
+      "0": {
+        "t": "Ọrụ Isi",
+        "i": [
+          "Nnyefe Ọdụ Ụgbọelu",
+          "Nnyefe VIP",
+          "Ịgbazite Ụgbọelu Ogologo Anya",
+          "Ịgbazite Ụgbọelu Obodo-site na Obodo",
+          "Ịgbazite Ụgbọelu na Ịkwụsị",
+          "Nnyefe Ndị Njem",
+          "Nnyefe Ihe",
+          "Ịgbazite Ụgbọala"
+        ]
+      },
+      "1": {
+        "t": "Ụlọ ọrụ",
+        "i": [
+          "Gbasara Anyị",
+          "Mba Ọrụ",
+          "Maka Ndị Ọkwọ Ụgbọala",
+          "Maka Azụmaahịa",
+          "Maka Ndị Nnọchiteanya"
+        ]
+      },
+      "2": {
+        "t": "Nkwado",
+        "i": [
+          "Nweta Enyemaka",
+          "Ajụjụ Ndị A Na-ajụkarị",
+          "Akwụkwọ Ntuziaka Ọkwọ Ụgbọala",
+          "Akwụkwọ Ntuziaka Ndị Njem"
+        ]
+      },
+      "3": {
+        "t": "Iwu",
+        "i": [
+          "Amụma Nzuzo",
+          "Akụkọ Ọrụ",
+          "Nkwekọrịta Ọrụ",
+          "Usoro na Ọnọdụ",
+          "Mkagbu Ụgbọelu na Amụma Enweghị Ngosipụta na Ntuziaka"
+        ]
+      },
+      "4": {
+        "t": "Kpọtụrụ",
+        "i": [
+          "info@GetTranzport.com",
+          "support@GetTranzport.com",
+          "+1 812-365-1362 (Oku na SMS naanị)",
+          "+1 431-334-2841 (Nkata WhatsApp naanị)"
+        ]
+      },
+      "5": {
+        "t": "Budata ngwa mkpanaka anyị:",
+        "p": "GetTranzport - Ubiquitous Ride (maka ndị njem)",
+        "d": "GetTranzport - Ubiquitous Driver (maka ndị ọkwọ ụgbọala)"
+      },
+      "6": "Jikọọ na anyị na nyiwe mmekọrịta anyị"
+    }
+  },
   "get_offer_text": "Nweta onyinye",
   "header_auth_title": "Debanye aha",
   "header_currency_title": "Ego",
@@ -373,111 +433,111 @@
   "operation": {
     "des_01": {
       "s": {
-        "ht_1": "Explore",
-        "ht_2": "Where We",
-        "ht_3": "Serve You Best",
-        "p_0": "Check popular routes, fares & travel times — discover your",
-        "p_1": "next seamless transfer experience.",
-        "ga_1": "Get The App",
-        "oa_1": "or",
-        "su_2": "Sign up",
-        "wt_01": "Why GetTranzport",
-        "wp_01": "Our Extensive Coverage",
-        "dis_01": "DISCLAIMER:",
-        "dis_c_02": "GetTranzport, together with its mobile app, operates as a booking platform that connects passengers with independent transport service providers. All transportation services are delivered directly by these providers to clients and are independent of the GetTranzport platform. GetTranzport does not control or dictate the terms and conditions under which transport services are offered. Our role is solely that of an intermediary — facilitating the booking process, not delivering the transport services themselves.",
-        "q_01": "How often do I get paid?",
-        "a_01": "Payments are processed weekly (or more often, depending on region) once your earnings reach a minimum threshold.",
-        "q_02": "Is there a loyalty or bonus plan?",
-        "a_02": "Yes — agents who reach performance milestones unlock higher commission rates and bonuses.",
-        "q_03": "Can I promote multiple vehicle types?",
-        "a_03": "Absolutely. You can refer rides across all vehicle classes available in your region.",
-        "q_04": "What support do I get?",
-        "a_04": "You’ll have access to multilingual support, training resources, and a dedicated partner manager."
+        "ht_1": "Chọgharịa",
+        "ht_2": "Ebe Anyị",
+        "ht_3": "Na-ejere Gị Ozi Kachasị Mma",
+        "p_0": "Lelee ụzọ ndị ama ama, ụgwọ na oge njem - chọpụta nke gị",
+        "p_1": "ahụmịhe mbufe na-esote na-enweghị nsogbu.",
+        "ga_1": "Nweta Ngwa ahụ",
+        "oa_1": "ma ọ bụ",
+        "su_2": "Debanye aha",
+        "wt_01": "Gịnị Mere Ị Ga-eji MeeTranzport",
+        "wp_01": "Mkpuchi Anyị Dị Ukwuu",
+        "dis_01": "NKỌWA:",
+        "dis_c_02": "GetTranzport, yana ngwa mkpanaka ya, na-arụ ọrụ dị ka ikpo okwu ndoputa nke na-ejikọ ndị njem na ndị na-enye ọrụ njem onwe ha. Ndị na-enye ọrụ njem niile na-ebuga ndị ahịa ozugbo ma ha na-adabereghị na ikpo okwu GetTranzport. GetTranzport anaghị achịkwa ma ọ bụ na-achịkwa usoro na ọnọdụ ndị a na-enye ọrụ njem. Ọrụ anyị bụ naanị nke onye ogbugbo - ime ka usoro ndoputa dị mfe, ọ bụghị inye ọrụ njem n'onwe ha.",
+        "q_01": "Ugboro ole ka a na-akwụ m ụgwọ?",
+        "a_01": "A na-ahazi ụgwọ kwa izu (maọbụ ugboro ugboro, dabere na mpaghara) ozugbo ego ị na-enweta ruru oke kacha nta.",
+        "q_02": "Enwere atụmatụ iguzosi ike n'ihe ma ọ bụ atụmatụ mgbakwunye?",
+        "a_02": "Ee - ndị nnọchi anya ndị ruru ọkwa arụmọrụ na-emepe ọnụego ọrụ na mgbakwunye dị elu.",
+        "q_03": "Enwere m ike ịkwalite ọtụtụ ụdị ụgbọala?",
+        "a_03": "N'ezie. Ị nwere ike izipu njem n'ofe klaasị ụgbọala niile dị na mpaghara gị.",
+        "q_04": "Kedu nkwado m na-enweta?",
+        "a_04": "Ị ga-enwe ike ịnweta nkwado asụsụ dị iche iche, akụrụngwa ọzụzụ, na onye njikwa mmekọ raara onwe ya nye."
       }
     }
   },
   "others": {
     "c_01n": {
       "s": {
-        "t": "GetTranzport is now operational on the web. Passengers can book rides and drivers can register while our apps await final approval.",
-        "ucl_01": "Use Current Location"
+        "t": "GetTranzport amalitela ọrụ ugbu a na weebụ. Ndị njem nwere ike ịdenye aha maka njem, ndị ọkwọ ụgbọala nwekwara ike ịdenye aha ebe ngwa anyị na-eche nkwenye ikpeazụ.",
+        "ucl_01": "Jiri Ọnọdụ Ugbu a"
       }
     },
     "ci_01": {
       "s": {
-        "t": "Using this site you accept our",
-        "cp_0": "Cookies Policy",
-        "ct_1": "Contact"
+        "t": "Site na iji saịtị a, ị na-anabata anyị",
+        "cp_0": "Amụma Kuki",
+        "ct_1": "Kpọtụrụ"
       }
     },
     "i_n0": {
       "s": {
-        "t_0": "Airport Transfer",
-        "td_0": "GetTranzport.com provides seamless airport transportation across the world. Our service ensures smooth, stress-free movement between airports and destinations with real-time flight monitoring, experienced drivers, and fully transparent pricing.",
+        "t_0": "Nnyefe Ọdụ Ụgbọelu",
+        "td_0": "GetTranzport.com na-enye njem ọdụ ụgbọelu n'ụwa niile. Ọrụ anyị na-ahụ na mmegharị dị mma, enweghị nchekasị n'etiti ọdụ ụgbọelu na ebe ndị a na-aga site na nlekota ụgbọelu n'oge, ndị ọkwọ ụgbọala nwere ahụmahụ, na ọnụahịa doro anya.",
         "td_f0": [
-          "Real-time flight tracking",
-          "On-time pickup and drop-off",
-          "Professional, airport-trained drivers",
-          "Upfront pricing with no hidden fees",
-          "Suitable for international travelers."
+          "Nsonaazụ ụgbọ elu n'oge",
+          "Nnabata na mbupu n'oge",
+          "Ndị ọkwọ ụgbọala a zụrụ n'ọdụ ụgbọelu",
+          "Ọnụ ahịa mbụ na-enweghị ụgwọ zoro ezo",
+          "Dabara maka ndị njem mba ụwa."
         ],
-        "t_1": "VIP Transfer",
-        "td_1": "Our VIP Transfer service offers premium, private, and luxury mobility for executives, celebrities, diplomats, and high-profile individuals.",
+        "t_1": "Nnyefe VIP",
+        "td_1": "Ọrụ nnyefe VIP anyị na-enye ngagharị dị elu, nkeonwe, na okomoko maka ndị isi, ndị ama ama, ndị nnọchi anya mba ofesi, na ndị ama ama.",
         "td_f1": [
-          "Luxury vehicles (Premium sedans, SUVs, executive cars)",
-          "Discreet, professional drivers",
-          "Priority handling and swift movement",
-          "Comfortable and secure travel",
-          "Ideal for corporate events, business travel, and high-status guests."
+          "Ụgbọala okomoko (ụgbọala sedan dị elu, SUV, ụgbọala ndị isi)",
+          "Ndị ọkwọ ụgbọala nwere uche, ọkachamara",
+          "Njikwa mbụ na mmegharị ngwa ngwa",
+          "Njem dị mma na nke dị nchebe",
+          "Ọ dị mma maka mmemme ụlọ ọrụ, njem azụmahịa, na ndị ọbịa dị elu."
         ],
-        "t_2": "Long-Distance Ride-Hire",
-        "td_2": "Designed for intercity, interstate, and cross-country travel. Passengers choose from multiple driver offers, allowing personalized comfort and transparent long-distance pricing.",
+        "t_2": "Ịgbazite njem ogologo oge",
+        "td_2": "Emebere ya maka njem dị n'etiti obodo, steeti, na mba ọzọ. Ndị njem na-ahọrọ site na ọtụtụ onyinye ọkwọ ụgbọala, na-enye ohere ka nkasi obi ahaziri ahazi na ọnụahịa dị anya doro anya.",
         "td_f2": [
-          "Transparent driver-submitted fares",
-          "Comfortable vehicles suitable for long trips",
-          "Freedom to choose preferred driver and price",
-          "Ideal for business, relocation, or personal long-distance journeys."
+          "Ụgwọ ndị ọkwọ ụgbọala doro anya",
+          "Ụgbọala dị mma dabara adaba maka njem dị ogologo",
+          "Nnwere onwe ịhọrọ onye ọkwọ ụgbọala na ọnụahịa kachasị mma",
+          "Ọ dị mma maka azụmahịa, ịkwaga, ma ọ bụ njem dị anya nkeonwe."
         ],
-        "t_3": "City-to-City Ride-Hire",
-        "td_3": "Reliable transportation between cities within the same country. This service gives passengers flexibility, comfort, and full control over travel schedule—unlike fixed bus or flight times.",
+        "t_3": "Ịgbazite Ụgbọala site n'Obodo ruo n'Obodo",
+        "td_3": "Njem a pụrụ ịtụkwasị obi n'etiti obodo dị n'otu obodo. Ọrụ a na-enye ndị njem ohere, nkasi obi, na njikwa zuru oke na usoro njem—n'adịghị ka oge bọs ma ọ bụ ụgbọ elu a kapịrị ọnụ.",
         "td_f3": [
-          "Work and business travel",
-          "Visiting family or friends",
-          "Medical appointments",
-          "Shopping trips."
+          "Njem ọrụ na azụmaahịa",
+          "Ịleta ezinụlọ ma ọ bụ ndị enyi",
+          "Nhọrọ ahụike",
+          "Njem ịzụ ahịa."
         ],
-        "t_4": "Airport Pick-Up & Drop-Off",
-        "td_4": "Door-to-door airport mobility service guaranteeing timely arrival and ease of movement. Drivers pick passengers from any location and drop them directly at their departure terminal.",
+        "t_4": "Ịbuli na Ịbuli Ụgbọelu",
+        "td_4": "Ọrụ ngagharị site n'ọnụ ụzọ ruo n'ọnụ ụzọ na-ekwe nkwa ọbịbịa na mfe mmegharị n'oge. Ndị ọkwọ ụgbọala na-ahọta ndị njem site n'ebe ọ bụla ma na-atụba ha ozugbo na ọdụ ọpụpụ ha.",
         "td_f4": [
-          "Immediate pickup from home, hotel, or office",
-          "Direct terminal drop-off",
-          "Real-time driver tracking",
-          "Multiple vehicle options for individuals and groups."
+          "Ịbuli ozugbo site n'ụlọ, họtel, ma ọ bụ ọfịs",
+          "Ịbuli ọdụ ozugbo",
+          "Ịchụso onye ọkwọ ụgbọala n'oge",
+          "Nhọrọ ọtụtụ ụgbọala maka ndị mmadụ n'otu n'otu na otu."
         ],
-        "t_5": "Passenger Transfer",
-        "td_5": "Our general passenger mobility service for everyday transport needs or special private trips. Highly flexible and suitable for short, medium, or long-distance travel.",
+        "t_5": "Nnyefe Ndị Njem",
+        "td_5": "Ọrụ ngagharị ndị njem anyị n'ozuzu maka mkpa njem kwa ụbọchị ma ọ bụ njem nkeonwe pụrụ iche. Mgbanwe dị ukwuu ma dabara adaba maka njem dị mkpirikpi, ọkara, ma ọ bụ ogologo oge.",
         "td_f5": [
-          "Vetted professional drivers",
-          "Multiple vehicle categories",
-          "Safe and reliable point-to-point travel",
-          "Ideal for personal, family, or corporate use"
+          "Ndị ọkwọ ụgbọala ọkachamara akwadoro",
+          "Ụdị ụgbọ ala dị iche iche",
+          "Njem nchekwa na ntụkwasị obi site n'otu ebe ruo ebe ọzọ",
+          "Dị mma maka ojiji nkeonwe, ezinụlọ, ma ọ bụ ụlọ ọrụ"
         ],
-        "t_6": "Item Delivery",
-        "td_6": "Secure transportation of parcels, documents, fragile goods, personal items, and business materials. Suitable for both short and long-distance delivery.",
+        "t_6": "Nnyefe Ihe",
+        "td_6": "Njem nchekwa nke ngwugwu, akwụkwọ, ngwongwo ndị na-adịghị ike, ihe nkeonwe, na ihe azụmaahịa. Dabara adaba maka nnyefe dị mkpirikpi na ogologo oge.",
         "td_f6": [
-          "Secure and safe handling",
-          "Real-time tracking",
-          "Fast door-to-door delivery",
-          "Ideal for urgent or same-day transport"
+          "Njikwa nchekwa na nchekwa",
+          "Nsochi oge",
+          "Nnyefe ọnụ ụzọ ruo n'ọnụ ụzọ ngwa ngwa",
+          "Dị mma maka njem ngwa ngwa ma ọ bụ otu ụbọchị"
         ],
-        "t_7": "Bus Rental",
-        "td_7": "Large-capacity transportation service for events, tours, schools, weddings, and corporate gatherings. Available in multiple seating capacities depending on region.",
+        "t_7": "Mgbazinye ụgbọ ala",
+        "td_7": "Ọrụ njem buru ibu maka ihe omume, njem nlegharị anya, ụlọ akwụkwọ, agbamakwụkwọ, na nzukọ ụlọ ọrụ. Dị na ọtụtụ oche dabere na mpaghara.",
         "td_f7": [
-          "Tourist groups",
-          "Event attendees",
-          "Corporate teams",
-          "School outings",
-          "Large families"
+          "Ndị njem nleta",
+          "Ndị bịara mmemme",
+          "Ndị otu ụlọ ọrụ",
+          "Mpụga ụlọ akwụkwọ",
+          "Ezinụlọ buru ibu"
         ]
       }
     }

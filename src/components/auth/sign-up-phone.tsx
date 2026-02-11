@@ -67,7 +67,7 @@ export default function SignUpPhone({
           {t("sign_up_email_button")}
         </SubmitButton>
       </form>
-      <p className="mx-auto max-w-[400px] text-center text-sm font-normal md:text-base">
+      <p className="mx-auto max-w-100 text-center text-sm font-normal md:text-base">
         {t("sign_up_email_text")}{" "}
         <DialogClose asChild>
           <Link

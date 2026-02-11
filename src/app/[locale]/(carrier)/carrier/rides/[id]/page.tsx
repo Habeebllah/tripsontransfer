@@ -149,15 +149,15 @@ export default async function page({
                 dropoff_date.length > 0 ? (
                   <div className="flex-start gap-3">
                     <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
-                      <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
+                      <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-1.75" />
                     </div>
                     <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
-                      <DownIcon className="text-Aqua-300 absolute -top-2 -left-[7px] rotate-180" />
+                      <DownIcon className="text-Aqua-300 absolute -top-2 -left-1.75 rotate-180" />
                     </div>
                   </div>
                 ) : (
                   <div className="bg-Aqua-300 relative my-1 h-20 w-0.5">
-                    <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
+                    <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-1.75" />
                   </div>
                 )}
                 <div className="flex-center size-6 rounded-full bg-[#bf2424] text-xs font-bold text-white">
@@ -248,7 +248,7 @@ export default async function page({
               <h2 className="text-Grey-900 text-base font-semibold">Status</h2>
             </div>
             <div className="w-full px-4 pb-5">
-              <div className="flex-start h-[200px] gap-5">
+              <div className="flex-start h-50 gap-5">
                 <div className="flex h-full flex-col items-center justify-between">
                   <div
                     className={cn(

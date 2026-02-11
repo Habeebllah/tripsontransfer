@@ -31,7 +31,7 @@ export default function PaginatedArticleClient({
             </div>
             <div className="col-start w-full gap-3 p-4">
               <h2 className="text-xl font-bold md:text-2xl">{article.title}</h2>
-              <p className="text-Grey-600 w-[336px] truncate text-base font-normal">
+              <p className="text-Grey-600 w-84 truncate text-base font-normal">
                 {article.excerpt}
               </p>
               <div className="flex w-full flex-wrap gap-3">

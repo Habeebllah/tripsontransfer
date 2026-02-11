@@ -2,84 +2,84 @@
   "about": {
     "ab_01": {
       "s": {
-        "h1": "About us",
-        "p_0": "GetTranzport.com is a world-wide long-distance ride-hiring and intercity mobility platform created to transform the global transportation landscape. Registered on August 20, 2024, GetTranzport.com was founded by Mr. Adewale Raheem with a clear mission to end the era of transportation companies dictating unfair fare prices to passengers.",
-        "p_1": "The platform introduces a revolutionary model where professional drivers set their own fare prices, and passengers instantly receive multiple quotes to choose from. This transparent pricing method is known as a private-sector-driven marketplace, where GetTranzport.com acts purely as an intermediary, ensuring fairness and balance without interfering in fare decisions.",
-        "mi_t": "Mission",
-        "mi_d": "To make long-distance travel fair, affordable, transparent, and globally accessible by giving passengers the power to choose their preferred ride prices and service providers.",
-        "vi_t": "Vision",
-        "vi_d": "To become the world’s leading long-distance ride-hiring marketplace—operating across all cities, languages, and currencies—connecting people to safe, professional, and reliable transport anywhere on Earth.",
-        "t_0w": "Why we exist",
-        "t_0d": "The platform was created to address global concerns about unfair and inflated transportation fares. Public complaints from passengers demanding transparency inspired the creation of GetTranzport.com. By enabling drivers to set competitive rates, passengers enjoy freedom of choice and an open, balanced marketplace.",
-        "w_h1": "What we offer",
+        "h1": "E pili ana iā mākou",
+        "p_0": "O GetTranzport.com he papahana hoʻokele kaʻa lōʻihi a me nā ʻano hoʻokele i loko o nā kūlana, e hoʻokumu ʻia e hoʻololi i ke ʻano o ka hoʻokele kaʻa ma ke ao. Ua hoʻokomo ʻia ma ʻAukake 20, 2024, ʻo ia hoʻi, ua hoʻokumu ʻia ʻo GetTranzport.com e Mr. Adewale Raheem me ke koho pololei e pau i ka wā o nā hui hoʻokele kaʻa e hoʻokumu i nā kumukūʻai ʻino i nā mea noho.",
+        "p_1": "Hoʻolauna ka papahana i ke ʻano hou e noho ana i nā mea hoʻokele kaʻa kūloko e hoʻokumu i nā kumukūʻai, a loaʻa i nā mea noho nā ʻōlelo ʻelua e koho mai. ʻO kēia ʻano kumukūʻai ʻike ʻia he ʻāina kūloko e noho ana, e noho ana ʻo GetTranzport.com ma ke ʻano he mea hoʻokomo wale nō, e hōʻoia i ka pono a me ka hoʻokō ʻole i nā koho kumukūʻai.",
+        "mi_t": "Kipa",
+        "mi_d": "E hoʻololi i ka huakaʻi lōʻihi e noho ana i ka pono, ka loaʻa, ka ʻike a me ka hiki ke komo i nā mea noho e hāʻawi i ka mana e koho i nā kumukūʻai a me nā mea hāʻawi.",
+        "vi_t": "Kipa",
+        "vi_d": "E lilo i ke koho kūloko o ka huakaʻi lōʻihi e hoʻokumu ana i nā kūlana a pau, nā ʻōlelo, a me nā kālā—e hoʻopili i nā kanaka i nā hoʻokele kaʻa palena, kūloko, a me ka ʻike ʻole i nā wahi a pau ma ke ao.",
+        "t_0w": "No ke aha mākou e noho ai",
+        "t_0d": "Ua hoʻokumu ka papahana e hoʻopili i nā manaʻo kūloko e pili ana i nā kumukūʻai hoʻokele kaʻa ʻino a me nā kumukūʻai koʻikoʻi. Ua hoʻoikaika nā mea noho e koi ana i ka ʻike e hoʻokumu i GetTranzport.com. Ma ke koho ʻana i nā mea hoʻokele kaʻa e hoʻokumu i nā kumukūʻai hoʻokūkū, loaʻa i nā mea noho ka mana e koho a me ka papahana e hoʻokomo i nā kumukūʻai.",
+        "w_h1": "Nā mea e hāʻawi ana mākou",
         "wo": [
           {
-            "t": "Instant-Response Ride-Hiring",
-            "d": "Immediate driver offers for urgent trips."
+            "t": "Nā Huakaʻi Hoʻokele Kaʻa Kōkua",
+            "d": "Nā hāʻawi ʻana i nā mea hoʻokele kaʻa no nā huakaʻi koʻikoʻi."
           },
           {
-            "t": "Multiple Fare Quotes",
-            "d": "Passengers choose the best price offered by drivers."
+            "t": "Nā Kumukūʻai ʻElima",
+            "d": "Nā mea noho e koho i ka kumukūʻai maikaʻi loa e hāʻawi ʻia e nā mea hoʻokele kaʻa."
           },
           {
-            "t": "Worldwide Operations",
-            "d": "Available in all cities, languages, and currencies."
+            "t": "Nā Hana Kālā Kālā",
+            "d": "E loaʻa ana i nā kūlana a pau, nā ʻōlelo, a me nā kālā."
           },
           {
-            "t": "Long-Distance & Intercity Rides",
-            "d": "City-to-city and cross-regional travel."
+            "t": "Nā Huakaʻi Lōʻihi a me nā Huakaʻi I loko o nā kūlana",
+            "d": "Nā huakaʻi mai kūlana i kūlana a me nā huakaʻi i loko o nā kūlana."
           },
           {
-            "t": "Airport Transfers",
-            "d": "Reliable pickup and drop-off worldwide."
+            "t": "Nā Hoʻokomo Kaʻa",
+            "d": "Nā hoʻokuʻu a me nā hoʻokuʻu palena ma nā wahi a pau."
           },
           {
-            "t": "Chauffeur & Executive Services",
-            "d": "Corporate-level and VIP transportation."
+            "t": "Nā Kōkua a me nā ʻĀkau Kōkua",
+            "d": "Nā hoʻokele kaʻa kūloko a me nā VIP."
           },
           {
-            "t": "Shared Rides",
-            "d": "Cost-effective options through ride-sharing."
+            "t": "Nā Huakaʻi Kōkua",
+            "d": "Nā koho kūpono e nānā i nā huakaʻi."
           },
           {
-            "t": "Delivery & Light Cargo Transport",
-            "d": "For approved goods."
+            "t": "Nā Hoʻololi a me nā Kaʻa Pākīpika",
+            "d": "No nā mea e hoʻokomo ʻia."
           }
         ],
         "oo": [
           {
-            "t": "Core values",
+            "t": "Nā ʻIke Kumu",
             "l": [
-              "Transparency",
-              "Fairness",
-              "Innovation",
-              "Global Access",
-              "Safety",
-              "Professionalism",
-              "Empowerment"
+              "Ka ʻike",
+              "Ka pono",
+              "Ka hoʻololi",
+              "Ke komo ʻana i nā kūlana",
+              "Ke kuleana",
+              "Ka ʻoihana",
+              "Ka mana ʻana"
             ]
           },
           {
-            "t": "Who we serve",
+            "t": "Nā mea e hāʻawi ana mākou",
             "l": [
-              "Long-distance travelers",
-              "Intercity commuters",
-              "Students",
-              "Business professionals",
-              "Families",
-              "Tourists",
-              "Budget-conscious riders",
-              "Emergency travelers",
-              "Drivers seeking fair earning opportunities"
+              "Nā mea huakaʻi lōʻihi",
+              "Nā mea e noho ana i loko o nā kūlana",
+              "Nā haumāna",
+              "Nā ʻoihana",
+              "Nā ʻohana",
+              "Nā mea e kipa ana",
+              "Nā mea e noho ana e mālama i nā kumukūʻai",
+              "Nā mea e noho ana e koi ana",
+              "Nā mea hoʻokele kaʻa e ʻoluʻolu i nā kuleana kūpono"
             ]
           },
           {
-            "t": "Global advantage",
-            "d": "GetTranzport.com operates in all cities of every country, supports every major global language, and transacts in all currencies. This makes the platform universally accessible and adaptable to passengers and drivers around the world."
+            "t": "Ke koho kūloko",
+            "d": "Hoʻokumu ʻo GetTranzport.com i nā kūlana a pau o nā ʻāina a pau, e kākoʻo i nā ʻōlelo ʻelima a pau, a me nā kālā a pau. E noho ana kēia i ke koho kūloko a me ka hoʻokomo ʻana i nā mea noho a me nā mea hoʻokele kaʻa ma nā wahi a pau."
           },
           {
-            "t": "A NEW ERA OF LONG-DISTANCE MOBILITY",
-            "d": "GetTranzport.com is redefining transportation with fairness, innovation, and customer choice at its core. Your journey, your driver, your price — worldwide."
+            "t": "HE ʻĀkau KĀLĀ O KA HUAKAI Lōʻihi",
+            "d": "E hoʻololi ʻo GetTranzport.com i ka hoʻokele kaʻa me ka pono, ka hoʻololi, a me ka koho ʻana i nā mea e noho ana. ʻO kāu huakaʻi, kāu mea hoʻokele kaʻa, kāu kumukūʻai — ma nā wahi a pau."
           }
         ]
       }
@@ -184,7 +184,67 @@
       }
     }
   },
-  "footer": "{\n  \"footer\": {\n    \"s\": {\n      \"0\": {\n        \"t\": \"Nā Pūerto Kumu\",\n        \"i\": [\n          \"Hoʻokomo ʻĀkau\",\n          \"Hoʻokomo VIP\",\n          \"Lōʻihi ʻĀkau-Hiki\",\n          \"Kākoʻo i ke kūlana i ke kūlana\",\n          \"Hoʻokomo ʻĀkau & Hoʻokuʻu\",\n          \"Hoʻokomo poʻe\",\n          \"Hoʻouna ʻĀkau\",\n          \"Kālepa Busa\"\n        ]\n      },\n      \"1\": {\n        \"t\": \"Kampani\",\n        \"i\": [\n          \"E pili ana iā mākou\",\n          \"Nā ʻāina o nā hana\",\n          \"No nā mea hoʻokele\",\n          \"No nā ʻoihana\",\n          \"No nā ʻāpana\"\n        ]\n      },\n      \"2\": {\n        \"t\": \"Kōkua\",\n        \"i\": [\"E kiʻi i ke kōkua\", \"Nā Nīnau Pāʻoihana\", \"Kauoha ʻĀkau no nā mea hoʻokele\", \"Kauoha ʻĀkau no nā poʻe\"]\n      },\n      \"3\": {\n        \"t\": \"Kānāwai\",\n        \"i\": [\n          \"Kauoha Pāʻoihana\",\n          \"Nā ʻĀkau Hana\",\n          \"Kākoʻo Kālā\",\n          \"Nā Kānāwai & Nā Kūlana\",\n          \"Nā Kānāwai Hoʻokuʻu & Nā Kānāwai No-Show me nā Kumu\"\n        ]\n      },\n      \"4\": {\n        \"t\": \"Kāhea\",\n        \"i\": [\n          \"info@GetTranzport.com\",\n          \"support@GetTranzport.com\",\n          \"+1 812-365-1362 (Kāhea & SMS wale nō)\",\n          \"+1 431-334-2841 (Kāhea WhatsApp wale nō)\"\n        ]\n      },\n      \"5\": {\n        \"t\": \"E hoʻoiho i kā mākou mau polokalamu mobile:\",\n        \"p\": \"\\\"GetTranzport\\\" - ʻO nā ʻĀkau ʻĀkau (no nā poʻe)\",\n        \"d\": \"\\\"GetTranzport\\\" - ʻO nā ʻĀkau ʻĀkau (no nā mea hoʻokele)\"\n      },\n      \"6\": \"E pili pū me mākou ma nā papahana social\"\n    }\n  }\n}",
+  "footer": {
+    "s": {
+      "0": {
+        "t": "Nā Pūerto Kumu",
+        "i": [
+          "Hoʻokomo ʻĀkau",
+          "Hoʻokomo VIP",
+          "Lōʻihi ʻĀkau-Hiki",
+          "Kākoʻo i ke kūlana i ke kūlana",
+          "Hoʻokomo ʻĀkau & Hoʻokuʻu",
+          "Hoʻokomo Pākīpika",
+          "Hoʻouna Kīʻaha",
+          "Kākoʻo Busa"
+        ]
+      },
+      "1": {
+        "t": "Kampani",
+        "i": [
+          "E pili ana iā mākou",
+          "Nā ʻāina o nā hana",
+          "No nā mea hoʻokele",
+          "No nā ʻoihana",
+          "No nā ʻāpana"
+        ]
+      },
+      "2": {
+        "t": "Kōkua",
+        "i": [
+          "E loaʻa i ka kōkua",
+          "Nā Nīnau Pāʻoihana",
+          "Kauoha Kōkua",
+          "Kauoha Pākīpika"
+        ]
+      },
+      "3": {
+        "t": "Kānāwai",
+        "i": [
+          "Kāleka Pāʻoihana",
+          "Nā ʻĀkau Hana",
+          "Kākoʻo Kānāwai",
+          "Nā Kānāwai & Nā Kūlana",
+          "Nā Kānāwai Hoʻokuʻu & Nā Kānāwai No-Show me nā Kumu"
+        ]
+      },
+      "4": {
+        "t": "Kāhea",
+        "i": [
+          "info@GetTranzport.com",
+          "support@GetTranzport.com",
+          "+1 812-365-1362 (Kāhea & SMS wale nō)",
+          "+1 431-334-2841 (Kāhea WhatsApp wale nō)"
+        ]
+      },
+      "5": {
+        "t": "E hoʻoiho i kā mākou mau polokalamu mobile:",
+        "p": "GetTranzport - ʻĀkau ʻĀkau (no nā mea hoʻokele)",
+        "d": "GetTranzport - ʻĀkau ʻĀkau (no nā mea hoʻokele)"
+      },
+      "6": "E pili pū me mākou ma nā papahana social"
+    }
+  },
   "get_offer_text": "E loaʻa nā mea hoʻolako",
   "header_auth_title": "Kākoʻo",
   "header_currency_title": "Kālā",
@@ -198,131 +258,131 @@
   "landing_page": {
     "hero": {
       "s": {
-        "h01": "Ride/Km",
-        "h02": "Ride/Hr",
-        "h03": "Delivery/Kg",
-        "h04": "Please select a valid service tab.",
-        "rft_01": "From",
-        "rt_02": "To",
-        "rfplt_03": "Address, airport, hotel",
-        "rpu_01": "Pick Up",
-        "irt_12": "Instant Ride",
-        "ret_02": "Ride ends",
-        "t1_0": "Add Return",
-        "ta_01": "Adult",
-        "tk_02": "Kids",
-        "tl_01": "Luggage",
-        "tk_001": "Infant carrier",
-        "tkd_001": "Up to 10 kg, 6 months",
-        "tk_002": "Convertible seat",
-        "tkd_002": "9-10 kg, 0-7 years",
-        "tk_003": "Booster seat",
-        "tkd_003": "22-36 kg, 6-12 years",
-        "gt__10": "Get Offers",
-        "gd__10": "Done",
-        "hr_01": "End at another location",
-        "hrw_01": "When to pick up",
-        "hrd_01": "for 1hour",
-        "hrd_02": "for 2hours",
-        "hrd_03": "for 3hours",
-        "hrd_04": "for 4hours",
-        "hrd_05": "for 5hours",
-        "dl_01": "Instant Delivery",
-        "dl_pt_01": "Package Type",
-        "dl_com_01": "Comment",
-        "dl_com_01_pl": "Select",
-        "dl_com_01_dp": "Please specify weight, dimensions and contents of your deliv...",
-        "dt_01": "Food",
-        "dt_02": "Groceries",
-        "dt_03": "Documents",
-        "dt_04": "Electronics",
-        "dt_05": "Clothing & Accessories",
-        "dt_06": "Medicines / Pharmacy",
-        "dt_07": "Fragile Items",
-        "dt_08": "Small Parcel",
-        "dt_09": "Medium Parcel",
-        "dt_10": "Large Parcel",
-        "dt_11": "Furniture / Bulky Item",
-        "dt_12": "Flowers & Gifts",
-        "dt_13": "Pet Supplies",
-        "dt_14": "Personal Items",
-        "dt_15": "Stationery / Office Supplies"
+        "h01": "Holo/Km",
+        "h02": "Holo/Hr",
+        "h03": "Hoʻouna/Kg",
+        "h04": "E koho i kahi pā lawelawe kūpono.",
+        "rft_01": "Mai",
+        "rt_02": "I",
+        "rfplt_03": "Helu wahi, kahua mokulele, hōkele",
+        "rpu_01": "Hōʻiliʻili",
+        "irt_12": "Holo koke",
+        "ret_02": "Pau ka holo",
+        "t1_0": "Hoʻohui i ka hoʻihoʻi",
+        "ta_01": "Mākua",
+        "tk_02": "Nā keiki",
+        "tl_01": "Ukana",
+        "tk_001": "Mea hāpai pēpē",
+        "tkd_001": "A hiki i 10 kg, 6 mahina",
+        "tk_002": "Noho hoʻololi",
+        "tkd_002": "9-10 kg, 0-7 makahiki",
+        "tk_003": "Noho hoʻokiʻekiʻe",
+        "tkd_003": "22-36 kg, 6-12 makahiki",
+        "gt__10": "E kiʻi i nā hāʻawi",
+        "gd__10": "Pau",
+        "hr_01": "E pau ma kahi ʻē aʻe",
+        "hrw_01": "I ka manawa e kiʻi ai",
+        "hrd_01": "no 1 hola",
+        "hrd_02": "no 2 hola",
+        "hrd_03": "no 3 hola",
+        "hrd_04": "no 4 hola",
+        "hrd_05": "no 5 hola",
+        "dl_01": "Hoʻouna koke",
+        "dl_pt_01": "ʻAno Pūʻolo",
+        "dl_com_01": "Manaʻo",
+        "dl_com_01_pl": "Koho",
+        "dl_com_01_dp": "E ʻoluʻolu e kuhikuhi i ke kaumaha, nā ana a me nā mea o kāu hoʻouna...",
+        "dt_01": "Meaʻai",
+        "dt_02": "Nā Meaʻai Kūʻai",
+        "dt_03": "Nā Palapala",
+        "dt_04": "Nā Mea Uila",
+        "dt_05": "Nā Lole a me nā Mea Hoʻohui",
+        "dt_06": "Nā Lāʻau Lapaʻau / Hale Kūʻai Lāʻau Lapaʻau",
+        "dt_07": "Nā Mea Palupalu",
+        "dt_08": "ʻĀpana Liʻiliʻi",
+        "dt_09": "ʻĀpana Waena",
+        "dt_10": "ʻĀpana Nui",
+        "dt_11": "Lako Hale / Mea Nui",
+        "dt_12": "Nā Pua a me nā Makana",
+        "dt_13": "Nā Lako Holoholona",
+        "dt_14": "Nā Mea Pilikino",
+        "dt_15": "Nā Lako Palapala / Nā Lako Keʻena"
       }
     },
     "w_1": {
       "s": {
-        "h01": "Travel Made Simple & Reliable",
-        "h06": "Why GetTranzport",
-        "p_01": "At GetTranzport.com, our mission is to redefine long-distance travel by making every journey easier, safer, and more transparent for both passengers and drivers. We operate in all cities and all countries of the world — speaking every language and transacting in every currency — to give you a reliable ride-hiring experience anywhere you go.",
-        "ct_1": "Reliable Every Time",
-        "cd_1": "We ensure timely pickups and smooth rides, so you never worry about delays or missed appointments.",
-        "ct_2": "Transparent Pricing",
-        "cd_2": "No hidden costs or surprise fees — get clear, upfront fares you can trust before you book.",
-        "ct_3": "Comfort & Choice",
-        "cd_3": "From economy cars to luxury vans, choose the ride that fits your style, group size, or occasion.",
+        "h01": "Huakaʻi i Maʻalahi a Hilinaʻi ʻia",
+        "h06": "No ke aha e GetTranzport",
+        "p_01": "Ma GetTranzport.com, ʻO kā mākou misionari ka wehewehe hou ʻana i ka huakaʻi mamao ma ka hoʻomaʻalahi ʻana i kēlā me kēia huakaʻi, palekana, a ʻoi aku ka maopopo no nā mea holo a me nā mea hoʻokele. Hana mākou ma nā kūlanakauhale a me nā ʻāina a pau o ka honua - e ʻōlelo ana i kēlā me kēia ʻōlelo a hana i kēlā me kēia kālā - e hāʻawi iā ʻoe i kahi ʻike hoʻolimalima holo hilinaʻi ma nā wahi āpau āu e hele ai.",
+        "ct_1": "Hilinaʻi i kēlā me kēia manawa",
+        "cd_1": "Hōʻoia mākou i nā pickups manawa kūpono a me nā holo mālie, no laila ʻaʻole ʻoe e hopohopo e pili ana i nā lohi a i ʻole nā hoʻonohonoho i hala ʻole.",
+        "ct_2": "Kumukūʻai Moakaka",
+        "cd_2": "ʻAʻohe kumukūʻai huna a i ʻole nā uku hoʻohoka - e kiʻi i nā uku maopopo a pololei hiki iā ʻoe ke hilinaʻi ma mua o kou hoʻopaʻa ʻana.",
+        "ct_3": "ʻOluʻolu a me ke Koho",
+        "cd_3": "Mai nā kaʻa hoʻokele waiwai a i nā vans hanohano, koho i ka holo e kūpono i kou ʻano, ka nui o ka hui, a i ʻole ka hanana.",
         "ct_4": "Safety First Always",
-        "cd_4": "All drivers are verified professionals, vehicles well-maintained, and your journey secured with strict safety standards."
+        "cd_4": "He poʻe loea i hōʻoia ʻia nā mea hoʻokele a pau, mālama maikaʻi ʻia nā kaʻa, a palekana kāu huakaʻi me nā kūlana palekana koʻikoʻi."
       }
     },
     "ov_2": {
       "s": {
-        "t_01": "Our fleet of vehicle types",
-        "v_01": "Economy",
-        "v_02": "Comfort",
-        "v_03": "Business",
+        "t_01": "ʻO kā mākou ʻauwaʻa o nā ʻano kaʻa",
+        "v_01": "Hoʻokele Waiwai",
+        "v_02": "ʻOluʻolu",
+        "v_03": "ʻOihana",
         "v_04": "Premium",
         "v_05": "VIP",
         "v_06": "SUV",
         "v_07": "Van",
         "v_08": "Minibus",
         "v_09": "Bus",
-        "v_10": "Delivery"
+        "v_10": "Hoʻouna"
       }
     },
     "u_03": {
       "s": {
-        "h01": "Who uses GetTranzport",
-        "u_01": "As Carrier",
-        "ud_01": "A GetTranzport carrier is an independent transportation company or driver who partners with the GetTranzport.com online marketplace to offer their services for private transfers, long-distance trips, airport pick-up & drop-off services, and chauffeured rides. GetTranzport acts as an intermediary, connecting passengers with these carriers who provide a range of vehicles, from economy to premium classes of vehicles, and set their own prices. Passengers can view each carrier's profiles, driver's vehicle's photo, and driver's ratings before booking to find a suitable and safe ride according to his/her budget.",
-        "u_02": "As Driver",
-        "ud_02": "A GetTranzport driver is an independent contractor who uses the GetTranzport app to find and complete Passenger's transport requests, which are booked instantly or in advance. <br> Drivers can register through the app or website to receive ride requests, bid on them, and choose which ones to accept to maximize earnings on weekly basis. Drivers are responsible for their own vehicle maintenance and must adhere to GetTranzport's safety guidelines on professionalism and compliance to maintain their rating and avoid penalties.",
-        "u_03": "As Passenger",
-        "ud_03": "A GetTranzport passenger is a customer who uses the GetTranzport.com online marketplace to book private transfers, long-distance trips, airport pick-up & drop-off services, chauffeur-driven rides. <br> These passengers can book various services, such as airport transfers, city rides, or longer intercity journeys, and can view vehicle details, photos, and driver ratings before booking. The platform also allows for features like live location sharing & messaging with the driver and customer support.",
-        "u_04": "As Business Agent",
-        "ud_04": "A GetTranzport business agent is a term that can refer to a driver or transportation company that is partnered with GetTranzport.com, a global online marketplace for passenger trip transfers and chauffeured car rentals. <br> These agents act as the service providers, connecting with passengers through the platform to offer their vehicles and services for airport transfers, hourly car rentals, and other transportation needs. The platform connects them with passengers who can then book rides at competitive prices."
+        "h01": "ʻO wai ka mea hoʻohana iā GetTranzport",
+        "u_01": "Ma ke ʻano he mea lawe",
+        "ud_01": "ʻO kahi mea lawe GetTranzport he hui halihali kūʻokoʻa a mea hoʻokele paha e hui pū ana me ka mākeke pūnaewele GetTranzport.com e hāʻawi i kā lākou lawelawe no nā hoʻoili pilikino, nā huakaʻi mamao loa, nā lawelawe lawe a hoʻokuʻu i ke kahua mokulele, a me nā holo me ka chauffeured. Hana ʻo GetTranzport ma ke ʻano he waena, e hoʻopili ana nā mea holo me kēia mau mea lawe e hāʻawi ana i nā ʻano kaʻa like ʻole, mai nā papa hoʻokele waiwai a i nā papa premium o nā kaʻa, a hoʻonohonoho i kā lākou mau kumukūʻai ponoʻī. Hiki i nā mea holo ke nānā i nā ʻikepili o kēlā me kēia mea lawe, ke kiʻi o ke kaʻa o ka mea hoʻokele, a me nā helu o ka mea hoʻokele ma mua o ke kau ʻana e ʻike i kahi holo kūpono a palekana e like me kāna kālā.",
+        "u_02": "Ma ke ʻano he Mea Hoʻokele",
+        "ud_02": "He mea hana kūʻokoʻa ka mea hoʻokele GetTranzport e hoʻohana ana i ka polokalamu GetTranzport e ʻimi a hoʻopau i nā noi lawe o ka mea holo, i hoʻopaʻa koke ʻia a i ʻole ma mua.<br> Hiki i nā mea hoʻokele ke hoʻopaʻa inoa ma o ka polokalamu a i ʻole ka pūnaewele e loaʻa nā noi holo, e kau i ke kauoha ma luna o lākou, a koho i nā mea e ʻae ai e hoʻonui i ka loaʻa kālā i kēlā me kēia pule. Na nā mea hoʻokele ke kuleana no ka mālama ʻana i kā lākou kaʻa ponoʻī a pono e pili i nā alakaʻi palekana o GetTranzport no ka ʻoihana a me ka mālama ʻana i ka mālama ʻana i kā lākou helu a pale aku i nā hoʻopaʻi.",
+        "u_03": "Ma ke ʻano he ohua",
+        "ud_03": "ʻO kahi ohua GetTranzport he mea kūʻai aku e hoʻohana ana i ka mākeke pūnaewele GetTranzport.com e hoʻopaʻa i nā hoʻoili pilikino, nā huakaʻi lōʻihi, nā lawelawe lawe a me ka hoʻokuʻu ʻana i ke kahua mokulele, nā holo i hoʻokele ʻia e ka chauffeur.<br> Hiki i kēia mau ohua ke hoʻopaʻa i nā lawelawe like ʻole, e like me nā hoʻoili mokulele, nā holo kūlanakauhale, a i ʻole nā huakaʻi lōʻihi ma waena o nā kūlanakauhale, a hiki ke nānā i nā kikoʻī o ke kaʻa, nā kiʻi, a me nā helu hoʻokele ma mua o ke kau ʻana. Hiki i ka paepae ke hāʻawi i nā hiʻohiʻona e like me ka kaʻana like ʻana i ka wahi ola a me ka leka uila me ka mea hoʻokele a me ke kākoʻo mea kūʻai aku.",
+        "u_04": "Ma ke ʻano he Luna ʻOihana",
+        "ud_04": "ʻO kahi luna ʻoihana GetTranzport kahi huaʻōlelo e hiki ke kuhikuhi i kahi mea hoʻokele a i ʻole ka hui halihali i hui pū ʻia me GetTranzport.com, kahi mākeke pūnaewele honua no nā hoʻoili huakaʻi ohua a me nā hoʻolimalima kaʻa me ka chauffeured.<br> Hana kēia mau ʻelele ma ke ʻano he mea lawelawe, e hoʻopili ana me nā mea holo ma o ke kahua e hāʻawi i kā lākou mau kaʻa a me nā lawelawe no nā hoʻoili mokulele, nā hoʻolimalima kaʻa i kēlā me kēia hola, a me nā pono halihali ʻē aʻe. Hoʻopili ke kahua iā lākou me nā mea holo e hiki ai ke hoʻopaʻa i nā holo ma nā kumukūʻai hoʻokūkū."
       }
     },
     "r_04": {
       "s": {
-        "t_01": "Enter your route and select car",
-        "t_02": "Complete booking form",
-        "t_03": "Meet your driver",
-        "td_01": "Enter all the required data in the search field and then choose the desired vehicle.",
-        "td_02": "Enter the details of the lead passenger, add extras if you wish. Proceed to payment and receive your voucher.",
-        "td_03": "You will receive your driver's details 6 hours prior to pickup and he will be waiting for you on-site with a Name Sign."
+        "t_01": "E hoʻokomo i kāu ala a koho i ke kaʻa",
+        "t_02": "E hoʻopiha i ka palapala hoʻopaʻa",
+        "t_03": "E hālāwai me kāu mea hoʻokele",
+        "td_01": "E hoʻokomo i nā ʻikepili āpau e pono ai ma ke kahua hulina a laila koho i ke kaʻa i makemake ʻia.",
+        "td_02": "E hoʻokomo i nā kikoʻī o ka mea holo alakaʻi, e hoʻohui i nā mea keu inā makemake ʻoe. E hoʻomau i ka uku a loaʻa i kāu palapala hōʻoia.",
+        "td_03": "E loaʻa iā ʻoe nā kikoʻī o kāu mea hoʻokele 6 mau hola ma mua o ka lawe ʻana a e kali ana ʻo ia iā ʻoe ma kahi me kahi hōʻailona inoa."
       }
     },
     "t_05": {
       "s": {
-        "t_h_t_01": "Stories From the Road",
-        "t_h_t_06": "Testimonies"
+        "t_h_t_01": "Nā Moʻolelo Mai ke Alanui",
+        "t_h_t_06": "Nā Hōʻike"
       }
     },
     "f_06": {
       "s": {
-        "h06": "common questions",
-        "h01": "Frequently asked questions",
-        "hp1": "Help desk",
-        "lv1": "LIVE CHAT",
-        "lv_d1": "Contact with customer services.",
-        "q_01": "How do I book a transfer?",
-        "a_01": "Simply enter your pickup and drop-off details, select your vehicle type, review the fare, and confirm your booking in minutes.",
-        "q_02": "Are prices fixed or subject to change?",
-        "a_02": "All prices shown are upfront and fixed. There are no hidden charges — what you see is what you pay.",
-        "q_03": "Can I modify or cancel my booking?",
-        "a_03": "Yes. You can easily modify or cancel a booking through your account dashboard. Cancellation policies may vary by trip type.",
-        "q_04": "How are drivers selected?",
-        "a_04": "All drivers are verified professionals with valid licenses and well-maintained vehicles to ensure safety, reliability, and comfort."
+        "h06": "nā nīnau maʻamau",
+        "h01": "Nā nīnau i nīnau pinepine ʻia",
+        "hp1": "Papa kōkua",
+        "lv1": "KĀKĀKŪ LIVE",
+        "lv_d1": "Hoʻokaʻaʻike me nā lawelawe mea kūʻai aku.",
+        "q_01": "Pehea wau e hoʻopaʻa ai i kahi hoʻoili?",
+        "a_01": "E hoʻokomo wale i kāu kikoʻī lawe a me ka hoʻokuʻu ʻana, koho i ke ʻano o kāu kaʻa, e nānā i ke kumukūʻai, a e hōʻoia i kāu hoʻopaʻa ʻana i loko o nā minuke.",
+        "q_02": "Ua paʻa nā kumukūʻai a i ʻole hiki ke loli?",
+        "a_02": "ʻO nā kumukūʻai āpau i hōʻike ʻia mua a paʻa. ʻAʻohe uku huna - ʻo ka mea āu e ʻike ai, ʻo ia ka mea āu e uku ai.",
+        "q_03": "Hiki iaʻu ke hoʻololi a hoʻōki paha i kaʻu hoʻopaʻa ʻana?",
+        "a_03": "ʻAe. Hiki iā ʻoe ke hoʻololi a hoʻōki paha i kahi hoʻopaʻa ma o kāu dashboard moʻokāki. Hiki ke ʻokoʻa nā kulekele hoʻōki ma muli o ke ʻano o ka huakaʻi.",
+        "q_04": "Pehea e koho ʻia ai nā mea hoʻokele?",
+        "a_04": "He poʻe loea i hōʻoia ʻia nā mea hoʻokele a pau me nā laikini kūpono a me nā kaʻa i mālama pono ʻia e hōʻoia i ka palekana, ka hilinaʻi, a me ka ʻoluʻolu."
       }
     }
   },
@@ -373,111 +433,111 @@
   "operation": {
     "des_01": {
       "s": {
-        "ht_1": "Explore",
-        "ht_2": "Where We",
-        "ht_3": "Serve You Best",
-        "p_0": "Check popular routes, fares & travel times — discover your",
-        "p_1": "next seamless transfer experience.",
-        "ga_1": "Get The App",
-        "oa_1": "or",
-        "su_2": "Sign up",
-        "wt_01": "Why GetTranzport",
-        "wp_01": "Our Extensive Coverage",
-        "dis_01": "DISCLAIMER:",
-        "dis_c_02": "GetTranzport, together with its mobile app, operates as a booking platform that connects passengers with independent transport service providers. All transportation services are delivered directly by these providers to clients and are independent of the GetTranzport platform. GetTranzport does not control or dictate the terms and conditions under which transport services are offered. Our role is solely that of an intermediary — facilitating the booking process, not delivering the transport services themselves.",
-        "q_01": "How often do I get paid?",
-        "a_01": "Payments are processed weekly (or more often, depending on region) once your earnings reach a minimum threshold.",
-        "q_02": "Is there a loyalty or bonus plan?",
-        "a_02": "Yes — agents who reach performance milestones unlock higher commission rates and bonuses.",
-        "q_03": "Can I promote multiple vehicle types?",
-        "a_03": "Absolutely. You can refer rides across all vehicle classes available in your region.",
-        "q_04": "What support do I get?",
-        "a_04": "You’ll have access to multilingual support, training resources, and a dedicated partner manager."
+        "ht_1": "E hoʻāʻo",
+        "ht_2": "I kahi e",
+        "ht_3": "Kipa iā ʻoe i ka maikaʻi",
+        "p_0": "E nānā i nā ala kaulana, nā kumukūʻai & nā manawa huakaʻi — e ʻike i kāu",
+        "p_1": "ʻo nā ʻike hoʻokuʻu ʻole aʻe.",
+        "ga_1": "E kiʻi i ka polokalamu",
+        "oa_1": "a i ʻole",
+        "su_2": "E hoʻopaʻa",
+        "wt_01": "No ke aha e GetTranzport",
+        "wp_01": "Ko mākou ʻĀkau ʻIke",
+        "dis_01": "KĀHEA:",
+        "dis_c_02": "E noho pū ana o GetTranzport, me kāna polokalamu mobile, e hana ana me he papahana booking e hoʻohui i nā mea hoʻokele me nā mea hāʻawi lawelawe kaʻa kūʻokoʻa. Hoʻokomo ʻia nā lawelawe kaʻa a nā mea hāʻawi i nā mea kūʻai a me nā mea ʻē aʻe e pili ana i ke ʻano o ka papahana GetTranzport. ʻAʻole e mālama a i ʻole e ʻōlelo i nā kūlana a me nā kūlana e hāʻawi ʻia ana nā lawelawe kaʻa. ʻO kā mākou kuleana, ʻo ia hoʻi, he mea hoʻokomo — e hoʻomaikaʻi i ke kaʻina hana booking, ʻaʻole e hāʻawi i nā lawelawe kaʻa iho.",
+        "q_01": "Pehea ka manawa e loaʻa ai ka uku?",
+        "a_01": "Hoʻololi ʻia nā uku i kēlā me kēia pule (a i ʻole i nā manawa ʻē aʻe, e pili ana i ke aupuni) i ka manawa e loaʻa ai kāu mau kālā i kahi palena minimum.",
+        "q_02": "He plan loyalty a i ʻole bonus?",
+        "a_02": "ʻAe — nā mea ʻākoakoa e loaʻa i nā milestone hana e hoʻokuʻu i nā kumukūʻai kiʻekiʻe a me nā bonus.",
+        "q_03": "Hiki iaʻu ke hoʻolaha i nā ʻano kaʻa ʻē aʻe?",
+        "a_03": "Oiaʻiʻo. Hiki iā ʻoe ke hoʻomaikaʻi i nā huakaʻi i nā ʻano kaʻa a pau e loaʻa ana i kāu wahi.",
+        "q_04": "He aha ka kākoʻo e loaʻa iaʻu?",
+        "a_04": "E loaʻa iā ʻoe ka ʻike i ka ʻike ʻē aʻe, nā kumuhana hoʻomaikaʻi, a me kahi mea mālama pū ʻāina."
       }
     }
   },
   "others": {
     "c_01n": {
       "s": {
-        "t": "GetTranzport is now operational on the web. Passengers can book rides and drivers can register while our apps await final approval.",
-        "ucl_01": "Use Current Location"
+        "t": "Ua hoʻokomo ʻia ke GetTranzport i ka pūnaewele. Hiki i nā mea holo ke kau i nā huakaʻi a me nā mea hoʻokele ke kuleana i loko o nā polokalamu a mākou e kali ana i ka palena hope.",
+        "ucl_01": "E hoʻohana i ka wahi i kēia manawa"
       }
     },
     "ci_01": {
       "s": {
-        "t": "Using this site you accept our",
-        "cp_0": "Cookies Policy",
-        "ct_1": "Contact"
+        "t": "Ma kēia wahi e ʻoluʻolu ʻoe i kā mākou",
+        "cp_0": "Kākoʻo Kuki",
+        "ct_1": "Kāhea"
       }
     },
     "i_n0": {
       "s": {
-        "t_0": "Airport Transfer",
-        "td_0": "GetTranzport.com provides seamless airport transportation across the world. Our service ensures smooth, stress-free movement between airports and destinations with real-time flight monitoring, experienced drivers, and fully transparent pricing.",
+        "t_0": "Kākoʻo Mokulele",
+        "td_0": "Ke hāʻawi ʻo GetTranzport.com i ka hoʻokele mokulele maʻalahi i nā mokupuni a pau. Ke hōʻoia kēia mau lawelawe i ka holo ʻana, me nā mea hoʻokele ʻike, a me nā kumukūʻai i ʻike ʻia. ",
         "td_f0": [
-          "Real-time flight tracking",
-          "On-time pickup and drop-off",
-          "Professional, airport-trained drivers",
-          "Upfront pricing with no hidden fees",
-          "Suitable for international travelers."
+          "Ka ʻike ʻana i nā mokulele i ka manawa",
+          "Ka loaʻa ʻana a me ka hoʻokuʻu ʻana i ka manawa",
+          "Nā mea hoʻokele ʻoihana, hoʻomaʻamaʻa i nā mokulele",
+          "Nā kumukūʻai i ʻike ʻia me nā kumukūʻai hūnā ʻole",
+          "Pono no nā mea holo kūloko."
         ],
-        "t_1": "VIP Transfer",
-        "td_1": "Our VIP Transfer service offers premium, private, and luxury mobility for executives, celebrities, diplomats, and high-profile individuals.",
+        "t_1": "Kākoʻo VIP",
+        "td_1": "Ke hāʻawi ʻo mākou i ka lawelawe Kākoʻo VIP i ka noho ʻana, ka noho a me nā ʻano ʻāina no nā poʻe kūloko, nā mea hoʻokipa, nā kānāwai, a me nā poʻe kiʻekiʻe. ",
         "td_f1": [
-          "Luxury vehicles (Premium sedans, SUVs, executive cars)",
-          "Discreet, professional drivers",
-          "Priority handling and swift movement",
-          "Comfortable and secure travel",
-          "Ideal for corporate events, business travel, and high-status guests."
+          "Nā kaʻa ʻāina (Nā sedans ʻāina, SUVs, nā kaʻa ʻoihana)",
+          "Nā mea hoʻokele kū hoʻokahi, ʻoihana",
+          "Nā hana koʻikoʻi a me ka holo ʻana",
+          "Ka noho ʻana a me ka noho palena",
+          "Pono no nā hanana ʻoihana, ka huakaʻi ʻoihana, a me nā mea hoʻokipa kiʻekiʻe."
         ],
-        "t_2": "Long-Distance Ride-Hire",
-        "td_2": "Designed for intercity, interstate, and cross-country travel. Passengers choose from multiple driver offers, allowing personalized comfort and transparent long-distance pricing.",
+        "t_2": "Kākoʻo Lōʻihi",
+        "td_2": "Hoʻokumu ʻia no nā huakaʻi kūloko, kūloko, a me nā huakaʻi ʻāina. Hiki i nā mea holo ke koho mai nā koho o nā mea hoʻokele, e hāʻawi ana i ka noho ʻana a me nā kumukūʻai lōʻihi i ʻike ʻia. ",
         "td_f2": [
-          "Transparent driver-submitted fares",
-          "Comfortable vehicles suitable for long trips",
-          "Freedom to choose preferred driver and price",
-          "Ideal for business, relocation, or personal long-distance journeys."
+          "Nā kumukūʻai i hāʻawi ʻia e nā mea hoʻokele",
+          "Nā kaʻa kūpono no nā huakaʻi lōʻihi",
+          "Ke koho ʻana i nā mea hoʻokele a me nā kumukūʻai e makemake ʻia",
+          "Pono no nā huakaʻi ʻoihana, nā hoʻololi, a i ʻole nā huakaʻi lōʻihi."
         ],
-        "t_3": "City-to-City Ride-Hire",
-        "td_3": "Reliable transportation between cities within the same country. This service gives passengers flexibility, comfort, and full control over travel schedule—unlike fixed bus or flight times.",
+        "t_3": "Kākoʻo Kūloko",
+        "td_3": "Nā hoʻokele kūpono i waena o nā kūlana i loko o ke aupuni hoʻokahi. Ke hāʻawi kēia mau lawelawe i ka maʻalahi, ka noho ʻana, a me ka mana piha o ka ʻike ʻana i ka huakaʻi—ʻo ia hoʻi, ʻaʻole e like me nā manawa bus a i ʻole nā mokulele. ",
         "td_f3": [
-          "Work and business travel",
-          "Visiting family or friends",
-          "Medical appointments",
-          "Shopping trips."
+          "Ka hana a me nā huakaʻi ʻoihana",
+          "E kipa i nā ʻohana a i ʻole nā hoa",
+          "Nā manawa mālama",
+          "Nā huakaʻi kūʻai."
         ],
-        "t_4": "Airport Pick-Up & Drop-Off",
-        "td_4": "Door-to-door airport mobility service guaranteeing timely arrival and ease of movement. Drivers pick passengers from any location and drop them directly at their departure terminal.",
+        "t_4": "Kākoʻo Mokulele & Hoʻokuʻu",
+        "td_4": "Nā lawelawe hoʻokele mokulele i ka puka a me ka puka e hōʻoia i ka loaʻa ʻana o ka manawa a me ka maʻalahi o ka holo ʻana. E koho nā mea hoʻokele i nā mea holo mai kekahi wahi a me ka hoʻokuʻu ʻana i nā mea i loko o ka mokulele. ",
         "td_f4": [
-          "Immediate pickup from home, hotel, or office",
-          "Direct terminal drop-off",
-          "Real-time driver tracking",
-          "Multiple vehicle options for individuals and groups."
+          "Ka loaʻa ʻana i ka manawa mai ka home, ke kūlana, a i ʻole ke keʻena",
+          "Ka hoʻokuʻu ʻana i nā mokulele",
+          "Ka ʻike ʻana i nā mea hoʻokele i ka manawa",
+          "Nā koho kaʻa ʻelua no nā kanaka a me nā hui."
         ],
-        "t_5": "Passenger Transfer",
-        "td_5": "Our general passenger mobility service for everyday transport needs or special private trips. Highly flexible and suitable for short, medium, or long-distance travel.",
+        "t_5": "Kākoʻo Nā Mea Holo",
+        "td_5": "Nā lawelawe hoʻokele nā mea holo no nā pono huakaʻi o kēlā me kēia lā a i ʻole nā huakaʻi kūikawā. He maʻalahi a kūpono no nā huakaʻi pōkole, waena, a i ʻole lōʻihi. ",
         "td_f5": [
-          "Vetted professional drivers",
-          "Multiple vehicle categories",
-          "Safe and reliable point-to-point travel",
-          "Ideal for personal, family, or corporate use"
+          "Nā mea hoʻokele i nā mea e hoʻomaikaʻi ʻia",
+          "Nā ʻano kaʻa ʻelua",
+          "Ka holo ʻana a me ka ʻike ʻia i nā wahi e makemake ʻia",
+          "Pono no nā mea pono, nā ʻohana, a i ʻole nā ʻoihana"
         ],
-        "t_6": "Item Delivery",
-        "td_6": "Secure transportation of parcels, documents, fragile goods, personal items, and business materials. Suitable for both short and long-distance delivery.",
+        "t_6": "Kākoʻo Nā Mea",
+        "td_6": "Nā hoʻokele palena o nā pā, nā palena, nā mea ʻālohilohi, nā mea pono, a me nā mea ʻoihana. Pono no nā hoʻokele pōkole a me nā lōʻihi. ",
         "td_f6": [
-          "Secure and safe handling",
-          "Real-time tracking",
-          "Fast door-to-door delivery",
-          "Ideal for urgent or same-day transport"
+          "Ka mālama ʻana a me ka palena",
+          "Ka ʻike ʻana i ka manawa",
+          "Ka hoʻokuʻu ʻana i nā mea i ka manawa",
+          "Pono no nā hoʻokele koʻikoʻi a i ʻole nā lā hoʻokomo."
         ],
-        "t_7": "Bus Rental",
-        "td_7": "Large-capacity transportation service for events, tours, schools, weddings, and corporate gatherings. Available in multiple seating capacities depending on region.",
+        "t_7": "Kākoʻo Bus",
+        "td_7": "Nā lawelawe hoʻokele i ka nui o nā poʻe no nā hanana, nā huakaʻi, nā kula, nā lā ʻaina, a me nā hui ʻoihana. E loaʻa ana i nā ʻano noho ʻelua e pili ana i ke aupuni. ",
         "td_f7": [
-          "Tourist groups",
-          "Event attendees",
-          "Corporate teams",
-          "School outings",
-          "Large families"
+          "Nā hui poʻe",
+          "Nā mea e komo i nā hanana",
+          "Nā hui ʻoihana",
+          "Nā huakaʻi kula",
+          "Nā ʻohana nui"
         ]
       }
     }

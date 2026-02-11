@@ -149,7 +149,7 @@ export function RequestMapDisplay({ className, from, to }: MapDisplayProps) {
   return (
     <div
       className={cn(
-        "relative h-[200px] w-full max-w-full border bg-gray-200 lg:rounded-2xl",
+        "relative h-50 w-full max-w-full border bg-gray-200 lg:rounded-2xl",
         className,
       )}
     >

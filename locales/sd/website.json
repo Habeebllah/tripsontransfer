@@ -2,84 +2,84 @@
   "about": {
     "ab_01": {
       "s": {
-        "h1": "About us",
-        "p_0": "GetTranzport.com is a world-wide long-distance ride-hiring and intercity mobility platform created to transform the global transportation landscape. Registered on August 20, 2024, GetTranzport.com was founded by Mr. Adewale Raheem with a clear mission to end the era of transportation companies dictating unfair fare prices to passengers.",
-        "p_1": "The platform introduces a revolutionary model where professional drivers set their own fare prices, and passengers instantly receive multiple quotes to choose from. This transparent pricing method is known as a private-sector-driven marketplace, where GetTranzport.com acts purely as an intermediary, ensuring fairness and balance without interfering in fare decisions.",
-        "mi_t": "Mission",
-        "mi_d": "To make long-distance travel fair, affordable, transparent, and globally accessible by giving passengers the power to choose their preferred ride prices and service providers.",
-        "vi_t": "Vision",
-        "vi_d": "To become the world’s leading long-distance ride-hiring marketplace—operating across all cities, languages, and currencies—connecting people to safe, professional, and reliable transport anywhere on Earth.",
-        "t_0w": "Why we exist",
-        "t_0d": "The platform was created to address global concerns about unfair and inflated transportation fares. Public complaints from passengers demanding transparency inspired the creation of GetTranzport.com. By enabling drivers to set competitive rates, passengers enjoy freedom of choice and an open, balanced marketplace.",
-        "w_h1": "What we offer",
+        "h1": "اسان بابت",
+        "p_0": "GetTranzport.com هڪ عالمي ڊگهي فاصلي جي سواري جي ڀرتي ۽ بين الصوبائي حرڪت جو پليٽ فارم آهي جيڪو عالمي ٽرانسپورٽ جي منظرنامي کي تبديل ڪرڻ لاءِ ٺاهيو ويو آهي. 20 آگسٽ 2024 تي رجسٽرڊ، GetTranzport.com کي مسٽر اديwale راحيم پاران قائم ڪيو ويو هو جنهن جو واضح مشن مسافرن لاءِ غير منصفانه کرائي جي قيمتن کي طئي ڪرڻ واري ٽرانسپورٽ ڪمپنين جي دور کي ختم ڪرڻ آهي.",
+        "p_1": "پليٽ فارم هڪ انقلابي ماڊل متعارف ڪرائي ٿو جتي پروفيشنل ڊرائيور پنهنجي خود جي کرائي جي قيمتون طئي ڪن ٿا، ۽ مسافر فوري طور تي چونڊڻ لاءِ ڪيترائي اقتباس حاصل ڪن ٿا. هي شفاف قيمت طئي ڪرڻ جو طريقيڪار هڪ خانگي شعبي جي طرفان هلندڙ مارڪيٽ جي طور تي مشهور آهي، جتي GetTranzport.com صرف هڪ ثالث جي طور تي ڪم ڪري ٿو، انصاف ۽ توازن کي يقيني بڻائيندي بغير کرائي جي فيصلن ۾ مداخلت ڪرڻ.",
+        "mi_t": "مشن",
+        "mi_d": "ڊگهي فاصلي جي سفر کي منصفانه، سستي، شفاف، ۽ عالمي طور تي دستياب بڻائڻ لاءِ مسافرن کي پنهنجي پسند جي سواري جي قيمتن ۽ سروس فراهم ڪندڙن کي چونڊڻ جي طاقت ڏيڻ.",
+        "vi_t": "ويزن",
+        "vi_d": "دنيوي ڊگهي فاصلي جي سواري جي ڀرتي واري مارڪيٽ ۾ اڳواڻ بڻجڻ—سڀني شهرن، ٻولين، ۽ ڪرنسيز ۾ ڪم ڪندي—لوگن کي دنيا جي ڪنهن به هنڌ محفوظ، پروفيشنل، ۽ قابل اعتماد ٽرانسپورٽ سان ڳنڍڻ.",
+        "t_0w": "اسان ڇو موجود آهيون",
+        "t_0d": "پليٽ فارم عالمي خدشات کي حل ڪرڻ لاءِ ٺاهيو ويو هو جيڪي غير منصفانه ۽ وڌيل ٽرانسپورٽ جي قيمتن بابت آهن. مسافرن جي عوامي شڪايتن جن ۾ شفافيت جي گهرج هئي، GetTranzport.com جي تخليق کي متاثر ڪيو. ڊرائيورن کي مقابلي واري شرح طئي ڪرڻ جي اجازت ڏئي، مسافر چونڊ جي آزادي ۽ هڪ کليل، متوازن مارڪيٽ مان لطف اندوز ٿين ٿا.",
+        "w_h1": "اسان ڇا پيش ڪندا آهيون",
         "wo": [
           {
-            "t": "Instant-Response Ride-Hiring",
-            "d": "Immediate driver offers for urgent trips."
+            "t": "فوري جواب سواري ڀرتي",
+            "d": "فوري سفر لاءِ فوري ڊرائيور جي آڇون."
           },
           {
-            "t": "Multiple Fare Quotes",
-            "d": "Passengers choose the best price offered by drivers."
+            "t": "ڪيترائي کرائي جا اقتباس",
+            "d": "مسافر ڊرائيورن پاران پيش ڪيل بهترين قيمت چونڊين ٿا."
           },
           {
-            "t": "Worldwide Operations",
-            "d": "Available in all cities, languages, and currencies."
+            "t": "عالمي آپريشن",
+            "d": "سڀني شهرن، ٻولين، ۽ ڪرنسيز ۾ موجود."
           },
           {
-            "t": "Long-Distance & Intercity Rides",
-            "d": "City-to-city and cross-regional travel."
+            "t": "ڊگهي فاصلي & بين الصوبائي سواريون",
+            "d": "شهر کان شهر ۽ بين علائقائي سفر."
           },
           {
-            "t": "Airport Transfers",
-            "d": "Reliable pickup and drop-off worldwide."
+            "t": "هوائي اڏي جي منتقلي",
+            "d": "عالمي سطح تي قابل اعتماد پڪ اپ ۽ ڊراپ آف."
           },
           {
-            "t": "Chauffeur & Executive Services",
-            "d": "Corporate-level and VIP transportation."
+            "t": "چوپڙ & ايگزيڪيوٽو خدمتون",
+            "d": "ڪارپوريٽ سطح ۽ VIP ٽرانسپورٽ."
           },
           {
-            "t": "Shared Rides",
-            "d": "Cost-effective options through ride-sharing."
+            "t": "شيئرڊ سواريون",
+            "d": "سواري جي شيئرنگ ذريعي سستي اختيار."
           },
           {
-            "t": "Delivery & Light Cargo Transport",
-            "d": "For approved goods."
+            "t": "ترسيل & هلڪو مال جي ٽرانسپورٽ",
+            "d": "منظور ٿيل مال لاءِ."
           }
         ],
         "oo": [
           {
-            "t": "Core values",
+            "t": "بنيادي قدر",
             "l": [
-              "Transparency",
-              "Fairness",
-              "Innovation",
-              "Global Access",
-              "Safety",
-              "Professionalism",
-              "Empowerment"
+              "شفافيت",
+              "انصاف",
+              "جدت",
+              "عالمي رسائي",
+              "محفوظ",
+              "پروفيشنلزم",
+              "اختيار ڏيڻ"
             ]
           },
           {
-            "t": "Who we serve",
+            "t": "اسان ڪنهن کي خدمت ڪندا آهيون",
             "l": [
-              "Long-distance travelers",
-              "Intercity commuters",
-              "Students",
-              "Business professionals",
-              "Families",
-              "Tourists",
-              "Budget-conscious riders",
-              "Emergency travelers",
-              "Drivers seeking fair earning opportunities"
+              "ڊگهي فاصلي جا مسافر",
+              "بين الصوبائي مسافر",
+              "شاگرد",
+              "ڪاروباري پروفيشنلز",
+              "خاندان",
+              "سياح",
+              "بجيٽ جي لحاظ کان حساس سواريون",
+              "هنگامي مسافر",
+              "انصاف واري ڪمائي جا موقعا ڳولڻ وارا ڊرائيور"
             ]
           },
           {
-            "t": "Global advantage",
-            "d": "GetTranzport.com operates in all cities of every country, supports every major global language, and transacts in all currencies. This makes the platform universally accessible and adaptable to passengers and drivers around the world."
+            "t": "عالمي فائدو",
+            "d": "GetTranzport.com هر ملڪ جي سڀني شهرن ۾ ڪم ڪري ٿو، هر اهم عالمي زبان جي حمايت ڪري ٿو، ۽ سڀني ڪرنسيز ۾ ٽرانزيڪشن ڪري ٿو. هي پليٽ فارم عالمي سطح تي دستياب ۽ مسافرن ۽ ڊرائيورن لاءِ ترتيب ڏيڻ جي قابل بڻائي ٿو."
           },
           {
-            "t": "A NEW ERA OF LONG-DISTANCE MOBILITY",
-            "d": "GetTranzport.com is redefining transportation with fairness, innovation, and customer choice at its core. Your journey, your driver, your price — worldwide."
+            "t": "ڊگهي فاصلي جي حرڪت جو نئون دور",
+            "d": "GetTranzport.com انصاف، جدت، ۽ گراهڪ جي چونڊ کي پنهنجي مرڪز ۾ رکندي ٽرانسپورٽ کي نئين سر تعريف ڪري رهيو آهي. توهان جو سفر، توهان جو ڊرائيور، توهان جي قيمت — عالمي سطح تي."
           }
         ]
       }
@@ -89,27 +89,27 @@
   "agent": {
     "a_0": {
       "s": {
-        "t": "Earn More with GetTranzport Agents",
-        "d_01": "Partner with us — get up to 70% commission, full support,",
-        "d_02": "and fast payouts across global markets.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "گٽ ٽرانزپورٽ ايجنٽ سان وڌيڪ ڪمائي حاصل ڪريو",
+        "d_01": "اسان سان شراڪت ڪريو - 70% تائين ڪميشن حاصل ڪريو، مڪمل مدد،",
+        "d_02": "۽ عالمي مارڪيٽن ۾ تيز ادائيگيون.",
+        "w_t0": "گٽ ٽرانزپورٽ ڇو",
+        "w_t1": "اسان سان شراڪت ڇو",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "حسب ضرورت سفر & بلنگ",
+            "d": "توهان جي تنظيم جي ضرورتن لاءِ ڊزائين ڪيل نرخ ۽ انوائس حاصل ڪريو - واضح بلنگ، لچڪدار ادائيگي جي شرطن."
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "آسان سان وڌڻ",
+            "d": "چاهي اهو هڪ ڏينهن جي واقعن لاءِ هجي يا اسٽاف & گراهڪن لاءِ جاري ٽرانسپورٽ، اسان وٽ عالمي سطح تي صلاحيت ۽ نيٽورڪ موجود آهي."
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "قابل اعتماد & پريميئم سروس",
+            "d": "اعليٰ معيار برقرار رکو: تصديق ٿيل گاڏيون، پروفيشنل ڊرائيور، ۽ توهان جي برانڊ جي شهرت سان مطابقت رکندڙ سروس."
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "خاص مدد & ٽيڪنالاجي",
+            "d": "اڪائونٽ جي انتظام کان وٺي حقيقي وقت جي سواري جي ٽريڪنگ ۽ رپورٽنگ جي اوزارن تائين - توهان جي منتقلي کي مؤثر ۽ شفاف طريقي سان منظم ڪريو."
           }
         ]
       }
@@ -122,35 +122,35 @@
   "business": {
     "b_0": {
       "s": {
-        "t": "Seamless Transport Solutions for Your Business",
-        "d_01": "Corporate travel simplified — reliable transfers, custom",
-        "d_02": "pricing, and dedicated support.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "توهان جي ڪاروبار لاءِ بيحد ٽرانسپورٽ حل",
+        "d_01": "ڪارپوريٽ سفر کي آسان بڻايو - قابل اعتماد منتقلي، حسب ضرورت",
+        "d_02": "قيمتون، ۽ وقف ٿيل مدد.",
+        "w_t0": "ڇو GetTranzport",
+        "w_t1": "اسان سان شراڪت ڇو",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "حسب ضرورت سفر & بلنگ",
+            "d": "توهان جي تنظيم جي ضرورتن لاءِ طئي ٿيل شرحون ۽ انوائسنگ حاصل ڪريو - واضح بلنگ، لچڪدار ادائيگي جي شرطن."
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "آسان سان وڌڻ",
+            "d": "چاهي اهو هڪ ڏينهن جي واقعن لاءِ هجي يا عملو & گراهڪن لاءِ جاري ٽرانسپورٽ، اسان وٽ عالمي سطح تي صلاحيت ۽ نيٽورڪ آهي."
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "قابل اعتماد & پريميئم سروس",
+            "d": "اعليٰ معيار برقرار رکو: تصديق ٿيل گاڏيون، پروفيشنل ڊرائيور، ۽ توهان جي برانڊ جي شهرت سان مطابقت رکندڙ سروس."
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "وقف ٿيل مدد & ٽيڪنالاجي",
+            "d": "اکائونٽ جي انتظام کان وٺي حقيقي وقت جي سواري جي ٽريڪنگ ۽ رپورٽنگ جي اوزارن تائين - توهان جي منتقلي کي مؤثر ۽ شفاف طريقي سان منظم ڪريو."
           }
         ],
-        "q_01": "Can I set up payments on invoice?",
-        "a_01": "Yes — for approved business partners, we offer monthly invoicing or scheduled billing as needed.",
-        "q_02": "What if I need multiple transfers at once?",
-        "a_02": "We support bulk bookings and recurring reservations, ideal for corporate shuttles, events, or airport transfers.",
-        "q_03": "Are there volume discounts or special rates?",
-        "a_03": "Absolutely — the more you travel, the better the pricing. Custom rates are possible based on partnership scale."
+        "q_01": "ڇا مان انوائس تي ادائيگيون قائم ڪري سگهان ٿو؟",
+        "a_01": "ها - منظور ٿيل ڪاروباري شراڪتدارن لاءِ، اسان مهيني جي انوائس يا ضرورت مطابق طئي ٿيل بلنگ پيش ڪندا آهيون.",
+        "q_02": "جيڪڏهن مون کي هڪ ئي وقت ۾ ڪيترين منتقلي جي ضرورت آهي ته ڇا ٿيندو؟",
+        "a_02": "اسان بلڪ بڪنگ ۽ ورجائي ريزرويشن جي حمايت ڪندا آهيون، ڪارپوريٽ شٽل، واقعن، يا ايئرپورٽ جي منتقلي لاءِ مثالي.",
+        "q_03": "ڇا حجم جي رعايتون يا خاص شرحون آهن؟",
+        "a_03": "بلڪل - جيترو توهان سفر ڪندا، اوترو بهتر قيمت. شراڪت جي پيماني جي بنياد تي حسب ضرورت شرحون ممڪن آهن."
       }
     }
   },
@@ -158,33 +158,93 @@
   "driver": {
     "d_0": {
       "s": {
-        "t": "Drive with GetTranzport. Maximize Your Earnings.",
-        "d_01": "Join our partner network, get bookings in your area, and",
-        "d_02": "create your own flexible schedule - all with no hidden fees.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "GetTranzport سان ڊرائيو ڪريو. پنهنجي آمدني وڌايو.",
+        "d_01": "اسان جي شراڪت دار نيٽ ورڪ ۾ شامل ٿيو، پنهنجي علائقي ۾ بڪنگ حاصل ڪريو، ۽",
+        "d_02": "پنهنجو لچڪدار شيڊول ٺاهيو - سڀ ڪجهه بغير ڪنهن پوشيده فيس جي.",
+        "w_t0": "GetTranzport ڇو",
+        "w_t1": "اسان سان شراڪت ڇو",
         "f": [
           {
-            "t": "Choose Your Hours",
-            "d": "Work when it suits you—day, night, weekends. Accept rides that match your own routine without minimum or maximum limits."
+            "t": "پنهنجا ڪلاڪ چونڊيو",
+            "d": "جڏهن توهان کي مناسب هجي ڪم ڪريو - ڏينهن، رات، هفتو. اهي سواريون قبول ڪريو جيڪي توهان جي پنهنجي روٽين سان ملن بغير ڪنهن گهٽ ۾ گهٽ يا وڌ ۾ وڌ حدن جي."
           },
           {
-            "t": "Transparent & Fair Pay",
-            "d": "We guarantee clear rates—what you see is what you earn. No surprises or phantom deductions."
+            "t": "شفاف & منصفانه ادائيگي",
+            "d": "اسان واضح شرحون جي ضمانت ڏيندا آهيون - جيڪو توهان ڏسندا آهيو اهو ئي توهان ڪمائيندا آهيو. ڪو به حيرت يا خفيه ڪٽوتيون نه."
           },
           {
-            "t": "More Rides, More Income",
-            "d": "Tap into our growing user base. Receive ride requests automatically in your preferred geofenced area."
+            "t": "وڌيڪ سواريون، وڌيڪ آمدني",
+            "d": "اسان جي وڌندڙ صارف جي بنياد ۾ شامل ٿيو. پنهنجي پسند جي جغرافيائي علائقي ۾ خودڪار طور تي سواري جي درخواستون حاصل ڪريو."
           },
           {
-            "t": "Tools & Support You Can Trust",
-            "d": "Access real-time trip tracking, driver ratings, local support, and a dashboard that makes managing rides easy."
+            "t": "اوزار & مدد جنهن تي توهان اعتماد ڪري سگهو ٿا",
+            "d": "حقيقي وقت جي سفر جي ٽريڪنگ، ڊرائيور جي درجه بندي، مقامي مدد، ۽ هڪ ڊيش بورڊ تائين رسائي حاصل ڪريو جيڪو سواريون منظم ڪرڻ کي آسان بڻائي ٿو."
           }
         ]
       }
     }
   },
-  "footer": "{\n  \"footer\": {\n    \"s\": {\n      \"0\": {\n        \"t\": \"بنيادي خدمتون\",\n        \"i\": [\n          \"هوائي اڏي جي منتقلي\",\n          \"وي آءِ پي منتقلي\",\n          \"ڊگهي فاصلي جي سواري-کرائڻ\",\n          \"شهر کان شهر تائين سواري-کرائڻ\",\n          \"هوائي اڏي تي وٺڻ ۽ ڇڏڻ\",\n          \"مسافر منتقلي\",\n          \"شيء جي ترسيل\",\n          \"بس ڪرائي تي\"\n        ]\n      },\n      \"1\": {\n        \"t\": \"ڪمپني\",\n        \"i\": [\n          \"اسان بابت\",\n          \"آپريشن جا ملڪ\",\n          \"چلائيندڙن لاءِ\",\n          \"ڪاروبار لاءِ\",\n          \"ايجنٽس لاءِ\"\n        ]\n      },\n      \"2\": {\n        \"t\": \"مدد\",\n        \"i\": [\"مدد حاصل ڪريو\", \"سوالات\", \"چلائيندڙ جي دستياب\", \"مسافر جي دستياب\"]\n      },\n      \"3\": {\n        \"t\": \"قانوني\",\n        \"i\": [\n          \"رازداري جي پاليسي\",\n          \"آپريشن جا آرٽيڪل\",\n          \"سروس معاهدو\",\n          \"شرطون ۽ حالتون\",\n          \"سواري جي منسوخي ۽ نه اچڻ جي پاليسي سان هدايتون\"\n        ]\n      },\n      \"4\": {\n        \"t\": \"رابطي ۾ رهو\",\n        \"i\": [\n          \"info@GetTranzport.com\",\n          \"support@GetTranzport.com\",\n          \"+1 812-365-1362 (صرف ڪال ۽ ايس ايم ايس)\",\n          \"+1 431-334-2841 (صرف واٽس ايپ چيٽ)\"\n        ]\n      },\n      \"5\": {\n        \"t\": \"اسان جي موبائل ايپس ڊائون لوڊ ڪريو:\",\n        \"p\": \"\\\"GetTranzport\\\" - عام سواري (مسافرن لاءِ)\",\n        \"d\": \"\\\"GetTranzport\\\" - عام ڊرائيور (چلائيندڙن لاءِ)\"\n      },\n      \"6\": \"اسان سان اسان جي سماجي پليٽفارمز تي ڳنڍيو\"\n    }\n  }\n}",
+  "footer": {
+    "s": {
+      "0": {
+        "t": "Core Services",
+        "i": [
+          "Airport Transfer",
+          "VIP Transfer",
+          "Long Distance Ride-Hire",
+          "City-to-City Ride-Hire",
+          "Airport Pick-Up & Drop-Off",
+          "Passenger Transfer",
+          "Item Delivery",
+          "Bus Rental"
+        ]
+      },
+      "1": {
+        "t": "Company",
+        "i": [
+          "About Us",
+          "Countries of operations",
+          "For Drivers",
+          "For business",
+          "For Agents"
+        ]
+      },
+      "2": {
+        "t": "Support",
+        "i": [
+          "Get Help",
+          "FAQS",
+          "Driver Manual",
+          "Passenger Manual"
+        ]
+      },
+      "3": {
+        "t": "Legal",
+        "i": [
+          "Privacy Policy",
+          "Operations Articles",
+          "Service Agreement",
+          "Terms & Conditions",
+          "Ride Cancellation & No-Show Policy with Guidelines"
+        ]
+      },
+      "4": {
+        "t": "Contact",
+        "i": [
+          "info@GetTranzport.com",
+          "support@GetTranzport.com",
+          "+1 812-365-1362 (Call & SMS only)",
+          "+1 431-334-2841 (WhatsApp chat only)"
+        ]
+      },
+      "5": {
+        "t": "Download our mobile apps:",
+        "p": "GetTranzport - Ubiquitous Ride (for passengers)",
+        "d": "GetTranzport - Ubiquitous Driver (for drivers)"
+      },
+      "6": "Connect with us on our social platforms"
+    }
+  },
   "get_offer_text": "آفر حاصل ڪريو",
   "header_auth_title": "رجسٽر",
   "header_currency_title": "ڪرنسي",
@@ -198,131 +258,131 @@
   "landing_page": {
     "hero": {
       "s": {
-        "h01": "Ride/Km",
-        "h02": "Ride/Hr",
-        "h03": "Delivery/Kg",
-        "h04": "Please select a valid service tab.",
-        "rft_01": "From",
-        "rt_02": "To",
-        "rfplt_03": "Address, airport, hotel",
-        "rpu_01": "Pick Up",
-        "irt_12": "Instant Ride",
-        "ret_02": "Ride ends",
-        "t1_0": "Add Return",
-        "ta_01": "Adult",
-        "tk_02": "Kids",
-        "tl_01": "Luggage",
-        "tk_001": "Infant carrier",
-        "tkd_001": "Up to 10 kg, 6 months",
-        "tk_002": "Convertible seat",
-        "tkd_002": "9-10 kg, 0-7 years",
-        "tk_003": "Booster seat",
-        "tkd_003": "22-36 kg, 6-12 years",
-        "gt__10": "Get Offers",
-        "gd__10": "Done",
-        "hr_01": "End at another location",
-        "hrw_01": "When to pick up",
-        "hrd_01": "for 1hour",
-        "hrd_02": "for 2hours",
-        "hrd_03": "for 3hours",
-        "hrd_04": "for 4hours",
-        "hrd_05": "for 5hours",
-        "dl_01": "Instant Delivery",
-        "dl_pt_01": "Package Type",
-        "dl_com_01": "Comment",
-        "dl_com_01_pl": "Select",
-        "dl_com_01_dp": "Please specify weight, dimensions and contents of your deliv...",
-        "dt_01": "Food",
-        "dt_02": "Groceries",
-        "dt_03": "Documents",
-        "dt_04": "Electronics",
-        "dt_05": "Clothing & Accessories",
-        "dt_06": "Medicines / Pharmacy",
-        "dt_07": "Fragile Items",
-        "dt_08": "Small Parcel",
-        "dt_09": "Medium Parcel",
-        "dt_10": "Large Parcel",
-        "dt_11": "Furniture / Bulky Item",
-        "dt_12": "Flowers & Gifts",
-        "dt_13": "Pet Supplies",
-        "dt_14": "Personal Items",
-        "dt_15": "Stationery / Office Supplies"
+        "h01": "سفر/ڪلو ميٽر",
+        "h02": "سفر/گھڻٽا",
+        "h03": "ترسيل/ڪلو",
+        "h04": "مهرباني ڪري صحيح سروس ٽيب چونڊيو.",
+        "rft_01": "کان",
+        "rt_02": "تائين",
+        "rfplt_03": "پتو، هوائي اڏي، هوٽل",
+        "rpu_01": "پک اپ",
+        "irt_12": "فوري سفر",
+        "ret_02": "سفر ختم ٿئي ٿو",
+        "t1_0": "واپسي شامل ڪريو",
+        "ta_01": "بالغ",
+        "tk_02": "بچڙا",
+        "tl_01": "سامان",
+        "tk_001": "نوزائيده کڻڻ وارو",
+        "tkd_001": "10 ڪلو تائين، 6 مهينا",
+        "tk_002": "بدلجندڙ سيٽ",
+        "tkd_002": "9-10 ڪلو، 0-7 سال",
+        "tk_003": "بوسٽر سيٽ",
+        "tkd_003": "22-36 ڪلو، 6-12 سال",
+        "gt__10": "آفر حاصل ڪريو",
+        "gd__10": "مڪمل ٿيو",
+        "hr_01": "ٻي جڳهه تي ختم ڪريو",
+        "hrw_01": "پک اپ ڪرڻ جو وقت",
+        "hrd_01": "1 ڪلاڪ لاءِ",
+        "hrd_02": "2 ڪلاڪن لاءِ",
+        "hrd_03": "3 ڪلاڪن لاءِ",
+        "hrd_04": "4 ڪلاڪن لاءِ",
+        "hrd_05": "5 ڪلاڪن لاءِ",
+        "dl_01": "فوري ترسيل",
+        "dl_pt_01": "پيڪيج جو قسم",
+        "dl_com_01": "تبصرو",
+        "dl_com_01_pl": "چونڊيو",
+        "dl_com_01_dp": "مهرباني ڪري توهان جي ترسيل جو وزن، ماپون ۽ مواد وضاحت ڪريو...",
+        "dt_01": "کاڌو",
+        "dt_02": "گروسري",
+        "dt_03": "دستاويزات",
+        "dt_04": "اليڪٽرونڪس",
+        "dt_05": "لباس ۽ لوازمات",
+        "dt_06": "دوائون / فارميڪي",
+        "dt_07": "نرم شيون",
+        "dt_08": "ننڍو پارسل",
+        "dt_09": "درمياني پارسل",
+        "dt_10": "وڏو پارسل",
+        "dt_11": "فرنيچر / وڏو شيء",
+        "dt_12": "گلاب ۽ تحفا",
+        "dt_13": "پالتو جانورن جي سامان",
+        "dt_14": "ذاتي شيون",
+        "dt_15": "اسٽيشنري / آفيس جي سامان"
       }
     },
     "w_1": {
       "s": {
-        "h01": "Travel Made Simple & Reliable",
-        "h06": "Why GetTranzport",
-        "p_01": "At GetTranzport.com, our mission is to redefine long-distance travel by making every journey easier, safer, and more transparent for both passengers and drivers. We operate in all cities and all countries of the world — speaking every language and transacting in every currency — to give you a reliable ride-hiring experience anywhere you go.",
-        "ct_1": "Reliable Every Time",
-        "cd_1": "We ensure timely pickups and smooth rides, so you never worry about delays or missed appointments.",
-        "ct_2": "Transparent Pricing",
-        "cd_2": "No hidden costs or surprise fees — get clear, upfront fares you can trust before you book.",
-        "ct_3": "Comfort & Choice",
-        "cd_3": "From economy cars to luxury vans, choose the ride that fits your style, group size, or occasion.",
-        "ct_4": "Safety First Always",
-        "cd_4": "All drivers are verified professionals, vehicles well-maintained, and your journey secured with strict safety standards."
+        "h01": "سفر کي آسان ۽ قابل اعتماد بڻايو",
+        "h06": "ڇو GetTranzport",
+        "p_01": "GetTranzport.com تي، اسان جو مشن آهي ته دور دراز سفر کي ٻيهر تعريف ڪرڻ، هر سفر کي آسان، محفوظ، ۽ مسافرن ۽ ڊرائيورن لاءِ وڌيڪ شفاف بڻائڻ. اسان سڀني شهرن ۽ دنيا جي سڀني ملڪن ۾ ڪم ڪندا آهيون - هر زبان ڳالهائيندي ۽ هر ڪرنسي ۾ ٽرانزيڪشن ڪندي - توهان کي ڪنهن به جاءِ تي قابل اعتماد سفر جي تجربو ڏيڻ لاءِ.",
+        "ct_1": "هر وقت قابل اعتماد",
+        "cd_1": "اسان وقت تي پک اپ ۽ هموار سفر کي يقيني بڻائيندا آهيون، تنهنڪري توهان کي دير يا ملاقاتن جي گم ٿيڻ جي پريشاني ناهي.",
+        "ct_2": "شفاف قيمتون",
+        "cd_2": "ڪو به لڪيل خرچ يا حيرت انگيز فيس - توهان کي صاف، اڳواٽ فيس ملن ٿيون جن تي توهان اعتماد ڪري سگهو ٿا.",
+        "ct_3": "آرام ۽ چونڊ",
+        "cd_3": "معاشي گاڏين کان وٺي عيش و عشرت واري وين تائين، اهو سفر چونڊيو جيڪو توهان جي انداز، گروپ جي سائيز، يا موقعن سان ٺهڪندڙ آهي.",
+        "ct_4": "هميشه حفاظت پهرين",
+        "cd_4": "سڀ ڊرائيور تصديق ٿيل پروفيشنلز آهن، گاڏيون چڱي طرح رکيل آهن، ۽ توهان جو سفر سخت حفاظتي معيارن سان محفوظ آهي."
       }
     },
     "ov_2": {
       "s": {
-        "t_01": "Our fleet of vehicle types",
-        "v_01": "Economy",
-        "v_02": "Comfort",
-        "v_03": "Business",
-        "v_04": "Premium",
-        "v_05": "VIP",
-        "v_06": "SUV",
-        "v_07": "Van",
-        "v_08": "Minibus",
-        "v_09": "Bus",
-        "v_10": "Delivery"
+        "t_01": "اسان جي گاڏين جي قسم جو بيڙ",
+        "v_01": "معاشي",
+        "v_02": "آرام",
+        "v_03": "ڪاروبار",
+        "v_04": "پريميم",
+        "v_05": "وي آءِ پي",
+        "v_06": "ايس يو وي",
+        "v_07": "وين",
+        "v_08": "ميني بس",
+        "v_09": "بس",
+        "v_10": "ترسيل"
       }
     },
     "u_03": {
       "s": {
-        "h01": "Who uses GetTranzport",
-        "u_01": "As Carrier",
-        "ud_01": "A GetTranzport carrier is an independent transportation company or driver who partners with the GetTranzport.com online marketplace to offer their services for private transfers, long-distance trips, airport pick-up & drop-off services, and chauffeured rides. GetTranzport acts as an intermediary, connecting passengers with these carriers who provide a range of vehicles, from economy to premium classes of vehicles, and set their own prices. Passengers can view each carrier's profiles, driver's vehicle's photo, and driver's ratings before booking to find a suitable and safe ride according to his/her budget.",
-        "u_02": "As Driver",
-        "ud_02": "A GetTranzport driver is an independent contractor who uses the GetTranzport app to find and complete Passenger's transport requests, which are booked instantly or in advance. <br> Drivers can register through the app or website to receive ride requests, bid on them, and choose which ones to accept to maximize earnings on weekly basis. Drivers are responsible for their own vehicle maintenance and must adhere to GetTranzport's safety guidelines on professionalism and compliance to maintain their rating and avoid penalties.",
-        "u_03": "As Passenger",
-        "ud_03": "A GetTranzport passenger is a customer who uses the GetTranzport.com online marketplace to book private transfers, long-distance trips, airport pick-up & drop-off services, chauffeur-driven rides. <br> These passengers can book various services, such as airport transfers, city rides, or longer intercity journeys, and can view vehicle details, photos, and driver ratings before booking. The platform also allows for features like live location sharing & messaging with the driver and customer support.",
-        "u_04": "As Business Agent",
-        "ud_04": "A GetTranzport business agent is a term that can refer to a driver or transportation company that is partnered with GetTranzport.com, a global online marketplace for passenger trip transfers and chauffeured car rentals. <br> These agents act as the service providers, connecting with passengers through the platform to offer their vehicles and services for airport transfers, hourly car rentals, and other transportation needs. The platform connects them with passengers who can then book rides at competitive prices."
+        "h01": "جيڪو GetTranzport استعمال ڪري ٿو",
+        "u_01": "جيئن ڪيريئر",
+        "ud_01": "هڪ GetTranzport ڪيريئر هڪ آزاد ٽرانسپورٽ ڪمپني يا ڊرائيور آهي جيڪو GetTranzport.com آن لائن مارڪيٽ جي سان گڏجي پنهنجي خدمتون پيش ڪري ٿو. GetTranzport هڪ وچولي طور ڪم ڪري ٿو، مسافرن کي انهن ڪيريئرز سان ڳنڍڻ جيڪي مختلف قسم جي گاڏين، معاشي کان پريميم درجي جي گاڏين تائين، مهيا ڪن ٿا، ۽ پنهنجا قيمتون مقرر ڪن ٿا. مسافر هر ڪيريئر جي پروفائل، ڊرائيور جي گاڏي جي تصوير، ۽ ڊرائيور جي ريٽنگون ڏسي سگهن ٿا، بکنگ کان اڳ هڪ مناسب ۽ محفوظ سفر ڳولڻ لاءِ.",
+        "u_02": "جيئن ڊرائيور",
+        "ud_02": "هڪ GetTranzport ڊرائيور هڪ آزاد معاهدي وارو آهي جيڪو GetTranzport ايپ استعمال ڪري ٿو مسافر جي ٽرانسپورٽ جي درخواستون ڳولڻ ۽ مڪمل ڪرڻ لاءِ، جيڪي فوري يا اڳ ۾ بک ڪيل آهن. <br> ڊرائيور ايپ يا ويب سائيٽ ذريعي رجسٽر ٿي سگهن ٿا ته جيئن سفر جي درخواستون حاصل ڪري سگهن، انهن تي بولي لڳائي سگهن، ۽ انهن مان چونڊ ڪري سگهن ته ڪهڙيون قبول ڪنديون ته هفتيوار بنياد تي آمدني وڌائڻ لاءِ. ڊرائيور پنهنجي گاڏي جي سار سنڀال جا ذميوار آهن ۽ GetTranzport جي حفاظتي هدايتن تي عمل ڪرڻ گهرجي ته جيئن پنهنجي ريٽنگ کي برقرار رکڻ ۽ جرمانن کان بچڻ لاءِ.",
+        "u_03": "جيئن مسافر",
+        "ud_03": "هڪ GetTranzport مسافر هڪ گراهڪ آهي جيڪو GetTranzport.com آن لائن مارڪيٽ استعمال ڪري ٿو ذاتي منتقلي، دور دراز سفر، هوائي اڏي جي پک اپ ۽ ڊراپ آف خدمتون، چيفر جي سفر جي بکنگ لاءِ. <br> اهي مسافر مختلف خدمتون بک ڪري سگهن ٿا، جهڙوڪ هوائي اڏي جي منتقلي، شهري سفر، يا ڊگهي بين الاقوامي سفر، ۽ بکنگ کان اڳ گاڏي جي تفصيل، تصويرون، ۽ ڊرائيور جي ريٽنگون ڏسي سگهن ٿا. پليٽ فارم پڻ ڊرائيور سان زنده مقام شيئرنگ ۽ گراهڪ جي مدد سان پيغام موڪلڻ جي خاصيتن جي اجازت ڏئي ٿو.",
+        "u_04": "جيئن ڪاروباري ايجنٽ",
+        "ud_04": "هڪ GetTranzport ڪاروباري ايجنٽ هڪ اصطلاح آهي جيڪو هڪ ڊرائيور يا ٽرانسپورٽ ڪمپني کي حوالو ڏئي سگهي ٿو جيڪو GetTranzport.com سان گڏجي ڪم ڪري ٿو، مسافر جي سفر جي منتقلي ۽ چيفر جي ڪار جي ڪرائي لاءِ هڪ عالمي آن لائن مارڪيٽ. <br> اهي ايجنٽ خدمت فراهم ڪندڙ طور ڪم ڪن ٿا، پليٽ فارم ذريعي مسافرن سان ڳنڍڻ لاءِ پنهنجي گاڏين ۽ خدمتن کي هوائي اڏي جي منتقلي، ساعتي ڪار جي ڪرائي، ۽ ٻين ٽرانسپورٽ جي ضرورتن لاءِ پيش ڪن ٿا. پليٽ فارم انهن کي مسافرن سان ڳنڍي ٿو جيڪي پوءِ مقابلي واري قيمتن تي سفر جي بکنگ ڪري سگهن ٿا."
       }
     },
     "r_04": {
       "s": {
-        "t_01": "Enter your route and select car",
-        "t_02": "Complete booking form",
-        "t_03": "Meet your driver",
-        "td_01": "Enter all the required data in the search field and then choose the desired vehicle.",
-        "td_02": "Enter the details of the lead passenger, add extras if you wish. Proceed to payment and receive your voucher.",
-        "td_03": "You will receive your driver's details 6 hours prior to pickup and he will be waiting for you on-site with a Name Sign."
+        "t_01": "پنهنجو رستو داخل ڪريو ۽ ڪار چونڊيو",
+        "t_02": "بڪنگ فارم مڪمل ڪريو",
+        "t_03": "پنهنجي ڊرائيور سان ملن",
+        "td_01": "تلاش جي ميدان ۾ سڀ ضروري ڊيٽا داخل ڪريو ۽ پوءِ گهربل گاڏي چونڊيو.",
+        "td_02": "مکيه مسافر جي تفصيل داخل ڪريو، جيڪڏهن توهان چاهيو ته اضافي شامل ڪريو. ادائيگي جي طرف وڌو ۽ پنهنجو ووچر حاصل ڪريو.",
+        "td_03": "توهان کي پک اپ کان 6 ڪلاڪ اڳ پنهنجي ڊرائيور جي تفصيل ملندي ۽ هو توهان جي لاءِ سائيٽ تي نالي جي نشاني سان انتظار ڪندو."
       }
     },
     "t_05": {
       "s": {
-        "t_h_t_01": "Stories From the Road",
-        "t_h_t_06": "Testimonies"
+        "t_h_t_01": "سفر جي ڪهاڻيون",
+        "t_h_t_06": "گواهيون"
       }
     },
     "f_06": {
       "s": {
-        "h06": "common questions",
-        "h01": "Frequently asked questions",
-        "hp1": "Help desk",
-        "lv1": "LIVE CHAT",
-        "lv_d1": "Contact with customer services.",
-        "q_01": "How do I book a transfer?",
-        "a_01": "Simply enter your pickup and drop-off details, select your vehicle type, review the fare, and confirm your booking in minutes.",
-        "q_02": "Are prices fixed or subject to change?",
-        "a_02": "All prices shown are upfront and fixed. There are no hidden charges — what you see is what you pay.",
-        "q_03": "Can I modify or cancel my booking?",
-        "a_03": "Yes. You can easily modify or cancel a booking through your account dashboard. Cancellation policies may vary by trip type.",
-        "q_04": "How are drivers selected?",
-        "a_04": "All drivers are verified professionals with valid licenses and well-maintained vehicles to ensure safety, reliability, and comfort."
+        "h06": "عام سوالات",
+        "h01": "اکثر پڇيا ويندڙ سوالات",
+        "hp1": "مدد ڊيسڪ",
+        "lv1": "زنده چيٽ",
+        "lv_d1": "گراهڪ جي خدمتن سان رابطو.",
+        "q_01": "مون کي منتقلي ڪيئن بڪ ڪرڻي آهي؟",
+        "a_01": "بس توهان جي پک اپ ۽ ڊراپ آف جي تفصيل داخل ڪريو، توهان جي گاڏي جي قسم چونڊيو، فيس جو جائزو وٺو، ۽ چند منٽن ۾ پنهنجي بڪنگ جي تصديق ڪريو.",
+        "q_02": "ڇا قيمتون مقرر ٿيل آهن يا تبديل ٿيڻ جي تابع؟",
+        "a_02": "سڀ قيمتون جيڪي ڏيکاريون وڃن ٿيون اڳواٽ ۽ مقرر ٿيل آهن. ڪو به لڪيل چارج ناهي - جيڪو توهان ڏسندا آهيو اهو توهان کي ادا ڪرڻو آهي.",
+        "q_03": "ڇا مان پنهنجي بڪنگ کي ترميم يا منسوخ ڪري سگهان ٿو؟",
+        "a_03": "ها. توهان پنهنجي اڪائونٽ ڊيش بورڊ ذريعي بڪنگ کي آسانی سان ترميم يا منسوخ ڪري سگهو ٿا. منسوخي جي پاليسيون سفر جي قسم جي لحاظ کان مختلف ٿي سگهن ٿيون.",
+        "q_04": "ڊرائيور ڪيئن چونڊيا ويندا آهن؟",
+        "a_04": "سڀ ڊرائيور تصديق ٿيل پروفيشنلز آهن جن وٽ صحيح لائسنس ۽ چڱي طرح رکيل گاڏيون آهن ته جيئن حفاظت، اعتبار، ۽ آرام کي يقيني بڻائي سگهجي."
       }
     }
   },
@@ -373,111 +433,111 @@
   "operation": {
     "des_01": {
       "s": {
-        "ht_1": "Explore",
-        "ht_2": "Where We",
-        "ht_3": "Serve You Best",
-        "p_0": "Check popular routes, fares & travel times — discover your",
-        "p_1": "next seamless transfer experience.",
-        "ga_1": "Get The App",
-        "oa_1": "or",
-        "su_2": "Sign up",
-        "wt_01": "Why GetTranzport",
-        "wp_01": "Our Extensive Coverage",
-        "dis_01": "DISCLAIMER:",
-        "dis_c_02": "GetTranzport, together with its mobile app, operates as a booking platform that connects passengers with independent transport service providers. All transportation services are delivered directly by these providers to clients and are independent of the GetTranzport platform. GetTranzport does not control or dictate the terms and conditions under which transport services are offered. Our role is solely that of an intermediary — facilitating the booking process, not delivering the transport services themselves.",
-        "q_01": "How often do I get paid?",
-        "a_01": "Payments are processed weekly (or more often, depending on region) once your earnings reach a minimum threshold.",
-        "q_02": "Is there a loyalty or bonus plan?",
-        "a_02": "Yes — agents who reach performance milestones unlock higher commission rates and bonuses.",
-        "q_03": "Can I promote multiple vehicle types?",
-        "a_03": "Absolutely. You can refer rides across all vehicle classes available in your region.",
-        "q_04": "What support do I get?",
-        "a_04": "You’ll have access to multilingual support, training resources, and a dedicated partner manager."
+        "ht_1": "تحقيق ڪريو",
+        "ht_2": "جتي اسان",
+        "ht_3": "توهان کي بهترين خدمت ڪندا آهيون",
+        "p_0": "مقبول رستن، قيمتن & سفر جي وقتن کي چيڪ ڪريو — توهان جي ڳولا ڪريو",
+        "p_1": "اڳين بيحد منتقلي جي تجربو.",
+        "ga_1": "ايپ حاصل ڪريو",
+        "oa_1": "يا",
+        "su_2": "سائن اپ ڪريو",
+        "wt_01": "ڇو GetTranzport",
+        "wp_01": "اسان جي وسيع ڪوريج",
+        "dis_01": "انڪار:",
+        "dis_c_02": "GetTranzport، پنهنجي موبائل ايپ سان گڏ، هڪ بڪنگ پليٽ فارم جي طور تي ڪم ڪري ٿو جيڪو مسافرن کي آزاد ٽرانسپورٽ سروس فراهم ڪندڙن سان ڳنڍي ٿو. سڀ ٽرانسپورٽ سروسون سڌو سنئون انهن فراهم ڪندڙن طرفان گراهڪن کي مهيا ڪيون وينديون آهن ۽ GetTranzport پليٽ فارم کان آزاد آهن. GetTranzport ان شرطن ۽ حالتن کي ڪنٽرول يا طئي نه ٿو ڪري جن تحت ٽرانسپورٽ سروسون پيش ڪيون وڃن. اسان جو ڪردار صرف هڪ وچولي جو آهي — بڪنگ جي عمل کي آسان بڻائڻ، نه ته پاڻ ٽرانسپورٽ سروسون مهيا ڪرڻ.",
+        "q_01": "مون کي ڪيتري وقت ۾ پئسا ملن ٿا؟",
+        "a_01": "ادائيگيون هفتيوار (يا وڌيڪ بار، علائقي جي لحاظ سان) پروسيس ڪيون وينديون آهن جڏهن توهان جي آمدني هڪ گهٽ ۾ گهٽ حد تائين پهچي وڃي.",
+        "q_02": "ڇا ڪو وفاداري يا بونس منصوبو آهي؟",
+        "a_02": "ها — ايجنٽ جيڪي ڪارڪردگي جي سنگ ميلن تائين پهچن ٿا، انهن کي وڌيڪ ڪميشن جي شرحون ۽ بونس ملن ٿا.",
+        "q_03": "ڇا مان ڪيترن ئي گاڏين جي قسمن کي فروغ ڏئي سگهان ٿو؟",
+        "a_03": "بلڪل. توهان پنهنجي علائقي ۾ موجود سڀني گاڏي جي درجنن ۾ سواريون حواله ڪري سگهو ٿا.",
+        "q_04": "مون کي ڪهڙي مدد ملندي؟",
+        "a_04": "توهان کي گهڻ ٻولي مدد، تربيت جا وسيلن، ۽ هڪ مخصوص پارٽنر مينيجر تائين رسائي حاصل هوندي."
       }
     }
   },
   "others": {
     "c_01n": {
       "s": {
-        "t": "GetTranzport is now operational on the web. Passengers can book rides and drivers can register while our apps await final approval.",
-        "ucl_01": "Use Current Location"
+        "t": "GetTranzport هاڻي ويب تي فعال آهي. مسافر سواريون بڪ ڪري سگهن ٿا ۽ ڊرائيور اسان جي ايپس جي حتمي منظوري جو انتظار ڪندي رجسٽر ٿي سگهن ٿا.",
+        "ucl_01": "موجوده جڳھ استعمال ڪريو"
       }
     },
     "ci_01": {
       "s": {
-        "t": "Using this site you accept our",
-        "cp_0": "Cookies Policy",
-        "ct_1": "Contact"
+        "t": "هن سائيٽ کي استعمال ڪندي توهان اسان جي",
+        "cp_0": "ڪوڪيز پاليسي",
+        "ct_1": "رابطي"
       }
     },
     "i_n0": {
       "s": {
-        "t_0": "Airport Transfer",
-        "td_0": "GetTranzport.com provides seamless airport transportation across the world. Our service ensures smooth, stress-free movement between airports and destinations with real-time flight monitoring, experienced drivers, and fully transparent pricing.",
+        "t_0": "ايئرپورٽ ٽرانسفر",
+        "td_0": "GetTranzport.com دنيا ۾ بيحد ايئرپورٽ ٽرانسپورٽ مهيا ڪري ٿو. اسان جي خدمت ايئرپورٽ ۽ منزلن جي وچ ۾ هموار، بغير دٻاءَ جي حرڪت کي يقيني بڻائي ٿي، حقيقي وقت جي پرواز جي نگراني، تجرباتي ڊرائيور، ۽ مڪمل طور تي شفاف قيمت.",
         "td_f0": [
-          "Real-time flight tracking",
-          "On-time pickup and drop-off",
-          "Professional, airport-trained drivers",
-          "Upfront pricing with no hidden fees",
-          "Suitable for international travelers."
+          "حقيقي وقت جي پرواز جي نگراني",
+          "وقت تي پڪ اپ ۽ ڊراپ آف",
+          "پروفیشنل، ايئرپورٽ تي تربيت يافته ڊرائيور",
+          "لڪيل فيس کان سواءِ اڳواٽ قيمت",
+          "بين الاقوامي مسافرن لاءِ موزون."
         ],
-        "t_1": "VIP Transfer",
-        "td_1": "Our VIP Transfer service offers premium, private, and luxury mobility for executives, celebrities, diplomats, and high-profile individuals.",
+        "t_1": "VIP ٽرانسفر",
+        "td_1": "اسان جي VIP ٽرانسفر سروس اعليٰ، ذاتي، ۽ عيش و آرام جي حرڪت مهيا ڪري ٿي، جيڪي ايگزيڪيوٽوز، مشہور شخصيتون، سفارتڪار، ۽ اعليٰ پروفائل وارا ماڻهو آهن.",
         "td_f1": [
-          "Luxury vehicles (Premium sedans, SUVs, executive cars)",
-          "Discreet, professional drivers",
-          "Priority handling and swift movement",
-          "Comfortable and secure travel",
-          "Ideal for corporate events, business travel, and high-status guests."
+          "عیش و آرام واري گاڏيون (پريميم سيڊان، SUVs، ايگزيڪيوٽو ڪارون)",
+          "خفيه، پروفیشنل ڊرائيور",
+          "ترجيحي سنڀال ۽ تيز حرڪت",
+          "آرامده ۽ محفوظ سفر",
+          "ڪارپوريٽ واقعن، ڪاروباري سفر، ۽ اعليٰ درجي جي مهمانن لاءِ مثالي."
         ],
-        "t_2": "Long-Distance Ride-Hire",
-        "td_2": "Designed for intercity, interstate, and cross-country travel. Passengers choose from multiple driver offers, allowing personalized comfort and transparent long-distance pricing.",
+        "t_2": "ڊگهي فاصلي جي سواري-هائير",
+        "td_2": "انٽر سٽي، انٽر اسٽيٽ، ۽ بين الاقوامي سفر لاءِ ٺهيل. مسافر ڪيترن ئي ڊرائيور جي آڇن مان چونڊ ڪري سگهن ٿا، ذاتي آرام ۽ شفاف ڊگهي فاصلي جي قيمت کي اجازت ڏين ٿا.",
         "td_f2": [
-          "Transparent driver-submitted fares",
-          "Comfortable vehicles suitable for long trips",
-          "Freedom to choose preferred driver and price",
-          "Ideal for business, relocation, or personal long-distance journeys."
+          "شفاف ڊرائيور جمع ڪيل فيس",
+          "ڊگهي سفر لاءِ موزون آرامده گاڏيون",
+          "ترجيحي ڊرائيور ۽ قيمت چونڊڻ جي آزادي",
+          "ڪاروبار، منتقلي، يا ذاتي ڊگهي فاصلي جي سفر لاءِ مثالي."
         ],
-        "t_3": "City-to-City Ride-Hire",
-        "td_3": "Reliable transportation between cities within the same country. This service gives passengers flexibility, comfort, and full control over travel schedule—unlike fixed bus or flight times.",
+        "t_3": "شهر کان شهر تائين سواري-هائير",
+        "td_3": "هڪ ئي ملڪ ۾ شهرن جي وچ ۾ قابل اعتماد ٽرانسپورٽ. هي خدمت مسافرن کي لچڪ، آرام، ۽ سفر جي شيڊول تي مڪمل ڪنٽرول مهيا ڪري ٿي—مقرر بس يا پرواز جي وقتن جي برعڪس.",
         "td_f3": [
-          "Work and business travel",
-          "Visiting family or friends",
-          "Medical appointments",
-          "Shopping trips."
+          "ڪم ۽ ڪاروباري سفر",
+          "خاندان يا دوستن سان ملڻ",
+          "طبي ملاقاتون",
+          "خريداري جا دورا."
         ],
-        "t_4": "Airport Pick-Up & Drop-Off",
-        "td_4": "Door-to-door airport mobility service guaranteeing timely arrival and ease of movement. Drivers pick passengers from any location and drop them directly at their departure terminal.",
+        "t_4": "ايئرپورٽ پڪ اپ & ڊراپ آف",
+        "td_4": "دروازو کان دروازو ايئرپورٽ جي حرڪت جي خدمت جيڪا بروقت آمد ۽ حرڪت جي سهولت کي يقيني بڻائي ٿي. ڊرائيور ڪنهن به جڳهه کان مسافرن کي وٺي ويندا ۽ سڌو انهن جي روانگي جي ٽرمينل تي ڇڏيندا.",
         "td_f4": [
-          "Immediate pickup from home, hotel, or office",
-          "Direct terminal drop-off",
-          "Real-time driver tracking",
-          "Multiple vehicle options for individuals and groups."
+          "گھر، هوٽل، يا آفيس کان فوري پڪ اپ",
+          "سڌو ٽرمينل ڊراپ آف",
+          "حقيقي وقت جي ڊرائيور جي نگراني",
+          "انفرادي ۽ گروپن لاءِ ڪيترائي گاڏي جا اختيار."
         ],
-        "t_5": "Passenger Transfer",
-        "td_5": "Our general passenger mobility service for everyday transport needs or special private trips. Highly flexible and suitable for short, medium, or long-distance travel.",
+        "t_5": "مسافر ٽرانسفر",
+        "td_5": "اسان جي عام مسافر جي حرڪت جي خدمت روزمره جي ٽرانسپورٽ جي ضرورتن يا خاص ذاتي دورن لاءِ. انتهائي لچڪدار ۽ مختصر، وچولي، يا ڊگهي فاصلي جي سفر لاءِ موزون.",
         "td_f5": [
-          "Vetted professional drivers",
-          "Multiple vehicle categories",
-          "Safe and reliable point-to-point travel",
-          "Ideal for personal, family, or corporate use"
+          "تجرباتي پروفیشنل ڊرائيور",
+          "ڪيترائي گاڏي جي زمرن",
+          "محفوظ ۽ قابل اعتماد نقطي کان نقطي تائين سفر",
+          "ذاتي، خانداني، يا ڪارپوريٽ استعمال لاءِ مثالي"
         ],
-        "t_6": "Item Delivery",
-        "td_6": "Secure transportation of parcels, documents, fragile goods, personal items, and business materials. Suitable for both short and long-distance delivery.",
+        "t_6": "شيء جي ترسيل",
+        "td_6": "پارسل، دستاويز، نازڪ سامان، ذاتي شيون، ۽ ڪاروباري مواد جي محفوظ ترسيل. مختصر ۽ ڊگهي فاصلي جي ترسيل لاءِ موزون.",
         "td_f6": [
-          "Secure and safe handling",
-          "Real-time tracking",
-          "Fast door-to-door delivery",
-          "Ideal for urgent or same-day transport"
+          "محفوظ ۽ محفوظ سنڀال",
+          "حقيقي وقت جي نگراني",
+          "فوري دروازو کان دروازو ترسيل",
+          "فوري يا هڪ ئي ڏينهن جي ٽرانسپورٽ لاءِ مثالي"
         ],
-        "t_7": "Bus Rental",
-        "td_7": "Large-capacity transportation service for events, tours, schools, weddings, and corporate gatherings. Available in multiple seating capacities depending on region.",
+        "t_7": "بس ڪرائي",
+        "td_7": "واقعات، دورن، اسڪولن، شاديون، ۽ ڪارپوريٽ گڏجاڻين لاءِ وڏي صلاحيت واري ٽرانسپورٽ جي خدمت. علائقي جي لحاظ کان مختلف سيٽنگ جي صلاحيتن ۾ موجود.",
         "td_f7": [
-          "Tourist groups",
-          "Event attendees",
-          "Corporate teams",
-          "School outings",
-          "Large families"
+          "سياحتي گروپ",
+          "واقعي جا شرڪت ڪندڙ",
+          "ڪارپوريٽ ٽيم",
+          "اسڪول جي دورن",
+          "وڏي خاندان"
         ]
       }
     }

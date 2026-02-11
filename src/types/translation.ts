@@ -50,7 +50,6 @@ export interface MinifiedSection {
   i: string[];
 }
 
-export type MenuI18nStructure = Record<string, MinifiedSection>;
 
 export interface FooterSchema {
   "0": MinifiedSection;
@@ -59,7 +58,7 @@ export interface FooterSchema {
   "3": MinifiedSection;
   "4": MinifiedSection;
   "5": FooterAppsSection;
-  "6": string; // social_title
+  "6": string; 
 }
 
 export interface HeroSchema {

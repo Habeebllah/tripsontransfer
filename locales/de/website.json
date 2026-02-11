@@ -2,84 +2,84 @@
   "about": {
     "ab_01": {
       "s": {
-        "h1": "About us",
-        "p_0": "GetTranzport.com is a world-wide long-distance ride-hiring and intercity mobility platform created to transform the global transportation landscape. Registered on August 20, 2024, GetTranzport.com was founded by Mr. Adewale Raheem with a clear mission to end the era of transportation companies dictating unfair fare prices to passengers.",
-        "p_1": "The platform introduces a revolutionary model where professional drivers set their own fare prices, and passengers instantly receive multiple quotes to choose from. This transparent pricing method is known as a private-sector-driven marketplace, where GetTranzport.com acts purely as an intermediary, ensuring fairness and balance without interfering in fare decisions.",
+        "h1": "Über uns",
+        "p_0": "GetTranzport.com ist eine weltweite Plattform für Fernfahrten und interstädtische Mobilität, die die globale Transportlandschaft revolutionieren soll. GetTranzport.com wurde am 20. August 2024 von Herrn Adewale Raheem mit dem klaren Ziel gegründet, der Ära der unfairen Fahrpreise durch Transportunternehmen ein Ende zu setzen.",
+        "p_1": "Die Plattform führt ein revolutionäres Modell ein, bei dem professionelle Fahrer ihre eigenen Fahrpreise festlegen und Fahrgäste sofort mehrere Angebote zur Auswahl erhalten. Diese transparente Preisgestaltungsmethode ist als privatwirtschaftlich getriebener Marktplatz bekannt, auf dem GetTranzport.com lediglich als Vermittler fungiert und Fairness und Ausgewogenheit gewährleistet, ohne in die Fahrpreisgestaltung einzugreifen.",
         "mi_t": "Mission",
-        "mi_d": "To make long-distance travel fair, affordable, transparent, and globally accessible by giving passengers the power to choose their preferred ride prices and service providers.",
+        "mi_d": "Fernreisen fair, erschwinglich, transparent und weltweit zugänglich zu machen, indem wir Fahrgästen die Möglichkeit geben, ihre bevorzugten Fahrpreise und Dienstleister selbst zu wählen.",
         "vi_t": "Vision",
-        "vi_d": "To become the world’s leading long-distance ride-hiring marketplace—operating across all cities, languages, and currencies—connecting people to safe, professional, and reliable transport anywhere on Earth.",
-        "t_0w": "Why we exist",
-        "t_0d": "The platform was created to address global concerns about unfair and inflated transportation fares. Public complaints from passengers demanding transparency inspired the creation of GetTranzport.com. By enabling drivers to set competitive rates, passengers enjoy freedom of choice and an open, balanced marketplace.",
-        "w_h1": "What we offer",
+        "vi_d": "Wir wollen der weltweit führende Marktplatz für Fernfahrten werden – in allen Städten, Sprachen und Währungen – und Menschen überall auf der Welt mit sicheren, professionellen und zuverlässigen Transportmitteln verbinden.",
+        "t_0w": "Warum wir existieren",
+        "t_0d": "Die Plattform wurde entwickelt, um die weltweiten Bedenken hinsichtlich unfairer und überhöhter Transportpreise zu adressieren. Öffentliche Beschwerden von Fahrgästen, die Transparenz forderten, inspirierten die Gründung von GetTranzport.com. Indem wir es Fahrern ermöglichen, wettbewerbsfähige Preise festzulegen, genießen Fahrgäste Wahlfreiheit und einen offenen, ausgewogenen Marktplatz.",
+        "w_h1": "Was wir bieten",
         "wo": [
           {
-            "t": "Instant-Response Ride-Hiring",
-            "d": "Immediate driver offers for urgent trips."
+            "t": "Sofortige Fahrtenvermittlung",
+            "d": "Sofortige Angebote von Fahrern für dringende Fahrten."
           },
           {
-            "t": "Multiple Fare Quotes",
-            "d": "Passengers choose the best price offered by drivers."
+            "t": "Mehrere Preisangebote",
+            "d": "Fahrgäste wählen den besten Preis, den die Fahrer anbieten."
           },
           {
-            "t": "Worldwide Operations",
-            "d": "Available in all cities, languages, and currencies."
+            "t": "Weltweites Angebot",
+            "d": "Verfügbar in allen Städten, Sprachen und Währungen."
           },
           {
-            "t": "Long-Distance & Intercity Rides",
-            "d": "City-to-city and cross-regional travel."
+            "t": "Fern- und Überlandfahrten",
+            "d": "Reisen zwischen Städten und überregionale Fahrten."
           },
           {
-            "t": "Airport Transfers",
-            "d": "Reliable pickup and drop-off worldwide."
+            "t": "Flughafentransfers",
+            "d": "Zuverlässige Abholung und Rückfahrt weltweit."
           },
           {
-            "t": "Chauffeur & Executive Services",
-            "d": "Corporate-level and VIP transportation."
+            "t": "Chauffeur- und Executive-Services",
+            "d": "Transporte für Unternehmen und VIPs."
           },
           {
-            "t": "Shared Rides",
-            "d": "Cost-effective options through ride-sharing."
+            "t": "Mitfahrgelegenheiten",
+            "d": "Kostengünstige Optionen durch Fahrgemeinschaften."
           },
           {
-            "t": "Delivery & Light Cargo Transport",
-            "d": "For approved goods."
+            "t": "Lieferungen und Transport von leichten Gütern",
+            "d": "Für zugelassene Waren."
           }
         ],
         "oo": [
           {
-            "t": "Core values",
+            "t": "Kernwerte",
             "l": [
-              "Transparency",
+              "Transparenz",
               "Fairness",
               "Innovation",
-              "Global Access",
-              "Safety",
-              "Professionalism",
+              "Globaler Zugang",
+              "Sicherheit",
+              "Professionalität",
               "Empowerment"
             ]
           },
           {
-            "t": "Who we serve",
+            "t": "Unsere Zielgruppe",
             "l": [
-              "Long-distance travelers",
-              "Intercity commuters",
-              "Students",
-              "Business professionals",
-              "Families",
-              "Tourists",
-              "Budget-conscious riders",
-              "Emergency travelers",
-              "Drivers seeking fair earning opportunities"
+              "Fernreisende",
+              "Pendler",
+              "Studierende",
+              "Geschäftsleute",
+              "Familien",
+              "Touristen",
+              "Preisbewusste Fahrgäste",
+              "Reisende in Notfällen",
+              "Fahrer, die faire Verdienstmöglichkeiten suchen"
             ]
           },
           {
-            "t": "Global advantage",
-            "d": "GetTranzport.com operates in all cities of every country, supports every major global language, and transacts in all currencies. This makes the platform universally accessible and adaptable to passengers and drivers around the world."
+            "t": "Globaler Vorteil",
+            "d": "GetTranzport.com ist in allen Städten aller Länder aktiv, unterstützt alle wichtigen Weltsprachen und wickelt Transaktionen in allen Währungen ab. Dadurch ist die Plattform universell zugänglich und für Fahrgäste und Fahrer weltweit anpassbar."
           },
           {
-            "t": "A NEW ERA OF LONG-DISTANCE MOBILITY",
-            "d": "GetTranzport.com is redefining transportation with fairness, innovation, and customer choice at its core. Your journey, your driver, your price — worldwide."
+            "t": "EINE NEUE ÄRA DER LANGSTRECKENMOBILITÄT",
+            "d": "GetTranzport.com definiert Transport neu – mit Fairness, Innovation und Wahlfreiheit für den Kunden im Mittelpunkt. Ihre Reise, Ihr Fahrer, Ihr Preis – weltweit."
           }
         ]
       }
@@ -89,27 +89,27 @@
   "agent": {
     "a_0": {
       "s": {
-        "t": "Earn More with GetTranzport Agents",
-        "d_01": "Partner with us — get up to 70% commission, full support,",
-        "d_02": "and fast payouts across global markets.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "Mehr verdienen mit GetTranzport-Agenten",
+        "d_01": "Werden Sie unser Partner – erhalten Sie bis zu 70 % Provision, umfassende Unterstützung",
+        "d_02": "und schnelle Auszahlungen auf globalen Märkten.",
+        "w_t0": "Warum GetTranzport?",
+        "w_t1": "Warum mit uns zusammenarbeiten?",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "Individuelle Reise- und Abrechnungslösungen",
+            "d": "Erhalten Sie auf die Bedürfnisse Ihres Unternehmens zugeschnittene Tarife und Rechnungen – transparente Abrechnung, flexible Zahlungsbedingungen."
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "Einfaches Skalieren",
+            "d": "Ob eintägige Veranstaltungen oder regelmäßiger Transport für Mitarbeiter und Kunden – wir verfügen über die Kapazität und das globale Netzwerk."
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "Zuverlässiger Premium-Service",
+            "d": "Hohe Standards: geprüfte Fahrzeuge, professionelle Fahrer und ein Service, der dem Ruf Ihrer Marke entspricht."
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "Dedizierter Support & Technologie",
+            "d": "Von der Kontoverwaltung bis hin zu Echtzeit-Fahrtverfolgung und Reporting-Tools – verwalten Sie Ihre Transfers effizient und transparent."
           }
         ]
       }
@@ -122,35 +122,35 @@
   "business": {
     "b_0": {
       "s": {
-        "t": "Seamless Transport Solutions for Your Business",
-        "d_01": "Corporate travel simplified — reliable transfers, custom",
-        "d_02": "pricing, and dedicated support.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "Nahtlose Transportlösungen für Ihr Unternehmen",
+        "d_01": "Geschäftsreisen leicht gemacht – zuverlässige Transfers, individuelle",
+        "d_02": "Preisgestaltung und persönlicher Support.",
+        "w_t0": "Warum GetTranzport",
+        "w_t1": "Warum mit uns zusammenarbeiten",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "Individuelle Reise- und Abrechnungslösungen",
+            "d": "Erhalten Sie auf die Bedürfnisse Ihres Unternehmens zugeschnittene Tarife und Rechnungen – transparente Abrechnung, flexible Zahlungsbedingungen."
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "Einfaches Skalieren",
+            "d": "Ob eintägige Veranstaltungen oder regelmäßiger Transport für Mitarbeiter und Kunden – wir verfügen über die Kapazität und das globale Netzwerk."
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "Zuverlässiger Premium-Service",
+            "d": "Hohe Standards: geprüfte Fahrzeuge, professionelle Fahrer und ein Service, der dem Ruf Ihrer Marke entspricht."
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "Dedizierter Support & Technologie",
+            "d": "Von der Kontoverwaltung bis hin zu Echtzeit-Fahrtverfolgung und Reporting-Tools – verwalten Sie Ihre Transfers effizient und transparent."
           }
         ],
-        "q_01": "Can I set up payments on invoice?",
-        "a_01": "Yes — for approved business partners, we offer monthly invoicing or scheduled billing as needed.",
-        "q_02": "What if I need multiple transfers at once?",
-        "a_02": "We support bulk bookings and recurring reservations, ideal for corporate shuttles, events, or airport transfers.",
-        "q_03": "Are there volume discounts or special rates?",
-        "a_03": "Absolutely — the more you travel, the better the pricing. Custom rates are possible based on partnership scale."
+        "q_01": "Kann ich Zahlungen per Rechnung einrichten?",
+        "a_01": "Ja – für genehmigte Geschäftspartner bieten wir monatliche Rechnungsstellung oder planmäßige Abrechnung nach Bedarf an.",
+        "q_02": "Was ist, wenn ich mehrere Transfers gleichzeitig benötige?",
+        "a_02": "Wir unterstützen Sammelbuchungen und wiederkehrende Reservierungen, ideal für Firmen-Shuttles, Veranstaltungen oder Flughafentransfers.",
+        "q_03": "Gibt es Mengenrabatte oder Sonderpreise?",
+        "a_03": "Absolut – je mehr Sie reisen, desto besser die Preise. Individuelle Preise sind je nach Partnerschaftsumfang möglich."
       }
     }
   },
@@ -158,33 +158,93 @@
   "driver": {
     "d_0": {
       "s": {
-        "t": "Drive with GetTranzport. Maximize Your Earnings.",
-        "d_01": "Join our partner network, get bookings in your area, and",
-        "d_02": "create your own flexible schedule - all with no hidden fees.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "Fahren Sie mit GetTranzport. Maximieren Sie Ihre Einnahmen.",
+        "d_01": "Werden Sie Teil unseres Partnernetzwerks, erhalten Sie Buchungen in Ihrer Nähe und",
+        "d_02": "Gestalten Sie Ihren eigenen flexiblen Zeitplan – alles ohne versteckte Gebühren.",
+        "w_t0": "Warum GetTranzport?",
+        "w_t1": "Warum mit uns zusammenarbeiten?",
         "f": [
           {
-            "t": "Choose Your Hours",
-            "d": "Work when it suits you—day, night, weekends. Accept rides that match your own routine without minimum or maximum limits."
+            "t": "Wählen Sie Ihre Arbeitszeiten",
+            "d": "Arbeiten Sie, wann es Ihnen passt – tagsüber, nachts, am Wochenende. Nehmen Sie Fahrten an, die zu Ihrem eigenen Rhythmus passen, ohne Mindest- oder Höchstgrenzen."
           },
           {
-            "t": "Transparent & Fair Pay",
-            "d": "We guarantee clear rates—what you see is what you earn. No surprises or phantom deductions."
+            "t": "Transparente und faire Bezahlung",
+            "d": "Wir garantieren klare Tarife – was Sie sehen, ist, was Sie verdienen. Keine Überraschungen oder versteckten Abzüge."
           },
           {
-            "t": "More Rides, More Income",
-            "d": "Tap into our growing user base. Receive ride requests automatically in your preferred geofenced area."
+            "t": "Mehr Fahrten, mehr Einkommen",
+            "d": "Profitieren Sie von unserer wachsenden Nutzerbasis. Erhalten Sie automatisch Fahrtanfragen in Ihrem bevorzugten Geofencing-Bereich."
           },
           {
             "t": "Tools & Support You Can Trust",
-            "d": "Access real-time trip tracking, driver ratings, local support, and a dashboard that makes managing rides easy."
+            "d": "Zugriff auf Echtzeit-Fahrtenverfolgung, Fahrerbewertungen, lokalen Support und ein Dashboard, das die Fahrtenverwaltung vereinfacht."
           }
         ]
       }
     }
   },
-  "footer": "{ \"s\": { \"0\": { \"t\": \"Kernleistungen\", \"i\": [ \"Flughafentransfer\", \"VIP-Transfer\", \"Langstreckenfahrten\", \"Fahrten zwischen Städten\", \"Flughafenabholung & -rückgabe\", \"Personentransfer\", \"Lieferung von Gegenständen\", \"Busvermietung\" ] }, \"1\": { \"t\": \"Unternehmen\", \"i\": [ \"Über uns\", \"Länder, in denen wir tätig sind\", \"Für Fahrer\", \"Für Unternehmen\", \"Für Agenten\" ] }, \"2\": { \"t\": \"Support\", \"i\": [\"Hilfe\", \"FAQ\", \"Fahrerhandbuch\", \"Passagierhandbuch\"] }, \"3\": { \"t\": \"Rechtliches\", \"i\": [ \"Datenschutzrichtlinie\", \"Betriebsbestimmungen\", \"Servicevertrag\", \"Allgemeine Geschäftsbedingungen\", \"Richtlinien für Stornierungen und Nichterscheinen\" ] }, \"4\": { \"t\": \"Kontakt\", \"i\": [ \"info@GetTranzport.com\", \"support@GetTranzport.com\", \"+1 812-365-1362 (nur Anrufe & SMS)\", \"+1 431-334-2841 (nur WhatsApp-Chat)\" ] }, \"5\": { \"t\": \"Laden Sie unsere mobilen Apps herunter:\", \"p\": \"GetTranzport - Ubiquitous Ride (für Fahrgäste)\", \"d\": \"GetTranzport - Ubiquitous Driver (für Fahrer)\" }, \"6\": \"Verbinden Sie sich mit uns auf unseren sozialen Plattformen\" } }\n",
+  "footer": {
+    "s": {
+      "0": {
+        "t": "Kernleistungen",
+        "i": [
+          "Flughafentransfer",
+          "VIP-Transfer",
+          "Langstreckenfahrten",
+          "Fahrten zwischen Städten",
+          "Flughafenabholung & -rückgabe",
+          "Personentransfer",
+          "Lieferung von Gegenständen",
+          "Busvermietung"
+        ]
+      },
+      "1": {
+        "t": "Unternehmen",
+        "i": [
+          "Über uns",
+          "Länder, in denen wir tätig sind",
+          "Für Fahrer",
+          "Für Unternehmen",
+          "Für Agenten"
+        ]
+      },
+      "2": {
+        "t": "Support",
+        "i": [
+          "Hilfe",
+          "FAQ",
+          "Fahrerhandbuch",
+          "Passagierhandbuch"
+        ]
+      },
+      "3": {
+        "t": "Rechtliches",
+        "i": [
+          "Datenschutzrichtlinie",
+          "Betriebsbestimmungen",
+          "Servicevertrag",
+          "Allgemeine Geschäftsbedingungen",
+          "Richtlinien für Stornierungen und Nichterscheinen"
+        ]
+      },
+      "4": {
+        "t": "Kontakt",
+        "i": [
+          "info@GetTranzport.com",
+          "support@GetTranzport.com",
+          "+1 812-365-1362 (nur Anrufe & SMS)",
+          "+1 431-334-2841 (nur WhatsApp-Chat)"
+        ]
+      },
+      "5": {
+        "t": "Laden Sie unsere mobilen Apps herunter:",
+        "p": "GetTranzport – Ubiquitous Ride (für Fahrgäste)",
+        "d": "GetTranzport – Ubiquitous Driver (für Fahrer)"
+      },
+      "6": "Verbinden Sie sich mit uns auf unseren sozialen Plattformen"
+    }
+  },
   "get_offer_text": "Angebote anfordern",
   "header_auth_title": "Registrieren",
   "header_currency_title": "Währung",

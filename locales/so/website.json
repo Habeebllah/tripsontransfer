@@ -2,84 +2,84 @@
   "about": {
     "ab_01": {
       "s": {
-        "h1": "About us",
-        "p_0": "GetTranzport.com is a world-wide long-distance ride-hiring and intercity mobility platform created to transform the global transportation landscape. Registered on August 20, 2024, GetTranzport.com was founded by Mr. Adewale Raheem with a clear mission to end the era of transportation companies dictating unfair fare prices to passengers.",
-        "p_1": "The platform introduces a revolutionary model where professional drivers set their own fare prices, and passengers instantly receive multiple quotes to choose from. This transparent pricing method is known as a private-sector-driven marketplace, where GetTranzport.com acts purely as an intermediary, ensuring fairness and balance without interfering in fare decisions.",
-        "mi_t": "Mission",
-        "mi_d": "To make long-distance travel fair, affordable, transparent, and globally accessible by giving passengers the power to choose their preferred ride prices and service providers.",
-        "vi_t": "Vision",
-        "vi_d": "To become the world’s leading long-distance ride-hiring marketplace—operating across all cities, languages, and currencies—connecting people to safe, professional, and reliable transport anywhere on Earth.",
-        "t_0w": "Why we exist",
-        "t_0d": "The platform was created to address global concerns about unfair and inflated transportation fares. Public complaints from passengers demanding transparency inspired the creation of GetTranzport.com. By enabling drivers to set competitive rates, passengers enjoy freedom of choice and an open, balanced marketplace.",
-        "w_h1": "What we offer",
+        "h1": "Nagu saabsan",
+        "p_0": "GetTranzport.com waa madal caalami ah oo loogu talagalay dalbashada safarada fog iyo dhaqdhaqaaqa magaalooyinka, oo la abuuray si loo beddelo muuqaalka gaadiidka caalamiga ah. Waxaa la diiwaangeliyey 20-kii Agoosto, 2024, GetTranzport.com waxaa aasaasay Mr. Adewale Raheem iyadoo leh himilo cad oo ah in la joojiyo xilligii shirkadaha gaadiidka ee ku qasbaya rakaabka inay bixiyaan qiimooyin aan cadaalad ahayn.",
+        "p_1": "Madaldu waxay soo bandhigaysaa qaab cusub oo ay darawalada xirfadlayaasha ahi ay dejinayaan qiimahooda, halka rakaabkuna ay si degdeg ah u helaan dalabyo badan oo ay ka dooran karaan. Habkan qiimeynta hufan waxaa loo yaqaan suuq ay ku shaqeeyaan qaybta gaarka ah, halkaas oo GetTranzport.com ay si buuxda u tahay dhexdhexaadiye, iyadoo hubinaysa cadaalad iyo dheelitirnaan iyada oo aan faragelin ku samayn go'aannada qiimaha.",
+        "mi_t": "Himilada",
+        "mi_d": "In la sameeyo safar fog oo cadaalad ah, la awoodi karo, hufan, oo si caalami ah loo heli karo iyadoo la siinayo rakaabka awoodda ay ku dooran karaan qiimaha safarkooda iyo bixiyeyaasha adeegga.",
+        "vi_t": "Aragtida",
+        "vi_d": "In la noqdo suuqyada ugu horeeya ee dalbashada safarada fog ee adduunka—oo ka shaqeeya dhammaan magaalooyinka, luqadaha, iyo lacagaha—iskuna xira dadka gaadiid ammaan ah, xirfadle ah, iyo lagu kalsoonaan karo meel kasta oo dhulka ah.",
+        "t_0w": "Sababta aan u jirno",
+        "t_0d": "Madaldu waxaa la abuuray si loo xalliyo walaacyada caalamiga ah ee ku saabsan qiimaha gaadiidka aan cadaalad ahayn iyo kuwa sareeya. Cabashooyinka dadweynaha ee rakaabka oo dalbanaya hufnaan ayaa dhiirrigeliyay abuurista GetTranzport.com. Iyada oo la awood siinayo darawalada inay dejistaan qiimayaal tartan ah, rakaabku waxay ku raaxaysanayaan xorriyadda doorashada iyo suuq furan, dheelitiran.",
+        "w_h1": "Waxaan bixinaa",
         "wo": [
           {
-            "t": "Instant-Response Ride-Hiring",
-            "d": "Immediate driver offers for urgent trips."
+            "t": "Dalbashada Safarada Jawaabta Degdega ah",
+            "d": "Dalabyo darawale oo degdeg ah safarada degdegga ah."
           },
           {
-            "t": "Multiple Fare Quotes",
-            "d": "Passengers choose the best price offered by drivers."
+            "t": "Dalabyo Qiimo Badan",
+            "d": "Rakaabku waxay dooranayaan qiimaha ugu fiican ee ay bixiyaan darawalada."
           },
           {
-            "t": "Worldwide Operations",
-            "d": "Available in all cities, languages, and currencies."
+            "t": "Hawlgallada Caalamiga ah",
+            "d": "Lagu heli karo dhammaan magaalooyinka, luqadaha, iyo lacagaha."
           },
           {
-            "t": "Long-Distance & Intercity Rides",
-            "d": "City-to-city and cross-regional travel."
+            "t": "Safarada Fog & Magaalooyinka",
+            "d": "Safarada magaalada ilaa magaalada iyo safarada gobolka."
           },
           {
-            "t": "Airport Transfers",
-            "d": "Reliable pickup and drop-off worldwide."
+            "t": "Wareejinta Garoonka",
+            "d": "Qaab ammaan ah oo lagu qaado iyo lagu dejiyo caalamka oo dhan."
           },
           {
-            "t": "Chauffeur & Executive Services",
-            "d": "Corporate-level and VIP transportation."
+            "t": "Adeegyada Darawalka & Xafiiska",
+            "d": "Gaadiidka heerka shirkadaha iyo VIP."
           },
           {
-            "t": "Shared Rides",
-            "d": "Cost-effective options through ride-sharing."
+            "t": "Safarada Wadaagga ah",
+            "d": "Ikhtiyaar kharash yar oo lagu wadaago safarada."
           },
           {
-            "t": "Delivery & Light Cargo Transport",
-            "d": "For approved goods."
+            "t": "Gaadiidka & Xamuulka Fudud",
+            "d": "Alaabooyinka la oggolaaday."
           }
         ],
         "oo": [
           {
-            "t": "Core values",
+            "t": "Qiyamka Aasaasiga ah",
             "l": [
-              "Transparency",
-              "Fairness",
-              "Innovation",
-              "Global Access",
-              "Safety",
-              "Professionalism",
-              "Empowerment"
+              "Hufnaan",
+              "Cadaalad",
+              "Hal-abuurnimo",
+              "Helitaanka Caalami ah",
+              "Amaan",
+              "Xirfadlannimo",
+              "Awoodsiin"
             ]
           },
           {
-            "t": "Who we serve",
+            "t": "Yaa aan u adeegno",
             "l": [
-              "Long-distance travelers",
-              "Intercity commuters",
-              "Students",
-              "Business professionals",
-              "Families",
-              "Tourists",
-              "Budget-conscious riders",
-              "Emergency travelers",
-              "Drivers seeking fair earning opportunities"
+              "Safarayaasha fog",
+              "Soo-galootiga magaalooyinka",
+              "Ardayda",
+              "Xirfadlayaasha ganacsiga",
+              "Qoysaska",
+              "Dalxiisayaasha",
+              "Rakaabka miisaaniyad xaddidan leh",
+              "Safarayaasha degdegga ah",
+              "Darawalada raadinaya fursado cadaalad ah"
             ]
           },
           {
-            "t": "Global advantage",
-            "d": "GetTranzport.com operates in all cities of every country, supports every major global language, and transacts in all currencies. This makes the platform universally accessible and adaptable to passengers and drivers around the world."
+            "t": "Faa'iidada Caalamiga ah",
+            "d": "GetTranzport.com waxay ka hawlgashaa dhammaan magaalooyinka waddan kasta, waxay taageertaa dhammaan luqadaha waaweyn ee caalamiga ah, waxayna ka ganacsataa dhammaan lacagaha. Tani waxay ka dhigeysaa madal si caalami ah loo heli karo oo la qabsan karo rakaabka iyo darawalada adduunka oo dhan."
           },
           {
-            "t": "A NEW ERA OF LONG-DISTANCE MOBILITY",
-            "d": "GetTranzport.com is redefining transportation with fairness, innovation, and customer choice at its core. Your journey, your driver, your price — worldwide."
+            "t": "XILLIGA CUSUB EE DHAQAAQA FOG",
+            "d": "GetTranzport.com waxay dib u qeexaysaa gaadiidka iyadoo cadaalad, hal-abuurnimo, iyo doorashada macaamiisha ay tahay udub dhexaadka. Safarkaaga, darawalkaaga, qiimahaaga — caalamka oo dhan."
           }
         ]
       }
@@ -89,27 +89,27 @@
   "agent": {
     "a_0": {
       "s": {
-        "t": "Earn More with GetTranzport Agents",
-        "d_01": "Partner with us — get up to 70% commission, full support,",
-        "d_02": "and fast payouts across global markets.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "Kasbado Badan oo leh Wakiilada GetTranzport",
+        "d_01": "La shaqee annaga — hel ilaa 70% komishan, taageero buuxda,",
+        "d_02": "iyo lacag bixinta degdeg ah suuqyada caalamiga ah.",
+        "w_t0": "Maxaa GetTranzport ah",
+        "w_t1": "Maxaa nala shaqeeya",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "Safar iyo Bixin La Habeeyay",
+            "d": "Hel qiimayaal iyo biilal loogu talagalay baahiyaha ururkaaga — biil cad, shuruudo lacag bixin oo dabacsan."
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "Kordhi si Fudud",
+            "d": "Haddii ay tahay dhacdooyin hal maalin ah ama gaadiid joogto ah oo loogu talagalay shaqaalaha iyo macaamiisha, waxaan haynaa awood iyo shabakad caalami ah."
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "Adeeg La Aamini Karo iyo Adeeg Sare",
+            "d": "Ilaali heerar sare: gaadiid la xaqiijiyay, darawallo xirfad leh, iyo adeeg la jaanqaadaya sumcaddaada."
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "Taageero iyo Teknoolojiyad Go'an",
+            "d": "Laga bilaabo maareynta akoonka ilaa raadinta safarka waqtiga-dhabta ah iyo agabka warbixinta — si hufan oo hufan u maaree wareejintaada."
           }
         ]
       }
@@ -158,33 +158,93 @@
   "driver": {
     "d_0": {
       "s": {
-        "t": "Drive with GetTranzport. Maximize Your Earnings.",
-        "d_01": "Join our partner network, get bookings in your area, and",
-        "d_02": "create your own flexible schedule - all with no hidden fees.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "Wadista GetTranzport. Kordhi Dakhligaaga.",
+        "d_01": "Ku biir shabakadeena lamaanayaasha, hel boosaska deegaankaaga, iyo",
+        "d_02": "samee jadwal dabacsan oo kuu gaar ah - dhammaan iyada oo aan wax kharash qarsoon ah lahayn.",
+        "w_t0": "Maxaa GetTranzport u ah",
+        "w_t1": "Maxaa nala shaqeynta ah",
         "f": [
           {
-            "t": "Choose Your Hours",
-            "d": "Work when it suits you—day, night, weekends. Accept rides that match your own routine without minimum or maximum limits."
+            "t": "Xulo Saacadahaaga",
+            "d": "Shaqee marka ay kugu habboon tahay—maalin, habeen, dhammaadka usbuuca. Aqbal raacitaanka ku habboon jadwalkaaga adigoon lahayn xadidaadyo ugu yaraan ama ugu badnaan."
           },
           {
-            "t": "Transparent & Fair Pay",
-            "d": "We guarantee clear rates—what you see is what you earn. No surprises or phantom deductions."
+            "t": "Lacag Cad & Cadaalad ah",
+            "d": "Waxaan dammaanad qaadeynaa qiimayaal cad—waxaad aragtaa waxa aad kasbato. Ma jiraan wax yaabo lama filaan ah ama ka jarid aan jirin."
           },
           {
-            "t": "More Rides, More Income",
-            "d": "Tap into our growing user base. Receive ride requests automatically in your preferred geofenced area."
+            "t": "Raacitaano Badan, Dakhliga Badan",
+            "d": "Ka faa'iidayso isticmaaleyaasha koraya. Hel codsiyada raacitaanka si otomaatig ah aaggaaga geofenced ee aad dooratay."
           },
           {
-            "t": "Tools & Support You Can Trust",
-            "d": "Access real-time trip tracking, driver ratings, local support, and a dashboard that makes managing rides easy."
+            "t": "Qalabka & Taageerada Aad Ku Kalsoon Tahay",
+            "d": "Hel raadraaca safarka waqtiga-dhabta ah, qiimeynta darawalka, taageero maxalli ah, iyo dashboard fududeynaya maaraynta raacitaanka."
           }
         ]
       }
     }
   },
-  "footer": "{\n  \"footer\": {\n    \"s\": {\n      \"0\": {\n        \"t\": \"Adeegyada Aasaasiga ah\",\n        \"i\": [\n          \"Gadiidka Garoonka\",\n          \"Gadiidka VIP\",\n          \"Gadiidka Masaafada Dheer\",\n          \"Gadiidka Magaalada ilaa Magaalada\",\n          \"Qaado & Dhigista Garoonka\",\n          \"Gadiidka Passengers\",\n          \"Gaadiidka Shayga\",\n          \"Kirada Basaska\"\n        ]\n      },\n      \"1\": {\n        \"t\": \"Shirkadda\",\n        \"i\": [\n          \"Nagu Saabsan\",\n          \"Dalalka Hawlgalka\",\n          \"Darawalada\",\n          \"Ganacsiga\",\n          \"Wakiilada\"\n        ]\n      },\n      \"2\": {\n        \"t\": \"Taageero\",\n        \"i\": [\"Caawimaad Hel\", \"Su'aalaha Badan\", \"Buugga Darawalka\", \"Buugga Passenger\"]\n      },\n      \"3\": {\n        \"t\": \"Sharci\",\n        \"i\": [\n          \"Hannaanka Asturnaanta\",\n          \"Maqaallada Hawlgalka\",\n          \"Heshiiska Adeegga\",\n          \"Shuruudaha & Xaaladaha\",\n          \"Soo-celinta Gadiidka & Siyaasadda Maqan oo leh Tilmaamo\"\n        ]\n      },\n      \"4\": {\n        \"t\": \"La Xiriir\",\n        \"i\": [\n          \"info@GetTranzport.com\",\n          \"support@GetTranzport.com\",\n          \"+1 812-365-1362 (Wac & SMS kaliya)\",\n          \"+1 431-334-2841 (Kaliya sheekaysiga WhatsApp)\"\n        ]\n      },\n      \"5\": {\n        \"t\": \"Soo degso barnaamijyadeena moobilka:\",\n        \"p\": \"\\\"GetTranzport\\\" - Gadiidka Guud (passengers-ka)\",\n        \"d\": \"\\\"GetTranzport\\\" - Gadiidka Guud (darawalada)\"\n      },\n      \"6\": \"Nala soo xiriir baraha bulshada\"\n    }\n  }\n}",
+  "footer": {
+    "s": {
+      "0": {
+        "t": "Adeegyada Aasaasiga ah",
+        "i": [
+          "Gadiidka Garoonka",
+          "Gadiidka VIP",
+          "Gadiidka Masaafada Dheer",
+          "Gadiidka Magaalo ilaa Magaalo",
+          "Qaado iyo Dhigista Garoonka",
+          "Gadiidka Rakaabka",
+          "Gaadiidka Shayga",
+          "Kirada Basaska"
+        ]
+      },
+      "1": {
+        "t": "Shirkadda",
+        "i": [
+          "Nagu Saabsan",
+          "Dalalka Hawlgalka",
+          "Darawalada",
+          "Ganacsiga",
+          "Wakiilada"
+        ]
+      },
+      "2": {
+        "t": "Taageero",
+        "i": [
+          "Caawimaad Hel",
+          "Su'aalaha Badan",
+          "Buugga Darawalka",
+          "Buugga Rakaabka"
+        ]
+      },
+      "3": {
+        "t": "Sharci",
+        "i": [
+          "Habaynta Asturnaanta",
+          "Maqaallada Hawlgalka",
+          "Heshiiska Adeegga",
+          "Shuruudaha iyo Xaaladaha",
+          "Soo-celinta Rakaabka iyo Siyaasadda Maqan oo leh Tilmaamo"
+        ]
+      },
+      "4": {
+        "t": "Xiriir",
+        "i": [
+          "info@GetTranzport.com",
+          "support@GetTranzport.com",
+          "+1 812-365-1362 (Wac iyo SMS kaliya)",
+          "+1 431-334-2841 (Kaliya wada hadalka WhatsApp)"
+        ]
+      },
+      "5": {
+        "t": "Soo degso barnaamijyadeena moobaylka:",
+        "p": "GetTranzport - Gadiid Joogto ah (rakaabka)",
+        "d": "GetTranzport - Darawal Joogto ah (darawalada)"
+      },
+      "6": "Nala soo xiriir baraha bulshada"
+    }
+  },
   "get_offer_text": "Hel Dalabyo",
   "header_auth_title": "Diiwaangeli",
   "header_currency_title": "Lacagta",
@@ -196,133 +256,133 @@
   "item_delivery_feature_3": "Gaarsiinta degdegga ah ee albaab ilaa albaab",
   "item_delivery_feature_4": "Ku habboon gaadiidka degdega ah ama maalinta isla markaana",
   "landing_page": {
-    "hero": {
+    "geesi": {
       "s": {
-        "h01": "Ride/Km",
-        "h02": "Ride/Hr",
-        "h03": "Delivery/Kg",
-        "h04": "Please select a valid service tab.",
-        "rft_01": "From",
-        "rt_02": "To",
-        "rfplt_03": "Address, airport, hotel",
-        "rpu_01": "Pick Up",
-        "irt_12": "Instant Ride",
-        "ret_02": "Ride ends",
-        "t1_0": "Add Return",
-        "ta_01": "Adult",
-        "tk_02": "Kids",
-        "tl_01": "Luggage",
-        "tk_001": "Infant carrier",
-        "tkd_001": "Up to 10 kg, 6 months",
-        "tk_002": "Convertible seat",
-        "tkd_002": "9-10 kg, 0-7 years",
-        "tk_003": "Booster seat",
-        "tkd_003": "22-36 kg, 6-12 years",
-        "gt__10": "Get Offers",
-        "gd__10": "Done",
-        "hr_01": "End at another location",
-        "hrw_01": "When to pick up",
-        "hrd_01": "for 1hour",
-        "hrd_02": "for 2hours",
-        "hrd_03": "for 3hours",
-        "hrd_04": "for 4hours",
-        "hrd_05": "for 5hours",
-        "dl_01": "Instant Delivery",
-        "dl_pt_01": "Package Type",
-        "dl_com_01": "Comment",
-        "dl_com_01_pl": "Select",
-        "dl_com_01_dp": "Please specify weight, dimensions and contents of your deliv...",
-        "dt_01": "Food",
-        "dt_02": "Groceries",
-        "dt_03": "Documents",
-        "dt_04": "Electronics",
-        "dt_05": "Clothing & Accessories",
-        "dt_06": "Medicines / Pharmacy",
-        "dt_07": "Fragile Items",
-        "dt_08": "Small Parcel",
-        "dt_09": "Medium Parcel",
-        "dt_10": "Large Parcel",
-        "dt_11": "Furniture / Bulky Item",
-        "dt_12": "Flowers & Gifts",
-        "dt_13": "Pet Supplies",
-        "dt_14": "Personal Items",
-        "dt_15": "Stationery / Office Supplies"
+        "h01": "Raac/Km",
+        "h02": "Raac/Saacad",
+        "h03": "Gaarsiinta/Kg",
+        "h04": "Fadlan dooro tab adeeg oo ansax ah.",
+        "rft_01": "Laga bilaabo",
+        "rt_02": "Ku socota",
+        "rfflt_03": "Cinwaanka, garoonka diyaaradaha, hoteelka",
+        "rpu_01": "Soo qaado",
+        "irt_12": "Raacitaan Degdeg ah",
+        "ret_02": "Dhammaadka Raacitaanka",
+        "t1_0": "Ku dar Soo Celinta",
+        "ta_01": "Dad Waaweyn",
+        "tk_02": "Carruur",
+        "tl_01": "Baakad",
+        "tk_001": "Side-ka dhallaanka",
+        "tkd_001": "Ilaa 10 kg, 6 bilood",
+        "tk_002": "Kursi la beddeli karo",
+        "tkd_002": "9-10 kg, 0-7 sano",
+        "tk_003": "Kursiga Kor u Qaadista",
+        "tkd_003": "22-36 kg, 6-12 sano",
+        "gt__10": "Hel Dalabyo",
+        "gd__10": "Dhammaad",
+        "hr_01": "Ku dhammee meel kale",
+        "hrw_01": "Goorta la qaadanayo",
+        "hrd_01": "1 saac",
+        "hrd_02": "2 saacadood",
+        "hrd_03": "3 saacadood",
+        "hrd_04": "4 saacadood",
+        "hrd_05": "5 saacadood",
+        "dl_01": "Gaarsiinta Degdegga ah",
+        "dl_pt_01": "Nooca Xirmada",
+        "dl_com_01": "Faallo",
+        "dl_com_01_pl": "Dooro",
+        "dl_com_01_dp": "Fadlan sheeg miisaanka, cabbirrada iyo waxa ku jira soo-saarkaaga...",
+        "dt_01": "Cunto",
+        "dt_02": "Raashinka",
+        "dt_03": "Dukumentiyada",
+        "dt_04": "Elektarooniga",
+        "dt_05": "Dharka & Qalabka",
+        "dt_06": "Daawooyinka / Farmashiyaha",
+        "dt_07": "Alaabta Jilicsan",
+        "dt_08": "Baakad Yar",
+        "dt_09": "Baakad Dhexdhexaad ah",
+        "dt_10": "Baakad Weyn",
+        "dt_11": "Alaabta Alaabta / Shayga Weyn",
+        "dt_12": "Ubaxyo & Hadyado",
+        "dt_13": "Alaabta Xayawaanka",
+        "dt_14": "Alaabta Shakhsiga ah",
+        "dt_15": "Alaabta Qalabka / Alaabada Xafiiska"
       }
     },
     "w_1": {
       "s": {
-        "h01": "Travel Made Simple & Reliable",
-        "h06": "Why GetTranzport",
-        "p_01": "At GetTranzport.com, our mission is to redefine long-distance travel by making every journey easier, safer, and more transparent for both passengers and drivers. We operate in all cities and all countries of the world — speaking every language and transacting in every currency — to give you a reliable ride-hiring experience anywhere you go.",
-        "ct_1": "Reliable Every Time",
-        "cd_1": "We ensure timely pickups and smooth rides, so you never worry about delays or missed appointments.",
-        "ct_2": "Transparent Pricing",
-        "cd_2": "No hidden costs or surprise fees — get clear, upfront fares you can trust before you book.",
-        "ct_3": "Comfort & Choice",
-        "cd_3": "From economy cars to luxury vans, choose the ride that fits your style, group size, or occasion.",
-        "ct_4": "Safety First Always",
-        "cd_4": "All drivers are verified professionals, vehicles well-maintained, and your journey secured with strict safety standards."
+        "h01": "Safarka Waxaa Loo Sameeyay Si Fudud & Lagu Kalsoonaan Karo",
+        "h06": "Sababta Loo HelayTranzport",
+        "p_01": "At GetTranzport.com, hadafkayagu waa inaan dib u qeexno safarka masaafada dheer annagoo safar kasta ka dhigeyna mid fudud, ammaan badan, iyo mid hufan rakaabka iyo darawallada labadaba. Waxaan ka shaqeynaa dhammaan magaalooyinka iyo dhammaan waddamada adduunka - ku hadalka luqad kasta iyo ku macaamilka lacag kasta - si aan kuu siino khibrad lagu kalsoonaan karo oo ku saabsan shaqaalaysiinta safarka meel kasta oo aad tagto.",
+        "ct_1": "Waqti Kasta Oo La Kalsoonaan Karo",
+        "cd_1": "Waxaan hubineynaa in la qaado waqtigeeda iyo raacitaan siman, si aadan waligaa uga welwelin dib u dhacyada ama ballanta seegto.",
+        "ct_2": "Qiimaha Daahfuran",
+        "cd_2": "Kharash qarsoon ama khidmado lama filaan ah ma jiraan - hel qiimo cad oo hore loo bixiyay oo aad ku kalsoonaan karto ka hor intaadan ballansan.",
+        "ct_3": "Raaxo & Doorasho",
+        "cd_3": "Laga bilaabo baabuurta dhaqaalaha leh ilaa baabuurta raaxada leh, dooro raacidda ku habboon qaabkaaga, cabbirka kooxda, ama munaasabaddaada.",
+        "ct_4": "Badbaadada Marka Hore Marka Hore",
+        "cd_4": "Dhammaan darawallada waa xirfadlayaal la xaqiijiyay, baabuur si fiican loo dayactiray, safarkaaguna wuxuu ku sugan yahay heerarka amniga ee adag."
       }
     },
     "ov_2": {
       "s": {
-        "t_01": "Our fleet of vehicle types",
-        "v_01": "Economy",
-        "v_02": "Comfort",
-        "v_03": "Business",
+        "t_01": "Noocyada gaadiidka",
+        "v_01": "Dhaqaalaha",
+        "v_02": "Raaxo",
+        "v_03": "Ganacsi",
         "v_04": "Premium",
         "v_05": "VIP",
         "v_06": "SUV",
         "v_07": "Van",
         "v_08": "Minibus",
-        "v_09": "Bus",
-        "v_10": "Delivery"
+        "v_09": "Bas",
+        "v_10": "Gaarsiinta"
       }
     },
     "u_03": {
       "s": {
-        "h01": "Who uses GetTranzport",
-        "u_01": "As Carrier",
-        "ud_01": "A GetTranzport carrier is an independent transportation company or driver who partners with the GetTranzport.com online marketplace to offer their services for private transfers, long-distance trips, airport pick-up & drop-off services, and chauffeured rides. GetTranzport acts as an intermediary, connecting passengers with these carriers who provide a range of vehicles, from economy to premium classes of vehicles, and set their own prices. Passengers can view each carrier's profiles, driver's vehicle's photo, and driver's ratings before booking to find a suitable and safe ride according to his/her budget.",
-        "u_02": "As Driver",
-        "ud_02": "A GetTranzport driver is an independent contractor who uses the GetTranzport app to find and complete Passenger's transport requests, which are booked instantly or in advance. <br> Drivers can register through the app or website to receive ride requests, bid on them, and choose which ones to accept to maximize earnings on weekly basis. Drivers are responsible for their own vehicle maintenance and must adhere to GetTranzport's safety guidelines on professionalism and compliance to maintain their rating and avoid penalties.",
-        "u_03": "As Passenger",
-        "ud_03": "A GetTranzport passenger is a customer who uses the GetTranzport.com online marketplace to book private transfers, long-distance trips, airport pick-up & drop-off services, chauffeur-driven rides. <br> These passengers can book various services, such as airport transfers, city rides, or longer intercity journeys, and can view vehicle details, photos, and driver ratings before booking. The platform also allows for features like live location sharing & messaging with the driver and customer support.",
-        "u_04": "As Business Agent",
-        "ud_04": "A GetTranzport business agent is a term that can refer to a driver or transportation company that is partnered with GetTranzport.com, a global online marketplace for passenger trip transfers and chauffeured car rentals. <br> These agents act as the service providers, connecting with passengers through the platform to offer their vehicles and services for airport transfers, hourly car rentals, and other transportation needs. The platform connects them with passengers who can then book rides at competitive prices."
+        "h01": "Yaa isticmaala GetTranzport",
+        "u_01": "Sida Qaadaha",
+        "ud_01": "Shirkad gaadiid oo madax-bannaan ama darawal oo la shaqeysa suuqa internetka ee GetTranzport.com si ay u bixiyaan adeegyadooda wareejinta gaarka ah, safarrada fog, adeegyada soo qaadista garoonka diyaaradaha iyo dejinta, iyo raacitaanka darawallada. GetTranzport wuxuu u dhaqmaa sidii dhexdhexaadiye, isku xirka rakaabka iyo shirkadahan xamuulka qaada kuwaas oo bixiya noocyo kala duwan oo gaadiid ah, laga bilaabo heerarka baabuurta ee dhaqaale ahaan ilaa kuwa ugu sarreeya, waxayna dejinayaan qiimahooda. Rakaabku waxay eegi karaan astaamaha shirkad kasta, sawirka gaariga darawalka, iyo qiimeynta darawalka ka hor inta aysan ballansan si ay u helaan safar ku habboon oo ammaan ah iyadoo loo eegayo miisaaniyaddiisa/miisaaniyaddeeda.",
+        "u_02": "Sida Darawal",
+        "ud_02": "Darawalka GetTranzport waa qandaraasle madax-bannaan oo adeegsada abka GetTranzport si uu u helo oo u dhammaystiro codsiyada gaadiidka rakaabka, kuwaas oo isla markiiba ama ka hor la ballansado.<br> Darawalada waxay iska diiwaan gelin karaan abka ama mareegaha si ay u helaan codsiyada raacitaanka, u dalbadaan, oo ay u doortaan kuwa ay aqbalayaan si ay u kordhiyaan dakhliga toddobaadlaha ah. Darawalada ayaa mas'uul ka ah dayactirka gaarigooda waana inay raacaan tilmaamaha badbaadada ee GetTranzport ee ku saabsan xirfadda iyo u hoggaansanaanta si ay u ilaaliyaan qiimeyntooda ugana fogaadaan ganaaxyada.",
+        "u_03": "Rakaab ahaan",
+        "ud_03": "Rakaab GetTranzport waa macaamiil isticmaala suuqa internetka ee GetTranzport.com si uu u ballansado wareejinta gaarka ah, safarrada masaafada dheer, adeegyada soo qaadista garoonka diyaaradaha iyo dejinta, raacitaanka darawalka.<br> Rakaabkani waxay ballansan karaan adeegyo kala duwan, sida wareejinta garoonka diyaaradaha, safarrada magaalooyinka, ama safarro dhaadheer oo magaalooyinka dhexdooda ah, waxayna arki karaan faahfaahinta gaadiidka, sawirrada, iyo qiimeynta darawalka ka hor intaysan ballansan. Madalku wuxuu sidoo kale u oggolaanayaa astaamo sida wadaagista goobta tooska ah & fariimaha lala diro darawalka iyo taageerada macaamiisha.",
+        "u_04": "Adigoo ah Wakiil Ganacsi",
+        "ud_04": "Wakiilka ganacsiga ee GetTranzport waa erey loo tixraaci karo shirkad darawal ama gaadiid oo iskaashi la leh GetTranzport.com, oo ah suuq online ah oo caalami ah oo loogu talagalay wareejinta safarka rakaabka iyo kirada baabuurta ee darawalka.<br> Wakiilladani waxay u dhaqmaan sidii bixiyeyaasha adeegga, iyagoo la xiriiraya rakaabka iyagoo adeegsanaya goobta si ay u bixiyaan gaadiidkooda iyo adeegyadooda wareejinta garoonka diyaaradaha, kirada baabuurta saacadlaha ah, iyo baahiyaha kale ee gaadiidka. Madalku wuxuu ku xiraa rakaabka kuwaas oo markaa ballansan kara safarro qiimo tartan ah."
       }
     },
     "r_04": {
       "s": {
-        "t_01": "Enter your route and select car",
-        "t_02": "Complete booking form",
-        "t_03": "Meet your driver",
-        "td_01": "Enter all the required data in the search field and then choose the desired vehicle.",
-        "td_02": "Enter the details of the lead passenger, add extras if you wish. Proceed to payment and receive your voucher.",
-        "td_03": "You will receive your driver's details 6 hours prior to pickup and he will be waiting for you on-site with a Name Sign."
+        "t_01": "Geli jidkaaga oo dooro baabuur",
+        "t_02": "Foomka ballansashada oo dhammaystiran",
+        "t_03": "La kulan darawalkaaga",
+        "td_01": "Geli dhammaan xogta loo baahan yahay goobta raadinta ka dibna dooro gaariga la doonayo.",
+        "td_02": "Geli faahfaahinta rakaabka hormuudka ah, ku dar waxyaabo dheeraad ah haddii aad rabto. ",
+        "td_03": "Waxaad heli doontaa faahfaahinta darawalkaaga 6 saacadood ka hor inta aan la qaadin gaariga, wuxuuna ku sugayaa goobta isagoo wata calaamadda Magaca."
       }
     },
     "t_05": {
       "s": {
-        "t_h_t_01": "Stories From the Road",
-        "t_h_t_06": "Testimonies"
+        "t_h_t_01": "Sheekooyin ka yimid Wadada",
+        "t_h_t_06": "Markhaatiyada"
       }
     },
     "f_06": {
       "s": {
-        "h06": "common questions",
-        "h01": "Frequently asked questions",
-        "hp1": "Help desk",
-        "lv1": "LIVE CHAT",
-        "lv_d1": "Contact with customer services.",
-        "q_01": "How do I book a transfer?",
-        "a_01": "Simply enter your pickup and drop-off details, select your vehicle type, review the fare, and confirm your booking in minutes.",
-        "q_02": "Are prices fixed or subject to change?",
-        "a_02": "All prices shown are upfront and fixed. There are no hidden charges — what you see is what you pay.",
-        "q_03": "Can I modify or cancel my booking?",
-        "a_03": "Yes. You can easily modify or cancel a booking through your account dashboard. Cancellation policies may vary by trip type.",
-        "q_04": "How are drivers selected?",
-        "a_04": "All drivers are verified professionals with valid licenses and well-maintained vehicles to ensure safety, reliability, and comfort."
+        "h06": "Su'aalaha caadiga ah",
+        "h01": "Su'aalaha inta badan la isweydiiyo",
+        "hp1": "Miiska caawinta",
+        "lv1": "SHEEG TOOS AH",
+        "lv_d1": "La xiriir adeegyada macaamiisha.",
+        "q_01": "Sideen u ballansadaa wareejin?",
+        "a_01": "Si fudud u geli faahfaahinta soo qaadistaada iyo soo dejintaada, dooro nooca gaarigaaga, dib u eeg qiimaha, oo xaqiiji ballansashadaada daqiiqado gudahood.",
+        "q_02": "Qiimayaashu ma go'an yihiin mise way isbeddeli karaan?",
+        "a_02": "Dhammaan qiimaha la muujiyay waa kuwo hore loo sii diyaariyey waana la hagaajiyay. Ma jiraan wax kharash qarsoon ah — waxaad aragto waa waxaad bixiso.",
+        "q_03": "Ma beddeli karaa ama ma baajin karaa ballansashadayda?",
+        "a_03": "Haa. Si fudud ayaad wax uga beddeli kartaa ama u joojin kartaa ballansashada iyada oo loo marayo dashboard-ka akoonkaaga. Siyaasadaha baajinta way ku kala duwanaan karaan nooca safarka.",
+        "q_04": "Sidee loo doortaa darawallada?",
+        "a_04": "Dhammaan darawallada waa xirfadlayaal la xaqiijiyay oo haysta shatiyo sax ah iyo baabuur si fiican loo dayactiray si loo hubiyo badbaadada, isku halaynta, iyo raaxada."
       }
     }
   },
@@ -373,26 +433,26 @@
   "operation": {
     "des_01": {
       "s": {
-        "ht_1": "Explore",
-        "ht_2": "Where We",
-        "ht_3": "Serve You Best",
-        "p_0": "Check popular routes, fares & travel times — discover your",
-        "p_1": "next seamless transfer experience.",
-        "ga_1": "Get The App",
-        "oa_1": "or",
-        "su_2": "Sign up",
-        "wt_01": "Why GetTranzport",
-        "wp_01": "Our Extensive Coverage",
-        "dis_01": "DISCLAIMER:",
-        "dis_c_02": "GetTranzport, together with its mobile app, operates as a booking platform that connects passengers with independent transport service providers. All transportation services are delivered directly by these providers to clients and are independent of the GetTranzport platform. GetTranzport does not control or dictate the terms and conditions under which transport services are offered. Our role is solely that of an intermediary — facilitating the booking process, not delivering the transport services themselves.",
-        "q_01": "How often do I get paid?",
-        "a_01": "Payments are processed weekly (or more often, depending on region) once your earnings reach a minimum threshold.",
-        "q_02": "Is there a loyalty or bonus plan?",
-        "a_02": "Yes — agents who reach performance milestones unlock higher commission rates and bonuses.",
-        "q_03": "Can I promote multiple vehicle types?",
-        "a_03": "Absolutely. You can refer rides across all vehicle classes available in your region.",
-        "q_04": "What support do I get?",
-        "a_04": "You’ll have access to multilingual support, training resources, and a dedicated partner manager."
+        "ht_1": "Baadh",
+        "ht_2": "Halkee Aan",
+        "ht_3": "Kuugu Adeegaynaa Si Wanaagsan",
+        "p_0": "Hubi waddooyinka caanka ah, qiimaha & waqtiyada safarka — ogaada",
+        "p_1": "khibradaada is-dhaafsiga ee xiga.",
+        "ga_1": "Hel App-ka",
+        "oa_1": "ama",
+        "su_2": "Isdiiwaangeli",
+        "wt_01": "Maxaa GetTranzport Ugu Fiican",
+        "wp_01": "Dhulkeena Ballaaran",
+        "dis_01": "Khadka:",
+        "dis_c_02": "GetTranzport, oo ay weheliso app-keeda moobilka, waxay u shaqeysaa sidii madal booking ah oo isku xirta rakaabka iyo bixiyeyaasha adeegga gaadiidka madaxa-bannaan. Dhammaan adeegyada gaadiidka waxaa si toos ah u bixiya bixiyeyaashan macaamiisha waxaana ay ka madax-bannaan yihiin madasha GetTranzport. GetTranzport ma xakameyso ama ma qeexdo shuruudaha iyo xaaladaha ay adeegyada gaadiidka lagu bixiyo. Doorkayagu waa mid kaliya oo dhexdhexaad ah — fududeynta habka booking-ka, ma bixineyno adeegyada gaadiidka lafteeda.",
+        "q_01": "Immisa jeer ayaan lacag helayaa?",
+        "a_01": "Lacagaha waxaa la farsameeyaa usbuucii (ama ka badan, iyadoo ku xiran gobolka) marka dakhligaagu gaadho heerka ugu yar.",
+        "q_02": "Ma jiraa qorshe daacadnimo ama gunno?",
+        "a_02": "Haa — wakiilada gaadha heerarka waxqabadka waxay furayaan heerar komishan sare iyo gunooyin.",
+        "q_03": "Ma xayeysiin karaa noocyo gaadiid oo badan?",
+        "a_03": "Haa, dhab ahaantii. Waxaad tixraaci kartaa safarada dhammaan fasallada gaadiidka ee laga heli karo gobolkaaga.",
+        "q_04": "Maxay taageero ayaan helayaa?",
+        "a_04": "Waxaad heli doontaa taageero luqado badan, agab tababar, iyo maareeye lammaane oo go'an."
       }
     }
   },

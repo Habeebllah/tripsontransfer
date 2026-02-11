@@ -2,84 +2,84 @@
   "about": {
     "ab_01": {
       "s": {
-        "h1": "About us",
-        "p_0": "GetTranzport.com is a world-wide long-distance ride-hiring and intercity mobility platform created to transform the global transportation landscape. Registered on August 20, 2024, GetTranzport.com was founded by Mr. Adewale Raheem with a clear mission to end the era of transportation companies dictating unfair fare prices to passengers.",
-        "p_1": "The platform introduces a revolutionary model where professional drivers set their own fare prices, and passengers instantly receive multiple quotes to choose from. This transparent pricing method is known as a private-sector-driven marketplace, where GetTranzport.com acts purely as an intermediary, ensuring fairness and balance without interfering in fare decisions.",
-        "mi_t": "Mission",
-        "mi_d": "To make long-distance travel fair, affordable, transparent, and globally accessible by giving passengers the power to choose their preferred ride prices and service providers.",
-        "vi_t": "Vision",
-        "vi_d": "To become the world’s leading long-distance ride-hiring marketplace—operating across all cities, languages, and currencies—connecting people to safe, professional, and reliable transport anywhere on Earth.",
-        "t_0w": "Why we exist",
-        "t_0d": "The platform was created to address global concerns about unfair and inflated transportation fares. Public complaints from passengers demanding transparency inspired the creation of GetTranzport.com. By enabling drivers to set competitive rates, passengers enjoy freedom of choice and an open, balanced marketplace.",
-        "w_h1": "What we offer",
+        "h1": "हाम्रो बारेमा",
+        "p_0": "GetTranzport.com एक विश्वव्यापी लामो दूरीको सवारी भाडामा लिने र अन्तर-शहर गतिशीलता प्लेटफर्म हो जुन विश्वव्यापी यातायात परिदृश्यलाई रूपान्तरण गर्नको लागि सिर्जना गरिएको हो। २०२४ को अगस्ट २० मा दर्ता गरिएको, GetTranzport.com लाई श्री एडेवाले राहिमले यात्रुहरूलाई अन्यायपूर्ण भाडा मूल्यहरू निर्धारण गर्ने यातायात कम्पनीहरूको युग समाप्त गर्ने स्पष्ट मिशनका साथ स्थापना गरेका थिए।",
+        "p_1": "प्लेटफर्मले एक क्रान्तिकारी मोडेल प्रस्तुत गर्दछ जहाँ पेशेवर चालकहरूले आफ्नै भाडा मूल्यहरू सेट गर्छन्, र यात्रुहरूले छान्नका लागि तुरुन्तै धेरै कोटहरू प्राप्त गर्छन्। यो पारदर्शी मूल्य निर्धारण विधिलाई निजी क्षेत्रद्वारा संचालित बजारको रूपमा चिनिन्छ, जहाँ GetTranzport.com केवल एक मध्यस्थको रूपमा कार्य गर्दछ, भाडा निर्णयहरूमा हस्तक्षेप नगरी निष्पक्षता र सन्तुलन सुनिश्चित गर्दछ।",
+        "mi_t": "मिशन",
+        "mi_d": "यात्रुहरूलाई आफ्नो मनपर्ने सवारी मूल्य र सेवा प्रदायकहरू चयन गर्ने शक्ति दिई लामो दूरीको यात्रा निष्पक्ष, सस्तो, पारदर्शी र विश्वव्यापी रूपमा पहुँचयोग्य बनाउन।",
+        "vi_t": "दृष्टि",
+        "vi_d": "विश्वको प्रमुख लामो दूरीको सवारी भाडामा लिने बजार बन्नु—सबै शहर, भाषा र मुद्रामा सञ्चालन गर्दै—सुरक्षित, पेशेवर, र विश्वसनीय यातायातलाई पृथ्वीको कुनै पनि ठाउँमा जडान गर्दै।",
+        "t_0w": "हामी किन अस्तित्वमा छौं",
+        "t_0d": "प्लेटफर्मले अन्यायपूर्ण र महँगो यातायात भाडाबारेको विश्वव्यापी चासोलाई सम्बोधन गर्नको लागि सिर्जना गरिएको हो। यात्रुहरूबाट पारदर्शिता माग गर्दै सार्वजनिक गुनासोहरूले GetTranzport.com को सिर्जनालाई प्रेरित गर्यो। चालकहरूलाई प्रतिस्पर्धात्मक दरहरू सेट गर्न सक्षम बनाउँदा, यात्रुहरूले छनोटको स्वतन्त्रता र खुला, सन्तुलित बजारको आनन्द लिन्छन्।",
+        "w_h1": "हामी के प्रदान गर्छौं",
         "wo": [
           {
-            "t": "Instant-Response Ride-Hiring",
-            "d": "Immediate driver offers for urgent trips."
+            "t": "तुरुन्त-प्रतिक्रिया सवारी भाडामा लिने",
+            "d": "तत्काल यात्रा लागि चालकको प्रस्ताव।"
           },
           {
-            "t": "Multiple Fare Quotes",
-            "d": "Passengers choose the best price offered by drivers."
+            "t": "धेरै भाडा कोटहरू",
+            "d": "यात्रुहरूले चालकहरूले प्रस्ताव गरेको सबैभन्दा राम्रो मूल्य चयन गर्छन्।"
           },
           {
-            "t": "Worldwide Operations",
-            "d": "Available in all cities, languages, and currencies."
+            "t": "विश्वव्यापी सञ्चालन",
+            "d": "सबै शहर, भाषा, र मुद्रामा उपलब्ध।"
           },
           {
-            "t": "Long-Distance & Intercity Rides",
-            "d": "City-to-city and cross-regional travel."
+            "t": "लामो दूरी र अन्तर-शहर सवारी",
+            "d": "शहरदेखि शहर र क्षेत्रीय यात्रा।"
           },
           {
-            "t": "Airport Transfers",
-            "d": "Reliable pickup and drop-off worldwide."
+            "t": "विमानस्थल स्थानान्तरण",
+            "d": "विश्वभर विश्वसनीय पिकअप र ड्रप-अप।"
           },
           {
-            "t": "Chauffeur & Executive Services",
-            "d": "Corporate-level and VIP transportation."
+            "t": "चौफर र कार्यकारी सेवाहरू",
+            "d": "कर्पोरेट स्तर र VIP यातायात।"
           },
           {
-            "t": "Shared Rides",
-            "d": "Cost-effective options through ride-sharing."
+            "t": "साझा सवारी",
+            "d": "सवारी साझेदारी मार्फत लागत-कुशल विकल्पहरू।"
           },
           {
-            "t": "Delivery & Light Cargo Transport",
-            "d": "For approved goods."
+            "t": "डेलिभरी र हल्का कार्गो यातायात",
+            "d": "स्वीकृत सामानहरूको लागि।"
           }
         ],
         "oo": [
           {
-            "t": "Core values",
+            "t": "मुख्य मूल्यहरू",
             "l": [
-              "Transparency",
-              "Fairness",
-              "Innovation",
-              "Global Access",
-              "Safety",
-              "Professionalism",
-              "Empowerment"
+              "पारदर्शिता",
+              "निष्पक्षता",
+              "नवीनता",
+              "विश्वव्यापी पहुँच",
+              "सुरक्षा",
+              "पेशेवरता",
+              "सशक्तिकरण"
             ]
           },
           {
-            "t": "Who we serve",
+            "t": "हामी कसलाई सेवा गर्छौं",
             "l": [
-              "Long-distance travelers",
-              "Intercity commuters",
-              "Students",
-              "Business professionals",
-              "Families",
-              "Tourists",
-              "Budget-conscious riders",
-              "Emergency travelers",
-              "Drivers seeking fair earning opportunities"
+              "लामो दूरीका यात्रुहरू",
+              "अन्तर-शहरका यात्रुहरू",
+              "विद्यार्थीहरू",
+              "व्यापार पेशेवरहरू",
+              "परिवारहरू",
+              "पर्यटकहरू",
+              "बजेट-चेतन सवारी गर्नेहरू",
+              "आपतकालीन यात्रुहरू",
+              "निष्पक्ष कमाईको अवसर खोज्ने चालकहरू"
             ]
           },
           {
-            "t": "Global advantage",
-            "d": "GetTranzport.com operates in all cities of every country, supports every major global language, and transacts in all currencies. This makes the platform universally accessible and adaptable to passengers and drivers around the world."
+            "t": "वैश्विक लाभ",
+            "d": "GetTranzport.com प्रत्येक देशका सबै शहरहरूमा सञ्चालन गर्दछ, प्रत्येक प्रमुख विश्व भाषालाई समर्थन गर्दछ, र सबै मुद्रामा लेनदेन गर्दछ। यसले प्लेटफर्मलाई विश्वभरका यात्रु र चालकहरूका लागि सार्वभौमिक रूपमा पहुँचयोग्य र अनुकूल बनाउँछ।"
           },
           {
-            "t": "A NEW ERA OF LONG-DISTANCE MOBILITY",
-            "d": "GetTranzport.com is redefining transportation with fairness, innovation, and customer choice at its core. Your journey, your driver, your price — worldwide."
+            "t": "लामो दूरीको गतिशीलताको नयाँ युग",
+            "d": "GetTranzport.com निष्पक्षता, नवीनता, र ग्राहकको चयनलाई यसको मूलमा राखेर यातायातलाई पुनः परिभाषित गर्दैछ। तपाईंको यात्रा, तपाईंको चालक, तपाईंको मूल्य — विश्वव्यापी।"
           }
         ]
       }
@@ -122,35 +122,35 @@
   "business": {
     "b_0": {
       "s": {
-        "t": "Seamless Transport Solutions for Your Business",
-        "d_01": "Corporate travel simplified — reliable transfers, custom",
-        "d_02": "pricing, and dedicated support.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "तपाईंको व्यवसायका लागि सहज यातायात समाधानहरू",
+        "d_01": "कर्पोरेट यात्रा सरल बनाइयो - विश्वसनीय स्थानान्तरण, अनुकूलित",
+        "d_02": "मूल्य निर्धारण, र समर्पित समर्थन।",
+        "w_t0": "GetTranzport किन?",
+        "w_t1": "हाम्रोसँग साझेदारी किन?",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "अनुकूलित यात्रा र बिलिङ",
+            "d": "तपाईंको संगठनको आवश्यकताहरूका लागि दर र इनभ्वाइसिङ प्राप्त गर्नुहोस् - स्पष्ट बिलिङ, लचिलो भुक्तानी सर्तहरू।"
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "सहज रूपमा विस्तार गर्नुहोस्",
+            "d": "एकल-दिनका घटनाहरू वा कर्मचारी र ग्राहकहरूको लागि निरन्तर यातायात होस्, हामीसँग विश्वव्यापी रूपमा क्षमता र नेटवर्क छ।"
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "विश्वसनीय र प्रिमियम सेवा",
+            "d": "उच्च मानकहरू कायम राख्नुहोस्: प्रमाणित सवारी साधनहरू, पेशेवर चालकहरू, र तपाईंको ब्रान्डको प्रतिष्ठासँग सुसंगत सेवा।"
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "समर्पित समर्थन र प्रविधि",
+            "d": "खाता व्यवस्थापनदेखि वास्तविक-समयको सवारी ट्र्याकिङ र रिपोर्टिङ उपकरणहरूमा - तपाईंका स्थानान्तरणहरूलाई प्रभावकारी र पारदर्शी रूपमा व्यवस्थापन गर्नुहोस्।"
           }
         ],
-        "q_01": "Can I set up payments on invoice?",
-        "a_01": "Yes — for approved business partners, we offer monthly invoicing or scheduled billing as needed.",
-        "q_02": "What if I need multiple transfers at once?",
-        "a_02": "We support bulk bookings and recurring reservations, ideal for corporate shuttles, events, or airport transfers.",
-        "q_03": "Are there volume discounts or special rates?",
-        "a_03": "Absolutely — the more you travel, the better the pricing. Custom rates are possible based on partnership scale."
+        "q_01": "के म इनभ्वाइसमा भुक्तानी सेट गर्न सक्छु?",
+        "a_01": "हो - स्वीकृत व्यवसाय साझेदारहरूको लागि, हामी आवश्यकताअनुसार मासिक इनभ्वाइसिङ वा तालिका अनुसार बिलिङ प्रस्ताव गर्छौं।",
+        "q_02": "के हुन्छ यदि मलाई एकै पटक धेरै स्थानान्तरणहरू आवश्यक छन्?",
+        "a_02": "हामी थोक बुकिङ र पुनरावृत्ति आरक्षणलाई समर्थन गर्छौं, कर्पोरेट शटल, घटनाहरू, वा विमानस्थल स्थानान्तरणका लागि आदर्श।",
+        "q_03": "के यहाँ मात्रा छुट वा विशेष दरहरू छन्?",
+        "a_03": "पक्कै पनि - तपाईं जति यात्रा गर्नुहुन्छ, मूल्य निर्धारण उत्तिकै राम्रो हुन्छ। साझेदारीको स्केलमा आधारित अनुकूलित दरहरू सम्भव छन्।"
       }
     }
   },
@@ -158,33 +158,93 @@
   "driver": {
     "d_0": {
       "s": {
-        "t": "Drive with GetTranzport. Maximize Your Earnings.",
-        "d_01": "Join our partner network, get bookings in your area, and",
-        "d_02": "create your own flexible schedule - all with no hidden fees.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "GetTranzport सँग ड्राइभ गर्नुहोस्। तपाईंको आम्दानी अधिकतम गर्नुहोस्।",
+        "d_01": "हाम्रो साझेदार नेटवर्कमा सामेल हुनुहोस्, तपाईंको क्षेत्रमा बुकिङ प्राप्त गर्नुहोस्, र",
+        "d_02": "आफ्नो लचिलो तालिका सिर्जना गर्नुहोस् - सबै कुनै लुकेका शुल्क बिना।",
+        "w_t0": "GetTranzport किन",
+        "w_t1": "हाम्रोसँग साझेदारी किन गर्नुहोस्",
         "f": [
           {
-            "t": "Choose Your Hours",
-            "d": "Work when it suits you—day, night, weekends. Accept rides that match your own routine without minimum or maximum limits."
+            "t": "तपाईंका घण्टाहरू चयन गर्नुहोस्",
+            "d": "जब तपाईंलाई उपयुक्त हुन्छ तब काम गर्नुहोस्—दिन, रात, सप्ताहन्त। आफ्नो रूटिनसँग मेल खाने सवारीहरू स्वीकार गर्नुहोस् कुनै न्यूनतम वा अधिकतम सीमाबिना।"
           },
           {
-            "t": "Transparent & Fair Pay",
-            "d": "We guarantee clear rates—what you see is what you earn. No surprises or phantom deductions."
+            "t": "पारदर्शी र निष्पक्ष तलब",
+            "d": "हामी स्पष्ट दरहरूको ग्यारेन्टी गर्छौं—तपाईंले देख्नु भएको कुरा तपाईंले कमाउनु भएको हो। कुनै आश्चर्य वा भूतको कटौती छैन।"
           },
           {
-            "t": "More Rides, More Income",
-            "d": "Tap into our growing user base. Receive ride requests automatically in your preferred geofenced area."
+            "t": "थप सवारीहरू, थप आम्दानी",
+            "d": "हाम्रो बढ्दो प्रयोगकर्ता आधारमा पहुँच गर्नुहोस्। तपाईंको मनपर्ने भू-सीमित क्षेत्रमा स्वचालित रूपमा सवारी अनुरोध प्राप्त गर्नुहोस्।"
           },
           {
-            "t": "Tools & Support You Can Trust",
-            "d": "Access real-time trip tracking, driver ratings, local support, and a dashboard that makes managing rides easy."
+            "t": "विश्वास गर्न सकिने उपकरण र समर्थन",
+            "d": "वास्तविक समयमा यात्रा ट्र्याकिङ, चालक रेटिङ, स्थानीय समर्थन, र सवारीहरू व्यवस्थापन गर्न सजिलो बनाउने ड्यासबोर्डमा पहुँच गर्नुहोस्।"
           }
         ]
       }
     }
   },
-  "footer": "{\n  \"footer\": {\n    \"s\": {\n      \"0\": {\n        \"t\": \"मुख्य सेवाहरू\",\n        \"i\": [\n          \"विमानस्थल स्थानान्तरण\",\n          \"VIP स्थानान्तरण\",\n          \"दूरको यात्रा-भाडा\",\n          \"शहरदेखि-शहर यात्रा-भाडा\",\n          \"विमानस्थल उठाउने र छोड्ने\",\n          \"यात्री स्थानान्तरण\",\n          \"वस्तु डेलिभरी\",\n          \"बस भाडामा\"\n        ]\n      },\n      \"1\": {\n        \"t\": \"कम्पनी\",\n        \"i\": [\n          \"हाम्रो बारेमा\",\n          \"सञ्चालनका देशहरू\",\n          \"चालकहरूको लागि\",\n          \"व्यापारको लागि\",\n          \"एजेन्टहरूको लागि\"\n        ]\n      },\n      \"2\": {\n        \"t\": \"सहायता\",\n        \"i\": [\"सहायता प्राप्त गर्नुहोस्\", \"FAQS\", \"चालक म्यानुअल\", \"यात्री म्यानुअल\"]\n      },\n      \"3\": {\n        \"t\": \"कानूनी\",\n        \"i\": [\n          \"गोपनीयता नीति\",\n          \"सञ्चालनका लेखहरू\",\n          \"सेवा सम्झौता\",\n          \"शर्तहरू र अवस्था\",\n          \"यात्रा रद्द गर्ने र नआउने नीति र दिशानिर्देश\"\n        ]\n      },\n      \"4\": {\n        \"t\": \"सम्पर्क\",\n        \"i\": [\n          \"info@GetTranzport.com\",\n          \"support@GetTranzport.com\",\n          \"+1 812-365-1362 (कल र SMS मात्र)\",\n          \"+1 431-334-2841 (WhatsApp च्याट मात्र)\"\n        ]\n      },\n      \"5\": {\n        \"t\": \"हाम्रो मोबाइल एपहरू डाउनलोड गर्नुहोस्:\",\n        \"p\": \"\\\"GetTranzport\\\" - सर्वव्यापी यात्रा (यात्रीहरूको लागि)\",\n        \"d\": \"\\\"GetTranzport\\\" - सर्वव्यापी चालक (चालकहरूको लागि)\"\n      },\n      \"6\": \"हाम्रो सामाजिक प्लेटफर्महरूमा जडान गर्नुहोस्\"\n    }\n  }\n}",
+  "footer": {
+    "s": {
+      "0": {
+        "t": "Core Services",
+        "i": [
+          "Airport Transfer",
+          "VIP Transfer",
+          "Long Distance Ride-Hire",
+          "City-to-City Ride-Hire",
+          "Airport Pick-Up & Drop-Off",
+          "Passenger Transfer",
+          "Item Delivery",
+          "Bus Rental"
+        ]
+      },
+      "1": {
+        "t": "Company",
+        "i": [
+          "About Us",
+          "Countries of operations",
+          "For Drivers",
+          "For business",
+          "For Agents"
+        ]
+      },
+      "2": {
+        "t": "Support",
+        "i": [
+          "Get Help",
+          "FAQS",
+          "Driver Manual",
+          "Passenger Manual"
+        ]
+      },
+      "3": {
+        "t": "Legal",
+        "i": [
+          "Privacy Policy",
+          "Operations Articles",
+          "Service Agreement",
+          "Terms & Conditions",
+          "Ride Cancellation & No-Show Policy with Guidelines"
+        ]
+      },
+      "4": {
+        "t": "Contact",
+        "i": [
+          "info@GetTranzport.com",
+          "support@GetTranzport.com",
+          "+1 812-365-1362 (Call & SMS only)",
+          "+1 431-334-2841 (WhatsApp chat only)"
+        ]
+      },
+      "5": {
+        "t": "Download our mobile apps:",
+        "p": "GetTranzport - Ubiquitous Ride (for passengers)",
+        "d": "GetTranzport - Ubiquitous Driver (for drivers)"
+      },
+      "6": "Connect with us on our social platforms"
+    }
+  },
   "get_offer_text": "अफरहरू प्राप्त गर्नुहोस्",
   "header_auth_title": "दर्ता गर्नुहोस्",
   "header_currency_title": "मुद्रा",
@@ -198,131 +258,131 @@
   "landing_page": {
     "hero": {
       "s": {
-        "h01": "Ride/Km",
-        "h02": "Ride/Hr",
-        "h03": "Delivery/Kg",
-        "h04": "Please select a valid service tab.",
-        "rft_01": "From",
-        "rt_02": "To",
-        "rfplt_03": "Address, airport, hotel",
-        "rpu_01": "Pick Up",
-        "irt_12": "Instant Ride",
-        "ret_02": "Ride ends",
-        "t1_0": "Add Return",
-        "ta_01": "Adult",
-        "tk_02": "Kids",
-        "tl_01": "Luggage",
-        "tk_001": "Infant carrier",
-        "tkd_001": "Up to 10 kg, 6 months",
-        "tk_002": "Convertible seat",
-        "tkd_002": "9-10 kg, 0-7 years",
-        "tk_003": "Booster seat",
-        "tkd_003": "22-36 kg, 6-12 years",
-        "gt__10": "Get Offers",
-        "gd__10": "Done",
-        "hr_01": "End at another location",
-        "hrw_01": "When to pick up",
-        "hrd_01": "for 1hour",
-        "hrd_02": "for 2hours",
-        "hrd_03": "for 3hours",
-        "hrd_04": "for 4hours",
-        "hrd_05": "for 5hours",
-        "dl_01": "Instant Delivery",
-        "dl_pt_01": "Package Type",
-        "dl_com_01": "Comment",
-        "dl_com_01_pl": "Select",
-        "dl_com_01_dp": "Please specify weight, dimensions and contents of your deliv...",
-        "dt_01": "Food",
-        "dt_02": "Groceries",
-        "dt_03": "Documents",
-        "dt_04": "Electronics",
-        "dt_05": "Clothing & Accessories",
-        "dt_06": "Medicines / Pharmacy",
-        "dt_07": "Fragile Items",
-        "dt_08": "Small Parcel",
-        "dt_09": "Medium Parcel",
-        "dt_10": "Large Parcel",
-        "dt_11": "Furniture / Bulky Item",
-        "dt_12": "Flowers & Gifts",
-        "dt_13": "Pet Supplies",
-        "dt_14": "Personal Items",
-        "dt_15": "Stationery / Office Supplies"
+        "h01": "सवारी/किमी",
+        "h02": "सवारी/घण्टा",
+        "h03": "डेलिभरी/किलोग्राम",
+        "h04": "कृपया मान्य सेवा ट्याब चयन गर्नुहोस्।",
+        "rft_01": "बाटो",
+        "rt_02": "तर्फ",
+        "rfplt_03": "ठेगाना, विमानस्थल, होटल",
+        "rpu_01": "पिक अप",
+        "irt_12": "तत्काल सवारी",
+        "ret_02": "सवारी समाप्त हुन्छ",
+        "t1_0": "फिर्ता थप्नुहोस्",
+        "ta_01": "वयस्क",
+        "tk_02": "बालबालिका",
+        "tl_01": "सामान",
+        "tk_001": "शिशु वाहक",
+        "tkd_001": "10 किलोग्रामसम्म, 6 महिना",
+        "tk_002": "परिवर्तनीय सीट",
+        "tkd_002": "9-10 किलोग्राम, 0-7 वर्ष",
+        "tk_003": "बूस्टर सीट",
+        "tkd_003": "22-36 किलोग्राम, 6-12 वर्ष",
+        "gt__10": "अफरहरू प्राप्त गर्नुहोस्",
+        "gd__10": "गर्नुहोस्",
+        "hr_01": "अर्को स्थानमा समाप्त गर्नुहोस्",
+        "hrw_01": "कहिले पिक अप गर्ने",
+        "hrd_01": "1 घण्टाको लागि",
+        "hrd_02": "2 घण्टाको लागि",
+        "hrd_03": "3 घण्टाको लागि",
+        "hrd_04": "4 घण्टाको लागि",
+        "hrd_05": "5 घण्टाको लागि",
+        "dl_01": "तत्काल डेलिभरी",
+        "dl_pt_01": "प्याकेज प्रकार",
+        "dl_com_01": "टिप्पणी",
+        "dl_com_01_pl": "चयन गर्नुहोस्",
+        "dl_com_01_dp": "कृपया तपाईंको डेलिभरीको तौल, आयाम र सामग्री निर्दिष्ट गर्नुहोस्...",
+        "dt_01": "खाना",
+        "dt_02": "खाद्य सामग्री",
+        "dt_03": "कागजातहरू",
+        "dt_04": "इलेक्ट्रोनिक्स",
+        "dt_05": "लुगाहरू र सामान",
+        "dt_06": "औषधिहरू / फार्मेसी",
+        "dt_07": "नाजुक वस्तुहरू",
+        "dt_08": "सानो पार्सल",
+        "dt_09": "मध्यम पार्सल",
+        "dt_10": "ठूलो पार्सल",
+        "dt_11": "फर्निचर / ठूलो वस्तु",
+        "dt_12": "फूल र उपहार",
+        "dt_13": "पाल्तु जनावरको सामान",
+        "dt_14": "व्यक्तिगत सामान",
+        "dt_15": "स्टेशनरी / कार्यालयका सामान"
       }
     },
     "w_1": {
       "s": {
-        "h01": "Travel Made Simple & Reliable",
-        "h06": "Why GetTranzport",
-        "p_01": "At GetTranzport.com, our mission is to redefine long-distance travel by making every journey easier, safer, and more transparent for both passengers and drivers. We operate in all cities and all countries of the world — speaking every language and transacting in every currency — to give you a reliable ride-hiring experience anywhere you go.",
-        "ct_1": "Reliable Every Time",
-        "cd_1": "We ensure timely pickups and smooth rides, so you never worry about delays or missed appointments.",
-        "ct_2": "Transparent Pricing",
-        "cd_2": "No hidden costs or surprise fees — get clear, upfront fares you can trust before you book.",
-        "ct_3": "Comfort & Choice",
-        "cd_3": "From economy cars to luxury vans, choose the ride that fits your style, group size, or occasion.",
-        "ct_4": "Safety First Always",
-        "cd_4": "All drivers are verified professionals, vehicles well-maintained, and your journey secured with strict safety standards."
+        "h01": "यात्रा सजिलो र विश्वसनीय बनाइन्छ",
+        "h06": "किन GetTranzport",
+        "p_01": "GetTranzport.com मा, हाम्रो मिशन लामो दूरीको यात्रालाई पुनः परिभाषित गर्नु हो जसले प्रत्येक यात्रा सजिलो, सुरक्षित र पारदर्शी बनाउँछ। हामी विश्वका सबै शहरहरू र सबै देशहरूमा सञ्चालन गर्छौं - प्रत्येक भाषामा कुरा गर्दै र प्रत्येक मुद्रामा लेनदेन गर्दै - तपाईंलाई जहाँ पनि जानुहोस् विश्वसनीय सवारी भाडामा अनुभव दिन।",
+        "ct_1": "हरेक पटक विश्वसनीय",
+        "cd_1": "हामी समयमै पिकअप र सहज सवारी सुनिश्चित गर्छौं, त्यसैले तपाईं कहिल्यै ढिलाइ वा छुटेका नियुक्तिहरूको बारेमा चिन्ता गर्नु पर्दैन।",
+        "ct_2": "पारदर्शी मूल्य निर्धारण",
+        "cd_2": "कुनै लुकेका लागतहरू वा आश्चर्यजनक शुल्कहरू छैनन् - तपाईंले बुक गर्नु अघि विश्वास गर्न सक्ने स्पष्ट, अग्रिम भाडा प्राप्त गर्नुहोस्।",
+        "ct_3": "सुविधा र विकल्प",
+        "cd_3": "आर्थिक कारहरूदेखि विलासी भ्यानहरूसम्म, तपाईंको शैली, समूहको आकार, वा अवसरमा उपयुक्त सवारी चयन गर्नुहोस्।",
+        "ct_4": "सधैं सुरक्षा पहिलो",
+        "cd_4": "सबै चालकहरू प्रमाणित पेशेवरहरू हुन्, सवारीका साधनहरू राम्रोसँग मर्मत गरिएका छन्, र तपाईंको यात्रा कडा सुरक्षा मानकहरूसँग सुरक्षित गरिएको छ।"
       }
     },
     "ov_2": {
       "s": {
-        "t_01": "Our fleet of vehicle types",
-        "v_01": "Economy",
-        "v_02": "Comfort",
-        "v_03": "Business",
-        "v_04": "Premium",
+        "t_01": "हाम्रो सवारीका प्रकारहरूको बेड़ा",
+        "v_01": "आर्थिक",
+        "v_02": "सुविधा",
+        "v_03": "व्यवसाय",
+        "v_04": "प्रीमियम",
         "v_05": "VIP",
         "v_06": "SUV",
-        "v_07": "Van",
-        "v_08": "Minibus",
-        "v_09": "Bus",
-        "v_10": "Delivery"
+        "v_07": "भ्यान",
+        "v_08": "मिनिबस",
+        "v_09": "बस",
+        "v_10": "डेलिभरी"
       }
     },
     "u_03": {
       "s": {
-        "h01": "Who uses GetTranzport",
-        "u_01": "As Carrier",
-        "ud_01": "A GetTranzport carrier is an independent transportation company or driver who partners with the GetTranzport.com online marketplace to offer their services for private transfers, long-distance trips, airport pick-up & drop-off services, and chauffeured rides. GetTranzport acts as an intermediary, connecting passengers with these carriers who provide a range of vehicles, from economy to premium classes of vehicles, and set their own prices. Passengers can view each carrier's profiles, driver's vehicle's photo, and driver's ratings before booking to find a suitable and safe ride according to his/her budget.",
-        "u_02": "As Driver",
-        "ud_02": "A GetTranzport driver is an independent contractor who uses the GetTranzport app to find and complete Passenger's transport requests, which are booked instantly or in advance. <br> Drivers can register through the app or website to receive ride requests, bid on them, and choose which ones to accept to maximize earnings on weekly basis. Drivers are responsible for their own vehicle maintenance and must adhere to GetTranzport's safety guidelines on professionalism and compliance to maintain their rating and avoid penalties.",
-        "u_03": "As Passenger",
-        "ud_03": "A GetTranzport passenger is a customer who uses the GetTranzport.com online marketplace to book private transfers, long-distance trips, airport pick-up & drop-off services, chauffeur-driven rides. <br> These passengers can book various services, such as airport transfers, city rides, or longer intercity journeys, and can view vehicle details, photos, and driver ratings before booking. The platform also allows for features like live location sharing & messaging with the driver and customer support.",
-        "u_04": "As Business Agent",
-        "ud_04": "A GetTranzport business agent is a term that can refer to a driver or transportation company that is partnered with GetTranzport.com, a global online marketplace for passenger trip transfers and chauffeured car rentals. <br> These agents act as the service providers, connecting with passengers through the platform to offer their vehicles and services for airport transfers, hourly car rentals, and other transportation needs. The platform connects them with passengers who can then book rides at competitive prices."
+        "h01": "GetTranzport को प्रयोग गर्ने को हो",
+        "u_01": "वाहकको रूपमा",
+        "ud_01": "GetTranzport वाहक भनेको एक स्वतन्त्र यातायात कम्पनी वा चालक हो जसले GetTranzport.com अनलाइन बजारसँग साझेदारी गरेर निजी ट्रान्सफर, लामो दूरीको यात्राहरू, विमानस्थल पिक-अप र ड्रप-अप सेवाहरू, र चफर गरिएको सवारीको लागि आफ्नो सेवाहरू प्रस्ताव गर्दछ। GetTranzport एक मध्यस्थको रूपमा कार्य गर्दछ, यात्रुहरूलाई यी वाहकहरूसँग जडान गर्दै जसले आर्थिकदेखि प्रिमियम वर्गका सवारीका साधनहरू प्रदान गर्छन्, र आफ्नै मूल्यहरू सेट गर्छन्। यात्रुहरूले बुकिंग गर्नु अघि प्रत्येक वाहकको प्रोफाइल, चालकको सवारीको फोटो, र चालकको रेटिङहरू हेर्न सक्छन् ताकि उनीहरूको बजेट अनुसार उपयुक्त र सुरक्षित सवारी फेला पार्न सकून्।",
+        "u_02": "चालकको रूपमा",
+        "ud_02": "GetTranzport चालक भनेको एक स्वतन्त्र ठेकेदार हो जसले GetTranzport एप प्रयोग गरेर यात्रुको यातायात अनुरोधहरू खोज्छ र पूरा गर्छ, जुन तुरुन्तै वा पूर्वमा बुक गरिन्छ। <br> चालकहरूले एप वा वेबसाइटमार्फत दर्ता गर्न सक्छन् र सवारीका अनुरोधहरू प्राप्त गर्न, तिनीहरूमा बोली लगाउन, र हप्तामा अधिकतम कमाई गर्न कुन स्वीकृत गर्ने छनोट गर्न सक्छन्। चालकहरूले आफ्नै सवारीको मर्मतको जिम्मेवारी लिन्छन् र आफ्नो रेटिङ कायम राख्न र दण्डबाट बच्नका लागि पेशेवरता र अनुपालनमा GetTranzport का सुरक्षा दिशानिर्देशहरू पालना गर्नुपर्छ।",
+        "u_03": "यात्रीको रूपमा",
+        "ud_03": "GetTranzport यात्री भनेको एक ग्राहक हो जसले GetTranzport.com अनलाइन बजारमा निजी ट्रान्सफर, लामो दूरीको यात्राहरू, विमानस्थल पिक-अप र ड्रप-अप सेवाहरू, चफर-चालित सवारी बुक गर्न प्रयोग गर्दछ। <br> यी यात्रुहरूले विमानस्थल ट्रान्सफर, शहरको सवारी, वा लामो अन्तर-शहर यात्राहरू जस्ता विभिन्न सेवाहरू बुक गर्न सक्छन्, र बुकिंग गर्नु अघि सवारीका विवरण, फोटोहरू, र चालकको रेटिङहरू हेर्न सक्छन्। प्लेटफर्मले चालक र ग्राहक समर्थनसँग सजीव स्थान साझेदारी र सन्देश जस्ता सुविधाहरूको लागि पनि अनुमति दिन्छ।",
+        "u_04": "व्यवसाय एजेन्टको रूपमा",
+        "ud_04": "GetTranzport व्यवसाय एजेन्ट भनेको एक चालक वा यातायात कम्पनीलाई जनाउने शब्द हो जसले GetTranzport.com सँग साझेदारी गरेको छ, यात्रु यात्रा ट्रान्सफर र चफर गरिएको कार भाडामा लिने विश्वव्यापी अनलाइन बजार। <br> यी एजेन्टहरूले सेवा प्रदायकको रूपमा कार्य गर्छन्, यात्रुहरूसँग जडान गर्दै प्लेटफर्ममार्फत आफ्ना सवारी र सेवाहरू विमानस्थल ट्रान्सफर, घण्टाको लागि कार भाडामा, र अन्य यातायात आवश्यकताहरूको लागि प्रस्ताव गर्न। प्लेटफर्मले तिनीहरूलाई प्रतिस्पर्धात्मक मूल्यमा सवारी बुक गर्न सक्ने यात्रुहरूसँग जडान गर्दछ।"
       }
     },
     "r_04": {
       "s": {
-        "t_01": "Enter your route and select car",
-        "t_02": "Complete booking form",
-        "t_03": "Meet your driver",
-        "td_01": "Enter all the required data in the search field and then choose the desired vehicle.",
-        "td_02": "Enter the details of the lead passenger, add extras if you wish. Proceed to payment and receive your voucher.",
-        "td_03": "You will receive your driver's details 6 hours prior to pickup and he will be waiting for you on-site with a Name Sign."
+        "t_01": "तपाईंको मार्ग प्रविष्ट गर्नुहोस् र कार चयन गर्नुहोस्",
+        "t_02": "बुकिंग फारम पूरा गर्नुहोस्",
+        "t_03": "तपाईंको चालकलाई भेट्नुहोस्",
+        "td_01": "खोजी क्षेत्रमा सबै आवश्यक डेटा प्रविष्ट गर्नुहोस् र त्यसपछि इच्छित सवारी चयन गर्नुहोस्।",
+        "td_02": "प्रमुख यात्रुको विवरण प्रविष्ट गर्नुहोस्, यदि चाहनुहुन्छ भने अतिरिक्त थप्नुहोस्। भुक्तानीमा जानुहोस् र तपाईंको भौचर प्राप्त गर्नुहोस्।",
+        "td_03": "तपाईंले पिक अप गर्न 6 घण्टा अघि तपाईंको चालकको विवरण प्राप्त गर्नुहुनेछ र उहाँले नामको संकेतसहित तपाईंलाई स्थलमा पर्खिरहेको हुनेछ।"
       }
     },
     "t_05": {
       "s": {
-        "t_h_t_01": "Stories From the Road",
-        "t_h_t_06": "Testimonies"
+        "t_h_t_01": "सडकका कथाहरू",
+        "t_h_t_06": "गवाही"
       }
     },
     "f_06": {
       "s": {
-        "h06": "common questions",
-        "h01": "Frequently asked questions",
-        "hp1": "Help desk",
-        "lv1": "LIVE CHAT",
-        "lv_d1": "Contact with customer services.",
-        "q_01": "How do I book a transfer?",
-        "a_01": "Simply enter your pickup and drop-off details, select your vehicle type, review the fare, and confirm your booking in minutes.",
-        "q_02": "Are prices fixed or subject to change?",
-        "a_02": "All prices shown are upfront and fixed. There are no hidden charges — what you see is what you pay.",
-        "q_03": "Can I modify or cancel my booking?",
-        "a_03": "Yes. You can easily modify or cancel a booking through your account dashboard. Cancellation policies may vary by trip type.",
-        "q_04": "How are drivers selected?",
-        "a_04": "All drivers are verified professionals with valid licenses and well-maintained vehicles to ensure safety, reliability, and comfort."
+        "h06": "सामान्य प्रश्नहरू",
+        "h01": "बारम्बार सोधिने प्रश्नहरू",
+        "hp1": "सहायता डेस्क",
+        "lv1": "प्रत्यक्ष च्याट",
+        "lv_d1": "ग्राहक सेवासँग सम्पर्क गर्नुहोस्।",
+        "q_01": "म कसरी ट्रान्सफर बुक गर्न सक्छु?",
+        "a_01": "सिर्फ तपाईंको पिकअप र ड्रप-अप विवरणहरू प्रविष्ट गर्नुहोस्, तपाईंको सवारीको प्रकार चयन गर्नुहोस्, भाडा समीक्षा गर्नुहोस्, र केही मिनेटमा तपाईंको बुकिंग पुष्टि गर्नुहोस्।",
+        "q_02": "के मूल्यहरू निश्चित छन् वा परिवर्तन हुन सक्छ?",
+        "a_02": "सबै देखाइएका मूल्यहरू अग्रिम र निश्चित छन्। कुनै लुकेका शुल्कहरू छैनन् - तपाईंले देखेको कुरा नै तपाईंले तिर्नु पर्ने हो।",
+        "q_03": "के म मेरो बुकिंगलाई संशोधन वा रद्द गर्न सक्छु?",
+        "a_03": "हो। तपाईं आफ्नो खाता ड्यासबोर्डमार्फत सजिलैसँग बुकिंगलाई संशोधन वा रद्द गर्न सक्नुहुन्छ। रद्द गर्ने नीतिहरू यात्रा प्रकार अनुसार भिन्न हुन सक्छ।",
+        "q_04": "चालकहरू कसरी चयन गरिन्छन्?",
+        "a_04": "सबै चालकहरू प्रमाणित पेशेवरहरू हुन् जससँग मान्य लाइसेन्स र राम्रोसँग मर्मत गरिएका सवारीका साधनहरू छन् जसले सुरक्षा, विश्वसनीयता, र सुविधालाई सुनिश्चित गर्दछ।"
       }
     }
   },
@@ -373,111 +433,111 @@
   "operation": {
     "des_01": {
       "s": {
-        "ht_1": "Explore",
-        "ht_2": "Where We",
-        "ht_3": "Serve You Best",
-        "p_0": "Check popular routes, fares & travel times — discover your",
-        "p_1": "next seamless transfer experience.",
-        "ga_1": "Get The App",
-        "oa_1": "or",
-        "su_2": "Sign up",
-        "wt_01": "Why GetTranzport",
-        "wp_01": "Our Extensive Coverage",
-        "dis_01": "DISCLAIMER:",
-        "dis_c_02": "GetTranzport, together with its mobile app, operates as a booking platform that connects passengers with independent transport service providers. All transportation services are delivered directly by these providers to clients and are independent of the GetTranzport platform. GetTranzport does not control or dictate the terms and conditions under which transport services are offered. Our role is solely that of an intermediary — facilitating the booking process, not delivering the transport services themselves.",
-        "q_01": "How often do I get paid?",
-        "a_01": "Payments are processed weekly (or more often, depending on region) once your earnings reach a minimum threshold.",
-        "q_02": "Is there a loyalty or bonus plan?",
-        "a_02": "Yes — agents who reach performance milestones unlock higher commission rates and bonuses.",
-        "q_03": "Can I promote multiple vehicle types?",
-        "a_03": "Absolutely. You can refer rides across all vehicle classes available in your region.",
-        "q_04": "What support do I get?",
-        "a_04": "You’ll have access to multilingual support, training resources, and a dedicated partner manager."
+        "ht_1": "अन्वेषण गर्नुहोस्",
+        "ht_2": "हामी कहाँ",
+        "ht_3": "तपाईंलाई उत्कृष्ट सेवा दिन्छौं",
+        "p_0": "प्रसिद्ध मार्गहरू, भाडा र यात्रा समय जाँच गर्नुहोस् — तपाईंको खोजी गर्नुहोस्",
+        "p_1": "अगिल्लो सहज स्थानान्तरण अनुभव।",
+        "ga_1": "एप प्राप्त गर्नुहोस्",
+        "oa_1": "वा",
+        "su_2": "साइन अप गर्नुहोस्",
+        "wt_01": "किन GetTranzport",
+        "wp_01": "हाम्रो व्यापक कवरेज",
+        "dis_01": "अस्वीकृति:",
+        "dis_c_02": "GetTranzport, यसको मोबाइल एपको साथ, स्वतन्त्र यातायात सेवा प्रदायकहरूसँग यात्रुहरूलाई जडान गर्ने बुकिंग प्लेटफर्मको रूपमा सञ्चालन गर्दछ। सबै यातायात सेवाहरू यी प्रदायकहरूले ग्राहकहरूलाई प्रत्यक्ष रूपमा प्रदान गरिन्छ र GetTranzport प्लेटफर्मको स्वतन्त्र छन्। GetTranzport ले यातायात सेवाहरूको प्रस्ताव गरिने शर्तहरू र अवस्थाहरूलाई नियन्त्रण गर्दैन वा निर्धारण गर्दैन। हाम्रो भूमिका केवल एक मध्यस्थको हो — बुकिंग प्रक्रियालाई सहज बनाउने, स्वयं यातायात सेवाहरू प्रदान नगर्ने।",
+        "q_01": "मलाई कति पटक तलब दिइन्छ?",
+        "a_01": "तपाईंको आम्दानी न्यूनतम थ्रेसहोल्डमा पुग्नासाथ तलब हप्तामा (वा क्षेत्र अनुसार बढी पटक) प्रशोधन गरिन्छ।",
+        "q_02": "के त्यहाँ कुनै निष्ठा वा बोनस योजना छ?",
+        "a_02": "हो — प्रदर्शन माइलस्टोनमा पुग्ने एजेन्टहरूले उच्च कमीशन दर र बोनस अनलक गर्छन्।",
+        "q_03": "के म धेरै प्रकारका सवारी साधनहरू प्रवर्द्धन गर्न सक्छु?",
+        "a_03": "पक्कै पनि। तपाईं आफ्नो क्षेत्रका सबै सवारी वर्गहरूमा सवारीहरू सन्दर्भ गर्न सक्नुहुन्छ।",
+        "q_04": "मलाई कस्तो समर्थन प्राप्त हुन्छ?",
+        "a_04": "तपाईंलाई बहुभाषी समर्थन, तालिम स्रोतहरू, र एक समर्पित साझेदार प्रबन्धकको पहुँच हुनेछ।"
       }
     }
   },
   "others": {
     "c_01n": {
       "s": {
-        "t": "GetTranzport is now operational on the web. Passengers can book rides and drivers can register while our apps await final approval.",
-        "ucl_01": "Use Current Location"
+        "t": "GetTranzport अब वेबमा सञ्चालनमा छ। यात्रुहरूले सवारी बुक गर्न सक्छन् र चालकहरूले हाम्रो अनुप्रयोगहरूको अन्तिम स्वीकृतिको पर्खाइमा दर्ता गर्न सक्छन्।",
+        "ucl_01": "हालको स्थान प्रयोग गर्नुहोस्"
       }
     },
     "ci_01": {
       "s": {
-        "t": "Using this site you accept our",
-        "cp_0": "Cookies Policy",
-        "ct_1": "Contact"
+        "t": "यस साइटको प्रयोग गर्दा तपाईं हाम्रो",
+        "cp_0": "कुकी नीति",
+        "ct_1": "सम्पर्क"
       }
     },
     "i_n0": {
       "s": {
-        "t_0": "Airport Transfer",
-        "td_0": "GetTranzport.com provides seamless airport transportation across the world. Our service ensures smooth, stress-free movement between airports and destinations with real-time flight monitoring, experienced drivers, and fully transparent pricing.",
+        "t_0": "विमानस्थल स्थानान्तरण",
+        "td_0": "GetTranzport.com ले विश्वभर सहज विमानस्थल यातायात प्रदान गर्दछ। हाम्रो सेवा विमानस्थल र गन्तव्यहरू बीचको सुचारु, तनावमुक्त गतिशीलता सुनिश्चित गर्दछ, वास्तविक-समयको उडान अनुगमन, अनुभवी चालकहरू, र पूर्ण रूपमा पारदर्शी मूल्य निर्धारण।",
         "td_f0": [
-          "Real-time flight tracking",
-          "On-time pickup and drop-off",
-          "Professional, airport-trained drivers",
-          "Upfront pricing with no hidden fees",
-          "Suitable for international travelers."
+          "वास्तविक-समयको उडान ट्र्याकिङ",
+          "समयमै उठाउने र छोड्ने",
+          "व्यावसायिक, विमानस्थल-प्रशिक्षित चालकहरू",
+          "लुकेका शुल्क बिना अग्रिम मूल्य निर्धारण",
+          "अन्तर्राष्ट्रिय यात्रुहरूको लागि उपयुक्त।"
         ],
-        "t_1": "VIP Transfer",
-        "td_1": "Our VIP Transfer service offers premium, private, and luxury mobility for executives, celebrities, diplomats, and high-profile individuals.",
+        "t_1": "VIP स्थानान्तरण",
+        "td_1": "हाम्रो VIP स्थानान्तरण सेवाले कार्यकारी, सेलिब्रिटी, कूटनीतिज्ञ, र उच्च-प्रोफाइल व्यक्तिहरूका लागि प्रिमियम, निजी, र लक्जरी गतिशीलता प्रदान गर्दछ।",
         "td_f1": [
-          "Luxury vehicles (Premium sedans, SUVs, executive cars)",
-          "Discreet, professional drivers",
-          "Priority handling and swift movement",
-          "Comfortable and secure travel",
-          "Ideal for corporate events, business travel, and high-status guests."
+          "लक्जरी सवारी साधन (प्रिमियम सेडान, SUV, कार्यकारी कारहरू)",
+          "गोप्य, व्यावसायिक चालकहरू",
+          "प्राथमिकता ह्यान्डलिङ र छिटो गतिशीलता",
+          "आरामदायी र सुरक्षित यात्रा",
+          "कर्पोरेट घटनाहरू, व्यवसाय यात्रा, र उच्च-स्थिति पाहुनाहरूका लागि उपयुक्त।"
         ],
-        "t_2": "Long-Distance Ride-Hire",
-        "td_2": "Designed for intercity, interstate, and cross-country travel. Passengers choose from multiple driver offers, allowing personalized comfort and transparent long-distance pricing.",
+        "t_2": "दूर-दूरी सवारी-भाडा",
+        "td_2": "शहर-देखि-शहर, राज्य-देखि-राज्य, र देश-देखि-देशको यात्राको लागि डिजाइन गरिएको। यात्रुहरूले धेरै चालकको प्रस्तावहरूबाट चयन गर्न सक्छन्, जसले व्यक्तिगत आराम र पारदर्शी दूर-दूरी मूल्य निर्धारणको अनुमति दिन्छ।",
         "td_f2": [
-          "Transparent driver-submitted fares",
-          "Comfortable vehicles suitable for long trips",
-          "Freedom to choose preferred driver and price",
-          "Ideal for business, relocation, or personal long-distance journeys."
+          "पारदर्शी चालक-प्रस्तावित भाडा",
+          "दूर यात्राको लागि उपयुक्त आरामदायी सवारी साधन",
+          "पसन्दको चालक र मूल्य चयन गर्ने स्वतन्त्रता",
+          "व्यवसाय, स्थानान्तरण, वा व्यक्तिगत दूर-दूरी यात्राहरूका लागि उपयुक्त।"
         ],
-        "t_3": "City-to-City Ride-Hire",
-        "td_3": "Reliable transportation between cities within the same country. This service gives passengers flexibility, comfort, and full control over travel schedule—unlike fixed bus or flight times.",
+        "t_3": "शहर-देखि-शहर सवारी-भाडा",
+        "td_3": "एकै देशका शहरहरू बीच विश्वसनीय यातायात। यो सेवाले यात्रुहरूलाई लचिलोता, आराम, र यात्रा तालिकामा पूर्ण नियन्त्रण दिन्छ—फिक्स गरिएको बस वा उडानको समयको विपरीत।",
         "td_f3": [
-          "Work and business travel",
-          "Visiting family or friends",
-          "Medical appointments",
-          "Shopping trips."
+          "काम र व्यवसाय यात्रा",
+          "परिवार वा साथीहरूलाई भेट्न",
+          "चिकित्सा नियुक्तिहरू",
+          "खरीदारीका यात्रा।"
         ],
-        "t_4": "Airport Pick-Up & Drop-Off",
-        "td_4": "Door-to-door airport mobility service guaranteeing timely arrival and ease of movement. Drivers pick passengers from any location and drop them directly at their departure terminal.",
+        "t_4": "विमानस्थल उठाउने र छोड्ने",
+        "td_4": "समयमै आगमन र गतिशीलताको सहजता सुनिश्चित गर्ने ढोका-देखि-ढोकाको विमानस्थल गतिशीलता सेवा। चालकहरूले यात्रुहरूलाई कुनै पनि स्थानबाट उठाउँछन् र उनीहरूलाई सीधा प्रस्थान टर्मिनलमा छोड्छन्।",
         "td_f4": [
-          "Immediate pickup from home, hotel, or office",
-          "Direct terminal drop-off",
-          "Real-time driver tracking",
-          "Multiple vehicle options for individuals and groups."
+          "घर, होटल, वा कार्यालयबाट तत्काल उठाउने",
+          "प्रत्यक्ष टर्मिनल छोड्ने",
+          "वास्तविक-समय चालक ट्र्याकिङ",
+          "व्यक्तिगत र समूहका लागि धेरै सवारी साधन विकल्प।"
         ],
-        "t_5": "Passenger Transfer",
-        "td_5": "Our general passenger mobility service for everyday transport needs or special private trips. Highly flexible and suitable for short, medium, or long-distance travel.",
+        "t_5": "यात्री स्थानान्तरण",
+        "td_5": "हाम्रो सामान्य यात्री गतिशीलता सेवा दैनिक यातायात आवश्यकताहरू वा विशेष निजी यात्राहरूका लागि। अत्यधिक लचिलो र छोटो, मध्यम, वा दूर-दूरीको यात्राका लागि उपयुक्त।",
         "td_f5": [
-          "Vetted professional drivers",
-          "Multiple vehicle categories",
-          "Safe and reliable point-to-point travel",
-          "Ideal for personal, family, or corporate use"
+          "परीक्षण गरिएका व्यावसायिक चालकहरू",
+          "धेरै सवारी साधन श्रेणीहरू",
+          "सुरक्षित र विश्वसनीय बिन्दु-देखि-बिन्दु यात्रा",
+          "व्यक्तिगत, परिवार, वा कर्पोरेट प्रयोगका लागि उपयुक्त"
         ],
-        "t_6": "Item Delivery",
-        "td_6": "Secure transportation of parcels, documents, fragile goods, personal items, and business materials. Suitable for both short and long-distance delivery.",
+        "t_6": "वस्तु डेलिभरी",
+        "td_6": "पार्सल, कागजात, नाजुक सामान, व्यक्तिगत वस्तुहरू, र व्यवसाय सामग्रीहरूको सुरक्षित यातायात। छोटो र दूर-दूरीको डेलिभरीका लागि उपयुक्त।",
         "td_f6": [
-          "Secure and safe handling",
-          "Real-time tracking",
-          "Fast door-to-door delivery",
-          "Ideal for urgent or same-day transport"
+          "सुरक्षित र सुरक्षित ह्यान्डलिङ",
+          "वास्तविक-समय ट्र्याकिङ",
+          "छिटो ढोका-देखि-ढोकाको डेलिभरी",
+          "तत्काल वा सोही दिनको यातायातका लागि उपयुक्त"
         ],
-        "t_7": "Bus Rental",
-        "td_7": "Large-capacity transportation service for events, tours, schools, weddings, and corporate gatherings. Available in multiple seating capacities depending on region.",
+        "t_7": "बस भाडामा",
+        "td_7": "घटनाहरू, भ्रमणहरू, विद्यालयहरू, विवाहहरू, र कर्पोरेट जमघटहरूको लागि ठूलो क्षमताको यातायात सेवा। क्षेत्र अनुसार धेरै सीट क्षमतामा उपलब्ध।",
         "td_f7": [
-          "Tourist groups",
-          "Event attendees",
-          "Corporate teams",
-          "School outings",
-          "Large families"
+          "पर्यटक समूहहरू",
+          "घटनाका सहभागीहरू",
+          "कर्पोरेट टोलीहरू",
+          "विद्यालयको भ्रमणहरू",
+          "ठूलो परिवारहरू"
         ]
       }
     }

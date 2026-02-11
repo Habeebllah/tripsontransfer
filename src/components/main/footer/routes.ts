@@ -1,17 +1,7 @@
 import { FooterSchema } from "@/types/translation";
-import { TFunction } from "i18next";
 
-export const getFooterLinks = (t: TFunction) => {
-  const rawFooter = t("footer", { returnObjects: false });
-
-  // If i18next isn't ready, it returns "footer".
-  // If it is ready, it's returning that big JSON string.
-  if (!rawFooter || rawFooter === "footer") return [];
-
+export const getFooterLinks = (data: FooterSchema) => {
   try {
-    const parsed = JSON.parse(rawFooter);
-    const data = parsed.s as FooterSchema;
-
     const URLS = [
       [
         "?query=airport_transfer",

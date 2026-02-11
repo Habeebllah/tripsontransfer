@@ -2,84 +2,84 @@
   "about": {
     "ab_01": {
       "s": {
-        "h1": "About us",
-        "p_0": "GetTranzport.com is a world-wide long-distance ride-hiring and intercity mobility platform created to transform the global transportation landscape. Registered on August 20, 2024, GetTranzport.com was founded by Mr. Adewale Raheem with a clear mission to end the era of transportation companies dictating unfair fare prices to passengers.",
-        "p_1": "The platform introduces a revolutionary model where professional drivers set their own fare prices, and passengers instantly receive multiple quotes to choose from. This transparent pricing method is known as a private-sector-driven marketplace, where GetTranzport.com acts purely as an intermediary, ensuring fairness and balance without interfering in fare decisions.",
-        "mi_t": "Mission",
-        "mi_d": "To make long-distance travel fair, affordable, transparent, and globally accessible by giving passengers the power to choose their preferred ride prices and service providers.",
-        "vi_t": "Vision",
-        "vi_d": "To become the world’s leading long-distance ride-hiring marketplace—operating across all cities, languages, and currencies—connecting people to safe, professional, and reliable transport anywhere on Earth.",
-        "t_0w": "Why we exist",
-        "t_0d": "The platform was created to address global concerns about unfair and inflated transportation fares. Public complaints from passengers demanding transparency inspired the creation of GetTranzport.com. By enabling drivers to set competitive rates, passengers enjoy freedom of choice and an open, balanced marketplace.",
-        "w_h1": "What we offer",
+        "h1": "Oor ons",
+        "p_0": "GetTranzport.com is 'n wêreldwye langafstand rit-huur en interstad mobiliteitsplatform wat geskep is om die globale vervoerslandskap te transformeer. Geregistreer op 20 Augustus 2024, is GetTranzport.com gestig deur mnr. Adewale Raheem met 'n duidelike missie om die era van vervoersmaatskappye wat onregverdig tariewe aan passasiers dikteer, te beëindig.",
+        "p_1": "Die platform stel 'n revolusionêre model bekend waar professionele bestuurders hul eie tariewe stel, en passasiers onmiddellik verskeie kwotasies ontvang om van te kies. Hierdie deursigtige prysmetode staan bekend as 'n private-sektor-gedrewe mark, waar GetTranzport.com slegs as 'n tussenganger optree, wat billikheid en balans verseker sonder om in tariefbesluite in te meng.",
+        "mi_t": "Missie",
+        "mi_d": "Om langafstand reis billik, bekostigbaar, deursigtig en wêreldwyd toeganklik te maak deur passasiers die mag te gee om hul voorkeur ritpryse en diensverskaffers te kies.",
+        "vi_t": "Visie",
+        "vi_d": "Om die wêreld se toonaangewende langafstand rit-huur mark te word—wat in alle stede, tale en geldeenhede bedryf word—en mense te verbind met veilige, professionele en betroubare vervoer oral op aarde.",
+        "t_0w": "Waarom ons bestaan",
+        "t_0d": "Die platform is geskep om globale bekommernisse oor onregverdig en opgeblase vervoertariewe aan te spreek. Publieke klagtes van passasiers wat deursigtigheid eis, het die skepping van GetTranzport.com geïnspireer. Deur bestuurders in staat te stel om mededingende tariewe te stel, geniet passasiers vryheid van keuse en 'n oop, gebalanseerde mark.",
+        "w_h1": "Wat ons bied",
         "wo": [
           {
-            "t": "Instant-Response Ride-Hiring",
-            "d": "Immediate driver offers for urgent trips."
+            "t": "Onmiddellike Antwoord Rit-Huur",
+            "d": "Onmiddellike bestuurder aanbiedinge vir dringende reise."
           },
           {
-            "t": "Multiple Fare Quotes",
-            "d": "Passengers choose the best price offered by drivers."
+            "t": "Meervoudige Tarief Kwotasies",
+            "d": "Passasiers kies die beste prys wat deur bestuurders aangebied word."
           },
           {
-            "t": "Worldwide Operations",
-            "d": "Available in all cities, languages, and currencies."
+            "t": "Wêreldwye Bedrywighede",
+            "d": "Beskikbaar in alle stede, tale en geldeenhede."
           },
           {
-            "t": "Long-Distance & Intercity Rides",
-            "d": "City-to-city and cross-regional travel."
+            "t": "Langafstand & Interstad Ritte",
+            "d": "Stad-tot-stad en kruisregionale reise."
           },
           {
-            "t": "Airport Transfers",
-            "d": "Reliable pickup and drop-off worldwide."
+            "t": "Lughawe Oordragte",
+            "d": "Betroubare afhaal en aflewering wêreldwyd."
           },
           {
-            "t": "Chauffeur & Executive Services",
-            "d": "Corporate-level and VIP transportation."
+            "t": "Chauffeur & Uitvoerende Dienste",
+            "d": "Korporatiewe vlak en VIP vervoer."
           },
           {
-            "t": "Shared Rides",
-            "d": "Cost-effective options through ride-sharing."
+            "t": "Gedeelde Ritte",
+            "d": "Kostedoeltreffende opsies deur ritdeling."
           },
           {
-            "t": "Delivery & Light Cargo Transport",
-            "d": "For approved goods."
+            "t": "Aflewering & Ligte Laadvervoer",
+            "d": "Vir goedere wat goedgekeur is."
           }
         ],
         "oo": [
           {
-            "t": "Core values",
+            "t": "Kernwaardes",
             "l": [
-              "Transparency",
-              "Fairness",
-              "Innovation",
-              "Global Access",
-              "Safety",
-              "Professionalism",
-              "Empowerment"
+              "Deursigtigheid",
+              "Billikheid",
+              "Innovasie",
+              "Globale Toegang",
+              "Veiligheid",
+              "Professionaliteit",
+              "Bemagtiging"
             ]
           },
           {
-            "t": "Who we serve",
+            "t": "Wie ons dien",
             "l": [
-              "Long-distance travelers",
-              "Intercity commuters",
-              "Students",
-              "Business professionals",
+              "Langafstand reisigers",
+              "Interstad pendelaars",
+              "Studente",
+              "Sakeprofessionals",
               "Families",
-              "Tourists",
-              "Budget-conscious riders",
-              "Emergency travelers",
-              "Drivers seeking fair earning opportunities"
+              "Toeriste",
+              "Begrotingsbewuste ryers",
+              "Noodreisigers",
+              "Bestuurders wat billike verdiengeleenthede soek"
             ]
           },
           {
-            "t": "Global advantage",
-            "d": "GetTranzport.com operates in all cities of every country, supports every major global language, and transacts in all currencies. This makes the platform universally accessible and adaptable to passengers and drivers around the world."
+            "t": "Globale voordeel",
+            "d": "GetTranzport.com bedryf in alle stede van elke land, ondersteun elke groot globale taal, en transaksies in alle geldeenhede. Dit maak die platform universeel toeganklik en aanpasbaar vir passasiers en bestuurders regoor die wêreld."
           },
           {
-            "t": "A NEW ERA OF LONG-DISTANCE MOBILITY",
-            "d": "GetTranzport.com is redefining transportation with fairness, innovation, and customer choice at its core. Your journey, your driver, your price — worldwide."
+            "t": "'N Nuwe Era van Langafstand Mobiliteit",
+            "d": "GetTranzport.com herdefinieer vervoer met billikheid, innovasie en kliëntkeuse as sy kern. Jou reis, jou bestuurder, jou prys — wêreldwyd."
           }
         ]
       }
@@ -89,27 +89,27 @@
   "agent": {
     "a_0": {
       "s": {
-        "t": "Earn More with GetTranzport Agents",
-        "d_01": "Partner with us — get up to 70% commission, full support,",
-        "d_02": "and fast payouts across global markets.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "Verdien Meer met GetTranzport Agente",
+        "d_01": "Werk saam met ons — kry tot 70% kommissie, volle ondersteuning,",
+        "d_02": "en vinnige betalings oor globale markte.",
+        "w_t0": "Waarom GetTranzport",
+        "w_t1": "Waarom Werk saam met Ons",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "Gepersonaliseerde Reis & Fakturering",
+            "d": "Kry tariewe en fakturering ontwerp vir jou organisasie se behoeftes — duidelike fakturering, buigsame betalingsvoorwaardes."
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "Skaal met Gemak",
+            "d": "Of dit enkel-dag geleenthede of voortdurende vervoer vir personeel & kliënte is, ons het die kapasiteit en netwerk wêreldwyd."
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "Betroubare & Premium Diens",
+            "d": "Handhaaf hoë standaarde: geverifieerde voertuie, professionele bestuurders, en diens wat konsekwent is met jou handelsmerk se reputasie."
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "Toegewyd Ondersteuning & Tegnologie",
+            "d": "Van rekeningbestuur tot regstreekse ritopsporing en verslagdoening gereedskap — bestuur jou oordragte doeltreffend en deursigtig."
           }
         ]
       }
@@ -122,35 +122,35 @@
   "business": {
     "b_0": {
       "s": {
-        "t": "Seamless Transport Solutions for Your Business",
-        "d_01": "Corporate travel simplified — reliable transfers, custom",
-        "d_02": "pricing, and dedicated support.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "Naadlose Vervoersoplossings vir Jou Besigheid",
+        "d_01": "Korporatiewe reis vereenvoudig — betroubare oordragte, pasgemaakte",
+        "d_02": "pryse, en toegewyde ondersteuning.",
+        "w_t0": "Waarom GetTranzport",
+        "w_t1": "Waarom Saamwerk met Ons",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "Pasgemaakte Reis & Fakturering",
+            "d": "Kry tariewe en fakturering ontwerp vir jou organisasie se behoeftes — duidelike fakturering, buigsame betalingsvoorwaardes."
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "Skaal met Gemak",
+            "d": "Of dit enkel-dag geleenthede of voortdurende vervoer vir personeel & kliënte is, ons het die kapasiteit en netwerk wêreldwyd."
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "Betroubare & Premium Diens",
+            "d": "Handhaaf hoë standaarde: geverifieerde voertuie, professionele bestuurders, en diens wat konsekwent is met jou handelsmerk se reputasie."
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "Toegewyd Ondersteuning & Tegnologie",
+            "d": "Van rekeningbestuur tot regstreekse ritopsporing en verslagdoening gereedskap — bestuur jou oordragte doeltreffend en deursigtig."
           }
         ],
-        "q_01": "Can I set up payments on invoice?",
-        "a_01": "Yes — for approved business partners, we offer monthly invoicing or scheduled billing as needed.",
-        "q_02": "What if I need multiple transfers at once?",
-        "a_02": "We support bulk bookings and recurring reservations, ideal for corporate shuttles, events, or airport transfers.",
-        "q_03": "Are there volume discounts or special rates?",
-        "a_03": "Absolutely — the more you travel, the better the pricing. Custom rates are possible based on partnership scale."
+        "q_01": "Kan ek betalings op faktuur opstel?",
+        "a_01": "Ja — vir goedgekeurde besigheidsvennote bied ons maandelikse fakturering of geskeduleerde fakturering soos nodig.",
+        "q_02": "Wat as ek verskeie oordragte gelyktydig nodig het?",
+        "a_02": "Ons ondersteun groot besprekings en herhalende besprekings, ideaal vir korporatiewe pendeldienste, geleenthede, of lughawe oordragte.",
+        "q_03": "Is daar volume afslag of spesiale tariewe?",
+        "a_03": "Absoluut — hoe meer jy reis, hoe beter is die pryse. Pasgemaakte tariewe is moontlik gebaseer op vennootskap skaal."
       }
     }
   },
@@ -158,33 +158,93 @@
   "driver": {
     "d_0": {
       "s": {
-        "t": "Drive with GetTranzport. Maximize Your Earnings.",
-        "d_01": "Join our partner network, get bookings in your area, and",
-        "d_02": "create your own flexible schedule - all with no hidden fees.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "Ry met GetTranzport. Maximiseer jou verdienste.",
+        "d_01": "Sluit aan by ons vennootnetwerk, kry besprekings in jou area, en",
+        "d_02": "skep jou eie buigsame skedule - alles sonder versteekte fooie.",
+        "w_t0": "Waarom GetTranzport",
+        "w_t1": "Waarom vennoot met ons",
         "f": [
           {
-            "t": "Choose Your Hours",
-            "d": "Work when it suits you—day, night, weekends. Accept rides that match your own routine without minimum or maximum limits."
+            "t": "Kies jou ure",
+            "d": "Werk wanneer dit jou pas—dag, nag, naweke. Aanvaar ritte wat by jou eie roetine pas sonder minimum of maksimum beperkings."
           },
           {
-            "t": "Transparent & Fair Pay",
-            "d": "We guarantee clear rates—what you see is what you earn. No surprises or phantom deductions."
+            "t": "Deursigtige & Regverdige Betaling",
+            "d": "Ons waarborg duidelike tariewe—wat jy sien is wat jy verdien. Geen verrassings of spookaftrekkings."
           },
           {
-            "t": "More Rides, More Income",
-            "d": "Tap into our growing user base. Receive ride requests automatically in your preferred geofenced area."
+            "t": "Meer Ritte, Meer Inkomste",
+            "d": "Trek voordeel uit ons groeiende gebruikersbasis. Ontvang ritversoeke outomaties in jou verkiesde geofensde area."
           },
           {
-            "t": "Tools & Support You Can Trust",
-            "d": "Access real-time trip tracking, driver ratings, local support, and a dashboard that makes managing rides easy."
+            "t": "Gereedskap & Ondersteuning Wat Jy Kan Vertrou",
+            "d": "Toegang tot regstreekse ritopsporing, bestuurdergraderings, plaaslike ondersteuning, en 'n paneelbord wat die bestuur van ritte maklik maak."
           }
         ]
       }
     }
   },
-  "footer": "{\n  \"footer\": {\n    \"s\": {\n      \"0\": {\n        \"t\": \"Kern Dienste\",\n        \"i\": [\n          \"Lughawe Oordrag\",\n          \"VIP Oordrag\",\n          \"Langafstand Rit-Huur\",\n          \"Stad-tot-Stad Rit-Huur\",\n          \"Lughawe Afhaal & Aflewering\",\n          \"Passasier Oordrag\",\n          \"Item Aflewering\",\n          \"Bus Huur\"\n        ]\n      },\n      \"1\": {\n        \"t\": \"Maatskappy\",\n        \"i\": [\n          \"Oor Ons\",\n          \"Lande van werking\",\n          \"Vir Bestuurders\",\n          \"Vir besigheid\",\n          \"Vir Agente\"\n        ]\n      },\n      \"2\": {\n        \"t\": \"Ondersteuning\",\n        \"i\": [\"Kry Hulp\", \"FAQS\", \"Bestuurder Handleiding\", \"Passasier Handleiding\"]\n      },\n      \"3\": {\n        \"t\": \"Regshulp\",\n        \"i\": [\n          \"Privaatheidsbeleid\",\n          \"Operasionele Artikels\",\n          \"Diensooreenkoms\",\n          \"Voorwaardes & Voorwaardes\",\n          \"Rit Kansellasie & Geen Vertoning Beleid met Riglyne\"\n        ]\n      },\n      \"4\": {\n        \"t\": \"Kontak\",\n        \"i\": [\n          \"info@GetTranzport.com\",\n          \"support@GetTranzport.com\",\n          \"+1 812-365-1362 (Bel & SMS net)\",\n          \"+1 431-334-2841 (WhatsApp klets net)\"\n        ]\n      },\n      \"5\": {\n        \"t\": \"Laai ons mobiele programme af:\",\n        \"p\": \"\\\"GetTranzport\\\" - Ubiquitous Rit (vir passasiers)\",\n        \"d\": \"\\\"GetTranzport\\\" - Ubiquitous Bestuurder (vir bestuurders)\"\n      },\n      \"6\": \"Verbind met ons op ons sosiale platforms\"\n    }\n  }\n}",
+  "footer": {
+    "s": {
+      "0": {
+        "t": "Core Services",
+        "i": [
+          "Airport Transfer",
+          "VIP Transfer",
+          "Long Distance Ride-Hire",
+          "City-to-City Ride-Hire",
+          "Airport Pick-Up & Drop-Off",
+          "Passenger Transfer",
+          "Item Delivery",
+          "Bus Rental"
+        ]
+      },
+      "1": {
+        "t": "Company",
+        "i": [
+          "About Us",
+          "Countries of operations",
+          "For Drivers",
+          "For business",
+          "For Agents"
+        ]
+      },
+      "2": {
+        "t": "Support",
+        "i": [
+          "Get Help",
+          "FAQS",
+          "Driver Manual",
+          "Passenger Manual"
+        ]
+      },
+      "3": {
+        "t": "Legal",
+        "i": [
+          "Privacy Policy",
+          "Operations Articles",
+          "Service Agreement",
+          "Terms & Conditions",
+          "Ride Cancellation & No-Show Policy with Guidelines"
+        ]
+      },
+      "4": {
+        "t": "Contact",
+        "i": [
+          "info@GetTranzport.com",
+          "support@GetTranzport.com",
+          "+1 812-365-1362 (Call & SMS only)",
+          "+1 431-334-2841 (WhatsApp chat only)"
+        ]
+      },
+      "5": {
+        "t": "Download our mobile apps:",
+        "p": "GetTranzport - Ubiquitous Ride (for passengers)",
+        "d": "GetTranzport - Ubiquitous Driver (for drivers)"
+      },
+      "6": "Connect with us on our social platforms"
+    }
+  },
   "get_offer_text": "Kry aanbiedinge",
   "header_auth_title": "Registreer",
   "header_currency_title": "Geldeenheid",
@@ -198,131 +258,131 @@
   "landing_page": {
     "hero": {
       "s": {
-        "h01": "Ride/Km",
-        "h02": "Ride/Hr",
-        "h03": "Delivery/Kg",
-        "h04": "Please select a valid service tab.",
-        "rft_01": "From",
-        "rt_02": "To",
-        "rfplt_03": "Address, airport, hotel",
-        "rpu_01": "Pick Up",
+        "h01": "Ry/Km",
+        "h02": "Ry/Uur",
+        "h03": "Aflewering/Kg",
+        "h04": "Kies asseblief 'n geldige diens tab.",
+        "rft_01": "Van",
+        "rt_02": "Na",
+        "rfplt_03": "Adres, lughawe, hotel",
+        "rpu_01": "Haal Op",
         "irt_12": "Instant Ride",
-        "ret_02": "Ride ends",
-        "t1_0": "Add Return",
-        "ta_01": "Adult",
-        "tk_02": "Kids",
-        "tl_01": "Luggage",
-        "tk_001": "Infant carrier",
-        "tkd_001": "Up to 10 kg, 6 months",
-        "tk_002": "Convertible seat",
-        "tkd_002": "9-10 kg, 0-7 years",
-        "tk_003": "Booster seat",
-        "tkd_003": "22-36 kg, 6-12 years",
-        "gt__10": "Get Offers",
-        "gd__10": "Done",
-        "hr_01": "End at another location",
-        "hrw_01": "When to pick up",
-        "hrd_01": "for 1hour",
-        "hrd_02": "for 2hours",
-        "hrd_03": "for 3hours",
-        "hrd_04": "for 4hours",
-        "hrd_05": "for 5hours",
-        "dl_01": "Instant Delivery",
-        "dl_pt_01": "Package Type",
-        "dl_com_01": "Comment",
-        "dl_com_01_pl": "Select",
-        "dl_com_01_dp": "Please specify weight, dimensions and contents of your deliv...",
-        "dt_01": "Food",
-        "dt_02": "Groceries",
-        "dt_03": "Documents",
-        "dt_04": "Electronics",
-        "dt_05": "Clothing & Accessories",
-        "dt_06": "Medicines / Pharmacy",
-        "dt_07": "Fragile Items",
-        "dt_08": "Small Parcel",
-        "dt_09": "Medium Parcel",
-        "dt_10": "Large Parcel",
-        "dt_11": "Furniture / Bulky Item",
-        "dt_12": "Flowers & Gifts",
-        "dt_13": "Pet Supplies",
-        "dt_14": "Personal Items",
-        "dt_15": "Stationery / Office Supplies"
+        "ret_02": "Ry eindig",
+        "t1_0": "Voeg Terugkeer By",
+        "ta_01": "Volwassene",
+        "tk_02": "Kinders",
+        "tl_01": "Bagasie",
+        "tk_001": "Babasit",
+        "tkd_001": "Tot 10 kg, 6 maande",
+        "tk_002": "Omsetbare sitplek",
+        "tkd_002": "9-10 kg, 0-7 jaar",
+        "tk_003": "Booster sitplek",
+        "tkd_003": "22-36 kg, 6-12 jaar",
+        "gt__10": "Kry Aanbiedinge",
+        "gd__10": "Gedaan",
+        "hr_01": "Eindig by 'n ander plek",
+        "hrw_01": "Wanneer om op te haal",
+        "hrd_01": "vir 1 uur",
+        "hrd_02": "vir 2 ure",
+        "hrd_03": "vir 3 ure",
+        "hrd_04": "vir 4 ure",
+        "hrd_05": "vir 5 ure",
+        "dl_01": "Instant Aflewering",
+        "dl_pt_01": "Pakket Tipe",
+        "dl_com_01": "Kommentaar",
+        "dl_com_01_pl": "Kies",
+        "dl_com_01_dp": "Gee asseblief gewig, afmetings en inhoud van jou aflewering aan...",
+        "dt_01": "Kos",
+        "dt_02": "Kruideniersware",
+        "dt_03": "Dokumente",
+        "dt_04": "Elektronika",
+        "dt_05": "Kleredrag & Toebehore",
+        "dt_06": "Medisyne / Apteek",
+        "dt_07": "Breekbare Items",
+        "dt_08": "Klein Pakket",
+        "dt_09": "Medium Pakket",
+        "dt_10": "Groot Pakket",
+        "dt_11": "Meubels / Bulky Item",
+        "dt_12": "Blomme & Geskenke",
+        "dt_13": "Troeteldierbenodigdhede",
+        "dt_14": "Persoonlike Items",
+        "dt_15": "Stasies / Kantoorbenodigdhede"
       }
     },
     "w_1": {
       "s": {
-        "h01": "Travel Made Simple & Reliable",
-        "h06": "Why GetTranzport",
-        "p_01": "At GetTranzport.com, our mission is to redefine long-distance travel by making every journey easier, safer, and more transparent for both passengers and drivers. We operate in all cities and all countries of the world — speaking every language and transacting in every currency — to give you a reliable ride-hiring experience anywhere you go.",
-        "ct_1": "Reliable Every Time",
-        "cd_1": "We ensure timely pickups and smooth rides, so you never worry about delays or missed appointments.",
-        "ct_2": "Transparent Pricing",
-        "cd_2": "No hidden costs or surprise fees — get clear, upfront fares you can trust before you book.",
-        "ct_3": "Comfort & Choice",
-        "cd_3": "From economy cars to luxury vans, choose the ride that fits your style, group size, or occasion.",
-        "ct_4": "Safety First Always",
-        "cd_4": "All drivers are verified professionals, vehicles well-maintained, and your journey secured with strict safety standards."
+        "h01": "Reis Gemaak Eenvoudig & Betroubaar",
+        "h06": "Waarom GetTranzport",
+        "p_01": "By GetTranzport.com is ons missie om langafstand reis te herdefinieer deur elke reis makliker, veiliger en meer deursigtig te maak vir beide passasiers en bestuurders. Ons bedryf in alle stede en alle lande van die wêreld — praat elke taal en transaksies in elke geldeenheid — om jou 'n betroubare rit-huur ervaring te gee waar jy ook al gaan.",
+        "ct_1": "Betroubaar Elke Keer",
+        "cd_1": "Ons verseker tydige opgelaai en gladde ritte, sodat jy nooit oor vertragings of gemiste afspraak hoef te bekommer.",
+        "ct_2": "Deursigtige Pryse",
+        "cd_2": "Geen versteekte koste of verrassingsfooie nie — kry duidelike, vooraf pryse wat jy kan vertrou voordat jy jou bespreking maak.",
+        "ct_3": "Gerief & Keuse",
+        "cd_3": "Van ekonomiese motors tot luukse vans, kies die rit wat by jou styl, groepgrootte of geleentheid pas.",
+        "ct_4": "Veiligheid Eerstens Altijd",
+        "cd_4": "Alle bestuurders is geverifieerde professionele persone, voertuie goed onderhou, en jou reis is beveilig met streng veiligheidsstandaarde."
       }
     },
     "ov_2": {
       "s": {
-        "t_01": "Our fleet of vehicle types",
-        "v_01": "Economy",
-        "v_02": "Comfort",
-        "v_03": "Business",
+        "t_01": "Ons vloot van voertuig tipes",
+        "v_01": "Ekonomie",
+        "v_02": "Gerief",
+        "v_03": "Besigheid",
         "v_04": "Premium",
         "v_05": "VIP",
         "v_06": "SUV",
         "v_07": "Van",
         "v_08": "Minibus",
         "v_09": "Bus",
-        "v_10": "Delivery"
+        "v_10": "Aflewering"
       }
     },
     "u_03": {
       "s": {
-        "h01": "Who uses GetTranzport",
-        "u_01": "As Carrier",
-        "ud_01": "A GetTranzport carrier is an independent transportation company or driver who partners with the GetTranzport.com online marketplace to offer their services for private transfers, long-distance trips, airport pick-up & drop-off services, and chauffeured rides. GetTranzport acts as an intermediary, connecting passengers with these carriers who provide a range of vehicles, from economy to premium classes of vehicles, and set their own prices. Passengers can view each carrier's profiles, driver's vehicle's photo, and driver's ratings before booking to find a suitable and safe ride according to his/her budget.",
-        "u_02": "As Driver",
-        "ud_02": "A GetTranzport driver is an independent contractor who uses the GetTranzport app to find and complete Passenger's transport requests, which are booked instantly or in advance. <br> Drivers can register through the app or website to receive ride requests, bid on them, and choose which ones to accept to maximize earnings on weekly basis. Drivers are responsible for their own vehicle maintenance and must adhere to GetTranzport's safety guidelines on professionalism and compliance to maintain their rating and avoid penalties.",
-        "u_03": "As Passenger",
-        "ud_03": "A GetTranzport passenger is a customer who uses the GetTranzport.com online marketplace to book private transfers, long-distance trips, airport pick-up & drop-off services, chauffeur-driven rides. <br> These passengers can book various services, such as airport transfers, city rides, or longer intercity journeys, and can view vehicle details, photos, and driver ratings before booking. The platform also allows for features like live location sharing & messaging with the driver and customer support.",
-        "u_04": "As Business Agent",
-        "ud_04": "A GetTranzport business agent is a term that can refer to a driver or transportation company that is partnered with GetTranzport.com, a global online marketplace for passenger trip transfers and chauffeured car rentals. <br> These agents act as the service providers, connecting with passengers through the platform to offer their vehicles and services for airport transfers, hourly car rentals, and other transportation needs. The platform connects them with passengers who can then book rides at competitive prices."
+        "h01": "Wie gebruik GetTranzport",
+        "u_01": "As Vervoerder",
+        "ud_01": "'n GetTranzport vervoerder is 'n onafhanklike vervoersmaatskappy of bestuurder wat saamwerk met die GetTranzport.com aanlyn mark om hul dienste aan te bied vir private oordragte, langafstand reise, lughawe opgelaai & aflewering dienste, en gelaaide ritte. GetTranzport tree op as 'n tussenganger, wat passasiers verbind met hierdie vervoerders wat 'n reeks voertuie bied, van ekonomiese tot premium klasse voertuie, en hul eie pryse stel. Passasiers kan elke vervoerder se profiele, bestuurder se voertuig se foto, en bestuurder se graderings voor die bespreking sien om 'n geskikte en veilige rit volgens sy/haar begroting te vind.",
+        "u_02": "As Bestuurder",
+        "ud_02": "'n GetTranzport bestuurder is 'n onafhanklike kontrakteur wat die GetTranzport app gebruik om passasiers se vervoervrae te vind en te voltooi, wat onmiddellik of vooruit bespreek word. <br> Bestuurders kan deur die app of webwerf registreer om rit versoeke te ontvang, daarop te bied, en te kies watter om te aanvaar om hul verdienste op 'n weeklikse basis te maksimeer. Bestuurders is verantwoordelik vir hul eie voertuigonderhoud en moet voldoen aan GetTranzport se veiligheidsriglyne oor professionaliteit en nakoming om hul gradering te handhaaf en om sanksies te vermy.",
+        "u_03": "As Passasier",
+        "ud_03": "'n GetTranzport passasier is 'n kliënt wat die GetTranzport.com aanlyn mark gebruik om private oordragte, langafstand reise, lughawe opgelaai & aflewering dienste, bestuurder-gedrewe ritte te bespreek. <br> Hierdie passasiers kan verskeie dienste bespreek, soos lughawe oordragte, stadsritte, of langer interstad reise, en kan voertuigbesonderhede, foto's, en bestuurder se graderings voor die bespreking sien. Die platform laat ook funksies soos lewendige liggingdeling & boodskappe met die bestuurder en kliëntediens toe.",
+        "u_04": "As Besigheidsagent",
+        "ud_04": "'n GetTranzport besigheidsagent is 'n term wat kan verwys na 'n bestuurder of vervoersmaatskappy wat saamgewerk het met GetTranzport.com, 'n wêreldwye aanlyn mark vir passasiers reis oordragte en bestuurder-gedrewe motorverhuring. <br> Hierdie agente tree op as die diensverskaffers, wat met passasiers deur die platform verbind om hul voertuie en dienste vir lughawe oordragte, uur motorverhuring, en ander vervoersbehoeftes aan te bied. Die platform verbind hulle met passasiers wat dan ritte teen mededingende pryse kan bespreek."
       }
     },
     "r_04": {
       "s": {
-        "t_01": "Enter your route and select car",
-        "t_02": "Complete booking form",
-        "t_03": "Meet your driver",
-        "td_01": "Enter all the required data in the search field and then choose the desired vehicle.",
-        "td_02": "Enter the details of the lead passenger, add extras if you wish. Proceed to payment and receive your voucher.",
-        "td_03": "You will receive your driver's details 6 hours prior to pickup and he will be waiting for you on-site with a Name Sign."
+        "t_01": "Voer jou roete in en kies motor",
+        "t_02": "Voltooi bespreking vorm",
+        "t_03": "Ontmoet jou bestuurder",
+        "td_01": "Voer al die vereiste data in die soekveld in en kies dan die gewenste voertuig.",
+        "td_02": "Voer die besonderhede van die hoof passasier in, voeg ekstra's by indien jy wil. Gaan voort na betaling en ontvang jou voucher.",
+        "td_03": "Jy sal jou bestuurder se besonderhede 6 uur voor opgelaai ontvang en hy sal op jou wag met 'n Naam Bord."
       }
     },
     "t_05": {
       "s": {
-        "t_h_t_01": "Stories From the Road",
-        "t_h_t_06": "Testimonies"
+        "t_h_t_01": "Stories Van Die Pad",
+        "t_h_t_06": "Getuienisse"
       }
     },
     "f_06": {
       "s": {
-        "h06": "common questions",
-        "h01": "Frequently asked questions",
-        "hp1": "Help desk",
-        "lv1": "LIVE CHAT",
-        "lv_d1": "Contact with customer services.",
-        "q_01": "How do I book a transfer?",
-        "a_01": "Simply enter your pickup and drop-off details, select your vehicle type, review the fare, and confirm your booking in minutes.",
-        "q_02": "Are prices fixed or subject to change?",
-        "a_02": "All prices shown are upfront and fixed. There are no hidden charges — what you see is what you pay.",
-        "q_03": "Can I modify or cancel my booking?",
-        "a_03": "Yes. You can easily modify or cancel a booking through your account dashboard. Cancellation policies may vary by trip type.",
-        "q_04": "How are drivers selected?",
-        "a_04": "All drivers are verified professionals with valid licenses and well-maintained vehicles to ensure safety, reliability, and comfort."
+        "h06": "gewone vrae",
+        "h01": "Gereeld gevraagde vrae",
+        "hp1": "Hulpdesk",
+        "lv1": "LEWE CHAT",
+        "lv_d1": "Kontak met kliëntediens.",
+        "q_01": "Hoe boek ek 'n oordrag?",
+        "a_01": "Voer eenvoudig jou opgelaai en aflewering besonderhede in, kies jou voertuig tipe, hersien die tarief, en bevestig jou bespreking in minute.",
+        "q_02": "Is pryse vas of onderhewig aan verandering?",
+        "a_02": "Alle pryse wat getoon word is vooraf en vas. Daar is geen versteekte koste nie — wat jy sien is wat jy betaal.",
+        "q_03": "Kan ek my bespreking wysig of kanselleer?",
+        "a_03": "Ja. Jy kan maklik 'n bespreking wysig of kanselleer deur jou rekening dashboard. Kansellasiebeleide kan verskil volgens tipe reis.",
+        "q_04": "Hoe word bestuurders gekies?",
+        "a_04": "Alle bestuurders is geverifieerde professionele persone met geldige lisensies en goed onderhoude voertuie om veiligheid, betroubaarheid, en gerief te verseker."
       }
     }
   },
@@ -373,111 +433,111 @@
   "operation": {
     "des_01": {
       "s": {
-        "ht_1": "Explore",
-        "ht_2": "Where We",
-        "ht_3": "Serve You Best",
-        "p_0": "Check popular routes, fares & travel times — discover your",
-        "p_1": "next seamless transfer experience.",
-        "ga_1": "Get The App",
-        "oa_1": "or",
-        "su_2": "Sign up",
-        "wt_01": "Why GetTranzport",
-        "wp_01": "Our Extensive Coverage",
-        "dis_01": "DISCLAIMER:",
-        "dis_c_02": "GetTranzport, together with its mobile app, operates as a booking platform that connects passengers with independent transport service providers. All transportation services are delivered directly by these providers to clients and are independent of the GetTranzport platform. GetTranzport does not control or dictate the terms and conditions under which transport services are offered. Our role is solely that of an intermediary — facilitating the booking process, not delivering the transport services themselves.",
-        "q_01": "How often do I get paid?",
-        "a_01": "Payments are processed weekly (or more often, depending on region) once your earnings reach a minimum threshold.",
-        "q_02": "Is there a loyalty or bonus plan?",
-        "a_02": "Yes — agents who reach performance milestones unlock higher commission rates and bonuses.",
-        "q_03": "Can I promote multiple vehicle types?",
-        "a_03": "Absolutely. You can refer rides across all vehicle classes available in your region.",
-        "q_04": "What support do I get?",
-        "a_04": "You’ll have access to multilingual support, training resources, and a dedicated partner manager."
+        "ht_1": "Verken",
+        "ht_2": "Waar Ons",
+        "ht_3": "U Beste Dien",
+        "p_0": "Kyk na gewilde roetes, tariewe & reistye — ontdek u",
+        "p_1": "volgende naatlose oordragervaring.",
+        "ga_1": "Kry Die App",
+        "oa_1": "of",
+        "su_2": "Teken in",
+        "wt_01": "Waarom GetTranzport",
+        "wp_01": "Ons Uitgebreide Dekking",
+        "dis_01": "VRYWARING:",
+        "dis_c_02": "GetTranzport, saam met sy mobiele app, funksioneer as 'n besprekingplatform wat passasiers verbind met onafhanklike vervoerdienste. Alle vervoerdienste word direk deur hierdie verskaffers aan kliënte gelewer en is onafhanklik van die GetTranzport-platform. GetTranzport beheer of dikteer nie die terme en voorwaardes waaronder vervoerdienste aangebied word nie. Ons rol is slegs dié van 'n tussenganger — om die besprekingsproses te fasiliteer, nie om die vervoerdienste self te lewer nie.",
+        "q_01": "Hoe gereeld word ek betaal?",
+        "a_01": "Betalings word weekliks verwerk (of meer gereeld, afhangende van die streek) sodra u verdienste 'n minimum drempel bereik.",
+        "q_02": "Is daar 'n lojaliteits- of bonusplan?",
+        "a_02": "Ja — agente wat prestasiedoelwitte bereik, ontsluit hoër kommissietariewe en bonusse.",
+        "q_03": "Kan ek verskeie voertuigsoorte bevorder?",
+        "a_03": "Absoluut. U kan ritte oor alle voertuigklasse wat in u streek beskikbaar is, verwys.",
+        "q_04": "Watter ondersteuning kry ek?",
+        "a_04": "U sal toegang hê tot meertalige ondersteuning, opleidingshulpbronne, en 'n toegewyde vennootbestuurder."
       }
     }
   },
   "others": {
     "c_01n": {
       "s": {
-        "t": "GetTranzport is now operational on the web. Passengers can book rides and drivers can register while our apps await final approval.",
-        "ucl_01": "Use Current Location"
+        "t": "GetTranzport is nou operasioneel op die web. Passasiers kan ritte bespreek en bestuurders kan registreer terwyl ons programme op finale goedkeuring wag.",
+        "ucl_01": "Gebruik Huidige Ligging"
       }
     },
     "ci_01": {
       "s": {
-        "t": "Using this site you accept our",
-        "cp_0": "Cookies Policy",
-        "ct_1": "Contact"
+        "t": "Deur hierdie webwerf te gebruik, aanvaar jy ons",
+        "cp_0": "Koekiesbeleid",
+        "ct_1": "Kontak"
       }
     },
     "i_n0": {
       "s": {
-        "t_0": "Airport Transfer",
-        "td_0": "GetTranzport.com provides seamless airport transportation across the world. Our service ensures smooth, stress-free movement between airports and destinations with real-time flight monitoring, experienced drivers, and fully transparent pricing.",
+        "t_0": "Lughawe Oordrag",
+        "td_0": "GetTranzport.com bied naatlose lughawe vervoer regoor die wêreld. Ons diens verseker gladde, stresvrye beweging tussen lughawens en bestemmings met regte tyd vlugmonitering, ervare bestuurders, en ten volle deursigtige pryse.",
         "td_f0": [
-          "Real-time flight tracking",
-          "On-time pickup and drop-off",
-          "Professional, airport-trained drivers",
-          "Upfront pricing with no hidden fees",
-          "Suitable for international travelers."
+          "Regte tyd vlugopsporing",
+          "Op tyd afhaal en aflaai",
+          "Professionele, lughawe-opleiding bestuurders",
+          "Vooraf pryse sonder versteekte fooie",
+          "Geschik vir internasionale reisigers."
         ],
-        "t_1": "VIP Transfer",
-        "td_1": "Our VIP Transfer service offers premium, private, and luxury mobility for executives, celebrities, diplomats, and high-profile individuals.",
+        "t_1": "VIP Oordrag",
+        "td_1": "Ons VIP Oordrag diens bied premium, privaat, en luukse mobiliteit vir uitvoerende, beroemdes, diplomate, en hoëprofiel individue.",
         "td_f1": [
-          "Luxury vehicles (Premium sedans, SUVs, executive cars)",
-          "Discreet, professional drivers",
-          "Priority handling and swift movement",
-          "Comfortable and secure travel",
-          "Ideal for corporate events, business travel, and high-status guests."
+          "Luukse voertuie (Premium sedans, SUV's, uitvoerende motors)",
+          "Diskrete, professionele bestuurders",
+          "Prioriteit hantering en vinnige beweging",
+          "Gerieflike en veilige reis",
+          "Ideaal vir korporatiewe geleenthede, besigheidsreise, en hoë-status gaste."
         ],
-        "t_2": "Long-Distance Ride-Hire",
-        "td_2": "Designed for intercity, interstate, and cross-country travel. Passengers choose from multiple driver offers, allowing personalized comfort and transparent long-distance pricing.",
+        "t_2": "Langafstand Rit-Huur",
+        "td_2": "Ontwerp vir interstad, interstaat, en kruisland reis. Passasiers kies uit verskeie bestuurder aanbiedinge, wat persoonlike gemak en deursigtige langafstand pryse toelaat.",
         "td_f2": [
-          "Transparent driver-submitted fares",
-          "Comfortable vehicles suitable for long trips",
-          "Freedom to choose preferred driver and price",
-          "Ideal for business, relocation, or personal long-distance journeys."
+          "Deursigtige bestuurder-ingediende tariewe",
+          "Gerieflike voertuie geskik vir lang reise",
+          "Vryheid om voorkeur bestuurder en prys te kies",
+          "Ideaal vir besigheid, herlokasie, of persoonlike langafstand reise."
         ],
-        "t_3": "City-to-City Ride-Hire",
-        "td_3": "Reliable transportation between cities within the same country. This service gives passengers flexibility, comfort, and full control over travel schedule—unlike fixed bus or flight times.",
+        "t_3": "Stad-tot-Stad Rit-Huur",
+        "td_3": "Betroubare vervoer tussen stede binne dieselfde land. Hierdie diens bied passasiers buigsaamheid, gemak, en volle beheer oor reis skedule—anders as vaste bus of vlug tye.",
         "td_f3": [
-          "Work and business travel",
-          "Visiting family or friends",
-          "Medical appointments",
-          "Shopping trips."
+          "Werk en besigheidsreise",
+          "Familie of vriende besoek",
+          "Mediese afspraak",
+          "Inkopies reis."
         ],
-        "t_4": "Airport Pick-Up & Drop-Off",
-        "td_4": "Door-to-door airport mobility service guaranteeing timely arrival and ease of movement. Drivers pick passengers from any location and drop them directly at their departure terminal.",
+        "t_4": "Lughawe Afhaal & Aflaai",
+        "td_4": "Deur-tot-deur lughawe mobiliteitsdiens wat tydige aankoms en gemak van beweging waarborg. Bestuurders haal passasiers van enige plek op en laat hulle direk by hul vertrekterminal af.",
         "td_f4": [
-          "Immediate pickup from home, hotel, or office",
-          "Direct terminal drop-off",
-          "Real-time driver tracking",
-          "Multiple vehicle options for individuals and groups."
+          "Onmiddellike afhaal van huis, hotel, of kantoor",
+          "Direkte terminal aflaai",
+          "Regte tyd bestuurder opsporing",
+          "Verskeie voertuig opsies vir individue en groepe."
         ],
-        "t_5": "Passenger Transfer",
-        "td_5": "Our general passenger mobility service for everyday transport needs or special private trips. Highly flexible and suitable for short, medium, or long-distance travel.",
+        "t_5": "Passasier Oordrag",
+        "td_5": "Ons algemene passasier mobiliteitsdiens vir alledaagse vervoer behoeftes of spesiale privaat reise. Hooglik buigsaam en geskik vir kort, medium, of langafstand reise.",
         "td_f5": [
-          "Vetted professional drivers",
-          "Multiple vehicle categories",
-          "Safe and reliable point-to-point travel",
-          "Ideal for personal, family, or corporate use"
+          "Geverifieerde professionele bestuurders",
+          "Verskeie voertuig kategorieë",
+          "Veilige en betroubare punt-tot-punt reis",
+          "Ideaal vir persoonlike, gesins-, of korporatiewe gebruik"
         ],
-        "t_6": "Item Delivery",
-        "td_6": "Secure transportation of parcels, documents, fragile goods, personal items, and business materials. Suitable for both short and long-distance delivery.",
+        "t_6": "Item Aflewering",
+        "td_6": "Veilige vervoer van pakkette, dokumente, brose goedere, persoonlike items, en besigheidsmateriaal. Geschik vir beide kort en langafstand aflewering.",
         "td_f6": [
-          "Secure and safe handling",
-          "Real-time tracking",
-          "Fast door-to-door delivery",
-          "Ideal for urgent or same-day transport"
+          "Veilige en veilige hantering",
+          "Regte tyd opsporing",
+          "Vinnige deur-tot-deur aflewering",
+          "Ideaal vir dringende of dieselfde dag vervoer"
         ],
-        "t_7": "Bus Rental",
-        "td_7": "Large-capacity transportation service for events, tours, schools, weddings, and corporate gatherings. Available in multiple seating capacities depending on region.",
+        "t_7": "Bus Huur",
+        "td_7": "Groot kapasiteit vervoer diens vir geleenthede, toere, skole, troues, en korporatiewe byeenkomste. Beskikbaar in verskeie sitplek kapasiteite afhangende van streek.",
         "td_f7": [
-          "Tourist groups",
-          "Event attendees",
-          "Corporate teams",
-          "School outings",
-          "Large families"
+          "Toeristegroepe",
+          "Geleentheid deelnemers",
+          "Korporatiewe spanne",
+          "Skooluitstappies",
+          "Grote gesinne"
         ]
       }
     }

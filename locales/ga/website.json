@@ -2,84 +2,84 @@
   "about": {
     "ab_01": {
       "s": {
-        "h1": "About us",
-        "p_0": "GetTranzport.com is a world-wide long-distance ride-hiring and intercity mobility platform created to transform the global transportation landscape. Registered on August 20, 2024, GetTranzport.com was founded by Mr. Adewale Raheem with a clear mission to end the era of transportation companies dictating unfair fare prices to passengers.",
-        "p_1": "The platform introduces a revolutionary model where professional drivers set their own fare prices, and passengers instantly receive multiple quotes to choose from. This transparent pricing method is known as a private-sector-driven marketplace, where GetTranzport.com acts purely as an intermediary, ensuring fairness and balance without interfering in fare decisions.",
-        "mi_t": "Mission",
-        "mi_d": "To make long-distance travel fair, affordable, transparent, and globally accessible by giving passengers the power to choose their preferred ride prices and service providers.",
-        "vi_t": "Vision",
-        "vi_d": "To become the world’s leading long-distance ride-hiring marketplace—operating across all cities, languages, and currencies—connecting people to safe, professional, and reliable transport anywhere on Earth.",
-        "t_0w": "Why we exist",
-        "t_0d": "The platform was created to address global concerns about unfair and inflated transportation fares. Public complaints from passengers demanding transparency inspired the creation of GetTranzport.com. By enabling drivers to set competitive rates, passengers enjoy freedom of choice and an open, balanced marketplace.",
-        "w_h1": "What we offer",
+        "h1": "Fúinn",
+        "p_0": "Is ardán domhanda é GetTranzport.com do thógáil turas fada agus gluaiseacht idirchathrach a cruthaíodh chun an tírdhreach iompair domhanda a athrú. Cláraithe ar an 20 Lúnasa 2024, bunaíodh GetTranzport.com ag an Uasal Adewale Raheem le misean soiléir chun deireadh a chur le ré na gcuideachtaí iompair a shocríonn praghsanna míchearta do thaistealaithe.",
+        "p_1": "Cuireann an t-ardán samhail réabhlóideach i láthair áit a leagann tiománaithe gairmiúla a bpraghsanna féin, agus faigheann taistealaithe go gasta luachanna il chun rogha a dhéanamh. Tá an modh praghsála trédhearcach seo ar a dtugtar margadh tiomáinte ag an earnáil phríobháideach, áit a gníomhaíonn GetTranzport.com mar idirghabhálaí amháin, ag cinntiú cothromais agus comhoibrithe gan cur isteach ar chinnteachtaí praghsanna.",
+        "mi_t": "Misean",
+        "mi_d": "Chun turas fada a dhéanamh cothrom, inacmhainne, trédhearcach, agus inrochtana go domhanda trí chumhacht a thabhairt do thaistealaithe a rogha praghsanna turas agus soláthraithe seirbhíse a roghnú.",
+        "vi_t": "Radharc",
+        "vi_d": "Chun a bheith mar an margadh tógála turas fada is fearr ar domhan—ag feidhmiú ar fud na gcathracha, na dteangacha, agus na n-airgeadraí go léir—ag conradh daoine le hiompar sábháilte, gairmiúil, agus iontaofa in áit ar bith ar an Domhan.",
+        "t_0w": "Cén fáth a bhfuilimid ann",
+        "t_0d": "Cruthaíodh an t-ardán chun freagairt do imní domhanda faoi phraghsanna iompair míchearta agus ardaithe. Spreag gearáin phoiblí ó thaistealaithe ag iarraidh trédhearcacht cruthú GetTranzport.com. Trí thiománaithe a chumasú chun rátaí comhoiriúnacha a shocrú, taitneodh saoirse rogha do thaistealaithe agus margadh oscailte, cothrom.",
+        "w_h1": "Cad a thairgimid",
         "wo": [
           {
-            "t": "Instant-Response Ride-Hiring",
-            "d": "Immediate driver offers for urgent trips."
+            "t": "Tógáil Turas le Freagairt Láithreach",
+            "d": "Tairiscintí tiománaí láithreach do thurais éigeandála."
           },
           {
-            "t": "Multiple Fare Quotes",
-            "d": "Passengers choose the best price offered by drivers."
+            "t": "Luachanna Praghsanna Il",
+            "d": "Roghnaíonn taistealaithe an praghas is fearr a thairgtear ag tiománaithe."
           },
           {
-            "t": "Worldwide Operations",
-            "d": "Available in all cities, languages, and currencies."
+            "t": "Oibríochtaí Domhanda",
+            "d": "Ar fáil i ngach cathair, teanga, agus airgeadra."
           },
           {
-            "t": "Long-Distance & Intercity Rides",
-            "d": "City-to-city and cross-regional travel."
+            "t": "Turasanna Fada & Idirchathrach",
+            "d": "Turasanna ó chathair go cathair agus trasna réigiún."
           },
           {
-            "t": "Airport Transfers",
-            "d": "Reliable pickup and drop-off worldwide."
+            "t": "Aistriú Aerfoirt",
+            "d": "Pickup agus drop-off iontaofa ar fud an domhain."
           },
           {
-            "t": "Chauffeur & Executive Services",
-            "d": "Corporate-level and VIP transportation."
+            "t": "Seirbhísí Chauffeur & Feidhmeannaigh",
+            "d": "Iompair leibhéal corparáideach agus VIP."
           },
           {
-            "t": "Shared Rides",
-            "d": "Cost-effective options through ride-sharing."
+            "t": "Turasanna Comhoibrithe",
+            "d": "Roghaí cost-éifeachtacha trí roinnte turas."
           },
           {
-            "t": "Delivery & Light Cargo Transport",
-            "d": "For approved goods."
+            "t": "Seachadadh & Iompair Éadomhain",
+            "d": "Do mhallachtaí ceadaithe."
           }
         ],
         "oo": [
           {
-            "t": "Core values",
+            "t": "Luachanna lárnacha",
             "l": [
-              "Transparency",
-              "Fairness",
-              "Innovation",
-              "Global Access",
-              "Safety",
-              "Professionalism",
-              "Empowerment"
+              "Trédhearcacht",
+              "Cothromas",
+              "Nuálaíocht",
+              "Rochtain Domhanda",
+              "Sábháilteacht",
+              "Gairmiúlacht",
+              "Cumhachtú"
             ]
           },
           {
-            "t": "Who we serve",
+            "t": "Cé a sheirbheann muid",
             "l": [
-              "Long-distance travelers",
-              "Intercity commuters",
-              "Students",
-              "Business professionals",
-              "Families",
-              "Tourists",
-              "Budget-conscious riders",
-              "Emergency travelers",
-              "Drivers seeking fair earning opportunities"
+              "Taistealaithe fada",
+              "Comhoibrithe idirchathrach",
+              "Daltaí",
+              "Gairmithe gnó",
+              "Teaghlaigh",
+              "Turais",
+              "Taistealaithe atá feasach ar bhuiséad",
+              "Taistealaithe éigeandála",
+              "Tiománaithe ag lorg deiseanna tuillte cothroma"
             ]
           },
           {
-            "t": "Global advantage",
-            "d": "GetTranzport.com operates in all cities of every country, supports every major global language, and transacts in all currencies. This makes the platform universally accessible and adaptable to passengers and drivers around the world."
+            "t": "Sochar Domhanda",
+            "d": "Oibríonn GetTranzport.com i ngach cathair i ngach tír, tacaíonn sé le gach teanga domhanda móra, agus déantar trádáil i ngach airgeadra. Déanann sé an t-ardán inrochtana go hiontach agus oiriúnach do thaistealaithe agus tiománaithe ar fud an domhain."
           },
           {
-            "t": "A NEW ERA OF LONG-DISTANCE MOBILITY",
-            "d": "GetTranzport.com is redefining transportation with fairness, innovation, and customer choice at its core. Your journey, your driver, your price — worldwide."
+            "t": "Ré NUA DE GHLUAISTEANNA FADA",
+            "d": "Tá GetTranzport.com ag athshainmhíniú iompair le cothromas, nuálaíocht, agus rogha custaiméara ag a chroí. Do thuras, do thiománaí, do phraghas — ar fud an domhain."
           }
         ]
       }
@@ -122,35 +122,35 @@
   "business": {
     "b_0": {
       "s": {
-        "t": "Seamless Transport Solutions for Your Business",
-        "d_01": "Corporate travel simplified — reliable transfers, custom",
-        "d_02": "pricing, and dedicated support.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "Réitigh Iompair Neamhspleácha do do Ghnó",
+        "d_01": "Saoirse taistil corparáideach — aistriúcháin iontaofa, saincheaptha",
+        "d_02": "praghsáil, agus tacaíocht dhírithe.",
+        "w_t0": "Cén fáth GetTranzport",
+        "w_t1": "Cén fáth Comhoibriú Linn",
         "f": [
           {
-            "t": "Customised Travel & Billing",
-            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+            "t": "Taistil Saincheaptha & Billing",
+            "d": "Faigh rátaí agus iontóga deartha do riachtanais do eagraíochta — billing soiléir, téarmaí íocaíochta solúbtha."
           },
           {
-            "t": "Scale with Ease",
-            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+            "t": "Scála le héasca",
+            "d": "Cibé an bhfuil sé ag imeachtaí lae amháin nó iompair leanúnach do fhoireann & cliaint, tá an cumas agus an líonra againn ar fud an domhain."
           },
           {
-            "t": "Reliable & Premium Service",
-            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+            "t": "Seirbhís Iontaofa & Préimhe",
+            "d": "Coinnigh caighdeáin arda: feithiclí fíoraithe, tiománaithe gairmiúla, agus seirbhís comhoiriúnach le cáil branda do ghnó."
           },
           {
-            "t": "Dedicated Support & Technology",
-            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+            "t": "Tacaíocht Dhírithe & Teicneolaíocht",
+            "d": "Ó bhainistíocht cuntais go rianú turas i réaltama agus uirlisí tuairiscíochta — bain do aistriúcháin go héifeachtach agus go trédhearcach."
           }
         ],
-        "q_01": "Can I set up payments on invoice?",
-        "a_01": "Yes — for approved business partners, we offer monthly invoicing or scheduled billing as needed.",
-        "q_02": "What if I need multiple transfers at once?",
-        "a_02": "We support bulk bookings and recurring reservations, ideal for corporate shuttles, events, or airport transfers.",
-        "q_03": "Are there volume discounts or special rates?",
-        "a_03": "Absolutely — the more you travel, the better the pricing. Custom rates are possible based on partnership scale."
+        "q_01": "An féidir liom íocaíochtaí a shocrú ar iontóg?",
+        "a_01": "Sea — do pháirtithe gnó ceadaithe, cuirimid iontóga míosúla nó billing sceidealta ar fáil de réir mar is gá.",
+        "q_02": "Cad a tharlóidh má theastaíonn uaim aistriúcháin il ag an am céanna?",
+        "a_02": "Tacaímid le leabhair mhóra agus le hiontrálacha athchúrsála, foirfe do shuttles corparáideacha, imeachtaí, nó aistriúcháin aerfoirt.",
+        "q_03": "An bhfuil lascainí toilleadh nó rátaí speisialta ann?",
+        "a_03": "Ar ndóigh — níos mó a thaistealaíonn tú, is fearr an praghas. Is féidir rátaí saincheaptha a fháil bunaithe ar scála comhoibrithe."
       }
     }
   },
@@ -158,33 +158,93 @@
   "driver": {
     "d_0": {
       "s": {
-        "t": "Drive with GetTranzport. Maximize Your Earnings.",
-        "d_01": "Join our partner network, get bookings in your area, and",
-        "d_02": "create your own flexible schedule - all with no hidden fees.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "t": "Tiomáin le GetTranzport. Uasmhéadú do Thuilleamh.",
+        "d_01": "Bí páirteach lenár líonra comhpháirtíochta, faigh leabhar i do cheantar, agus",
+        "d_02": "cruthaigh do sceideal solúbtha féin - uile le gan táillí folaithe.",
+        "w_t0": "Cén Fáth a bhfuil GetTranzport ann",
+        "w_t1": "Cén Fáth a bheith i gcomhpháirtíocht linn",
         "f": [
           {
-            "t": "Choose Your Hours",
-            "d": "Work when it suits you—day, night, weekends. Accept rides that match your own routine without minimum or maximum limits."
+            "t": "Roghnaigh do Chaitheamh Am",
+            "d": "Oibrigh nuair is oiriúnach duit—lá, oíche, deireadh seachtaine. Glac le hiompar a oireann do do ghnáthamh gan teorainneacha íosta nó uasta."
           },
           {
-            "t": "Transparent & Fair Pay",
-            "d": "We guarantee clear rates—what you see is what you earn. No surprises or phantom deductions."
+            "t": "Íocaíocht Trédhearcach & Cóir",
+            "d": "Geallaimid rátaí soiléire—cad a fheiceann tú is é atá le tuillte agat. Níl aon iontas nó laghdóidí taibhse."
           },
           {
-            "t": "More Rides, More Income",
-            "d": "Tap into our growing user base. Receive ride requests automatically in your preferred geofenced area."
+            "t": "Níos Mó Iompair, Níos Mó Ioncaim",
+            "d": "Tapáil isteach inár mbunús úsáideoirí atá ag fás. Faigh iarratais ar iompair go huathoibríoch i do cheantar geofenced is fearr leat."
           },
           {
-            "t": "Tools & Support You Can Trust",
-            "d": "Access real-time trip tracking, driver ratings, local support, and a dashboard that makes managing rides easy."
+            "t": "Uirlisí & Tacaíocht ar féidir leat brath orthu",
+            "d": "Rochtain ar rianú turas i bhfíor-am, rátálacha tiománaithe, tacaíocht áitiúil, agus painéal a dhéanann bainistiú ar iompair éasca."
           }
         ]
       }
     }
   },
-  "footer": "{\n  \"footer\": {\n    \"s\": {\n      \"0\": {\n        \"t\": \"Seirbhísí Lárnacha\",\n        \"i\": [\n          \"Aistriú Aerfoirt\",\n          \"Aistriú VIP\",\n          \"Fad-Distainse Tógáil-Arenda\",\n          \"Tógáil-Arenda ó Chathair go Cathair\",\n          \"Pick-Up & Drop-Off Aerfoirt\",\n          \"Aistriú Paisinéirí\",\n          \"Seachadadh Míreanna\",\n          \"Cíos Bus\"\n        ]\n      },\n      \"1\": {\n        \"t\": \"Cuideachta\",\n        \"i\": [\n          \"Fúinn\",\n          \"Tíortha oibríochta\",\n          \"Do Chóid\",\n          \"Do ghnó\",\n          \"Do Gníomhaire\"\n        ]\n      },\n      \"2\": {\n        \"t\": \"Tacaíocht\",\n        \"i\": [\"Faigh Cabhair\", \"Ceisteanna Coitianta\", \"Lámhleabhar Tiománaí\", \"Lámhleabhar Paisinéirí\"]\n      },\n      \"3\": {\n        \"t\": \"Dlí\",\n        \"i\": [\n          \"Polasaí Príobháideachta\",\n          \"Conarthaí Oibríochta\",\n          \"Conradh Seirbhíse\",\n          \"Téarmaí & Coinníollacha\",\n          \"Polasaí Cealaithe Tógaidh & No-Show le Treoirlínte\"\n        ]\n      },\n      \"4\": {\n        \"t\": \"Teagmháil\",\n        \"i\": [\n          \"info@GetTranzport.com\",\n          \"support@GetTranzport.com\",\n          \"+1 812-365-1362 (Glao & SMS amháin)\",\n          \"+1 431-334-2841 (Comhrá WhatsApp amháin)\"\n        ]\n      },\n      \"5\": {\n        \"t\": \"Íoslódáil ár n-aip gutháin:\",\n        \"p\": \"\\\"GetTranzport\\\" - Tógáil Uilíoch (do phaisinéirí)\",\n        \"d\": \"\\\"GetTranzport\\\" - Tógáil Uilíoch (do thiománaithe)\"\n      },\n      \"6\": \"Conect le linn ar ár n-ardáin shóisialta\"\n    }\n  }\n}",
+  "footer": {
+    "s": {
+      "0": {
+        "t": "Core Services",
+        "i": [
+          "Airport Transfer",
+          "VIP Transfer",
+          "Long Distance Ride-Hire",
+          "City-to-City Ride-Hire",
+          "Airport Pick-Up & Drop-Off",
+          "Passenger Transfer",
+          "Item Delivery",
+          "Bus Rental"
+        ]
+      },
+      "1": {
+        "t": "Company",
+        "i": [
+          "About Us",
+          "Countries of operations",
+          "For Drivers",
+          "For business",
+          "For Agents"
+        ]
+      },
+      "2": {
+        "t": "Support",
+        "i": [
+          "Get Help",
+          "FAQS",
+          "Driver Manual",
+          "Passenger Manual"
+        ]
+      },
+      "3": {
+        "t": "Legal",
+        "i": [
+          "Privacy Policy",
+          "Operations Articles",
+          "Service Agreement",
+          "Terms & Conditions",
+          "Ride Cancellation & No-Show Policy with Guidelines"
+        ]
+      },
+      "4": {
+        "t": "Contact",
+        "i": [
+          "info@GetTranzport.com",
+          "support@GetTranzport.com",
+          "+1 812-365-1362 (Call & SMS only)",
+          "+1 431-334-2841 (WhatsApp chat only)"
+        ]
+      },
+      "5": {
+        "t": "Download our mobile apps:",
+        "p": "GetTranzport - Ubiquitous Ride (for passengers)",
+        "d": "GetTranzport - Ubiquitous Driver (for drivers)"
+      },
+      "6": "Connect with us on our social platforms"
+    }
+  },
   "get_offer_text": "Faigh Tairiscintí",
   "header_auth_title": "Cláraigh",
   "header_currency_title": "Airgeadra",
@@ -198,131 +258,131 @@
   "landing_page": {
     "hero": {
       "s": {
-        "h01": "Ride/Km",
-        "h02": "Ride/Hr",
-        "h03": "Delivery/Kg",
-        "h04": "Please select a valid service tab.",
-        "rft_01": "From",
-        "rt_02": "To",
-        "rfplt_03": "Address, airport, hotel",
-        "rpu_01": "Pick Up",
-        "irt_12": "Instant Ride",
-        "ret_02": "Ride ends",
-        "t1_0": "Add Return",
-        "ta_01": "Adult",
-        "tk_02": "Kids",
-        "tl_01": "Luggage",
-        "tk_001": "Infant carrier",
-        "tkd_001": "Up to 10 kg, 6 months",
-        "tk_002": "Convertible seat",
-        "tkd_002": "9-10 kg, 0-7 years",
-        "tk_003": "Booster seat",
-        "tkd_003": "22-36 kg, 6-12 years",
-        "gt__10": "Get Offers",
-        "gd__10": "Done",
-        "hr_01": "End at another location",
-        "hrw_01": "When to pick up",
-        "hrd_01": "for 1hour",
-        "hrd_02": "for 2hours",
-        "hrd_03": "for 3hours",
-        "hrd_04": "for 4hours",
-        "hrd_05": "for 5hours",
-        "dl_01": "Instant Delivery",
-        "dl_pt_01": "Package Type",
-        "dl_com_01": "Comment",
-        "dl_com_01_pl": "Select",
-        "dl_com_01_dp": "Please specify weight, dimensions and contents of your deliv...",
-        "dt_01": "Food",
-        "dt_02": "Groceries",
-        "dt_03": "Documents",
-        "dt_04": "Electronics",
-        "dt_05": "Clothing & Accessories",
-        "dt_06": "Medicines / Pharmacy",
-        "dt_07": "Fragile Items",
-        "dt_08": "Small Parcel",
-        "dt_09": "Medium Parcel",
-        "dt_10": "Large Parcel",
-        "dt_11": "Furniture / Bulky Item",
-        "dt_12": "Flowers & Gifts",
-        "dt_13": "Pet Supplies",
-        "dt_14": "Personal Items",
-        "dt_15": "Stationery / Office Supplies"
+        "h01": "Rothar/Km",
+        "h02": "Rothar/HR",
+        "h03": "Seachadadh/Kg",
+        "h04": "Roghnaigh tab seirbhíse bailí.",
+        "rft_01": "Ó",
+        "rt_02": "Chun",
+        "rfplt_03": "Seoladh, aerfort, óstán",
+        "rpu_01": "Tóg",
+        "irt_12": "Rothar Láithreach",
+        "ret_02": "Críochnaíonn an rothar",
+        "t1_0": "Cuir Ais",
+        "ta_01": "Duine Fásta",
+        "tk_02": "Páistí",
+        "tl_01": "Conraithe",
+        "tk_001": "Iompair naíonán",
+        "tkd_001": "Suas le 10 kg, 6 míosa",
+        "tk_002": "Suíochán inathraithe",
+        "tkd_002": "9-10 kg, 0-7 bliana",
+        "tk_003": "Suíochán neartaithe",
+        "tkd_003": "22-36 kg, 6-12 bliana",
+        "gt__10": "Faigh Tairiscintí",
+        "gd__10": "Críochnaíodh",
+        "hr_01": "Críochnaigh ag suíomh eile",
+        "hrw_01": "Cathain le tógáil",
+        "hrd_01": "ar feadh 1 uair an chloig",
+        "hrd_02": "ar feadh 2 uair an chloig",
+        "hrd_03": "ar feadh 3 uair an chloig",
+        "hrd_04": "ar feadh 4 uair an chloig",
+        "hrd_05": "ar feadh 5 uair an chloig",
+        "dl_01": "Seachadadh Láithreach",
+        "dl_pt_01": "Cineál Pacáiste",
+        "dl_com_01": "Tuairim",
+        "dl_com_01_pl": "Roghnaigh",
+        "dl_com_01_dp": "Le do thoil sonraigh meáchan, toisí agus ábhar do sheachadadh...",
+        "dt_01": "Bia",
+        "dt_02": "Grósaera",
+        "dt_03": "Doiciméid",
+        "dt_04": "Leictreonaic",
+        "dt_05": "Éadaí & Rochtainí",
+        "dt_06": "Conas / Conas",
+        "dt_07": "Rudaí Fragile",
+        "dt_08": "Pacáiste Beag",
+        "dt_09": "Pacáiste Meán",
+        "dt_10": "Pacáiste Mór",
+        "dt_11": "Troscán / Míniú Bulky",
+        "dt_12": "Bláthanna & Bronntanais",
+        "dt_13": "Soláthairtí Peataí",
+        "dt_14": "Rudaí Pearsanta",
+        "dt_15": "Stáisean / Soláthairtí Oifige"
       }
     },
     "w_1": {
       "s": {
-        "h01": "Travel Made Simple & Reliable",
-        "h06": "Why GetTranzport",
-        "p_01": "At GetTranzport.com, our mission is to redefine long-distance travel by making every journey easier, safer, and more transparent for both passengers and drivers. We operate in all cities and all countries of the world — speaking every language and transacting in every currency — to give you a reliable ride-hiring experience anywhere you go.",
-        "ct_1": "Reliable Every Time",
-        "cd_1": "We ensure timely pickups and smooth rides, so you never worry about delays or missed appointments.",
-        "ct_2": "Transparent Pricing",
-        "cd_2": "No hidden costs or surprise fees — get clear, upfront fares you can trust before you book.",
-        "ct_3": "Comfort & Choice",
-        "cd_3": "From economy cars to luxury vans, choose the ride that fits your style, group size, or occasion.",
-        "ct_4": "Safety First Always",
-        "cd_4": "All drivers are verified professionals, vehicles well-maintained, and your journey secured with strict safety standards."
+        "h01": "Taistil Déanta Simplí & Iontaofa",
+        "h06": "Cén fáth GetTranzport",
+        "p_01": "Ag GetTranzport.com, is é ár misean ná athmhúnlú taistil fada trí gach turas a dhéanamh níos éasca, níos sábháilte, agus níos trédhearcach do phaisinéirí agus tiománaithe. Oibrímid i ngach cathair agus i ngach tír ar domhan — ag labhairt gach teanga agus ag déileáil i ngach airgeadra — chun taithí iontaofa a thabhairt duit ar cíos rothar áit ar bith a théann tú.",
+        "ct_1": "Iontaofa Gach Uair",
+        "cd_1": "Déanaimid cinnte go bhfuil tógálacha in am agus turais réidh, ionas nach gcuirfidh tú imní ort faoi moilleanna nó ceapacha caillte.",
+        "ct_2": "Praghsáil Trédhearcach",
+        "cd_2": "Níl aon chostais fholaigh nó táillí iontas — faigh praghsanna soiléire, roimh ré a chreideann tú sula gcuirfidh tú ordú.",
+        "ct_3": "Compord & Rogha",
+        "cd_3": "Ó charranna eacnamaíocha go veainí só, roghnaigh an rothar a oireann do do stíl, do ghrúpa, nó do ócáid.",
+        "ct_4": "Sábháilteacht Ar dtús I gcónaí",
+        "cd_4": "Is gairmithe deimhnithe iad na tiománaithe go léir, tá na feithiclí go maith a chothabháil, agus tá do thuras á shlánú le caighdeáin sábháilteachta docht."
       }
     },
     "ov_2": {
       "s": {
-        "t_01": "Our fleet of vehicle types",
-        "v_01": "Economy",
-        "v_02": "Comfort",
-        "v_03": "Business",
-        "v_04": "Premium",
+        "t_01": "Ár flít de chineálacha feithiclí",
+        "v_01": "Eacnamaíoch",
+        "v_02": "Compord",
+        "v_03": "Gnó",
+        "v_04": "Préimh",
         "v_05": "VIP",
         "v_06": "SUV",
-        "v_07": "Van",
-        "v_08": "Minibus",
+        "v_07": "Veain",
+        "v_08": "Minibús",
         "v_09": "Bus",
-        "v_10": "Delivery"
+        "v_10": "Seachadadh"
       }
     },
     "u_03": {
       "s": {
-        "h01": "Who uses GetTranzport",
-        "u_01": "As Carrier",
-        "ud_01": "A GetTranzport carrier is an independent transportation company or driver who partners with the GetTranzport.com online marketplace to offer their services for private transfers, long-distance trips, airport pick-up & drop-off services, and chauffeured rides. GetTranzport acts as an intermediary, connecting passengers with these carriers who provide a range of vehicles, from economy to premium classes of vehicles, and set their own prices. Passengers can view each carrier's profiles, driver's vehicle's photo, and driver's ratings before booking to find a suitable and safe ride according to his/her budget.",
-        "u_02": "As Driver",
-        "ud_02": "A GetTranzport driver is an independent contractor who uses the GetTranzport app to find and complete Passenger's transport requests, which are booked instantly or in advance. <br> Drivers can register through the app or website to receive ride requests, bid on them, and choose which ones to accept to maximize earnings on weekly basis. Drivers are responsible for their own vehicle maintenance and must adhere to GetTranzport's safety guidelines on professionalism and compliance to maintain their rating and avoid penalties.",
-        "u_03": "As Passenger",
-        "ud_03": "A GetTranzport passenger is a customer who uses the GetTranzport.com online marketplace to book private transfers, long-distance trips, airport pick-up & drop-off services, chauffeur-driven rides. <br> These passengers can book various services, such as airport transfers, city rides, or longer intercity journeys, and can view vehicle details, photos, and driver ratings before booking. The platform also allows for features like live location sharing & messaging with the driver and customer support.",
-        "u_04": "As Business Agent",
-        "ud_04": "A GetTranzport business agent is a term that can refer to a driver or transportation company that is partnered with GetTranzport.com, a global online marketplace for passenger trip transfers and chauffeured car rentals. <br> These agents act as the service providers, connecting with passengers through the platform to offer their vehicles and services for airport transfers, hourly car rentals, and other transportation needs. The platform connects them with passengers who can then book rides at competitive prices."
+        "h01": "Cé a úsáideann GetTranzport",
+        "u_01": "Mar Iompair",
+        "ud_01": "Is comhlacht iompair neamhspleách nó tiománaí é GetTranzport a chomhghníomhaíonn le margadh ar líne GetTranzport.com chun a seirbhísí a thairiscint do tharchur príobháideach, turais fada, seirbhísí tógála & tuairisceáin aerfoirt, agus turais le tiománaí. Feidhmíonn GetTranzport mar idirghabhálaí, ag connecáil paisinéirí leis na hiompairí seo a sholáthraíonn raon feithiclí, ó ranganna eacnamaíocha go ranganna préimhe, agus a shocraíonn a bpraghsanna féin. Is féidir le paisinéirí próifílí gach iompair a fheiceáil, grianghraf feithicle an tiománaí, agus rátálacha an tiománaí sula gcuirfidh siad ordú chun rothar oiriúnach agus sábháilte a fháil de réir a mbuiséid.",
+        "u_02": "Mar Tiománaí",
+        "ud_02": "Is conraitheoir neamhspleách é tiománaí GetTranzport a úsáideann an aip GetTranzport chun iarratais iompair paisinéirí a fháil agus a chríochnú, a gcuirtear in áirithe go láithreach nó roimh ré. <br> Is féidir le tiománaí clárú trí na h-aip nó an suíomh gréasáin chun iarratais rothar a fháil, tairiscint a dhéanamh orthu, agus a roghnú cé na cinn a ghlacfaidh sé chun a thuilleamh a uasmhéadú ar bhonn seachtainiúil. Tá tiománaigh freagrach as a gcothabháil feithicle féin agus caithfidh siad cloí le treoirlínte sábháilteachta GetTranzport maidir le proifisiúnta agus comhoiriúnacht chun a rátáil a choinneáil agus chun pionóis a sheachaint.",
+        "u_03": "Mar Paisinéir",
+        "ud_03": "Is custaiméir é paisinéir GetTranzport a úsáideann margadh ar líne GetTranzport.com chun tarchur príobháideach, turais fada, seirbhísí tógála & tuairisceáin aerfoirt, turais le tiománaí. <br> Is féidir le paisinéirí seo seirbhísí éagsúla a chur in áirithe, mar tharchur aerfoirt, turais cathrach, nó turais idirchathrach níos faide, agus is féidir leo sonraí feithicle, grianghraif, agus rátálacha tiománaí a fheiceáil sula gcuirfidh siad ordú. Cuireann an t-ardán gnéithe cosúil le comhoiriúnacht suíomh beo & teachtaireachtaí leis an tiománaí agus tacaíocht do chustaiméirí ar fáil freisin.",
+        "u_04": "Mar Gníomhaire Gnó",
+        "ud_04": "Is téarma é gníomhaire gnó GetTranzport a d'fhéadfadh tagairt a dhéanamh do thiománaí nó comhlacht iompair atá comhghníomhaíoch le GetTranzport.com, margadh ar líne domhanda do tharchur paisinéirí agus cíosanna carr le tiománaí. <br> Feidhmíonn na gníomhaire seo mar sholáthraithe seirbhíse, ag connecáil le paisinéirí trí na hardáin chun a bhfeithiclí agus a seirbhísí a thairiscint do tharchur aerfoirt, cíosanna carr ar feadh uaireanta, agus riachtanais iompair eile. Cuireann an t-ardán iad i dteagmháil le paisinéirí a d'fhéadfadh ansin rothar a chur in áirithe ag praghsanna comhoiriúnacha."
       }
     },
     "r_04": {
       "s": {
-        "t_01": "Enter your route and select car",
-        "t_02": "Complete booking form",
-        "t_03": "Meet your driver",
-        "td_01": "Enter all the required data in the search field and then choose the desired vehicle.",
-        "td_02": "Enter the details of the lead passenger, add extras if you wish. Proceed to payment and receive your voucher.",
-        "td_03": "You will receive your driver's details 6 hours prior to pickup and he will be waiting for you on-site with a Name Sign."
+        "t_01": "Cuir isteach do bhealach agus roghnaigh carr",
+        "t_02": "Comhlánaigh foirm áirithinte",
+        "t_03": "Bí i dteagmháil le do thiománaí",
+        "td_01": "Cuir isteach na sonraí riachtanacha go léir sa réimse cuardaigh agus ansin roghnaigh an feithicil atá uait.",
+        "td_02": "Cuir isteach sonraí an paisinéara tosaigh, cuir breiseanna más mian leat. Téigh ar aghaidh chuig íocaíocht agus faigh do thicéad.",
+        "td_03": "Gheobhaidh tú sonraí do thiománaí 6 uair an chloig roimh an tógáil agus beidh sé ag fanacht leat ar an láthair le Comhartha Ainm."
       }
     },
     "t_05": {
       "s": {
-        "t_h_t_01": "Stories From the Road",
-        "t_h_t_06": "Testimonies"
+        "t_h_t_01": "Scéalta Ón Bóthar",
+        "t_h_t_06": "Teistiméireachtaí"
       }
     },
     "f_06": {
       "s": {
-        "h06": "common questions",
-        "h01": "Frequently asked questions",
-        "hp1": "Help desk",
-        "lv1": "LIVE CHAT",
-        "lv_d1": "Contact with customer services.",
-        "q_01": "How do I book a transfer?",
-        "a_01": "Simply enter your pickup and drop-off details, select your vehicle type, review the fare, and confirm your booking in minutes.",
-        "q_02": "Are prices fixed or subject to change?",
-        "a_02": "All prices shown are upfront and fixed. There are no hidden charges — what you see is what you pay.",
-        "q_03": "Can I modify or cancel my booking?",
-        "a_03": "Yes. You can easily modify or cancel a booking through your account dashboard. Cancellation policies may vary by trip type.",
-        "q_04": "How are drivers selected?",
-        "a_04": "All drivers are verified professionals with valid licenses and well-maintained vehicles to ensure safety, reliability, and comfort."
+        "h06": "ceisteanna coitianta",
+        "h01": "Ceisteanna a chuirtear go minic",
+        "hp1": "Oifig chabhrach",
+        "lv1": "COMHOIBRÍ LIVE",
+        "lv_d1": "Teagmháil le seirbhísí do chustaiméirí.",
+        "q_01": "Conas a chuirim ord in áirithe?",
+        "a_01": "Cuir isteach do chuid sonraí tógála agus tuairisceáin, roghnaigh do chineál feithicle, athbhreithnigh an praghas, agus deimhnigh do chur in áirithe laistigh de nóiméid.",
+        "q_02": "An bhfuil praghsanna socraithe nó faoi réir athraithe?",
+        "a_02": "Tá na praghsanna go léir a thaispeántar roimh ré agus socraithe. Níl aon táillí folaithe ann — cad a fheiceann tú is é atá le híoc.",
+        "q_03": "An féidir liom mo chur in áirithe a mhodhnú nó a chur ar ceal?",
+        "a_03": "Sea. Is féidir leat do chur in áirithe a mhodhnú nó a chur ar ceal go héasca trí do dhashboard cuntais. D'fhéadfadh polasaithe cealaithe a bheith éagsúil de réir cineál turais.",
+        "q_04": "Conas a roghnaítear tiománaithe?",
+        "a_04": "Is gairmithe deimhnithe iad na tiománaithe go léir le ceadúnas bailí agus feithiclí a chothabháil go maith chun sábháilteacht, iontaofacht, agus compord a chinntiú."
       }
     }
   },
@@ -373,111 +433,111 @@
   "operation": {
     "des_01": {
       "s": {
-        "ht_1": "Explore",
-        "ht_2": "Where We",
-        "ht_3": "Serve You Best",
-        "p_0": "Check popular routes, fares & travel times — discover your",
-        "p_1": "next seamless transfer experience.",
-        "ga_1": "Get The App",
-        "oa_1": "or",
-        "su_2": "Sign up",
-        "wt_01": "Why GetTranzport",
-        "wp_01": "Our Extensive Coverage",
-        "dis_01": "DISCLAIMER:",
-        "dis_c_02": "GetTranzport, together with its mobile app, operates as a booking platform that connects passengers with independent transport service providers. All transportation services are delivered directly by these providers to clients and are independent of the GetTranzport platform. GetTranzport does not control or dictate the terms and conditions under which transport services are offered. Our role is solely that of an intermediary — facilitating the booking process, not delivering the transport services themselves.",
-        "q_01": "How often do I get paid?",
-        "a_01": "Payments are processed weekly (or more often, depending on region) once your earnings reach a minimum threshold.",
-        "q_02": "Is there a loyalty or bonus plan?",
-        "a_02": "Yes — agents who reach performance milestones unlock higher commission rates and bonuses.",
-        "q_03": "Can I promote multiple vehicle types?",
-        "a_03": "Absolutely. You can refer rides across all vehicle classes available in your region.",
-        "q_04": "What support do I get?",
-        "a_04": "You’ll have access to multilingual support, training resources, and a dedicated partner manager."
+        "ht_1": "Saoiligh",
+        "ht_2": "Cá bhfuilimid",
+        "ht_3": "Ag freastal ort is fearr",
+        "p_0": "Seiceáil na bealaí coitianta, na táillí & na hamanna taistil — faigh do",
+        "p_1": "taithí aistrithe gan uaim atá le teacht.",
+        "ga_1": "Faigh an App",
+        "oa_1": "nó",
+        "su_2": "Cláraigh",
+        "wt_01": "Cén fáth a bhfuil GetTranzport",
+        "wp_01": "Ár gClúdach Leathan",
+        "dis_01": "RABHADH:",
+        "dis_c_02": "Oibríonn GetTranzport, i gcomhpháirt lena aip ghréasáin, mar ardán áirithinte a cheanglaíonn paisinéirí le soláthraithe seirbhíse iompair neamhspleácha. Soláthraítear na seirbhísí iompair go díreach ag na soláthraithe seo do chliaint agus tá siad neamhspleách ar ardán GetTranzport. Ní dhéanann GetTranzport rialú nó treoir a thabhairt ar na téarmaí agus na coinníollacha a gcuirtear seirbhísí iompair ar fáil. Is é ár ról go hiomlán mar idirghabhálaí — ag éascú an próisis áirithinte, ní ag seachadadh na seirbhísí iompair féin.",
+        "q_01": "Cén minic a íoctar dom?",
+        "a_01": "Déantar íocaíochtaí a phróiseáil go seachtainiúil (nó níos minice, ag brath ar an réigiún) nuair a shroicheann do thuillteanas leibhéal íosta.",
+        "q_02": "An bhfuil plean dílseachta nó bónais ann?",
+        "a_02": "Tá — faigheann gníomhairí a shroicheann spriocanna feidhmíochta rátaí coimisiúin níos airde agus bónais.",
+        "q_03": "An féidir liom cineálacha feithicle éagsúla a chur chun cinn?",
+        "a_03": "Ar ndóigh. Is féidir leat tagairt a dhéanamh do thaisteal ar fud na gclás feithicle go léir atá ar fáil i do réigiún.",
+        "q_04": "Cén tacaíocht a gheobhaidh mé?",
+        "a_04": "Beidh rochtain agat ar thacaíocht ilteangach, acmhainní oiliúna, agus bainisteoir comhpháirtíochta tiomnaithe."
       }
     }
   },
   "others": {
     "c_01n": {
       "s": {
-        "t": "GetTranzport is now operational on the web. Passengers can book rides and drivers can register while our apps await final approval.",
-        "ucl_01": "Use Current Location"
+        "t": "Tá GetTranzport anois ag feidhmiú ar an ngréasán. Is féidir le paisinéirí tiomáint a chur in áirithe agus is féidir le tiománaithe clárú agus iad ag fanacht le ceadúnas deiridh ár n-aip.",
+        "ucl_01": "Úsáid Suíomh Reatha"
       }
     },
     "ci_01": {
       "s": {
-        "t": "Using this site you accept our",
-        "cp_0": "Cookies Policy",
-        "ct_1": "Contact"
+        "t": "Trí úsáid a bhaint as an suíomh seo, aontaíonn tú lenár",
+        "cp_0": "Polasaí Fianán",
+        "ct_1": "Teagmháil"
       }
     },
     "i_n0": {
       "s": {
-        "t_0": "Airport Transfer",
-        "td_0": "GetTranzport.com provides seamless airport transportation across the world. Our service ensures smooth, stress-free movement between airports and destinations with real-time flight monitoring, experienced drivers, and fully transparent pricing.",
+        "t_0": "Aistriú Aerfoirt",
+        "td_0": "Tugann GetTranzport.com seirbhís aistrithe aerfoirt gan uaim ar fud an domhain. Cinntíonn ár seirbhís gluaiseacht réidh, gan strus idir aerfoirt agus laethanta saoire le monatóireacht eitilte i réaltama, tiománaithe taithí, agus praghsáil go hiomlán trédhearcach.",
         "td_f0": [
-          "Real-time flight tracking",
-          "On-time pickup and drop-off",
-          "Professional, airport-trained drivers",
-          "Upfront pricing with no hidden fees",
-          "Suitable for international travelers."
+          "Monatóireacht eitilte i réaltama",
+          "Tógáil agus tuirlingt ar an am",
+          "Tiománaithe gairmiúla, traenáilte ag aerfoirt",
+          "Praghsáil roimh ré le gan táillí folaithe",
+          "Oiriúnach do thaistealaithe idirnáisiúnta."
         ],
-        "t_1": "VIP Transfer",
-        "td_1": "Our VIP Transfer service offers premium, private, and luxury mobility for executives, celebrities, diplomats, and high-profile individuals.",
+        "t_1": "Aistriú VIP",
+        "td_1": "Tugann ár seirbhís Aistriú VIP gluaiseacht phréimhe, phríobháideach, agus só do na hoifigigh, na réaltaí, na diplomataí, agus na daoine le stádas ard.",
         "td_f1": [
-          "Luxury vehicles (Premium sedans, SUVs, executive cars)",
-          "Discreet, professional drivers",
-          "Priority handling and swift movement",
-          "Comfortable and secure travel",
-          "Ideal for corporate events, business travel, and high-status guests."
+          "Feithiclí só (Sedans préimhe, SUVs, carranna gníomhacha)",
+          "Tiománaithe discréideach, gairmiúla",
+          "Láimhseáil tosaíochta agus gluaiseacht gasta",
+          "Taistil compordach agus sábháilte",
+          "Oiriúnach do chuid imeachtaí corparáideacha, taistil ghnó, agus aíonna le stádas ard."
         ],
-        "t_2": "Long-Distance Ride-Hire",
-        "td_2": "Designed for intercity, interstate, and cross-country travel. Passengers choose from multiple driver offers, allowing personalized comfort and transparent long-distance pricing.",
+        "t_2": "Aistriú Fada-Distince",
+        "td_2": "Deartha do thaisteal idirchathrach, idirchontae, agus traschontae. Roghnaíonn paisinéirí ó go leor tairiscintí tiomána, ag ligean do chompord pearsanta agus praghsáil trédhearcach ar feadh fada.",
         "td_f2": [
-          "Transparent driver-submitted fares",
-          "Comfortable vehicles suitable for long trips",
-          "Freedom to choose preferred driver and price",
-          "Ideal for business, relocation, or personal long-distance journeys."
+          "Praghsanna a chuirtear isteach ag tiománaithe trédhearcacha",
+          "Feithiclí compordacha oiriúnach do thurais fhada",
+          "Saor in aisce chun tiománaí agus praghas is fearr a roghnú",
+          "Oiriúnach do ghnó, athlonnú, nó turais pearsanta fada."
         ],
-        "t_3": "City-to-City Ride-Hire",
-        "td_3": "Reliable transportation between cities within the same country. This service gives passengers flexibility, comfort, and full control over travel schedule—unlike fixed bus or flight times.",
+        "t_3": "Aistriú Cathrach-go-Cathair",
+        "td_3": "Seirbhís aistrithe iontaofa idir cathracha laistigh den tír chéanna. Tugann an tseirbhís seo solúbthacht, compord, agus iomlán smacht ar sceideal taistil—ní cosúil le hamanna bus nó eitilte socraithe.",
         "td_f3": [
-          "Work and business travel",
-          "Visiting family or friends",
-          "Medical appointments",
-          "Shopping trips."
+          "Taistil oibre agus ghnó",
+          "Ag cuairt ar theaghlach nó ar chairde",
+          "Ceapacháin leighis",
+          "Turais siopadóireachta."
         ],
-        "t_4": "Airport Pick-Up & Drop-Off",
-        "td_4": "Door-to-door airport mobility service guaranteeing timely arrival and ease of movement. Drivers pick passengers from any location and drop them directly at their departure terminal.",
+        "t_4": "Tógáil & Tuirlingt Aerfoirt",
+        "td_4": "Seirbhís gluaiseachta aerfoirt doras-go-doras a chinntíonn teacht in am agus éascaíocht gluaiseachta. Tógann tiománaithe paisinéirí ó aon áit agus tuirlingt go díreach ag a dtéarma tuirlingthe.",
         "td_f4": [
-          "Immediate pickup from home, hotel, or office",
-          "Direct terminal drop-off",
-          "Real-time driver tracking",
-          "Multiple vehicle options for individuals and groups."
+          "Tógáil láithreach ó bhaile, ó óstán, nó ó oifig",
+          "Tuirlingt díreach ag an téarma",
+          "Monatóireacht tiománaí i réaltama",
+          "Go leor roghanna feithicle do dhaoine aonair agus do ghrúpaí."
         ],
-        "t_5": "Passenger Transfer",
-        "td_5": "Our general passenger mobility service for everyday transport needs or special private trips. Highly flexible and suitable for short, medium, or long-distance travel.",
+        "t_5": "Aistriú Paisinéirí",
+        "td_5": "Ár seirbhís gluaiseachta paisinéirí ginearálta do riachtanais taistil laethúla nó turais phríobháideacha speisialta. An-socraithe agus oiriúnach do thaisteal gearr, meán, nó fada.",
         "td_f5": [
-          "Vetted professional drivers",
-          "Multiple vehicle categories",
-          "Safe and reliable point-to-point travel",
-          "Ideal for personal, family, or corporate use"
+          "Tiománaithe gairmiúla a bhfuil cáilíocht acu",
+          "Go leor catagóirí feithicle",
+          "Taistil sábháilte agus iontaofa ó phointe go pointe",
+          "Oiriúnach do úsáid phearsanta, teaghlaigh, nó corparáideach"
         ],
-        "t_6": "Item Delivery",
-        "td_6": "Secure transportation of parcels, documents, fragile goods, personal items, and business materials. Suitable for both short and long-distance delivery.",
+        "t_6": "Seachadadh Míreanna",
+        "td_6": "Iompar sábháilte ar phacáistí, doiciméid, earraí briste, earraí pearsanta, agus ábhair ghnó. Oiriúnach do sheachadadh gearr agus fada.",
         "td_f6": [
-          "Secure and safe handling",
-          "Real-time tracking",
-          "Fast door-to-door delivery",
-          "Ideal for urgent or same-day transport"
+          "Láimhseáil shábháilte agus shlán",
+          "Monatóireacht i réaltama",
+          "Seachadadh tapa doras-go-doras",
+          "Oiriúnach do thurais éigeandála nó lae céanna"
         ],
-        "t_7": "Bus Rental",
-        "td_7": "Large-capacity transportation service for events, tours, schools, weddings, and corporate gatherings. Available in multiple seating capacities depending on region.",
+        "t_7": "Cóiríocht Bus",
+        "td_7": "Seirbhís aistrithe le capacitate mór do imeachtaí, turais, scoileanna, bainise, agus comhoibriúcháin corparáideacha. Ar fáil i go leor capacitate suíochán ag brath ar an réigiún.",
         "td_f7": [
-          "Tourist groups",
-          "Event attendees",
-          "Corporate teams",
-          "School outings",
-          "Large families"
+          "Grúpaí turasóireachta",
+          "Freastalaithe imeachtaí",
+          "Foirne corparáideacha",
+          "Turais scoile",
+          "Teaghlaigh mhóra"
         ]
       }
     }

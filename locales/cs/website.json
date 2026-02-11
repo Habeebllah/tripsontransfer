@@ -159,32 +159,92 @@
     "d_0": {
       "s": {
         "t": "Drive with GetTranzport. Maximize Your Earnings.",
-        "d_01": "Join our partner network, get bookings in your area, and",
-        "d_02": "create your own flexible schedule - all with no hidden fees.",
-        "w_t0": "Why GetTranzport",
-        "w_t1": "Why Partner with Us",
+        "d_01": "Připojte se k naší partnerské síti, získejte rezervace ve svém okolí a",
+        "d_02": "Vytvořte si vlastní flexibilní rozvrh - to vše bez skrytých poplatků.",
+        "w_t0": "Proč GetTranzport",
+        "w_t1": "Proč spolupracovat s námi",
         "f": [
           {
-            "t": "Choose Your Hours",
-            "d": "Work when it suits you—day, night, weekends. Accept rides that match your own routine without minimum or maximum limits."
+            "t": "Vyberte si své hodiny",
+            "d": "Pracujte, kdy se vám to hodí - ve dne, v noci, o víkendech. Přijímejte jízdy, které odpovídají vaší vlastní rutině, bez minimálních nebo maximálních limitů."
           },
           {
-            "t": "Transparent & Fair Pay",
-            "d": "We guarantee clear rates—what you see is what you earn. No surprises or phantom deductions."
+            "t": "Transparentní a spravedlivé odměňování",
+            "d": "Garantujeme jasné sazby - co vidíte, to si vyděláte. Žádná překvapení ani zdánlivé srážky."
           },
           {
-            "t": "More Rides, More Income",
-            "d": "Tap into our growing user base. Receive ride requests automatically in your preferred geofenced area."
+            "t": "Více jízd, větší příjem",
+            "d": "Využijte naši rostoucí uživatelskou základnu. Automaticky přijímejte žádosti o jízdu ve vámi preferované geograficky ohraničené oblasti."
           },
           {
-            "t": "Tools & Support You Can Trust",
+            "t": "Nástroje a podpora, kterým můžete důvěřovat",
             "d": "Access real-time trip tracking, driver ratings, local support, and a dashboard that makes managing rides easy."
           }
         ]
       }
     }
   },
-  "footer": "{ \"s\": { \"0\": { \"t\": \"Core Services\", \"i\": [\"Airport Transfer\", \"VIP Transfer\", \"Long Distance Ride-Hire\", \"City-to-City Ride-Hire\", \"Airport Pick-Up & Drop-Off\", \"Passenger Transfer\", \"Item Delivery\", \"Bus Rental\" ] }, \"1\": { \"t\": \"Company\", \"i\": [\"O nás\", \"Země působení\", \"Pro řidiče\", \"Pro podnikatele\", \"Pro zprostředkovatele\" ] }, \"2\": {\n        \"t\": \"Support\", \"i\": [\"Získat nápovědu\", \"Často kladené dotazy\", \"Příručka pro řidiče\", \"Příručka pro cestující\"] }, \"3\": \"T\": \"T\": { \"t\": \"Legal\", \"i\": [ \"Zásady ochrany osobních údajů\", \"Provozní články\", \"Smlouva o poskytování služeb\", \"Obchodní podmínky\", \"Zásady zrušení jízdy a zákazu jízdy s pokyny\" ] }, \"4\": \"i\": [ \"Zásady ochrany osobních údajů\", \"Provozní články\", \"Smlouva o poskytování služeb\", \"Obchodní podmínky\", \"Zásady zrušení jízdy a zákazu jízdy s pokyny\" ] { \"t\": \"Contact\", \"i\": [ \"info@GetTranzport.com\", \"support@GetTranzport.com\", \"+1 812-365-1362 (pouze volání a SMS)\", \"+1 431-334-2841 (pouze chat přes WhatsApp)\" ] }, \"5\": \"Kontakt\": \"5\": { \"t\": \"Stáhněte si naše mobilní aplikace:\", \"p\": \"\\\"GetTranzport\\\" - všudypřítomná jízda (pro cestující)\", \"d\": \"GetTranzport\\\" - všudypřítomná jízda (pro cestující)\": (pro řidiče)\" }, \"6\": \"\\\"GetTranzport\\\" - Ubiquitous Driver (pro řidiče)\": \"Spojte se s námi na našich sociálních platformách\" } } }",
+  "footer": {
+    "s": {
+      "0": {
+        "t": "Core Services",
+        "i": [
+          "Airport Transfer",
+          "VIP Transfer",
+          "Long Distance Ride-Hire",
+          "City-to-City Ride-Hire",
+          "Airport Pick-Up & Drop-Off",
+          "Passenger Transfer",
+          "Item Delivery",
+          "Bus Rental"
+        ]
+      },
+      "1": {
+        "t": "Company",
+        "i": [
+          "About Us",
+          "Countries of operations",
+          "For Drivers",
+          "For business",
+          "For Agents"
+        ]
+      },
+      "2": {
+        "t": "Support",
+        "i": [
+          "Get Help",
+          "FAQS",
+          "Driver Manual",
+          "Passenger Manual"
+        ]
+      },
+      "3": {
+        "t": "Legal",
+        "i": [
+          "Privacy Policy",
+          "Operations Articles",
+          "Service Agreement",
+          "Terms & Conditions",
+          "Ride Cancellation & No-Show Policy with Guidelines"
+        ]
+      },
+      "4": {
+        "t": "Contact",
+        "i": [
+          "info@GetTranzport.com",
+          "support@GetTranzport.com",
+          "+1 812-365-1362 (Call & SMS only)",
+          "+1 431-334-2841 (WhatsApp chat only)"
+        ]
+      },
+      "5": {
+        "t": "Download our mobile apps:",
+        "p": "GetTranzport - Ubiquitous Ride (for passengers)",
+        "d": "GetTranzport - Ubiquitous Driver (for drivers)"
+      },
+      "6": "Connect with us on our social platforms"
+    }
+  },
   "get_offer_text": "Získat nabídky",
   "header_auth_title": "Registrace",
   "header_currency_title": "Měna",
