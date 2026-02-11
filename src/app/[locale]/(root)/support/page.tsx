@@ -17,7 +17,7 @@ export default function page() {
               <h6 className="text-Aqua-300 text-sm font-bold uppercase">
                 customer support
               </h6>
-              <h2 className="text-center text-4xl font-bold lg:max-w-[508px] lg:text-start lg:text-5xl">
+              <h2 className="text-center text-4xl font-bold lg:max-w-127 lg:text-start lg:text-5xl">
                 Have any question? drop a message
               </h2>
               <div className="mt-5 grid w-full gap-5 md:grid-cols-2">
