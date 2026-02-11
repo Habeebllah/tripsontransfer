@@ -1,0 +1,131 @@
+{
+  "hero": {
+    "s": {
+      "h01": "Ride/Km",
+      "h02": "Ride/Hr",
+      "h03": "Delivery/Kg",
+      "h04": "Please select a valid service tab.",
+      "rft_01": "From",
+      "rt_02": "To",
+      "rfplt_03": "Address, airport, hotel",
+      "rpu_01": "Pick Up",
+      "irt_12": "Instant Ride",
+      "ret_02": "Ride ends",
+      "t1_0": "Add Return",
+      "ta_01": "Adult",
+      "tk_02": "Kids",
+      "tl_01": "Luggage",
+      "tk_001": "Infant carrier",
+      "tkd_001": "Up to 10 kg, 6 months",
+      "tk_002": "Convertible seat",
+      "tkd_002": "9-10 kg, 0-7 years",
+      "tk_003": "Booster seat",
+      "tkd_003": "22-36 kg, 6-12 years",
+      "gt__10": "Get Offers",
+      "gd__10": "Done",
+      "hr_01": "End at another location",
+      "hrw_01": "When to pick up",
+      "hrd_01": "for 1hour",
+      "hrd_02": "for 2hours",
+      "hrd_03": "for 3hours",
+      "hrd_04": "for 4hours",
+      "hrd_05": "for 5hours",
+      "dl_01": "Instant Delivery",
+      "dl_pt_01": "Package Type",
+      "dl_com_01": "Comment",
+      "dl_com_01_pl": "Select",
+      "dl_com_01_dp": "Please specify weight, dimensions and contents of your deliv...",
+      "dt_01": "Food",
+      "dt_02": "Groceries",
+      "dt_03": "Documents",
+      "dt_04": "Electronics",
+      "dt_05": "Clothing & Accessories",
+      "dt_06": "Medicines / Pharmacy",
+      "dt_07": "Fragile Items",
+      "dt_08": "Small Parcel",
+      "dt_09": "Medium Parcel",
+      "dt_10": "Large Parcel",
+      "dt_11": "Furniture / Bulky Item",
+      "dt_12": "Flowers & Gifts",
+      "dt_13": "Pet Supplies",
+      "dt_14": "Personal Items",
+      "dt_15": "Stationery / Office Supplies"
+    }
+  },
+  "w_1": {
+    "s": {
+      "h01": "Travel Made Simple & Reliable",
+      "h06": "Why GetTranzport",
+      "p_01": "At GetTranzport.com, our mission is to redefine long-distance travel by making every journey easier, safer, and more transparent for both passengers and drivers. We operate in all cities and all countries of the world — speaking every language and transacting in every currency — to give you a reliable ride-hiring experience anywhere you go.",
+      "ct_1": "Reliable Every Time",
+      "cd_1": "We ensure timely pickups and smooth rides, so you never worry about delays or missed appointments.",
+      "ct_2": "Transparent Pricing",
+      "cd_2": "No hidden costs or surprise fees — get clear, upfront fares you can trust before you book.",
+      "ct_3": "Comfort & Choice",
+      "cd_3": "From economy cars to luxury vans, choose the ride that fits your style, group size, or occasion.",
+      "ct_4": "Safety First Always",
+      "cd_4": "All drivers are verified professionals, vehicles well-maintained, and your journey secured with strict safety standards."
+    }
+  },
+  "ov_2": {
+    "s": {
+      "t_01": "Our fleet of vehicle types",
+      "v_01": "Economy",
+      "v_02": "Comfort",
+      "v_03": "Business",
+      "v_04": "Premium",
+      "v_05": "VIP",
+      "v_06": "SUV",
+      "v_07": "Van",
+      "v_08": "Minibus",
+      "v_09": "Bus",
+      "v_10": "Delivery"
+    }
+  },
+  "u_03": {
+    "s": {
+      "h01": "Who uses GetTranzport",
+      "u_01": "As Carrier",
+      "ud_01": "A GetTranzport carrier is an independent transportation company or driver who partners with the GetTranzport.com online marketplace to offer their services for private transfers, long-distance trips, airport pick-up & drop-off services, and chauffeured rides. GetTranzport acts as an intermediary, connecting passengers with these carriers who provide a range of vehicles, from economy to premium classes of vehicles, and set their own prices. Passengers can view each carrier's profiles, driver's vehicle's photo, and driver's ratings before booking to find a suitable and safe ride according to his/her budget.",
+      "u_02": "As Driver",
+      "ud_02": "A GetTranzport driver is an independent contractor who uses the GetTranzport app to find and complete Passenger's transport requests, which are booked instantly or in advance. <br> Drivers can register through the app or website to receive ride requests, bid on them, and choose which ones to accept to maximize earnings on weekly basis. Drivers are responsible for their own vehicle maintenance and must adhere to GetTranzport's safety guidelines on professionalism and compliance to maintain their rating and avoid penalties.",
+      "u_03": "As Passenger",
+      "ud_03": "A GetTranzport passenger is a customer who uses the GetTranzport.com online marketplace to book private transfers, long-distance trips, airport pick-up & drop-off services, chauffeur-driven rides. <br> These passengers can book various services, such as airport transfers, city rides, or longer intercity journeys, and can view vehicle details, photos, and driver ratings before booking. The platform also allows for features like live location sharing & messaging with the driver and customer support.",
+      "u_04": "As Business Agent",
+      "ud_04": "A GetTranzport business agent is a term that can refer to a driver or transportation company that is partnered with GetTranzport.com, a global online marketplace for passenger trip transfers and chauffeured car rentals. <br> These agents act as the service providers, connecting with passengers through the platform to offer their vehicles and services for airport transfers, hourly car rentals, and other transportation needs. The platform connects them with passengers who can then book rides at competitive prices."
+    }
+  },
+  "r_04": {
+    "s": {
+      "t_01": "Enter your route and select car",
+      "t_02": "Complete booking form",
+      "t_03": "Meet your driver",
+      "td_01": "Enter all the required data in the search field and then choose the desired vehicle.",
+      "td_02": "Enter the details of the lead passenger, add extras if you wish. Proceed to payment and receive your voucher.",
+      "td_03": "You will receive your driver's details 6 hours prior to pickup and he will be waiting for you on-site with a Name Sign."
+    }
+  },
+  "t_05": {
+    "s": {
+      "t_h_t_01": "Stories From the Road",
+      "t_h_t_06": "Testimonies"
+    }
+  },
+  "f_06": {
+    "s": {
+      "h06": "common questions",
+      "h01": "Frequently asked questions",
+      "hp1": "Help desk",
+      "lv1": "LIVE CHAT",
+      "lv_d1": "Contact with customer services.",
+      "q_01": "How do I book a transfer?",
+      "a_01": "Simply enter your pickup and drop-off details, select your vehicle type, review the fare, and confirm your booking in minutes.",
+      "q_02": "Are prices fixed or subject to change?",
+      "a_02": "All prices shown are upfront and fixed. There are no hidden charges — what you see is what you pay.",
+      "q_03": "Can I modify or cancel my booking?",
+      "a_03": "Yes. You can easily modify or cancel a booking through your account dashboard. Cancellation policies may vary by trip type.",
+      "q_04": "How are drivers selected?",
+      "a_04": "All drivers are verified professionals with valid licenses and well-maintained vehicles to ensure safety, reliability, and comfort."
+    }
+  }
+}

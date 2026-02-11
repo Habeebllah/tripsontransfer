@@ -1,0 +1,35 @@
+{
+  "b_0": {
+    "s": {
+      "t": "Seamless Transport Solutions for Your Business",
+      "d_01": "Corporate travel simplified — reliable transfers, custom",
+      "d_02": "pricing, and dedicated support.",
+      "w_t0": "Why GetTranzport",
+      "w_t1": "Why Partner with Us",
+      "f": [
+        {
+          "t": "Customised Travel & Billing",
+          "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+        },
+        {
+          "t": "Scale with Ease",
+          "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+        },
+        {
+          "t": "Reliable & Premium Service",
+          "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+        },
+        {
+          "t": "Dedicated Support & Technology",
+          "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+        }
+      ],
+      "q_01": "Can I set up payments on invoice?",
+      "a_01": "Yes — for approved business partners, we offer monthly invoicing or scheduled billing as needed.",
+      "q_02": "What if I need multiple transfers at once?",
+      "a_02": "We support bulk bookings and recurring reservations, ideal for corporate shuttles, events, or airport transfers.",
+      "q_03": "Are there volume discounts or special rates?",
+      "a_03": "Absolutely — the more you travel, the better the pricing. Custom rates are possible based on partnership scale."
+    }
+  }
+}

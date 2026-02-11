@@ -13,12 +13,14 @@ import { Minus, Plus } from "lucide-react";
 import Image from "next/image";
 import { useBooking } from "@/context/booking-context";
 import BaseButton from "@/components/ui/buttons/base-button";
+import { HeroSchema } from "@/types/translation";
 
 interface KidsSeatModalProps {
   children: React.ReactNode;
+  td: HeroSchema;
 }
 
-export default function KidsSeatModal({ children }: KidsSeatModalProps) {
+export default function KidsSeatModal({ children, td }: KidsSeatModalProps) {
   const { kids, setKids } = useBooking();
   const [open, setOpen] = useState(false);
   const [infant, setInfant] = useState(kids.infant);
@@ -39,9 +41,9 @@ export default function KidsSeatModal({ children }: KidsSeatModalProps) {
   return (
     <Dialog open={open} onOpenChange={setOpen}>
       <DialogTrigger asChild>{children}</DialogTrigger>
-      <DialogContent className="max-h-[89vh] overflow-auto sm:max-w-[425px] p-2! md:p-6!">
+      <DialogContent className="max-h-[89vh] overflow-auto p-2! sm:max-w-106.25 md:p-6!">
         <DialogHeader>
-          <DialogTitle className="text-start!">Kids</DialogTitle>
+          <DialogTitle className="text-start!">{td.tk_02}</DialogTitle>
         </DialogHeader>
         <div className="grid gap-4 py-4">
           <div className="flex items-center justify-between">
@@ -55,10 +57,10 @@ export default function KidsSeatModal({ children }: KidsSeatModalProps) {
               />
               <div>
                 <p className="text-sm font-medium sm:text-base">
-                  Infant carrier
+                  {td.tk_001}
                 </p>
                 <p className="text-xs text-gray-500 sm:text-sm">
-                  Up to 10 kg, 6 months
+                  {td.tkd_001}
                 </p>
               </div>
             </div>
@@ -97,10 +99,10 @@ export default function KidsSeatModal({ children }: KidsSeatModalProps) {
               />
               <div>
                 <p className="text-sm font-medium sm:text-base">
-                  Convertible seat
+                  {td.tk_002}
                 </p>
                 <p className="text-xs text-gray-500 sm:text-sm">
-                  9-10 kg, 0-7 years
+                  {td.tkd_002}
                 </p>
               </div>
             </div>
@@ -138,9 +140,9 @@ export default function KidsSeatModal({ children }: KidsSeatModalProps) {
                 height={56}
               />
               <div>
-                <p className="text-sm font-medium sm:text-base">Booster seat</p>
+                <p className="text-sm font-medium sm:text-base">{td.tk_003}</p>
                 <p className="text-xs text-gray-500 sm:text-sm">
-                  22-36 kg, 6-12 years
+                  {td.tkd_003}
                 </p>
               </div>
             </div>
@@ -173,7 +175,7 @@ export default function KidsSeatModal({ children }: KidsSeatModalProps) {
           onClick={handleSave}
           className="border-Grey-900! bg-Grey-900! w-full"
         >
-          Done
+          {td.gd__10}
         </BaseButton>
       </DialogContent>
     </Dialog>

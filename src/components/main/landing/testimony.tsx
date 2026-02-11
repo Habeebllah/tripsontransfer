@@ -3,6 +3,8 @@
 import DynamicSwiper from "@/components/ui/swiper/dynamic-swiper";
 import GetUserName from "../header/get-user-name";
 import { useTranslation } from "react-i18next";
+import { getI18nData } from "@/helpers/i18n-helper";
+import { TestimonySectionSchema } from "@/types/translation";
 
 const testimonials = [
   {
@@ -49,6 +51,11 @@ const testimonials = [
 
 export default function Testimony() {
   const { t } = useTranslation();
+  const data = getI18nData<TestimonySectionSchema>(
+    t,
+    "landing_page",
+    "t_05.s",
+  );
 
   return (
     <section className="bg-Aqua-300 text-white">
@@ -68,10 +75,10 @@ export default function Testimony() {
                   fill="white"
                 />
               </svg>
-              {t("testimony_heading_title")}
+              {data?.t_h_t_06}
             </h4>
-            <h2 className="max-w-[305px] text-center text-3xl font-bold md:text-4xl lg:text-5xl">
-              {t("testimony_stories_title")}
+            <h2 className="max-w-76.25 text-center text-3xl font-bold md:text-4xl lg:text-5xl">
+              {data?.t_h_t_01}
             </h2>
           </div>
         </div>
@@ -91,7 +98,7 @@ export default function Testimony() {
             place: string;
           }) => {
             return (
-              <div className="col-start mb-9 w-[95%] gap-6 rounded-xl border border-white bg-[#21c462] text-white p-5">
+              <div className="col-start mb-9 w-[95%] gap-6 rounded-xl border border-white bg-[#21c462] p-5 text-white">
                 <p className="text-base font-medium">{info.text}</p>
                 <div className="flex-start gap-4">
                   <GetUserName fullName={info.name} className="size-10" />

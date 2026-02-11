@@ -1,0 +1,29 @@
+{
+  "a_0": {
+    "s": {
+      "t": "Earn More with GetTranzport Agents",
+      "d_01": "Partner with us — get up to 70% commission, full support,",
+      "d_02": "and fast payouts across global markets.",
+      "w_t0": "Why GetTranzport",
+      "w_t1": "Why Partner with Us",
+      "f": [
+        {
+          "t": "Customised Travel & Billing",
+          "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+        },
+        {
+          "t": "Scale with Ease",
+          "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+        },
+        {
+          "t": "Reliable & Premium Service",
+          "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+        },
+        {
+          "t": "Dedicated Support & Technology",
+          "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+        }
+      ]
+    }
+  }
+}

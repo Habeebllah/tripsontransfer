@@ -1,0 +1,30 @@
+{
+  "d_0": {
+    "s": {
+      "t": "Drive with GetTranzport. Maximize Your Earnings.",
+      "d_01": "Join our partner network, get bookings in your area, and",
+      "d_02": "create your own flexible schedule - all with no hidden fees.",
+
+      "w_t0": "Why GetTranzport",
+      "w_t1": "Why Partner with Us",
+      "f": [
+        {
+          "t": "Choose Your Hours",
+          "d": "Work when it suits you—day, night, weekends. Accept rides that match your own routine without minimum or maximum limits."
+        },
+        {
+          "t": "Transparent & Fair Pay",
+          "d": "We guarantee clear rates—what you see is what you earn. No surprises or phantom deductions."
+        },
+        {
+          "t": "More Rides, More Income",
+          "d": "Tap into our growing user base. Receive ride requests automatically in your preferred geofenced area."
+        },
+        {
+          "t": "Tools & Support You Can Trust",
+          "d": "Access real-time trip tracking, driver ratings, local support, and a dashboard that makes managing rides easy."
+        }
+      ]
+    }
+  }
+}

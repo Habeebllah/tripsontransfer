@@ -1,9 +1,13 @@
 "use client";
+
+import { getI18nData } from "@/helpers/i18n-helper";
+import { AboutUsSchema } from "@/types/translation";
 import Image from "next/image";
 import { useTranslation } from "react-i18next";
 
 export default function AboutUsMission() {
   const { t } = useTranslation();
+  const td = getI18nData<AboutUsSchema>(t, "about", "ab_01.s");
 
   return (
     <section className="w-full">
@@ -19,11 +23,11 @@ export default function AboutUsMission() {
                 className="size-14! md:size-20"
               />
               <div className="col-start gap-1">
-                <h3 className="text-lg font-bold sm:max-w-[250px] sm:text-xl md:text-2xl">
-                  {t("mission_title")}
+                <h3 className="text-lg font-bold sm:max-w-62.5 sm:text-xl md:text-2xl">
+                  {td?.mi_t}
                 </h3>
                 <p className="text-Grey-500 text-base font-normal">
-                  {t("mission_desc")}
+                  {td?.mi_d}
                 </p>
               </div>
             </div>
@@ -36,17 +40,22 @@ export default function AboutUsMission() {
                 className="size-14! md:size-20"
               />
               <div className="col-start gap-1">
-                <h3 className="text-lg font-bold sm:max-w-[250px] sm:text-xl md:text-2xl">
-                  {t("vision_title")}
+                <h3 className="text-lg font-bold sm:max-w-62.5 sm:text-xl md:text-2xl">
+                  {td?.vi_t}
                 </h3>
                 <p className="text-Grey-500 text-base font-normal">
-                  {t("vision_desc")}
+                  {td?.vi_d}
                 </p>
               </div>
             </div>
           </div>
           <div className="col-start w-full gap-5">
-            <Image src="/images/about-mission.png" alt="mission image" width={600} height={400} />
+            <Image
+              src="/images/about-mission.png"
+              alt="mission image"
+              width={600}
+              height={400}
+            />
             <div className="col-start border-Grey-100 w-full gap-5 rounded-2xl border px-4 py-5 transition-colors duration-300 md:px-6">
               <Image
                 src={"/svgs/airport-1.svg"}
@@ -56,11 +65,11 @@ export default function AboutUsMission() {
                 className="size-14! md:size-20"
               />
               <div className="col-start gap-1">
-                <h3 className="text-lg font-bold sm:max-w-[250px] sm:text-xl md:text-2xl">
-                  {t("why_we_exist_title")}
+                <h3 className="text-lg font-bold sm:max-w-62.5 sm:text-xl md:text-2xl">
+                  {td?.t_0w}
                 </h3>
                 <p className="text-Grey-500 text-base font-normal">
-                  {t("why_we_exist_desc")}
+                  {td?.t_0d}
                 </p>
               </div>
             </div>

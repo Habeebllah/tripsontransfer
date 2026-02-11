@@ -8,10 +8,15 @@ import { Button } from "@/components/ui/button";
 import { Minus, Plus, X } from "lucide-react";
 import KidsSeatModal from "./kids-seat-modal";
 import { cn } from "@/lib/utils";
-import { useTranslation } from "react-i18next";
+import { CostructionInfoSchema, HeroSchema } from "@/types/translation";
 
-export default function HourTab() {
-  const { t } = useTranslation();
+export default function HourTab({
+  td,
+  otd,
+}: {
+  td: HeroSchema;
+  otd: CostructionInfoSchema;
+}) {
   const {
     register,
     onSubmit,
@@ -39,21 +44,23 @@ export default function HourTab() {
       <form onSubmit={onSubmit} className="w-full space-y-3">
         <AutocompleteInputField
           icon={"/svgs/location.svg"}
-          label={t("ride_from_text")}
-          placeholder={t("ride_from_placeholder")}
+          label={td.rft_01}
+          placeholder={td.rfplt_03}
           name="from"
           register={register("from")}
           setValue={setValue}
           watch={watch}
           errorMessage={errors.from}
           inputClassName="!pr-0"
+          useCurrentLocation={true}
+          currentLocationText={otd.ucl_01}
         />
         {showEndLocation && (
           <div className="flex w-full flex-col items-end justify-end gap-2">
             <AutocompleteInputField
               icon={"/svgs/location.svg"}
-              label={t("ride_to_text")}
-              placeholder={t("ride_from_placeholder")}
+              label={td.rt_02}
+              placeholder={td.rfplt_03}
               name="to"
               register={register("to")}
               setValue={setValue}
@@ -80,14 +87,14 @@ export default function HourTab() {
             onClick={() => setShowEndLocation(true)}
             className="h-12 w-full border-dashed"
           >
-            {t("tab_another_location_text")}
+            {td.hr_01}
           </Button>
         )}
 
         <div className="relative w-full">
           <DateTimePickerField
             name="pickup"
-            label={t("tab_when_pickup_text")}
+            label={td.hrw_01}
             showRenderLabel={true}
             renderLabel={
               <Button
@@ -122,7 +129,7 @@ export default function HourTab() {
                   setValue("time", formattedTime);
                 }}
               >
-                {t("ride_instant_text")}
+                {td.irt_12}
               </Button>
             }
             date={pickupDate ? new Date(pickupDate) : undefined}
@@ -136,7 +143,7 @@ export default function HourTab() {
 
         <DateTimePickerField
           name="rideEndsDate"
-          label={t("ride_ends_text")}
+          label={td.ret_02}
           date={rideEndsDate ? new Date(rideEndsDate) : undefined}
           onDateChange={(date) => setValue("rideEndsDate", date as Date)}
           time={rideEndsTime}
@@ -147,11 +154,11 @@ export default function HourTab() {
 
         <div className="grid grid-cols-4 gap-3">
           {[
-            { label: t("duration_1hour"), value: 60 },
-            { label: t("duration_2hour"), value: 120 },
-            { label: t("duration_3hour"), value: 180 },
-            { label: t("duration_4hour"), value: 240 },
-            { label: t("duration_5hour"), value: 300 },
+            { label: td.hrd_01, value: 60 },
+            { label: td.hrd_02, value: 120 },
+            { label: td.hrd_03, value: 180 },
+            { label: td.hrd_04, value: 240 },
+            { label: td.hrd_05, value: 300 },
           ].map((d) => (
             <Button
               key={d.label}
@@ -168,7 +175,7 @@ export default function HourTab() {
         <div className="grid gap-4 md:grid-cols-3">
           <div className="flex flex-col gap-y-1.5">
             <label htmlFor="adult" className="text-sm font-medium">
-              {t("tab_adult_text")}
+              {td.ta_01}
             </label>
             <div className="border-Grey-100 bg-Grey-10 flex items-center justify-between rounded-lg border px-2.5 py-2">
               <Button
@@ -194,9 +201,9 @@ export default function HourTab() {
 
           <div className="flex flex-col gap-y-1.5">
             <label htmlFor="kids" className="text-sm font-medium">
-              {t("tab_kids_text")}
+              {td.tk_02}
             </label>
-            <KidsSeatModal>
+            <KidsSeatModal td={td}>
               <Button
                 type="button"
                 variant="outline"
@@ -209,7 +216,7 @@ export default function HourTab() {
 
           <div className="flex flex-col gap-y-1.5">
             <label htmlFor="luggage" className="text-sm font-medium">
-              {t("tab_luggage_text")}
+              {td.tl_01}
             </label>
             <div className="border-Grey-100 bg-Grey-10 flex items-center justify-between rounded-lg border px-2.5 py-2">
               <Button
@@ -234,9 +241,7 @@ export default function HourTab() {
           </div>
         </div>
 
-        <SubmitButton isSubmitting={isSubmitting}>
-          {t("get_offer_text")}
-        </SubmitButton>
+        <SubmitButton isSubmitting={isSubmitting}>{td.gt__10}</SubmitButton>
       </form>
     </div>
   );

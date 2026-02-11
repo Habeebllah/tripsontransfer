@@ -1,0 +1,86 @@
+{
+  "c_01n": {
+    "s": {
+      "t": "GetTranzport is now operational on the web. Passengers can book rides and drivers can register while our apps await final approval.",
+      "ucl_01": "Use Current Location"
+    }
+  },
+  "ci_01": {
+    "s": {
+      "t": "Using this site you accept our",
+      "cp_0": "Cookies Policy",
+      "ct_1": "Contact"
+    }
+  },
+  "i_n0": {
+    "s": {
+      "t_0": "Airport Transfer",
+      "td_0": "GetTranzport.com provides seamless airport transportation across the world. Our service ensures smooth, stress-free movement between airports and destinations with real-time flight monitoring, experienced drivers, and fully transparent pricing.",
+      "td_f0": [
+        "Real-time flight tracking",
+        "On-time pickup and drop-off",
+        "Professional, airport-trained drivers",
+        "Upfront pricing with no hidden fees",
+        "Suitable for international travelers."
+      ],
+      "t_1": "VIP Transfer",
+      "td_1": "Our VIP Transfer service offers premium, private, and luxury mobility for executives, celebrities, diplomats, and high-profile individuals.",
+      "td_f1": [
+        "Luxury vehicles (Premium sedans, SUVs, executive cars)",
+        "Discreet, professional drivers",
+        "Priority handling and swift movement",
+        "Comfortable and secure travel",
+        "Ideal for corporate events, business travel, and high-status guests."
+      ],
+      "t_2": "Long-Distance Ride-Hire",
+      "td_2": "Designed for intercity, interstate, and cross-country travel. Passengers choose from multiple driver offers, allowing personalized comfort and transparent long-distance pricing.",
+      "td_f2": [
+        "Transparent driver-submitted fares",
+        "Comfortable vehicles suitable for long trips",
+        "Freedom to choose preferred driver and price",
+        "Ideal for business, relocation, or personal long-distance journeys."
+      ],
+      "t_3": "City-to-City Ride-Hire",
+      "td_3": "Reliable transportation between cities within the same country. This service gives passengers flexibility, comfort, and full control over travel schedule—unlike fixed bus or flight times.",
+      "td_f3": [
+        "Work and business travel",
+        "Visiting family or friends",
+        "Medical appointments",
+        "Shopping trips."
+      ],
+      "t_4": "Airport Pick-Up & Drop-Off",
+      "td_4": "Door-to-door airport mobility service guaranteeing timely arrival and ease of movement. Drivers pick passengers from any location and drop them directly at their departure terminal.",
+      "td_f4": [
+        "Immediate pickup from home, hotel, or office",
+        "Direct terminal drop-off",
+        "Real-time driver tracking",
+        "Multiple vehicle options for individuals and groups."
+      ],
+      "t_5": "Passenger Transfer",
+      "td_5": "Our general passenger mobility service for everyday transport needs or special private trips. Highly flexible and suitable for short, medium, or long-distance travel.",
+      "td_f5": [
+        "Vetted professional drivers",
+        "Multiple vehicle categories",
+        "Safe and reliable point-to-point travel",
+        "Ideal for personal, family, or corporate use"
+      ],
+      "t_6": "Item Delivery",
+      "td_6": "Secure transportation of parcels, documents, fragile goods, personal items, and business materials. Suitable for both short and long-distance delivery.",
+      "td_f6": [
+        "Secure and safe handling",
+        "Real-time tracking",
+        "Fast door-to-door delivery",
+        "Ideal for urgent or same-day transport"
+      ],
+      "t_7": "Bus Rental",
+      "td_7": "Large-capacity transportation service for events, tours, schools, weddings, and corporate gatherings. Available in multiple seating capacities depending on region.",
+      "td_f7": [
+        "Tourist groups",
+        "Event attendees",
+        "Corporate teams",
+        "School outings",
+        "Large families"
+      ]
+    }
+  }
+}

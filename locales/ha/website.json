@@ -1,96 +1,331 @@
 {
+  "about": {
+    "ab_01": {
+      "s": {
+        "h1": "About us",
+        "p_0": "GetTranzport.com is a world-wide long-distance ride-hiring and intercity mobility platform created to transform the global transportation landscape. Registered on August 20, 2024, GetTranzport.com was founded by Mr. Adewale Raheem with a clear mission to end the era of transportation companies dictating unfair fare prices to passengers.",
+        "p_1": "The platform introduces a revolutionary model where professional drivers set their own fare prices, and passengers instantly receive multiple quotes to choose from. This transparent pricing method is known as a private-sector-driven marketplace, where GetTranzport.com acts purely as an intermediary, ensuring fairness and balance without interfering in fare decisions.",
+        "mi_t": "Mission",
+        "mi_d": "To make long-distance travel fair, affordable, transparent, and globally accessible by giving passengers the power to choose their preferred ride prices and service providers.",
+        "vi_t": "Vision",
+        "vi_d": "To become the world’s leading long-distance ride-hiring marketplace—operating across all cities, languages, and currencies—connecting people to safe, professional, and reliable transport anywhere on Earth.",
+        "t_0w": "Why we exist",
+        "t_0d": "The platform was created to address global concerns about unfair and inflated transportation fares. Public complaints from passengers demanding transparency inspired the creation of GetTranzport.com. By enabling drivers to set competitive rates, passengers enjoy freedom of choice and an open, balanced marketplace.",
+        "w_h1": "What we offer",
+        "wo": [
+          {
+            "t": "Instant-Response Ride-Hiring",
+            "d": "Immediate driver offers for urgent trips."
+          },
+          {
+            "t": "Multiple Fare Quotes",
+            "d": "Passengers choose the best price offered by drivers."
+          },
+          {
+            "t": "Worldwide Operations",
+            "d": "Available in all cities, languages, and currencies."
+          },
+          {
+            "t": "Long-Distance & Intercity Rides",
+            "d": "City-to-city and cross-regional travel."
+          },
+          {
+            "t": "Airport Transfers",
+            "d": "Reliable pickup and drop-off worldwide."
+          },
+          {
+            "t": "Chauffeur & Executive Services",
+            "d": "Corporate-level and VIP transportation."
+          },
+          {
+            "t": "Shared Rides",
+            "d": "Cost-effective options through ride-sharing."
+          },
+          {
+            "t": "Delivery & Light Cargo Transport",
+            "d": "For approved goods."
+          }
+        ],
+        "oo": [
+          {
+            "t": "Core values",
+            "l": [
+              "Transparency",
+              "Fairness",
+              "Innovation",
+              "Global Access",
+              "Safety",
+              "Professionalism",
+              "Empowerment"
+            ]
+          },
+          {
+            "t": "Who we serve",
+            "l": [
+              "Long-distance travelers",
+              "Intercity commuters",
+              "Students",
+              "Business professionals",
+              "Families",
+              "Tourists",
+              "Budget-conscious riders",
+              "Emergency travelers",
+              "Drivers seeking fair earning opportunities"
+            ]
+          },
+          {
+            "t": "Global advantage",
+            "d": "GetTranzport.com operates in all cities of every country, supports every major global language, and transacts in all currencies. This makes the platform universally accessible and adaptable to passengers and drivers around the world."
+          },
+          {
+            "t": "A NEW ERA OF LONG-DISTANCE MOBILITY",
+            "d": "GetTranzport.com is redefining transportation with fairness, innovation, and customer choice at its core. Your journey, your driver, your price — worldwide."
+          }
+        ]
+      }
+    }
+  },
   "about_text": "Game da Mu",
-  "about_us_desc": "GetTranzport.com dandamali ne na hayar tafiya mai nisa mai nisa da tsaka-tsaki da aka kirkira don canza yanayin sufuri na duniya. An yi rajista a ranar 20 ga Agusta, 2024, Mista Adewale Raheem ne ya kafa GetTranzport.com tare da manufa mai kyau na kawo karshen zamanin da kamfanonin sufuri ke yanke farashin farashi na rashin adalci ga fasinjoji.",
-  "about_us_desc_2": "Dandalin yana gabatar da samfurin juyin juya hali inda ƙwararrun direbobi ke saita farashin farashin nasu, kuma fasinjoji suna karɓar ƙima da yawa don zaɓar daga. Wannan hanyar farashi ta gaskiya ana kiranta da \"kasuwa mai kaifin kasuwa\", inda GetTranzport.com ke aiki kawai azaman tsaka-tsaki, yana tabbatar da daidaito da daidaito ba tare da tsangwama ba shine yanke shawara.",
-  "agent_desc": "\"Wakilin kasuwanci na GetTranzport\" kalma ce da ke iya komawa ga direba ko kamfanin sufuri wanda ke haɗin gwiwa tare da GetTranzport.com, kasuwan kan layi na duniya don jigilar fasinja da hayar mota.<br> Waɗannan wakilai suna aiki azaman masu ba da sabis, suna haɗawa da fasinjoji ta hanyar dandamali don ba da motocinsu da sabis don canja wurin filin jirgin sama, hayan mota na sa'a, da sauran buƙatun sufuri. Dandalin yana haɗa su tare da fasinjoji waɗanda za su iya yin lissafin tafiya a farashi mai gasa.",
-  "agent_title": "A matsayin Wakilin Kasuwanci",
-  "airport_pickup_dropoff_desc": "Sabis na motsi na ƙofa zuwa kofa yana ba da garantin isowa akan lokaci da sauƙin motsi. Direbobi suna ɗaukar fasinjoji daga kowane wuri kuma su sauke su kai tsaye a tashar tashi.",
-  "airport_pickup_dropoff_feature_1": "Dauke kai tsaye daga gida, otal, ko ofis",
-  "airport_pickup_dropoff_feature_2": "Zazzagewar tashar kai tsaye",
-  "airport_pickup_dropoff_feature_3": "Binciken direba na ainihi",
-  "airport_pickup_dropoff_feature_4": "Zaɓuɓɓukan abin hawa da yawa don daidaikun mutane da ƙungiyoyi.",
-  "airport_transfer_desc": "GetTranzport.com yana samar da sufuri na filayen jirgin sama cikin kwanciyar hankali a duk faɗin duniya. Sabis ɗinmu yana tabbatar da tafiya mai sauƙi, ba tare da damuwa ba tsakanin filayen jirgin sama da wuraren zuwa tare da sa ido kan tashi a ainihin lokaci, direbobi masu ƙwarewa, da kuma farashi mai cikakken haske.",
-  "airport_transfer_feature_1": "Binciken jirgin na ainihi",
-  "airport_transfer_feature_2": "Ɗauka da sauke kaya akan lokaci",
-  "airport_transfer_feature_3": "Kwararrun direbobi masu horar da jirgin sama",
-  "airport_transfer_feature_4": "Farashi na gaba ba tare da boye kudade ba",
-  "airport_transfer_feature_5": "Ya dace da matafiya na ƙasashen waje.",
+  "agent": {
+    "a_0": {
+      "s": {
+        "t": "Earn More with GetTranzport Agents",
+        "d_01": "Partner with us — get up to 70% commission, full support,",
+        "d_02": "and fast payouts across global markets.",
+        "w_t0": "Why GetTranzport",
+        "w_t1": "Why Partner with Us",
+        "f": [
+          {
+            "t": "Customised Travel & Billing",
+            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+          },
+          {
+            "t": "Scale with Ease",
+            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+          },
+          {
+            "t": "Reliable & Premium Service",
+            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+          },
+          {
+            "t": "Dedicated Support & Technology",
+            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+          }
+        ]
+      }
+    }
+  },
   "auth_modal_title": "Shiga ko Rijista",
   "auth_options_email": "Ci gaba da imel",
   "auth_options_google": "Ci gaba da Google",
   "auth_options_phone": "Ci gaba da waya",
-  "bus_rental_desc": "Sabis na sufuri mai girma don abubuwan da suka faru, yawon shakatawa, makarantu, bukukuwan aure, da kuma taron kamfanoni. Akwai a cikin iyakoki masu yawa dangane da yanki.",
-  "bus_rental_feature_1": "Kungiyoyin yawon bude ido",
-  "bus_rental_feature_2": "Masu halarta taron",
-  "bus_rental_feature_3": "Ƙungiyoyin kamfanoni",
-  "bus_rental_feature_4": "Fitowar makaranta",
-  "bus_rental_feature_5": "Manyan iyalai",
-  "carrier_desc": "A \"GetTranzport carrier\" kamfani ne na sufuri mai zaman kansa ko direba wanda ke haɗin gwiwa tare da kasuwar kan layi na GetTranzport.com don ba da sabis ɗin su don canja wuri mai zaman kansa, tafiye-tafiye mai nisa, ɗaukar jirgin sama & sabis na saukarwa, da hawan keke. GetTranzport yana aiki a matsayin mai shiga tsakani, yana haɗa fasinjoji tare da waɗannan dillalai waɗanda ke ba da kewayon ababen hawa, daga tattalin arziƙi zuwa manyan nau'ikan motocin, kuma suna saita farashin nasu. Fasinjoji na iya duba bayanan bayanan kowane mai ɗaukar kaya, hoton motar direba, da ƙimar direba kafin yin booking don nemo madaidaicin tafiya mai aminci bisa ga kasafin kuɗinta.",
-  "carrier_title": "A matsayin mai ɗauka",
-  "city_to_city_ride_hire_desc": "Sufuri mai inganci tsakanin birane a cikin ƙasa ɗaya. Wannan sabis ɗin yana ba fasinjoji sassauci, kwanciyar hankali, da cikakken iko akan jadawalin tafiya - ba kamar lokacin bas ko jirgin sama da aka ƙayyade ba.",
-  "city_to_city_ride_hire_feature_1": "Aiki da tafiya kasuwanci",
-  "city_to_city_ride_hire_feature_2": "Ziyartar dangi ko abokai",
-  "city_to_city_ride_hire_feature_3": "Likita alƙawura",
-  "city_to_city_ride_hire_feature_4": "tafiye-tafiyen siyayya.",
-  "delivery_kg": "Bayarwa/Kg",
+  "business": {
+    "b_0": {
+      "s": {
+        "t": "Seamless Transport Solutions for Your Business",
+        "d_01": "Corporate travel simplified — reliable transfers, custom",
+        "d_02": "pricing, and dedicated support.",
+        "w_t0": "Why GetTranzport",
+        "w_t1": "Why Partner with Us",
+        "f": [
+          {
+            "t": "Customised Travel & Billing",
+            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+          },
+          {
+            "t": "Scale with Ease",
+            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+          },
+          {
+            "t": "Reliable & Premium Service",
+            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+          },
+          {
+            "t": "Dedicated Support & Technology",
+            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+          }
+        ],
+        "q_01": "Can I set up payments on invoice?",
+        "a_01": "Yes — for approved business partners, we offer monthly invoicing or scheduled billing as needed.",
+        "q_02": "What if I need multiple transfers at once?",
+        "a_02": "We support bulk bookings and recurring reservations, ideal for corporate shuttles, events, or airport transfers.",
+        "q_03": "Are there volume discounts or special rates?",
+        "a_03": "Absolutely — the more you travel, the better the pricing. Custom rates are possible based on partnership scale."
+      }
+    }
+  },
   "destinations_text": "Kasashen da ake gudanar da ayyuka",
-  "driver_desc": "Direban GetTranzport ɗan kwangila ne mai zaman kansa wanda ke amfani da ƙa'idar GetTranzport don nemo da kammala buƙatun jigilar Fasinja, waɗanda aka yi rajista nan take ko a gaba.<br> Direbobi za su iya yin rajista ta hanyar app ko gidan yanar gizon don karɓar buƙatun hawa, ba da izini a kansu, da zaɓar waɗanda za su karɓa don haɓaka kuɗin shiga kowane mako. Direbobi suna da alhakin kula da abin hawan nasu kuma dole ne su bi ka'idodin aminci na GetTranzport akan ƙwararru da yarda don kiyaye ƙimar su da guje wa hukunci.",
-  "driver_title": "A Matsayin Direba",
-  "duration_1hour": "na 1 hour",
-  "duration_2hour": "na 2hours",
-  "duration_3hour": "na 3 hours",
-  "duration_4hour": "na tsawon awanni 4",
-  "duration_5hour": "na tsawon awanni 5",
-  "faq_heading_title": "tambayoyin gama gari",
-  "faq_help_desk_text": "Teburin taimako",
-  "faq_live_chat_desc": "Tuntuɓi sabis na abokin ciniki.",
-  "faq_live_chat_text": "LIVE CHAT",
-  "faq_title": "Tambayoyin da ake yawan yi",
-  "flight_car_1": "Tattalin Arziki",
-  "flight_car_10": "Isarwa",
-  "flight_car_2": "Ta'aziyya",
-  "flight_car_3": "Kasuwanci",
-  "flight_car_4": "Premium",
-  "flight_car_5": "VIP",
-  "flight_car_6": "SUV",
-  "flight_car_7": "Van",
-  "flight_car_8": "Minibus",
-  "flight_car_9": "Bas",
-  "flight_title": "Nau'ikan motocinmu",
+  "driver": {
+    "d_0": {
+      "s": {
+        "t": "Drive with GetTranzport. Maximize Your Earnings.",
+        "d_01": "Join our partner network, get bookings in your area, and",
+        "d_02": "create your own flexible schedule - all with no hidden fees.",
+        "w_t0": "Why GetTranzport",
+        "w_t1": "Why Partner with Us",
+        "f": [
+          {
+            "t": "Choose Your Hours",
+            "d": "Work when it suits you—day, night, weekends. Accept rides that match your own routine without minimum or maximum limits."
+          },
+          {
+            "t": "Transparent & Fair Pay",
+            "d": "We guarantee clear rates—what you see is what you earn. No surprises or phantom deductions."
+          },
+          {
+            "t": "More Rides, More Income",
+            "d": "Tap into our growing user base. Receive ride requests automatically in your preferred geofenced area."
+          },
+          {
+            "t": "Tools & Support You Can Trust",
+            "d": "Access real-time trip tracking, driver ratings, local support, and a dashboard that makes managing rides easy."
+          }
+        ]
+      }
+    }
+  },
   "footer": "{ \"s\": { \"0\": { \"t\": \"Ayyukan Musamman\", \"i\": [ \"Canja Filin Jirgin Sama\", \"Canja VIP\", \"Hayar Hayar Nisa Mai Nisa\", \"Hayar Hayar Jirgin Sama zuwa Birni\", \"Ɗaukar Jirgin Sama da Saukewa\", \"Canja Fasinja\", \"Isar da Kaya\", \"Hayar Bas\" ] }, \"1\": { \"t\": \"Kamfani\", \"i\": [ \"Game da Mu\", \"Ƙasashen Ayyuka\", \"Ga Direbobi\", \"Ga Kasuwanci\", \"Ga Wakilai\" ] }, \"2\": { \"t\": \"Tallafi\", \"i\": [\"Nemi Taimako\", \"Tambayoyin da Ake Yawan Yi\", \"Littafin Jagorar Direba\", \"Littafin Jagorar Fasinja\"] }, \"3\": { \"t\": \"Shari'a\", \"i\": [ \"Manufar Sirri\", \"Labarun Ayyuka\", \"Yarjejeniyar Sabis\", \"Sharuɗɗa & Ka'idoji\", \"Soke Hayar Haya & Dokar Ba a Nunawa Tare da Jagorori\" ] }, \"4\": { \"t\": \"Tuntuɓi\", \"i\": [ \"info@GetTranzport.com\", \"support@GetTranzport.com\", \"+1 812-365-1362 (Kira & SMS kawai)\", \"+1 431-334-2841 (Tattaunawar WhatsApp kawai)\" ] }, \"5\": { \"t\": \"Sauke manhajojin wayar mu:\", \"p\": \"\\\"GetTranzport\\\" - Ubiquitous Ride (ga fasinjoji)\", \"d\": \"\\\"GetTranzport\\\" - Ubiquitous Driver (ga direbobi)\" }, \"6\": \"Haɗa tare da mu a dandamalin sada zumunta\" } }\n",
-  "footer_airport_pickup_dropoff_text": "Daukewar Filin Jirgin Sama & Kashewa",
-  "footer_city_to_city_ride_hire_text": "Ride-Biri-zuwa Birni",
-  "footer_company_text": "Kamfanin",
-  "footer_company_title": "Samu App",
-  "footer_core_services_text": "Core Services",
-  "footer_item_delivery_text": "Isar da Abun",
-  "footer_legal_text": "Shari'a",
-  "footer_long_distance_ride_hire_text": "Ride-Hayar Dogon Nisa",
-  "footer_passenger_transfer_text": "Canja wurin Fasinja",
   "get_offer_text": "Sami Tayi",
   "header_auth_title": "Yi rijista",
   "header_currency_title": "Kudi",
   "header_language_no_results": "Ba a sami sakamako ba",
   "header_language_search": "Bincika",
   "header_language_title": "Harshe",
-  "item_delivery_desc": "Amintaccen jigilar fakiti, takardu, kayayyaki masu rauni, abubuwan sirri, da kayan kasuwanci. Ya dace da duka gajere da isar da nisa.",
   "item_delivery_feature_1": "Amintaccen aiki da aminci",
   "item_delivery_feature_2": "Sa ido na ainihi",
   "item_delivery_feature_3": "Saurin isar da kofa zuwa kofa",
   "item_delivery_feature_4": "Mafi dacewa don jigilar gaggawa ko rana guda",
-  "langing_faq_1_desc": "Kawai shigar da bayanan ɗaukar hoto da saukarwa, zaɓi nau'in abin hawan ku, bitar kudin mota, kuma tabbatar da yin ajiyar ku cikin mintuna.",
-  "langing_faq_1_title": "Ta yaya zan yi ajiyar wuri?",
-  "langing_faq_2_desc": "Duk farashin da aka nuna suna gaba da kayyade. Babu ɓoyayyiyar caji - abin da kuke gani shine abin da kuke biya.",
-  "langing_faq_2_title": "Shin ƙayyadaddun farashin ko ana iya canzawa?",
-  "langing_faq_3_desc": "Ee. Kuna iya sauƙaƙe ko soke yin rajista ta hanyar dashboard ɗin asusunku. Manufofin sokewa na iya bambanta ta nau'in tafiya.",
-  "langing_faq_3_title": "Zan iya gyara ko soke yin rajista na?",
-  "langing_faq_4_desc": "Dukkan direbobi an tabbatar da ƙwararrun ƙwararru tare da ingantattun lasisi da motoci masu inganci don tabbatar da aminci, aminci, da kwanciyar hankali.",
-  "langing_faq_4_title": "Ta yaya ake zabar direbobi?",
-  "long_distance_ride_hire_desc": "An tsara shi don tafiye-tafiye tsakanin birane, jihohi, da kuma tsakanin ƙasashe. Fasinjoji suna zaɓar daga cikin tayin direbobi da yawa, wanda ke ba da damar jin daɗi na musamman da farashi mai kyau na nesa.",
-  "long_distance_ride_hire_feature_1": "Farashin farashi na direba na gaskiya",
-  "long_distance_ride_hire_feature_2": "Motoci masu daɗi waɗanda suka dace da dogayen tafiye-tafiye",
-  "long_distance_ride_hire_feature_3": "'Yancin zaɓin fitaccen direba da farashi",
-  "long_distance_ride_hire_feature_4": "Mafi dacewa don kasuwanci, ƙaura, ko tafiye-tafiye mai nisa na sirri.",
+  "landing_page": {
+    "hero": {
+      "s": {
+        "h01": "Ride/Km",
+        "h02": "Ride/Hr",
+        "h03": "Delivery/Kg",
+        "h04": "Please select a valid service tab.",
+        "rft_01": "From",
+        "rt_02": "To",
+        "rfplt_03": "Address, airport, hotel",
+        "rpu_01": "Pick Up",
+        "irt_12": "Instant Ride",
+        "ret_02": "Ride ends",
+        "t1_0": "Add Return",
+        "ta_01": "Adult",
+        "tk_02": "Kids",
+        "tl_01": "Luggage",
+        "tk_001": "Infant carrier",
+        "tkd_001": "Up to 10 kg, 6 months",
+        "tk_002": "Convertible seat",
+        "tkd_002": "9-10 kg, 0-7 years",
+        "tk_003": "Booster seat",
+        "tkd_003": "22-36 kg, 6-12 years",
+        "gt__10": "Get Offers",
+        "gd__10": "Done",
+        "hr_01": "End at another location",
+        "hrw_01": "When to pick up",
+        "hrd_01": "for 1hour",
+        "hrd_02": "for 2hours",
+        "hrd_03": "for 3hours",
+        "hrd_04": "for 4hours",
+        "hrd_05": "for 5hours",
+        "dl_01": "Instant Delivery",
+        "dl_pt_01": "Package Type",
+        "dl_com_01": "Comment",
+        "dl_com_01_pl": "Select",
+        "dl_com_01_dp": "Please specify weight, dimensions and contents of your deliv...",
+        "dt_01": "Food",
+        "dt_02": "Groceries",
+        "dt_03": "Documents",
+        "dt_04": "Electronics",
+        "dt_05": "Clothing & Accessories",
+        "dt_06": "Medicines / Pharmacy",
+        "dt_07": "Fragile Items",
+        "dt_08": "Small Parcel",
+        "dt_09": "Medium Parcel",
+        "dt_10": "Large Parcel",
+        "dt_11": "Furniture / Bulky Item",
+        "dt_12": "Flowers & Gifts",
+        "dt_13": "Pet Supplies",
+        "dt_14": "Personal Items",
+        "dt_15": "Stationery / Office Supplies"
+      }
+    },
+    "w_1": {
+      "s": {
+        "h01": "Travel Made Simple & Reliable",
+        "h06": "Why GetTranzport",
+        "p_01": "At GetTranzport.com, our mission is to redefine long-distance travel by making every journey easier, safer, and more transparent for both passengers and drivers. We operate in all cities and all countries of the world — speaking every language and transacting in every currency — to give you a reliable ride-hiring experience anywhere you go.",
+        "ct_1": "Reliable Every Time",
+        "cd_1": "We ensure timely pickups and smooth rides, so you never worry about delays or missed appointments.",
+        "ct_2": "Transparent Pricing",
+        "cd_2": "No hidden costs or surprise fees — get clear, upfront fares you can trust before you book.",
+        "ct_3": "Comfort & Choice",
+        "cd_3": "From economy cars to luxury vans, choose the ride that fits your style, group size, or occasion.",
+        "ct_4": "Safety First Always",
+        "cd_4": "All drivers are verified professionals, vehicles well-maintained, and your journey secured with strict safety standards."
+      }
+    },
+    "ov_2": {
+      "s": {
+        "t_01": "Our fleet of vehicle types",
+        "v_01": "Economy",
+        "v_02": "Comfort",
+        "v_03": "Business",
+        "v_04": "Premium",
+        "v_05": "VIP",
+        "v_06": "SUV",
+        "v_07": "Van",
+        "v_08": "Minibus",
+        "v_09": "Bus",
+        "v_10": "Delivery"
+      }
+    },
+    "u_03": {
+      "s": {
+        "h01": "Who uses GetTranzport",
+        "u_01": "As Carrier",
+        "ud_01": "A GetTranzport carrier is an independent transportation company or driver who partners with the GetTranzport.com online marketplace to offer their services for private transfers, long-distance trips, airport pick-up & drop-off services, and chauffeured rides. GetTranzport acts as an intermediary, connecting passengers with these carriers who provide a range of vehicles, from economy to premium classes of vehicles, and set their own prices. Passengers can view each carrier's profiles, driver's vehicle's photo, and driver's ratings before booking to find a suitable and safe ride according to his/her budget.",
+        "u_02": "As Driver",
+        "ud_02": "A GetTranzport driver is an independent contractor who uses the GetTranzport app to find and complete Passenger's transport requests, which are booked instantly or in advance. <br> Drivers can register through the app or website to receive ride requests, bid on them, and choose which ones to accept to maximize earnings on weekly basis. Drivers are responsible for their own vehicle maintenance and must adhere to GetTranzport's safety guidelines on professionalism and compliance to maintain their rating and avoid penalties.",
+        "u_03": "As Passenger",
+        "ud_03": "A GetTranzport passenger is a customer who uses the GetTranzport.com online marketplace to book private transfers, long-distance trips, airport pick-up & drop-off services, chauffeur-driven rides. <br> These passengers can book various services, such as airport transfers, city rides, or longer intercity journeys, and can view vehicle details, photos, and driver ratings before booking. The platform also allows for features like live location sharing & messaging with the driver and customer support.",
+        "u_04": "As Business Agent",
+        "ud_04": "A GetTranzport business agent is a term that can refer to a driver or transportation company that is partnered with GetTranzport.com, a global online marketplace for passenger trip transfers and chauffeured car rentals. <br> These agents act as the service providers, connecting with passengers through the platform to offer their vehicles and services for airport transfers, hourly car rentals, and other transportation needs. The platform connects them with passengers who can then book rides at competitive prices."
+      }
+    },
+    "r_04": {
+      "s": {
+        "t_01": "Enter your route and select car",
+        "t_02": "Complete booking form",
+        "t_03": "Meet your driver",
+        "td_01": "Enter all the required data in the search field and then choose the desired vehicle.",
+        "td_02": "Enter the details of the lead passenger, add extras if you wish. Proceed to payment and receive your voucher.",
+        "td_03": "You will receive your driver's details 6 hours prior to pickup and he will be waiting for you on-site with a Name Sign."
+      }
+    },
+    "t_05": {
+      "s": {
+        "t_h_t_01": "Stories From the Road",
+        "t_h_t_06": "Testimonies"
+      }
+    },
+    "f_06": {
+      "s": {
+        "h06": "common questions",
+        "h01": "Frequently asked questions",
+        "hp1": "Help desk",
+        "lv1": "LIVE CHAT",
+        "lv_d1": "Contact with customer services.",
+        "q_01": "How do I book a transfer?",
+        "a_01": "Simply enter your pickup and drop-off details, select your vehicle type, review the fare, and confirm your booking in minutes.",
+        "q_02": "Are prices fixed or subject to change?",
+        "a_02": "All prices shown are upfront and fixed. There are no hidden charges — what you see is what you pay.",
+        "q_03": "Can I modify or cancel my booking?",
+        "a_03": "Yes. You can easily modify or cancel a booking through your account dashboard. Cancellation policies may vary by trip type.",
+        "q_04": "How are drivers selected?",
+        "a_04": "All drivers are verified professionals with valid licenses and well-maintained vehicles to ensure safety, reliability, and comfort."
+      }
+    }
+  },
   "menu_drawer": {
     "s": {
       "0": {
@@ -135,107 +370,134 @@
       }
     }
   },
-  "mission_desc": "Don yin tafiye-tafiye mai nisa mai adalci, mai araha, a bayyane, da kuma samun dama ga duniya ta hanyar baiwa fasinjoji ikon zaɓar farashin hawan da suka fi so da masu ba da sabis.",
-  "mission_title": "Manufar",
-  "not_tab_info": "Babu Tab da aka zaɓa",
-  "other_offer_desc_1_1": "Bayyana gaskiya",
-  "other_offer_desc_1_2": "Adalci",
-  "other_offer_desc_1_3": "Bidi'a",
-  "other_offer_desc_1_4": "Shiga Duniya",
-  "other_offer_desc_1_5": "Tsaro",
-  "other_offer_desc_1_6": "Ƙwarewa",
-  "other_offer_desc_1_7": "Karfafawa",
-  "other_offer_desc_2_1": "Matafiya masu nisa",
-  "other_offer_desc_2_2": "Matafiya masu tsaka-tsaki",
-  "other_offer_desc_2_3": "Dalibai",
-  "other_offer_desc_2_4": "Masana harkokin kasuwanci",
-  "other_offer_title_1": "Mahimman ƙima",
-  "other_offer_title_2": "Wanda muke bauta wa",
-  "our_users_title": "Wanda ke amfani da GetTranzport",
-  "passenger_desc": "Fasinja \"GetTranzport\" abokin ciniki ne wanda ke amfani da kasuwar kan layi na GetTranzport.com don yin lissafin canja wuri na sirri, tafiye-tafiye mai nisa, ɗaukar jirgin sama & sabis na saukarwa, tuki mai tuƙi.<br> Waɗannan fasinjojin na iya yin ajiyar ayyuka daban-daban, kamar canja wurin filin jirgin sama, tafiye-tafiyen birni, ko tafiye-tafiye mafi tsayi, kuma suna iya duba bayanan abin hawa, hotuna, da ƙimar direba kafin yin ajiya. Dandalin kuma yana ba da damar fasali kamar raba wurin kai tsaye & saƙo tare da direba da tallafin abokin ciniki.",
-  "passenger_title": "A Matsayin Fasinja",
-  "passenger_transfer_desc": "Babban sabis ɗin motsi na fasinja don buƙatun sufuri na yau da kullun ko balaguron sirri na musamman. Mai sauƙin sassauƙa da dacewa da gajere, matsakaici, ko tafiya mai nisa.",
-  "passenger_transfer_feature_1": "ƙwararrun direbobin da aka tantance",
-  "passenger_transfer_feature_2": "Rukunin abin hawa da yawa",
-  "passenger_transfer_feature_3": "Amintacciya kuma abin dogaron tafiya aya zuwa aya",
-  "passenger_transfer_feature_4": "Mafi dacewa don amfanin kai, iyali, ko na kamfani",
+  "operation": {
+    "des_01": {
+      "s": {
+        "ht_1": "Explore",
+        "ht_2": "Where We",
+        "ht_3": "Serve You Best",
+        "p_0": "Check popular routes, fares & travel times — discover your",
+        "p_1": "next seamless transfer experience.",
+        "ga_1": "Get The App",
+        "oa_1": "or",
+        "su_2": "Sign up",
+        "wt_01": "Why GetTranzport",
+        "wp_01": "Our Extensive Coverage",
+        "dis_01": "DISCLAIMER:",
+        "dis_c_02": "GetTranzport, together with its mobile app, operates as a booking platform that connects passengers with independent transport service providers. All transportation services are delivered directly by these providers to clients and are independent of the GetTranzport platform. GetTranzport does not control or dictate the terms and conditions under which transport services are offered. Our role is solely that of an intermediary — facilitating the booking process, not delivering the transport services themselves.",
+        "q_01": "How often do I get paid?",
+        "a_01": "Payments are processed weekly (or more often, depending on region) once your earnings reach a minimum threshold.",
+        "q_02": "Is there a loyalty or bonus plan?",
+        "a_02": "Yes — agents who reach performance milestones unlock higher commission rates and bonuses.",
+        "q_03": "Can I promote multiple vehicle types?",
+        "a_03": "Absolutely. You can refer rides across all vehicle classes available in your region.",
+        "q_04": "What support do I get?",
+        "a_04": "You’ll have access to multilingual support, training resources, and a dedicated partner manager."
+      }
+    }
+  },
+  "others": {
+    "c_01n": {
+      "s": {
+        "t": "GetTranzport is now operational on the web. Passengers can book rides and drivers can register while our apps await final approval.",
+        "ucl_01": "Use Current Location"
+      }
+    },
+    "ci_01": {
+      "s": {
+        "t": "Using this site you accept our",
+        "cp_0": "Cookies Policy",
+        "ct_1": "Contact"
+      }
+    },
+    "i_n0": {
+      "s": {
+        "t_0": "Airport Transfer",
+        "td_0": "GetTranzport.com provides seamless airport transportation across the world. Our service ensures smooth, stress-free movement between airports and destinations with real-time flight monitoring, experienced drivers, and fully transparent pricing.",
+        "td_f0": [
+          "Real-time flight tracking",
+          "On-time pickup and drop-off",
+          "Professional, airport-trained drivers",
+          "Upfront pricing with no hidden fees",
+          "Suitable for international travelers."
+        ],
+        "t_1": "VIP Transfer",
+        "td_1": "Our VIP Transfer service offers premium, private, and luxury mobility for executives, celebrities, diplomats, and high-profile individuals.",
+        "td_f1": [
+          "Luxury vehicles (Premium sedans, SUVs, executive cars)",
+          "Discreet, professional drivers",
+          "Priority handling and swift movement",
+          "Comfortable and secure travel",
+          "Ideal for corporate events, business travel, and high-status guests."
+        ],
+        "t_2": "Long-Distance Ride-Hire",
+        "td_2": "Designed for intercity, interstate, and cross-country travel. Passengers choose from multiple driver offers, allowing personalized comfort and transparent long-distance pricing.",
+        "td_f2": [
+          "Transparent driver-submitted fares",
+          "Comfortable vehicles suitable for long trips",
+          "Freedom to choose preferred driver and price",
+          "Ideal for business, relocation, or personal long-distance journeys."
+        ],
+        "t_3": "City-to-City Ride-Hire",
+        "td_3": "Reliable transportation between cities within the same country. This service gives passengers flexibility, comfort, and full control over travel schedule—unlike fixed bus or flight times.",
+        "td_f3": [
+          "Work and business travel",
+          "Visiting family or friends",
+          "Medical appointments",
+          "Shopping trips."
+        ],
+        "t_4": "Airport Pick-Up & Drop-Off",
+        "td_4": "Door-to-door airport mobility service guaranteeing timely arrival and ease of movement. Drivers pick passengers from any location and drop them directly at their departure terminal.",
+        "td_f4": [
+          "Immediate pickup from home, hotel, or office",
+          "Direct terminal drop-off",
+          "Real-time driver tracking",
+          "Multiple vehicle options for individuals and groups."
+        ],
+        "t_5": "Passenger Transfer",
+        "td_5": "Our general passenger mobility service for everyday transport needs or special private trips. Highly flexible and suitable for short, medium, or long-distance travel.",
+        "td_f5": [
+          "Vetted professional drivers",
+          "Multiple vehicle categories",
+          "Safe and reliable point-to-point travel",
+          "Ideal for personal, family, or corporate use"
+        ],
+        "t_6": "Item Delivery",
+        "td_6": "Secure transportation of parcels, documents, fragile goods, personal items, and business materials. Suitable for both short and long-distance delivery.",
+        "td_f6": [
+          "Secure and safe handling",
+          "Real-time tracking",
+          "Fast door-to-door delivery",
+          "Ideal for urgent or same-day transport"
+        ],
+        "t_7": "Bus Rental",
+        "td_7": "Large-capacity transportation service for events, tours, schools, weddings, and corporate gatherings. Available in multiple seating capacities depending on region.",
+        "td_f7": [
+          "Tourist groups",
+          "Event attendees",
+          "Corporate teams",
+          "School outings",
+          "Large families"
+        ]
+      }
+    }
+  },
   "resend_otp_code": "Sake aika lamba a ciki",
   "resend_otp_email": "Ban sami lambar ba?",
-  "ride_ends_text": "Tafiya ta ƙare",
-  "ride_from_placeholder": "Adireshin, filin jirgin sama, otal",
-  "ride_from_text": "Daga",
-  "ride_hr": "Tafiya/Hr",
-  "ride_instant_text": "Tafiya kai tsaye",
-  "ride_km": "Tafiya/km",
-  "ride_pick_up": "Dauka",
   "ride_pick_up_am": "AM",
   "ride_pick_up_date": "Zaɓi kwanan wata",
   "ride_pick_up_done_text": "Anyi",
   "ride_pick_up_pm": "PM",
   "ride_pick_up_time": "Zaɓi lokaci",
   "ride_to_text": "Zuwa",
-  "route_desc_1": "Shigar da duk bayanan da ake buƙata a cikin filin bincike sannan zaɓi abin hawa da ake so.",
-  "route_desc_2": "Shigar da bayanan fasinja gubar, ƙara ƙarin idan kuna so. Ci gaba don biyan kuɗi kuma karɓi baucan ku.",
-  "route_desc_3": "Za ku karɓi bayanan direbanku sa'o'i 6 kafin ɗaukar hoto kuma zai jira ku a kan rukunin yanar gizon tare da Alamar Suna.",
-  "route_title_1": "Shigar da hanyar ku kuma zaɓi mota",
-  "route_title_2": "Cikakkun fom na yin ajiya",
-  "route_title_3": "Haɗu da direbanku",
   "sign_up_email_button": "Nemi OTP",
   "sign_up_email_label": "Imel",
   "sign_up_email_placeholder": "adireshin i-mel dinka",
   "sign_up_email_text": "Ta hanyar yin rijista, kun yarda da mu",
   "sign_up_email_text_2": "haka kuma da",
   "sign_up_phone_label": "Lambar tarho",
-  "tab_add_return_text": "Ƙara Komawa",
-  "tab_adult_text": "Manya",
-  "tab_another_location_text": "Ƙare a wani wuri",
-  "tab_comment_placeholder": "Da fatan za a ƙayyade nauyi, girma da abubuwan da ke cikin isar da ku...",
-  "tab_comment_text": "Sharhi",
-  "tab_kids_text": "Yara",
-  "tab_luggage_text": "Kayan kaya",
   "tab_return": "Komawa",
-  "tab_when_pickup_text": "Lokacin karba",
-  "testimony_heading_title": "Shaida",
-  "testimony_stories_title": "Labarun Daga Hanya",
   "verify_email_text": "Mun aika da lambar zuwa naka",
   "verify_email_text_2": "da fatan za a duba shi kuma shigar da lambar",
-  "verify_email_title": "Tabbatar da OTP",
-  "vip_transfer_desc": "Sabis ɗinmu na VIP Transfer yana ba da damar yin amfani da kayayyaki masu inganci, na sirri, da na alfarma ga manyan jami'ai, fitattun mutane, jami'an diflomasiyya, da manyan mutane.",
-  "vip_transfer_feature_1": "Motocin alatu (Sedans masu tsada, SUVs, manyan motoci)",
-  "vip_transfer_feature_2": "Mai hankali, ƙwararrun direbobi",
-  "vip_transfer_feature_3": "Gudanar da fifiko da kuma saurin motsi",
-  "vip_transfer_feature_4": "Tafiya mai daɗi da aminci",
-  "vip_transfer_feature_5": "Ya dace da tarurrukan kamfanoni, tafiye-tafiyen kasuwanci, da kuma baƙi masu matsayi mai girma.",
-  "vision_desc": "Don zama babban kasuwar hayar tafiya mai nisa a duniya-mai aiki a duk garuruwa, harsuna, da kudade-haɗin mutane zuwa aminci, ƙwararru, amintaccen sufuri a ko'ina cikin Duniya.",
-  "vision_title": "Hangen nesa",
-  "what_we_offer_desc_1": "Direba na gaggawa yana ba da tafiye-tafiye na gaggawa.",
-  "what_we_offer_desc_2": "Fasinjoji suna zaɓar mafi kyawun farashin da direbobi ke bayarwa.",
-  "what_we_offer_desc_3": "Akwai a cikin duk birane, harsuna, da agogo.",
-  "what_we_offer_desc_4": "Biri zuwa birni da tafiye-tafiye na yanki.",
-  "what_we_offer_desc_5": "Dogaro da ɗaukar hoto da saukarwa a duk duniya.",
-  "what_we_offer_desc_6": "Matsayin kamfani da sufuri na VIP.",
-  "what_we_offer_desc_7": "Zaɓuɓɓuka masu tsada ta hanyar raba tafiya.",
-  "what_we_offer_desc_8": "Don kayan da aka amince.",
-  "what_we_offer_title_1": "Amsa Kai-tsaye Hayar Hayar",
-  "what_we_offer_title_2": "Kalaman Fare da yawa",
-  "what_we_offer_title_3": "Ayyuka na Duniya",
-  "what_we_offer_title_4": "Dogon Nisa & Kewayawa",
-  "what_we_offer_title_5": "Canja wurin filin jirgin sama",
-  "what_we_offer_title_6": "Chauffeur & Ayyukan Gudanarwa",
-  "what_we_offer_title_7": "Hawan da Aka Raba",
-  "what_we_offer_title_8": "Fakiti & Hasken Kaya Transport",
-  "what_we_offer_title_text": "Abin da muke bayarwa",
-  "why_1_desc": "Muna tabbatar da ɗaukar kaya akan lokaci da tafiya cikin santsi, don haka kada ku damu da jinkiri ko rasa alƙawura.",
-  "why_1_title": "Amintacce Kowane Lokaci",
-  "why_2_desc": "Babu wasu kuɗaɗen ɓoye ko kuɗin mamaki — sami farashi masu kyau da za ku iya amincewa da su kafin ku yi booking.",
-  "why_2_title": "Farashi a bayyane",
-  "why_3_desc": "Daga motocin tattalin arziki zuwa manyan motocin alfarma, zaɓi abin hawan da ya dace da salon ku, girman rukuni, ko taron ku.",
-  "why_3_title": "Ta'aziyya & Zabi",
-  "why_4_desc": "Dukkan direbobi kwararrun kwararru ne, motocin ana kiyaye su da kyau, kuma an amintar da tafiyar ku tare da tsauraran matakan tsaro.",
-  "why_4_title": "Tsaro Na Farko Koyaushe",
-  "why_desc": "A GetTranzport.com, manufarmu ita ce sake fasalin tafiye-tafiye mai nisa ta hanyar sauƙaƙa kowace tafiya, mafi aminci, da ƙari ga fasinjoji da direbobi. Muna aiki a duk birane da duk ƙasashen duniya - magana da kowane harshe da mu'amala a kowane kuɗi - don ba ku ingantaccen hayar hayar tuki a duk inda kuka je.",
-  "why_heading_title": "Me yasa GetTranzport",
-  "why_title": "Tafiya Mai Sauƙi & Abin dogaro",
-  "why_we_exist_desc": "An kirkiro dandalin don magance matsalolin duniya game da rashin adalci da hauhawar farashin sufuri. Korafe-korafen jama'a daga fasinjojin da ke neman bayyana gaskiya sun haifar da kirkirar GetTranzport.com. Ta hanyar baiwa direbobi damar saita farashin gasa, fasinjoji suna jin daɗin yancin zaɓi da kuma buɗe, daidaiton kasuwa.",
-  "why_we_exist_title": "Me ya sa muke wanzuwa"
+  "verify_email_title": "Tabbatar da OTP"
 }

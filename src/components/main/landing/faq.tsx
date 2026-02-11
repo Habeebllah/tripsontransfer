@@ -1,28 +1,29 @@
 "use client";
 
+import { getI18nData } from "@/helpers/i18n-helper";
 import { cn } from "@/lib/utils";
-import { TFunction } from "i18next";
+import { FaqSectionSchema } from "@/types/translation";
 import { Minus, Plus } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 
-export const faqQuestions = (t: TFunction) => [
+export const faqQuestions = (t: FaqSectionSchema) => [
   {
-    title: t("langing_faq_1_title"),
-    content: t("langing_faq_1_desc"),
+    title: t.q_01,
+    content: t.a_01,
   },
   {
-    title: t("langing_faq_2_title"),
-    content: t("langing_faq_2_desc"),
+    title: t.q_02,
+    content: t.a_02,
   },
   {
-    title: t("langing_faq_3_title"),
-    content: t("langing_faq_3_desc"),
+    title: t.q_03,
+    content: t.a_03,
   },
   {
-    title: t("langing_faq_4_title"),
-    content: t("langing_faq_4_desc"),
+    title: t.q_04,
+    content: t.a_04,
   },
 ];
 
@@ -32,7 +33,9 @@ type FaqSectionType = {
 
 export default function Faq({ data }: FaqSectionType) {
   const { t } = useTranslation();
-  const faqLinks = !data ? faqQuestions(t) : data;
+  const tdata = getI18nData<FaqSectionSchema>(t, "landing_page", "f_06.s");
+
+  const faqLinks = !data ? faqQuestions(tdata!) : data;
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
   const toggleFaq = (id: number) => {
@@ -49,10 +52,10 @@ export default function Faq({ data }: FaqSectionType) {
         <div className="grid w-full gap-6 lg:grid-cols-[403px_1fr]">
           <div className="flex w-full flex-col items-center justify-center gap-6 lg:items-start lg:justify-start">
             <h6 className="text-Aqua-300 text-center text-sm font-bold uppercase lg:text-start">
-              {t("faq_heading_title")}
+              {tdata?.h06}
             </h6>
             <h2 className="text-center text-4xl font-bold lg:text-start lg:text-5xl">
-              {t("faq_title")}
+              {tdata?.h01}
             </h2>
             <Link href="/support" className="flex-start gap-2">
               <div className="border-Aqua-25 bg-Aqua-0 flex-center size-12 rounded-full border">
@@ -71,13 +74,13 @@ export default function Faq({ data }: FaqSectionType) {
               </div>
               <div className="col-start gap-1">
                 <h5 className="text-Grey-900 text-base font-bold">
-                  {t("faq_help_desk_text")}{" "}
+                  {tdata?.hp1}{" "}
                   <span className="bg-Aqua-0 text-Aqua-300 rounded-full px-2 py-1 text-sm">
-                    {t("faq_live_chat_text")}
+                    {tdata?.lv1}
                   </span>
                 </h5>
                 <p className="text-Grey-700 text-sm font-normal">
-                  {t("faq_live_chat_desc")}
+                  {tdata?.lv_d1}
                 </p>
               </div>
             </Link>
@@ -90,7 +93,7 @@ export default function Faq({ data }: FaqSectionType) {
                 className="w-full rounded-2xl border border-[#E7E8EA] p-3 text-start outline-none"
               >
                 <div className="flex w-full items-center justify-between select-none">
-                  <h4 className="max-w-[511px] text-base font-semibold md:text-lg">
+                  <h4 className="max-w-127.75 text-base font-semibold md:text-lg">
                     {question.title}
                   </h4>
                   <span
@@ -105,7 +108,7 @@ export default function Faq({ data }: FaqSectionType) {
                 <p
                   className={cn(
                     "w-full overflow-hidden text-sm font-normal transition-all duration-300 md:text-base",
-                    openFaq === idx ? "max-h-[1000px] py-2" : "max-h-0",
+                    openFaq === idx ? "max-h-250 py-2" : "max-h-0",
                   )}
                 >
                   {question.content}

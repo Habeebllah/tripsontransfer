@@ -1,21 +1,24 @@
 "use client";
+import { getI18nData } from "@/helpers/i18n-helper";
+import { VehiclesSchema } from "@/types/translation";
 import Image from "next/image";
 import { useTranslation } from "react-i18next";
 
 export default function Flight() {
   const { t } = useTranslation();
+  const data = getI18nData<VehiclesSchema>(t, "landing_page", "ov_2.s");
 
   const flightCars = [
-    { name: t("flight_car_1"), value: "Economy" },
-    { name: t("flight_car_2"), value: "Comfort" },
-    { name: t("flight_car_3"), value: "Business" },
-    { name: t("flight_car_4"), value: "Premium" },
-    { name: t("flight_car_5"), value: "VIP" },
-    { name: t("flight_car_6"), value: "SUV" },
-    { name: t("flight_car_7"), value: "Van" },
-    { name: t("flight_car_8"), value: "Minibus" },
-    { name: t("flight_car_9"), value: "Bus" },
-    { name: t("flight_car_10"), value: "Delivery" },
+    { name: data?.v_01, value: "Economy" },
+    { name: data?.v_02, value: "Comfort" },
+    { name: data?.v_03, value: "Business" },
+    { name: data?.v_04, value: "Premium" },
+    { name: data?.v_05, value: "VIP" },
+    { name: data?.v_06, value: "SUV" },
+    { name: data?.v_07, value: "Van" },
+    { name: data?.v_08, value: "Minibus" },
+    { name: data?.v_09, value: "Bus" },
+    { name: data?.v_10, value: "Delivery" },
   ];
 
   return (
@@ -23,7 +26,7 @@ export default function Flight() {
       <div className="container py-12">
         <div className="col-center gap-8">
           <h2 className="text-center text-4xl font-bold lg:text-5xl">
-            {t("flight_title")}
+            {data?.t_01}
           </h2>
           <div className="mt-5 grid w-full grid-cols-2 gap-8 md:grid-cols-4 lg:grid-cols-5">
             {flightCars.map((car, idx) => (

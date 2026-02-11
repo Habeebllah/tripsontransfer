@@ -8,10 +8,15 @@ import { Minus, Plus, X } from "lucide-react";
 import KidsSeatModal from "./kids-seat-modal";
 import { cn } from "@/lib/utils";
 import AutocompleteInputField from "@/components/ui/form/autocomplete-input-field";
-import { useTranslation } from "react-i18next";
+import { CostructionInfoSchema, HeroSchema } from "@/types/translation";
 
-export default function RideTab() {
-  const { t } = useTranslation();
+export default function RideTab({
+  td,
+  otd,
+}: {
+  td: HeroSchema;
+  otd: CostructionInfoSchema;
+}) {
   const {
     register,
     onSubmit,
@@ -38,19 +43,21 @@ export default function RideTab() {
       <form onSubmit={onSubmit} className="w-full space-y-3">
         <AutocompleteInputField
           icon={"/svgs/location.svg"}
-          label={t("ride_from_text")}
-          placeholder={t("ride_from_placeholder")}
+          label={td.rft_01}
+          placeholder={td.rfplt_03}
           name="from"
           register={register("from")}
           setValue={setValue}
           watch={watch}
           errorMessage={errors.from}
           inputClassName="!pr-0"
+          useCurrentLocation={true}
+          currentLocationText={otd?.ucl_01}
         />
         <AutocompleteInputField
           icon={"/svgs/location.svg"}
-          label={t("ride_to_text")}
-          placeholder={t("ride_from_placeholder")}
+          label={td.rt_02}
+          placeholder={td.rfplt_03}
           name="to"
           register={register("to")}
           setValue={setValue}
@@ -62,7 +69,7 @@ export default function RideTab() {
         <div className="relative w-full">
           <DateTimePickerField
             name="pickup"
-            label={t("ride_pick_up")}
+            label={td.rpu_01}
             showRenderLabel={true}
             renderLabel={
               <Button
@@ -98,7 +105,7 @@ export default function RideTab() {
                   setValue("time", formattedTime);
                 }}
               >
-                {t("ride_instant_text")}
+                {td.irt_12}
               </Button>
             }
             date={pickupDate ? new Date(pickupDate) : undefined}
@@ -115,7 +122,7 @@ export default function RideTab() {
             <div className="w-full">
               <DateTimePickerField
                 name="rideEndsDate"
-                label={t("ride_ends_text")}
+                label={td.ret_02}
                 date={rideEndsDate ? new Date(rideEndsDate) : undefined}
                 onDateChange={(date) => setValue("rideEndsDate", date as Date)}
                 time={rideEndsTime}
@@ -150,13 +157,13 @@ export default function RideTab() {
             }}
             className="h-12 w-full border-dashed"
           >
-            {t("tab_add_return_text")}
+            {td.t1_0}
           </Button>
         )}
         <div className="grid gap-4 md:grid-cols-3">
           <div className="flex flex-col gap-y-1.5">
             <label htmlFor="adult" className="text-sm font-medium">
-              {t("tab_adult_text")}
+              {td.ta_01}
             </label>
             <div className="border-Grey-100 bg-Grey-10 flex items-center justify-between rounded-lg border px-2.5 py-2">
               <Button
@@ -182,9 +189,9 @@ export default function RideTab() {
 
           <div className="flex flex-col gap-y-1.5">
             <label htmlFor="kids" className="text-sm font-medium">
-              {t("tab_kids_text")}
+              {td.tk_02}
             </label>
-            <KidsSeatModal>
+            <KidsSeatModal td={td}>
               <Button
                 type="button"
                 variant="outline"
@@ -197,7 +204,7 @@ export default function RideTab() {
 
           <div className="flex flex-col gap-y-1.5">
             <label htmlFor="luggage" className="text-sm font-medium">
-              {t("tab_luggage_text")}
+              {td.tl_01}
             </label>
             <div className="border-Grey-100 bg-Grey-10 flex items-center justify-between rounded-lg border px-2.5 py-2">
               <Button
@@ -222,9 +229,7 @@ export default function RideTab() {
           </div>
         </div>
 
-        <SubmitButton isSubmitting={isSubmitting}>
-          {t("get_offer_text")}
-        </SubmitButton>
+        <SubmitButton isSubmitting={isSubmitting}>{td.gt__10}</SubmitButton>
       </form>
     </div>
   );

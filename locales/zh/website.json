@@ -1,96 +1,331 @@
 {
+  "about": {
+    "ab_01": {
+      "s": {
+        "h1": "About us",
+        "p_0": "GetTranzport.com is a world-wide long-distance ride-hiring and intercity mobility platform created to transform the global transportation landscape. Registered on August 20, 2024, GetTranzport.com was founded by Mr. Adewale Raheem with a clear mission to end the era of transportation companies dictating unfair fare prices to passengers.",
+        "p_1": "The platform introduces a revolutionary model where professional drivers set their own fare prices, and passengers instantly receive multiple quotes to choose from. This transparent pricing method is known as a private-sector-driven marketplace, where GetTranzport.com acts purely as an intermediary, ensuring fairness and balance without interfering in fare decisions.",
+        "mi_t": "Mission",
+        "mi_d": "To make long-distance travel fair, affordable, transparent, and globally accessible by giving passengers the power to choose their preferred ride prices and service providers.",
+        "vi_t": "Vision",
+        "vi_d": "To become the world’s leading long-distance ride-hiring marketplace—operating across all cities, languages, and currencies—connecting people to safe, professional, and reliable transport anywhere on Earth.",
+        "t_0w": "Why we exist",
+        "t_0d": "The platform was created to address global concerns about unfair and inflated transportation fares. Public complaints from passengers demanding transparency inspired the creation of GetTranzport.com. By enabling drivers to set competitive rates, passengers enjoy freedom of choice and an open, balanced marketplace.",
+        "w_h1": "What we offer",
+        "wo": [
+          {
+            "t": "Instant-Response Ride-Hiring",
+            "d": "Immediate driver offers for urgent trips."
+          },
+          {
+            "t": "Multiple Fare Quotes",
+            "d": "Passengers choose the best price offered by drivers."
+          },
+          {
+            "t": "Worldwide Operations",
+            "d": "Available in all cities, languages, and currencies."
+          },
+          {
+            "t": "Long-Distance & Intercity Rides",
+            "d": "City-to-city and cross-regional travel."
+          },
+          {
+            "t": "Airport Transfers",
+            "d": "Reliable pickup and drop-off worldwide."
+          },
+          {
+            "t": "Chauffeur & Executive Services",
+            "d": "Corporate-level and VIP transportation."
+          },
+          {
+            "t": "Shared Rides",
+            "d": "Cost-effective options through ride-sharing."
+          },
+          {
+            "t": "Delivery & Light Cargo Transport",
+            "d": "For approved goods."
+          }
+        ],
+        "oo": [
+          {
+            "t": "Core values",
+            "l": [
+              "Transparency",
+              "Fairness",
+              "Innovation",
+              "Global Access",
+              "Safety",
+              "Professionalism",
+              "Empowerment"
+            ]
+          },
+          {
+            "t": "Who we serve",
+            "l": [
+              "Long-distance travelers",
+              "Intercity commuters",
+              "Students",
+              "Business professionals",
+              "Families",
+              "Tourists",
+              "Budget-conscious riders",
+              "Emergency travelers",
+              "Drivers seeking fair earning opportunities"
+            ]
+          },
+          {
+            "t": "Global advantage",
+            "d": "GetTranzport.com operates in all cities of every country, supports every major global language, and transacts in all currencies. This makes the platform universally accessible and adaptable to passengers and drivers around the world."
+          },
+          {
+            "t": "A NEW ERA OF LONG-DISTANCE MOBILITY",
+            "d": "GetTranzport.com is redefining transportation with fairness, innovation, and customer choice at its core. Your journey, your driver, your price — worldwide."
+          }
+        ]
+      }
+    }
+  },
   "about_text": "关于我们",
-  "about_us_desc": "GetTranzport.com 是一个全球范围的长途乘车和城市间出行平台，旨在改变全球交通格局。GetTranzport.com 于 2024 年 8 月 20 日注册，由 Adewale Raheem 先生创立，使命明确：结束交通公司对乘客不公平票价的主导时代。",
-  "about_us_desc_2": "该平台引入了一种革命性的模式，专业司机自行设定车费价格，乘客可以立即收到多个报价供选择。这种透明的定价方式被称为“私营部门驱动的市场”，GetTranzport.com 仅作为中介，确保公平和均衡，而不干预决策。",
-  "agent_desc": "“GetTranzport 商务代理”是一个术语，可以指与 GetTranzport.com 合作的司机或运输公司，GetTranzport.com 是一个全球在线市场，提供乘客行程转移和专车租赁服务。<br>这些代理作为服务提供者，通过平台与乘客连接，提供他们的车辆和服务，用于机场接送、按小时租车和其他交通需求。该平台将他们与乘客连接，乘客可以以具有竞争力的价格预订乘车服务。",
-  "agent_title": "作为商务代理",
-  "airport_pickup_dropoff_desc": "门到门的机场出行服务，确保准时到达和便捷移动。司机从任何地点接乘客，并直接送到他们的出发航站楼。",
-  "airport_pickup_dropoff_feature_1": "立即从家中、酒店或办公室取件",
-  "airport_pickup_dropoff_feature_2": "直接终端卸货",
-  "airport_pickup_dropoff_feature_3": "实时驾驶员追踪",
-  "airport_pickup_dropoff_feature_4": "多种车辆选项供个人和团体使用。",
-  "airport_transfer_desc": "GetTranzport.com 提供全球无缝的机场交通服务。我们的服务确保在机场和目的地之间的顺畅、无压力的移动，配备实时航班监控、经验丰富的司机和完全透明的定价。",
-  "airport_transfer_feature_1": "实时航班跟踪",
-  "airport_transfer_feature_2": "准时接送",
-  "airport_transfer_feature_3": "专业的、经过机场培训的司机",
-  "airport_transfer_feature_4": "透明定价，无隐藏费用",
-  "airport_transfer_feature_5": "适合国际旅行者。",
+  "agent": {
+    "a_0": {
+      "s": {
+        "t": "Earn More with GetTranzport Agents",
+        "d_01": "Partner with us — get up to 70% commission, full support,",
+        "d_02": "and fast payouts across global markets.",
+        "w_t0": "Why GetTranzport",
+        "w_t1": "Why Partner with Us",
+        "f": [
+          {
+            "t": "Customised Travel & Billing",
+            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+          },
+          {
+            "t": "Scale with Ease",
+            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+          },
+          {
+            "t": "Reliable & Premium Service",
+            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+          },
+          {
+            "t": "Dedicated Support & Technology",
+            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+          }
+        ]
+      }
+    }
+  },
   "auth_modal_title": "登录或注册",
   "auth_options_email": "继续使用电子邮件",
   "auth_options_google": "继续使用 Google",
   "auth_options_phone": "继续使用手机",
-  "bus_rental_desc": "大型活动、旅游、学校、婚礼和企业聚会的高容量运输服务。根据地区提供多种座位容量。",
-  "bus_rental_feature_1": "旅游团",
-  "bus_rental_feature_2": "活动参与者",
-  "bus_rental_feature_3": "企业团队",
-  "bus_rental_feature_4": "学校外出",
-  "bus_rental_feature_5": "大家庭",
-  "carrier_desc": "“GetTranzport 承运人”是一个独立的运输公司或司机，他们与 GetTranzport.com 在线市场合作，提供私人接送、长途旅行、机场接送服务和专车服务。GetTranzport 充当中介，连接乘客与这些承运人，承运人提供从经济型到高档型的各种车辆，并自行设定价格。乘客可以在预订之前查看每个承运人的个人资料、司机的车辆照片和司机的评分，以根据自己的预算找到合适且安全的乘车服务。",
-  "carrier_title": "作为承运人",
-  "city_to_city_ride_hire_desc": "在同一国家内城市之间可靠的交通。这项服务为乘客提供灵活性、舒适性和对旅行时间表的完全控制——与固定的公交或航班时间不同。",
-  "city_to_city_ride_hire_feature_1": "工作和商务旅行",
-  "city_to_city_ride_hire_feature_2": "探访家人或朋友",
-  "city_to_city_ride_hire_feature_3": "医疗预约",
-  "city_to_city_ride_hire_feature_4": "购物旅行。",
-  "delivery_kg": "交付/千克",
+  "business": {
+    "b_0": {
+      "s": {
+        "t": "Seamless Transport Solutions for Your Business",
+        "d_01": "Corporate travel simplified — reliable transfers, custom",
+        "d_02": "pricing, and dedicated support.",
+        "w_t0": "Why GetTranzport",
+        "w_t1": "Why Partner with Us",
+        "f": [
+          {
+            "t": "Customised Travel & Billing",
+            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+          },
+          {
+            "t": "Scale with Ease",
+            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+          },
+          {
+            "t": "Reliable & Premium Service",
+            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+          },
+          {
+            "t": "Dedicated Support & Technology",
+            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+          }
+        ],
+        "q_01": "Can I set up payments on invoice?",
+        "a_01": "Yes — for approved business partners, we offer monthly invoicing or scheduled billing as needed.",
+        "q_02": "What if I need multiple transfers at once?",
+        "a_02": "We support bulk bookings and recurring reservations, ideal for corporate shuttles, events, or airport transfers.",
+        "q_03": "Are there volume discounts or special rates?",
+        "a_03": "Absolutely — the more you travel, the better the pricing. Custom rates are possible based on partnership scale."
+      }
+    }
+  },
   "destinations_text": "运营国家",
-  "driver_desc": "GetTranzport 驾驶员是独立承包商，使用 GetTranzport 应用程序寻找并完成乘客的运输请求，这些请求可以即时或提前预订。<br> 驾驶员可以通过应用程序或网站注册以接收乘车请求，竞标并选择接受哪些请求，以最大化每周收入。驾驶员负责自己的车辆维护，并必须遵守 GetTranzport 的安全指南，保持专业性和合规性，以维护他们的评级并避免处罚。",
-  "driver_title": "作为司机",
-  "duration_1hour": "持续1小时",
-  "duration_2hour": "持续2小时",
-  "duration_3hour": "持续3小时",
-  "duration_4hour": "持续4小时",
-  "duration_5hour": "5小时",
-  "faq_heading_title": "常见问题",
-  "faq_help_desk_text": "帮助台",
-  "faq_live_chat_desc": "联系客户服务。",
-  "faq_live_chat_text": "在线聊天",
-  "faq_title": "常见问题",
-  "flight_car_1": "经济",
-  "flight_car_10": "交付",
-  "flight_car_2": "舒适",
-  "flight_car_3": "商业",
-  "flight_car_4": "高级",
-  "flight_car_5": "VIP",
-  "flight_car_6": "SUV",
-  "flight_car_7": "范",
-  "flight_car_8": "小巴",
-  "flight_car_9": "公交车",
-  "flight_title": "我们的车辆类型车队",
+  "driver": {
+    "d_0": {
+      "s": {
+        "t": "Drive with GetTranzport. Maximize Your Earnings.",
+        "d_01": "Join our partner network, get bookings in your area, and",
+        "d_02": "create your own flexible schedule - all with no hidden fees.",
+        "w_t0": "Why GetTranzport",
+        "w_t1": "Why Partner with Us",
+        "f": [
+          {
+            "t": "Choose Your Hours",
+            "d": "Work when it suits you—day, night, weekends. Accept rides that match your own routine without minimum or maximum limits."
+          },
+          {
+            "t": "Transparent & Fair Pay",
+            "d": "We guarantee clear rates—what you see is what you earn. No surprises or phantom deductions."
+          },
+          {
+            "t": "More Rides, More Income",
+            "d": "Tap into our growing user base. Receive ride requests automatically in your preferred geofenced area."
+          },
+          {
+            "t": "Tools & Support You Can Trust",
+            "d": "Access real-time trip tracking, driver ratings, local support, and a dashboard that makes managing rides easy."
+          }
+        ]
+      }
+    }
+  },
   "footer": "{\n  \"footer\": {\n    \"s\": {\n      \"0\": {\n        \"t\": \"核心服务\",\n        \"i\": [\n          \"机场接送\",\n          \"VIP接送\",\n          \"长途租车\",\n          \"城市间租车\",\n          \"机场接送\",\n          \"乘客转移\",\n          \"物品递送\",\n          \"巴士租赁\"\n        ]\n      },\n      \"1\": {\n        \"t\": \"公司\",\n        \"i\": [\n          \"关于我们\",\n          \"运营国家\",\n          \"为司机\",\n          \"为企业\",\n          \"为代理\"\n        ]\n      },\n      \"2\": {\n        \"t\": \"支持\",\n        \"i\": [\"获取帮助\", \"常见问题\", \"司机手册\", \"乘客手册\"]\n      },\n      \"3\": {\n        \"t\": \"法律\",\n        \"i\": [\n          \"隐私政策\",\n          \"运营条款\",\n          \"服务协议\",\n          \"条款与条件\",\n          \"乘车取消与未出现政策及指南\"\n        ]\n      },\n      \"4\": {\n        \"t\": \"联系方式\",\n        \"i\": [\n          \"info@GetTranzport.com\",\n          \"support@GetTranzport.com\",\n          \"+1 812-365-1362 (仅限电话和短信)\",\n          \"+1 431-334-2841 (仅限WhatsApp聊天)\"\n        ]\n      },\n      \"5\": {\n        \"t\": \"下载我们的移动应用：\",\n        \"p\": \"\\\"GetTranzport\\\" - 无处不在的乘车（乘客使用）\",\n        \"d\": \"\\\"GetTranzport\\\" - 无处不在的司机（司机使用）\"\n      },\n      \"6\": \"在我们的社交平台上与我们联系\"\n    }\n  }\n}",
-  "footer_airport_pickup_dropoff_text": "机场接送",
-  "footer_city_to_city_ride_hire_text": "城市间乘车租赁",
-  "footer_company_text": "公司",
-  "footer_company_title": "获取应用程序",
-  "footer_core_services_text": "核心服务",
-  "footer_item_delivery_text": "物品交付",
-  "footer_legal_text": "法律",
-  "footer_long_distance_ride_hire_text": "长途骑行租赁",
-  "footer_passenger_transfer_text": "乘客转机",
   "get_offer_text": "获取优惠",
   "header_auth_title": "注册",
   "header_currency_title": "货币",
   "header_language_no_results": "未找到结果",
   "header_language_search": "搜索",
   "header_language_title": "语言",
-  "item_delivery_desc": "安全运输包裹、文件、易碎物品、个人物品和商业材料。适合短途和长途配送。",
   "item_delivery_feature_1": "安全和可靠的处理",
   "item_delivery_feature_2": "实时追踪",
   "item_delivery_feature_3": "快速的门到门配送",
   "item_delivery_feature_4": "适合紧急或当天运输",
-  "langing_faq_1_desc": "只需输入您的接送详细信息，选择您的车辆类型，查看费用，并在几分钟内确认您的预订。",
-  "langing_faq_1_title": "我该如何预订转机？",
-  "langing_faq_2_desc": "所有显示的价格都是提前确定且固定的。没有隐藏费用——你看到的就是你支付的。",
-  "langing_faq_2_title": "价格是固定的还是会变动的？",
-  "langing_faq_3_desc": "是的。您可以通过您的账户仪表板轻松修改或取消预订。取消政策可能因旅行类型而异。",
-  "langing_faq_3_title": "我可以修改或取消我的预订吗？",
-  "langing_faq_4_desc": "所有司机都是经过验证的专业人士，持有有效的执照，并且车辆维护良好，以确保安全、可靠和舒适。",
-  "langing_faq_4_title": "司机是如何被选中的？",
-  "long_distance_ride_hire_desc": "专为城市间、州际和跨国旅行而设计。乘客可以从多个司机报价中选择，享受个性化的舒适和透明的长途定价。",
-  "long_distance_ride_hire_feature_1": "透明的司机提交费用",
-  "long_distance_ride_hire_feature_2": "适合长途旅行的舒适车辆",
-  "long_distance_ride_hire_feature_3": "选择首选司机和价格的自由",
-  "long_distance_ride_hire_feature_4": "适合商务、搬迁或个人长途旅行。",
+  "landing_page": {
+    "hero": {
+      "s": {
+        "h01": "Ride/Km",
+        "h02": "Ride/Hr",
+        "h03": "Delivery/Kg",
+        "h04": "Please select a valid service tab.",
+        "rft_01": "From",
+        "rt_02": "To",
+        "rfplt_03": "Address, airport, hotel",
+        "rpu_01": "Pick Up",
+        "irt_12": "Instant Ride",
+        "ret_02": "Ride ends",
+        "t1_0": "Add Return",
+        "ta_01": "Adult",
+        "tk_02": "Kids",
+        "tl_01": "Luggage",
+        "tk_001": "Infant carrier",
+        "tkd_001": "Up to 10 kg, 6 months",
+        "tk_002": "Convertible seat",
+        "tkd_002": "9-10 kg, 0-7 years",
+        "tk_003": "Booster seat",
+        "tkd_003": "22-36 kg, 6-12 years",
+        "gt__10": "Get Offers",
+        "gd__10": "Done",
+        "hr_01": "End at another location",
+        "hrw_01": "When to pick up",
+        "hrd_01": "for 1hour",
+        "hrd_02": "for 2hours",
+        "hrd_03": "for 3hours",
+        "hrd_04": "for 4hours",
+        "hrd_05": "for 5hours",
+        "dl_01": "Instant Delivery",
+        "dl_pt_01": "Package Type",
+        "dl_com_01": "Comment",
+        "dl_com_01_pl": "Select",
+        "dl_com_01_dp": "Please specify weight, dimensions and contents of your deliv...",
+        "dt_01": "Food",
+        "dt_02": "Groceries",
+        "dt_03": "Documents",
+        "dt_04": "Electronics",
+        "dt_05": "Clothing & Accessories",
+        "dt_06": "Medicines / Pharmacy",
+        "dt_07": "Fragile Items",
+        "dt_08": "Small Parcel",
+        "dt_09": "Medium Parcel",
+        "dt_10": "Large Parcel",
+        "dt_11": "Furniture / Bulky Item",
+        "dt_12": "Flowers & Gifts",
+        "dt_13": "Pet Supplies",
+        "dt_14": "Personal Items",
+        "dt_15": "Stationery / Office Supplies"
+      }
+    },
+    "w_1": {
+      "s": {
+        "h01": "Travel Made Simple & Reliable",
+        "h06": "Why GetTranzport",
+        "p_01": "At GetTranzport.com, our mission is to redefine long-distance travel by making every journey easier, safer, and more transparent for both passengers and drivers. We operate in all cities and all countries of the world — speaking every language and transacting in every currency — to give you a reliable ride-hiring experience anywhere you go.",
+        "ct_1": "Reliable Every Time",
+        "cd_1": "We ensure timely pickups and smooth rides, so you never worry about delays or missed appointments.",
+        "ct_2": "Transparent Pricing",
+        "cd_2": "No hidden costs or surprise fees — get clear, upfront fares you can trust before you book.",
+        "ct_3": "Comfort & Choice",
+        "cd_3": "From economy cars to luxury vans, choose the ride that fits your style, group size, or occasion.",
+        "ct_4": "Safety First Always",
+        "cd_4": "All drivers are verified professionals, vehicles well-maintained, and your journey secured with strict safety standards."
+      }
+    },
+    "ov_2": {
+      "s": {
+        "t_01": "Our fleet of vehicle types",
+        "v_01": "Economy",
+        "v_02": "Comfort",
+        "v_03": "Business",
+        "v_04": "Premium",
+        "v_05": "VIP",
+        "v_06": "SUV",
+        "v_07": "Van",
+        "v_08": "Minibus",
+        "v_09": "Bus",
+        "v_10": "Delivery"
+      }
+    },
+    "u_03": {
+      "s": {
+        "h01": "Who uses GetTranzport",
+        "u_01": "As Carrier",
+        "ud_01": "A GetTranzport carrier is an independent transportation company or driver who partners with the GetTranzport.com online marketplace to offer their services for private transfers, long-distance trips, airport pick-up & drop-off services, and chauffeured rides. GetTranzport acts as an intermediary, connecting passengers with these carriers who provide a range of vehicles, from economy to premium classes of vehicles, and set their own prices. Passengers can view each carrier's profiles, driver's vehicle's photo, and driver's ratings before booking to find a suitable and safe ride according to his/her budget.",
+        "u_02": "As Driver",
+        "ud_02": "A GetTranzport driver is an independent contractor who uses the GetTranzport app to find and complete Passenger's transport requests, which are booked instantly or in advance. <br> Drivers can register through the app or website to receive ride requests, bid on them, and choose which ones to accept to maximize earnings on weekly basis. Drivers are responsible for their own vehicle maintenance and must adhere to GetTranzport's safety guidelines on professionalism and compliance to maintain their rating and avoid penalties.",
+        "u_03": "As Passenger",
+        "ud_03": "A GetTranzport passenger is a customer who uses the GetTranzport.com online marketplace to book private transfers, long-distance trips, airport pick-up & drop-off services, chauffeur-driven rides. <br> These passengers can book various services, such as airport transfers, city rides, or longer intercity journeys, and can view vehicle details, photos, and driver ratings before booking. The platform also allows for features like live location sharing & messaging with the driver and customer support.",
+        "u_04": "As Business Agent",
+        "ud_04": "A GetTranzport business agent is a term that can refer to a driver or transportation company that is partnered with GetTranzport.com, a global online marketplace for passenger trip transfers and chauffeured car rentals. <br> These agents act as the service providers, connecting with passengers through the platform to offer their vehicles and services for airport transfers, hourly car rentals, and other transportation needs. The platform connects them with passengers who can then book rides at competitive prices."
+      }
+    },
+    "r_04": {
+      "s": {
+        "t_01": "Enter your route and select car",
+        "t_02": "Complete booking form",
+        "t_03": "Meet your driver",
+        "td_01": "Enter all the required data in the search field and then choose the desired vehicle.",
+        "td_02": "Enter the details of the lead passenger, add extras if you wish. Proceed to payment and receive your voucher.",
+        "td_03": "You will receive your driver's details 6 hours prior to pickup and he will be waiting for you on-site with a Name Sign."
+      }
+    },
+    "t_05": {
+      "s": {
+        "t_h_t_01": "Stories From the Road",
+        "t_h_t_06": "Testimonies"
+      }
+    },
+    "f_06": {
+      "s": {
+        "h06": "common questions",
+        "h01": "Frequently asked questions",
+        "hp1": "Help desk",
+        "lv1": "LIVE CHAT",
+        "lv_d1": "Contact with customer services.",
+        "q_01": "How do I book a transfer?",
+        "a_01": "Simply enter your pickup and drop-off details, select your vehicle type, review the fare, and confirm your booking in minutes.",
+        "q_02": "Are prices fixed or subject to change?",
+        "a_02": "All prices shown are upfront and fixed. There are no hidden charges — what you see is what you pay.",
+        "q_03": "Can I modify or cancel my booking?",
+        "a_03": "Yes. You can easily modify or cancel a booking through your account dashboard. Cancellation policies may vary by trip type.",
+        "q_04": "How are drivers selected?",
+        "a_04": "All drivers are verified professionals with valid licenses and well-maintained vehicles to ensure safety, reliability, and comfort."
+      }
+    }
+  },
   "menu_drawer": {
     "s": {
       "0": {
@@ -135,107 +370,134 @@
       }
     }
   },
-  "mission_desc": "通过让乘客选择他们喜欢的乘车价格和服务提供商，使长途旅行变得公平、实惠、透明和全球可及。",
-  "mission_title": "使命",
-  "not_tab_info": "未选择标签",
-  "other_offer_desc_1_1": "透明度",
-  "other_offer_desc_1_2": "公平",
-  "other_offer_desc_1_3": "创新",
-  "other_offer_desc_1_4": "全球访问",
-  "other_offer_desc_1_5": "安全",
-  "other_offer_desc_1_6": "专业精神",
-  "other_offer_desc_1_7": "赋权",
-  "other_offer_desc_2_1": "长途旅行者",
-  "other_offer_desc_2_2": "城际通勤者",
-  "other_offer_desc_2_3": "学生",
-  "other_offer_desc_2_4": "商业专业人士",
-  "other_offer_title_1": "核心价值观",
-  "other_offer_title_2": "我们服务的对象",
-  "our_users_title": "谁在使用 GetTranzport",
-  "passenger_desc": "\"GetTranzport 乘客\" 是指使用 GetTranzport.com 在线市场预订私人接送、长途旅行、机场接送服务和司机驾驶的客户。<br>这些乘客可以预订各种服务，例如机场接送、城市出行或更长的城际旅行，并且可以在预订之前查看车辆详情、照片和司机评分。该平台还允许共享实时位置和与司机及客户支持进行消息沟通等功能。",
-  "passenger_title": "作为乘客",
-  "passenger_transfer_desc": "我们的一般乘客出行服务，满足日常交通需求或特殊私人旅行。高度灵活，适合短途、中途或长途旅行。",
-  "passenger_transfer_feature_1": "经过审核的专业司机",
-  "passenger_transfer_feature_2": "多种车辆类别",
-  "passenger_transfer_feature_3": "安全可靠的点对点旅行",
-  "passenger_transfer_feature_4": "适合个人、家庭或企业使用",
+  "operation": {
+    "des_01": {
+      "s": {
+        "ht_1": "Explore",
+        "ht_2": "Where We",
+        "ht_3": "Serve You Best",
+        "p_0": "Check popular routes, fares & travel times — discover your",
+        "p_1": "next seamless transfer experience.",
+        "ga_1": "Get The App",
+        "oa_1": "or",
+        "su_2": "Sign up",
+        "wt_01": "Why GetTranzport",
+        "wp_01": "Our Extensive Coverage",
+        "dis_01": "DISCLAIMER:",
+        "dis_c_02": "GetTranzport, together with its mobile app, operates as a booking platform that connects passengers with independent transport service providers. All transportation services are delivered directly by these providers to clients and are independent of the GetTranzport platform. GetTranzport does not control or dictate the terms and conditions under which transport services are offered. Our role is solely that of an intermediary — facilitating the booking process, not delivering the transport services themselves.",
+        "q_01": "How often do I get paid?",
+        "a_01": "Payments are processed weekly (or more often, depending on region) once your earnings reach a minimum threshold.",
+        "q_02": "Is there a loyalty or bonus plan?",
+        "a_02": "Yes — agents who reach performance milestones unlock higher commission rates and bonuses.",
+        "q_03": "Can I promote multiple vehicle types?",
+        "a_03": "Absolutely. You can refer rides across all vehicle classes available in your region.",
+        "q_04": "What support do I get?",
+        "a_04": "You’ll have access to multilingual support, training resources, and a dedicated partner manager."
+      }
+    }
+  },
+  "others": {
+    "c_01n": {
+      "s": {
+        "t": "GetTranzport is now operational on the web. Passengers can book rides and drivers can register while our apps await final approval.",
+        "ucl_01": "Use Current Location"
+      }
+    },
+    "ci_01": {
+      "s": {
+        "t": "Using this site you accept our",
+        "cp_0": "Cookies Policy",
+        "ct_1": "Contact"
+      }
+    },
+    "i_n0": {
+      "s": {
+        "t_0": "Airport Transfer",
+        "td_0": "GetTranzport.com provides seamless airport transportation across the world. Our service ensures smooth, stress-free movement between airports and destinations with real-time flight monitoring, experienced drivers, and fully transparent pricing.",
+        "td_f0": [
+          "Real-time flight tracking",
+          "On-time pickup and drop-off",
+          "Professional, airport-trained drivers",
+          "Upfront pricing with no hidden fees",
+          "Suitable for international travelers."
+        ],
+        "t_1": "VIP Transfer",
+        "td_1": "Our VIP Transfer service offers premium, private, and luxury mobility for executives, celebrities, diplomats, and high-profile individuals.",
+        "td_f1": [
+          "Luxury vehicles (Premium sedans, SUVs, executive cars)",
+          "Discreet, professional drivers",
+          "Priority handling and swift movement",
+          "Comfortable and secure travel",
+          "Ideal for corporate events, business travel, and high-status guests."
+        ],
+        "t_2": "Long-Distance Ride-Hire",
+        "td_2": "Designed for intercity, interstate, and cross-country travel. Passengers choose from multiple driver offers, allowing personalized comfort and transparent long-distance pricing.",
+        "td_f2": [
+          "Transparent driver-submitted fares",
+          "Comfortable vehicles suitable for long trips",
+          "Freedom to choose preferred driver and price",
+          "Ideal for business, relocation, or personal long-distance journeys."
+        ],
+        "t_3": "City-to-City Ride-Hire",
+        "td_3": "Reliable transportation between cities within the same country. This service gives passengers flexibility, comfort, and full control over travel schedule—unlike fixed bus or flight times.",
+        "td_f3": [
+          "Work and business travel",
+          "Visiting family or friends",
+          "Medical appointments",
+          "Shopping trips."
+        ],
+        "t_4": "Airport Pick-Up & Drop-Off",
+        "td_4": "Door-to-door airport mobility service guaranteeing timely arrival and ease of movement. Drivers pick passengers from any location and drop them directly at their departure terminal.",
+        "td_f4": [
+          "Immediate pickup from home, hotel, or office",
+          "Direct terminal drop-off",
+          "Real-time driver tracking",
+          "Multiple vehicle options for individuals and groups."
+        ],
+        "t_5": "Passenger Transfer",
+        "td_5": "Our general passenger mobility service for everyday transport needs or special private trips. Highly flexible and suitable for short, medium, or long-distance travel.",
+        "td_f5": [
+          "Vetted professional drivers",
+          "Multiple vehicle categories",
+          "Safe and reliable point-to-point travel",
+          "Ideal for personal, family, or corporate use"
+        ],
+        "t_6": "Item Delivery",
+        "td_6": "Secure transportation of parcels, documents, fragile goods, personal items, and business materials. Suitable for both short and long-distance delivery.",
+        "td_f6": [
+          "Secure and safe handling",
+          "Real-time tracking",
+          "Fast door-to-door delivery",
+          "Ideal for urgent or same-day transport"
+        ],
+        "t_7": "Bus Rental",
+        "td_7": "Large-capacity transportation service for events, tours, schools, weddings, and corporate gatherings. Available in multiple seating capacities depending on region.",
+        "td_f7": [
+          "Tourist groups",
+          "Event attendees",
+          "Corporate teams",
+          "School outings",
+          "Large families"
+        ]
+      }
+    }
+  },
   "resend_otp_code": "重新发送代码",
   "resend_otp_email": "没有收到验证码？",
-  "ride_ends_text": "骑行结束",
-  "ride_from_placeholder": "地址，机场，酒店",
-  "ride_from_text": "来自",
-  "ride_hr": "骑行/小时",
-  "ride_instant_text": "即时乘车",
-  "ride_km": "骑行/公里",
-  "ride_pick_up": "取件",
   "ride_pick_up_am": "上午",
   "ride_pick_up_date": "选择日期",
   "ride_pick_up_done_text": "完成",
   "ride_pick_up_pm": "下午",
   "ride_pick_up_time": "选择时间",
   "ride_to_text": "到",
-  "route_desc_1": "在搜索字段中输入所有必需的数据，然后选择所需的车辆。",
-  "route_desc_2": "输入主要乘客的详细信息，如有需要可添加额外服务。继续付款并接收您的凭证。",
-  "route_desc_3": "您将在接送前6小时收到司机的详细信息，他将在现场等候您，并持有姓名标志。",
-  "route_title_1": "输入您的路线并选择汽车",
-  "route_title_2": "完成预订表格",
-  "route_title_3": "见你的司机",
   "sign_up_email_button": "请求 OTP",
   "sign_up_email_label": "电子邮件",
   "sign_up_email_placeholder": "您的电子邮件地址",
   "sign_up_email_text": "通过注册，您同意我们的",
   "sign_up_email_text_2": "以及",
   "sign_up_phone_label": "电话号码",
-  "tab_add_return_text": "添加返回",
-  "tab_adult_text": "成人",
-  "tab_another_location_text": "在另一个地点结束",
-  "tab_comment_placeholder": "请指定您交付的重量、尺寸和内容...",
-  "tab_comment_text": "评论",
-  "tab_kids_text": "孩子们",
-  "tab_luggage_text": "行李",
   "tab_return": "返回",
-  "tab_when_pickup_text": "何时取件",
-  "testimony_heading_title": "见证",
-  "testimony_stories_title": "路上的故事",
   "verify_email_text": "我们已将代码发送到您的",
   "verify_email_text_2": "请检查并输入代码",
-  "verify_email_title": "OTP 验证",
-  "vip_transfer_desc": "我们的VIP接送服务为高管、名人、外交官和高端人士提供优质、私密和奢华的出行服务。",
-  "vip_transfer_feature_1": "豪华车辆（高级轿车、SUV、行政轿车）",
-  "vip_transfer_feature_2": "低调、专业的司机",
-  "vip_transfer_feature_3": "优先处理和快速移动",
-  "vip_transfer_feature_4": "舒适安全的旅行",
-  "vip_transfer_feature_5": "非常适合企业活动、商务旅行和高端客人。",
-  "vision_desc": "成为全球领先的长途骑行租赁市场——在所有城市、语言和货币中运营——将人们与地球上任何地方的安全、专业和可靠的交通连接起来。",
-  "vision_title": "愿景",
-  "what_we_offer_desc_1": "紧急行程的即时司机报价。",
-  "what_we_offer_desc_2": "乘客选择司机提供的最佳价格。",
-  "what_we_offer_desc_3": "在所有城市、语言和货币中均可用。",
-  "what_we_offer_desc_4": "城市间和跨区域旅行。",
-  "what_we_offer_desc_5": "全球可靠的接送服务。",
-  "what_we_offer_desc_6": "企业级和VIP运输。",
-  "what_we_offer_desc_7": "通过拼车提供经济实惠的选择。",
-  "what_we_offer_desc_8": "用于批准的商品。",
-  "what_we_offer_title_1": "即时响应的乘车服务",
-  "what_we_offer_title_2": "多个票价报价",
-  "what_we_offer_title_3": "全球运营",
-  "what_we_offer_title_4": "长途和城际骑行",
-  "what_we_offer_title_5": "机场接送",
-  "what_we_offer_title_6": "司机和行政服务",
-  "what_we_offer_title_7": "共享乘车",
-  "what_we_offer_title_8": "包裹和轻货运输",
-  "what_we_offer_title_text": "我们提供的服务",
-  "why_1_desc": "我们确保及时接送和顺畅的行程，让您无需担心延误或错过约会。",
-  "why_1_title": "每次都可靠",
-  "why_2_desc": "没有隐藏费用或意外费用——在预订之前，您可以信任的明确、透明的票价。",
-  "why_2_title": "透明定价",
-  "why_3_desc": "从经济型轿车到豪华面包车，选择适合您的风格、团队规模或场合的车辆。",
-  "why_3_title": "舒适与选择",
-  "why_4_desc": "所有司机都是经过验证的专业人士，车辆维护良好，您的旅程遵循严格的安全标准。",
-  "why_4_title": "安全第一，永远如此",
-  "why_desc": "在GetTranzport.com，我们的使命是通过让每一次旅程对乘客和司机来说都更简单、更安全和更透明，来重新定义长途旅行。我们在世界上所有城市和国家运营——讲每一种语言，使用每一种货币——为您提供可靠的叫车体验，无论您身在何处。",
-  "why_heading_title": "为什么选择GetTranzport",
-  "why_title": "旅行变得简单可靠",
-  "why_we_exist_desc": "该平台旨在解决全球对不公平和虚高运输费用的担忧。乘客要求透明度的公众投诉激发了GetTranzport.com的创建。通过让司机设定具有竞争力的价格，乘客享有选择的自由和一个开放、平衡的市场。",
-  "why_we_exist_title": "我们存在的原因"
+  "verify_email_title": "OTP 验证"
 }

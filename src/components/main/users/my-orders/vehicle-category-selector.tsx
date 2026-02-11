@@ -29,7 +29,7 @@ export default function VehicleCategorySelector({
               <div
                 key={category.id}
                 className={cn(
-                  "col-start bg-Grey-10 relative min-w-[120px] cursor-pointer gap-2 rounded-lg border py-2",
+                  "col-start bg-Grey-10 relative min-w-30 cursor-pointer gap-2 rounded-lg border py-2",
                   vehicleCategory?.name === category.name
                     ? "border-Primary-800 ring-Primary-800 ring-1"
                     : "border-Grey-10",
@@ -55,9 +55,19 @@ export default function VehicleCategorySelector({
                   <div className="col-start text-Grey-900 gap-1 text-sm">
                     <p className="font-medium">{category.name}</p>
                     <div className="flex items-center gap-1">
-                      <Image src="/svgs/user.svg" alt="passengers" width={16} height={16} />
+                      <Image
+                        src="/svgs/user.svg"
+                        alt="passengers"
+                        width={16}
+                        height={16}
+                      />
                       <span>x {category.no_of_passengers}</span>
-                      <Image src="/svgs/briefcase.svg" alt="icon" width={16} height={16} />
+                      <Image
+                        src="/svgs/briefcase.svg"
+                        alt="icon"
+                        width={16}
+                        height={16}
+                      />
                       <span>x {category.no_of_bags}</span>
                     </div>
                   </div>
@@ -102,9 +112,19 @@ export default function VehicleCategorySelector({
                   <div className="col-start text-Grey-900 gap-1 text-sm">
                     <p className="font-medium">{category.name}</p>
                     <div className="flex items-center gap-1">
-                      <Image src="/svgs/user.svg" alt="passengers" width={16} height={16} />
+                      <Image
+                        src="/svgs/user.svg"
+                        alt="passengers"
+                        width={16}
+                        height={16}
+                      />
                       <span>x {category.no_of_passengers}</span>
-                      <Image src="/svgs/briefcase.svg" alt="icon" width={16} height={16} />
+                      <Image
+                        src="/svgs/briefcase.svg"
+                        alt="icon"
+                        width={16}
+                        height={16}
+                      />
                       <span>x {category.no_of_bags}</span>
                     </div>
                   </div>

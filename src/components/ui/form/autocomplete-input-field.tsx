@@ -1,22 +1,23 @@
 "use client";
 
-import React, { useState, useRef, useEffect } from "react";
+import React, { useState, useRef, useEffect, useMemo } from "react";
 import InputField from "./input-field";
 import { useDebounce } from "@/hooks/use-debounce";
 import { useMapAutocomplete } from "@/hooks/use-map-autocomplete";
 import {
-  UseFormRegisterReturn,
   FieldError,
-  UseFormSetValue,
-  UseFormWatch,
   FieldValues,
   Path,
   PathValue,
+  UseFormRegisterReturn,
+  UseFormSetValue,
+  UseFormWatch,
 } from "react-hook-form";
 import { StaticImageData } from "next/image";
-import { useMemo } from "react";
 import { cn } from "@/lib/utils";
-import { X } from "lucide-react";
+import { Locate, X } from "lucide-react";
+import { useMapsLibrary } from "@vis.gl/react-google-maps";
+import { showToast } from "@/lib/toast";
 
 type AutocompleteInputFieldProps<
   TFieldValues extends FieldValues = FieldValues,
@@ -31,6 +32,8 @@ type AutocompleteInputFieldProps<
   name: Path<TFieldValues>;
   inputClassName?: string;
   className?: string;
+  useCurrentLocation?: boolean;
+  currentLocationText?: string;
 };
 
 export default function AutocompleteInputField<
@@ -46,6 +49,8 @@ export default function AutocompleteInputField<
   name,
   inputClassName,
   className,
+  useCurrentLocation = false,
+  currentLocationText = "Use current location",
 }: AutocompleteInputFieldProps<TFieldValues>) {
   const inputValue = (watch(name) as string) || "";
   const debouncedInputValue = useDebounce(inputValue, 500);
@@ -58,6 +63,7 @@ export default function AutocompleteInputField<
     debouncedInputValue,
     isAddressConfirmed,
   );
+  const geocodingLib = useMapsLibrary("geocoding");
 
   useEffect(() => {
     const handleClickOutside = (event: MouseEvent) => {
@@ -74,6 +80,52 @@ export default function AutocompleteInputField<
       document.removeEventListener("mousedown", handleClickOutside);
     };
   }, [componentRef]);
+
+  const handleGetCurrentLocation = () => {
+    if (!navigator.geolocation) {
+      showToast("Geolocation is not supported by this browser.", "error");
+      return;
+    }
+
+    if (!geocodingLib) {
+      alert("Geocoding service is not available.");
+      return;
+    }
+
+    navigator.geolocation.getCurrentPosition(
+      (position) => {
+        const geocoder = new geocodingLib.Geocoder();
+        const latlng = {
+          lat: position.coords.latitude,
+          lng: position.coords.longitude,
+        };
+        geocoder.geocode({ location: latlng }, (results, status) => {
+          if (status === "OK") {
+            if (results?.[0]) {
+              setValue(
+                name,
+                results[0].formatted_address as PathValue<
+                  TFieldValues,
+                  Path<TFieldValues>
+                >,
+              );
+              setShowSuggestionsList(false);
+              setIsAddressConfirmed(true);
+            } else {
+              alert("No results found for your location.");
+            }
+          } else {
+            alert(`Geocoder failed due to: ${status}`);
+          }
+        });
+      },
+      () => {
+        alert(
+          "Unable to retrieve your location. Please enable location services.",
+        );
+      },
+    );
+  };
 
   const handleSelectSuggestion = (
     suggestion: google.maps.places.AutocompleteSuggestion,
@@ -119,6 +171,17 @@ export default function AutocompleteInputField<
         onFocus={() => setShowSuggestionsList(true)}
         errorMessage={errorMessage}
         inputClassName={inputClassName}
+        showRenderLabel={useCurrentLocation}
+        renderLabel={
+          <button
+            type="button"
+            className="flex-center text-Secondary-900 gap-1 text-sm font-semibold"
+            onClick={handleGetCurrentLocation}
+          >
+            <Locate className="size-5" />
+            <span>{currentLocationText}</span>
+          </button>
+        }
       />
       {inputValue.length > 0 && (
         <button
@@ -129,7 +192,7 @@ export default function AutocompleteInputField<
             setShowSuggestionsList(false);
             setIsAddressConfirmed(false);
           }}
-          className="bg-Grey-10 text-Grey-700 hover:text-Grey-900 absolute top-[50px] right-0 <h-10></h-10> w-12 flex-center -translate-y-1/2"
+          className="bg-Grey-10 text-Grey-700 hover:text-Grey-900 flex-center absolute top-12.75 right-0 h-10 w-12 -translate-y-1/2"
         >
           <X className="size-4 md:size-6" />
         </button>

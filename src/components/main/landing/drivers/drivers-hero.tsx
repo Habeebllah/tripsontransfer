@@ -2,30 +2,34 @@
 
 import BaseButton from "@/components/ui/buttons/base-button";
 import { useAuthentication } from "@/context/authenticaion-context";
+import { getI18nData } from "@/helpers/i18n-helper";
+import { CountryOfOperationSchema, DriverSchema } from "@/types/translation";
+import { useTranslation } from "react-i18next";
 
 export default function DriversHero() {
   const { openAuthModal, isAuthenticated } = useAuthentication();
+  const { t } = useTranslation();
+  const td = getI18nData<DriverSchema>(t, "driver", "d_0.s");
+  const od = getI18nData<CountryOfOperationSchema>(t, "operation", "des_01.s");
 
   return (
     <section className="bg-Primary-25 bg-[url('/images/driver.png')] bg-cover bg-center bg-no-repeat text-white">
       <div className="container py-16 md:py-24">
         <div className="flex size-full items-center">
-          <div className="col-start w-full max-w-[890px] gap-5">
+          <div className="col-start w-full max-w-222.5 gap-5">
             <h1 className="text-4xl font-semibold md:text-5xl lg:text-6xl xl:text-7xl">
-              Drive with GetTranzport. Maximize Your Earnings.
+              {td?.t}
             </h1>
             <p className="text-lg font-normal md:text-xl">
-              Join our partner network, get bookings in your area, and{" "}
-              <br className="hidden lg:block" /> create your own flexible
-              schedule - all with no hidden fees.
+              {td?.d_01} <br className="hidden lg:block" /> {td?.d_02}
             </p>
 
             <div className="flex flex-col items-center justify-center">
-              <h3 className="text-sm font-semibold md:text-lg">Get The App</h3>
+              <h3 className="text-sm font-semibold md:text-lg">{od?.ga_1}</h3>
               <div className="flex-start gap-3">
                 <BaseButton href="#" className="bg-transparent! px-0!">
                   <svg
-                    className="h-12 w-[120px] md:w-[164px]"
+                    className="h-12 w-30 md:w-41"
                     viewBox="0 0 164 48"
                     fill="none"
                     xmlns="http://www.w3.org/2000/svg"
@@ -136,7 +140,7 @@ export default function DriversHero() {
 
                 <BaseButton href="#" className="bg-transparent! px-0!">
                   <svg
-                    className="h-12 w-[120px] md:w-[164px]"
+                    className="h-12 w-30 md:w-41"
                     viewBox="0 0 164 48"
                     fill="none"
                     xmlns="http://www.w3.org/2000/svg"
@@ -210,17 +214,17 @@ export default function DriversHero() {
               {!isAuthenticated && (
                 <>
                   <div className="flex-between w-full gap-x-6 py-6">
-                    <div className="bg-Grey-300 h-px w-2/4 md:w-[139px]" />
+                    <div className="bg-Grey-300 h-px w-2/4 md:w-34.75" />
                     <span className="text-Grey-25 text-sm font-medium uppercase">
-                      or
+                      {od?.oa_1}
                     </span>
-                    <div className="bg-Grey-300 h-px w-2/4 md:w-[139px]" />
+                    <div className="bg-Grey-300 h-px w-2/4 md:w-34.75" />
                   </div>
                   <BaseButton
                     onClick={openAuthModal}
                     className="text-Grey-900! bg-white! font-semibold!"
                   >
-                    Sign up
+                    {od?.su_2}
                   </BaseButton>
                 </>
               )}

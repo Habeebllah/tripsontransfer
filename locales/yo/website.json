@@ -1,96 +1,331 @@
 {
+  "about": {
+    "ab_01": {
+      "s": {
+        "h1": "About us",
+        "p_0": "GetTranzport.com is a world-wide long-distance ride-hiring and intercity mobility platform created to transform the global transportation landscape. Registered on August 20, 2024, GetTranzport.com was founded by Mr. Adewale Raheem with a clear mission to end the era of transportation companies dictating unfair fare prices to passengers.",
+        "p_1": "The platform introduces a revolutionary model where professional drivers set their own fare prices, and passengers instantly receive multiple quotes to choose from. This transparent pricing method is known as a private-sector-driven marketplace, where GetTranzport.com acts purely as an intermediary, ensuring fairness and balance without interfering in fare decisions.",
+        "mi_t": "Mission",
+        "mi_d": "To make long-distance travel fair, affordable, transparent, and globally accessible by giving passengers the power to choose their preferred ride prices and service providers.",
+        "vi_t": "Vision",
+        "vi_d": "To become the world’s leading long-distance ride-hiring marketplace—operating across all cities, languages, and currencies—connecting people to safe, professional, and reliable transport anywhere on Earth.",
+        "t_0w": "Why we exist",
+        "t_0d": "The platform was created to address global concerns about unfair and inflated transportation fares. Public complaints from passengers demanding transparency inspired the creation of GetTranzport.com. By enabling drivers to set competitive rates, passengers enjoy freedom of choice and an open, balanced marketplace.",
+        "w_h1": "What we offer",
+        "wo": [
+          {
+            "t": "Instant-Response Ride-Hiring",
+            "d": "Immediate driver offers for urgent trips."
+          },
+          {
+            "t": "Multiple Fare Quotes",
+            "d": "Passengers choose the best price offered by drivers."
+          },
+          {
+            "t": "Worldwide Operations",
+            "d": "Available in all cities, languages, and currencies."
+          },
+          {
+            "t": "Long-Distance & Intercity Rides",
+            "d": "City-to-city and cross-regional travel."
+          },
+          {
+            "t": "Airport Transfers",
+            "d": "Reliable pickup and drop-off worldwide."
+          },
+          {
+            "t": "Chauffeur & Executive Services",
+            "d": "Corporate-level and VIP transportation."
+          },
+          {
+            "t": "Shared Rides",
+            "d": "Cost-effective options through ride-sharing."
+          },
+          {
+            "t": "Delivery & Light Cargo Transport",
+            "d": "For approved goods."
+          }
+        ],
+        "oo": [
+          {
+            "t": "Core values",
+            "l": [
+              "Transparency",
+              "Fairness",
+              "Innovation",
+              "Global Access",
+              "Safety",
+              "Professionalism",
+              "Empowerment"
+            ]
+          },
+          {
+            "t": "Who we serve",
+            "l": [
+              "Long-distance travelers",
+              "Intercity commuters",
+              "Students",
+              "Business professionals",
+              "Families",
+              "Tourists",
+              "Budget-conscious riders",
+              "Emergency travelers",
+              "Drivers seeking fair earning opportunities"
+            ]
+          },
+          {
+            "t": "Global advantage",
+            "d": "GetTranzport.com operates in all cities of every country, supports every major global language, and transacts in all currencies. This makes the platform universally accessible and adaptable to passengers and drivers around the world."
+          },
+          {
+            "t": "A NEW ERA OF LONG-DISTANCE MOBILITY",
+            "d": "GetTranzport.com is redefining transportation with fairness, innovation, and customer choice at its core. Your journey, your driver, your price — worldwide."
+          }
+        ]
+      }
+    }
+  },
   "about_text": "Nipa re",
-  "about_us_desc": "GetTranzport.com jẹ igbanisise gigun gigun-gigun jakejado agbaye ati pẹpẹ arinbo intercity ti a ṣẹda lati yi oju-irin irinna agbaye pada. Ti forukọsilẹ ni Oṣu Kẹjọ Ọjọ 20, Ọdun 2024, GetTranzport.com ni ipilẹṣẹ nipasẹ Ọgbẹni Adewale Raheem pẹlu iṣẹ apinfunni ti o daju lati pari akoko ti awọn ile-iṣẹ irinna ti n ṣalaye awọn idiyele idiyele ti ko tọ si awọn arinrin-ajo.",
-  "about_us_desc_2": "Syeed n ṣafihan awoṣe rogbodiyan nibiti awọn awakọ alamọdaju ṣeto awọn idiyele idiyele tiwọn, ati awọn arinrin-ajo gba awọn agbasọ lọpọlọpọ lati yan lati. Ọna ifowoleri sihin yii ni a mọ bi “ibi-ọja ti o ni aladani-ikọkọ”, nibiti GetTranzport.com ṣe iṣe daadaa bi agbedemeji, aridaju ododo ati iwọntunwọnsi laisi kikọlu ni awọn ipinnu.",
-  "agent_desc": "“Aṣoju iṣowo GetTranzport” jẹ ọrọ kan ti o le tọka si awakọ tabi ile-iṣẹ gbigbe ti o ni ajọṣepọ pẹlu GetTranzport.com, ọjà ori ayelujara agbaye fun awọn gbigbe irin-ajo irin-ajo ati awọn iyalo ọkọ ayọkẹlẹ chauffeured.<br> Awọn aṣoju wọnyi ṣe bi awọn olupese iṣẹ, sisopọ pẹlu awọn arinrin-ajo nipasẹ pẹpẹ lati pese awọn ọkọ wọn ati awọn iṣẹ fun awọn gbigbe papa ọkọ ofurufu, awọn iyalo ọkọ ayọkẹlẹ wakati, ati awọn iwulo gbigbe miiran. Syeed so wọn pọ pẹlu awọn arinrin-ajo ti o le ṣe iwe gigun ni awọn idiyele ifigagbaga.",
-  "agent_title": "Bi Business Aṣoju",
-  "airport_pickup_dropoff_desc": "Iṣẹ iṣipopada papa ọkọ ofurufu si ẹnu-ọna si ẹnu-ọna ti n ṣe iṣeduro dide ni akoko ati irọrun gbigbe. Awọn awakọ mu awọn ero lati ibikibi ki o sọ wọn silẹ taara ni ebute ilọkuro wọn.",
-  "airport_pickup_dropoff_feature_1": "Gbigbe lẹsẹkẹsẹ lati ile, hotẹẹli, tabi ọfiisi",
-  "airport_pickup_dropoff_feature_2": "Ìjáde ibùdó tààrà",
-  "airport_pickup_dropoff_feature_3": "Gidi-akoko awakọ titele",
-  "airport_pickup_dropoff_feature_4": "Awọn aṣayan ọkọ pupọ fun awọn ẹni-kọọkan ati awọn ẹgbẹ.",
-  "airport_transfer_desc": "GetTranzport.com n pese irinna papa ọkọ ofurufu ti ko ni ojuuju kọja agbaye. Iṣẹ wa ṣe idaniloju didan, gbigbe laisi wahala laarin awọn papa ọkọ ofurufu ati awọn opin irin ajo pẹlu ibojuwo ọkọ ofurufu akoko gidi, awọn awakọ ti o ni iriri, ati idiyele sihin ni kikun.",
-  "airport_transfer_feature_1": "Gidi-akoko ofurufu titele",
-  "airport_transfer_feature_2": "Gbígbé àti ìsọ̀kalẹ̀ ní àkókò",
-  "airport_transfer_feature_3": "Ọjọgbọn, awakọ ti o gba papa ọkọ ofurufu",
-  "airport_transfer_feature_4": "Ifowoleri iwaju laisi awọn idiyele ti o farapamọ",
-  "airport_transfer_feature_5": "Dara fun awọn aririn ajo ilu okeere.",
+  "agent": {
+    "a_0": {
+      "s": {
+        "t": "Earn More with GetTranzport Agents",
+        "d_01": "Partner with us — get up to 70% commission, full support,",
+        "d_02": "and fast payouts across global markets.",
+        "w_t0": "Why GetTranzport",
+        "w_t1": "Why Partner with Us",
+        "f": [
+          {
+            "t": "Customised Travel & Billing",
+            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+          },
+          {
+            "t": "Scale with Ease",
+            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+          },
+          {
+            "t": "Reliable & Premium Service",
+            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+          },
+          {
+            "t": "Dedicated Support & Technology",
+            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+          }
+        ]
+      }
+    }
+  },
   "auth_modal_title": "Wọlé tàbí Ìforúkọsílẹ̀",
   "auth_options_email": "Tẹsiwaju pẹlu imeeli",
   "auth_options_google": "Tẹsiwaju pẹlu Google",
   "auth_options_phone": "Tẹsiwaju pẹlu foonu",
-  "bus_rental_desc": "Iṣẹ irin-ajo agbara-nla fun awọn iṣẹlẹ, awọn irin-ajo, awọn ile-iwe, awọn igbeyawo, ati awọn apejọ ajọ. Wa ni ọpọ ibijoko agbara da lori agbegbe.",
-  "bus_rental_feature_1": "Awọn ẹgbẹ oniriajo",
-  "bus_rental_feature_2": "Awọn olukopa iṣẹlẹ",
-  "bus_rental_feature_3": "Awọn ẹgbẹ ile-iṣẹ",
-  "bus_rental_feature_4": "Awọn ijade ile-iwe",
-  "bus_rental_feature_5": "Awọn idile nla",
-  "carrier_desc": "A \"GetTranzport Carrier\" jẹ ile-iṣẹ irinna ominira tabi awakọ ti o ṣe alabaṣepọ pẹlu aaye ọjà ori ayelujara GetTranzport.com lati pese awọn iṣẹ wọn fun awọn gbigbe ni ikọkọ, awọn irin ajo ti o jinna, gbigbe papa ọkọ ofurufu & awọn iṣẹ gbigbe silẹ, ati awọn gigun kẹkẹ. GetTranzport n ṣe bi agbedemeji, sisopọ awọn arinrin-ajo pẹlu awọn ọkọ ayọkẹlẹ wọnyi ti o pese ọpọlọpọ awọn ọkọ ayọkẹlẹ, lati ọrọ-aje si awọn kilasi Ere ti awọn ọkọ, ati ṣeto awọn idiyele tiwọn. Awọn arinrin-ajo le wo awọn profaili ti ngbe kọọkan, fọto ọkọ ayọkẹlẹ awakọ, ati awọn idiyele awakọ ṣaaju ṣiṣe silẹ lati wa gigun ti o dara ati ailewu gẹgẹbi isunawo / isuna rẹ.",
-  "carrier_title": "Bi Olugba",
-  "city_to_city_ride_hire_desc": "Gbigbe igbẹkẹle laarin awọn ilu laarin orilẹ-ede kanna. Iṣẹ yii n fun awọn arinrin-ajo ni irọrun, itunu, ati iṣakoso ni kikun lori iṣeto irin-ajo — ko dabi ọkọ akero ti o wa titi tabi awọn akoko ọkọ ofurufu.",
-  "city_to_city_ride_hire_feature_1": "Iṣẹ ati irin-ajo iṣowo",
-  "city_to_city_ride_hire_feature_2": "Alejo ebi tabi ọrẹ",
-  "city_to_city_ride_hire_feature_3": "Iṣoogun awọn ipinnu lati pade",
-  "city_to_city_ride_hire_feature_4": "Awọn irin-ajo rira.",
-  "delivery_kg": "Ifijiṣẹ/Kg",
+  "business": {
+    "b_0": {
+      "s": {
+        "t": "Seamless Transport Solutions for Your Business",
+        "d_01": "Corporate travel simplified — reliable transfers, custom",
+        "d_02": "pricing, and dedicated support.",
+        "w_t0": "Why GetTranzport",
+        "w_t1": "Why Partner with Us",
+        "f": [
+          {
+            "t": "Customised Travel & Billing",
+            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+          },
+          {
+            "t": "Scale with Ease",
+            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+          },
+          {
+            "t": "Reliable & Premium Service",
+            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+          },
+          {
+            "t": "Dedicated Support & Technology",
+            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+          }
+        ],
+        "q_01": "Can I set up payments on invoice?",
+        "a_01": "Yes — for approved business partners, we offer monthly invoicing or scheduled billing as needed.",
+        "q_02": "What if I need multiple transfers at once?",
+        "a_02": "We support bulk bookings and recurring reservations, ideal for corporate shuttles, events, or airport transfers.",
+        "q_03": "Are there volume discounts or special rates?",
+        "a_03": "Absolutely — the more you travel, the better the pricing. Custom rates are possible based on partnership scale."
+      }
+    }
+  },
   "destinations_text": "Awọn orilẹ-ede ti mosi",
-  "driver_desc": "Awakọ GetTranzport jẹ olugbaṣe ominira ti o lo ohun elo GetTranzport lati wa ati pari awọn ibeere irinna ero-irinna, eyiti o fowo si lẹsẹkẹsẹ tabi ni ilosiwaju.<br> Awọn awakọ le forukọsilẹ nipasẹ ohun elo tabi oju opo wẹẹbu lati gba awọn ibeere gigun, ṣagbe lori wọn, ati yan iru eyi ti yoo gba lati mu awọn dukia pọ si ni ipilẹ ọsẹ. Awọn awakọ ni iduro fun itọju ọkọ ayọkẹlẹ tiwọn ati pe o gbọdọ faramọ awọn itọnisọna ailewu GetTranzport lori iṣẹ-ṣiṣe ati ibamu lati ṣetọju idiyele wọn ati yago fun awọn ijiya.",
-  "driver_title": "Bi Awakọ",
-  "duration_1hour": "fun wakati 1",
-  "duration_2hour": "fun wakati 2",
-  "duration_3hour": "fun wakati 3",
-  "duration_4hour": "fún wákàtí mẹ́rin",
-  "duration_5hour": "fún wákàtí márùn-ún",
-  "faq_heading_title": "wọpọ ibeere",
-  "faq_help_desk_text": "Iduro iranlọwọ",
-  "faq_live_chat_desc": "Kan si pẹlu awọn iṣẹ onibara.",
-  "faq_live_chat_text": "LIVE OBROLAN",
-  "faq_title": "Awọn ibeere ti a beere nigbagbogbo",
-  "flight_car_1": "Ètò ọrọ̀ ajé",
-  "flight_car_10": "Ifijiṣẹ",
-  "flight_car_2": "Itunu",
-  "flight_car_3": "Iṣowo",
-  "flight_car_4": "Ere",
-  "flight_car_5": "VIP",
-  "flight_car_6": "SUV",
-  "flight_car_7": "Van",
-  "flight_car_8": "Minibus",
-  "flight_car_9": "Ọkọ akero",
-  "flight_title": "Wa titobi ti ọkọ orisi",
+  "driver": {
+    "d_0": {
+      "s": {
+        "t": "Drive with GetTranzport. Maximize Your Earnings.",
+        "d_01": "Join our partner network, get bookings in your area, and",
+        "d_02": "create your own flexible schedule - all with no hidden fees.",
+        "w_t0": "Why GetTranzport",
+        "w_t1": "Why Partner with Us",
+        "f": [
+          {
+            "t": "Choose Your Hours",
+            "d": "Work when it suits you—day, night, weekends. Accept rides that match your own routine without minimum or maximum limits."
+          },
+          {
+            "t": "Transparent & Fair Pay",
+            "d": "We guarantee clear rates—what you see is what you earn. No surprises or phantom deductions."
+          },
+          {
+            "t": "More Rides, More Income",
+            "d": "Tap into our growing user base. Receive ride requests automatically in your preferred geofenced area."
+          },
+          {
+            "t": "Tools & Support You Can Trust",
+            "d": "Access real-time trip tracking, driver ratings, local support, and a dashboard that makes managing rides easy."
+          }
+        ]
+      }
+    }
+  },
   "footer": "{ \"s\": { \"0\": { \"t\": \"Awọn Iṣẹ Pataki\", \"i\": [ \"Gbigbe Papa Ofurufu\", \"Gbigbe VIP\", \"Gbigbe Gigun-Jijin\", \"Gbigbe Irin-ajo ... \"support@GetTranzport.com\", \"+1 812-365-1362 (Ìpè àti SMS nìkan)\", \"+1 431-334-2841 (Ìfọ̀rọ̀wérọ̀ WhatsApp nìkan)\" ] }, \"5\": { \"t\": \"Ṣe ìgbàsílẹ̀ àwọn àpù alágbèéká wa:\", \"p\": \"\\\"GetTranzport\\\" - Ìrìn Àjò Ubiquitous (fún àwọn arìnrìn-àjò)\", \"d\": \"\\\"GetTranzport\\\" - Awakọ̀ Ubiquitous (fún àwọn awakọ̀)\" }, \"6\": \"Sopọ̀ pẹ̀lú wa lórí àwọn ìkànnì àwùjọ wa\" } }\n",
-  "footer_airport_pickup_dropoff_text": "Papa Gbe-Up & Ju-Pa",
-  "footer_city_to_city_ride_hire_text": "Ilu-si-City Ride-Hire",
-  "footer_company_text": "Ile-iṣẹ",
-  "footer_company_title": "Gba Ohun elo naa",
-  "footer_core_services_text": "Awọn iṣẹ mojuto",
-  "footer_item_delivery_text": "Ifijiṣẹ Nkan",
-  "footer_legal_text": "Ofin",
-  "footer_long_distance_ride_hire_text": "Gigun-ijinna Ride-Hire",
-  "footer_passenger_transfer_text": "Gbigbe irin ajo",
   "get_offer_text": "Gba Awọn Ipese",
   "header_auth_title": "Forukọsilẹ",
   "header_currency_title": "Owo owo",
   "header_language_no_results": "Ko si esi ri",
   "header_language_search": "Wa",
   "header_language_title": "Èdè",
-  "item_delivery_desc": "Gbigbe aabo ti awọn idii, awọn iwe aṣẹ, awọn ẹru ẹlẹgẹ, awọn nkan ti ara ẹni, ati awọn ohun elo iṣowo. Dara fun mejeeji kukuru ati ifijiṣẹ ijinna pipẹ.",
   "item_delivery_feature_1": "Ni aabo ati ailewu mimu",
   "item_delivery_feature_2": "Ìtẹ̀lé àkókò gidi",
   "item_delivery_feature_3": "Yara ilekun-si-enu ifijiṣẹ",
   "item_delivery_feature_4": "Apẹrẹ fun iyara tabi irinna ọjọ kanna",
-  "langing_faq_1_desc": "Kan tẹ awọn alaye gbigbe ọkọ rẹ ati ibi ti o le de, yan iru ọkọ rẹ, ṣe atunyẹwo idiyele naa, ki o jẹrisi iforukọsilẹ rẹ ni iṣẹju diẹ.",
-  "langing_faq_1_title": "Bawo ni MO ṣe ṣe iwe gbigbe kan?",
-  "langing_faq_2_desc": "Gbogbo awọn idiyele ti o han ni iwaju ati ti o wa titi. Ko si awọn idiyele ti o farapamọ - ohun ti o rii ni ohun ti o sanwo.",
-  "langing_faq_2_title": "Ṣe iye owo wa titi tabi koko ọrọ si iyipada?",
-  "langing_faq_3_desc": "Bẹẹni. O le ni rọọrun yipada tabi fagile gbigba silẹ nipasẹ Dasibodu akọọlẹ rẹ. Awọn ilana ifagile le yatọ nipasẹ iru irin ajo.",
-  "langing_faq_3_title": "Ṣe Mo le yipada tabi fagile gbigba silẹ mi?",
-  "langing_faq_4_desc": "Gbogbo awọn awakọ jẹ awọn alamọdaju ti o ni idaniloju pẹlu awọn iwe-aṣẹ ti o wulo ati awọn ọkọ ayọkẹlẹ ti o ni itọju daradara lati rii daju aabo, igbẹkẹle, ati itunu.",
-  "langing_faq_4_title": "Báwo ni a ṣe ń yan àwọn awakọ̀?",
-  "long_distance_ride_hire_desc": "Apẹrẹ fun intercity, interstate, ati agbelebu-orilẹ-ede irin ajo. Awọn arinrin-ajo yan lati awọn ipese awakọ lọpọlọpọ, gbigba itunu ti ara ẹni ati idiyele idiyele jijinna gbangba.",
-  "long_distance_ride_hire_feature_1": "Sihin awakọ-silẹ owo",
-  "long_distance_ride_hire_feature_2": "Awọn ọkọ itunu ti o dara fun awọn irin-ajo gigun",
-  "long_distance_ride_hire_feature_3": "Ominira lati yan awakọ ti o fẹ ati idiyele",
-  "long_distance_ride_hire_feature_4": "Apẹrẹ fun iṣowo, iṣipopada, tabi awọn irin-ajo jijin ti ara ẹni.",
+  "landing_page": {
+    "hero": {
+      "s": {
+        "h01": "Ride/Km",
+        "h02": "Ride/Hr",
+        "h03": "Delivery/Kg",
+        "h04": "Please select a valid service tab.",
+        "rft_01": "From",
+        "rt_02": "To",
+        "rfplt_03": "Address, airport, hotel",
+        "rpu_01": "Pick Up",
+        "irt_12": "Instant Ride",
+        "ret_02": "Ride ends",
+        "t1_0": "Add Return",
+        "ta_01": "Adult",
+        "tk_02": "Kids",
+        "tl_01": "Luggage",
+        "tk_001": "Infant carrier",
+        "tkd_001": "Up to 10 kg, 6 months",
+        "tk_002": "Convertible seat",
+        "tkd_002": "9-10 kg, 0-7 years",
+        "tk_003": "Booster seat",
+        "tkd_003": "22-36 kg, 6-12 years",
+        "gt__10": "Get Offers",
+        "gd__10": "Done",
+        "hr_01": "End at another location",
+        "hrw_01": "When to pick up",
+        "hrd_01": "for 1hour",
+        "hrd_02": "for 2hours",
+        "hrd_03": "for 3hours",
+        "hrd_04": "for 4hours",
+        "hrd_05": "for 5hours",
+        "dl_01": "Instant Delivery",
+        "dl_pt_01": "Package Type",
+        "dl_com_01": "Comment",
+        "dl_com_01_pl": "Select",
+        "dl_com_01_dp": "Please specify weight, dimensions and contents of your deliv...",
+        "dt_01": "Food",
+        "dt_02": "Groceries",
+        "dt_03": "Documents",
+        "dt_04": "Electronics",
+        "dt_05": "Clothing & Accessories",
+        "dt_06": "Medicines / Pharmacy",
+        "dt_07": "Fragile Items",
+        "dt_08": "Small Parcel",
+        "dt_09": "Medium Parcel",
+        "dt_10": "Large Parcel",
+        "dt_11": "Furniture / Bulky Item",
+        "dt_12": "Flowers & Gifts",
+        "dt_13": "Pet Supplies",
+        "dt_14": "Personal Items",
+        "dt_15": "Stationery / Office Supplies"
+      }
+    },
+    "w_1": {
+      "s": {
+        "h01": "Travel Made Simple & Reliable",
+        "h06": "Why GetTranzport",
+        "p_01": "At GetTranzport.com, our mission is to redefine long-distance travel by making every journey easier, safer, and more transparent for both passengers and drivers. We operate in all cities and all countries of the world — speaking every language and transacting in every currency — to give you a reliable ride-hiring experience anywhere you go.",
+        "ct_1": "Reliable Every Time",
+        "cd_1": "We ensure timely pickups and smooth rides, so you never worry about delays or missed appointments.",
+        "ct_2": "Transparent Pricing",
+        "cd_2": "No hidden costs or surprise fees — get clear, upfront fares you can trust before you book.",
+        "ct_3": "Comfort & Choice",
+        "cd_3": "From economy cars to luxury vans, choose the ride that fits your style, group size, or occasion.",
+        "ct_4": "Safety First Always",
+        "cd_4": "All drivers are verified professionals, vehicles well-maintained, and your journey secured with strict safety standards."
+      }
+    },
+    "ov_2": {
+      "s": {
+        "t_01": "Our fleet of vehicle types",
+        "v_01": "Economy",
+        "v_02": "Comfort",
+        "v_03": "Business",
+        "v_04": "Premium",
+        "v_05": "VIP",
+        "v_06": "SUV",
+        "v_07": "Van",
+        "v_08": "Minibus",
+        "v_09": "Bus",
+        "v_10": "Delivery"
+      }
+    },
+    "u_03": {
+      "s": {
+        "h01": "Who uses GetTranzport",
+        "u_01": "As Carrier",
+        "ud_01": "A GetTranzport carrier is an independent transportation company or driver who partners with the GetTranzport.com online marketplace to offer their services for private transfers, long-distance trips, airport pick-up & drop-off services, and chauffeured rides. GetTranzport acts as an intermediary, connecting passengers with these carriers who provide a range of vehicles, from economy to premium classes of vehicles, and set their own prices. Passengers can view each carrier's profiles, driver's vehicle's photo, and driver's ratings before booking to find a suitable and safe ride according to his/her budget.",
+        "u_02": "As Driver",
+        "ud_02": "A GetTranzport driver is an independent contractor who uses the GetTranzport app to find and complete Passenger's transport requests, which are booked instantly or in advance. <br> Drivers can register through the app or website to receive ride requests, bid on them, and choose which ones to accept to maximize earnings on weekly basis. Drivers are responsible for their own vehicle maintenance and must adhere to GetTranzport's safety guidelines on professionalism and compliance to maintain their rating and avoid penalties.",
+        "u_03": "As Passenger",
+        "ud_03": "A GetTranzport passenger is a customer who uses the GetTranzport.com online marketplace to book private transfers, long-distance trips, airport pick-up & drop-off services, chauffeur-driven rides. <br> These passengers can book various services, such as airport transfers, city rides, or longer intercity journeys, and can view vehicle details, photos, and driver ratings before booking. The platform also allows for features like live location sharing & messaging with the driver and customer support.",
+        "u_04": "As Business Agent",
+        "ud_04": "A GetTranzport business agent is a term that can refer to a driver or transportation company that is partnered with GetTranzport.com, a global online marketplace for passenger trip transfers and chauffeured car rentals. <br> These agents act as the service providers, connecting with passengers through the platform to offer their vehicles and services for airport transfers, hourly car rentals, and other transportation needs. The platform connects them with passengers who can then book rides at competitive prices."
+      }
+    },
+    "r_04": {
+      "s": {
+        "t_01": "Enter your route and select car",
+        "t_02": "Complete booking form",
+        "t_03": "Meet your driver",
+        "td_01": "Enter all the required data in the search field and then choose the desired vehicle.",
+        "td_02": "Enter the details of the lead passenger, add extras if you wish. Proceed to payment and receive your voucher.",
+        "td_03": "You will receive your driver's details 6 hours prior to pickup and he will be waiting for you on-site with a Name Sign."
+      }
+    },
+    "t_05": {
+      "s": {
+        "t_h_t_01": "Stories From the Road",
+        "t_h_t_06": "Testimonies"
+      }
+    },
+    "f_06": {
+      "s": {
+        "h06": "common questions",
+        "h01": "Frequently asked questions",
+        "hp1": "Help desk",
+        "lv1": "LIVE CHAT",
+        "lv_d1": "Contact with customer services.",
+        "q_01": "How do I book a transfer?",
+        "a_01": "Simply enter your pickup and drop-off details, select your vehicle type, review the fare, and confirm your booking in minutes.",
+        "q_02": "Are prices fixed or subject to change?",
+        "a_02": "All prices shown are upfront and fixed. There are no hidden charges — what you see is what you pay.",
+        "q_03": "Can I modify or cancel my booking?",
+        "a_03": "Yes. You can easily modify or cancel a booking through your account dashboard. Cancellation policies may vary by trip type.",
+        "q_04": "How are drivers selected?",
+        "a_04": "All drivers are verified professionals with valid licenses and well-maintained vehicles to ensure safety, reliability, and comfort."
+      }
+    }
+  },
   "menu_drawer": {
     "s": {
       "0": {
@@ -135,107 +370,134 @@
       }
     }
   },
-  "mission_desc": "Lati ṣe deede irin-ajo gigun, ti ifarada, sihin, ati wiwọle si agbaye nipa fifun awọn ero inu agbara lati yan awọn idiyele gigun ti wọn fẹ ati awọn olupese iṣẹ.",
-  "mission_title": "Iṣẹ́ ajé",
-  "not_tab_info": "Ko si Taabu ti a yan",
-  "other_offer_desc_1_1": "Itumọ",
-  "other_offer_desc_1_2": "Ìwà òdodo",
-  "other_offer_desc_1_3": "Atunse",
-  "other_offer_desc_1_4": "Agbaye Wiwọle",
-  "other_offer_desc_1_5": "Ààbò",
-  "other_offer_desc_1_6": "Ọjọgbọn",
-  "other_offer_desc_1_7": "Agbara",
-  "other_offer_desc_2_1": "Awọn aririn ajo jijin",
-  "other_offer_desc_2_2": "Awọn arinrin-ajo laarin ilu",
-  "other_offer_desc_2_3": "Awọn ọmọ ile-iwe",
-  "other_offer_desc_2_4": "Awọn akosemose iṣowo",
-  "other_offer_title_1": "Awọn iye pataki",
-  "other_offer_title_2": "Eni ti a nsin",
-  "our_users_title": "Ti o nlo GetTranzport",
-  "passenger_desc": "A \"GetTranzport ero\" jẹ onibara ti o nlo aaye ọjà ori ayelujara GetTranzport.com lati ṣe iwe awọn gbigbe ni ikọkọ, awọn irin ajo ti o jinna, gbigbe papa ọkọ ofurufu & awọn iṣẹ ifisilẹ, awọn kẹkẹ ẹlẹṣin.<br> Awọn arinrin-ajo wọnyi le ṣe iwe awọn iṣẹ lọpọlọpọ, gẹgẹbi awọn gbigbe papa ọkọ ofurufu, awọn gigun ilu, tabi awọn irin-ajo aarin gigun, ati pe wọn le wo awọn alaye ọkọ, awọn fọto, ati awọn iwọn awakọ ṣaaju gbigba silẹ. Syeed tun ngbanilaaye fun awọn ẹya bii pinpin ipo laaye & fifiranṣẹ pẹlu awakọ ati atilẹyin alabara.",
-  "passenger_title": "Bi Ajo",
-  "passenger_transfer_desc": "Iṣẹ iṣipopada irin-ajo gbogbogbo wa fun awọn iwulo irinna lojoojumọ tabi awọn irin ajo ikọkọ pataki. Ni irọrun pupọ ati pe o dara fun kukuru, alabọde, tabi irin-ajo gigun.",
-  "passenger_transfer_feature_1": "Vetted ọjọgbọn awakọ",
-  "passenger_transfer_feature_2": "Ọpọ ti nše ọkọ isori",
-  "passenger_transfer_feature_3": "Ailewu ati igbẹkẹle irin-ajo aaye-si-ojuami",
-  "passenger_transfer_feature_4": "Apẹrẹ fun ara ẹni, ebi, tabi ajọ lilo",
+  "operation": {
+    "des_01": {
+      "s": {
+        "ht_1": "Explore",
+        "ht_2": "Where We",
+        "ht_3": "Serve You Best",
+        "p_0": "Check popular routes, fares & travel times — discover your",
+        "p_1": "next seamless transfer experience.",
+        "ga_1": "Get The App",
+        "oa_1": "or",
+        "su_2": "Sign up",
+        "wt_01": "Why GetTranzport",
+        "wp_01": "Our Extensive Coverage",
+        "dis_01": "DISCLAIMER:",
+        "dis_c_02": "GetTranzport, together with its mobile app, operates as a booking platform that connects passengers with independent transport service providers. All transportation services are delivered directly by these providers to clients and are independent of the GetTranzport platform. GetTranzport does not control or dictate the terms and conditions under which transport services are offered. Our role is solely that of an intermediary — facilitating the booking process, not delivering the transport services themselves.",
+        "q_01": "How often do I get paid?",
+        "a_01": "Payments are processed weekly (or more often, depending on region) once your earnings reach a minimum threshold.",
+        "q_02": "Is there a loyalty or bonus plan?",
+        "a_02": "Yes — agents who reach performance milestones unlock higher commission rates and bonuses.",
+        "q_03": "Can I promote multiple vehicle types?",
+        "a_03": "Absolutely. You can refer rides across all vehicle classes available in your region.",
+        "q_04": "What support do I get?",
+        "a_04": "You’ll have access to multilingual support, training resources, and a dedicated partner manager."
+      }
+    }
+  },
+  "others": {
+    "c_01n": {
+      "s": {
+        "t": "GetTranzport is now operational on the web. Passengers can book rides and drivers can register while our apps await final approval.",
+        "ucl_01": "Use Current Location"
+      }
+    },
+    "ci_01": {
+      "s": {
+        "t": "Using this site you accept our",
+        "cp_0": "Cookies Policy",
+        "ct_1": "Contact"
+      }
+    },
+    "i_n0": {
+      "s": {
+        "t_0": "Airport Transfer",
+        "td_0": "GetTranzport.com provides seamless airport transportation across the world. Our service ensures smooth, stress-free movement between airports and destinations with real-time flight monitoring, experienced drivers, and fully transparent pricing.",
+        "td_f0": [
+          "Real-time flight tracking",
+          "On-time pickup and drop-off",
+          "Professional, airport-trained drivers",
+          "Upfront pricing with no hidden fees",
+          "Suitable for international travelers."
+        ],
+        "t_1": "VIP Transfer",
+        "td_1": "Our VIP Transfer service offers premium, private, and luxury mobility for executives, celebrities, diplomats, and high-profile individuals.",
+        "td_f1": [
+          "Luxury vehicles (Premium sedans, SUVs, executive cars)",
+          "Discreet, professional drivers",
+          "Priority handling and swift movement",
+          "Comfortable and secure travel",
+          "Ideal for corporate events, business travel, and high-status guests."
+        ],
+        "t_2": "Long-Distance Ride-Hire",
+        "td_2": "Designed for intercity, interstate, and cross-country travel. Passengers choose from multiple driver offers, allowing personalized comfort and transparent long-distance pricing.",
+        "td_f2": [
+          "Transparent driver-submitted fares",
+          "Comfortable vehicles suitable for long trips",
+          "Freedom to choose preferred driver and price",
+          "Ideal for business, relocation, or personal long-distance journeys."
+        ],
+        "t_3": "City-to-City Ride-Hire",
+        "td_3": "Reliable transportation between cities within the same country. This service gives passengers flexibility, comfort, and full control over travel schedule—unlike fixed bus or flight times.",
+        "td_f3": [
+          "Work and business travel",
+          "Visiting family or friends",
+          "Medical appointments",
+          "Shopping trips."
+        ],
+        "t_4": "Airport Pick-Up & Drop-Off",
+        "td_4": "Door-to-door airport mobility service guaranteeing timely arrival and ease of movement. Drivers pick passengers from any location and drop them directly at their departure terminal.",
+        "td_f4": [
+          "Immediate pickup from home, hotel, or office",
+          "Direct terminal drop-off",
+          "Real-time driver tracking",
+          "Multiple vehicle options for individuals and groups."
+        ],
+        "t_5": "Passenger Transfer",
+        "td_5": "Our general passenger mobility service for everyday transport needs or special private trips. Highly flexible and suitable for short, medium, or long-distance travel.",
+        "td_f5": [
+          "Vetted professional drivers",
+          "Multiple vehicle categories",
+          "Safe and reliable point-to-point travel",
+          "Ideal for personal, family, or corporate use"
+        ],
+        "t_6": "Item Delivery",
+        "td_6": "Secure transportation of parcels, documents, fragile goods, personal items, and business materials. Suitable for both short and long-distance delivery.",
+        "td_f6": [
+          "Secure and safe handling",
+          "Real-time tracking",
+          "Fast door-to-door delivery",
+          "Ideal for urgent or same-day transport"
+        ],
+        "t_7": "Bus Rental",
+        "td_7": "Large-capacity transportation service for events, tours, schools, weddings, and corporate gatherings. Available in multiple seating capacities depending on region.",
+        "td_f7": [
+          "Tourist groups",
+          "Event attendees",
+          "Corporate teams",
+          "School outings",
+          "Large families"
+        ]
+      }
+    }
+  },
   "resend_otp_code": "Tun koodu ranṣẹ sinu",
   "resend_otp_email": "Ko gba koodu kan?",
-  "ride_ends_text": "Gigun pari",
-  "ride_from_placeholder": "adirẹsi, papa, hotẹẹli",
-  "ride_from_text": "Lati",
-  "ride_hr": "Gigun / Hr",
-  "ride_instant_text": "Lẹsẹkẹsẹ Gigun",
-  "ride_km": "Gigun / km",
-  "ride_pick_up": "Gbe soke",
   "ride_pick_up_am": "AM",
   "ride_pick_up_date": "Yan ọjọ",
   "ride_pick_up_done_text": "Ti ṣe",
   "ride_pick_up_pm": "PM",
   "ride_pick_up_time": "Yan akoko",
   "ride_to_text": "Si",
-  "route_desc_1": "Tẹ gbogbo data ti a nilo sii ni aaye wiwa lẹhinna yan ọkọ ti o fẹ.",
-  "route_desc_2": "Tẹ awọn alaye ti ero-ọkọ asiwaju, ṣafikun awọn afikun ti o ba fẹ. Tẹsiwaju si sisanwo ati gba iwe-ẹri rẹ.",
-  "route_desc_3": "Iwọ yoo gba awọn alaye awakọ rẹ ni awọn wakati 6 ṣaaju gbigbe ati pe yoo duro de ọ lori aaye pẹlu Orukọ Orukọ.",
-  "route_title_1": "Tẹ ipa ọna rẹ sii ko si yan ọkọ ayọkẹlẹ",
-  "route_title_2": "Pari fowo si fọọmu",
-  "route_title_3": "Pade awakọ rẹ",
   "sign_up_email_button": "Beere OTP",
   "sign_up_email_label": "Imeeli",
   "sign_up_email_placeholder": "Kini imeli adiresi re",
   "sign_up_email_text": "Nipa iforukọsilẹ, o gba si wa",
   "sign_up_email_text_2": "daradara bi awọn",
   "sign_up_phone_label": "Nomba fonu",
-  "tab_add_return_text": "Fi Pada",
-  "tab_adult_text": "Agbalagba",
-  "tab_another_location_text": "Pari ni ipo miiran",
-  "tab_comment_placeholder": "Jọwọ pato iwuwo, awọn iwọn ati akoonu ti ifijiṣẹ rẹ…",
-  "tab_comment_text": "Ọrọìwòye",
-  "tab_kids_text": "Awọn ọmọ wẹwẹ",
-  "tab_luggage_text": "Ẹru",
   "tab_return": "Pada",
-  "tab_when_pickup_text": "Nigbati lati gbe soke",
-  "testimony_heading_title": "Àwọn ẹ̀rí",
-  "testimony_stories_title": "Awọn itan Lati Ona",
   "verify_email_text": "A ti fi koodu naa ranṣẹ si ọ",
   "verify_email_text_2": "jọwọ ṣayẹwo rẹ ki o tẹ koodu sii",
-  "verify_email_title": "Ijeri OTP",
-  "vip_transfer_desc": "Iṣẹ Gbigbe VIP wa nfunni ni ere, ikọkọ, ati arinbo igbadun fun awọn alaṣẹ, awọn gbajumọ, awọn aṣoju ijọba, ati awọn ẹni kọọkan ti o ni profaili giga.",
-  "vip_transfer_feature_1": "Àwọn ọkọ̀ ayọ́kẹ́lẹ́ olówó iyebíye (àwọn ọkọ̀ ayọ́kẹ́lẹ́ sedans, SUVs, àwọn ọkọ̀ ayọ́kẹ́lẹ́ aláṣẹ)",
-  "vip_transfer_feature_2": "Oloye, awọn awakọ ọjọgbọn",
-  "vip_transfer_feature_3": "Mimu pataki ati gbigbe iyara",
-  "vip_transfer_feature_4": "Itura ati aabo ajo",
-  "vip_transfer_feature_5": "Apẹrẹ fun awọn iṣẹlẹ ile-iṣẹ, irin-ajo iṣowo, ati awọn alejo ipo giga.",
-  "vision_desc": "Lati di ibi-ọja igbanisise gigun gigun ni agbaye—ti nṣiṣẹ kaakiri gbogbo awọn ilu, awọn ede, ati awọn owo nina — n so eniyan pọ si ailewu, alamọdaju, ati gbigbe gbigbe ti o gbẹkẹle nibikibi lori Earth.",
-  "vision_title": "Iranran",
-  "what_we_offer_desc_1": "Iwakọ lẹsẹkẹsẹ nfunni fun awọn irin-ajo iyara.",
-  "what_we_offer_desc_2": "Awọn arinrin-ajo yan idiyele ti o dara julọ ti awọn awakọ funni.",
-  "what_we_offer_desc_3": "Wa ni gbogbo awọn ilu, awọn ede, ati awọn owo nina.",
-  "what_we_offer_desc_4": "Ilu-si-ilu ati irin-ajo agbegbe.",
-  "what_we_offer_desc_5": "Gbẹkẹle agbẹru ati ju-pipa ni agbaye.",
-  "what_we_offer_desc_6": "Ipele ile-iṣẹ ati gbigbe ọkọ VIP.",
-  "what_we_offer_desc_7": "Awọn aṣayan ti o ni iye owo nipasẹ gigun-pinpin.",
-  "what_we_offer_desc_8": "Fun awọn ọja ti a fọwọsi.",
-  "what_we_offer_title_1": "Lẹsẹkẹsẹ-Idahun Ride-igbanisise",
-  "what_we_offer_title_2": "Ọpọ Fare Quotes",
-  "what_we_offer_title_3": "Àwọn Iṣẹ́ Àgbáyé",
-  "what_we_offer_title_4": "Gigun-ijinna & Awọn gigun Aarin",
-  "what_we_offer_title_5": "Papa Gbigbe",
-  "what_we_offer_title_6": "Chauffeur & Alase Services",
-  "what_we_offer_title_7": "Pipin Rides",
-  "what_we_offer_title_8": "Parcel & Light Cargo Transport",
-  "what_we_offer_title_text": "Ohun ti a nse",
-  "why_1_desc": "A rii daju awọn gbigba akoko ati awọn gigun gigun, nitorinaa o ko ṣe aniyan nipa awọn idaduro tabi awọn ipinnu lati pade ti o padanu.",
-  "why_1_title": "Gbẹkẹle Ni gbogbo igba",
-  "why_2_desc": "Ko si awọn idiyele ti o farapamọ tabi awọn idiyele iyalẹnu - gba mimọ, awọn owo-owo iwaju ti o le gbẹkẹle ṣaaju iwe.",
-  "why_2_title": "Sihin Ifowoleri",
-  "why_3_desc": "Lati awọn ọkọ ayọkẹlẹ ọrọ-aje si awọn ayokele igbadun, yan gigun ti o baamu ara rẹ, iwọn ẹgbẹ, tabi iṣẹlẹ.",
-  "why_3_title": "Itunu & Aṣayan",
-  "why_4_desc": "Gbogbo awọn awakọ jẹ awọn alamọdaju ti a rii daju, awọn ọkọ ayọkẹlẹ ti ni itọju daradara, ati irin-ajo rẹ ni aabo pẹlu awọn iṣedede ailewu to muna.",
-  "why_4_title": "Aabo Akọkọ Nigbagbogbo",
-  "why_desc": "Ni GetTranzport.com, iṣẹ apinfunni wa ni lati tuntumọ irin-ajo gigun nipasẹ ṣiṣe gbogbo irin-ajo rọrun, ailewu, ati sihin diẹ sii fun awọn arinrin-ajo ati awakọ. A nṣiṣẹ ni gbogbo awọn ilu ati gbogbo awọn orilẹ-ede agbaye - sisọ gbogbo ede ati ṣiṣe iṣowo ni gbogbo owo - lati fun ọ ni iriri igbanisise gigun ni igbẹkẹle nibikibi ti o ba lọ.",
-  "why_heading_title": "Kí nìdí GetTranzport",
-  "why_title": "Irin-ajo Ṣe Rọrun & Gbẹkẹle",
-  "why_we_exist_desc": "A ṣẹda pẹpẹ lati koju awọn ifiyesi agbaye nipa aiṣotitọ ati awọn idiyele gbigbe gbigbe. Awọn ẹdun ọkan ti gbogbo eniyan lati ọdọ awọn ero ti n beere akoyawo ṣe atilẹyin ẹda ti GetTranzport.com. Nipa fifun awọn awakọ laaye lati ṣeto awọn oṣuwọn ifigagbaga, awọn arinrin-ajo gbadun ominira yiyan ati ṣiṣi, ọjà iwọntunwọnsi.",
-  "why_we_exist_title": "Idi ti a wa"
+  "verify_email_title": "Ijeri OTP"
 }

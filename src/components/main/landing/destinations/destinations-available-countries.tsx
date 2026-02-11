@@ -1,9 +1,16 @@
-"use client"
+"use client";
+
+import { getI18nData } from "@/helpers/i18n-helper";
+import { CountryOfOperationSchema } from "@/types/translation";
 import countries from "@/utils/country.json";
 import languageToCountryCodeMap from "@/utils/language-country-map";
 import Image from "next/image";
+import { useTranslation } from "react-i18next";
 
 export default function DestinationsAvailableCountries() {
+  const { t } = useTranslation();
+  const td = getI18nData<CountryOfOperationSchema>(t, "operation", "des_01.s");
+
   return (
     <section>
       <div className="container py-12 md:py-20">
@@ -25,10 +32,10 @@ export default function DestinationsAvailableCountries() {
                   strokeLinejoin="round"
                 />
               </svg>
-              Why GetTranzport
+              {td?.wt_01}
             </h4>
-            <h2 className="max-w-[405px] text-center text-3xl font-bold md:text-4xl lg:text-5xl">
-              Our Extensive Coverage
+            <h2 className="max-w-101.25 text-center text-3xl font-bold md:text-4xl lg:text-5xl">
+              {td?.wp_01}
             </h2>
           </div>
           <ul className="mt-6 grid w-full grid-cols-2 items-start gap-5 px-4 md:grid-cols-3 md:px-8 lg:grid-cols-4">
@@ -36,7 +43,7 @@ export default function DestinationsAvailableCountries() {
               <li
                 key={countryCode}
                 value={countryCode}
-                className="text-Grey-800 flex-start text-sm font-normal md:text-base gap-2"
+                className="text-Grey-800 flex-start gap-2 text-sm font-normal md:text-base"
               >
                 <Image
                   src={`https://purecatamphetamine.github.io/country-flag-icons/3x2/${

@@ -17,7 +17,14 @@ export default function page() {
       <AboutUsMission />
       <section className="w-full">
         <div className="container py-12 md:py-16">
-          <Image src="/images/car.png" alt="vehicle icon" width={800} height={400} />
+          <div className="flex-center w-full">
+            <Image
+              src="/images/car.png"
+              alt="vehicle icon"
+              width={800}
+              height={400}
+            />
+          </div>
         </div>
       </section>
       <AboutUsWhatWeOffer />

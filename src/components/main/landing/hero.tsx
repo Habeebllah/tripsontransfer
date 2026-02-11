@@ -7,8 +7,10 @@ import HourTab from "./tabs/hour-tab";
 import DeliveryTab from "./tabs/delivery-tab";
 import { useBooking } from "@/context/booking-context";
 import { MapDisplay } from "./tabs/map-display";
-import { TRAVEL_SERVICE_TABS } from "@/mocks/constants";
 import { useTranslation } from "react-i18next";
+import { getHeroTabs } from "@/mocks/constants";
+import { CostructionInfoSchema, HeroSchema } from "@/types/translation";
+import { getI18nData } from "@/helpers/i18n-helper";
 
 export default function Hero() {
   const { push } = useRouter();
@@ -16,7 +18,9 @@ export default function Hero() {
   const currentTab = searchParams.get("tab") || "ride";
   const { from, to } = useBooking();
   const { t } = useTranslation();
-  const tabLinks = TRAVEL_SERVICE_TABS(t);
+  const tabLinks = getHeroTabs(t);
+  const data = getI18nData<HeroSchema>(t, "landing_page", "hero.s");
+  const otd = getI18nData<CostructionInfoSchema>(t, "others", "c_01n.s");
 
   const isValid =
     currentTab === "hour" ? from.length > 0 : from.length > 0 && to.length > 0;
@@ -24,15 +28,15 @@ export default function Hero() {
   const renderTabContent = () => {
     switch (currentTab) {
       case "ride":
-        return <RideTab />;
+        return <RideTab td={data!} otd={otd!} />;
       case "hour":
-        return <HourTab />;
-      case "delivery":  
-        return <DeliveryTab />;
+        return <HourTab td={data!} otd={otd!} />;
+      case "delivery":
+        return <DeliveryTab td={data!} otd={otd!} />;
       default:
         return (
           <div className="col-start w-full gap-5 rounded-xl bg-white p-4">
-            {t("not_tab_info")}
+            {data!.h04 ?? "Please select a valid tab to see the content."}
           </div>
         );
     }

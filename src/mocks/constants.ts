@@ -1,4 +1,6 @@
 import { Option } from "@/components/ui/form/select-field";
+import { getI18nData } from "@/helpers/i18n-helper";
+import { HeroSchema } from "@/types/translation";
 import { TFunction } from "i18next";
 
 export const DUMMYDISTANCE = "";
@@ -159,11 +161,17 @@ export const PASSENGER_CANCELLATION_OPTIONS: Option[] = [
   },
 ];
 
-export const TRAVEL_SERVICE_TABS = (t: TFunction) => [
-  { tab: "ride", text: t("ride_km") },
-  { tab: "hour", text: t("ride_hr") },
-  { tab: "delivery", text: t("delivery_kg") },
-];
+export const getHeroTabs = (t: TFunction) => {
+  const data = getI18nData<HeroSchema>(t, "landing_page", "hero.s");
+
+  if (!data) return [];
+
+  return [
+    { tab: "ride", text: data.h01 },
+    { tab: "hour", text: data.h02 },
+    { tab: "delivery", text: data.h03 },
+  ];
+};
 
 export const GENERAL_FAQS = [
   {
@@ -324,26 +332,30 @@ export const VEHICLES_OFFERS = [
   },
 ];
 
-export const PACKAGE_TYPES_OPTIONS = [
-  { name: "Food", value: "Food" },
-  { name: "Groceries", value: "Groceries" },
-  { name: "Documents", value: "Documents" },
-  { name: "Electronics", value: "Electronics" },
-  { name: "Clothing & Accessories", value: "Clothing & Accessories" },
-  { name: "Medicines / Pharmacy", value: "Medicines / Pharmacy" },
-  { name: "Fragile Items", value: "Fragile Items" },
-  { name: "Small Parcel", value: "Small Parcel" },
-  { name: "Medium Parcel", value: "Medium Parcel" },
-  { name: "Large Parcel", value: "Large Parcel" },
-  { name: "Furniture / Bulky Item", value: "Furniture / Bulky Item" },
-  { name: "Flowers & Gifts", value: "Flowers & Gifts" },
-  { name: "Pet Supplies", value: "Pet Supplies" },
-  { name: "Personal Items", value: "Personal Items" },
-  {
-    name: "Stationery / Office Supplies",
-    value: "Stationery / Office Supplies",
-  },
-];
+export const getPackageTypeOptions = (t: HeroSchema) => {
+
+
+  return [
+    { name: t.dt_01, value: "Food" },
+    { name: t.dt_02, value: "Groceries" },
+    { name: t.dt_03, value: "Documents" },
+    { name: t.dt_04, value: "Electronics" },
+    { name: t.dt_05, value: "Clothing & Accessories" },
+    { name: t.dt_06, value: "Medicines / Pharmacy" },
+    { name: t.dt_07, value: "Fragile Items" },
+    { name: t.dt_08, value: "Small Parcel" },
+    { name: t.dt_09, value: "Medium Parcel" },
+    { name: t.dt_10, value: "Large Parcel" },
+    { name: t.dt_11, value: "Furniture / Bulky Item" },
+    { name: t.dt_12, value: "Flowers & Gifts" },
+    { name: t.dt_13, value: "Pet Supplies" },
+    { name: t.dt_14, value: "Personal Items" },
+    {
+      name: t.dt_15,
+      value: "Stationery / Office Supplies",
+    },
+  ];
+};
 
 export const COLOR_OPTIONS = [
   { label: "Beige", value: "beige" },

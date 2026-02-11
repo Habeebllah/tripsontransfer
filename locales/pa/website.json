@@ -1,96 +1,331 @@
 {
+  "about": {
+    "ab_01": {
+      "s": {
+        "h1": "About us",
+        "p_0": "GetTranzport.com is a world-wide long-distance ride-hiring and intercity mobility platform created to transform the global transportation landscape. Registered on August 20, 2024, GetTranzport.com was founded by Mr. Adewale Raheem with a clear mission to end the era of transportation companies dictating unfair fare prices to passengers.",
+        "p_1": "The platform introduces a revolutionary model where professional drivers set their own fare prices, and passengers instantly receive multiple quotes to choose from. This transparent pricing method is known as a private-sector-driven marketplace, where GetTranzport.com acts purely as an intermediary, ensuring fairness and balance without interfering in fare decisions.",
+        "mi_t": "Mission",
+        "mi_d": "To make long-distance travel fair, affordable, transparent, and globally accessible by giving passengers the power to choose their preferred ride prices and service providers.",
+        "vi_t": "Vision",
+        "vi_d": "To become the world’s leading long-distance ride-hiring marketplace—operating across all cities, languages, and currencies—connecting people to safe, professional, and reliable transport anywhere on Earth.",
+        "t_0w": "Why we exist",
+        "t_0d": "The platform was created to address global concerns about unfair and inflated transportation fares. Public complaints from passengers demanding transparency inspired the creation of GetTranzport.com. By enabling drivers to set competitive rates, passengers enjoy freedom of choice and an open, balanced marketplace.",
+        "w_h1": "What we offer",
+        "wo": [
+          {
+            "t": "Instant-Response Ride-Hiring",
+            "d": "Immediate driver offers for urgent trips."
+          },
+          {
+            "t": "Multiple Fare Quotes",
+            "d": "Passengers choose the best price offered by drivers."
+          },
+          {
+            "t": "Worldwide Operations",
+            "d": "Available in all cities, languages, and currencies."
+          },
+          {
+            "t": "Long-Distance & Intercity Rides",
+            "d": "City-to-city and cross-regional travel."
+          },
+          {
+            "t": "Airport Transfers",
+            "d": "Reliable pickup and drop-off worldwide."
+          },
+          {
+            "t": "Chauffeur & Executive Services",
+            "d": "Corporate-level and VIP transportation."
+          },
+          {
+            "t": "Shared Rides",
+            "d": "Cost-effective options through ride-sharing."
+          },
+          {
+            "t": "Delivery & Light Cargo Transport",
+            "d": "For approved goods."
+          }
+        ],
+        "oo": [
+          {
+            "t": "Core values",
+            "l": [
+              "Transparency",
+              "Fairness",
+              "Innovation",
+              "Global Access",
+              "Safety",
+              "Professionalism",
+              "Empowerment"
+            ]
+          },
+          {
+            "t": "Who we serve",
+            "l": [
+              "Long-distance travelers",
+              "Intercity commuters",
+              "Students",
+              "Business professionals",
+              "Families",
+              "Tourists",
+              "Budget-conscious riders",
+              "Emergency travelers",
+              "Drivers seeking fair earning opportunities"
+            ]
+          },
+          {
+            "t": "Global advantage",
+            "d": "GetTranzport.com operates in all cities of every country, supports every major global language, and transacts in all currencies. This makes the platform universally accessible and adaptable to passengers and drivers around the world."
+          },
+          {
+            "t": "A NEW ERA OF LONG-DISTANCE MOBILITY",
+            "d": "GetTranzport.com is redefining transportation with fairness, innovation, and customer choice at its core. Your journey, your driver, your price — worldwide."
+          }
+        ]
+      }
+    }
+  },
   "about_text": "ਸਾਡੇ ਬਾਰੇ",
-  "about_us_desc": "GetTranzport.com ਇੱਕ ਵਿਸ਼ਵ-ਵਿਆਪੀ ਲੰਬੀ ਦੂਰੀ ਦੀ ਸਵਾਰੀ ਭਰਤੀ ਅਤੇ ਅੰਤਰ-ਸ਼ਹਿਰ ਮੋਬਿਲਿਟੀ ਪਲੇਟਫਾਰਮ ਹੈ ਜੋ ਵਿਸ਼ਵ ਭਰ ਵਿੱਚ ਆਵਾਜਾਈ ਦੇ ਦ੍ਰਿਸ਼ਟੀਕੋਣ ਨੂੰ ਬਦਲਣ ਲਈ ਬਣਾਇਆ ਗਿਆ ਹੈ। 20 ਅਗਸਤ, 2024 ਨੂੰ ਰਜਿਸਟਰ ਕੀਤਾ ਗਿਆ, GetTranzport.com ਨੂੰ ਮਿਸਟਰ ਅਦੇਵਾਲੇ ਰਾਹੀਮ ਦੁਆਰਾ ਸਥਾਪਿਤ ਕੀਤਾ ਗਿਆ ਸੀ ਜਿਸਦਾ ਸਾਫ਼ ਮਿਸ਼ਨ ਯਾਤਰੀਆਂ ਲਈ ਅਣੁਕੂਲ ਭਾੜੇ ਦੀਆਂ ਕੀਮਤਾਂ ਨਿਰਧਾਰਿਤ ਕਰਨ ਵਾਲੀਆਂ ਆਵਾਜਾਈ ਕੰਪਨੀਆਂ ਦੇ ਯੁੱਗ ਨੂੰ ਖਤਮ ਕਰਨਾ ਹੈ।",
-  "about_us_desc_2": "ਇਹ ਪਲੇਟਫਾਰਮ ਇੱਕ ਕ੍ਰਾਂਤੀਕਾਰੀ ਮਾਡਲ ਪੇਸ਼ ਕਰਦਾ ਹੈ ਜਿੱਥੇ ਪੇਸ਼ੇਵਰ ਡਰਾਈਵਰ ਆਪਣੇ ਫੇਰਿਆਂ ਦੀਆਂ ਕੀਮਤਾਂ ਸੈੱਟ ਕਰਦੇ ਹਨ, ਅਤੇ ਯਾਤਰੀ ਤੁਰੰਤ ਚੁਣਨ ਲਈ ਕਈ ਕੋਟਸ ਪ੍ਰਾਪਤ ਕਰਦੇ ਹਨ। ਇਹ ਪਾਰਦਰਸ਼ੀ ਕੀਮਤ ਨਿਰਧਾਰਣ ਪদ্ধਤੀ ਨੂੰ \"ਨਿੱਜੀ ਖੇਤਰ-ਚਲਾਈਤ ਬਾਜ਼ਾਰ\" ਦੇ ਤੌਰ 'ਤੇ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ, ਜਿੱਥੇ GetTranzport.com ਸਿਰਫ਼ ਇੱਕ ਮੱਧਸਥ ਦੇ ਤੌਰ 'ਤੇ ਕੰਮ ਕਰਦਾ ਹੈ, ਨਿਆਂ ਅਤੇ ਸੰਤੁਲਨ ਨੂੰ ਯਕੀਨੀ ਬਣਾਉਂਦਾ ਹੈ ਬਿਨਾਂ ਫੈਸਲਿਆਂ ਵਿੱਚ ਦਖਲ ਦੇ।",
-  "agent_desc": "\"GetTranzport ਬਿਜ਼ਨਸ ਏਜੰਟ\" ਇੱਕ ਸ਼ਬਦ ਹੈ ਜੋ ਇੱਕ ਡਰਾਈਵਰ ਜਾਂ ਟਰਾਂਸਪੋਰਟ ਕੰਪਨੀ ਨੂੰ ਦਰਸਾ ਸਕਦਾ ਹੈ ਜੋ GetTranzport.com ਨਾਲ ਸਾਂਝੇਦਾਰੀ ਵਿੱਚ ਹੈ, ਜੋ ਯਾਤਰੀਆਂ ਦੇ ਯਾਤਰਾ ਟ੍ਰਾਂਸਫਰ ਅਤੇ ਚੌਫ਼ਰਡ ਕਾਰ ਰੈਂਟਲ ਲਈ ਇੱਕ ਗਲੋਬਲ ਆਨਲਾਈਨ ਮਾਰਕੀਟਪਲੇਸ ਹੈ। <br> ਇਹ ਏਜੰਟ ਸੇਵਾ ਪ੍ਰਦਾਤਾ ਵਜੋਂ ਕੰਮ ਕਰਦੇ ਹਨ, ਪਲੇਟਫਾਰਮ ਰਾਹੀਂ ਯਾਤਰੀਆਂ ਨਾਲ ਜੁੜਦੇ ਹਨ ਤਾਂ ਜੋ ਉਹਨਾਂ ਦੀਆਂ ਵਾਹਨਾਂ ਅਤੇ ਸੇਵਾਵਾਂ ਨੂੰ ਹਵਾਈ ਅੱਡੇ ਦੇ ਟ੍ਰਾਂਸਫਰ, ਘੰਟੇ ਦੀ ਕਾਰ ਰੈਂਟਲ ਅਤੇ ਹੋਰ ਟਰਾਂਸਪੋਰਟੇਸ਼ਨ ਦੀਆਂ ਜਰੂਰਤਾਂ ਲਈ ਪੇਸ਼ ਕਰ ਸਕਣ। ਪਲੇਟਫਾਰਮ ਉਨ੍ਹਾਂ ਨੂੰ ਯਾਤਰੀਆਂ ਨਾਲ ਜੋੜਦਾ ਹੈ ਜੋ ਫਿਰ ਮੁਕਾਬਲੇ ਦੇ ਕੀਮਤਾਂ 'ਤੇ ਸਵਾਰੀ ਬੁੱਕ ਕਰ ਸਕਦੇ ਹਨ।",
-  "agent_title": "ਬਿਜ਼ਨਸ ਏਜੰਟ ਵਜੋਂ",
-  "airport_pickup_dropoff_desc": "ਦਰਵਾਜੇ ਤੋਂ ਦਰਵਾਜੇ ਤੱਕ ਹਵਾਈ ਅੱਡੇ ਦੀ ਮੋਬਿਲਿਟੀ ਸੇਵਾ ਜੋ ਸਮੇਂ 'ਤੇ ਪਹੁੰਚਣ ਅਤੇ ਚਲਣ ਵਿੱਚ ਆਸਾਨੀ ਦੀ ਗਰੰਟੀ ਦਿੰਦੀ ਹੈ। ਡਰਾਈਵਰ ਕਿਸੇ ਵੀ ਸਥਾਨ ਤੋਂ ਯਾਤਰੀਆਂ ਨੂੰ ਚੁੱਕਦੇ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਸਿੱਧੇ ਉਡਾਣ ਟਰਮੀਨਲ 'ਤੇ ਛੱਡਦੇ ਹਨ।",
-  "airport_pickup_dropoff_feature_1": "ਘਰ, ਹੋਟਲ ਜਾਂ ਦਫਤਰ ਤੋਂ ਤੁਰੰਤ ਚੁੱਕਣਾ",
-  "airport_pickup_dropoff_feature_2": "ਸਿੱਧਾ ਟਰਮੀਨਲ ਛੱਡਣਾ",
-  "airport_pickup_dropoff_feature_3": "ਵਾਸਤਵਿਕ ਸਮੇਂ ਦੇ ਡਰਾਈਵਰ ਦੀ ਟ੍ਰੈਕਿੰਗ",
-  "airport_pickup_dropoff_feature_4": "ਵਿਅਕਤੀਆਂ ਅਤੇ ਗਰੁੱਪਾਂ ਲਈ ਬਹੁਤ ਸਾਰੀਆਂ ਵਾਹਨ ਵਿਕਲਪ।",
-  "airport_transfer_desc": "GetTranzport.com ਦੁਨੀਆ ਭਰ ਵਿੱਚ ਬਿਨਾ ਰੁਕਾਵਟ ਦੇ ਹਵਾਈ ਅੱਡੇ ਦੀ ਆਵਾਜਾਈ ਪ੍ਰਦਾਨ ਕਰਦਾ ਹੈ। ਸਾਡੀ ਸੇਵਾ ਹਵਾਈ ਅੱਡਿਆਂ ਅਤੇ ਗੰਤਵਿਆਂ ਵਿਚਕਾਰ ਸੁਗਮ, ਬਿਨਾ ਤਣਾਅ ਦੇ ਆਵਾਜਾਈ ਨੂੰ ਯਕੀਨੀ ਬਣਾਉਂਦੀ ਹੈ ਜਿਸ ਵਿੱਚ ਵਾਸਤਵਿਕ ਸਮੇਂ ਦੀ ਉਡਾਣ ਨਿਗਰਾਨੀ, ਅਨੁਭਵੀ ਡਰਾਈਵਰ ਅਤੇ ਪੂਰੀ ਤਰ੍ਹਾਂ ਪਾਰਦਰਸ਼ੀ ਕੀਮਤਾਂ ਸ਼ਾਮਲ ਹਨ।",
-  "airport_transfer_feature_1": "ਵਾਸਤਵਿਕ ਸਮੇਂ ਦੀ ਉਡਾਣ ਟ੍ਰੈਕਿੰਗ",
-  "airport_transfer_feature_2": "ਸਮੇਂ 'ਤੇ ਚੁੱਕਣਾ ਅਤੇ ਛੱਡਣਾ",
-  "airport_transfer_feature_3": "ਪੇਸ਼ੇਵਰ, ਹਵਾਈ ਅੱਡੇ ਦੀ ਤਾਲੀਮ ਪ੍ਰਾਪਤ ਡ੍ਰਾਈਵਰ",
-  "airport_transfer_feature_4": "ਸਾਫ ਸੂਚੀਬੱਧ ਕੀਮਤਾਂ ਬਿਨਾਂ ਕਿਸੇ ਛੁਪੇ ਹੋਏ ਖਰਚਾਂ",
-  "airport_transfer_feature_5": "ਅੰਤਰਰਾਸ਼ਟਰੀ ਯਾਤਰੀਆਂ ਲਈ ਉਚਿਤ।",
+  "agent": {
+    "a_0": {
+      "s": {
+        "t": "Earn More with GetTranzport Agents",
+        "d_01": "Partner with us — get up to 70% commission, full support,",
+        "d_02": "and fast payouts across global markets.",
+        "w_t0": "Why GetTranzport",
+        "w_t1": "Why Partner with Us",
+        "f": [
+          {
+            "t": "Customised Travel & Billing",
+            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+          },
+          {
+            "t": "Scale with Ease",
+            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+          },
+          {
+            "t": "Reliable & Premium Service",
+            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+          },
+          {
+            "t": "Dedicated Support & Technology",
+            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+          }
+        ]
+      }
+    }
+  },
   "auth_modal_title": "ਲੌਗਿਨ ਜਾਂ ਸਾਈਨਅਪ",
   "auth_options_email": "ਈਮੇਲ ਨਾਲ ਜਾਰੀ ਰੱਖੋ",
   "auth_options_google": "ਗੂਗਲ ਨਾਲ ਜਾਰੀ ਰੱਖੋ",
   "auth_options_phone": "ਫੋਨ ਨਾਲ ਜਾਰੀ ਰੱਖੋ",
-  "bus_rental_desc": "ਇਵੈਂਟਾਂ, ਟੂਰਾਂ, ਸਕੂਲਾਂ, ਵਿਆਹਾਂ ਅਤੇ ਕਾਰਪੋਰੇਟ ਸਮਾਗਮਾਂ ਲਈ ਵੱਡੀ ਸਮਰੱਥਾ ਵਾਲੀ ਆਵਾਜਾਈ ਸੇਵਾ। ਖੇਤਰ ਦੇ ਅਨੁਸਾਰ ਬਹੁਤ ਸਾਰੀਆਂ ਸੀਟਿੰਗ ਸਮਰੱਥਾਵਾਂ ਵਿੱਚ ਉਪਲਬਧ।",
-  "bus_rental_feature_1": "ਯਾਤਰੀ ਸਮੂਹ",
-  "bus_rental_feature_2": "ਇਵੈਂਟ ਦੇ ਹਾਜ਼ਰੀਨ",
-  "bus_rental_feature_3": "ਕੋਰਪੋਰੇਟ ਟੀਮਾਂ",
-  "bus_rental_feature_4": "ਸਕੂਲ ਦੇ ਬਾਹਰ ਜਾਣਾ",
-  "bus_rental_feature_5": "ਵੱਡੀਆਂ ਪਰਿਵਾਰਾਂ",
-  "carrier_desc": "\"GetTranzport carrier\" ਇੱਕ ਸੁਤੰਤਰਤ ਆਵਾਜਾਈ ਕੰਪਨੀ ਜਾਂ ਡਰਾਈਵਰ ਹੈ ਜੋ GetTranzport.com ਆਨਲਾਈਨ ਮਾਰਕੀਟਪਲੇਸ ਨਾਲ ਭਾਈਚਾਰੇ ਵਿੱਚ ਸਹਿਯੋਗ ਕਰਦਾ ਹੈ ਤਾਂ ਜੋ ਉਹ ਆਪਣੇ ਨਿੱਜੀ ਟਰਾਂਸਫਰ, ਲੰਬੀ ਦੂਰੀ ਦੀ ਯਾਤਰਾ, ਹਵਾਈ ਅੱਡੇ ਦੀ ਪਿਕਅਪ ਅਤੇ ਡ੍ਰਾਪ-ਆਫ ਸੇਵਾਵਾਂ, ਅਤੇ ਚੌਫਰ ਵਾਲੀਆਂ ਸਵਾਰੀਆਂ ਦੀਆਂ ਸੇਵਾਵਾਂ ਦੀ ਪੇਸ਼ਕਸ਼ ਕਰ ਸਕਣ। GetTranzport ਇੱਕ ਵਿਚੋਲਕ ਵਜੋਂ ਕੰਮ ਕਰਦਾ ਹੈ, ਯਾਤਰੀਆਂ ਨੂੰ ਇਨ੍ਹਾਂ ਕੈਰੀਅਰਾਂ ਨਾਲ ਜੋੜਦਾ ਹੈ ਜੋ ਵੱਖ-ਵੱਖ ਵਾਹਨਾਂ ਦੀ ਪੇਸ਼ਕਸ਼ ਕਰਦੇ ਹਨ, ਆਰਥਿਕ ਤੋਂ ਲੈ ਕੇ ਪ੍ਰੀਮੀਅਮ ਵਰਗ ਦੇ ਵਾਹਨਾਂ ਤੱਕ, ਅਤੇ ਆਪਣੇ ਕੀਮਤਾਂ ਨੂੰ ਸੈੱਟ ਕਰਦੇ ਹਨ। ਯਾਤਰੀ ਹਰ ਕੈਰੀਅਰ ਦੇ ਪ੍ਰੋਫਾਈਲ, ਡਰਾਈਵਰ ਦੇ ਵਾਹਨ ਦੀ ਫੋਟੋ, ਅਤੇ ਬੁਕਿੰਗ ਤੋਂ ਪਹਿਲਾਂ ਡਰਾਈਵਰ ਦੇ ਰੇਟਿੰਗਾਂ ਨੂੰ ਦੇਖ ਸਕਦੇ ਹਨ ਤਾਂ ਜੋ ਉਹ ਆਪਣੇ ਬਜਟ ਦੇ ਅਨੁਸਾਰ ਇੱਕ ਯੋਗ ਅਤੇ ਸੁਰੱਖਿਅਤ ਸਵਾਰੀ ਲੱਭ ਸਕਣ।",
-  "carrier_title": "ਜਿਵੇਂ ਕਿ ਕੈਰੀਅਰ",
-  "city_to_city_ride_hire_desc": "ਇੱਕੋ ਦੇਸ਼ ਦੇ ਅੰਦਰ ਸ਼ਹਿਰਾਂ ਵਿਚ ਭਰੋਸੇਯੋਗ ਆਵਾਜਾਈ। ਇਹ ਸੇਵਾ ਯਾਤਰੀਆਂ ਨੂੰ ਲਚਕਦਾਰਤਾ, ਆਰਾਮ ਅਤੇ ਯਾਤਰਾ ਦੇ ਸਮੇਂ 'ਤੇ ਪੂਰੀ ਨਿਯੰਤਰਣ ਦਿੰਦੀ ਹੈ - ਫਿਕਸ ਬੱਸ ਜਾਂ ਉਡਾਣਾਂ ਦੇ ਸਮੇਂ ਦੇ ਵਿਰੁੱਧ।",
-  "city_to_city_ride_hire_feature_1": "ਕੰਮ ਅਤੇ ਵਪਾਰ ਯਾਤਰਾ",
-  "city_to_city_ride_hire_feature_2": "ਪਰਿਵਾਰ ਜਾਂ ਦੋਸਤਾਂ ਨਾਲ ਮਿਲਣਾ",
-  "city_to_city_ride_hire_feature_3": "ਚਿਕਿਤਸਾ ਦੀਆਂ ਮੀਟਿੰਗਾਂ",
-  "city_to_city_ride_hire_feature_4": "ਖਰੀਦਦਾਰੀ ਦੇ ਯਾਤਰਾ।",
-  "delivery_kg": "ਡਿਲਿਵਰੀ/ਕਿਲੋਗ੍ਰਾਮ",
+  "business": {
+    "b_0": {
+      "s": {
+        "t": "Seamless Transport Solutions for Your Business",
+        "d_01": "Corporate travel simplified — reliable transfers, custom",
+        "d_02": "pricing, and dedicated support.",
+        "w_t0": "Why GetTranzport",
+        "w_t1": "Why Partner with Us",
+        "f": [
+          {
+            "t": "Customised Travel & Billing",
+            "d": "Get rates and invoicing designed for your organization’s needs — clear billing, flexible payment terms."
+          },
+          {
+            "t": "Scale with Ease",
+            "d": "Whether it’s single-day events or ongoing transport for staff & clients, we have the capacity and network globally."
+          },
+          {
+            "t": "Reliable & Premium Service",
+            "d": "Maintain high standards: verified vehicles, professional drivers, and service consistent with your brand’s reputation."
+          },
+          {
+            "t": "Dedicated Support & Technology",
+            "d": "From account management to real-time ride tracking and reporting tools — manage your transfers efficiently and transparently."
+          }
+        ],
+        "q_01": "Can I set up payments on invoice?",
+        "a_01": "Yes — for approved business partners, we offer monthly invoicing or scheduled billing as needed.",
+        "q_02": "What if I need multiple transfers at once?",
+        "a_02": "We support bulk bookings and recurring reservations, ideal for corporate shuttles, events, or airport transfers.",
+        "q_03": "Are there volume discounts or special rates?",
+        "a_03": "Absolutely — the more you travel, the better the pricing. Custom rates are possible based on partnership scale."
+      }
+    }
+  },
   "destinations_text": "ਕਾਰੋਬਾਰ ਦੇ ਦੇਸ਼",
-  "driver_desc": "GetTranzport ਡਰਾਈਵਰ ਇੱਕ ਸੁਤੰਤਰ ਠੇਕੇਦਾਰ ਹੈ ਜੋ GetTranzport ਐਪ ਦੀ ਵਰਤੋਂ ਕਰਕੇ ਯਾਤਰੀਆਂ ਦੇ ਆਵਾਜਾਈ ਦੇ ਬੇਨਤੀ ਨੂੰ ਲੱਭਦਾ ਅਤੇ ਪੂਰਾ ਕਰਦਾ ਹੈ, ਜੋ ਤੁਰੰਤ ਜਾਂ ਪਹਿਲਾਂ ਤੋਂ ਬੁੱਕ ਕੀਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ। <br> ਡਰਾਈਵਰ ਐਪ ਜਾਂ ਵੈਬਸਾਈਟ ਰਾਹੀਂ ਰਜਿਸਟਰ ਕਰ ਸਕਦੇ ਹਨ ਤਾਂ ਜੋ ਰਾਈਡ ਬੇਨਤੀਆਂ ਪ੍ਰਾਪਤ ਕਰ ਸਕਣ, ਉਨ੍ਹਾਂ 'ਤੇ ਬਿਡ ਕਰ ਸਕਣ ਅਤੇ ਆਪਣੇ ਆਮਦਨ ਨੂੰ ਵਧਾਉਣ ਲਈ ਕਿਹੜੀਆਂ ਬੇਨਤੀਆਂ ਸਵੀਕਾਰ ਕਰਨੀ ਹਨ, ਇਹ ਚੁਣ ਸਕਦੇ ਹਨ। ਡਰਾਈਵਰ ਆਪਣੇ ਵਾਹਨ ਦੀ ਰਖਿਆਵਾਲੀ ਲਈ ਜ਼ਿੰਮੇਵਾਰ ਹੁੰਦੇ ਹਨ ਅਤੇ ਆਪਣੇ ਰੇਟਿੰਗ ਨੂੰ ਬਰਕਰਾਰ ਰੱਖਣ ਅਤੇ ਸਜ਼ਾਵਾਂ ਤੋਂ ਬਚਣ ਲਈ ਪੇਸ਼ੇਵਰਤਾ ਅਤੇ ਅਨੁਕੂਲਤਾ 'ਤੇ GetTranzport ਦੇ ਸੁਰੱਖਿਆ ਮਾਰਗਦਰਸ਼ਕਾਂ ਦੀ ਪਾਲਣਾ ਕਰਨੀ ਚਾਹੀਦੀ ਹੈ।",
-  "driver_title": "ਡ੍ਰਾਈਵਰ ਵਜੋਂ",
-  "duration_1hour": "1 ਘੰਟੇ ਲਈ",
-  "duration_2hour": "2 ਘੰਟੇ ਲਈ",
-  "duration_3hour": "3 ਘੰਟਿਆਂ ਲਈ",
-  "duration_4hour": "4 ਘੰਟਿਆਂ ਲਈ",
-  "duration_5hour": "5 ਘੰਟਿਆਂ ਲਈ",
-  "faq_heading_title": "ਆਮ ਸਵਾਲ",
-  "faq_help_desk_text": "ਮਦਦ ਡੈਸਕ",
-  "faq_live_chat_desc": "ਗਾਹਕ ਸੇਵਾਵਾਂ ਨਾਲ ਸੰਪਰਕ ਕਰੋ।",
-  "faq_live_chat_text": "ਲਾਈਵ ਚੈਟ",
-  "faq_title": "ਅਕਸਰ ਪੁੱਛੇ ਜਾਣ ਵਾਲੇ ਸਵਾਲ",
-  "flight_car_1": "ਅਰਥਵਿਵਸਥਾ",
-  "flight_car_10": "ਡਿਲਿਵਰੀ",
-  "flight_car_2": "ਆਰਾਮ",
-  "flight_car_3": "ਕਾਰੋਬਾਰ",
-  "flight_car_4": "ਪ੍ਰੀਮੀਅਮ",
-  "flight_car_5": "ਵੀਆਈਪੀ",
-  "flight_car_6": "ਐਸਯੂਵੀ",
-  "flight_car_7": "ਵੈਨ",
-  "flight_car_8": "ਮਿਨੀਬੱਸ",
-  "flight_car_9": "ਬੱਸ",
-  "flight_title": "ਸਾਡੇ ਵਾਹਨ ਕਿਸਮਾਂ ਦਾ ਬਹਿਰ",
+  "driver": {
+    "d_0": {
+      "s": {
+        "t": "Drive with GetTranzport. Maximize Your Earnings.",
+        "d_01": "Join our partner network, get bookings in your area, and",
+        "d_02": "create your own flexible schedule - all with no hidden fees.",
+        "w_t0": "Why GetTranzport",
+        "w_t1": "Why Partner with Us",
+        "f": [
+          {
+            "t": "Choose Your Hours",
+            "d": "Work when it suits you—day, night, weekends. Accept rides that match your own routine without minimum or maximum limits."
+          },
+          {
+            "t": "Transparent & Fair Pay",
+            "d": "We guarantee clear rates—what you see is what you earn. No surprises or phantom deductions."
+          },
+          {
+            "t": "More Rides, More Income",
+            "d": "Tap into our growing user base. Receive ride requests automatically in your preferred geofenced area."
+          },
+          {
+            "t": "Tools & Support You Can Trust",
+            "d": "Access real-time trip tracking, driver ratings, local support, and a dashboard that makes managing rides easy."
+          }
+        ]
+      }
+    }
+  },
   "footer": "{\n  \"footer\": {\n    \"s\": {\n      \"0\": {\n        \"t\": \"ਮੂਲ ਸੇਵਾਵਾਂ\",\n        \"i\": [\n          \"ਹਵਾਈ ਅੱਡੇ ਦਾ ਟਰਾਂਸਫਰ\",\n          \"ਵੀ.ਆਈ.ਪੀ. ਟਰਾਂਸਫਰ\",\n          \"ਲੰਬੀ ਦੂਰੀ ਦੀ ਸਵਾਰੀ-ਕਿਰਾਏ\",\n          \"ਸ਼ਹਿਰ ਤੋਂ ਸ਼ਹਿਰ ਸਵਾਰੀ-ਕਿਰਾਏ\",\n          \"ਹਵਾਈ ਅੱਡੇ ਦੀ ਚੁੱਕੀ ਅਤੇ ਛੱਡਣੀ\",\n          \"ਯਾਤਰੀ ਟਰਾਂਸਫਰ\",\n          \"ਆਈਟਮ ਡਿਲਿਵਰੀ\",\n          \"ਬੱਸ ਕਿਰਾਏ ਤੇ\"\n        ]\n      },\n      \"1\": {\n        \"t\": \"ਕੰਪਨੀ\",\n        \"i\": [\n          \"ਸਾਡੇ ਬਾਰੇ\",\n          \"ਕਾਰੋਬਾਰ ਦੇ ਦੇਸ਼\",\n          \"ਡਰਾਈਵਰਾਂ ਲਈ\",\n          \"ਕਾਰੋਬਾਰ ਲਈ\",\n          \"ਏਜੰਟਾਂ ਲਈ\"\n        ]\n      },\n      \"2\": {\n        \"t\": \"ਸਹਾਇਤਾ\",\n        \"i\": [\"ਮਦਦ ਪ੍ਰਾਪਤ ਕਰੋ\", \"ਅਕਸਰ ਪੁੱਛੇ ਜਾਂਦੇ ਸਵਾਲ\", \"ਡਰਾਈਵਰ ਮੈਨੂਅਲ\", \"ਯਾਤਰੀ ਮੈਨੂਅਲ\"]\n      },\n      \"3\": {\n        \"t\": \"ਕਾਨੂੰਨੀ\",\n        \"i\": [\n          \"ਗੋਪਨੀਯਤਾ ਨੀਤੀ\",\n          \"ਕਾਰੋਬਾਰੀ ਲੇਖ\",\n          \"ਸੇਵਾ ਸਮਝੌਤਾ\",\n          \"ਸ਼ਰਤਾਂ ਅਤੇ ਨਿਯਮ\",\n          \"ਸਵਾਰੀ ਰੱਦ ਕਰਨ ਅਤੇ ਨਾ ਆਉਣ ਦੀ ਨੀਤੀ ਅਤੇ ਦਿਸ਼ਾ-ਨਿਰਦੇਸ਼\"\n        ]\n      },\n      \"4\": {\n        \"t\": \"ਸੰਪਰਕ\",\n        \"i\": [\n          \"info@GetTranzport.com\",\n          \"support@GetTranzport.com\",\n          \"+1 812-365-1362 (ਸਿਰਫ਼ ਕਾਲ ਅਤੇ ਐਸਐਮਐਸ)\",\n          \"+1 431-334-2841 (ਸਿਰਫ਼ ਵਟਸਐਪ ਚੈਟ)\"\n        ]\n      },\n      \"5\": {\n        \"t\": \"ਸਾਡੇ ਮੋਬਾਈਲ ਐਪਸ ਡਾਊਨਲੋਡ ਕਰੋ:\",\n        \"p\": \"\\\"GetTranzport\\\" - ਯੂਬਿਕਿਟਸ ਸਵਾਰੀ (ਯਾਤਰੀਆਂ ਲਈ)\",\n        \"d\": \"\\\"GetTranzport\\\" - ਯੂਬਿਕਿਟਸ ਡਰਾਈਵਰ (ਡਰਾਈਵਰਾਂ ਲਈ)\"\n      },\n      \"6\": \"ਸਾਡੇ ਸਮਾਜਿਕ ਪਲੇਟਫਾਰਮਾਂ 'ਤੇ ਸਾਡੇ ਨਾਲ ਜੁੜੋ\"\n    }\n  }\n}",
-  "footer_airport_pickup_dropoff_text": "ਏਅਰਪੋਰਟ ਪਿਕ-ਅਪ ਅਤੇ ਡ੍ਰਾਪ-ਆਫ",
-  "footer_city_to_city_ride_hire_text": "ਸ਼ਹਿਰ ਤੋਂ ਸ਼ਹਿਰ ਸਵਾਰੀ-ਕਿਰਾਇਆ",
-  "footer_company_text": "ਕੰਪਨੀ",
-  "footer_company_title": "ਐਪ ਪ੍ਰਾਪਤ ਕਰੋ",
-  "footer_core_services_text": "ਮੂਲ ਸੇਵਾਵਾਂ",
-  "footer_item_delivery_text": "ਆਈਟਮ ਡਿਲਿਵਰੀ",
-  "footer_legal_text": "ਕਾਨੂੰਨੀ",
-  "footer_long_distance_ride_hire_text": "ਲੰਬੀ ਦੂਰੀ ਦੀ ਸਵਾਰੀ-ਕਿਰਾਇਆ",
-  "footer_passenger_transfer_text": "ਯਾਤਰੀ ਟਰਾਂਸਫਰ",
   "get_offer_text": "ਆਫਰ ਪ੍ਰਾਪਤ ਕਰੋ",
   "header_auth_title": "ਰਜਿਸਟਰ",
   "header_currency_title": "ਮੁਦਰਾ",
   "header_language_no_results": "ਕੋਈ ਨਤੀਜਾ ਨਹੀਂ ਮਿਲਿਆ",
   "header_language_search": "ਖੋਜੋ",
   "header_language_title": "ਭਾਸ਼ਾ",
-  "item_delivery_desc": "ਪਾਰਸਲ, ਦਸਤਾਵੇਜ਼, ਨਾਜੁਕ ਸਮਾਨ, ਨਿੱਜੀ ਚੀਜ਼ਾਂ ਅਤੇ ਵਪਾਰਕ ਸਮੱਗਰੀ ਦੀ ਸੁਰੱਖਿਅਤ ਆਵਾਜਾਈ। ਛੋਟੀ ਅਤੇ ਲੰਬੀ ਦੂਰੀ ਦੀ ਡਿਲਿਵਰੀ ਲਈ ਯੋਗ।",
   "item_delivery_feature_1": "ਸੁਰੱਖਿਅਤ ਅਤੇ ਸੁਰੱਖਿਆ ਵਾਲਾ ਸੰਭਾਲ",
   "item_delivery_feature_2": "ਵਾਸਤਵਿਕ ਸਮੇਂ ਦੀ ਟ੍ਰੈਕਿੰਗ",
   "item_delivery_feature_3": "ਤੇਜ਼ ਦਰਵਾਜੇ ਤੋਂ ਦਰਵਾਜੇ ਤੱਕ ਡਿਲਿਵਰੀ",
   "item_delivery_feature_4": "ਤੁਰੰਤ ਜਾਂ ਇੱਕੋ ਦਿਨ ਦੇ ਆਵਾਜਾਈ ਲਈ ਆਦਰਸ਼",
-  "langing_faq_1_desc": "ਸਿਰਫ਼ ਆਪਣੇ ਪਿਕਅਪ ਅਤੇ ਡ੍ਰਾਪ-ਆਫ਼ ਵੇਰਵੇ ਦਾਖਲ ਕਰੋ, ਆਪਣੇ ਵਾਹਨ ਦੀ ਕਿਸਮ ਚੁਣੋ, ਭਾੜਾ ਸਮੀਖਿਆ ਕਰੋ, ਅਤੇ ਕੁਝ ਮਿੰਟਾਂ ਵਿੱਚ ਆਪਣੀ ਬੁਕਿੰਗ ਦੀ ਪੁਸ਼ਟੀ ਕਰੋ।",
-  "langing_faq_1_title": "ਮੈਂ ਟ੍ਰਾਂਸਫਰ ਕਿਵੇਂ ਬੁੱਕ ਕਰਾਂ?",
-  "langing_faq_2_desc": "ਸਾਰੇ ਦਰਜ ਕੀਤੇ ਕੀਮਤਾਂ ਸਿੱਧੀਆਂ ਅਤੇ ਨਿਰਧਾਰਿਤ ਹਨ। ਕੋਈ ਛੁਪੇ ਹੋਏ ਚਾਰਜ ਨਹੀਂ ਹਨ - ਜੋ ਤੁਸੀਂ ਦੇਖਦੇ ਹੋ ਉਹੀ ਤੁਸੀਂ ਭੁਗਤਾਨ ਕਰਦੇ ਹੋ।",
-  "langing_faq_2_title": "ਕੀ ਕੀਮਤਾਂ ਨਿਰਧਾਰਿਤ ਹਨ ਜਾਂ ਬਦਲਣ ਦੇ ਅਧੀਨ ਹਨ?",
-  "langing_faq_3_desc": "ਹਾਂ। ਤੁਸੀਂ ਆਪਣੇ ਖਾਤੇ ਦੇ ਡੈਸ਼ਬੋਰਡ ਰਾਹੀਂ ਬੁਕਿੰਗ ਨੂੰ ਆਸਾਨੀ ਨਾਲ ਸੋਧ ਜਾਂ ਰੱਦ ਕਰ ਸਕਦੇ ਹੋ। ਰੱਦ ਕਰਨ ਦੀਆਂ ਨੀਤੀਆਂ ਯਾਤਰਾ ਦੇ ਕਿਸਮ ਦੇ ਅਨੁਸਾਰ ਵੱਖ-ਵੱਖ ਹੋ ਸਕਦੀਆਂ ਹਨ।",
-  "langing_faq_3_title": "ਕੀ ਮੈਂ ਆਪਣੀ ਬੁਕਿੰਗ ਨੂੰ ਸੋਧ ਸਕਦਾ ਹਾਂ ਜਾਂ ਰੱਦ ਕਰ ਸਕਦਾ ਹਾਂ?",
-  "langing_faq_4_desc": "ਸਾਰੇ ਡ੍ਰਾਈਵਰ ਪ੍ਰਮਾਣਿਤ ਪੇਸ਼ੇਵਰ ਹਨ ਜਿਨ੍ਹਾਂ ਕੋਲ ਵੈਧ ਲਾਇਸੈਂਸ ਅਤੇ ਚੰਗੀ ਤਰ੍ਹਾਂ ਸੰਭਾਲੇ ਗਏ ਵਾਹਨ ਹਨ ਤਾਂ ਜੋ ਸੁਰੱਖਿਆ, ਭਰੋਸੇਯੋਗਤਾ ਅਤੇ ਆਰਾਮ ਨੂੰ ਯਕੀਨੀ ਬਣਾਇਆ ਜਾ ਸਕੇ।",
-  "langing_faq_4_title": "ਡ੍ਰਾਈਵਰਾਂ ਨੂੰ ਕਿਵੇਂ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ?",
-  "long_distance_ride_hire_desc": "ਅੰਤਰ-ਸ਼ਹਰੀ, ਰਾਜਾਂ ਦੇ ਵਿਚਕਾਰ ਅਤੇ ਦੇਸ਼ ਭਰ ਵਿੱਚ ਯਾਤਰਾ ਲਈ ਡਿਜ਼ਾਈਨ ਕੀਤਾ ਗਿਆ। ਯਾਤਰੀਆਂ ਨੂੰ ਕਈ ਡਰਾਈਵਰ ਦੇ ਆਫਰਾਂ ਵਿੱਚੋਂ ਚੁਣਨ ਦੀ ਆਜ਼ਾਦੀ ਮਿਲਦੀ ਹੈ, ਜਿਸ ਨਾਲ ਵਿਅਕਤੀਗਤ ਆਰਾਮ ਅਤੇ ਪਾਰਦਰਸ਼ੀ ਲੰਬੀ ਦੂਰੀ ਦੀ ਕੀਮਤ ਮਿਲਦੀ ਹੈ।",
-  "long_distance_ride_hire_feature_1": "ਪਾਰਦਰਸ਼ੀ ਡ੍ਰਾਈਵਰ-ਦੁਆਰਾ ਦਿੱਤੇ ਗਏ ਭਾਅ",
-  "long_distance_ride_hire_feature_2": "ਲੰਬੇ ਯਾਤਰਾਂ ਲਈ ਉਚਿਤ ਆਰਾਮਦਾਇਕ ਵਾਹਨ",
-  "long_distance_ride_hire_feature_3": "ਪਸੰਦੀਦਾ ਡਰਾਈਵਰ ਅਤੇ ਕੀਮਤ ਚੁਣਨ ਦੀ ਆਜ਼ਾਦੀ",
-  "long_distance_ride_hire_feature_4": "ਕਾਰੋਬਾਰ, ਮੁੜ-ਸਥਾਪਨਾ, ਜਾਂ ਨਿੱਜੀ ਲੰਬੀ ਦੂਰੀ ਦੀ ਯਾਤਰਾਵਾਂ ਲਈ ਆਦਰਸ਼।",
+  "landing_page": {
+    "hero": {
+      "s": {
+        "h01": "Ride/Km",
+        "h02": "Ride/Hr",
+        "h03": "Delivery/Kg",
+        "h04": "Please select a valid service tab.",
+        "rft_01": "From",
+        "rt_02": "To",
+        "rfplt_03": "Address, airport, hotel",
+        "rpu_01": "Pick Up",
+        "irt_12": "Instant Ride",
+        "ret_02": "Ride ends",
+        "t1_0": "Add Return",
+        "ta_01": "Adult",
+        "tk_02": "Kids",
+        "tl_01": "Luggage",
+        "tk_001": "Infant carrier",
+        "tkd_001": "Up to 10 kg, 6 months",
+        "tk_002": "Convertible seat",
+        "tkd_002": "9-10 kg, 0-7 years",
+        "tk_003": "Booster seat",
+        "tkd_003": "22-36 kg, 6-12 years",
+        "gt__10": "Get Offers",
+        "gd__10": "Done",
+        "hr_01": "End at another location",
+        "hrw_01": "When to pick up",
+        "hrd_01": "for 1hour",
+        "hrd_02": "for 2hours",
+        "hrd_03": "for 3hours",
+        "hrd_04": "for 4hours",
+        "hrd_05": "for 5hours",
+        "dl_01": "Instant Delivery",
+        "dl_pt_01": "Package Type",
+        "dl_com_01": "Comment",
+        "dl_com_01_pl": "Select",
+        "dl_com_01_dp": "Please specify weight, dimensions and contents of your deliv...",
+        "dt_01": "Food",
+        "dt_02": "Groceries",
+        "dt_03": "Documents",
+        "dt_04": "Electronics",
+        "dt_05": "Clothing & Accessories",
+        "dt_06": "Medicines / Pharmacy",
+        "dt_07": "Fragile Items",
+        "dt_08": "Small Parcel",
+        "dt_09": "Medium Parcel",
+        "dt_10": "Large Parcel",
+        "dt_11": "Furniture / Bulky Item",
+        "dt_12": "Flowers & Gifts",
+        "dt_13": "Pet Supplies",
+        "dt_14": "Personal Items",
+        "dt_15": "Stationery / Office Supplies"
+      }
+    },
+    "w_1": {
+      "s": {
+        "h01": "Travel Made Simple & Reliable",
+        "h06": "Why GetTranzport",
+        "p_01": "At GetTranzport.com, our mission is to redefine long-distance travel by making every journey easier, safer, and more transparent for both passengers and drivers. We operate in all cities and all countries of the world — speaking every language and transacting in every currency — to give you a reliable ride-hiring experience anywhere you go.",
+        "ct_1": "Reliable Every Time",
+        "cd_1": "We ensure timely pickups and smooth rides, so you never worry about delays or missed appointments.",
+        "ct_2": "Transparent Pricing",
+        "cd_2": "No hidden costs or surprise fees — get clear, upfront fares you can trust before you book.",
+        "ct_3": "Comfort & Choice",
+        "cd_3": "From economy cars to luxury vans, choose the ride that fits your style, group size, or occasion.",
+        "ct_4": "Safety First Always",
+        "cd_4": "All drivers are verified professionals, vehicles well-maintained, and your journey secured with strict safety standards."
+      }
+    },
+    "ov_2": {
+      "s": {
+        "t_01": "Our fleet of vehicle types",
+        "v_01": "Economy",
+        "v_02": "Comfort",
+        "v_03": "Business",
+        "v_04": "Premium",
+        "v_05": "VIP",
+        "v_06": "SUV",
+        "v_07": "Van",
+        "v_08": "Minibus",
+        "v_09": "Bus",
+        "v_10": "Delivery"
+      }
+    },
+    "u_03": {
+      "s": {
+        "h01": "Who uses GetTranzport",
+        "u_01": "As Carrier",
+        "ud_01": "A GetTranzport carrier is an independent transportation company or driver who partners with the GetTranzport.com online marketplace to offer their services for private transfers, long-distance trips, airport pick-up & drop-off services, and chauffeured rides. GetTranzport acts as an intermediary, connecting passengers with these carriers who provide a range of vehicles, from economy to premium classes of vehicles, and set their own prices. Passengers can view each carrier's profiles, driver's vehicle's photo, and driver's ratings before booking to find a suitable and safe ride according to his/her budget.",
+        "u_02": "As Driver",
+        "ud_02": "A GetTranzport driver is an independent contractor who uses the GetTranzport app to find and complete Passenger's transport requests, which are booked instantly or in advance. <br> Drivers can register through the app or website to receive ride requests, bid on them, and choose which ones to accept to maximize earnings on weekly basis. Drivers are responsible for their own vehicle maintenance and must adhere to GetTranzport's safety guidelines on professionalism and compliance to maintain their rating and avoid penalties.",
+        "u_03": "As Passenger",
+        "ud_03": "A GetTranzport passenger is a customer who uses the GetTranzport.com online marketplace to book private transfers, long-distance trips, airport pick-up & drop-off services, chauffeur-driven rides. <br> These passengers can book various services, such as airport transfers, city rides, or longer intercity journeys, and can view vehicle details, photos, and driver ratings before booking. The platform also allows for features like live location sharing & messaging with the driver and customer support.",
+        "u_04": "As Business Agent",
+        "ud_04": "A GetTranzport business agent is a term that can refer to a driver or transportation company that is partnered with GetTranzport.com, a global online marketplace for passenger trip transfers and chauffeured car rentals. <br> These agents act as the service providers, connecting with passengers through the platform to offer their vehicles and services for airport transfers, hourly car rentals, and other transportation needs. The platform connects them with passengers who can then book rides at competitive prices."
+      }
+    },
+    "r_04": {
+      "s": {
+        "t_01": "Enter your route and select car",
+        "t_02": "Complete booking form",
+        "t_03": "Meet your driver",
+        "td_01": "Enter all the required data in the search field and then choose the desired vehicle.",
+        "td_02": "Enter the details of the lead passenger, add extras if you wish. Proceed to payment and receive your voucher.",
+        "td_03": "You will receive your driver's details 6 hours prior to pickup and he will be waiting for you on-site with a Name Sign."
+      }
+    },
+    "t_05": {
+      "s": {
+        "t_h_t_01": "Stories From the Road",
+        "t_h_t_06": "Testimonies"
+      }
+    },
+    "f_06": {
+      "s": {
+        "h06": "common questions",
+        "h01": "Frequently asked questions",
+        "hp1": "Help desk",
+        "lv1": "LIVE CHAT",
+        "lv_d1": "Contact with customer services.",
+        "q_01": "How do I book a transfer?",
+        "a_01": "Simply enter your pickup and drop-off details, select your vehicle type, review the fare, and confirm your booking in minutes.",
+        "q_02": "Are prices fixed or subject to change?",
+        "a_02": "All prices shown are upfront and fixed. There are no hidden charges — what you see is what you pay.",
+        "q_03": "Can I modify or cancel my booking?",
+        "a_03": "Yes. You can easily modify or cancel a booking through your account dashboard. Cancellation policies may vary by trip type.",
+        "q_04": "How are drivers selected?",
+        "a_04": "All drivers are verified professionals with valid licenses and well-maintained vehicles to ensure safety, reliability, and comfort."
+      }
+    }
+  },
   "menu_drawer": {
     "s": {
       "0": {
@@ -135,107 +370,134 @@
       }
     }
   },
-  "mission_desc": "ਲੰਬੀ ਦੂਰੀ ਦੀ ਯਾਤਰਾ ਨੂੰ ਨਿਆਂ, ਸਸਤਾ, ਪਾਰਦਰਸ਼ੀ ਅਤੇ ਵਿਸ਼ਵ ਭਰ ਵਿੱਚ ਉਪਲਬਧ ਬਣਾਉਣ ਲਈ ਯਾਤਰੀਆਂ ਨੂੰ ਆਪਣੇ ਪਸੰਦੀਦਾ ਸਫਰ ਦੀ ਕੀਮਤਾਂ ਅਤੇ ਸੇਵਾ ਪ੍ਰਦਾਤਾਵਾਂ ਚੁਣਨ ਦੀ ਸ਼ਕਤੀ ਦੇਣਾ।",
-  "mission_title": "ਮਿਸ਼ਨ",
-  "not_tab_info": "ਕੋਈ ਟੈਬ ਚੁਣੀ ਨਹੀਂ ਗਈ",
-  "other_offer_desc_1_1": "ਪਾਰਦਰਸ਼ਤਾ",
-  "other_offer_desc_1_2": "ਇਨਸਾਫ",
-  "other_offer_desc_1_3": "ਨਵੀਨਤਾ",
-  "other_offer_desc_1_4": "ਗਲੋਬਲ ਐਕਸੈਸ",
-  "other_offer_desc_1_5": "ਸੁਰੱਖਿਆ",
-  "other_offer_desc_1_6": "ਪੇਸ਼ੇਵਰਤਾ",
-  "other_offer_desc_1_7": "ਸਸ਼ਕਤੀਕਰਨ",
-  "other_offer_desc_2_1": "ਦੂਰੀ ਦੇ ਯਾਤਰੀ",
-  "other_offer_desc_2_2": "ਇੰਟਰਸਿਟੀ ਯਾਤਰੀ",
-  "other_offer_desc_2_3": "ਵਿਦਿਆਰਥੀ",
-  "other_offer_desc_2_4": "ਕਾਰੋਬਾਰੀ ਪੇਸ਼ੇਵਰ",
-  "other_offer_title_1": "ਮੂਲ ਮੁੱਲ",
-  "other_offer_title_2": "ਅਸੀਂ ਕਿਸਨੂੰ ਸੇਵਾ ਦਿੰਦੇ ਹਾਂ",
-  "our_users_title": "ਕੌਣ GetTranzport ਦੀ ਵਰਤੋਂ ਕਰਦਾ ਹੈ",
-  "passenger_desc": "\"GetTranzport ਯਾਤਰੀ\" ਉਹ ਗਾਹਕ ਹੈ ਜੋ GetTranzport.com ਆਨਲਾਈਨ ਮਾਰਕੀਟਪਲੇਸ ਦੀ ਵਰਤੋਂ ਕਰਦਾ ਹੈ ਤਾਂ ਜੋ ਨਿੱਜੀ ਟਰਾਂਸਫਰ, ਲੰਬੀ ਦੂਰੀ ਦੀ ਯਾਤਰਾਵਾਂ, ਹਵਾਈ ਅੱਡੇ ਦੀ ਪਿਕ-ਅਪ ਅਤੇ ਡ੍ਰਾਪ-ਆਫ ਸੇਵਾਵਾਂ, ਚੌਫਰ-ਚਲਾਈਆਂ ਸਵਾਰੀ ਬੁੱਕ ਕਰ ਸਕੇ। <br> ਇਹ ਯਾਤਰੀ ਵੱਖ-ਵੱਖ ਸੇਵਾਵਾਂ ਬੁੱਕ ਕਰ ਸਕਦੇ ਹਨ, ਜਿਵੇਂ ਕਿ ਹਵਾਈ ਅੱਡੇ ਦੇ ਟਰਾਂਸਫਰ, ਸ਼ਹਿਰ ਦੀਆਂ ਸਵਾਰੀਆਂ, ਜਾਂ ਲੰਬੀਆਂ ਅੰਤਰਸ਼ਹਿਰੀ ਯਾਤਰਾਵਾਂ, ਅਤੇ ਬੁੱਕਿੰਗ ਤੋਂ ਪਹਿਲਾਂ ਵਾਹਨ ਦੇ ਵੇਰਵੇ, ਫੋਟੋਆਂ ਅਤੇ ਡ੍ਰਾਈਵਰ ਦੀਆਂ ਰੇਟਿੰਗਾਂ ਦੇਖ ਸਕਦੇ ਹਨ। ਪਲੇਟਫਾਰਮ ਡ੍ਰਾਈਵਰ ਅਤੇ ਗਾਹਕ ਸਹਾਇਤਾ ਨਾਲ ਜੀਵੰਤ ਸਥਾਨ ਸਾਂਝਾ ਕਰਨ ਅਤੇ ਸੁਨੇਹੇ ਭੇਜਣ ਵਰਗੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਦੀ ਵੀ ਆਗਿਆ ਦਿੰਦਾ ਹੈ।",
-  "passenger_title": "ਯਾਤਰੀ ਵਜੋਂ",
-  "passenger_transfer_desc": "ਸਾਡੇ ਆਮ ਯਾਤਰੀ ਮੋਬਿਲਿਟੀ ਸੇਵਾ ਦਿਨ-प्रतिदਿਨ ਦੇ ਆਵਾਜਾਈ ਦੀਆਂ ਜਰੂਰਤਾਂ ਜਾਂ ਵਿਸ਼ੇਸ਼ ਨਿੱਜੀ ਯਾਤਰਾਵਾਂ ਲਈ। ਬਹੁਤ ਲਚਕੀਲਾ ਅਤੇ ਛੋਟੀ, ਮੱਧ, ਜਾਂ ਲੰਬੀ ਦੂਰੀ ਦੀ ਯਾਤਰਾ ਲਈ ਉਚਿਤ।",
-  "passenger_transfer_feature_1": "ਜਾਂਚ ਕੀਤੇ ਗਏ ਪੇਸ਼ੇਵਰ ਡਰਾਈਵਰ",
-  "passenger_transfer_feature_2": "ਬਹੁਤ ਸਾਰੇ ਵਾਹਨ ਸ਼੍ਰੇਣੀਆਂ",
-  "passenger_transfer_feature_3": "ਸੁਰੱਖਿਅਤ ਅਤੇ ਭਰੋਸੇਯੋਗ ਪੁਆਇੰਟ-ਟੂ-ਪੁਆਇੰਟ ਯਾਤਰਾ",
-  "passenger_transfer_feature_4": "ਨਿੱਜੀ, ਪਰਿਵਾਰਕ, ਜਾਂ ਕਾਰਪੋਰੇਟ ਵਰਤੋਂ ਲਈ ਆਦਰਸ਼",
+  "operation": {
+    "des_01": {
+      "s": {
+        "ht_1": "Explore",
+        "ht_2": "Where We",
+        "ht_3": "Serve You Best",
+        "p_0": "Check popular routes, fares & travel times — discover your",
+        "p_1": "next seamless transfer experience.",
+        "ga_1": "Get The App",
+        "oa_1": "or",
+        "su_2": "Sign up",
+        "wt_01": "Why GetTranzport",
+        "wp_01": "Our Extensive Coverage",
+        "dis_01": "DISCLAIMER:",
+        "dis_c_02": "GetTranzport, together with its mobile app, operates as a booking platform that connects passengers with independent transport service providers. All transportation services are delivered directly by these providers to clients and are independent of the GetTranzport platform. GetTranzport does not control or dictate the terms and conditions under which transport services are offered. Our role is solely that of an intermediary — facilitating the booking process, not delivering the transport services themselves.",
+        "q_01": "How often do I get paid?",
+        "a_01": "Payments are processed weekly (or more often, depending on region) once your earnings reach a minimum threshold.",
+        "q_02": "Is there a loyalty or bonus plan?",
+        "a_02": "Yes — agents who reach performance milestones unlock higher commission rates and bonuses.",
+        "q_03": "Can I promote multiple vehicle types?",
+        "a_03": "Absolutely. You can refer rides across all vehicle classes available in your region.",
+        "q_04": "What support do I get?",
+        "a_04": "You’ll have access to multilingual support, training resources, and a dedicated partner manager."
+      }
+    }
+  },
+  "others": {
+    "c_01n": {
+      "s": {
+        "t": "GetTranzport is now operational on the web. Passengers can book rides and drivers can register while our apps await final approval.",
+        "ucl_01": "Use Current Location"
+      }
+    },
+    "ci_01": {
+      "s": {
+        "t": "Using this site you accept our",
+        "cp_0": "Cookies Policy",
+        "ct_1": "Contact"
+      }
+    },
+    "i_n0": {
+      "s": {
+        "t_0": "Airport Transfer",
+        "td_0": "GetTranzport.com provides seamless airport transportation across the world. Our service ensures smooth, stress-free movement between airports and destinations with real-time flight monitoring, experienced drivers, and fully transparent pricing.",
+        "td_f0": [
+          "Real-time flight tracking",
+          "On-time pickup and drop-off",
+          "Professional, airport-trained drivers",
+          "Upfront pricing with no hidden fees",
+          "Suitable for international travelers."
+        ],
+        "t_1": "VIP Transfer",
+        "td_1": "Our VIP Transfer service offers premium, private, and luxury mobility for executives, celebrities, diplomats, and high-profile individuals.",
+        "td_f1": [
+          "Luxury vehicles (Premium sedans, SUVs, executive cars)",
+          "Discreet, professional drivers",
+          "Priority handling and swift movement",
+          "Comfortable and secure travel",
+          "Ideal for corporate events, business travel, and high-status guests."
+        ],
+        "t_2": "Long-Distance Ride-Hire",
+        "td_2": "Designed for intercity, interstate, and cross-country travel. Passengers choose from multiple driver offers, allowing personalized comfort and transparent long-distance pricing.",
+        "td_f2": [
+          "Transparent driver-submitted fares",
+          "Comfortable vehicles suitable for long trips",
+          "Freedom to choose preferred driver and price",
+          "Ideal for business, relocation, or personal long-distance journeys."
+        ],
+        "t_3": "City-to-City Ride-Hire",
+        "td_3": "Reliable transportation between cities within the same country. This service gives passengers flexibility, comfort, and full control over travel schedule—unlike fixed bus or flight times.",
+        "td_f3": [
+          "Work and business travel",
+          "Visiting family or friends",
+          "Medical appointments",
+          "Shopping trips."
+        ],
+        "t_4": "Airport Pick-Up & Drop-Off",
+        "td_4": "Door-to-door airport mobility service guaranteeing timely arrival and ease of movement. Drivers pick passengers from any location and drop them directly at their departure terminal.",
+        "td_f4": [
+          "Immediate pickup from home, hotel, or office",
+          "Direct terminal drop-off",
+          "Real-time driver tracking",
+          "Multiple vehicle options for individuals and groups."
+        ],
+        "t_5": "Passenger Transfer",
+        "td_5": "Our general passenger mobility service for everyday transport needs or special private trips. Highly flexible and suitable for short, medium, or long-distance travel.",
+        "td_f5": [
+          "Vetted professional drivers",
+          "Multiple vehicle categories",
+          "Safe and reliable point-to-point travel",
+          "Ideal for personal, family, or corporate use"
+        ],
+        "t_6": "Item Delivery",
+        "td_6": "Secure transportation of parcels, documents, fragile goods, personal items, and business materials. Suitable for both short and long-distance delivery.",
+        "td_f6": [
+          "Secure and safe handling",
+          "Real-time tracking",
+          "Fast door-to-door delivery",
+          "Ideal for urgent or same-day transport"
+        ],
+        "t_7": "Bus Rental",
+        "td_7": "Large-capacity transportation service for events, tours, schools, weddings, and corporate gatherings. Available in multiple seating capacities depending on region.",
+        "td_f7": [
+          "Tourist groups",
+          "Event attendees",
+          "Corporate teams",
+          "School outings",
+          "Large families"
+        ]
+      }
+    }
+  },
   "resend_otp_code": "ਕੋਡ ਦੁਬਾਰਾ ਭੇਜੋ",
   "resend_otp_email": "ਕੀ ਤੁਹਾਨੂੰ ਕੋਡ ਨਹੀਂ ਮਿਲਿਆ?",
-  "ride_ends_text": "ਸਫਰ ਖਤਮ",
-  "ride_from_placeholder": "ਪਤਾ, ਹਵਾਈ ਅੱਡਾ, ਹੋਟਲ",
-  "ride_from_text": "ਤੋਂ",
-  "ride_hr": "ਸਵਾਰੀ/ਘੰਟਾ",
-  "ride_instant_text": "ਤੁਰੰਤ ਸਵਾਰੀ",
-  "ride_km": "ਸਫਰ/ਕਿਮੀ",
-  "ride_pick_up": "ਉਠਾਉਣਾ",
   "ride_pick_up_am": "ਏਐਮ",
   "ride_pick_up_date": "ਤਾਰੀਖ਼ ਚੁਣੋ",
   "ride_pick_up_done_text": "ਹੋ ਗਿਆ",
   "ride_pick_up_pm": "ਪੀਐਮ",
   "ride_pick_up_time": "ਸਮਾਂ ਚੁਣੋ",
   "ride_to_text": "ਤੱਕ",
-  "route_desc_1": "ਖੋਜ ਖੇਤਰ ਵਿੱਚ ਸਾਰੇ ਲੋੜੀਂਦੇ ਡਾਟਾ ਭਰੋ ਅਤੇ ਫਿਰ ਚਾਹੀਦਾ ਵਾਹਨ ਚੁਣੋ।",
-  "route_desc_2": "ਮੁੱਖ ਯਾਤਰੀ ਦੇ ਵੇਰਵੇ ਦਰਜ ਕਰੋ, ਜੇ ਤੁਸੀਂ ਚਾਹੋ ਤਾਂ ਵਾਧੂ ਚੀਜ਼ਾਂ ਸ਼ਾਮਲ ਕਰੋ। ਭੁਗਤਾਨ ਲਈ ਅੱਗੇ ਵਧੋ ਅਤੇ ਆਪਣਾ ਵਾਊਚਰ ਪ੍ਰਾਪਤ ਕਰੋ।",
-  "route_desc_3": "ਤੁਹਾਨੂੰ ਪਿਕਅਪ ਤੋਂ 6 ਘੰਟੇ ਪਹਿਲਾਂ ਆਪਣੇ ਡ੍ਰਾਈਵਰ ਦੇ ਵੇਰਵੇ ਮਿਲਣਗੇ ਅਤੇ ਉਹ ਤੁਹਾਡੇ ਲਈ ਸਾਈਟ 'ਤੇ ਨਾਮ ਦੇ ਸਾਇਨ ਨਾਲ ਉਡੀਕ ਕਰ ਰਿਹਾ ਹੋਵੇਗਾ।",
-  "route_title_1": "ਆਪਣਾ ਰਸਤਾ ਦਰਜ ਕਰੋ ਅਤੇ ਕਾਰ ਚੁਣੋ",
-  "route_title_2": "ਬੁਕਿੰਗ ਫਾਰਮ ਪੂਰਾ ਕਰੋ",
-  "route_title_3": "ਆਪਣੇ ਡਰਾਈਵਰ ਨਾਲ ਮਿਲੋ",
   "sign_up_email_button": "ਓਟੀਪੀ ਦੀ ਬੇਨਤੀ ਕਰੋ",
   "sign_up_email_label": "ਈਮੇਲ",
   "sign_up_email_placeholder": "ਤੁਹਾਡਾ ਈਮੇਲ ਪਤਾ",
   "sign_up_email_text": "ਰਜਿਸਟਰ ਕਰਨ ਨਾਲ, ਤੁਸੀਂ ਸਾਡੇ ਨਾਲ ਸਹਿਮਤ ਹੋ ਜਾਂਦੇ ਹੋ",
   "sign_up_email_text_2": "ਜਿਵੇਂ ਕਿ",
   "sign_up_phone_label": "ਫੋਨ ਨੰਬਰ",
-  "tab_add_return_text": "ਵਾਪਸੀ ਸ਼ਾਮਲ ਕਰੋ",
-  "tab_adult_text": "ਵੱਡਾ",
-  "tab_another_location_text": "ਕਿਸੇ ਹੋਰ ਸਥਾਨ 'ਤੇ ਖਤਮ ਕਰੋ",
-  "tab_comment_placeholder": "ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੇ ਡਿਲਿਵਰੀ ਦੇ ਭਾਰ, ਆਕਾਰ ਅਤੇ ਸਮੱਗਰੀ ਨੂੰ ਦਰਸਾਓ...",
-  "tab_comment_text": "ਟਿੱਪਣੀ",
-  "tab_kids_text": "ਬੱਚੇ",
-  "tab_luggage_text": "ਸਾਮਾਨ",
   "tab_return": "ਵਾਪਸ",
-  "tab_when_pickup_text": "ਕਦੋਂ ਚੁੱਕਣਾ ਹੈ",
-  "testimony_heading_title": "ਗਵਾਹੀਆਂ",
-  "testimony_stories_title": "ਸੜਕ ਤੋਂ ਕਹਾਣੀਆਂ",
   "verify_email_text": "ਅਸੀਂ ਕੋਡ ਤੁਹਾਡੇ ਨੂੰ ਭੇਜ ਦਿੱਤਾ ਹੈ",
   "verify_email_text_2": "ਕਿਰਪਾ ਕਰਕੇ ਇਸਨੂੰ ਚੈੱਕ ਕਰੋ ਅਤੇ ਕੋਡ ਦਰਜ ਕਰੋ",
-  "verify_email_title": "ਓਟੀਪੀ ਪੁਸ਼ਟੀਕਰਨ",
-  "vip_transfer_desc": "ਸਾਡੀ ਵੀਆਈਪੀ ਟ੍ਰਾਂਸਫਰ ਸੇਵਾ ਕਾਰਪੋਰੇਟ, ਸਿਤਾਰਿਆਂ, ਰਾਜਨਾਇਕਾਂ ਅਤੇ ਉੱਚ-ਪ੍ਰੋਫਾਈਲ ਵਿਅਕਤੀਆਂ ਲਈ ਪ੍ਰੀਮੀਅਮ, ਨਿੱਜੀ ਅਤੇ ਲਗਜ਼ਰੀ ਮੋਬਿਲਿਟੀ ਦੀ ਪੇਸ਼ਕਸ਼ ਕਰਦੀ ਹੈ।",
-  "vip_transfer_feature_1": "ਲਗਜ਼ਰੀ ਵਾਹਨ (ਪ੍ਰੀਮੀਅਮ ਸੇਡਾਨ, ਐਸਯੂਵੀ, ਐਗਜ਼ੈਕਟਿਵ ਕਾਰਾਂ)",
-  "vip_transfer_feature_2": "ਗੁਪਤ, ਪੇਸ਼ੇਵਰ ਡ੍ਰਾਈਵਰ",
-  "vip_transfer_feature_3": "ਤਰਜੀਹੀ ਸੰਭਾਲ ਅਤੇ ਤੇਜ਼ ਗਤੀ",
-  "vip_transfer_feature_4": "ਆਰਾਮਦਾਇਕ ਅਤੇ ਸੁਰੱਖਿਅਤ ਯਾਤਰਾ",
-  "vip_transfer_feature_5": "ਕਾਰਪੋਰੇਟ ਇਵੈਂਟਸ, ਵਪਾਰਿਕ ਯਾਤਰਾ ਅਤੇ ਉੱਚ ਦਰਜੇ ਦੇ ਮਹਿਮਾਨਾਂ ਲਈ ਆਦਰਸ਼।",
-  "vision_desc": "ਦੁਨੀਆ ਦਾ ਪ੍ਰਮੁੱਖ ਲੰਬੀ ਦੂਰੀ ਦੀ ਸਵਾਰੀ ਭਾੜੇ ਦੇ ਮਾਰਕੀਟਪਲੇਸ ਬਣਨਾ—ਸਾਰੇ ਸ਼ਹਿਰਾਂ, ਭਾਸ਼ਾਵਾਂ ਅਤੇ ਮੁਦਰਾਂ ਵਿੱਚ ਕੰਮ ਕਰਨਾ—ਲੋਕਾਂ ਨੂੰ ਧਰਤੀ 'ਤੇ ਕਿਸੇ ਵੀ ਥਾਂ ਸੁਰੱਖਿਅਤ, ਪੇਸ਼ੇਵਰ ਅਤੇ ਭਰੋਸੇਯੋਗ ਆਵਾਜਾਈ ਨਾਲ ਜੋੜਨਾ।",
-  "vision_title": "ਦ੍ਰਿਸ਼ਟੀ",
-  "what_we_offer_desc_1": "ਤੁਰੰਤ ਯਾਤਰਾ ਲਈ ਤੁਰੰਤ ਡਰਾਈਵਰ ਦੀਆਂ ਪੇਸ਼ਕਸ਼ਾਂ।",
-  "what_we_offer_desc_2": "ਯਾਤਰੀਆਂ ਨੇ ਡਰਾਈਵਰਾਂ ਦੁਆਰਾ ਦਿੱਤੇ ਗਏ ਸਭ ਤੋਂ ਵਧੀਆ ਕੀਮਤ ਦੀ ਚੋਣ ਕੀਤੀ।",
-  "what_we_offer_desc_3": "ਸਭ ਸ਼ਹਿਰਾਂ, ਭਾਸ਼ਾਵਾਂ ਅਤੇ ਮੁਦਰਾਂ ਵਿੱਚ ਉਪਲਬਧ।",
-  "what_we_offer_desc_4": "ਸ਼ਹਿਰ ਤੋਂ ਸ਼ਹਿਰ ਅਤੇ ਪਾਰ-ਖੇਤਰ ਯਾਤਰਾ।",
-  "what_we_offer_desc_5": "ਦੁਨੀਆ ਭਰ ਵਿੱਚ ਭਰੋਸੇਯੋਗ ਪਿਕਅਪ ਅਤੇ ਡ੍ਰਾਪ-ਆਫ।",
-  "what_we_offer_desc_6": "ਕੋਰਪੋਰੇਟ-ਸਤਰ ਅਤੇ ਵੀਆਈਪੀ ਆਵਾਜਾਈ।",
-  "what_we_offer_desc_7": "ਸਵਾਰੀ ਸਾਂਝਾ ਕਰਨ ਦੇ ਜਰੀਏ ਲਾਗਤ-ਕੁਸ਼ਲ ਵਿਕਲਪ।",
-  "what_we_offer_desc_8": "ਮੰਜ਼ੂਰ ਕੀਤੇ ਗੁਡਾਂ ਲਈ।",
-  "what_we_offer_title_1": "ਤੁਰੰਤ-ਜਵਾਬ ਸਵਾਰੀ-ਭਰਤੀ",
-  "what_we_offer_title_2": "ਕਈ ਭਾੜੇ ਦੇ ਕੋਟ",
-  "what_we_offer_title_3": "ਵਿਸ਼ਵ ਭਰ ਵਿੱਚ ਕਾਰਜ",
-  "what_we_offer_title_4": "ਲੰਬੀ ਦੂਰੀ ਅਤੇ ਅੰਤਰ-ਸ਼ਹਿਰ ਸਫਰ",
-  "what_we_offer_title_5": "ਹਵਾਈ ਅੱਡੇ ਦੇ ਟਰਾਂਸਫਰ",
-  "what_we_offer_title_6": "ਚੌਫਰ ਅਤੇ ਕਾਰਜਕਾਰੀ ਸੇਵਾਵਾਂ",
-  "what_we_offer_title_7": "ਸਾਂਝੀਆਂ ਸਵਾਰੀਆਂ",
-  "what_we_offer_title_8": "ਪਾਰਸਲ ਅਤੇ ਹਲਕਾ ਕਾਰਗੋ ਟ੍ਰਾਂਸਪੋਰਟ",
-  "what_we_offer_title_text": "ਅਸੀਂ ਕੀ ਪ੍ਰਦਾਨ ਕਰਦੇ ਹਾਂ",
-  "why_1_desc": "ਅਸੀਂ ਸਮੇਂ 'ਤੇ ਪਿਕਅਪ ਅਤੇ ਸੁਚੱਜੀਆਂ ਸਫਰਾਂ ਦੀ ਯਕੀਨੀ ਬਣਾਉਂਦੇ ਹਾਂ, ਤਾਂ ਜੋ ਤੁਸੀਂ ਦੇਰੀ ਜਾਂ ਛੁੱਟੇ ਹੋਏ ਨਿਯੋਜਨਾਂ ਦੀ ਚਿੰਤਾ ਨਾ ਕਰੋ।",
-  "why_1_title": "ਹਮੇਸ਼ਾ ਭਰੋਸੇਯੋਗ",
-  "why_2_desc": "ਕੋਈ ਛੁਪੇ ਹੋਏ ਖਰਚ ਜਾਂ ਹੈਰਾਨੀ ਵਾਲੀ ਫੀਸ ਨਹੀਂ - ਤੁਹਾਨੂੰ ਬੁਕ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਭਰੋਸੇਯੋਗ ਸਾਫ, ਅੱਗੇ ਦੇ ਭਾੜੇ ਮਿਲਦੇ ਹਨ।",
-  "why_2_title": "ਪਾਰਦਰਸ਼ੀ ਕੀਮਤਾਂ",
-  "why_3_desc": "ਆਰਥਿਕ ਕਾਰਾਂ ਤੋਂ ਲਗਜ਼ਰੀ ਵੈਨਾਂ ਤੱਕ, ਉਹ ਸਫਰ ਚੁਣੋ ਜੋ ਤੁਹਾਡੇ ਸ਼ੈਲੀ, ਸਮੂਹ ਦੇ ਆਕਾਰ ਜਾਂ ਮੌਕੇ ਦੇ ਅਨੁਸਾਰ ਹੋਵੇ।",
-  "why_3_title": "ਆਰਾਮ ਅਤੇ ਚੋਣ",
-  "why_4_desc": "ਸਾਰੇ ਡ੍ਰਾਈਵਰ ਪ੍ਰਮਾਣਿਤ ਪੇਸ਼ੇਵਰ ਹਨ, ਵਾਹਨ ਚੰਗੀ ਤਰ੍ਹਾਂ ਸੰਭਾਲੇ ਗਏ ਹਨ, ਅਤੇ ਤੁਹਾਡੀ ਯਾਤਰਾ ਕਠੋਰ ਸੁਰੱਖਿਆ ਮਿਆਰਾਂ ਨਾਲ ਸੁਰੱਖਿਅਤ ਹੈ।",
-  "why_4_title": "ਸੁਰੱਖਿਆ ਪਹਿਲਾਂ ਹਮੇਸ਼ਾ",
-  "why_desc": "GetTranzport.com 'ਤੇ, ਸਾਡਾ ਮਿਸ਼ਨ ਲੰਬੀ ਦੂਰੀ ਦੀ ਯਾਤਰਾ ਨੂੰ ਦੁਬਾਰਾ ਪਰਿਭਾਸ਼ਿਤ ਕਰਨਾ ਹੈ, ਹਰ ਯਾਤਰਾ ਨੂੰ ਯਾਤਰੀਆਂ ਅਤੇ ਡਰਾਈਵਰਾਂ ਦੋਹਾਂ ਲਈ ਆਸਾਨ, ਸੁਰੱਖਿਅਤ ਅਤੇ ਹੋਰ ਪਾਰਦਰਸ਼ੀ ਬਣਾਉਣਾ ਹੈ। ਅਸੀਂ ਦੁਨੀਆ ਦੇ ਸਾਰੇ ਸ਼ਹਿਰਾਂ ਅਤੇ ਸਾਰੇ ਦੇਸ਼ਾਂ ਵਿੱਚ ਕੰਮ ਕਰਦੇ ਹਾਂ - ਹਰ ਭਾਸ਼ਾ ਬੋਲਦੇ ਹਾਂ ਅਤੇ ਹਰ ਮੁਦਰ ਵਿੱਚ ਲੈਣ-ਦੇਣ ਕਰਦੇ ਹਾਂ - ਤਾਂ ਜੋ ਤੁਸੀਂ ਜਿੱਥੇ ਵੀ ਜਾਓ, ਇੱਕ ਭਰੋਸੇਯੋਗ ਰਾਈਡ-ਹਾਇਰਿੰਗ ਅਨੁਭਵ ਪ੍ਰਾਪਤ ਕਰ ਸਕੋ।",
-  "why_heading_title": "ਕਿਉਂ GetTranzport",
-  "why_title": "ਸਫਰ ਨੂੰ ਆਸਾਨ ਅਤੇ ਭਰੋਸੇਯੋਗ ਬਣਾਇਆ ਗਿਆ",
-  "why_we_exist_desc": "ਇਹ ਪਲੇਟਫਾਰਮ ਵਿਸ਼ਵ ਭਰ ਵਿੱਚ ਅਨੁਚਿਤ ਅਤੇ ਵਧੇਰੇ ਯਾਤਰਾ ਫੀਸਾਂ ਬਾਰੇ ਚਿੰਤਾਵਾਂ ਨੂੰ ਦੂਰ ਕਰਨ ਲਈ ਬਣਾਇਆ ਗਿਆ ਸੀ। ਯਾਤਰੀਆਂ ਵੱਲੋਂ ਪਾਰਦਰਸ਼ਤਾ ਦੀ ਮੰਗ ਕਰਦੇ ਹੋਏ ਜਨਤਕ ਸ਼ਿਕਾਇਤਾਂ ਨੇ GetTranzport.com ਦੀ ਸਿਰਜਣਾ ਨੂੰ ਪ੍ਰੇਰਿਤ ਕੀਤਾ। ਡਰਾਈਵਰਾਂ ਨੂੰ ਮੁਕਾਬਲੇ ਵਾਲੇ ਦਰਾਂ ਨੂੰ ਸੈਟ ਕਰਨ ਦੀ ਆਗਿਆ ਦੇ ਕੇ, ਯਾਤਰੀਆਂ ਨੂੰ ਚੋਣ ਦੀ ਆਜ਼ਾਦੀ ਅਤੇ ਇੱਕ ਖੁੱਲਾ, ਸੰਤੁਲਿਤ ਬਾਜ਼ਾਰ ਮਿਲਦਾ ਹੈ।",
-  "why_we_exist_title": "ਅਸੀਂ ਕਿਉਂ ਮੌਜੂਦ ਹਾਂ"
+  "verify_email_title": "ਓਟੀਪੀ ਪੁਸ਼ਟੀਕਰਨ"
 }

@@ -4,105 +4,66 @@ import {
   DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog";
+import { getI18nData } from "@/helpers/i18n-helper";
+import { ServicesContentSchema } from "@/types/translation";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useTranslation } from "react-i18next";
 
 export default function InfoModal() {
   const { t } = useTranslation();
+  const td = getI18nData<ServicesContentSchema>(t, "others", "i_n0.s");
 
   const coreServices = [
     {
       key: "airport_transfer",
-      title: t("link_airport_transfer"),
-      description: t("airport_transfer_desc"),
-      features: [
-        t("airport_transfer_feature_1"),
-        t("airport_transfer_feature_2"),
-        t("airport_transfer_feature_3"),
-        t("airport_transfer_feature_4"),
-        t("airport_transfer_feature_5"),
-      ],
+      title: td?.t_0,
+      description: td?.td_0,
+      features: td?.td_f0 ?? [],
     },
     {
       key: "vip_transfer",
-      title: t("link_vip_transfer"),
-      description: t("vip_transfer_desc"),
-      features: [
-        t("vip_transfer_feature_1"),
-        t("vip_transfer_feature_2"),
-        t("vip_transfer_feature_3"),
-        t("vip_transfer_feature_4"),
-        t("vip_transfer_feature_5"),
-      ],
+      title: td?.t_1,
+      description: td?.td_1,
+      features: td?.td_f1 ?? [],
     },
     {
       key: "long_distance_ride_hire",
-      title: t("footer_long_distance_ride_hire_text"),
-      description: t("long_distance_ride_hire_desc"),
-      features: [
-        t("long_distance_ride_hire_feature_1"),
-        t("long_distance_ride_hire_feature_2"),
-        t("long_distance_ride_hire_feature_3"),
-        t("long_distance_ride_hire_feature_4"),
-      ],
+      title: td?.t_2,
+      description: td?.td_2,
+      features: td?.td_f2 ?? [],
     },
     {
       key: "city_to_city_ride_hire",
-      title: t("footer_city_to_city_ride_hire_text"),
-      description: t("city_to_city_ride_hire_desc"),
-      features: [
-        t("city_to_city_ride_hire_feature_1"),
-        t("city_to_city_ride_hire_feature_2"),
-        t("city_to_city_ride_hire_feature_3"),
-        t("city_to_city_ride_hire_feature_4"),
-      ],
+      title: td?.t_3,
+      description: td?.td_3,
+      features: td?.td_f3 ?? [],
     },
     {
       key: "airport_pickup_dropoff",
-      title: t("footer_airport_pickup_dropoff_text"),
-      description: t("airport_pickup_dropoff_desc"),
-      features: [
-        t("airport_pickup_dropoff_feature_1"),
-        t("airport_pickup_dropoff_feature_2"),
-        t("airport_pickup_dropoff_feature_3"),
-        t("airport_pickup_dropoff_feature_4"),
-      ],
+      title: td?.t_4,
+      description: td?.td_4,
+      features: td?.td_f4 ?? [],
     },
     {
       key: "passenger_transfer",
-      title: t("footer_passenger_transfer_text"),
-      description: t("passenger_transfer_desc"),
-      features: [
-        t("passenger_transfer_feature_1"),
-        t("passenger_transfer_feature_2"),
-        t("passenger_transfer_feature_3"),
-        t("passenger_transfer_feature_4"),
-      ],
+      title: td?.t_5,
+      description: td?.td_5,
+      features: td?.td_f5 ?? [],
     },
     {
       key: "item_delivery",
-      title: t("footer_item_delivery_text"),
-      description: t("item_delivery_desc"),
-      features: [
-        t("item_delivery_feature_1"),
-        t("item_delivery_feature_2"),
-        t("item_delivery_feature_3"),
-        t("item_delivery_feature_4"),
-      ],
+      title: td?.t_6,
+      description: td?.td_6,
+      features: td?.td_f6 ?? [],
     },
     {
       key: "bus_rental",
-      title: t("link_bus_rental"),
-      description: t("bus_rental_desc"),
-      features: [
-        t("bus_rental_feature_1"),
-        t("bus_rental_feature_2"),
-        t("bus_rental_feature_3"),
-        t("bus_rental_feature_4"),
-        t("bus_rental_feature_5"),
-      ],
+      title: td?.t_7,
+      description: td?.td_7,
+      features: td?.td_f7 ?? [],
     },
   ];
+
   const searchParams = useSearchParams();
   const query = searchParams.get("query");
   const { back } = useRouter();

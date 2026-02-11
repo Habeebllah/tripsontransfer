@@ -1,6 +1,13 @@
+"use client";
+import { getI18nData } from "@/helpers/i18n-helper";
+import { CountryOfOperationSchema } from "@/types/translation";
 import Image from "next/image";
+import { useTranslation } from "react-i18next";
 
 export default function Disclaimer() {
+  const { t } = useTranslation();
+  const td = getI18nData<CountryOfOperationSchema>(t, "operation", "des_01.s");
+
   return (
     <section className="w-full">
       <div className="container py-12 md:py-16">
@@ -12,15 +19,7 @@ export default function Disclaimer() {
             height={80}
           />
           <p className="text-Grey-500 text-base font-normal md:text-lg">
-            <span className="text-Grey-900">DISCLAIMER: </span> GetTranzport,
-            together with its mobile app, operates as a booking platform that
-            connects passengers with independent transport service providers.
-            All transportation services are delivered directly by these
-            providers to clients and are independent of the GetTranzport
-            platform. GetTranzport does not control or dictate the terms and
-            conditions under which transport services are offered. Our role is
-            solely that of an intermediary — facilitating the booking process,
-            not delivering the transport services themselves.
+            <span className="text-Grey-900">{td?.dis_01}: </span> {td?.dis_c_02}
           </p>
         </div>
       </div>

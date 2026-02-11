@@ -1,9 +1,13 @@
 "use client";
+
+import { getI18nData } from "@/helpers/i18n-helper";
+import { WhySchema } from "@/types/translation";
 import Image from "next/image";
 import { useTranslation } from "react-i18next";
 
 export default function Why() {
   const { t } = useTranslation();
+  const data = getI18nData<WhySchema>(t, "landing_page", "w_1.s");
 
   return (
     <section>
@@ -26,13 +30,13 @@ export default function Why() {
                   strokeLinejoin="round"
                 />
               </svg>
-              {t("why_heading_title")}
+              {data!.h06}
             </h4>
-            <h2 className="max-w-[405px] text-center text-3xl font-bold md:text-4xl lg:text-5xl">
-              {t("why_title")}
+            <h2 className="max-w-101.25 text-center text-3xl font-bold md:text-4xl lg:text-5xl">
+              {data!.h01}
             </h2>
-            <p className="text-Grey-500 max-w-[960px] text-center text-sm font-normal md:text-base">
-              {t("why_desc")}
+            <p className="text-Grey-500 max-w-240 text-center text-sm font-normal md:text-base">
+              {data!.p01}
             </p>
           </div>
         </div>
@@ -42,10 +46,10 @@ export default function Why() {
               <Image src="/svgs/why1.svg" alt="icon" width={80} height={80} />
               <div className="col-start gap-4">
                 <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
-                  {t("why_1_title")}
+                  {data?.ct_1}
                 </h3>
                 <p className="text-Grey-500 text-sm font-normal md:text-base">
-                  {t("why_1_desc")}
+                  {data?.cd_1}
                 </p>
               </div>
             </div>
@@ -53,24 +57,32 @@ export default function Why() {
               <Image src="/svgs/why2.svg" alt="icon" width={80} height={80} />
               <div className="col-start gap-4">
                 <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
-                  {t("why_2_title")}
+                  {data?.ct_2}
                 </h3>
-                <p className="text-Grey-500 text-sm font-normal md:text-base">{t("why_2_desc")}</p>
+                <p className="text-Grey-500 text-sm font-normal md:text-base">
+                  {data?.cd_2}
+                </p>
               </div>
             </div>
           </div>
           <div className="w-full">
-            <Image src="/images/why.png" alt="why image" className="rounded-lg" width={600} height={400} />
+            <Image
+              src="/images/why.png"
+              alt="why image"
+              className="rounded-lg"
+              width={600}
+              height={400}
+            />
           </div>
           <div className="col-start gap-6">
             <div className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6">
               <Image src="/svgs/why3.svg" alt="icon" width={80} height={80} />
               <div className="col-start gap-4">
                 <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
-                  {t("why_3_title")}
+                  {data?.ct_3}
                 </h3>
                 <p className="text-Grey-500 text-sm font-normal md:text-base">
-                  {t("why_3_desc")}
+                  {data?.cd_3}
                 </p>
               </div>
             </div>
@@ -78,10 +90,10 @@ export default function Why() {
               <Image src="/svgs/why4.svg" alt="icon" width={80} height={80} />
               <div className="col-start gap-4">
                 <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
-                  {t("why_4_title")}
+                  {data?.ct_4}
                 </h3>
                 <p className="text-Grey-500 text-sm font-normal md:text-base">
-                  {t("why_4_desc")}
+                  {data?.cd_4}
                 </p>
               </div>
             </div>

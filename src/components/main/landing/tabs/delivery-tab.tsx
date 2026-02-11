@@ -7,13 +7,18 @@ import DateTimePickerField from "@/components/ui/form/date-time-picker-field";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import AutocompleteInputField from "@/components/ui/form/autocomplete-input-field";
-import { useTranslation } from "react-i18next";
 import { Controller } from "react-hook-form";
 import SelectField from "@/components/ui/form/select-field";
-import { PACKAGE_TYPES_OPTIONS } from "@/mocks/constants";
+import { CostructionInfoSchema, HeroSchema } from "@/types/translation";
+import { getPackageTypeOptions } from "@/mocks/constants";
 
-export default function DeliveryTab() {
-  const { t } = useTranslation();
+export default function DeliveryTab({
+  td,
+  otd,
+}: {
+  td: HeroSchema;
+  otd: CostructionInfoSchema;
+}) {
   const {
     register,
     onSubmit,
@@ -26,25 +31,28 @@ export default function DeliveryTab() {
     control,
   } = useDelivery();
   const { errors, isSubmitting } = formState;
+  const PACKAGE_TYPES_OPTIONS = getPackageTypeOptions(td);
 
   return (
     <div className="col-start w-full gap-5 rounded-xl bg-white p-4">
       <form onSubmit={onSubmit} className="w-full space-y-3">
         <AutocompleteInputField
           icon={"/svgs/location.svg"}
-          label={t("ride_from_text")}
-          placeholder={t("ride_from_placeholder")}
+          label={td.rft_01}
+          placeholder={td.rfplt_03}
           name="from"
           register={register("from")}
           setValue={setValue}
           watch={watch}
           errorMessage={errors.from}
           inputClassName="!pr-0"
+          useCurrentLocation={true}
+          currentLocationText={otd.ucl_01}
         />
         <AutocompleteInputField
           icon={"/svgs/location.svg"}
-          label={t("ride_to_text")}
-          placeholder={t("ride_from_placeholder")}
+          label={td.rt_02}
+          placeholder={td.rfplt_03}
           name="to"
           register={register("to")}
           setValue={setValue}
@@ -56,7 +64,7 @@ export default function DeliveryTab() {
         <div className="relative w-full">
           <DateTimePickerField
             name="pickup"
-            label={t("ride_pick_up")}
+            label={td.rpu_01}
             showRenderLabel={true}
             renderLabel={
               <Button
@@ -91,7 +99,7 @@ export default function DeliveryTab() {
                   setValue("time", formattedTime);
                 }}
               >
-                Instant Delivery
+                {td.dl_01}
               </Button>
             }
             date={pickupDate ? new Date(pickupDate) : undefined}
@@ -108,12 +116,12 @@ export default function DeliveryTab() {
           control={control}
           render={({ field }) => (
             <SelectField
-              label="Package Type"
+              label={td.dl_pt_01}
               className={cn(
                 "text-Grey-900! bg-Grey-10 border-Grey-100 mt-2 min-h-12 w-full rounded-lg border px-4",
                 errors.packageType && "border-Red-100",
               )}
-              placeholder="Select"
+              placeholder={td.dl_com_01_pl}
               options={PACKAGE_TYPES_OPTIONS}
               {...field}
               handleValue={field.onChange}
@@ -124,14 +132,14 @@ export default function DeliveryTab() {
         <InputField
           icon={"/svgs/chat.svg"}
           showIcon={true}
-          label={t("tab_comment_text")}
-          placeholder={t("tab_comment_placeholder")}
+          label={td.dl_com_01}
+          placeholder={td.dl_com_01_dp}
           type="text"
           {...register("comment")}
           disabled={false}
         />
 
-        <SubmitButton isSubmitting={isSubmitting}>Get Offer</SubmitButton>
+        <SubmitButton isSubmitting={isSubmitting}>{td.gt__10}</SubmitButton>
       </form>
     </div>
   );

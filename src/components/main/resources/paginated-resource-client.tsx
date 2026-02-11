@@ -32,7 +32,7 @@ export default function PaginatedResourceClient({
                 {resource.title}
               </h2>
               {resource.description.length > 0 && (
-                <p className="text-Grey-600 w-[336px] truncate text-base font-normal">
+                <p className="text-Grey-600 w-84 truncate text-base font-normal">
                   {resource.description}
                 </p>
               )}

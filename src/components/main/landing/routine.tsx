@@ -3,33 +3,35 @@
 import Image from "next/image";
 import { useState } from "react";
 import { cn } from "@/lib/utils";
-import { TFunction } from "i18next";
 import { useTranslation } from "react-i18next";
+import { RouteSectionSchema } from "@/types/translation";
+import { getI18nData } from "@/helpers/i18n-helper";
 
-const routeData = (t: TFunction) => [
+const routeData = (t: RouteSectionSchema) => [
   {
     id: 1,
     icon: "/svgs/route.svg",
-    title: t("route_title_1"),
-    content: t("route_desc_1"),
+    title: t.t_01,
+    content: t.td_01,
   },
   {
     id: 2,
     icon: "/svgs/car.svg",
-    title: t("route_title_2"),
-    content: t("route_desc_2"),
+    title: t.t_02,
+    content: t.td_02,
   },
   {
     id: 3,
     icon: "/svgs/driver.svg",
-    title: t("route_title_3"),
-    content: t("route_desc_3"),
+    title: t.t_03,
+    content: t.td_03,
   },
 ];
 
 export default function Routine() {
   const { t } = useTranslation();
-  const routineLinks = routeData(t);
+  const data = getI18nData<RouteSectionSchema>(t, "landing_page", "r_04.s");
+  const routineLinks = routeData(data!);
   const [openInfo, setOpenInfo] = useState<number>(1);
 
   const toggleInfo = (id: number) => {
@@ -83,7 +85,13 @@ export default function Routine() {
             ))}
           </div>
           <div className="flex w-full items-end justify-end">
-            <Image src="/images/route.png" alt="route image" className="rounded-lg" width={600} height={400} />
+            <Image
+              src="/images/route.png"
+              alt="route image"
+              className="rounded-lg"
+              width={600}
+              height={400}
+            />
           </div>
         </div>
       </div>

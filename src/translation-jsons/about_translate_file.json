@@ -1,0 +1,91 @@
+{
+  "ab_01": {
+    "s": {
+      "h1": "About us",
+      "p_0": "GetTranzport.com is a world-wide long-distance ride-hiring and intercity mobility platform created to transform the global transportation landscape. Registered on August 20, 2024, GetTranzport.com was founded by Mr. Adewale Raheem with a clear mission to end the era of transportation companies dictating unfair fare prices to passengers.",
+      "p_1": "The platform introduces a revolutionary model where professional drivers set their own fare prices, and passengers instantly receive multiple quotes to choose from. This transparent pricing method is known as a private-sector-driven marketplace, where GetTranzport.com acts purely as an intermediary, ensuring fairness and balance without interfering in fare decisions.",
+
+      "mi_t": "Mission",
+      "mi_d": "To make long-distance travel fair, affordable, transparent, and globally accessible by giving passengers the power to choose their preferred ride prices and service providers.",
+
+      "vi_t": "Vision",
+      "vi_d": "To become the world’s leading long-distance ride-hiring marketplace—operating across all cities, languages, and currencies—connecting people to safe, professional, and reliable transport anywhere on Earth.",
+
+      "t_0w": "Why we exist",
+      "t_0d": "The platform was created to address global concerns about unfair and inflated transportation fares. Public complaints from passengers demanding transparency inspired the creation of GetTranzport.com. By enabling drivers to set competitive rates, passengers enjoy freedom of choice and an open, balanced marketplace.",
+
+      "w_h1": "What we offer",
+
+      "wo": [
+        {
+          "t": "Instant-Response Ride-Hiring",
+          "d": "Immediate driver offers for urgent trips."
+        },
+        {
+          "t": "Multiple Fare Quotes",
+          "d": "Passengers choose the best price offered by drivers."
+        },
+        {
+          "t": "Worldwide Operations",
+          "d": "Available in all cities, languages, and currencies."
+        },
+        {
+          "t": "Long-Distance & Intercity Rides",
+          "d": "City-to-city and cross-regional travel."
+        },
+        {
+          "t": "Airport Transfers",
+          "d": "Reliable pickup and drop-off worldwide."
+        },
+        {
+          "t": "Chauffeur & Executive Services",
+          "d": "Corporate-level and VIP transportation."
+        },
+        {
+          "t": "Shared Rides",
+          "d": "Cost-effective options through ride-sharing."
+        },
+        {
+          "t": "Delivery & Light Cargo Transport",
+          "d": "For approved goods."
+        }
+      ],
+      "oo": [
+        {
+          "t": "Core values",
+          "l": [
+            "Transparency",
+            "Fairness",
+            "Innovation",
+            "Global Access",
+            "Safety",
+            "Professionalism",
+            "Empowerment"
+          ]
+        },
+        {
+          "t": "Who we serve",
+          "l": [
+            "Long-distance travelers",
+            "Intercity commuters",
+            "Students",
+            "Business professionals",
+            "Families",
+            "Tourists",
+            "Budget-conscious riders",
+            "Emergency travelers",
+            "Drivers seeking fair earning opportunities"
+          ]
+        },
+        {
+          "t": "Global advantage",
+          "d": "GetTranzport.com operates in all cities of every country, supports every major global language, and transacts in all currencies. This makes the platform universally accessible and adaptable to passengers and drivers around the world."
+        },
+        {
+          "t": "A NEW ERA OF LONG-DISTANCE MOBILITY",
+          "d": "GetTranzport.com is redefining transportation with fairness, innovation, and customer choice at its core. Your journey, your driver, your price — worldwide."
+        }
+      ]
+    }
+  }
+}

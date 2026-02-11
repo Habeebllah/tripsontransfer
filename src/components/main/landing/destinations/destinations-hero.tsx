@@ -1,52 +1,34 @@
 "use client";
 import { useAuthentication } from "@/context/authenticaion-context";
-// import RideTab from "../tabs/ride-tab";
-// import HourTab from "../tabs/hour-tab";
-// import DeliveryTab from "../tabs/delivery-tab";
-// import AirportTab from "../airport/airport-tab";
 import BaseButton from "@/components/ui/buttons/base-button";
+import { useTranslation } from "react-i18next";
+import { getI18nData } from "@/helpers/i18n-helper";
+import { CountryOfOperationSchema } from "@/types/translation";
 
-export default function DestinationsHero({}: { currentTab: string }) {
+export default function DestinationsHero() {
   const { openAuthModal, isAuthenticated } = useAuthentication();
-
-  // const renderTabContent = () => {
-  //   switch (currentTab) {
-  //     case "ride":
-  //       return <RideTab />;
-  //     case "hour":
-  //       return <HourTab />;
-  //     case "delivery":
-  //       return <DeliveryTab />;
-  //     default:
-  //       return (
-  //         <div className="col-start w-full gap-5 rounded-xl bg-white p-4">
-  //           No Tab Selected
-  //         </div>
-  //       );
-  //   }
-  // };
+  const { t } = useTranslation();
+  const td = getI18nData<CountryOfOperationSchema>(t, "operation", "des_01.s");
 
   return (
     <section className="bg-Primary-25 bg-[url('/images/agent.png')] bg-cover bg-no-repeat text-white">
       <div className="container py-16 md:py-24">
         <div className="flex size-full flex-col items-center justify-center gap-6 lg:flex-row lg:items-start lg:justify-between lg:gap-0">
-          <div className="col-start w-full max-w-[690px] gap-5">
+          <div className="col-start w-full max-w-172.5 gap-5">
             <h1 className="text-4xl font-semibold md:text-5xl lg:text-6xl xl:text-7xl">
-              Explore <br className="hidden lg:block" /> Where We{" "}
-              <br className="hidden lg:block" /> Serve You Best
+              {td?.ht_1} <br className="hidden lg:block" /> {td?.ht_2}{" "}
+              <br className="hidden lg:block" /> {td?.ht_3}
             </h1>
             <p className="text-lg font-normal md:text-xl">
-              Check popular routes, fares & travel times — discover your{" "}
-              <br className="hidden lg:block" /> next seamless transfer
-              experience.
+              {td?.p_0} <br className="hidden lg:block" /> {td?.p_1}
             </p>
 
             <div className="flex flex-col items-center justify-center">
-              <h3 className="text-sm font-semibold md:text-lg">Get The App</h3>
+              <h3 className="text-sm font-semibold md:text-lg">{td?.ga_1}</h3>
               <div className="flex-start gap-3">
                 <BaseButton href="#" className="bg-transparent! px-0!">
                   <svg
-                    className="h-12 w-[120px] md:w-[164px]"
+                    className="h-12 w-30 md:w-41"
                     viewBox="0 0 164 48"
                     fill="none"
                     xmlns="http://www.w3.org/2000/svg"
@@ -157,7 +139,7 @@ export default function DestinationsHero({}: { currentTab: string }) {
 
                 <BaseButton href="#" className="bg-transparent! px-0!">
                   <svg
-                    className="h-12 w-[120px] md:w-[164px]"
+                    className="h-12 w-30 md:w-41"
                     viewBox="0 0 164 48"
                     fill="none"
                     xmlns="http://www.w3.org/2000/svg"
@@ -231,26 +213,22 @@ export default function DestinationsHero({}: { currentTab: string }) {
               {!isAuthenticated && (
                 <>
                   <div className="flex-between w-full gap-x-6 py-6">
-                    <div className="bg-Grey-300 h-px w-2/4 md:w-[139px]" />
+                    <div className="bg-Grey-300 h-px w-2/4 md:w-34.75" />
                     <span className="text-Grey-25 text-sm font-medium uppercase">
-                      or
+                      {td?.oa_1}
                     </span>
-                    <div className="bg-Grey-300 h-px w-2/4 md:w-[139px]" />
+                    <div className="bg-Grey-300 h-px w-2/4 md:w-34.75" />
                   </div>
                   <BaseButton
                     onClick={openAuthModal}
                     className="text-Grey-900! bg-white! font-semibold!"
                   >
-                    Sign up
+                    {td?.su_2}
                   </BaseButton>
                 </>
               )}
             </div>
           </div>
-          {/* <div className="col-start text-Grey-900 w-full max-w-[480px] gap-5 rounded-2xl border bg-[#DDDDDD3D] pt-5 shadow-[2px_4px_8px_0px_#00000014] backdrop-blur-[6px] md:p-5">
-            <AirportTab currentTab={currentTab} />
-            <div className="w-full">{renderTabContent()}</div>
-          </div> */}
         </div>
       </div>
     </section>
