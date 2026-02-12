@@ -22,7 +22,7 @@ type NotificationState = {
   van: boolean;
   minibus: boolean;
   bus: boolean;
-  parcel: boolean;
+  delivery: boolean;
   vip?: boolean;
   allowNotifications: boolean;
 };
@@ -39,7 +39,7 @@ export default function RideActions() {
     van: false,
     minibus: false,
     bus: false,
-    parcel: false,
+    delivery: false,
     allowNotifications: false,
   });
 
@@ -83,7 +83,7 @@ export default function RideActions() {
       business: notification.business,
       minibus: notification.minibus,
       vip: notification.vip ?? false,
-      delivery: notification.parcel,
+      delivery: notification.delivery,
       bus: notification.bus,
     };
     await createVehicleTypeAction(payload);
@@ -236,8 +236,8 @@ export default function RideActions() {
                 </div>
                 <div className="flex items-center gap-2">
                   <CustomizeSwitch
-                    isOn={notification.parcel}
-                    onToggle={() => handleToggle("parcel")}
+                    isOn={notification.delivery}
+                    onToggle={() => handleToggle("delivery")}
                   />
                 </div>
               </div>
