@@ -83,7 +83,7 @@ export default function RideActions() {
       business: notification.business,
       minibus: notification.minibus,
       vip: notification.vip ?? false,
-      parcel: notification.parcel,
+      delivery: notification.parcel,
       bus: notification.bus,
     };
     await createVehicleTypeAction(payload);
@@ -92,17 +92,17 @@ export default function RideActions() {
 
   return (
     <Dialog>
-      <DialogTrigger className="border-Grey-50 bg-Grey-10 text-Grey-800 flex w-full flex-wrap items-start justify-between gap-2 rounded-xl border px-3 py-3 text-start! text-xs font-medium sm:px-5 sm:text-sm">
+      <DialogTrigger className="border-Grey-50 bg-Grey-10 text-Grey-800 flex w-full flex-wrap items-start justify-between  rounded-xl border px-3 py-3 text-start! text-xs font-medium sm:px-5 sm:text-sm">
         <div className="col-start gap-2">
           <h6 className="text-Grey-600 text-sm font-medium">
             Receive notifications about new rides requests
           </h6>
           <h2 className="text-Grey-900 text-sm font-medium md:text-base">
             Economy, Comfort, Business, Premium, VIP, SUV, Van, Minibus, Bus,
-            Parcel
+            Delivery
           </h2>
         </div>
-        <ChevronDown className="size-6" />
+        <ChevronDown className="size-5" />
       </DialogTrigger>
       <DialogContent
         aria-describedby={undefined}
@@ -231,7 +231,7 @@ export default function RideActions() {
               <div className="border-Grey-100 flex w-full items-center justify-between border-b py-3">
                 <div>
                   <h5 className="text-Grey-600 text-sm font-medium md:text-base">
-                    Parcel
+                    Delivery
                   </h5>
                 </div>
                 <div className="flex items-center gap-2">

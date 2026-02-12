@@ -389,7 +389,7 @@ type VehiclTypePayload = {
   minibus: boolean;
   bus: boolean;
   vip: boolean;
-  parcel: boolean;
+  delivery: boolean;
 };
 
 type VehicleTypeResponse = {
