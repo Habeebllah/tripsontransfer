@@ -1,0 +1,89 @@
+{
+  "s": {
+    "header": {
+      "v1": "OPERATIONS ARTICLES.",
+      "v2": "ARTICLE 1: SERVICE DEFINITION & SCOPE OF OPERATIONS"
+    },
+    "article_1": {
+      "s1_1": {
+        "v1": "1.1 About the Platform",
+        "v2": "GetTranzport.com is a digital marketplace connecting passengers with licensed, verified long-distance drivers for intercity, airport, and regional transport."
+      },
+      "s1_2": {
+        "v1": "1.2 Nature of Service (Updated)",
+        "v2": "GetTranzport.com provides a comprehensive suite of long-distance transport services through a technology-driven marketplace:",
+        "v3": [
+          "<strong>Instant-Response Ride-Hiring Booking –</strong> Enables immediate booking and real-time matching with available drivers for urgent or time-sensitive trips.",
+          "<strong>Pre-Booked Long-Distance Rides –</strong> Schedule trips hours or days in advance.",
+          "<strong>Airport Transfer Services –</strong> Door-to-door airport pickups with additional waiting time.",
+          "<strong>Chauffeur & Executive Services –</strong> Premium and corporate travel arrangements.",
+          "<strong>Shared Long-Distance Rides –</strong> Carpool options to reduce cost.",
+          "<strong>Interstate & Cross-Border Travel –</strong> Where legally permissible.",
+          "<strong>Luggage, Parcel, and Light Cargo Transport –</strong> For approved items."
+        ]
+      }
+    },
+    "articles": [
+      {
+        "v1": "ARTICLE 2: PASSENGER RESPONSIBILITIES",
+        "v2": "Passengers must provide accurate trip details, follow safety rules, respect the driver and vehicle, and avoid prohibited conduct such as abuse, intoxication, or illegal transport requests."
+      },
+      {
+        "v1": "ARTICLE 3: DRIVER RESPONSIBILITIES",
+        "v2": "Drivers must maintain valid licenses, keep vehicles clean and safe, arrive on time, avoid unsafe driving, and provide professional service."
+      },
+      {
+        "v1": "ARTICLE 4: BOOKING PROCESS",
+        "v2": "Includes instant bookings, scheduled bookings, shared rides, airport requests, and corporate bookings."
+      },
+      {
+        "v1": "ARTICLE 5: PRICING, FEES & PAYMENTS",
+        "v2": "Fares are determined between passengers and drivers. May include base rate, distance, time, tolls, and surcharges."
+      },
+      {
+        "v1": "ARTICLE 6: WAITING TIME & DELAYS",
+        "v2": "Drivers allow 15 minutes free waiting for city pickups and 60 minutes for airport pickups."
+      },
+      {
+        "v1": "ARTICLE 7: CANCELLATION & REFUNDS",
+        "v2": "Passenger and driver cancellation policies apply. Passenger no-shows are non-refundable."
+      },
+      {
+        "v1": "ARTICLE 8: SAFETY & SECURITY",
+        "v2": "Includes driver verification, vehicle inspections, GPS tracking, and emergency protocols."
+      },
+      {
+        "v1": "ARTICLE 9: VEHICLE STANDARDS",
+        "v2": "Vehicles must be clean, insured, and roadworthy (Sedans, SUVs, Vans)."
+      },
+      {
+        "v1": "ARTICLE 10: LUGGAGE RULES",
+        "v2": "Passengers must declare luggage accurately. Hazardous or illegal items are prohibited."
+      },
+      {
+        "v1": "ARTICLE 11: RATING SYSTEM",
+        "v2": "Both drivers and passengers are rated based on professionalism, safety, and communication."
+      },
+      {
+        "v1": "ARTICLE 12: DISPUTE RESOLUTION",
+        "v2": "Disputes may be submitted within 48 hours and are handled using GPS logs and evidence."
+      },
+      {
+        "v1": "ARTICLE 13: DATA PRIVACY",
+        "v2": "User data is encrypted and protected. Contact details are shared only for trip execution."
+      },
+      {
+        "v1": "ARTICLE 14: FORCE MAJEURE",
+        "v2": "Covers natural disasters, severe weather, road closures, and emergencies."
+      },
+      {
+        "v1": "ARTICLE 15: PLATFORM RIGHTS",
+        "v2": "GetTranzport may suspend users for fraud, safety violations, or illegal activities."
+      },
+      {
+        "v1": "ARTICLE 16: POLICY UPDATES",
+        "v2": "The platform may revise terms at any time. Continued use implies acceptance."
+      }
+    ]
+  }
+}

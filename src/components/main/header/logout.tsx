@@ -15,10 +15,15 @@ import {
 } from "@/components/ui/dialog";
 import { handleSuccess } from "@/helpers/status";
 import { logoutAction } from "@/lib/actions/auth.action";
+import { useTranslation } from "react-i18next";
+import { getI18nData } from "@/helpers/i18n-helper";
+import { RelatedUI } from "@/types/translation";
 
-const Logout: React.FC<AuthUserData> = ({fullName, email}) => {
+const Logout: React.FC<AuthUserData> = ({ fullName, email }) => {
   const { push } = useRouter();
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const { t } = useTranslation();
+  const td = getI18nData<RelatedUI>(t, "related_content", "ui");
 
   const handleLogout = async () => {
     try {
@@ -75,16 +80,16 @@ const Logout: React.FC<AuthUserData> = ({fullName, email}) => {
           {isSubmitting ? (
             <>
               <Loader2 className="mr-2 h-4 w-4 animate-spin" />
-              Signing out...
+              {td?.s4.v4 || "Signing out..."}
             </>
           ) : (
-            <span>Log out</span>
+            <span>{td?.s4.v3 || "Log out"}</span>
           )}
         </Button>
       </DialogTrigger>
       <DialogContent
         aria-describedby={undefined}
-        className="max-h-[98vh] overflow-auto md:min-w-[573px]!"
+        className="max-h-[98vh] overflow-auto md:min-w-143.25!"
       >
         <DialogHeader className="pb-2">
           <DialogTitle className="flex-start gap-3">
@@ -120,11 +125,9 @@ const Logout: React.FC<AuthUserData> = ({fullName, email}) => {
               </svg>
             </div>
             <div className="col-start gap-1">
-              <h3 className="text-lg font-bold md:text-xl">
-                Logout of GetTranzport
-              </h3>
+              <h3 className="text-lg font-bold md:text-xl">{td?.s4.v5}</h3>
               <p className="text-xs font-normal text-[#808EA3] md:text-sm">
-                You can sign in back anytime to access your account
+                {td?.s4.v6}
               </p>
             </div>
           </DialogTitle>
@@ -132,14 +135,12 @@ const Logout: React.FC<AuthUserData> = ({fullName, email}) => {
 
         <div className="bg-Navsidebar border-cardbordercolor my-6 flex w-full flex-col items-start justify-start gap-6 rounded-lg border px-3 py-4 md:flex-row md:items-start md:justify-between">
           <div className="col-start gap-2">
-            <h6 className="text-Grey-800 text-sm font-medium">Full name</h6>
+            <h6 className="text-Grey-800 text-sm font-medium">{td?.s4.v7}</h6>
             <h3 className="text-Grey-500 text-base font-bold">{fullName}</h3>
           </div>
           <div className="col-start gap-2">
-            <h6 className="text-Grey-800 text-sm font-medium">Signed in as</h6>
-            <h3 className="text-Grey-500 text-base font-bold">
-              {email}
-            </h3>
+            <h6 className="text-Grey-800 text-sm font-medium">{td?.s4.v8}</h6>
+            <h3 className="text-Grey-500 text-base font-bold">{email}</h3>
           </div>
         </div>
 
@@ -154,7 +155,7 @@ const Logout: React.FC<AuthUserData> = ({fullName, email}) => {
               defaultChecked
               className="accent-Purple-500 size-4"
             />
-            remember this device
+            {td?.s4.v9}
           </label>
         </div>
         <div className="flex-between gap-5">
@@ -163,7 +164,7 @@ const Logout: React.FC<AuthUserData> = ({fullName, email}) => {
               type="button"
               className="text-Grey-500 border-Grey-100 hover:bg-Grey-25 rounded border bg-white px-8 py-2"
             >
-              Cancel
+              {td?.s4.v10}
             </Button>
           </DialogClose>
           <Button
@@ -174,10 +175,10 @@ const Logout: React.FC<AuthUserData> = ({fullName, email}) => {
             {isSubmitting ? (
               <>
                 <Loader2 className="mr-2 h-4 w-4 animate-spin" />
-                Signing out...
+                {td?.s4.v4}
               </>
             ) : (
-              <span>Log out</span>
+              <span>{td?.s4.v3}</span>
             )}
           </Button>
         </div>

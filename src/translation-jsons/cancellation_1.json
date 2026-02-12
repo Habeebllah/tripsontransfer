@@ -1,0 +1,87 @@
+{
+  "s": {
+    "header": {
+      "v1": "GetTranzport – Ride Cancellation & No-Show POLICY",
+      "v2": "with Respective Penalties & Compensation GUIDELINES",
+      "v3": "(For Passengers and Drivers)",
+      "v4": "Effective Date: December 2025",
+      "v5": "Version: Global Master Policy v3.0",
+      "v6": "Region: Global (Subject to Local Laws & Regulations)"
+    },
+    "s1": {
+      "v1": "1. PURPOSE & SCOPE",
+      "v2": "This policy establishes clear, fair, and globally applicable rules governing:",
+      "v3": [
+        "Passenger and driver cancellations",
+        "Passenger and driver no-shows",
+        "Airport pickup-specific rules",
+        "Compensation and penalty apportionment",
+        "Repeated misuse and escalation measures",
+        "Refunds, disputes, and safety-based exceptions"
+      ],
+      "v4": "This policy applies to ALL ride types and ALL countries where GetTranzport operates."
+    },
+    "s2": {
+      "v1": "2. DEFINITIONS",
+      "v3": [
+        "Cancellation: Ending a ride before trip commencement.",
+        "Grace Period: Short window after booking/acceptance where cancellation is free.",
+        "Driver En-Route: Driver has started moving toward pickup location.",
+        "Arrival: Driver marks Arrived or system confirms via GPS geofence.",
+        "Wait Time: Time driver waits after arrival.",
+        "Passenger No-Show: Passenger fails to appear or respond within approved wait time.",
+        "Driver No-Show: Driver accepts but fails to arrive or abandons pickup.",
+        "Scheduled Ride: Ride booked in advance.",
+        "Long-Distance Ride: Intercity or high-distance/high-fare trip.",
+        "Airport Pickup: Any pickup at an airport terminal, arrival zone, or designated airport pickup area."
+      ]
+    },
+    "s3": {
+      "v1": "3. RIDE CATEGORIES",
+      "v3": [
+        "A) On-Demand (ASAP) Rides",
+        "B) Scheduled / Reserved Rides",
+        "C) Long-Distance / Intercity Rides",
+        "D) Premium / Special Services",
+        "E) Airport Pickup & Drop-off Rides"
+      ]
+    },
+    "s4": {
+      "v1": "4. GENERAL PRINCIPLES (GLOBAL)",
+      "v2": "4.1 Marketplace Fairness",
+      "v3": [
+        "Drivers are independent operators setting their own prices.",
+        "Cancellations directly affect time, fuel, airport access fees, and earnings."
+      ],
+      "v4": "4.2 Communication Obligation",
+      "v5": [
+        "Both parties must remain reachable via in-app call or chat.",
+        "Failure to respond at airports is treated as high-severity misuse."
+      ],
+      "v6": "4.3 Local Law Supremacy",
+      "v7": "Where local regulations conflict, local law prevails."
+    },
+    "s5": {
+      "v1": "5. PASSENGER CANCELLATION RULES",
+      "v2": "5.1 FREE CANCELLATION (STANDARD GRACE PERIOD)",
+      "v3": [
+        "Passenger may cancel FREE within 2 minutes of driver assignment",
+        "Applies only if driver has not started driving towards passenger's pickup location"
+      ],
+      "v4": "5.2 ON-DEMAND RIDES – PASSENGER CANCELS",
+      "v5": "(A) After Grace Period, Before Driver Arrival: Fee: MAX (100% of estimated fare, Base Fee). Driver receives 50%, Platform retains 50%.",
+      "v6": "(B) After Driver Arrival (Before Wait Time Ends): Fee: MAX (100% of estimated fare, Higher Base Fee). Driver receives 50%, Platform retains 50%."
+    },
+    "s6": {
+      "v1": "5.3 PASSENGER NO-SHOW (NON-AIRPORT)",
+      "v2": "Standard Wait Times:",
+      "v3": [
+        "On-Demand: 5 minutes",
+        "Scheduled/Premium: 7 minutes",
+        "Long-Distance: 10 minutes"
+      ],
+      "v4": "No-Show Fee: MAX (100% of fare depending on ride type, No-Show Base Fee)",
+      "v5": "Driver Compensation: 50% depending on ride type"
+    }
+  }
+}

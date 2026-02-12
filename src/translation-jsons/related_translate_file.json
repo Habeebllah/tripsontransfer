@@ -1,0 +1,27 @@
+{
+  "ui": {
+    "s1": {
+      "v1": "LATEST ARTICLES",
+      "v2": "Stay informed with the latest"
+    },
+    "s2": {
+      "v1": "LATEST Resources",
+      "v2": "Use the resources below"
+    },
+    "s3": {
+      "v1": "Go back"
+    },
+    "s4": {
+      "v1": "Passenger account",
+      "v2": "Carrier/Driver account",
+      "v3": "Logout",
+      "v4": "Signing out...",
+      "v5": "Logout of GetTranzport",
+      "v6": "You can sign in back anytime to access your account",
+      "v7": "Full name",
+      "v8": "Signed in as",
+      "v9": "remember this device",
+      "v10": "Cancel"
+    }
+  }
+}

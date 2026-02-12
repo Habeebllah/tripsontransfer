@@ -609,6 +609,104 @@ export interface PassengerManualData {
   footer: { text: string; link_text: string };
 }
 
+export interface GenericItem {
+  v1: string;
+  v2: string[];
+}
+
+export interface PrivacyPolicySection {
+  header: { v1: string; v2: string };
+  sections: {
+    s1: { v1: string; v2: string };
+    s2: { v1: string; v2: string[] };
+    s3: { v1: string; v2: GenericItem[] }; // Fixes the .map() error
+    s4: { v1: string; v2: string[] };
+    s5: { v1: string; v2: string[] };
+    s6: { v1: string; v2: string; v3: string[]; v4: string };
+    s7: { v1: string; v2: string; v3: string[] };
+    s8: { v1: string; v2: string[] };
+    s9: { v1: string; v2: string; v3: string[]; v4: string };
+    s10: { v1: string; v2: string[]; v3: string };
+    s11: { v1: string; v2: string };
+    s12: { v1: string; v2: string[] };
+    s13: { v1: string; v2: string };
+    s14: { v1: string; v2: string };
+    s15: { v1: string; v2: string };
+    s16: { v1: string; v2: string[] };
+  };
+}
+
+export interface OperationItem {
+  v1: string; // Title
+  v2: string; // Content/Text
+}
+
+export interface OperationsArticles {
+  header: {
+    v1: string;
+    v2: string;
+  };
+  article_1: {
+    s1_1: OperationItem;
+    s1_2: OperationItem & { v3: string[] }; // v3 is the list
+  };
+  articles: OperationItem[]; // Standard Articles 2-16
+}
+
+export interface ServiceAgreementSection {
+  v1: string; // Title
+  v2?: string; // Subtext/Intro
+  v3?: string[] | string; // List or single string
+  v4?: string; // Footer or second intro
+  v5?: string[]; // Second list
+  v6?: string; // Final footer
+}
+
+export interface ServiceAgreementData {
+  header?: { v1: string; v2: string };
+  [key: `s${number}`]: ServiceAgreementSection;
+}
+
+export interface PolicySection {
+  v1: string;
+  v2?: string;
+  v3?: string[] | string;
+  v4?: string[] | string;
+  v5?: string[] | string;
+  v6?: string;
+  v7?: string;
+}
+
+export interface PolicyData {
+  header?: {
+    v1: string;
+    v2: string;
+    v3: string;
+    v4: string;
+    v5: string;
+    v6: string;
+  };
+  [key: `s${number}`]: PolicySection;
+}
+
+export interface RelatedUI {
+  s1: { v1: string; v2: string }; // Articles Header
+  s2: { v1: string; v2: string }; // Resources Header
+  s3: { v1: string }; // Actions
+  s4: {
+    v1: string;
+    v2: string;
+    v3: string;
+    v4: string;
+    v5: string;
+    v6: string;
+    v7: string;
+    v8: string;
+    v9: string;
+    v10: string;
+  };
+}
+
 // Add this to your main translation interface if you have one
 export interface RootTranslation {
   hero: {
@@ -669,5 +767,17 @@ export interface RootTranslation {
   };
   passenger_manual: {
     s: PassengerManualData;
+  };
+  privacy_policy: {
+    s: PrivacyPolicySection;
+  };
+  operations_articles: {
+    s: OperationsArticles;
+  };
+  service_agreement: {
+    s: ServiceAgreementData;
+  };
+  policy: {
+    s: PolicyData;
   };
 }

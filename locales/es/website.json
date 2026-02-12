@@ -154,6 +154,176 @@
       }
     }
   },
+  "cancellation_1": {
+    "s": {
+      "header": {
+        "v1": "GetTranzport – Ride Cancellation & No-Show POLICY",
+        "v2": "with Respective Penalties & Compensation GUIDELINES",
+        "v3": "(For Passengers and Drivers)",
+        "v4": "Effective Date: December 2025",
+        "v5": "Version: Global Master Policy v3.0",
+        "v6": "Region: Global (Subject to Local Laws & Regulations)"
+      },
+      "s1": {
+        "v1": "1. PURPOSE & SCOPE",
+        "v2": "This policy establishes clear, fair, and globally applicable rules governing:",
+        "v3": [
+          "Passenger and driver cancellations",
+          "Passenger and driver no-shows",
+          "Airport pickup-specific rules",
+          "Compensation and penalty apportionment",
+          "Repeated misuse and escalation measures",
+          "Refunds, disputes, and safety-based exceptions"
+        ],
+        "v4": "This policy applies to ALL ride types and ALL countries where GetTranzport operates."
+      },
+      "s2": {
+        "v1": "2. DEFINITIONS",
+        "v3": [
+          "Cancellation: Ending a ride before trip commencement.",
+          "Grace Period: Short window after booking/acceptance where cancellation is free.",
+          "Driver En-Route: Driver has started moving toward pickup location.",
+          "Arrival: Driver marks Arrived or system confirms via GPS geofence.",
+          "Wait Time: Time driver waits after arrival.",
+          "Passenger No-Show: Passenger fails to appear or respond within approved wait time.",
+          "Driver No-Show: Driver accepts but fails to arrive or abandons pickup.",
+          "Scheduled Ride: Ride booked in advance.",
+          "Long-Distance Ride: Intercity or high-distance/high-fare trip.",
+          "Airport Pickup: Any pickup at an airport terminal, arrival zone, or designated airport pickup area."
+        ]
+      },
+      "s3": {
+        "v1": "3. RIDE CATEGORIES",
+        "v3": [
+          "A) On-Demand (ASAP) Rides",
+          "B) Scheduled / Reserved Rides",
+          "C) Long-Distance / Intercity Rides",
+          "D) Premium / Special Services",
+          "E) Airport Pickup & Drop-off Rides"
+        ]
+      },
+      "s4": {
+        "v1": "4. GENERAL PRINCIPLES (GLOBAL)",
+        "v2": "4.1 Marketplace Fairness",
+        "v3": [
+          "Drivers are independent operators setting their own prices.",
+          "Cancellations directly affect time, fuel, airport access fees, and earnings."
+        ],
+        "v4": "4.2 Communication Obligation",
+        "v5": [
+          "Both parties must remain reachable via in-app call or chat.",
+          "Failure to respond at airports is treated as high-severity misuse."
+        ],
+        "v6": "4.3 Local Law Supremacy",
+        "v7": "Where local regulations conflict, local law prevails."
+      },
+      "s5": {
+        "v1": "5. PASSENGER CANCELLATION RULES",
+        "v2": "5.1 FREE CANCELLATION (STANDARD GRACE PERIOD)",
+        "v3": [
+          "Passenger may cancel FREE within 2 minutes of driver assignment",
+          "Applies only if driver has not started driving towards passenger's pickup location"
+        ],
+        "v4": "5.2 ON-DEMAND RIDES – PASSENGER CANCELS",
+        "v5": "(A) After Grace Period, Before Driver Arrival: Fee: MAX (100% of estimated fare, Base Fee). Driver receives 50%, Platform retains 50%.",
+        "v6": "(B) After Driver Arrival (Before Wait Time Ends): Fee: MAX (100% of estimated fare, Higher Base Fee). Driver receives 50%, Platform retains 50%."
+      },
+      "s6": {
+        "v1": "5.3 PASSENGER NO-SHOW (NON-AIRPORT)",
+        "v2": "Standard Wait Times:",
+        "v3": [
+          "On-Demand: 5 minutes",
+          "Scheduled/Premium: 7 minutes",
+          "Long-Distance: 10 minutes"
+        ],
+        "v4": "No-Show Fee: MAX (100% of fare depending on ride type, No-Show Base Fee)",
+        "v5": "Driver Compensation: 50% depending on ride type"
+      }
+    }
+  },
+  "cancellation_2": {
+    "s": {
+      "s7": {
+        "v1": "6. AIRPORT PICKUP – SPECIAL RULES",
+        "v2": "Airport pickups involve regulated zones, restricted waiting, parking fees, and flight-related uncertainties. These rules override standard pickup rules.",
+        "v3": "6.1 AIRPORT GRACE & ARRIVAL CONDITIONS",
+        "v4": [
+          "Grace Period after driver assignment: 2 minutes",
+          "Driver arrival: Reaches designated zone AND marks 'Arrived' or GPS confirmation."
+        ],
+        "v5": "6.2 FLIGHT DELAY & TRACKING RESPONSIBILITY",
+        "v6": [
+          "Passengers must provide correct flight numbers and monitor delays.",
+          "Delays do NOT automatically waive fees unless driver hasn't departed."
+        ]
+      },
+      "s8": {
+        "v1": "6.3 AIRPORT WAIT TIME (EXTENDED)",
+        "v3": [
+          "Standard airport wait time: 30 minutes",
+          "Premium / International arrivals: 60 minutes",
+          "After wait time expires, passenger is marked as No-Show."
+        ],
+        "v4": "6.4 AIRPORT PASSENGER NO-SHOW",
+        "v5": "Fee: MAX (100% of estimated fare, Airport No-Show Base Fee) plus airport parking/tolls. Driver receives 30%, Platform retains 70%."
+      },
+      "s9": {
+        "v1": "7. SCHEDULED / RESERVED RIDES",
+        "v3": [
+          "Cancel 60+ minutes before pickup: FREE",
+          "Cancel 15–59 minutes: 25% fare (Driver 30%)",
+          "Cancel <15 minutes or en-route: 35% fare (Driver 30%)",
+          "Scheduled No-Show: 100% fare (Driver 30%)"
+        ]
+      },
+      "s10": {
+        "v1": "8. LONG-DISTANCE / INTERCITY RIDES",
+        "v3": [
+          "Cancel 24+ hours before: FREE",
+          "Cancel 2–24 hours: 80% fare (Driver 30%)",
+          "Cancel <2 hours or en-route: 100% fare (Driver 30%)",
+          "No-Show: 100% fare (Driver 30%)"
+        ]
+      },
+      "s11": {
+        "v1": "9. DRIVER CANCELLATION & PENALTIES",
+        "v3": [
+          "Driver Grace Period: 2 minutes",
+          "Late cancellation: 5–15% penalty",
+          "No-Show / Abandonment: 15–25% penalty, reduced visibility, or suspension."
+        ]
+      },
+      "s12": {
+        "v1": "10. VALID EXCEPTIONS (WAIVERS)",
+        "v3": [
+          "Safety threats or illegal requests",
+          "Medical emergencies",
+          "Severe weather or road closures",
+          "Verified system errors",
+          "Documented vehicle breakdowns",
+          "Accessibility accommodations"
+        ]
+      },
+      "s13": {
+        "v1": "11. REPEATED MISUSE & ESCALATION",
+        "v2": "Passengers: Repeated airport no-shows lead to higher fees, pre-authorization, or account restriction.",
+        "v4": "Drivers: Repeated airport cancellations lead to loss of eligibility or deactivation."
+      },
+      "s14": {
+        "v1": "12. REFUNDS, DISPUTES & PAYMENT",
+        "v3": [
+          "Disputes within 48 hours with GPS/call log evidence.",
+          "Fees charged in local currency.",
+          "Tips excluded."
+        ]
+      },
+      "s15": {
+        "v1": "13. POLICY ACCEPTANCE",
+        "v2": "By using GetTranzport.com as a Passenger or Driver, you agree to this policy.",
+        "v4": "Support: support@gettranzport.com"
+      }
+    }
+  },
   "destinations_text": "Países de operaciones",
   "driver": {
     "d_0": {
@@ -785,6 +955,95 @@
       }
     }
   },
+  "operations_articles": {
+    "s": {
+      "header": {
+        "v1": "OPERATIONS ARTICLES.",
+        "v2": "ARTICLE 1: SERVICE DEFINITION & SCOPE OF OPERATIONS"
+      },
+      "article_1": {
+        "s1_1": {
+          "v1": "1.1 About the Platform",
+          "v2": "GetTranzport.com is a digital marketplace connecting passengers with licensed, verified long-distance drivers for intercity, airport, and regional transport."
+        },
+        "s1_2": {
+          "v1": "1.2 Nature of Service (Updated)",
+          "v2": "GetTranzport.com provides a comprehensive suite of long-distance transport services through a technology-driven marketplace:",
+          "v3": [
+            "<strong>Instant-Response Ride-Hiring Booking –</strong> Enables immediate booking and real-time matching with available drivers for urgent or time-sensitive trips.",
+            "<strong>Pre-Booked Long-Distance Rides –</strong> Schedule trips hours or days in advance.",
+            "<strong>Airport Transfer Services –</strong> Door-to-door airport pickups with additional waiting time.",
+            "<strong>Chauffeur & Executive Services –</strong> Premium and corporate travel arrangements.",
+            "<strong>Shared Long-Distance Rides –</strong> Carpool options to reduce cost.",
+            "<strong>Interstate & Cross-Border Travel –</strong> Where legally permissible.",
+            "<strong>Luggage, Parcel, and Light Cargo Transport –</strong> For approved items."
+          ]
+        }
+      },
+      "articles": [
+        {
+          "v1": "ARTICLE 2: PASSENGER RESPONSIBILITIES",
+          "v2": "Passengers must provide accurate trip details, follow safety rules, respect the driver and vehicle, and avoid prohibited conduct such as abuse, intoxication, or illegal transport requests."
+        },
+        {
+          "v1": "ARTICLE 3: DRIVER RESPONSIBILITIES",
+          "v2": "Drivers must maintain valid licenses, keep vehicles clean and safe, arrive on time, avoid unsafe driving, and provide professional service."
+        },
+        {
+          "v1": "ARTICLE 4: BOOKING PROCESS",
+          "v2": "Includes instant bookings, scheduled bookings, shared rides, airport requests, and corporate bookings."
+        },
+        {
+          "v1": "ARTICLE 5: PRICING, FEES & PAYMENTS",
+          "v2": "Fares are determined between passengers and drivers. May include base rate, distance, time, tolls, and surcharges."
+        },
+        {
+          "v1": "ARTICLE 6: WAITING TIME & DELAYS",
+          "v2": "Drivers allow 15 minutes free waiting for city pickups and 60 minutes for airport pickups."
+        },
+        {
+          "v1": "ARTICLE 7: CANCELLATION & REFUNDS",
+          "v2": "Passenger and driver cancellation policies apply. Passenger no-shows are non-refundable."
+        },
+        {
+          "v1": "ARTICLE 8: SAFETY & SECURITY",
+          "v2": "Includes driver verification, vehicle inspections, GPS tracking, and emergency protocols."
+        },
+        {
+          "v1": "ARTICLE 9: VEHICLE STANDARDS",
+          "v2": "Vehicles must be clean, insured, and roadworthy (Sedans, SUVs, Vans)."
+        },
+        {
+          "v1": "ARTICLE 10: LUGGAGE RULES",
+          "v2": "Passengers must declare luggage accurately. Hazardous or illegal items are prohibited."
+        },
+        {
+          "v1": "ARTICLE 11: RATING SYSTEM",
+          "v2": "Both drivers and passengers are rated based on professionalism, safety, and communication."
+        },
+        {
+          "v1": "ARTICLE 12: DISPUTE RESOLUTION",
+          "v2": "Disputes may be submitted within 48 hours and are handled using GPS logs and evidence."
+        },
+        {
+          "v1": "ARTICLE 13: DATA PRIVACY",
+          "v2": "User data is encrypted and protected. Contact details are shared only for trip execution."
+        },
+        {
+          "v1": "ARTICLE 14: FORCE MAJEURE",
+          "v2": "Covers natural disasters, severe weather, road closures, and emergencies."
+        },
+        {
+          "v1": "ARTICLE 15: PLATFORM RIGHTS",
+          "v2": "GetTranzport may suspend users for fraud, safety violations, or illegal activities."
+        },
+        {
+          "v1": "ARTICLE 16: POLICY UPDATES",
+          "v2": "The platform may revise terms at any time. Continued use implies acceptance."
+        }
+      ]
+    }
+  },
   "others": {
     "c_01n": {
       "s": {
@@ -1056,6 +1315,197 @@
       }
     }
   },
+  "privacy_policy_v1": {
+    "s": {
+      "header": {
+        "v1": "GetTranzport.com – Política de Privacidad Global",
+        "v2": "Última Actualización: Diciembre de 2025"
+      },
+      "sections": {
+        "s1": {
+          "v1": "1. Introducción",
+          "v2": "GetTranzport.com (“nosotros”, “nuestro”, “la Plataforma”) es una plataforma global de transporte de larga distancia y contratación de viajes. Esta Política de Privacidad explica cómo recopilamos, usamos, compartimos, almacenamos y protegemos la información personal de pasajeros, conductores y usuarios que acceden a nuestro sitio web, aplicaciones móviles y canales de soporte."
+        },
+        "s2": {
+          "v1": "2. Alcance de la Política",
+          "v2": [
+            "Pasajeros que reservan o usan la plataforma.",
+            "Conductores que ofrecen transporte profesional de larga distancia.",
+            "Usuarios que acceden a nuestro sitio web, aplicaciones móviles o servicio de atención al cliente.",
+            "Todas las regiones globales donde opera GetTranzport.com."
+          ]
+        },
+        "s3": {
+          "v1": "3. Información que recopilamos",
+          "v2": [
+            {
+              "v1": "A. Información proporcionada por los usuarios",
+              "v2": [
+                "Nombre completo",
+                "Correo electrónico",
+                "Número de teléfono",
+                "Detalles de recogida y entrega",
+                "Fechas y preferencias de viaje",
+                "Detalles de pago (a través de procesadores seguros de terceros)",
+                "Documentos de identificación (conductores)",
+                "Información del vehículo y del seguro (conductores)"
+              ]
+            },
+            {
+              "v1": "B. Datos recopilados automáticamente",
+              "v2": [
+                "Tipo de dispositivo, sistema operativo, navegador",
+                "Dirección IP y geolocalización (donde esté permitido)",
+                "Análisis de uso y actividad de la aplicación",
+                "Cookies y tecnologías de seguimiento"
+              ]
+            },
+            {
+              "v1": "C. Información específica del conductor",
+              "v2": [
+                "Licencia de conducir e identificación oficial",
+                "Verificación de antecedentes (donde sea necesario)",
+                "Datos de registro e inspección del vehículo",
+                "Experiencia de conducción y cumplimiento operativo"
+              ]
+            }
+          ]
+        },
+        "s4": {
+          "v1": "4. Cómo usamos la información personal",
+          "v2": [
+            "Habilitar reservas de viajes y cumplimiento del servicio",
+            "Emparejar pasajeros con conductores",
+            "Verificar identidad y mejorar la seguridad",
+            "Procesar pagos y ganancias",
+            "Entregar notificaciones y comunicación",
+            "Mejorar el rendimiento y las operaciones globales",
+            "Cumplir con los requisitos legales y regulatorios"
+          ]
+        },
+        "s5": {
+          "v1": "5. Base legal para el procesamiento",
+          "v2": [
+            "Consentimiento del usuario",
+            "Necesidad contractual",
+            "Intereses comerciales legítimos",
+            "Cumplimiento con las leyes de privacidad globales"
+          ]
+        },
+        "s6": {
+          "v1": "6. Intercambio y divulgación",
+          "v2": "Compartimos datos solo con:",
+          "v3": [
+            "Conductores y pasajeros emparejados",
+            "Procesadores de pagos",
+            "Equipos de atención al cliente",
+            "Socios globales verificados",
+            "Cumplimiento de la ley (cuando sea necesario)"
+          ],
+          "v4": "No vendemos datos personales."
+        },
+        "s7": {
+          "v1": "7. Transferencias internacionales de datos",
+          "v2": "Los datos pueden transferirse globalmente con salvaguardas que incluyen:",
+          "v3": [
+            "Cláusulas contractuales estándar (SCC)",
+            "Protocolos de transferencia encriptados",
+            "Cumplimiento con GDPR, CCPA, NDPR, PIPEDA y más"
+          ]
+        },
+        "s8": {
+          "v1": "8. Seguridad de los datos",
+          "v2": [
+            "Encriptación de datos confidenciales",
+            "Infraestructura de nube segura",
+            "Autenticación multicapa",
+            "Auditorías y monitoreo de seguridad"
+          ]
+        },
+        "s9": {
+          "v1": "9. Retención de datos",
+          "v2": "Conservamos los datos para:",
+          "v3": [
+            "Duración de la cuenta",
+            "Prevención del fraude",
+            "Cumplimiento legal y regulatorio"
+          ],
+          "v4": "Los usuarios pueden solicitar la eliminación cuando lo permita la ley."
+        },
+        "s10": {
+          "v1": "10. Derechos del usuario",
+          "v2": [
+            "Solicitar acceso a datos personales",
+            "Solicitar corrección de datos inexactos",
+            "Solicitar eliminación",
+            "Retirar el consentimiento",
+            "Solicitar portabilidad de datos",
+            "Oponerse a cierto procesamiento"
+          ],
+          "v3": "Correo electrónico: privacy@GetTranzport.com"
+        },
+        "s11": {
+          "v1": "11. Cookies y seguimiento",
+          "v2": "Utilizamos cookies para mejorar el rendimiento, almacenar preferencias y analizar el uso. Los usuarios pueden administrar las preferencias de cookies a través de la configuración del navegador."
+        },
+        "s12": {
+          "v1": "12. Protección de la privacidad del conductor",
+          "v2": [
+            "Solo se comparten los datos necesarios con los pasajeros",
+            "Los documentos del conductor se mantienen cifrados y confidenciales",
+            "Las preferencias de ganancias y precios se mantienen privadas"
+          ]
+        },
+        "s13": {
+          "v1": "13. Privacidad infantil",
+          "v2": "GetTranzport.com no está destinado a usuarios menores de 18 años. No recopilamos deliberadamente datos personales de menores."
+        },
+        "s14": {
+          "v1": "14. Enlaces de terceros",
+          "v2": "No controlamos los enlaces externos. Recomendamos revisar las políticas de privacidad de terceros por separado."
+        },
+        "s15": {
+          "v1": "15. Actualizaciones de esta política",
+          "v2": "Podemos actualizar esta Política de privacidad para reflejar cambios en la normativa, la tecnología o las funciones de la plataforma. Se notificará a los usuarios sobre las actualizaciones importantes."
+        },
+        "s16": {
+          "v1": "16. Contáctenos",
+          "v2": [
+            "Correo electrónico: privacy@GetTranzport.com",
+            "Sitio web: www.GetTranzport.com",
+            "Sede: Winnipeg, MB, Canadá"
+          ]
+        }
+      }
+    }
+  },
+  "related_content": {
+    "ui": {
+      "s1": {
+        "v1": "LATEST ARTICLES",
+        "v2": "Stay informed with the latest"
+      },
+      "s2": {
+        "v1": "LATEST Resources",
+        "v2": "Use the resources below"
+      },
+      "s3": {
+        "v1": "Go back"
+      },
+      "s4": {
+        "v1": "Passenger account",
+        "v2": "Carrier/Driver account",
+        "v3": "Logout",
+        "v4": "Signing out...",
+        "v5": "Logout of GetTranzport",
+        "v6": "You can sign in back anytime to access your account",
+        "v7": "Full name",
+        "v8": "Signed in as",
+        "v9": "remember this device",
+        "v10": "Cancel"
+      }
+    }
+  },
   "resend_otp_code": "Reenviar código en",
   "resend_otp_email": "¿No recibiste un código?",
   "ride_pick_up_am": "SOY",
@@ -1064,6 +1514,229 @@
   "ride_pick_up_pm": "P.M",
   "ride_pick_up_time": "Seleccionar hora",
   "ride_to_text": "A",
+  "service_agreement_1": {
+    "s": {
+      "header": {
+        "v1": "GetTranzport.com – Global Service Agreement.",
+        "v2": "Last Updated: December 2025"
+      },
+      "s1": {
+        "v1": "1. Introduction",
+        "v2": "This Service Agreement (“Agreement”) governs the use of the GetTranzport.com platform (“we”, “our”, “the Platform”). By accessing or using GetTranzport.com, passengers and drivers (“users”) agree to the terms outlined herein. GetTranzport.com operates as a worldwide digital marketplace connecting passengers with professional drivers for long-distance ride hiring."
+      },
+      "s2": {
+        "v1": "2. Scope of Agreement",
+        "v2": "This Agreement applies to:",
+        "v3": [
+          "Passengers booking long-distance or intercity travel.",
+          "Drivers providing transportation services.",
+          "All countries, regions, and cities where GetTranzport.com is used.",
+          "All versions of the GetTranzport.com platform, including web, mobile app, and API services."
+        ]
+      },
+      "s3": {
+        "v1": "3. Nature of the Platform",
+        "v2": "GetTranzport.com is an intermediary marketplace. We:",
+        "v3": [
+          "Allow drivers to set their own fares.",
+          "Allow passengers to choose their preferred fare.",
+          "Are not a transportation company.",
+          "Do not employ drivers.",
+          "Do not own vehicles.",
+          "Do not dictate pricing or operational schedules."
+        ],
+        "v4": "All transportation is provided independently by professional drivers."
+      },
+      "s4": {
+        "v1": "4. User Accounts and Eligibility",
+        "v2": "Users must:",
+        "v3": [
+          "Be at least 18 years old.",
+          "Provide accurate registration information.",
+          "Maintain a valid email and phone number.",
+          "Agree to verification processes."
+        ],
+        "v4": "Drivers must additionally:",
+        "v5": [
+          "Hold a valid driver's license.",
+          "Provide required vehicle documents.",
+          "Meet insurance and regulatory requirements."
+        ]
+      },
+      "s5": {
+        "v1": "5. Passenger Responsibilities",
+        "v2": "Passengers agree to:",
+        "v3": [
+          "Provide accurate pickup and destination information.",
+          "Be present at pickup location on time.",
+          "Pay approved fares, wait-time fees, and stopover charges when applicable.",
+          "Conduct themselves respectfully and lawfully.",
+          "Avoid canceling rides without valid reasons."
+        ]
+      },
+      "s6": {
+        "v1": "6. Driver Responsibilities",
+        "v2": "Drivers agree to:",
+        "v3": [
+          "Provide safe, professional, legal transportation.",
+          "Operate only roadworthy, insured vehicles.",
+          "Honor agreed fares and avoid unfair pricing.",
+          "Arrive on time and minimize cancellations.",
+          "Maintain good communication with passengers.",
+          "Follow platform rules and compliance requirements."
+        ]
+      },
+      "s7": {
+        "v1": "7. Booking and Fare Structure",
+        "v3": [
+          "Drivers set their own fare prices.",
+          "Passengers choose from available driver fares.",
+          "The Platform does not interfere with prices.",
+          "Any additional charges (extra stops, wait time) must be shown to and approved by passengers.",
+          "All payments must be made through the Platform where applicable."
+        ]
+      },
+      "s8": {
+        "v1": "8. Payment Terms",
+        "v2": "Payments may be processed by:",
+        "v3": [
+          "Credit or debit cards.",
+          "Mobile money systems.",
+          "Local currency cash (where legally permitted).",
+          "Third-party payment processors."
+        ],
+        "v4": "Users agree that:",
+        "v5": [
+          "Fees are charged in local currency.",
+          "Refunds are processed according to the Cancellation Policy.",
+          "The Platform may deduct service fees from drivers."
+        ]
+      },
+      "s9": {
+        "v1": "9. Cancellation and Refunds",
+        "v2": "Cancellations are governed by the GetTranzport.com Cancellation Policy. Users agree that:",
+        "v3": [
+          "Passenger cancellations may incur fees.",
+          "Driver cancellations may affect driver ratings and may result in penalties.",
+          "No-show situations may incur additional fees.",
+          "Refunds follow established procedures and timelines."
+        ]
+      },
+      "s10": {
+        "v1": "10. Prohibited Activities",
+        "v2": "Users must not:",
+        "v3": [
+          "Engage in fraud or identity misuse.",
+          "Use the Platform for illegal activities.",
+          "Harass, threaten, or abuse others.",
+          "Manipulate fares or ratings.",
+          "Circumvent Platform processes or payment systems."
+        ]
+      }
+    }
+  },
+  "service_agreement_2": {
+    "s": {
+      "s11": {
+        "v1": "11. Ratings and Feedback",
+        "v2": "Passengers and drivers may leave ratings or reviews. These must:",
+        "v3": [
+          "Be honest, respectful, and factual.",
+          "Not contain abusive or discriminatory language.",
+          "Not be used to manipulate or threaten other users."
+        ],
+        "v4": "GetTranzport.com may remove inappropriate ratings."
+      },
+      "s12": {
+        "v1": "12. Data Privacy and Protection",
+        "v2": "Data processing is governed by:",
+        "v3": [
+          "The Global Privacy Policy.",
+          "The Driver Data Privacy Agreement.",
+          "Applicable global privacy regulations including GDPR, CCPA, NDPR, and PIPEDA."
+        ],
+        "v4": "Users agree that:",
+        "v5": [
+          "Personal data may be processed for identity verification, booking, safety, payment, and support.",
+          "Data may be transferred internationally with appropriate safeguards."
+        ]
+      },
+      "s13": {
+        "v1": "13. Platform Safety",
+        "v2": "For global safety compliance:",
+        "v3": [
+          "Unsafe behavior may result in account suspension.",
+          "Users must report accidents, violations, or safety concerns.",
+          "Drivers must comply with all regional road safety rules."
+        ]
+      },
+      "s14": {
+        "v1": "14. Service Limitations",
+        "v2": "GetTranzport.com:",
+        "v3": [
+          "Does not guarantee driver availability.",
+          "Is not responsible for delays, traffic, weather, or road conditions.",
+          "Does not guarantee uninterrupted platform access.",
+          "May conduct maintenance without notice."
+        ]
+      },
+      "s15": {
+        "v1": "15. Dispute Resolution",
+        "v2": "Disputes may be submitted through:",
+        "v3": "Email: support@GetTranzport.com",
+        "v4": "GetTranzport.com will:",
+        "v5": [
+          "Review disputes fairly.",
+          "Request supporting evidence.",
+          "Respond within 1 to 5 business days depending on region."
+        ],
+        "v6": "Severe disputes may be escalated to legal authorities if required."
+      },
+      "s16": {
+        "v1": "16. Suspension or Termination of Accounts",
+        "v2": "The Platform may suspend or terminate accounts for:",
+        "v3": [
+          "Policy violations.",
+          "Fraudulent behavior.",
+          "Unsafe conduct.",
+          "Excessive cancellations.",
+          "Abuse of the system."
+        ],
+        "v4": "Drivers and passengers may request account reviews."
+      },
+      "s17": {
+        "v1": "17. Limitation of Liability",
+        "v2": "To the fullest extent permitted by law:",
+        "v3": [
+          "GetTranzport.com is not liable for driver actions, vehicle conditions, or trip outcomes.",
+          "We are not responsible for accidents, damages, injuries, or losses occurring during trips.",
+          "Our role is limited to marketplace facilitation."
+        ]
+      },
+      "s18": {
+        "v1": "18. Amendments to this Agreement",
+        "v2": "GetTranzport.com may update this policy periodically. Continued use of the Platform indicates acceptance of updated terms."
+      },
+      "s19": {
+        "v1": "19. Governing Law",
+        "v2": "This Agreement is governed by:",
+        "v3": [
+          "The jurisdiction where the user resides.",
+          "Applicable international commercial and consumer protection laws."
+        ]
+      },
+      "s20": {
+        "v1": "20. Contact Information",
+        "v2": "For support or inquiries:",
+        "v3": [
+          "Email: support@GetTranzport.com",
+          "Website: www.GetTranzport.com",
+          "Global Headquarters: Winnipeg MB, Canada"
+        ],
+        "v4": "GetTranzport.com – Connecting the World Through Fair, Transparent, Long-Distance Travel platform."
+      }
+    }
+  },
   "sign_up_email_button": "Solicitar OTP",
   "sign_up_email_label": "Correo electrónico",
   "sign_up_email_placeholder": "Su dirección de correo electrónico",
@@ -1102,6 +1775,238 @@
     }
   },
   "tab_return": "Devolver",
+  "terms_1": {
+    "s": {
+      "header": {
+        "v1": "GetTranzport.com – Global Terms and Conditions.",
+        "v2": "Last Updated: December 2025"
+      },
+      "s1": {
+        "v1": "1. Introduction",
+        "v2": "These Terms and Conditions (“Terms”) govern the use of the GetTranzport.com platform (“GetTranzport”, “we”, “our”, “the Platform”). By accessing or using our website, mobile application, or associated services, users (“you”, “passengers”, “drivers”) agree to these Terms."
+      },
+      "s2": {
+        "v1": "2. Nature of the Platform",
+        "v2": "GetTranzport.com is a global ride-hiring marketplace. We:",
+        "v3": [
+          "Connect passengers with professional drivers.",
+          "Allow drivers to set their own fares.",
+          "Are not a transportation company.",
+          "Do not employ drivers.",
+          "Do not own or manage vehicles."
+        ],
+        "v4": "All transportation services are provided by independent drivers."
+      },
+      "s3": {
+        "v1": "3. Eligibility",
+        "v2": "Users must:",
+        "v3": [
+          "Be at least 18 years old.",
+          "Provide accurate registration details.",
+          "Maintain a valid email and phone number."
+        ],
+        "v4": "Drivers must also:",
+        "v5": [
+          "Hold valid licensing and comply with regional transport laws.",
+          "Provide complete and accurate vehicle documents.",
+          "Maintain active insurance coverage."
+        ]
+      },
+      "s4": {
+        "v1": "4. User Accounts",
+        "v2": "Users agree to:",
+        "v3": [
+          "Maintain only one account.",
+          "Provide truthful and updated information.",
+          "Keep login credentials confidential.",
+          "Accept responsibility for all actions under their account."
+        ]
+      },
+      "s5": {
+        "v1": "5. Passenger Responsibilities",
+        "v2": "Passengers agree to:",
+        "v3": [
+          "Provide accurate pickup and destination details.",
+          "Be ready at the pickup location on time.",
+          "Pay the full approved fare and additional service fees when applicable.",
+          "Behave respectfully and lawfully.",
+          "Avoid unnecessary cancellations or no-shows."
+        ]
+      },
+      "s6": {
+        "v1": "6. Driver Responsibilities",
+        "v2": "Drivers agree to:",
+        "v3": [
+          "Provide safe, lawful, and professional transportation.",
+          "Maintain clean and roadworthy vehicles.",
+          "Honor approved fares and avoid price manipulation.",
+          "Communicate clearly with passengers.",
+          "Comply with all safety and licensing requirements."
+        ]
+      },
+      "s7": {
+        "v1": "7. Fare Structure",
+        "v3": [
+          "Drivers independently set their fare prices for each trip.",
+          "Passengers choose from multiple driver offers.",
+          "The Platform does not control or influence fare pricing.",
+          "Additional charges (wait time, extra stops) must be clearly shown and approved."
+        ]
+      },
+      "s8": {
+        "v1": "8. Payments",
+        "v2": "Payments may be processed through:",
+        "v3": [
+          "Credit or debit cards",
+          "Mobile money",
+          "Local currency cash (where permitted)",
+          "Authorized third-party processors"
+        ],
+        "v4": "Users agree that:",
+        "v5": [
+          "The Platform may collect service fees (booking fees).",
+          "Refunds follow the Cancellation Policy.",
+          "Payment disputes must be reported promptly."
+        ]
+      },
+      "s9": {
+        "v1": "9. Cancellation and Refunds",
+        "v2": "Cancellations are governed by the official GetTranzport Cancellation Policy. Users accept that:",
+        "v3": [
+          "Fees may apply depending on timing and circumstances.",
+          "Refunds are issued only according to established rules.",
+          "No-shows may result in penalties."
+        ]
+      },
+      "s10": {
+        "v1": "10. Prohibited Activities",
+        "v2": "Users must not:",
+        "v3": [
+          "Engage in fraudulent behavior.",
+          "Misuse identity or documents.",
+          "Harass, threaten, or abuse others.",
+          "Attempt off-platform transactions.",
+          "Tamper with ratings or pricing."
+        ]
+      },
+      "s11": {
+        "v1": "11. Safety and Conduct",
+        "v2": "Users must:",
+        "v3": [
+          "Follow all road, traffic, and safety regulations.",
+          "Report unsafe behavior immediately.",
+          "Not use the Platform under the influence of drugs or alcohol.",
+          "Comply with lawful instructions of authorities."
+        ]
+      }
+    }
+  },
+  "terms_2": {
+    "s": {
+      "s12": {
+        "v1": "12. Ratings and Reviews",
+        "v2": "Users may leave ratings and feedback. These must:",
+        "v3": [
+          "Be honest, respectful, and relevant.",
+          "Not contain offensive or discriminatory language."
+        ],
+        "v4": "The Platform may remove inappropriate reviews."
+      },
+      "s13": {
+        "v1": "13. Data Privacy",
+        "v2": "User data is governed by:",
+        "v3": [
+          "The Global Privacy Policy.",
+          "The Driver Data Privacy Agreement."
+        ],
+        "v4": "Users agree that:",
+        "v5": [
+          "Data may be processed internationally.",
+          "Data may be shared with third parties for operational purposes.",
+          "Personal data is protected according to global laws (GDPR, CCPA, NDPR, PIPEDA)."
+        ]
+      },
+      "s14": {
+        "v1": "14. Platform Availability",
+        "v2": "GetTranzport.com:",
+        "v3": [
+          "Does not guarantee uninterrupted platform access.",
+          "May conduct maintenance without notice.",
+          "Is not responsible for delays due to weather, traffic, or technical failures."
+        ]
+      },
+      "s15": {
+        "v1": "15. Dispute Resolution",
+        "v2": "Disputes must be submitted to:",
+        "v3": "Email: support@GetTranzport.com",
+        "v4": "The Platform will:",
+        "v5": [
+          "Review cases fairly.",
+          "Request evidence where necessary.",
+          "Respond within 1 to 5 business days."
+        ]
+      },
+      "s16": {
+        "v1": "16. Account Suspension or Termination",
+        "v2": "Accounts may be suspended or terminated for:",
+        "v3": [
+          "Violation of Terms",
+          "Fraud or illegal activity",
+          "Safety risks",
+          "Excessive cancellations",
+          "Abuse of the system"
+        ],
+        "v4": "Users may request review of suspension decisions."
+      },
+      "s17": {
+        "v1": "17. Limitation of Liability",
+        "v2": "To the extent permitted by law:",
+        "v3": [
+          "GetTranzport.com is not liable for actions of drivers or passengers.",
+          "We are not responsible for accidents, injuries, delays, losses, or damages.",
+          "Our responsibility is limited to platform facilitation."
+        ]
+      },
+      "s18": {
+        "v1": "18. Indemnification",
+        "v2": "Users agree to indemnify GetTranzport.com against claims arising from:",
+        "v3": [
+          "Misuse of the Platform",
+          "Violations of laws or Terms",
+          "Damages caused to other users"
+        ]
+      },
+      "s19": {
+        "v1": "19. International Usage",
+        "v2": "Because GetTranzport operates globally:",
+        "v3": [
+          "Local laws may apply depending on your location.",
+          "Users are responsible for knowing regional regulations."
+        ]
+      },
+      "s20": {
+        "v1": "20. Amendments",
+        "v2": "These Terms may be updated periodically. Continued use of the Platform constitutes acceptance of updated Terms."
+      },
+      "s21": {
+        "v1": "21. Governing Law",
+        "v2": "These Terms are governed by:",
+        "v3": [
+          "The local laws of the user’s jurisdiction",
+          "International commercial standards"
+        ]
+      },
+      "s22": {
+        "v1": "22. Contact Information",
+        "v3": [
+          "Email: support@GetTranzport.com",
+          "Website: www.GetTranzport.com",
+          "Global Headquarters: Winnipeg MB, Canada"
+        ],
+        "v4": "GetTranzport.com – Fair, Transparent, Worldwide Transportation Marketplace."
+      }
+    }
+  },
   "verify_email_text": "Te hemos enviado el código",
   "verify_email_text_2": "Por favor verifiquelo e ingrese el código",
   "verify_email_title": "Verificación de OTP"

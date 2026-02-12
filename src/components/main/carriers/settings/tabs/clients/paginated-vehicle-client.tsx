@@ -20,7 +20,7 @@ export default function PaginatedVehicleClient({
           key={vehicle.id}
           className="border-Grey-100 relative flex w-full flex-col gap-6 rounded-lg border p-4 md:flex-row"
         >
-          <div className="relative size-[180px] rounded">
+          <div className="relative size-45 rounded">
             <Image
               src={
                 vehicle.primary_picture

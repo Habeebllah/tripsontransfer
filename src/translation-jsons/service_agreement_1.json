@@ -1,0 +1,112 @@
+{
+  "s": {
+    "header": {
+      "v1": "GetTranzport.com – Global Service Agreement.",
+      "v2": "Last Updated: December 2025"
+    },
+    "s1": {
+      "v1": "1. Introduction",
+      "v2": "This Service Agreement (“Agreement”) governs the use of the GetTranzport.com platform..."
+    },
+    "s2": {
+      "v1": "2. Scope of Agreement",
+      "v2": "This Agreement applies to:",
+      "v3": [
+        "Passengers booking...",
+        "Drivers providing...",
+        "All countries...",
+        "All versions..."
+      ]
+    },
+    "s3": {
+      "v1": "3. Nature of the Platform",
+      "v2": "GetTranzport.com is an intermediary marketplace. We:",
+      "v3": [
+        "Allow drivers...",
+        "Allow passengers...",
+        "Are not a transportation company.",
+        "Do not employ drivers.",
+        "Do not own vehicles.",
+        "Do not dictate pricing."
+      ],
+      "v4": "All transportation is provided independently by professional drivers."
+    },
+    "s4": {
+      "v1": "4. User Accounts and Eligibility",
+      "v2": "Users must:",
+      "v3": [
+        "Be at least 18...",
+        "Provide accurate...",
+        "Maintain valid email...",
+        "Agree to verification."
+      ],
+      "v4": "Drivers must additionally:",
+      "v5": ["Hold valid license.", "Provide documents.", "Meet insurance."]
+    },
+    "s5": {
+      "v1": "5. Passenger Responsibilities",
+      "v2": "Passengers agree to:",
+      "v3": [
+        "Provide accurate info.",
+        "Be on time.",
+        "Pay approved fares.",
+        "Conduct respectfully.",
+        "Avoid canceling."
+      ]
+    },
+    "s6": {
+      "v1": "6. Driver Responsibilities",
+      "v2": "Drivers agree to:",
+      "v3": [
+        "Provide safe transport.",
+        "Operate roadworthy vehicles.",
+        "Honor agreed fares.",
+        "Arrive on time.",
+        "Maintain communication.",
+        "Follow rules."
+      ]
+    },
+    "s7": {
+      "v1": "7. Booking and Fare Structure",
+      "v3": [
+        "Drivers set fares.",
+        "Passengers choose fares.",
+        "No interference.",
+        "Additional charges approval.",
+        "Platform payments."
+      ]
+    },
+    "s8": {
+      "v1": "8. Payment Terms",
+      "v2": "Payments may be processed by:",
+      "v3": ["Credit/debit.", "Mobile money.", "Local cash.", "Third-party."],
+      "v4": "Users agree that:",
+      "v5": [
+        "Local currency fees.",
+        "Refunds policy.",
+        "Service fee deduction."
+      ]
+    },
+    "s9": {
+      "v1": "9. Cancellation and Refunds",
+      "v2": "Cancellations governed by policy. Users agree:",
+      "v3": [
+        "Passenger fees.",
+        "Driver penalties.",
+        "No-show fees.",
+        "Refund timelines."
+      ]
+    },
+    "s10": {
+      "v1": "10. Prohibited Activities",
+      "v2": "Users must not:",
+      "v3": [
+        "Engage in fraud.",
+        "Illegal activities.",
+        "Harassment.",
+        "Manipulate fares.",
+        "Circumvent system."
+      ]
+    }
+  }
+}

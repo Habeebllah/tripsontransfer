@@ -1,0 +1,164 @@
+{
+  "s": {
+    "header": {
+      "v1": "GetTranzport.com – Global Privacy Policy",
+      "v2": "Last Updated: December 2025"
+    },
+    "sections": {
+      "s1": {
+        "v1": "1. Introduction",
+        "v2": "GetTranzport.com (“we”, “our”, “the Platform”) is a global long-distance transportation and ride-hiring marketplace. This Privacy Policy explains how we collect, use, share, store, and protect personal information for passengers, drivers, and users accessing our website, mobile applications, and support channels."
+      },
+      "s2": {
+        "v1": "2. Scope of Policy",
+        "v2": [
+          "Passengers booking or using the platform.",
+          "Drivers offering professional long-distance transportation.",
+          "Users accessing our website, mobile apps, or customer support.",
+          "All global regions where GetTranzport.com operates."
+        ]
+      },
+      "s3": {
+        "v1": "3. Information We Collect",
+        "v2": [
+          {
+            "v1": "A. Information Provided by Users",
+            "v2": [
+              "Full name",
+              "Email address",
+              "Phone number",
+              "Pickup and drop-off details",
+              "Travel dates and preferences",
+              "Payment details (via secure third-party processors)",
+              "Identification documents (drivers)",
+              "Vehicle and insurance information (drivers)"
+            ]
+          },
+          {
+            "v1": "B. Automatically Collected Data",
+            "v2": [
+              "Device type, OS, browser",
+              "IP address & geolocation (where allowed)",
+              "Usage analytics and app activity",
+              "Cookies and tracking technologies"
+            ]
+          },
+          {
+            "v1": "C. Driver-Specific Information",
+            "v2": [
+              "Driver’s license & government IDs",
+              "Background screening (where required)",
+              "Vehicle registration & inspection data",
+              "Driving experience and operational compliance"
+            ]
+          }
+        ]
+      },
+      "s4": {
+        "v1": "4. How We Use Personal Information",
+        "v2": [
+          "Enable ride bookings and service fulfillment",
+          "Match passengers with drivers",
+          "Verify identity and enhance safety",
+          "Process payments and earnings",
+          "Deliver notifications and communication",
+          "Improve performance and global operations",
+          "Comply with legal and regulatory requirements"
+        ]
+      },
+      "s5": {
+        "v1": "5. Legal Basis for Processing",
+        "v2": [
+          "User consent",
+          "Contractual necessity",
+          "Legitimate business interests",
+          "Compliance with global privacy laws"
+        ]
+      },
+      "s6": {
+        "v1": "6. Sharing and Disclosure",
+        "v2": "We share data only with:",
+        "v3": [
+          "Matched drivers and passengers",
+          "Payment processors",
+          "Customer support teams",
+          "Verified global partners",
+          "Law enforcement (when required)"
+        ],
+        "v4": "We do not sell personal data."
+      },
+      "s7": {
+        "v1": "7. International Data Transfers",
+        "v2": "Data may be transferred globally with safeguards including:",
+        "v3": [
+          "Standard Contractual Clauses (SCCs)",
+          "Encrypted transfer protocols",
+          "Compliance with GDPR, CCPA, NDPR, PIPEDA, and more"
+        ]
+      },
+      "s8": {
+        "v1": "8. Data Security",
+        "v2": [
+          "Encryption of sensitive data",
+          "Secure cloud infrastructure",
+          "Multi-layer authentication",
+          "Security audits and monitoring"
+        ]
+      },
+      "s9": {
+        "v1": "9. Data Retention",
+        "v2": "We retain data for:",
+        "v3": [
+          "Account lifetime",
+          "Fraud prevention",
+          "Legal and regulatory compliance"
+        ],
+        "v4": "Users may request deletion where permitted by law."
+      },
+      "s10": {
+        "v1": "10. User Rights",
+        "v2": [
+          "Request access to personal data",
+          "Request correction of inaccurate data",
+          "Request deletion",
+          "Withdraw consent",
+          "Request data portability",
+          "Object to certain processing"
+        ],
+        "v3": "Email: privacy@GetTranzport.com"
+      },
+      "s11": {
+        "v1": "11. Cookies and Tracking",
+        "v2": "We use cookies to enhance performance, store preferences, and analyze usage. Users may manage cookie preferences through browser settings."
+      },
+      "s12": {
+        "v1": "12. Driver Privacy Protection",
+        "v2": [
+          "Only necessary data is shared with passengers",
+          "Driver documents remain encrypted and confidential",
+          "Earnings and pricing preferences stay private"
+        ]
+      },
+      "s13": {
+        "v1": "13. Children’s Privacy",
+        "v2": "GetTranzport.com is not intended for users under 18. We do not knowingly collect children’s personal data."
+      },
+      "s14": {
+        "v1": "14. Third-Party Links",
+        "v2": "External links are not controlled by us. We recommend reviewing third-party privacy policies separately."
+      },
+      "s15": {
+        "v1": "15. Updates to This Policy",
+        "v2": "We may update this Privacy Policy to reflect changes in regulations, technology, or platform features. Users will be notified of major updates."
+      },
+      "s16": {
+        "v1": "16. Contact Us",
+        "v2": [
+          "Email: privacy@GetTranzport.com",
+          "Website: www.GetTranzport.com",
+          "Headquarters: Winnipeg, MB, Canada"
+        ]
+      }
+    }
+  }
+}

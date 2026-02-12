@@ -38,10 +38,7 @@ export default async function page({ params }: PageParams) {
   return (
     <main className="py-16 md:py-20">
       <div className="col-center container gap-6 md:gap-8">
-        <div className="flex-start gap-2 w-full">
-          <BackButton />
-          <span className="text-sm md:text-base font-medium">Go back</span>
-        </div>
+        <BackButton showTitle={true} />
         <div className="col-center gap-2 text-center">
           <h1 className="text-4xl font-bold md:text-5xl">{article.title}</h1>
           <p className="text-Grey-600 text-base font-normal md:text-lg">

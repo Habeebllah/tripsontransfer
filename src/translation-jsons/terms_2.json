@@ -1,0 +1,106 @@
+{
+  "s": {
+    "s12": {
+      "v1": "12. Ratings and Reviews",
+      "v2": "Users may leave ratings and feedback. These must:",
+      "v3": [
+        "Be honest, respectful, and relevant.",
+        "Not contain offensive or discriminatory language."
+      ],
+      "v4": "The Platform may remove inappropriate reviews."
+    },
+    "s13": {
+      "v1": "13. Data Privacy",
+      "v2": "User data is governed by:",
+      "v3": [
+        "The Global Privacy Policy.",
+        "The Driver Data Privacy Agreement."
+      ],
+      "v4": "Users agree that:",
+      "v5": [
+        "Data may be processed internationally.",
+        "Data may be shared with third parties for operational purposes.",
+        "Personal data is protected according to global laws (GDPR, CCPA, NDPR, PIPEDA)."
+      ]
+    },
+    "s14": {
+      "v1": "14. Platform Availability",
+      "v2": "GetTranzport.com:",
+      "v3": [
+        "Does not guarantee uninterrupted platform access.",
+        "May conduct maintenance without notice.",
+        "Is not responsible for delays due to weather, traffic, or technical failures."
+      ]
+    },
+    "s15": {
+      "v1": "15. Dispute Resolution",
+      "v2": "Disputes must be submitted to:",
+      "v3": "Email: support@GetTranzport.com",
+      "v4": "The Platform will:",
+      "v5": [
+        "Review cases fairly.",
+        "Request evidence where necessary.",
+        "Respond within 1 to 5 business days."
+      ]
+    },
+    "s16": {
+      "v1": "16. Account Suspension or Termination",
+      "v2": "Accounts may be suspended or terminated for:",
+      "v3": [
+        "Violation of Terms",
+        "Fraud or illegal activity",
+        "Safety risks",
+        "Excessive cancellations",
+        "Abuse of the system"
+      ],
+      "v4": "Users may request review of suspension decisions."
+    },
+    "s17": {
+      "v1": "17. Limitation of Liability",
+      "v2": "To the extent permitted by law:",
+      "v3": [
+        "GetTranzport.com is not liable for actions of drivers or passengers.",
+        "We are not responsible for accidents, injuries, delays, losses, or damages.",
+        "Our responsibility is limited to platform facilitation."
+      ]
+    },
+    "s18": {
+      "v1": "18. Indemnification",
+      "v2": "Users agree to indemnify GetTranzport.com against claims arising from:",
+      "v3": [
+        "Misuse of the Platform",
+        "Violations of laws or Terms",
+        "Damages caused to other users"
+      ]
+    },
+    "s19": {
+      "v1": "19. International Usage",
+      "v2": "Because GetTranzport operates globally:",
+      "v3": [
+        "Local laws may apply depending on your location.",
+        "Users are responsible for knowing regional regulations."
+      ]
+    },
+    "s20": {
+      "v1": "20. Amendments",
+      "v2": "These Terms may be updated periodically. Continued use of the Platform constitutes acceptance of updated Terms."
+    },
+    "s21": {
+      "v1": "21. Governing Law",
+      "v2": "These Terms are governed by:",
+      "v3": [
+        "The local laws of the user’s jurisdiction",
+        "International commercial standards"
+      ]
+    },
+    "s22": {
+      "v1": "22. Contact Information",
+      "v3": [
+        "Email: support@GetTranzport.com",
+        "Website: www.GetTranzport.com",
+        "Global Headquarters: Winnipeg MB, Canada"
+      ],
+      "v4": "GetTranzport.com – Fair, Transparent, Worldwide Transportation Marketplace."
+    }
+  }
+}

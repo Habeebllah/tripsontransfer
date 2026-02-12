@@ -1,0 +1,126 @@
+{
+  "s": {
+    "header": {
+      "v1": "GetTranzport.com – Global Terms and Conditions.",
+      "v2": "Last Updated: December 2025"
+    },
+    "s1": {
+      "v1": "1. Introduction",
+      "v2": "These Terms and Conditions (“Terms”) govern the use of the GetTranzport.com platform (“GetTranzport”, “we”, “our”, “the Platform”). By accessing or using our website, mobile application, or associated services, users (“you”, “passengers”, “drivers”) agree to these Terms."
+    },
+    "s2": {
+      "v1": "2. Nature of the Platform",
+      "v2": "GetTranzport.com is a global ride-hiring marketplace. We:",
+      "v3": [
+        "Connect passengers with professional drivers.",
+        "Allow drivers to set their own fares.",
+        "Are not a transportation company.",
+        "Do not employ drivers.",
+        "Do not own or manage vehicles."
+      ],
+      "v4": "All transportation services are provided by independent drivers."
+    },
+    "s3": {
+      "v1": "3. Eligibility",
+      "v2": "Users must:",
+      "v3": [
+        "Be at least 18 years old.",
+        "Provide accurate registration details.",
+        "Maintain a valid email and phone number."
+      ],
+      "v4": "Drivers must also:",
+      "v5": [
+        "Hold valid licensing and comply with regional transport laws.",
+        "Provide complete and accurate vehicle documents.",
+        "Maintain active insurance coverage."
+      ]
+    },
+    "s4": {
+      "v1": "4. User Accounts",
+      "v2": "Users agree to:",
+      "v3": [
+        "Maintain only one account.",
+        "Provide truthful and updated information.",
+        "Keep login credentials confidential.",
+        "Accept responsibility for all actions under their account."
+      ]
+    },
+    "s5": {
+      "v1": "5. Passenger Responsibilities",
+      "v2": "Passengers agree to:",
+      "v3": [
+        "Provide accurate pickup and destination details.",
+        "Be ready at the pickup location on time.",
+        "Pay the full approved fare and additional service fees when applicable.",
+        "Behave respectfully and lawfully.",
+        "Avoid unnecessary cancellations or no-shows."
+      ]
+    },
+    "s6": {
+      "v1": "6. Driver Responsibilities",
+      "v2": "Drivers agree to:",
+      "v3": [
+        "Provide safe, lawful, and professional transportation.",
+        "Maintain clean and roadworthy vehicles.",
+        "Honor approved fares and avoid price manipulation.",
+        "Communicate clearly with passengers.",
+        "Comply with all safety and licensing requirements."
+      ]
+    },
+    "s7": {
+      "v1": "7. Fare Structure",
+      "v3": [
+        "Drivers independently set their fare prices for each trip.",
+        "Passengers choose from multiple driver offers.",
+        "The Platform does not control or influence fare pricing.",
+        "Additional charges (wait time, extra stops) must be clearly shown and approved."
+      ]
+    },
+    "s8": {
+      "v1": "8. Payments",
+      "v2": "Payments may be processed through:",
+      "v3": [
+        "Credit or debit cards",
+        "Mobile money",
+        "Local currency cash (where permitted)",
+        "Authorized third-party processors"
+      ],
+      "v4": "Users agree that:",
+      "v5": [
+        "The Platform may collect service fees (booking fees).",
+        "Refunds follow the Cancellation Policy.",
+        "Payment disputes must be reported promptly."
+      ]
+    },
+    "s9": {
+      "v1": "9. Cancellation and Refunds",
+      "v2": "Cancellations are governed by the official GetTranzport Cancellation Policy. Users accept that:",
+      "v3": [
+        "Fees may apply depending on timing and circumstances.",
+        "Refunds are issued only according to established rules.",
+        "No-shows may result in penalties."
+      ]
+    },
+    "s10": {
+      "v1": "10. Prohibited Activities",
+      "v2": "Users must not:",
+      "v3": [
+        "Engage in fraudulent behavior.",
+        "Misuse identity or documents.",
+        "Harass, threaten, or abuse others.",
+        "Attempt off-platform transactions.",
+        "Tamper with ratings or pricing."
+      ]
+    },
+    "s11": {
+      "v1": "11. Safety and Conduct",
+      "v2": "Users must:",
+      "v3": [
+        "Follow all road, traffic, and safety regulations.",
+        "Report unsafe behavior immediately.",
+        "Not use the Platform under the influence of drugs or alcohol.",
+        "Comply with lawful instructions of authorities."
+      ]
+    }
+  }
+}

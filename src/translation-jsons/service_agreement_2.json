@@ -1,0 +1,82 @@
+{
+  "s": {
+    "s11": {
+      "v1": "11. Ratings and Feedback",
+      "v2": "Feedback must:",
+      "v3": ["Be honest.", "Not be abusive.", "Not be manipulative."],
+      "v4": "Platform may remove ratings."
+    },
+    "s12": {
+      "v1": "12. Data Privacy and Protection",
+      "v2": "Governed by Global Privacy Policy, Driver Agreement, and GDPR/CCPA.",
+      "v4": "Users agree:",
+      "v5": ["Data processed for safety/booking.", "International transfers."]
+    },
+    "s13": {
+      "v1": "13. Platform Safety",
+      "v2": "Safety compliance:",
+      "v3": [
+        "Unsafe behavior suspension.",
+        "Report accidents.",
+        "Road safety rules."
+      ]
+    },
+    "s14": {
+      "v1": "14. Service Limitations",
+      "v2": "GetTranzport.com:",
+      "v3": [
+        "No availability guarantee.",
+        "Not responsible for delays/traffic.",
+        "No uninterrupted access.",
+        "Maintenance notice."
+      ]
+    },
+    "s15": {
+      "v1": "15. Dispute Resolution",
+      "v2": "Support: support@GetTranzport.com",
+      "v4": "The Platform will:",
+      "v5": ["Review fairly.", "Request evidence.", "Respond 1-5 days."],
+      "v6": "Legal escalation if required."
+    },
+    "s16": {
+      "v1": "16. Suspension or Termination",
+      "v2": "Suspension for:",
+      "v3": [
+        "Policy violation.",
+        "Fraud.",
+        "Unsafe conduct.",
+        "Cancellations.",
+        "System abuse."
+      ],
+      "v4": "Users may request review."
+    },
+    "s17": {
+      "v1": "17. Limitation of Liability",
+      "v2": "To fullest extent of law:",
+      "v3": [
+        "No liability for driver actions.",
+        "No responsibility for accidents/loss.",
+        "Marketplace facilitation role."
+      ]
+    },
+    "s18": {
+      "v1": "18. Amendments",
+      "v2": "Policy updates periodically. Continued use indicates acceptance."
+    },
+    "s19": {
+      "v1": "19. Governing Law",
+      "v2": "Governed by:",
+      "v3": ["User residence jurisdiction.", "International commercial laws."]
+    },
+    "s20": {
+      "v1": "20. Contact Information",
+      "v2": "Support inquiries:",
+      "v3": [
+        "Email: support@GetTranzport.com",
+        "Web: GetTranzport.com",
+        "HQ: Winnipeg, Canada"
+      ],
+      "v4": "Connecting the World Through Fair, Transparent Travel."
+    }
+  }
+}
