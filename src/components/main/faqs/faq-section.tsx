@@ -5,7 +5,7 @@ import { ChevronDown } from "lucide-react";
 import { useState } from "react";
 
 type FaqSectionType = {
-  data: { title: string; content: string }[];
+  data: { t: string; d: string }[];
 };
 
 export default function FaqSection({ data }: FaqSectionType) {
@@ -34,7 +34,7 @@ export default function FaqSection({ data }: FaqSectionType) {
                 openFaq === idx ? "text-Aqua-300" : "text-Grey-900",
               )}
             >
-              {question.title}
+              {question.t}
             </h4>
             <div className="flex-center size-10 rounded-full border border-[#E7E8EA]">
               <ChevronDown
@@ -47,9 +47,9 @@ export default function FaqSection({ data }: FaqSectionType) {
           <p
             className={cn(
               "text-Grey-700 w-full overflow-hidden rounded-xl text-sm font-medium transition-all duration-300 md:text-base lg:font-medium",
-              openFaq === idx ? "max-h-[1000px] py-3" : "max-h-0",
+              openFaq === idx ? "max-h-250 py-3" : "max-h-0",
             )}
-            dangerouslySetInnerHTML={{ __html: question.content }}
+            dangerouslySetInnerHTML={{ __html: question.d }}
           />
         </button>
       ))}

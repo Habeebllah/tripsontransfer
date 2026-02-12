@@ -184,6 +184,335 @@
       }
     }
   },
+  "driver_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Driver Web & Mobile Apps",
+        "subtitle": "Detailed operational tutorial — button-to-button guide for drivers."
+      },
+      "nav": {
+        "title": "Contents",
+        "module_label": "Module"
+      },
+      "m1": {
+        "title": "Module 1: Login & Account Access",
+        "description": "GetTranzport uses a single authentication flow for both new driver sign-up and existing driver login. The same login/OTP screens apply to each.",
+        "methods_title": "Login methods",
+        "methods": [
+          "Continue with Google Account",
+          "Continue with Email Address",
+          "Continue with Phone Number"
+        ],
+        "steps_title": "Steps",
+        "steps": [
+          "Open the GetTranzport Driver Web App or Mobile App",
+          "Select one login method (Google, Email, or Phone)",
+          "Enter the required credential",
+          "Click Request Login Code",
+          "Enter the 6-digit OTP sent to you",
+          "Click Verify"
+        ],
+        "system_behavior": {
+          "title": "System behaviour",
+          "items": [
+            "If the credential is new → a driver account is automatically created",
+            "If the credential already exists → you are logged into the existing account",
+            "No password is created or stored"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_2": {
+    "s": {
+      "m2": {
+        "title": "Modúl 2: Baile Tiomána – Iarratais & Tairiscintí",
+        "description": "Tá Baile Tiomána eagraithe de réir táblaí agus scagairí cineál turas: Turas/Km, Turas/Uair, agus Seachadadh/Kg.",
+        "tabs_title": "Táblaí",
+        "tabs": {
+          "new_requests": "Iarratais Nua — Gach iarratas ar thuras nó seachadadh a thagann ó shuíomhanna piocadh laistigh de do raon geografach",
+          "my_offers": "Mo Thairiscintí — Gach iarratas ar thuras ina bhfuil praghas fare curtha isteach agat cheana; ag fanacht le rogha an paisinéara"
+        },
+        "actions_title": "Iarratais Nua – do gníomhartha",
+        "actions": [
+          "Athbhreithniú a dhéanamh ar shonraí an iarratais",
+          "Cliceáil ar Praghas Tairiscint",
+          "Cuir isteach an méid fare",
+          "Cuir tairiscint isteach"
+        ],
+        "footer_note": "Tar éis duit a chur isteach, bogann an iarratas ó Iarratais Nua go Mo Thairiscintí."
+      },
+      "m3": {
+        "title": "Modúl 3: Saolré Turas",
+        "scheduled": {
+          "title": "Turais Sceidealta",
+          "items": [
+            "Roghnaíonn an paisinéar tiománaí agus críochnaíonn sé an íocaíocht",
+            "Bogann an turas ó Mo Thairiscintí go Turais Sceidealta",
+            "Tá an tiománaí agus an paisinéar ceangailte trí gcall agus comhrá laistigh den aip (saor)"
+          ]
+        },
+        "confirmed": {
+          "title": "Turais Deimhnithe",
+          "description": "Deimhnítear an turas láithreach tar éis íocaíochta. Modhanna íocaíochta: Stripe (cárta) nó PayPal (logáil isteach cuntais PayPal)."
+        },
+        "in_progress": {
+          "title": "I gCéim na hObair",
+          "description": "Nuair a thosaíonn tú ag tiomáint an paisinéara chuig an gceann scríbe a cuireadh in áirithe, athraíonn stádas an turais go I gCéim na hObair."
+        },
+        "completed": {
+          "title": "Turais Críochnaithe",
+          "description": "Bogann turas go Turais Críochnaithe nuair a shroicheann an paisinéar an ceannt scríbe a cuireadh in áirithe, nó nuair a cealaítear an turas roimh an dáta/am sceidealta. Tá Turais Críochnaithe mar thaifead agus rianú freisin."
+        }
+      },
+      "m4": {
+        "title": "Modúl 4: Cumarsáid",
+        "description": "Tosaíonn cumarsáid ach amháin tar éis íocaíochta an paisinéara.",
+        "methods": {
+          "call": "Gcall laistigh den aip — Gcall guth laistigh den aip",
+          "chat": "Comhrá laistigh den aip — Teachtaireacht téacs laistigh den aip"
+        },
+        "rules": {
+          "title": "Rialacha",
+          "items": [
+            "Tá cumarsáid saor in aisce",
+            "Ní gá nó moltar uimhreacha gutháin pearsanta"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_3": {
+    "s": {
+      "m5": {
+        "title": "Modúl 5: Tuairisceáin & Íocaíochtaí",
+        "earnings": {
+          "title": "Tuairisceáin",
+          "description": "Tuilleann tú 70.01% den phraghas fare atá luaite in aghaidh an turais. Coimeádann GetTranzport 29.99% le haghaidh costais chothabhála agus oibríochta."
+        },
+        "pending": {
+          "title": "Tuairisceáin atá ag fanacht",
+          "description": "Tuairisceáin atá carntha ach nach bhfuil íoctha go fóill. Íoctar iad le linn na timthriall íocaíochta seachtainiúil."
+        },
+        "payout_methods": {
+          "title": "Modhanna íocaíochta",
+          "items": [
+            "Cuntas PayPal",
+            "Cuntas Payoneer"
+          ]
+        },
+        "history": {
+          "title": "Stair",
+          "description": "Taispeánann dátaí íocaíochta, suimeanna íoctha, agus an modh íocaíochta a úsáidtear."
+        }
+      },
+      "m6": {
+        "title": "Modúl 6: Conradh Feithicle & Seirbhís",
+        "vehicles": {
+          "title": "Feithiclí",
+          "description": "Féadfaidh tiománaithe nó iompróirí níos mó ná feithicil amháin a chlárú. Íomhánna feithicle riachtanacha:",
+          "images": [
+            "Radharc tosaigh (clárán le feiceáil)",
+            "Radharc cúil (clárán le feiceáil)",
+            "Radharc ar chlé",
+            "Radharc ar dheis"
+          ],
+          "footer": "Ní bheidh íomhánna doiléire nó doiléire a fhíorú."
+        },
+        "capacity": {
+          "title": "Deilbhíní cumas",
+          "description": "Léiríonn siad an cumas suíocháin nó luchtaithe atá ann. Roghnaigh ach cumais réalaíocha (m.sh. ní féidir feithicil 4-paisinéara a roghnú mar Minibus nó Bus)."
+        },
+        "type_toggles": {
+          "title": "Lasáin cineál feithicle",
+          "description": "Léiríonn na laisíní seo an chatagóir seirbhíse a fhéadfaidh tú a thairiscint. Cineálacha atá ar fáil:",
+          "list": "Eacnamaíocht • Compord • Préimh VIP • Gnó • SUV • Van • Minibus • Bus • Seachadadh",
+          "on": "Las ON → Faigheann tú iarratais don chineál feithicle sin.",
+          "off": "Las OFF → Níl iarratais ann don chineál feithicle sin."
+        }
+      },
+      "m7": {
+        "title": "Modúl 7: Doiciméid & Fíorú",
+        "items": [
+          "Uaslódáil na doiciméid riachtanacha go léir; ní ghlactar le doiciméid doiléire nó doiléire.",
+          "Céim fhíoraithe ciallaíonn go bhfuil na doiciméid athbhreithnithe agus ceadaithe ag foireann tacaíochta GetTranzport."
+        ]
+      },
+      "m8": {
+        "title": "Modúl 8: Loighic Limistéar Tógála",
+        "description": "Tugann tíortha agus cúigeanna/stáit tosaíochta tógála an raon geografach do do gníomhaíocht.",
+        "example": "Sampla: Má roghnaíonn tú Ceanada + Ontario, faigheann tú iarratais laistigh de Ontario amháin."
+      }
+    }
+  },
+  "driver_manual_part_4": {
+    "s": {
+      "m9": {
+        "title": "Modúl 9: Rialú Fógraí",
+        "description": "Coinnigh gach comhla fógra ar ON i gcónaí.",
+        "items": [
+          "ON → Faigheann tú fógraí ar an turas i bhfíor-am",
+          "OFF → D'fhéadfadh go gcaillfeá iarratais agus nuashonruithe ar thurais"
+        ]
+      },
+      "m10": {
+        "title": "Modúl 10: Athbhreithnithe & Feidhmíocht",
+        "items": {
+          "reviews": "Athbhreithnithe — Aiseolas paisinéirí ar iompar agus dearcadh tiomána",
+          "ratings": "Rátálacha — Áireamh ó rátálacha réalta; tionchar acu ar do infhaighteacht, muinín, agus deiseanna turais"
+        }
+      },
+      "m11": {
+        "title": "Modúl 11: Bainistíocht Iompair / Flít",
+        "items": {
+          "carrier": "Iompair — Duine nó eintiteas dlíthiúil a bhainistíonn tiománaithe il (úinéir aonair, comhoibriú, nó comhlacht comhlíonta)",
+          "driver": "Tiománaí — Duine le feithicil ceadaithe agus doiciméid fíoraithe",
+          "drivers_under_me": "Tiománaithe faoi mo bhainistíocht — Cuireann sé i bhfeidhm nuair a bhainistear tiománaithe eile faoi chuntas amháin"
+        }
+      },
+      "m12": {
+        "title": "Modúl 12: Eolas Pearsanta & Socruithe",
+        "items": {
+          "profile": "Cothabháil próifíle — Is féidir eolas pearsanta agus corparáideach a nuashonrú; tá gach sonraí agus doiciméid criptithe go sábháilte",
+          "other": "Socruithe eile — Logáil amach, taispeáint leagan an aip"
+        }
+      },
+      "footer": {
+        "text": "Deireadh an Treorach Tiomána. Chun tacaíochta, tabhair cuairt ar",
+        "link_text": "Tacaíocht GetTranzport"
+      }
+    }
+  },
+  "faq": {
+    "faq_0": {
+      "s": {
+        "tag": "Ceisteanna Coitianta",
+        "t": "Ceisteanna a Chuirtear Go Minic",
+        "tabs": [
+          {
+            "label": "Ginearálta",
+            "key": "general",
+            "items": [
+              {
+                "t": "Cad é GetTranzport.com?",
+                "d": "Is ardán domhanda é GetTranzport.com chun tiomáint fada a chur in áirithe, áit a gcuireann tiománaithe gairmiúla a bpraghsanna féin ar fáil, agus roghnaíonn paisinéirí an rogha is fearr go tapa i margadh trédhearcach."
+              },
+              {
+                "t": "Conas a oibríonn an t-ardán?",
+                "d": "Cuireann tiománaithe praghsanna éagsúla ar fáil, comhoibríonn paisinéirí le roghanna, roghnaíonn an tairiscint is fearr, agus deimhníonn a dturas—tapa, cothrom, agus trédhearcach."
+              },
+              {
+                "t": "An bhfuil GetTranzport.com ar fáil ar fud an domhain?",
+                "d": "Tá. Oibríonn an t-ardán i ngach cathair agus tír, tacaíonn sé le teangacha éagsúla, agus glacann sé le gach airgeadra."
+              },
+              {
+                "t": "Conas a chuireann mé turas in áirithe?",
+                "d": "Cuir isteach do phointe piocadh agus do dhíreach, athbhreithnigh na praghsanna a chuir tiománaithe ar fáil, roghnaigh an tairiscint is fearr, agus deimhní do leabhar."
+              },
+              {
+                "t": "Cén cineál turas a thacaíonn an t-ardán?",
+                "d": "Speisialtóireacht an t-ardán i dturais fhada, idirchathrach, tras-stáit, agus tras-teorann."
+              }
+            ]
+          },
+          {
+            "label": "Phearsanta",
+            "key": "personal",
+            "items": [
+              {
+                "t": "An féidir liom mo thiománaí is fearr a roghnú?",
+                "d": "Is féidir. Is féidir leat praghsanna tiománaithe éagsúla a chur i gcomparáid agus do thiománaí is fearr a roghnú bunaithe ar chostas, compord, rátáil, nó infhaighteacht."
+              },
+              {
+                "t": "Cad é an t-eolas pearsanta atá riachtanach?",
+                "d": "Ní mór ach sonraí bunúsacha cosúil le do ainm, do phointe piocadh, do dhíreach, agus eolas teagmhála gníomhach."
+              },
+              {
+                "t": "An bhfuil mo shonraí pearsanta cosanta?",
+                "d": "Ar ndóigh. Déantar gach eolas úsáideora a shíniú agus a láimhseáil de réir caighdeánacha cosanta sonraí idirnáisiúnta."
+              },
+              {
+                "t": "An féidir liom turas a chuir in áirithe?",
+                "d": "Is féidir. Tá cead le haghaidh cealuithe bunaithe ar ár bpolasaí cealaithe oifigiúil, a mhíníonn rialacha aisíocaíochta ag brath ar an am agus ar stádas an turais."
+              },
+              {
+                "t": "An féidir liom leabhar a dhéanamh do dhuine eile?",
+                "d": "Is féidir. Is féidir leat turais fhada a chur in áirithe do bhaill teaghlaigh, cairde, nó cliant trína sonraí cruinn a sholáthar."
+              }
+            ]
+          },
+          {
+            "label": "Gnó",
+            "key": "business",
+            "items": [
+              {
+                "t": "An dtacaíonn GetTranzport.com le turas corparáideach nó gnó?",
+                "d": "Is féidir. Is féidir le comhlachtaí turais fhada a chur in áirithe do fhostaithe, feidhmeannaigh, nó cliant le praghsanna soiléire roimh ré."
+              },
+              {
+                "t": "An féidir le gnóthaí turais amach anseo a sceidealú?",
+                "d": "Is féidir. Is féidir le heagraíochtaí turais fhada, aistrithe aerfoirt, nó riachtanais taistil athchúrsáilte a sceidealú roimh ré."
+              },
+              {
+                "t": "Conas a chabhraíonn praghsáil trédhearcach le gnóthaí?",
+                "d": "Is féidir le gnóthaí praghsanna tiománaithe éagsúla a chur i gcomparáid go tapa, rud a chabhraíonn leo a mbuiséid taistil a bhainistiú níos éifeachtaí."
+              },
+              {
+                "t": "An bhfuil rogha do chuntais ghnó?",
+                "d": "Cuirfidh portál gnó ar chumas comhlachtaí a leabhair a bhainistiú, turais a rianú, agus taistil a eagrú do go leor ball foirne."
+              },
+              {
+                "t": "An bhfaigheann gnóthaí seiceanna nó faidhbeanna?",
+                "d": "Is féidir. Déantar faidhbeanna digiteacha agus seiceanna a ghiniúint go huathoibríoch do gach turas críochnaithe."
+              }
+            ]
+          },
+          {
+            "label": "Tiománaithe & Polasaí Praghsála",
+            "key": "drivers-pricing-policy",
+            "items": [
+              {
+                "t": "Conas a shíníonn tiománaithe suas ar GetTranzport.com?",
+                "d": "Is féidir le tiománaithe clárú trí na doiciméid riachtanacha, eolas ar fheithiclí, aitheantas, agus cruthúnas ar chumas a oibriú turais fhada a chur isteach."
+              },
+              {
+                "t": "Cé a shocraíonn na praghsanna?",
+                "d": "Socraíonn tiománaithe a bpraghsanna turais féin. Cruthaíonn sé margadh tiomáint atá tiomáinte ag an earnáil phríobháideach áit a roghnaíonn paisinéirí ó thairiscintí a chuir tiománaithe ar fáil."
+              },
+              {
+                "t": "Conas a chinntíonn an t-ardán cothrom na praghsanna?",
+                "d": "Feiceann paisinéirí na praghsanna tiománaithe go léir go tapa sula gcuirtear an leabhar, ag cinntiú oscailteachta, comhoibrithe, agus cinneadh trédhearcach."
+              },
+              {
+                "t": "Cad iad na doiciméid a theastaíonn ó thiománaithe chun páirt a ghlacadh?",
+                "d": "Ní mór do thiománaithe na rudaí seo a sholáthar: Ceadúnas tiomána bailí, Páipéir feithicle, Cruthúnas árachais, Aitheantas náisiúnta, Grianghraf tiománaí, Grianghraf feithicle, Litir údaraithe más é an tiománaí difriúil ón úinéir feithicle, Aitheantas náisiúnta an úinéara (más infheidhme)."
+              },
+              {
+                "t": "An íocann tiománaithe coimisiúin?",
+                "d": "Is féidir. Gearrtar táille bheag seirbhíse margadh ar gach turas críochnaithe chun tacú le hoibríochtaí an ardáin."
+              },
+              {
+                "t": "An féidir le tiománaithe turais a chealú?",
+                "d": "Is féidir, ach amháin ar chúiseanna bailí mar fhadhbanna feithicle, éigeandála, sonraí paisinéirí míchearta, nó imní sábháilteachta. D'fhéadfadh pionóis a bheith i gceist le cealuithe minicí."
+              },
+              {
+                "t": "Cé chomh tapa a fhaigheann tiománaithe a n-airgead?",
+                "d": "Déantar íocaíochtaí a phróiseáil go sábháilte agus a aistriú chuig modh íocaíochta is fearr le tiománaí bunaithe ar pholasaí íocaíochta a thíre."
+              },
+              {
+                "t": "An ceadaítear athruithe praghsanna?",
+                "d": "Is féidir le tiománaithe a bpraghsanna turais a choigeartú ag am ar bith sula roghnaíonn an paisinéir tairiscint. Nuair a ghlactar leis, bíonn an praghas deiridh."
+              }
+            ]
+          }
+        ],
+        "footer": {
+          "t": "Teastaíonn tuilleadh cúnamh uait?",
+          "link": "déan teagmháil linn"
+        }
+      }
+    }
+  },
   "footer": {
     "s": {
       "0": {
@@ -542,6 +871,191 @@
       }
     }
   },
+  "passenger_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Passenger Web & Mobile Apps",
+        "subtitle": "Detailed operational tutorial — button-to-button guide for passengers."
+      },
+      "nav": {
+        "title": "Contents",
+        "module_label": "Module"
+      },
+      "m1": {
+        "title": "Module 1: Login & Account Access",
+        "description": "GetTranzport uses a single authentication flow for both new passenger sign-up and existing passenger login. The same login/OTP screens apply to each.",
+        "methods_title": "Login methods",
+        "methods": [
+          "Continue with Google Account",
+          "Continue with Email Address",
+          "Continue with Phone Number"
+        ],
+        "steps_title": "Steps",
+        "steps": [
+          "Open the GetTranzport Web App or Mobile App",
+          "Select one login method (Google, Email, or Phone)",
+          "Enter the required credential",
+          "Click Request Login Code",
+          "Enter the 6-digit OTP sent to you",
+          "Click Verify"
+        ],
+        "system_behavior": {
+          "title": "System behaviour",
+          "items": [
+            "If the credential is new → a passenger account is automatically created",
+            "If the credential already exists → you are logged into the existing account",
+            "No password is created or stored"
+          ]
+        }
+      },
+      "m2": {
+        "title": "Module 2: Create a Ride or Delivery Request",
+        "types_title": "Ride types available",
+        "types": [
+          "Ride / Km (distance-based rides)",
+          "Ride / Hr (hourly rides)",
+          "Delivery / Kg (parcel delivery)"
+        ],
+        "actions_title": "Your actions",
+        "actions": [
+          "Select ride type (Ride/Km, Ride/Hr, or Delivery/Kg)",
+          "Enter pickup location",
+          "Enter drop-off location",
+          "Select pickup date and time",
+          "Select number of passengers or parcel weight",
+          "Select preferred vehicle type (if applicable)",
+          "Submit ride or delivery request"
+        ],
+        "next_steps": {
+          "title": "What happens next",
+          "text": "Your request is broadcast to drivers whose pickup area matches the request location, vehicle type matches the request, and availability is active."
+        }
+      }
+    }
+  },
+  "passenger_manual_part_2": {
+    "s": {
+      "m3": {
+        "title": "Modúl 3: Tairiscintí Tiomána & Rogha",
+        "description": "Tar éis duit iarratas a chur isteach, d'fhéadfadh tiománaithe éagsúla tairiscintí táille a chur isteach. Taispeánann gach tairiscint ainm an tiománaí, sonraí an ghluaisteáin, cineál an ghluaisteáin, agus an praghas tairiscintí.",
+        "actions_title": "Do gníomhartha",
+        "actions": [
+          "Athbhreithniú a dhéanamh ar gach tairiscint tiomána go cúramach",
+          "Comparáid a dhéanamh ar phraghas, cineál an ghluaisteáin, agus próifíl an tiománaí",
+          "Roghnaigh tiománaí ar leith"
+        ],
+        "next_steps": {
+          "title": "Cad a tharlaíonn ina dhiaidh sin",
+          "text": "Téann an tiománaí roghnaithe isteach i gCeann scríbe Sceidealaithe. Dúnfar tairiscintí tiomána eile go huathoibríoch."
+        }
+      },
+      "m4": {
+        "title": "Modúl 4: Íocaíocht & Deimhniú Turas",
+        "methods_title": "Modhanna íocaíochta",
+        "methods": [
+          "Stripe (íocaíocht cárta)",
+          "PayPal (logáil isteach i gcuntas PayPal)"
+        ],
+        "actions_title": "Do gníomhartha",
+        "actions": [
+          "Deimhnigh an tiománaí roghnaithe",
+          "Lean ar aghaidh chuig íocaíocht",
+          "Críochnaigh íocaíocht ag baint úsáide as Stripe nó PayPal"
+        ],
+        "after_payment": {
+          "title": "Tar éis íocaíochta",
+          "items": [
+            "Deimhniú íocaíochta a deimhníonn an turas go huathoibríoch agus a ghlasann sonraí an turais",
+            "Glao agus comhoibriú in-app a gníomhachtú",
+            "Stádas an turais a bheith deimhnithe láithreach tar éis íocaíochta rathúil"
+          ]
+        }
+      },
+      "m5": {
+        "title": "Modúl 5: Cumarsáid leis an Tiománaí",
+        "channels_title": "Canálacha",
+        "channels": [
+          "Glao in-app",
+          "Comhoibriú in-app"
+        ],
+        "rules_title": "Rialacha",
+        "rules": [
+          "Téann cumarsáid ar fáil ach amháin tar éis íocaíochta",
+          "Tá gach glao agus comhoibriú saor in aisce, sábháilte, agus logáilte le haghaidh sábháilteachta agus tacaíochta"
+        ],
+        "best_practice": {
+          "title": "Cleachtas is Fearr",
+          "text": "Úsáid comhoibriú le haghaidh deimhniú piocadh; úsáid glao le haghaidh comhoibriú práinneach."
+        }
+      },
+      "m6": {
+        "title": "Modúl 6: Saolré Turas (Radharc Paisinéara)",
+        "items": {
+          "scheduled": {
+            "title": "Turas Sceidealaithe",
+            "text": "Turas á chur in áirithe agus á dheimhniú; ag fanacht le ham piocadh."
+          },
+          "in_progress": {
+            "title": "I gCéim",
+            "text": "Athraíonn stádas an turais go gCéim nuair a thosaíonn an tiománaí an turas. Is féidir leat dul i ngleic le dul chun cinn an turais."
+          },
+          "completed": {
+            "title": "Turas Críochnaithe",
+            "text": "Críochnaíonn an turas nuair a shroicheann tú an áit a cuireadh in áirithe. Téann sé isteach i stair na gTurais Críochnaithe."
+          },
+          "cancelled": {
+            "title": "Turas Cealaigh",
+            "text": "Taispeánann aon turas a chealaítear roimh an am sceidealta i stair na gTurais Críochnaithe le haghaidh taifead."
+          }
+        }
+      }
+    }
+  },
+  "passenger_manual_part_3": {
+    "s": {
+      "m7": {
+        "title": "Modúl 7: Rátálacha & Athbhreithnithe",
+        "p1": "Tar éis duit an turas a chríochnú, cuireadh ar do chumas an tiománaí a rátáil ag baint úsáide as rátálacha réalta agus aiseolas scríofa roghnach a fhágáil.",
+        "p2": "Tugann rátálacha tionchar ar scór feidhmíochta an tiománaí; cuireann do aiseolas le feabhsú ar cháilíocht na seirbhíse."
+      },
+      "m8": {
+        "title": "Modúl 8: Íocaíochtaí & Faoinraí",
+        "description": "Is féidir leat íocaíochtaí críochnaithe, faoinraí turas, agus an modh íocaíochta a úsáid a fheiceáil.",
+        "receipts_title": "Tugann faoinraí isteach",
+        "items": [
+          "Sonraí an phiocadh agus an t-aonad",
+          "Táille íoctha",
+          "Dáta agus am",
+          "Tagairt íocaíochta"
+        ]
+      },
+      "m9": {
+        "title": "Modúl 9: Foláirimh",
+        "description": "Tugann foláirimh rabhadh ar thairiscintí tiománaí a fuarthas, deimhniú turas, nuashonruithe ar thionóntóirí, agus foláirimh críochnaithe turas.",
+        "note": "Coinnigh foláirimh ON chun gan nuashonruithe a chailleadh."
+      },
+      "m10": {
+        "title": "Modúl 10: Próifíl & Socruithe",
+        "items": [
+          "Bainistíocht próifíle — Nuashonraigh faisnéis phearsanta agus sonraí teagmhála. Tá gach sonraí paisinéirí criptithe go daingean.",
+          "Rogha eile — Logáil amach, taispeáint leagan an aip"
+        ]
+      },
+      "notes": {
+        "title": "Nótaí Tábhachtacha do Phaisinéirí",
+        "items": [
+          "Athbhreithnigh tairiscintí tiománaí go cúramach i gcónaí sula ndéanann tú rogha",
+          "Déanaigh cinnte go bhfuil an íocaíocht críochnaithe chun do thuras a dhearbhú",
+          "Úsáid cumarsáid laistigh den aip le haghaidh sábháilteachta",
+          "Tugann rátálacha macánta tar éis gach turas"
+        ]
+      },
+      "footer": {
+        "text": "Deireadh an Treorach do Phaisinéirí. Le haghaidh tacaíochta, tabhair cuairt ar",
+        "link_text": "Tacaíocht GetTranzport"
+      }
+    }
+  },
   "resend_otp_code": "Cód a sheoladh ar ais i",
   "resend_otp_email": "Níl cód faighte agat?",
   "ride_pick_up_am": "AM",
@@ -556,6 +1070,37 @@
   "sign_up_email_text": "Trí chlárú, aontaíonn tú lenár",
   "sign_up_email_text_2": "mar atá an",
   "sign_up_phone_label": "Uimhir gutháin",
+  "support": {
+    "support_0": {
+      "s": {
+        "tag": "tacaíocht do chustaiméirí",
+        "t": "An bhfuil ceist ar bith agat? seol teachtaireacht",
+        "cards": [
+          {
+            "t": "Comhrá Beo 24/7",
+            "badge": "AR LÍN",
+            "d": "Teagmháil le seirbhísí do chustaiméirí."
+          },
+          {
+            "t": "Sceideal gcall",
+            "d": "Ar fáil i gcónaí (uairí oifige amháin).",
+            "label": "Sceideal"
+          }
+        ],
+        "form": {
+          "t": "Seol Teachtaireacht Chugainn Trí Fhoirm Teagmhála",
+          "d": "Táimid anseo chun cabhrú leat le haon cheisteanna atá agat. Le do thoil, líon isteach an foirm thíos agus freagróidh muid duit chomh luath agus is féidir.",
+          "l_01": "Ainm",
+          "lp_01": "Do ainm iomlán",
+          "l_02": "Ríomhphost",
+          "lp_02": "Do sheoladh ríomhphoist",
+          "l_03": "Teachtaireacht",
+          "lp_03": "Do theachtaireacht",
+          "b_01": "Seol Teachtaireacht"
+        }
+      }
+    }
+  },
   "tab_return": "Aisíoc",
   "verify_email_text": "Tá an cód curtha againn chugat",
   "verify_email_text_2": "le do thoil, seiceáil é agus cuir isteach an cód",

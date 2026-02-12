@@ -184,6 +184,335 @@
       }
     }
   },
+  "driver_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "Aplikasi Web & Mudah Alih Pemandu GetTranzport",
+        "subtitle": "Tutorial operasi terperinci — panduan butang ke butang untuk pemandu."
+      },
+      "nav": {
+        "title": "Kandungan",
+        "module_label": "Modul"
+      },
+      "m1": {
+        "title": "Modul 1: Log Masuk & Akses Akaun",
+        "description": "GetTranzport menggunakan aliran pengesahan tunggal untuk pendaftaran pemandu baru dan log masuk pemandu sedia ada. Skrin log masuk/OTP yang sama digunakan untuk setiap satu.",
+        "methods_title": "Kaedah Log Masuk",
+        "methods": [
+          "Teruskan dengan Akaun Google",
+          "Teruskan dengan Alamat Emel",
+          "Teruskan dengan Nombor Telefon"
+        ],
+        "steps_title": "Langkah-langkah",
+        "steps": [
+          "Buka Aplikasi Web Pemandu GetTranzport atau Aplikasi Mudah Alih",
+          "Pilih satu kaedah log masuk (Google, Emel, atau Telefon)",
+          "Masukkan kelayakan yang diperlukan",
+          "Klik Minta Kod Log Masuk",
+          "Masukkan OTP 6-digit yang dihantar kepada anda",
+          "Klik Sahkan"
+        ],
+        "system_behavior": {
+          "title": "Tingkah Laku Sistem",
+          "items": [
+            "Jika kelayakan adalah baru → akaun pemandu dibuat secara automatik",
+            "Jika kelayakan sudah wujud → anda log masuk ke akaun sedia ada",
+            "Tiada kata laluan yang dibuat atau disimpan"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_2": {
+    "s": {
+      "m2": {
+        "title": "Modul 2: Halaman Pemandu – Permintaan & Tawaran",
+        "description": "Halaman Pemandu diatur mengikut tab dan penapis jenis perjalanan: Perjalanan/Km, Perjalanan/Jam, dan Penghantaran/Kg.",
+        "tabs_title": "Tab",
+        "tabs": {
+          "new_requests": "Permintaan Baru — Semua permintaan perjalanan atau penghantaran penumpang yang lokasi pengambilannya berada dalam radius geografi anda",
+          "my_offers": "Tawaran Saya — Semua permintaan perjalanan di mana anda telah menghantar harga tambang; menunggu pemilihan penumpang"
+        },
+        "actions_title": "Permintaan Baru – tindakan anda",
+        "actions": [
+          "Semak butiran permintaan",
+          "Klik Harga Tawaran",
+          "Masukkan jumlah tambang",
+          "Hantar tawaran"
+        ],
+        "footer_note": "Selepas anda menghantar, permintaan akan berpindah dari Permintaan Baru ke Tawaran Saya."
+      },
+      "m3": {
+        "title": "Modul 3: Kitaran Hidup Perjalanan",
+        "scheduled": {
+          "title": "Perjalanan Dijadualkan",
+          "items": [
+            "Penumpang memilih pemandu dan menyelesaikan pembayaran",
+            "Perjalanan berpindah dari Tawaran Saya ke Perjalanan Dijadualkan",
+            "Pemandu dan penumpang disambungkan melalui panggilan dan sembang dalam aplikasi (percuma)"
+          ]
+        },
+        "confirmed": {
+          "title": "Perjalanan Disahkan",
+          "description": "Perjalanan disahkan sejurus selepas pembayaran. Kaedah pembayaran: Stripe (kad) atau PayPal (log masuk akaun PayPal)."
+        },
+        "in_progress": {
+          "title": "Dalam Proses",
+          "description": "Apabila anda mula memandu penumpang ke destinasi yang ditempah, status perjalanan berubah kepada Dalam Proses."
+        },
+        "completed": {
+          "title": "Perjalanan Selesai",
+          "description": "Sebuah perjalanan berpindah ke Perjalanan Selesai apabila penumpang tiba di destinasi yang ditempah, atau apabila perjalanan dibatalkan sebelum tarikh/jam yang dijadualkan. Perjalanan Selesai juga berfungsi sebagai rekod dan penjejakan."
+        }
+      },
+      "m4": {
+        "title": "Modul 4: Komunikasi",
+        "description": "Komunikasi hanya bermula selepas pembayaran penumpang.",
+        "methods": {
+          "call": "Panggilan Dalam Aplikasi — Panggilan suara dalam aplikasi",
+          "chat": "Sembang Dalam Aplikasi — Mesej teks dalam aplikasi"
+        },
+        "rules": {
+          "title": "Peraturan",
+          "items": [
+            "Komunikasi adalah percuma",
+            "Tiada nombor telefon peribadi diperlukan atau digalakkan"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_3": {
+    "s": {
+      "m5": {
+        "title": "Modul 5: Pendapatan & Pembayaran",
+        "earnings": {
+          "title": "Pendapatan",
+          "description": "Anda memperoleh 70.01% daripada harga tambang yang dinyatakan bagi setiap perjalanan. GetTranzport mengekalkan 29.99% untuk kos penyelenggaraan dan operasi."
+        },
+        "pending": {
+          "title": "Pendapatan Tertunda",
+          "description": "Pendapatan yang telah terkumpul tetapi belum dibayar. Ia dibayar semasa kitaran pembayaran mingguan."
+        },
+        "payout_methods": {
+          "title": "Kaedah pembayaran",
+          "items": [
+            "Akaun PayPal",
+            "Akaun Payoneer"
+          ]
+        },
+        "history": {
+          "title": "Sejarah",
+          "description": "Menunjukkan tarikh pembayaran, jumlah yang dibayar, dan kaedah pembayaran yang digunakan."
+        }
+      },
+      "m6": {
+        "title": "Modul 6: Konfigurasi Kenderaan & Perkhidmatan",
+        "vehicles": {
+          "title": "Kenderaan",
+          "description": "Pemandu atau pengangkut boleh mendaftar lebih daripada satu kenderaan. Gambar kenderaan yang diperlukan:",
+          "images": [
+            "Pandangan depan (plat nampak)",
+            "Pandangan belakang (plat nampak)",
+            "Pandangan sisi kiri",
+            "Pandangan sisi kanan"
+          ],
+          "footer": "Gambar yang kabur atau tidak jelas tidak akan disahkan."
+        },
+        "capacity": {
+          "title": "Ikon kapasiti",
+          "description": "Mewakili kapasiti tempat duduk atau muatan sebenar. Pilih hanya kapasiti yang realistik (contohnya, kenderaan 4 penumpang tidak boleh dipilih sebagai Minibus atau Bas)."
+        },
+        "type_toggles": {
+          "title": "Togol jenis kenderaan",
+          "description": "Ini mewakili kategori perkhidmatan yang boleh anda tawarkan. Jenis yang tersedia:",
+          "list": "Ekonomi • Keselesaan • Premium VIP • Perniagaan • SUV • Van • Minibus • Bas • Penghantaran",
+          "on": "Togol ON → Anda menerima permintaan untuk jenis kenderaan itu.",
+          "off": "Togol OFF → Tiada permintaan untuk jenis kenderaan itu."
+        }
+      },
+      "m7": {
+        "title": "Modul 7: Dokumen & Pengesahan",
+        "items": [
+          "Muat naik semua dokumen yang diperlukan; tiada dokumen yang kabur atau tidak jelas diterima.",
+          "Status disahkan bermakna dokumen telah disemak dan diluluskan oleh pasukan sokongan GetTranzport."
+        ]
+      },
+      "m8": {
+        "title": "Modul 8: Logik Kawasan Pengambilan",
+        "description": "Negara dan provinsi/negeri pengambilan yang dipilih menentukan radius geografi operasi anda.",
+        "example": "Contoh: Jika anda memilih Kanada + Ontario, anda hanya menerima permintaan dalam Ontario."
+      }
+    }
+  },
+  "driver_manual_part_4": {
+    "s": {
+      "m9": {
+        "title": "Modul 9: Kawalan Notifikasi",
+        "description": "Pastikan semua suis notifikasi sentiasa ON.",
+        "items": [
+          "ON → Anda menerima amaran perjalanan secara langsung",
+          "OFF → Anda mungkin terlepas permintaan dan kemas kini perjalanan"
+        ]
+      },
+      "m10": {
+        "title": "Modul 10: Ulasan & Prestasi",
+        "items": {
+          "reviews": "Ulasan — Maklum balas penumpang mengenai tingkah laku dan sikap pemandu",
+          "ratings": "Penilaian — Dihitung daripada penilaian bintang; ia mempengaruhi keterlihatan, kepercayaan, dan peluang perjalanan anda"
+        }
+      },
+      "m11": {
+        "title": "Modul 11: Pengurusan Pengangkut / Armada",
+        "items": {
+          "carrier": "Pengangkut — Entiti undang-undang atau individu yang menguruskan beberapa pemandu (pemilik tunggal, perkongsian, atau syarikat berkanun)",
+          "driver": "Pemandu — Individu dengan kenderaan yang diluluskan dan dokumen yang disahkan",
+          "drivers_under_me": "Pemandu di bawah saya — Berlaku apabila pengangkut atau pemandu menguruskan pemandu lain di bawah satu akaun"
+        }
+      },
+      "m12": {
+        "title": "Modul 12: Maklumat Peribadi & Tetapan",
+        "items": {
+          "profile": "Penyelenggaraan profil — Maklumat peribadi dan korporat boleh dikemas kini; semua data dan dokumen disulitkan dengan selamat",
+          "other": "Tetapan lain — Log keluar, paparan versi aplikasi"
+        }
+      },
+      "footer": {
+        "text": "Tamat Manual Pemandu. Untuk sokongan, lawati",
+        "link_text": "Sokongan GetTranzport"
+      }
+    }
+  },
+  "faq": {
+    "faq_0": {
+      "s": {
+        "tag": "Soalan Lazim",
+        "t": "Soalan yang Sering Ditanya",
+        "tabs": [
+          {
+            "label": "Umum",
+            "key": "general",
+            "items": [
+              {
+                "t": "Apa itu GetTranzport.com?",
+                "d": "GetTranzport.com adalah platform penyewaan perjalanan jarak jauh global di mana pemandu profesional menetapkan harga tambang mereka sendiri, dan penumpang memilih pilihan terbaik dengan segera dalam pasaran yang telus."
+              },
+              {
+                "t": "Bagaimana platform ini berfungsi?",
+                "d": "Pemandu menghantar harga tambang yang berbeza, penumpang membandingkan pilihan, memilih tawaran terbaik, dan mengesahkan perjalanan mereka—cepat, adil, dan telus."
+              },
+              {
+                "t": "Adakah GetTranzport.com tersedia di seluruh dunia?",
+                "d": "Ya. Platform ini beroperasi di semua bandar dan negara, menyokong pelbagai bahasa, dan menerima semua mata wang."
+              },
+              {
+                "t": "Bagaimana saya boleh menempah perjalanan?",
+                "d": "Masukkan lokasi pengambilan dan destinasi anda, semak tawaran harga pemandu, pilih tawaran terbaik, dan sahkan tempahan anda."
+              },
+              {
+                "t": "Jenis perjalanan apa yang disokong oleh platform ini?",
+                "d": "Platform ini mengkhusus dalam perjalanan jarak jauh, antara bandar, merentasi negeri, dan merentasi sempadan."
+              }
+            ]
+          },
+          {
+            "label": "Peribadi",
+            "key": "personal",
+            "items": [
+              {
+                "t": "Bolehkah saya memilih pemandu pilihan saya?",
+                "d": "Ya. Anda boleh membandingkan harga pemandu yang berbeza dan memilih pemandu pilihan anda berdasarkan kos, keselesaan, penilaian, atau ketersediaan."
+              },
+              {
+                "t": "Apakah maklumat peribadi yang diperlukan?",
+                "d": "Hanya butiran asas seperti nama anda, lokasi pengambilan, destinasi, dan maklumat hubungan yang aktif."
+              },
+              {
+                "t": "Adakah data peribadi saya dilindungi?",
+                "d": "Sudah tentu. Semua maklumat pengguna disulitkan dan diuruskan mengikut piawaian perlindungan data antarabangsa."
+              },
+              {
+                "t": "Bolehkah saya membatalkan perjalanan yang telah ditempah?",
+                "d": "Ya. Pembatalan dibenarkan berdasarkan polisi pembatalan rasmi kami, yang menerangkan peraturan pengembalian wang bergantung pada masa dan status perjalanan."
+              },
+              {
+                "t": "Bolehkah saya membuat tempahan untuk orang lain?",
+                "d": "Ya. Anda boleh menempah perjalanan jarak jauh untuk ahli keluarga, rakan, atau pelanggan dengan memberikan butiran mereka yang tepat."
+              }
+            ]
+          },
+          {
+            "label": "Perniagaan",
+            "key": "business",
+            "items": [
+              {
+                "t": "Adakah GetTranzport.com menyokong perjalanan korporat atau perniagaan?",
+                "d": "Ya. Syarikat boleh menempah perjalanan jarak jauh untuk pekerja, eksekutif, atau pelanggan dengan harga yang jelas dan awal."
+              },
+              {
+                "t": "Bolehkah perniagaan menjadualkan perjalanan akan datang?",
+                "d": "Ya. Organisasi boleh menjadualkan perjalanan jarak jauh, pemindahan lapangan terbang, atau keperluan perjalanan berulang."
+              },
+              {
+                "t": "Bagaimana harga yang telus memberi manfaat kepada perniagaan?",
+                "d": "Perniagaan boleh membandingkan kadar pemandu yang berbeza dengan segera, yang membantu mereka menguruskan bajet perjalanan dengan lebih berkesan."
+              },
+              {
+                "t": "Adakah terdapat pilihan untuk akaun perniagaan?",
+                "d": "Portal perniagaan akan membolehkan syarikat menguruskan tempahan, menjejak perjalanan, dan mengatur perjalanan untuk banyak kakitangan."
+              },
+              {
+                "t": "Adakah perniagaan mendapat invois atau resit?",
+                "d": "Ya. Resit dan invois digital dihasilkan secara automatik untuk semua perjalanan yang selesai."
+              }
+            ]
+          },
+          {
+            "label": "Pemandu & Dasar Harga",
+            "key": "drivers-pricing-policy",
+            "items": [
+              {
+                "t": "Bagaimana pemandu mendaftar di GetTranzport.com?",
+                "d": "Pemandu boleh mendaftar dengan menghantar dokumen yang diperlukan, maklumat kenderaan, pengenalan diri, dan bukti kelayakan untuk mengendalikan perjalanan jarak jauh."
+              },
+              {
+                "t": "Siapa yang menetapkan harga tambang?",
+                "d": "Pemandu menetapkan harga perjalanan mereka sendiri. Ini mewujudkan pasaran yang dipacu oleh sektor swasta di mana penumpang memilih daripada pelbagai tawaran yang dihantar oleh pemandu."
+              },
+              {
+                "t": "Bagaimana platform memastikan keadilan harga?",
+                "d": "Penumpang melihat semua harga pemandu dengan segera sebelum menempah, memastikan keterbukaan, persaingan, dan pengambilan keputusan yang telus."
+              },
+              {
+                "t": "Dokumen apa yang diperlukan oleh pemandu untuk menyertai?",
+                "d": "Pemandu mesti menyediakan: Lesen memandu yang sah, Kertas kenderaan, Bukti insurans, ID Nasional, Foto pemandu, Foto kenderaan, Surat kebenaran jika pemilik kereta berbeza dari pemandu, ID nasional pemilik (jika berkenaan)."
+              },
+              {
+                "t": "Adakah pemandu membayar komisen?",
+                "d": "Ya. Yuran perkhidmatan pasaran yang kecil ditolak bagi setiap perjalanan yang selesai untuk menyokong operasi platform."
+              },
+              {
+                "t": "Bolehkah pemandu membatalkan perjalanan?",
+                "d": "Ya, tetapi hanya untuk sebab yang sah seperti masalah kenderaan, kecemasan, butiran penumpang yang salah, atau kebimbangan keselamatan. Pembatalan yang kerap mungkin dikenakan penalti."
+              },
+              {
+                "t": "Seberapa cepat pemandu dibayar?",
+                "d": "Pembayaran diproses dengan selamat dan dipindahkan ke kaedah pembayaran pilihan pemandu berdasarkan polisi pembayaran negara mereka."
+              },
+              {
+                "t": "Adakah perubahan harga dibenarkan?",
+                "d": "Pemandu boleh menyesuaikan harga tambang mereka pada bila-bila masa sebelum penumpang memilih tawaran. Setelah diterima, harga menjadi muktamad."
+              }
+            ]
+          }
+        ],
+        "footer": {
+          "t": "Perlu bantuan lebih lanjut?",
+          "link": "hubungi kami"
+        }
+      }
+    }
+  },
   "footer": {
     "s": {
       "0": {
@@ -541,6 +870,191 @@
       }
     }
   },
+  "passenger_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "Aplikasi Web & Mudah Alih Penumpang GetTranzport",
+        "subtitle": "Tutorial operasi terperinci — panduan butang ke butang untuk penumpang."
+      },
+      "nav": {
+        "title": "Kandungan",
+        "module_label": "Modul"
+      },
+      "m1": {
+        "title": "Modul 1: Log Masuk & Akses Akaun",
+        "description": "GetTranzport menggunakan aliran pengesahan tunggal untuk pendaftaran penumpang baru dan log masuk penumpang sedia ada. Skrin log masuk/OTP yang sama digunakan untuk setiap satu.",
+        "methods_title": "Kaedah log masuk",
+        "methods": [
+          "Teruskan dengan Akaun Google",
+          "Teruskan dengan Alamat Emel",
+          "Teruskan dengan Nombor Telefon"
+        ],
+        "steps_title": "Langkah-langkah",
+        "steps": [
+          "Buka Aplikasi Web GetTranzport atau Aplikasi Mudah Alih",
+          "Pilih satu kaedah log masuk (Google, Emel, atau Telefon)",
+          "Masukkan kelayakan yang diperlukan",
+          "Klik Minta Kod Log Masuk",
+          "Masukkan OTP 6-digit yang dihantar kepada anda",
+          "Klik Sahkan"
+        ],
+        "system_behavior": {
+          "title": "Tingkah laku sistem",
+          "items": [
+            "Jika kelayakan adalah baru → akaun penumpang akan dibuat secara automatik",
+            "Jika kelayakan sudah wujud → anda akan log masuk ke akaun sedia ada",
+            "Tiada kata laluan yang dibuat atau disimpan"
+          ]
+        }
+      },
+      "m2": {
+        "title": "Modul 2: Buat Permintaan Perjalanan atau Penghantaran",
+        "types_title": "Jenis perjalanan yang tersedia",
+        "types": [
+          "Perjalanan / Km (perjalanan berdasarkan jarak)",
+          "Perjalanan / Hr (perjalanan berdasarkan jam)",
+          "Penghantaran / Kg (penghantaran bungkusan)"
+        ],
+        "actions_title": "Tindakan anda",
+        "actions": [
+          "Pilih jenis perjalanan (Perjalanan/Km, Perjalanan/Hr, atau Penghantaran/Kg)",
+          "Masukkan lokasi pengambilan",
+          "Masukkan lokasi penghantaran",
+          "Pilih tarikh dan masa pengambilan",
+          "Pilih bilangan penumpang atau berat bungkusan",
+          "Pilih jenis kenderaan yang diutamakan (jika berkenaan)",
+          "Hantar permintaan perjalanan atau penghantaran"
+        ],
+        "next_steps": {
+          "title": "Apa yang berlaku seterusnya",
+          "text": "Permintaan anda disiarkan kepada pemandu yang kawasan pengambilan mereka sepadan dengan lokasi permintaan, jenis kenderaan sepadan dengan permintaan, dan ketersediaan aktif."
+        }
+      }
+    }
+  },
+  "passenger_manual_part_2": {
+    "s": {
+      "m3": {
+        "title": "Modul 3: Tawaran Pemandu & Pemilihan",
+        "description": "Setelah anda menghantar permintaan, beberapa pemandu mungkin menghantar tawaran tambang. Setiap tawaran menunjukkan nama pemandu, butiran kenderaan, jenis kenderaan, dan harga tambang yang ditawarkan.",
+        "actions_title": "Tindakan anda",
+        "actions": [
+          "Semak semua tawaran pemandu dengan teliti",
+          "Bandingkan harga, jenis kenderaan, dan profil pemandu",
+          "Pilih satu pemandu yang diutamakan"
+        ],
+        "next_steps": {
+          "title": "Apa yang berlaku seterusnya",
+          "text": "Pemandu yang dipilih akan bergerak ke dalam Perjalanan Dijadual. Tawaran pemandu lain akan ditutup secara automatik."
+        }
+      },
+      "m4": {
+        "title": "Modul 4: Pembayaran & Pengesahan Perjalanan",
+        "methods_title": "Kaedah pembayaran",
+        "methods": [
+          "Stripe (pembayaran kad)",
+          "PayPal (log masuk akaun PayPal)"
+        ],
+        "actions_title": "Tindakan anda",
+        "actions": [
+          "Sahkan pemandu yang dipilih",
+          "Teruskan ke pembayaran",
+          "Lengkapkan pembayaran menggunakan Stripe atau PayPal"
+        ],
+        "after_payment": {
+          "title": "Selepas pembayaran",
+          "items": [
+            "Pengesahan pembayaran secara serta-merta mengesahkan perjalanan dan mengunci butiran perjalanan",
+            "Panggilan dan sembang dalam aplikasi diaktifkan",
+            "Status perjalanan menjadi Disahkan sejurus selepas pembayaran berjaya"
+          ]
+        }
+      },
+      "m5": {
+        "title": "Modul 5: Komunikasi dengan Pemandu",
+        "channels_title": "Saluran",
+        "channels": [
+          "Panggilan Dalam Aplikasi",
+          "Sembang Dalam Aplikasi"
+        ],
+        "rules_title": "Peraturan",
+        "rules": [
+          "Komunikasi hanya tersedia selepas pembayaran",
+          "Semua panggilan dan sembang adalah percuma, selamat, dan direkodkan untuk keselamatan dan sokongan"
+        ],
+        "best_practice": {
+          "title": "Amalan terbaik",
+          "text": "Gunakan sembang untuk pengesahan pengambilan; gunakan panggilan untuk penyelarasan yang mendesak."
+        }
+      },
+      "m6": {
+        "title": "Modul 6: Kitaran Hidup Perjalanan (Pandangan Penumpang)",
+        "items": {
+          "scheduled": {
+            "title": "Perjalanan Dijadual",
+            "text": "Perjalanan telah ditempah dan disahkan; menunggu masa pengambilan."
+          },
+          "in_progress": {
+            "title": "Sedang Dalam Proses",
+            "text": "Status perjalanan berubah kepada Sedang Dalam Proses apabila pemandu memulakan perjalanan. Anda boleh menjejaki kemajuan perjalanan."
+          },
+          "completed": {
+            "title": "Perjalanan Selesai",
+            "text": "Perjalanan selesai apabila anda sampai ke destinasi yang ditempah. Ia akan dipindahkan ke sejarah Perjalanan Selesai."
+          },
+          "cancelled": {
+            "title": "Perjalanan Dibatalkan",
+            "text": "Mana-mana perjalanan yang dibatalkan sebelum waktu yang dijadualkan akan muncul dalam Perjalanan Selesai untuk tujuan rekod."
+          }
+        }
+      }
+    }
+  },
+  "passenger_manual_part_3": {
+    "s": {
+      "m7": {
+        "title": "Modul 7: Penilaian & Ulasan",
+        "p1": "Selepas menyelesaikan perjalanan, anda diminta untuk menilai pemandu menggunakan penilaian bintang dan meninggalkan maklum balas bertulis yang pilihan.",
+        "p2": "Penilaian mempengaruhi skor prestasi pemandu; maklum balas anda membantu meningkatkan kualiti perkhidmatan."
+      },
+      "m8": {
+        "title": "Modul 8: Pembayaran & Resit",
+        "description": "Anda boleh melihat pembayaran yang telah diselesaikan, resit perjalanan, dan kaedah pembayaran yang digunakan.",
+        "receipts_title": "Resit termasuk",
+        "items": [
+          "Butiran pengambilan dan penurunan",
+          "Tambang yang dibayar",
+          "Tarikh dan masa",
+          "Rujukan pembayaran"
+        ]
+      },
+      "m9": {
+        "title": "Modul 9: Pemberitahuan",
+        "description": "Amaran pemberitahuan termasuk tawaran pemandu yang diterima, pengesahan perjalanan, kemas kini ketibaan pemandu, dan amaran penyelesaian perjalanan.",
+        "note": "Pastikan pemberitahuan DITAKTIFKAN untuk mengelakkan terlepas kemas kini."
+      },
+      "m10": {
+        "title": "Modul 10: Profil & Tetapan",
+        "items": [
+          "Pengurusan profil — Kemas kini maklumat peribadi dan butiran hubungan. Semua data penumpang disulitkan dengan selamat.",
+          "Pilihan lain — Log keluar, paparan versi aplikasi"
+        ]
+      },
+      "notes": {
+        "title": "Nota Penting Penumpang",
+        "items": [
+          "Sentiasa semak tawaran pemandu dengan teliti sebelum pemilihan",
+          "Pastikan pembayaran diselesaikan untuk mengesahkan perjalanan anda",
+          "Gunakan komunikasi dalam aplikasi untuk keselamatan",
+          "Berikan penilaian yang jujur selepas setiap perjalanan"
+        ]
+      },
+      "footer": {
+        "text": "Tamat Manual Penumpang. Untuk sokongan, lawati",
+        "link_text": "Sokongan GetTranzport"
+      }
+    }
+  },
   "resend_otp_code": "Hantar semula kod dalam",
   "resend_otp_email": "Tidak dapat kod?",
   "ride_pick_up_am": "AM",
@@ -555,6 +1069,37 @@
   "sign_up_email_text": "Dengan mendaftar, anda bersetuju dengan",
   "sign_up_email_text_2": "serta",
   "sign_up_phone_label": "Nombor Telefon",
+  "support": {
+    "support_0": {
+      "s": {
+        "tag": "sokongan pelanggan",
+        "t": "Ada sebarang soalan? hantarkan mesej",
+        "cards": [
+          {
+            "t": "Sembang Langsung 24/7",
+            "badge": "DALAM TALIAN",
+            "d": "Hubungi perkhidmatan pelanggan."
+          },
+          {
+            "t": "Jadual Panggilan",
+            "d": "Sentiasa tersedia (waktu pejabat sahaja).",
+            "label": "Jadual"
+          }
+        ],
+        "form": {
+          "t": "Hantar Mesej Melalui Borang Hubungi",
+          "d": "Kami di sini untuk membantu anda dengan sebarang soalan yang anda mungkin ada. Sila isi borang di bawah dan kami akan menghubungi anda secepat mungkin.",
+          "l_01": "Nama",
+          "lp_01": "Nama penuh anda",
+          "l_02": "Emel",
+          "lp_02": "Alamat emel anda",
+          "l_03": "Mesej",
+          "lp_03": "Mesej anda",
+          "b_01": "Hantar Mesej"
+        }
+      }
+    }
+  },
   "tab_return": "Kembali",
   "verify_email_text": "Kami telah menghantar kod kepada anda",
   "verify_email_text_2": "sila semak dan masukkan kod tersebut",

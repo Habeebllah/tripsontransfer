@@ -3,7 +3,6 @@ import { TFunction } from "i18next";
 
 
 export function useMenuDrawerI18n(t: TFunction): MenuDrawerTranslation {
-  // We get the raw object from i18next
   const data = t("menu_drawer.s", { returnObjects: true }) as MenuI18nStructure;
 
   const SERVICE_KEYS: ServiceKey[] = [

@@ -184,6 +184,335 @@
       }
     }
   },
+  "driver_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Darawalka Web & Apps Mobile",
+        "subtitle": "Cashar faahfaahsan oo hawlgal ah — hagaha badhan-badhan ee darawalada."
+      },
+      "nav": {
+        "title": "Mawduucyada",
+        "module_label": "Mawduuc"
+      },
+      "m1": {
+        "title": "Mawduuc 1: Galitaanka & Helitaanka Akoonka",
+        "description": "GetTranzport waxay isticmaashaa hal hab oo aqoonsi ah labadaba isdiiwaangelinta darawalka cusub iyo galitaanka darawalka jira. Isla shaashadaha galitaanka/OTP ayaa khuseeya mid kasta.",
+        "methods_title": "Hababka Galitaanka",
+        "methods": [
+          "Sii wad akoonka Google",
+          "Sii wad cinwaanka Email-ka",
+          "Sii wad lambarka telefoonka"
+        ],
+        "steps_title": "Tallaabooyinka",
+        "steps": [
+          "Fur App-ka GetTranzport Driver Web ama App-ka Mobile",
+          "Dooro hal hab galitaan (Google, Email, ama Telefoon)",
+          "Geli aqoonsiga loo baahan yahay",
+          "Guji Codso Koodhka Galitaanka",
+          "Geli 6-dijit OTP-ga laguu soo diray",
+          "Guji Xaqiiji"
+        ],
+        "system_behavior": {
+          "title": "Dhaqanka Nidaamka",
+          "items": [
+            "Haddii aqoonsigu cusub yahay → akoon darawal ayaa si otomaatig ah loo abuuraa",
+            "Haddii aqoonsigu horey u jiray → waxaad gashay akoonka jira",
+            "Wax password ah lama abuurin ama lama keydiyo"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_2": {
+    "s": {
+      "m2": {
+        "title": "Module 2: Guriga Darawalka – Codsiyada & Soo Jeedinta",
+        "description": "Guriga darawalka waxaa lagu habeeyey tabyo iyo shaandhayn nooca safarka: Safar/Km, Safar/saacaddii, iyo Gaadiidka/Kg.",
+        "tabs_title": "Tabyada",
+        "tabs": {
+          "new_requests": "Codsiyada Cusub — Dhammaan codsiyada safarka ama gaadiidka ee meesha qaadista ay ku jiraan radius-kaaga juqraafiyeed",
+          "my_offers": "Soo Jeedintayda — Dhammaan codsiyada safarka halkaas oo aad horey u soo gudbisay qiimaha safarka; sugaya xulashada rakaabka"
+        },
+        "actions_title": "Codsiyada Cusub – ficiladaada",
+        "actions": [
+          "Dib u eeg faahfaahinta codsiga",
+          "Guji Qiimaha Soo Jeedinta",
+          "Geli qadarka safarka",
+          "Soo gudbi soo jeedinta"
+        ],
+        "footer_note": "Kadib markaad soo gudbiso, codsiga wuxuu u dhaqaaqayaa Codsiyada Cusub ilaa Soo Jeedintayda."
+      },
+      "m3": {
+        "title": "Module 3: Nolosha Safarka",
+        "scheduled": {
+          "title": "Safarada La Qorsheeyay",
+          "items": [
+            "Rakaabku wuxuu doortaa darawalka wuxuuna dhameystiraa lacag bixinta",
+            "Safarku wuxuu u dhaqaaqayaa Soo Jeedintayda ilaa Safarada La Qorsheeyay",
+            "Darawalka iyo rakaabka waxaa isku xira wicitaan iyo sheeko (bilaash)"
+          ]
+        },
+        "confirmed": {
+          "title": "Safarada La Xaqiijiyay",
+          "description": "Safarka waxaa si degdeg ah loo xaqiijiyay kadib lacag bixinta. Hababka lacag bixinta: Stripe (kaarka) ama PayPal (galitaanka akoonka PayPal)."
+        },
+        "in_progress": {
+          "title": "Hawlgalka",
+          "description": "Markaad bilowdo inaad rakaabka u kaxayso meesha la ballansaday, xaaladda safarka waxay u beddelmaysaa Hawlgalka."
+        },
+        "completed": {
+          "title": "Safarada La Dhameystiray",
+          "description": "Safar wuxuu u dhaqaaqayaa Safarada La Dhameystiray marka rakaabku gaaro meesha la ballansaday, ama marka safarka la joojiyo ka hor taariikhda/waqtiga la qorsheeyay. Safarada La Dhameystiray sidoo kale waxay u adeegaan sidii diiwaan iyo raadraac."
+        }
+      },
+      "m4": {
+        "title": "Module 4: Isgaarsiinta",
+        "description": "Isgaarsiintu waxay bilaabmaysaa kaliya kadib lacag bixinta rakaabka.",
+        "methods": {
+          "call": "Wicitaan App-ka — Wicitaannada codka gudaha app-ka",
+          "chat": "Sheekaysiga App-ka — Farriimaha qoraalka gudaha app-ka"
+        },
+        "rules": {
+          "title": "Xeerarka",
+          "items": [
+            "Isgaarsiintu waa bilaash",
+            "Lambarrada telefoonka gaarka ah laguma baahna ama laguma dhiirrigelinayo"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_3": {
+    "s": {
+      "m5": {
+        "title": "Module 5: Dakhliga & Lacag bixinta",
+        "earnings": {
+          "title": "Dakhliga",
+          "description": "Waxaad kasbataa 70.01% qiimaha safarka ee la sheegay safar kasta. GetTranzport waxay haystaa 29.99% kharashyada dayactirka iyo hawlgalka."
+        },
+        "pending": {
+          "title": "Dakhliga Sugaya",
+          "description": "Dakhliga soo ururay laakiin aan weli la bixin. Waxaa la bixiyaa inta lagu jiro wareegga lacag bixinta todobaadlaha ah."
+        },
+        "payout_methods": {
+          "title": "Hababka lacag bixinta",
+          "items": [
+            "Akaawnka PayPal",
+            "Akaawnka Payoneer"
+          ]
+        },
+        "history": {
+          "title": "Taariikhda",
+          "description": "Waxay muujinaysaa taariikhaha lacag bixinta, qadarka la bixiyay, iyo habka lacag bixinta ee la isticmaalay."
+        }
+      },
+      "m6": {
+        "title": "Module 6: Baabuurka & Habeynta Adeegga",
+        "vehicles": {
+          "title": "Baabuurta",
+          "description": "Darawallada ama qaadayaasha waxay diiwaan gelin karaan baabuur ka badan hal. Sawirada baabuurka ee loo baahan yahay:",
+          "images": [
+            "Muuqaal hore (lambarka muuqda)",
+            "Muuqaal gadaal (lambarka muuqda)",
+            "Muuqaal dhinaca bidix",
+            "Muuqaal dhinaca midig"
+          ],
+          "footer": "Sawirada dhalaalaya ama aan caddayn lama xaqiijin doono."
+        },
+        "capacity": {
+          "title": "Astaamaha awoodda",
+          "description": "Waxay matalayaan awoodda fadhiga ama xamuulka dhabta ah. Kaliya dooro awoodaha macquulka ah (tusaale ahaan, baabuurka 4-passenger ma noqon karo mid la doorto sida Minibus ama Bus)."
+        },
+        "type_toggles": {
+          "title": "Dhaqdhaqaaqa nooca baabuurka",
+          "description": "Kuwani waxay matalayaan qaybta adeegga aad bixin karto. Noocyada la heli karo:",
+          "list": "Dhaqaale • Raaxo • Premium VIP • Ganacsi • SUV • Van • Minibus • Bus • Gaadiid",
+          "on": "Dhaqdhaqaaqa ON → Waxaad heshaa codsiyo nooca baabuurkaas ah.",
+          "off": "Dhaqdhaqaaqa OFF → Ma jiraan codsiyo nooca baabuurkaas ah."
+        }
+      },
+      "m7": {
+        "title": "Module 7: Dukumentiyada & Xaqiijinta",
+        "items": [
+          "Dhiib dhammaan dukumentiyada loo baahan yahay; dukumentiyo dhalaalaya ama aan caddayn lama aqbali doono.",
+          "Xaaladda la xaqiijiyay waxay ka dhigan tahay in dukumentiyada la eego oo la ansixiyo kooxda taageerada GetTranzport."
+        ]
+      },
+      "m8": {
+        "title": "Module 8: Xeerka Aagga Qaadista",
+        "description": "Dalka iyo gobollada/daawadaha la doorbiday waxay go'aamiyaan radius-ka juqraafiyeed ee hawlgalkaaga.",
+        "example": "Tusaale: Haddii aad doorato Kanada + Ontario, waxaad heshaa codsiyo kaliya gudaha Ontario."
+      }
+    }
+  },
+  "driver_manual_part_4": {
+    "s": {
+      "m9": {
+        "title": "Module 9: Notifications Control",
+        "description": "Keep all notification toggles ON at all times.",
+        "items": [
+          "ON → You receive real-time ride alerts",
+          "OFF → You may miss ride requests and updates"
+        ]
+      },
+      "m10": {
+        "title": "Module 10: Reviews & Performance",
+        "items": {
+          "reviews": "Reviews — Passenger feedback on driving behaviour and attitude",
+          "ratings": "Ratings — Calculated from star ratings; they affect your visibility, trust, and ride opportunities"
+        }
+      },
+      "m11": {
+        "title": "Module 11: Carrier / Fleet Management",
+        "items": {
+          "carrier": "Carrier — Legal entity or individual managing multiple drivers (sole proprietor, partnership, or incorporated company)",
+          "driver": "Driver — Individual with approved vehicle and verified documents",
+          "drivers_under_me": "Drivers under me — Applies when a carrier or driver manages other drivers under one account"
+        }
+      },
+      "m12": {
+        "title": "Module 12: Personal Info & Settings",
+        "items": {
+          "profile": "Profile maintenance — Personal and corporate information can be updated; all data and documents are securely encrypted",
+          "other": "Other settings — Logout, app version display"
+        }
+      },
+      "footer": {
+        "text": "End of Driver Manual. For support, visit",
+        "link_text": "GetTranzport Support"
+      }
+    }
+  },
+  "faq": {
+    "faq_0": {
+      "s": {
+        "tag": "FAQs",
+        "t": "Su'aalaha Badanaa La Isweydiiyo",
+        "tabs": [
+          {
+            "label": "Guud",
+            "key": "general",
+            "items": [
+              {
+                "t": "Maxay tahay GetTranzport.com?",
+                "d": "GetTranzport.com waa madal caalami ah oo loogu talagalay dalbashada safarada fog, halkaas oo darawalada xirfadlayaasha ah ay dejin karaan qiimaha safarka, iyo rakaabku ay si degdeg ah u dooran karaan ikhtiyaarka ugu fiican suuqa hufan."
+              },
+              {
+                "t": "Sidee buu madalku u shaqeeyaa?",
+                "d": "Darawalada waxay soo gudbiyaan qiimaha safarada kala duwan, rakaabkuna waxay isbarbardhigaan ikhtiyaarada, dooranayaan dalabka ugu fiican, oo xaqiijinayaan safarkooda—si degdeg ah, cadaalad ah, oo hufan."
+              },
+              {
+                "t": "Ma heli karaa GetTranzport.com adduunka oo dhan?",
+                "d": "Haa. Madalku waxay ka shaqeysaa dhammaan magaalooyinka iyo dalalka, waxay taageertaa luqado badan, waxayna aqbashaa dhammaan lacagaha."
+              },
+              {
+                "t": "Sideen u dalbadaa safar?",
+                "d": "Geli meesha aad ka qaadeyso iyo meesha aad u socoto, dib u eeg qiimaha darawalada, dooro dalabka ugu fiican, oo xaqiiji dalabkaaga."
+              },
+              {
+                "t": "Noocee safaro ah ayaa madalku taageeraa?",
+                "d": "Madaldu waxay ku takhasustay safarada fog, magaalooyinka, gobolka, iyo safarada xuduudaha."
+              }
+            ]
+          },
+          {
+            "label": "Shaqsiga",
+            "key": "personal",
+            "items": [
+              {
+                "t": "Ma dooran karaa darawalkayga la jecel yahay?",
+                "d": "Haa. Waxaad isbarbardhigi kartaa qiimaha darawalada badan oo dooran kartaa darawalkaaga la jecel yahay iyadoo lagu saleynayo qiimaha, raaxada, qiimeynta, ama helitaanka."
+              },
+              {
+                "t": "Maxay yihiin macluumaadka shakhsiyeed ee loo baahan yahay?",
+                "d": "Kaliya faahfaahinta aasaasiga ah sida magacaaga, meesha aad ka qaadeyso, meesha aad u socoto, iyo macluumaadka xiriirka firfircoon."
+              },
+              {
+                "t": "Ma ilaalinayaa xogtayda shakhsiyeed?",
+                "d": "Haa. Dhammaan macluumaadka isticmaale waxaa la sirgoynayaa oo waxaa loola dhaqmayaa si waafaqsan heerarka caalamiga ah ee ilaalinta xogta."
+              },
+              {
+                "t": "Ma baajin karaa safar la dalbaday?",
+                "d": "Haa. Baajinta waa la oggol yahay iyadoo lagu saleynayo siyaasadda rasmiga ah ee baajinta, taas oo sharxaysa xeerarka soo celinta iyadoo lagu saleynayo waqtiga iyo xaaladda safarka."
+              },
+              {
+                "t": "Ma dalban karaa safar qof kale?",
+                "d": "Haa. Waxaad dalban kartaa safarada fog ee xubnaha qoyska, asxaabta, ama macaamiisha adigoo bixiya faahfaahinta saxda ah."
+              }
+            ]
+          },
+          {
+            "label": "Ganacsi",
+            "key": "business",
+            "items": [
+              {
+                "t": "Ma taageertaa GetTranzport.com safarada shirkadaha ama ganacsiga?",
+                "d": "Haa. Shirkadaha waxay dalban karaan safarada fog ee shaqaalaha, madaxda, ama macaamiisha iyadoo la bixinayo qiimo cad oo hore."
+              },
+              {
+                "t": "Ma qorsheyn karaan ganacsiyada safarada mustaqbalka?",
+                "d": "Haa. Ururada waxay hore u qorsheyn karaan safarada fog, wareejinta garoonka, ama baahiyaha safar ee soo noqnoqda."
+              },
+              {
+                "t": "Sidee buu qiimaha hufan u faa'iideeyaa ganacsiyada?",
+                "d": "Ganacsiyadu waxay si degdeg ah u isbarbardhigi karaan qiimaha darawalada badan, taas oo ka caawineysa inay si hufan u maareeyaan miisaaniyadda safarka."
+              },
+              {
+                "t": "Ma jiraa ikhtiyaar xisaabaadka ganacsiga?",
+                "d": "Madal ganacsi ayaa u oggolaan doonta shirkadaha inay maareeyaan dalabyada, raacaan safarada, oo abaabulaan safarada xubnaha shaqaalaha badan."
+              },
+              {
+                "t": "Ma helaan ganacsiyadu rasiidh ama rasiidh?",
+                "d": "Haa. Rasiidhada dijitaalka ah iyo rasiidhada waxaa si otomaatig ah loo sameeyaa dhammaan safarada la dhammeeyey."
+              }
+            ]
+          },
+          {
+            "label": "Darawalada & Siyaasadda Qiimaha",
+            "key": "drivers-pricing-policy",
+            "items": [
+              {
+                "t": "Sidee darawalada ugu diiwaangeliyaan GetTranzport.com?",
+                "d": "Darawalada waxay isdiiwaangeliyaan iyagoo soo gudbinaya dukumiintiyada loo baahan yahay, macluumaadka gaadiidka, aqoonsiga, iyo caddeynta u-qalmitaanka inay ka shaqeeyaan safarada fog."
+              },
+              {
+                "t": "Yaa dejinaya qiimaha safarada?",
+                "d": "Darawalada ayaa dejinaya qiimaha safaradooda. Tani waxay abuurtaa suuq ku shaqeeya qaybta gaarka ah halkaas oo rakaabku ka dooran karaan dalabyo badan oo ay soo gudbiyeen darawalada."
+              },
+              {
+                "t": "Sidee buu madalku u hubiyaa cadaaladda qiimaha?",
+                "d": "Rakaabku waxay si degdeg ah u arki karaan dhammaan qiimaha darawalada ka hor dalbashada, taas oo hubinaysa hufnaan, tartan, iyo go'aan qaadasho hufan."
+              },
+              {
+                "t": "Maxay yihiin dukumiintiyada darawalada u baahan yihiin inay ku biiraan?",
+                "d": "Darawalada waa inay bixiyaan: Liisanka darawalka saxda ah, Warqadaha gaadiidka, Caddeynta caymiska, Aqoonsiga qaran, Sawirka darawalka, Sawirka gaadiidka, Warqadda oggolaanshaha haddii milkiilaha baabuurka uu ka duwan yahay darawalka, Aqoonsiga qaran ee milkiilaha (haddii ay khuseyso)."
+              },
+              {
+                "t": "Ma bixiyaan darawalada komishan?",
+                "d": "Haa. Lacag yar oo adeegga suuqyada ah ayaa laga jarayaa safar kasta oo la dhammeeyey si loo taageero hawlaha madalka."
+              },
+              {
+                "t": "Ma baajin karaan darawalada safarada?",
+                "d": "Haa, laakiin kaliya sababo sax ah sida dhibaatooyinka gaadiidka, xaaladaha degdegga ah, faahfaahinta rakaabka ee khaldan, ama walaacyada amniga. Baajinta soo noqnoqda waxay keeni kartaa ciqaab."
+              },
+              {
+                "t": "Sidee si degdeg ah ayey darawalada lacag u helaan?",
+                "d": "Lacagaha waxaa si ammaan ah loo habeynayaa oo loo wareejinayaa habka lacag bixinta ee darawalka ee la doorbiday iyadoo lagu saleynayo siyaasadda lacag bixinta ee dalkooda."
+              },
+              {
+                "t": "Ma oggolaan yihiin isbeddelada qiimaha?",
+                "d": "Darawalada waxay wax ka beddeli karaan qiimaha safarada wakhti kasta ka hor inta aan rakaabku dooran dalab. Marka la aqbalo, qiimaha wuxuu noqonayaa mid kama dambays ah."
+              }
+            ]
+          }
+        ],
+        "footer": {
+          "t": "Ma u baahan tahay caawimo dheeraad ah?",
+          "link": "nala soo xiriir"
+        }
+      }
+    }
+  },
   "footer": {
     "s": {
       "0": {
@@ -542,6 +871,191 @@
       }
     }
   },
+  "passenger_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Rakaabka Webka & Apps-ka Mobilada",
+        "subtitle": "Cashar faahfaahsan oo hawlgal ah — hagaha badhanka ilaa badhanka ee rakaabka."
+      },
+      "nav": {
+        "title": "Mawduucyada",
+        "module_label": "Mawduuc"
+      },
+      "m1": {
+        "title": "Mawduuc 1: Galitaanka & Helitaanka Akoonka",
+        "description": "GetTranzport waxay isticmaashaa hal hab oo aqoonsi ah oo loogu talagalay labada safrayaal cusub iyo galitaanka rakaabka jira. Isla shaashadaha galitaanka/OTP ayaa lagu dabaqaa mid kasta.",
+        "methods_title": "Hababka galitaanka",
+        "methods": [
+          "Sii wad akoonka Google",
+          "Sii wad cinwaanka emailka",
+          "Sii wad lambarka telefoonka"
+        ],
+        "steps_title": "Tallaabooyinka",
+        "steps": [
+          "Fur App-ka Webka ee GetTranzport ama App-ka Mobilada",
+          "Dooro hal hab galitaan (Google, Email, ama Telefoon)",
+          "Geli aqoonsiga loo baahan yahay",
+          "Guji Codso Koodhka Galitaanka",
+          "Geli 6-dijital ah OTP oo laguu soo diray",
+          "Guji Xaqiiji"
+        ],
+        "system_behavior": {
+          "title": "Dhaqanka nidaamka",
+          "items": [
+            "Haddii aqoonsigu cusub yahay → akoon rakaab ayaa si otomaatig ah loo abuuraa",
+            "Haddii aqoonsigu horey u jiray → waxaad gashay akoonka jira",
+            "Looma abuuro ama looma keydiyo eray sir ah"
+          ]
+        }
+      },
+      "m2": {
+        "title": "Mawduuc 2: Abuur Codsi Safar ama Gaadiid",
+        "types_title": "Noocyada safarka ee la heli karo",
+        "types": [
+          "Safar / Km (safar ku saleysan masaafada)",
+          "Safar / Hr (safar saacadeed)",
+          "Gaadiid / Kg (gaadiidka xirmooyinka)"
+        ],
+        "actions_title": "Hawshaada",
+        "actions": [
+          "Dooro nooca safarka (Safar/Km, Safar/Hr, ama Gaadiid/Kg)",
+          "Geli goobta qaadashada",
+          "Geli goobta dhigidda",
+          "Dooro taariikhda iyo waqtiga qaadashada",
+          "Dooro tirada rakaabka ama miisaanka xirmada",
+          "Dooro nooca gaadiidka ee la doorbidayo (haddii ay khuseyso)",
+          "Soo gudbi codsiga safarka ama gaadiidka"
+        ],
+        "next_steps": {
+          "title": "Maxaa xiga",
+          "text": "Codsigaaga waxaa loo faafinayaa darawallada goobta qaadashadooda ay la jaanqaadi karto goobta codsiga, nooca gaadiidka uu la jaanqaadi karo codsiga, iyo helitaanka firfircoon."
+        }
+      }
+    }
+  },
+  "passenger_manual_part_2": {
+    "s": {
+      "m3": {
+        "title": "Module 3: Dalabyada Darawalka & Xulashada",
+        "description": "Kadib markaad soo gudbiso codsi, darawallo badan ayaa soo gudbin kara dalabyo qiimo. Dalab kasta wuxuu muujinayaa magaca darawalka, faahfaahinta gaadhiga, nooca gaadhiga, iyo qiimaha la soo bandhigay.",
+        "actions_title": "Hawshaada",
+        "actions": [
+          "Dib u eeg dhammaan dalabyada darawalka si taxadar leh",
+          "Isbarbardhig qiimaha, nooca gaadhiga, iyo profile-ka darawalka",
+          "Xulo hal darawal oo aad doorbidayso"
+        ],
+        "next_steps": {
+          "title": "Maxaa xiga",
+          "text": "Darawalka la doortay wuxuu u guuraa Raacitaanka Jadwalka. Dalabyada darawalka kale si otomaatig ah ayaa loo xiraa."
+        }
+      },
+      "m4": {
+        "title": "Module 4: Lacag Bixinta & Xaqiijinta Raaca",
+        "methods_title": "Hababka lacag bixinta",
+        "methods": [
+          "Stripe (lacag bixinta kaarka)",
+          "PayPal (galitaanka akoonka PayPal)"
+        ],
+        "actions_title": "Hawshaada",
+        "actions": [
+          "Xaqiiji darawalka la doortay",
+          "U gudub lacag bixinta",
+          "Dhameystir lacag bixinta adigoo isticmaalaya Stripe ama PayPal"
+        ],
+        "after_payment": {
+          "title": "Kadib lacag bixinta",
+          "items": [
+            "Xaqiijinta lacag bixinta si degdeg ah waxay xaqiijineysaa raaca oo xidhxidhka raaca",
+            "Wicitaanka iyo sheekaysiga gudaha-app ayaa la hawlgelinayaa",
+            "Xaaladda raaca waxay noqoneysaa Xaqiijiyay si degdeg ah kadib lacag bixinta guuleysata"
+          ]
+        }
+      },
+      "m5": {
+        "title": "Module 5: Isgaarsiinta la Darawalka",
+        "channels_title": "Kanaalada",
+        "channels": [
+          "Wicitaan gudaha-app",
+          "Sheekaysiga gudaha-app"
+        ],
+        "rules_title": "Xeerarka",
+        "rules": [
+          "Isgaarsiintu waxay noqoneysaa mid la heli karo kaliya kadib lacag bixinta",
+          "Dhammaan wicitaannada iyo sheekaysiga waa bilaash, ammaan ah, oo la diiwaangeliyay si ammaan iyo taageero loogu helo"
+        ],
+        "best_practice": {
+          "title": "Habka ugu wanaagsan",
+          "text": "Isticmaal sheekaysiga xaqiijinta qaadashada; isticmaal wicitaan si loogu xakameeyo arrimaha degdega ah."
+        }
+      },
+      "m6": {
+        "title": "Module 6: Nolosha Raaca (Aragtida Rakaabka)",
+        "items": {
+          "scheduled": {
+            "title": "Raacitaanka Jadwalka",
+            "text": "Raacitaanka waa la qabsaday oo la xaqiijiyay; sugaya waqtiga qaadashada."
+          },
+          "in_progress": {
+            "title": "Hawsha Socota",
+            "text": "Xaaladda raaca waxay u beddelmaysaa Hawsha Socota marka darawalku bilaabo safarka. Waxaad raaci kartaa horumarka raaca."
+          },
+          "completed": {
+            "title": "Raacitaanka La Dhameystiray",
+            "text": "Raacitaanka wuxuu dhamaadaa markaad gaarto meesha la qabsaday. Waxay u guureysaa taariikhda Raacitaanka La Dhameystiray."
+          },
+          "cancelled": {
+            "title": "Raacitaanka La Joojiyay",
+            "text": "Raac kasta oo la joojiyay ka hor waqtiga jadwalka wuxuu ka muuqdaa Raacitaanka La Dhameystiray ujeeddo diiwaangelin ah."
+          }
+        }
+      }
+    }
+  },
+  "passenger_manual_part_3": {
+    "s": {
+      "m7": {
+        "title": "Module 7: Qiimeyn & Dib u eegis",
+        "p1": "Kadib dhammaystirka safarka, waxaad lagu weydiinayaa inaad qiimeyso darawalka adigoo isticmaalaya qiimeyn xiddigo ah iyo inaad bixiso jawaab qoraal ah oo ikhtiyaari ah.",
+        "p2": "Qiimeyntu waxay saameyn ku leedahay dhibcaha waxqabadka darawalka; jawaabtaada waxay ka caawisaa hagaajinta tayada adeegga."
+      },
+      "m8": {
+        "title": "Module 8: Lacag bixinta & Risiidhada",
+        "description": "Waxaad arki kartaa lacag bixinta dhammaystiran, risiidhada safarka, iyo habka lacag bixinta ee la isticmaalay.",
+        "receipts_title": "Risiidhada waxaa ka mid ah",
+        "items": [
+          "Faahfaahinta qaadista iyo dejinta",
+          "Qiimaha la bixiyay",
+          "Taariikhda iyo waqtiga",
+          "Tixraaca lacag bixinta"
+        ]
+      },
+      "m9": {
+        "title": "Module 9: Ogeysiisyada",
+        "description": "Ogeysiisyada digniinta waxaa ka mid ah dalabyada darawalka ee la helay, xaqiijinta safarka, cusboonaysiinta imaatinka darawalka, iyo ogeysiisyada dhammaystirka safarka.",
+        "note": "Hawlgeli ogeysiisyada si aad uga fogaato inaad ka maqnaato cusboonaysiinta."
+      },
+      "m10": {
+        "title": "Module 10: Profile & Dejinta",
+        "items": [
+          "Maareynta profile-ka — Cusboonaysii macluumaadkaaga shaqsiga ah iyo faahfaahinta xiriirka. Dhammaan xogta rakaabka si ammaan ah ayaa loo qarxiyay.",
+          "Ikhtiyaarro kale — Ka bax, muujinta nooca app-ka"
+        ]
+      },
+      "notes": {
+        "title": "Xusuusinta Muhiimka ah ee Rakaabka",
+        "items": [
+          "Had iyo jeer si taxaddar leh u eeg dalabyada darawalka ka hor inta aan la dooran",
+          "Hubi in lacag bixinta la dhammaystiray si loo xaqiijiyo safarkaaga",
+          "Isticmaal isgaarsiinta app-ka si loo ilaaliyo amniga",
+          "Bixi qiimeyn daacad ah ka dib safar kasta"
+        ]
+      },
+      "footer": {
+        "text": "Dhammaadka Buugga Rakaabka. Wixii taageero ah, booqo",
+        "link_text": "Taageerada GetTranzport"
+      }
+    }
+  },
   "resend_otp_code": "Dib u dir koodhka gudaha",
   "resend_otp_email": "Ma helin koodh?",
   "ride_pick_up_am": "AM",
@@ -556,6 +1070,37 @@
   "sign_up_email_text": "Markaad isdiiwaangeliso, waxaad ku raacsan tahay",
   "sign_up_email_text_2": "sida sidoo kale",
   "sign_up_phone_label": "Lambarka Telefoonka",
+  "support": {
+    "support_0": {
+      "s": {
+        "tag": "taageerada macaamiisha",
+        "t": "Ma haysaa su'aal? fariin dir",
+        "cards": [
+          {
+            "t": "24/7 Wadahadal Toos ah",
+            "badge": "ONLINE",
+            "d": "La xiriir adeegyada macaamiisha."
+          },
+          {
+            "t": "Jadwal Wicitaan",
+            "d": "Had iyo jeer diyaar (saacadaha xafiiska kaliya).",
+            "label": "Jadwal"
+          }
+        ],
+        "form": {
+          "t": "Fariin Noogu Dir Foomka Xiriirka",
+          "d": "Waxaan halkan u joognaa inaan kaa caawino su'aalahaaga. Fadlan buuxi foomka hoose waxaanan ku soo laaban doonaa sida ugu dhakhsaha badan.",
+          "l_01": "Magaca",
+          "lp_01": "Magacaaga oo dhameystiran",
+          "l_02": "Email",
+          "lp_02": "Cinwaankaaga email",
+          "l_03": "Fariin",
+          "lp_03": "Fariintaada",
+          "b_01": "Dir Fariin"
+        }
+      }
+    }
+  },
   "tab_return": "Dib u soo celi",
   "verify_email_text": "Waxaan kuu dirnay koodhkaaga",
   "verify_email_text_2": "Fadlan hubi oo geli koodhka",

@@ -184,6 +184,335 @@
       }
     }
   },
+  "driver_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Auriga Web & Mobile Apps",
+        "subtitle": "Diligens operativa tutorialis — dux ad ducem pro aurigis."
+      },
+      "nav": {
+        "title": "Contenta",
+        "module_label": "Modulus"
+      },
+      "m1": {
+        "title": "Modulus 1: Login & Accessus Ratio",
+        "description": "GetTranzport unam authenticationis rationem adhibet pro tam novo aurigae subscripto quam pro existing aurigae login. Eadem login/OTP paginae adhibentur pro utroque.",
+        "methods_title": "Methodi Login",
+        "methods": [
+          "Perge cum Google Ratio",
+          "Perge cum Inscriptione Electronica",
+          "Perge cum Numero Telephonico"
+        ],
+        "steps_title": "Gradus",
+        "steps": [
+          "Aperi GetTranzport Auriga Web App vel Mobile App",
+          "Elige unam methodum login (Google, Email, vel Phone)",
+          "Introduce necessarium credentiale",
+          "Clica Postula Login Codicem",
+          "Introduce 6-digitum OTP tibi missum",
+          "Clica Verifica"
+        ],
+        "system_behavior": {
+          "title": "Systematis habitus",
+          "items": [
+            "Si credentiale novum est → ratio aurigae automatice creatur",
+            "Si credentiale iam existit → in existing ratione logas",
+            "Nulla tessera creatur aut servatur"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_2": {
+    "s": {
+      "m2": {
+        "title": "Modulus 2: Domus Aurigae – Petitiones & Offertae",
+        "description": "Domus Aurigae ordinatur per tabulas et filtrationes generis itineris: Itineris/Km, Itineris/Hr, et Traditionis/Kg.",
+        "tabs_title": "Tabulae",
+        "tabs": {
+          "new_requests": "Novae Petitiones — Omnes petitiones itineris aut traditionis quarum loca sumptionis intra tuum spatium geographicum cadunt",
+          "my_offers": "Meae Offertae — Omnes petitiones itineris ubi iam pretium mercedis submisisti; exspectans electionem passengeris"
+        },
+        "actions_title": "Novae Petitiones – tuae actiones",
+        "actions": [
+          "Recensere singula petitionis",
+          "Clicca Pretium Offertae",
+          "Inserere mercedis quantitatem",
+          "Submittere offeram"
+        ],
+        "footer_note": "Postquam submiseris, petitio movetur a Novis Petitionibus ad Meas Offertas."
+      },
+      "m3": {
+        "title": "Modulus 3: Vita Itineris",
+        "scheduled": {
+          "title": "Itineribus Constitutis",
+          "items": [
+            "Passenger eliget aurigam et solutionem perficit",
+            "Iter movetur a Meis Offertis ad Itineribus Constitutis",
+            "Auriga et passenger coniunguntur per vocem et chat in app (liber)"
+          ]
+        },
+        "confirmed": {
+          "title": "Itineribus Confirmatis",
+          "description": "Iter confirmatur statim post solutionem. Modus solutionis: Stripe (charta) aut PayPal (login ad rationem PayPal)."
+        },
+        "in_progress": {
+          "title": "In Progresso",
+          "description": "Cum incipis aurigare passengerem ad destinatum locum, status itineris mutatur in In Progresso."
+        },
+        "completed": {
+          "title": "Itineribus Completi",
+          "description": "Iter movetur ad Itineribus Completis cum passenger ad destinatum locum pervenit, aut cum iter cancellatur ante datum/horam constitutam. Itineribus Completi etiam ut recordatio et vestigatio funguntur."
+        }
+      },
+      "m4": {
+        "title": "Modulus 4: Communicatio",
+        "description": "Communicatio incipit tantum post solutionem passengeris.",
+        "methods": {
+          "call": "Vocatio in-app — Voces vocatio intra app",
+          "chat": "Chat Messenger in-app — Nuntii textuales intra app"
+        },
+        "rules": {
+          "title": "Regulae",
+          "items": [
+            "Communicatio gratuita est",
+            "Nullae numeri telephonici personales requiruntur aut suadentur"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_3": {
+    "s": {
+      "m5": {
+        "title": "Modulus 5: Merces & Solventes",
+        "earnings": {
+          "title": "Merces",
+          "description": "Tu mereris 70.01% de pretio vecturae statuto per iter. GetTranzport retinet 29.99% pro sustentatione et sumptibus operativis."
+        },
+        "pending": {
+          "title": "Merces Pendentes",
+          "description": "Merces quae accumulatae sunt sed nondum solutae. Solvuntur in cyclo solventium hebdomadali."
+        },
+        "payout_methods": {
+          "title": "Modi Solventium",
+          "items": [
+            "Ratio PayPal",
+            "Ratio Payoneer"
+          ]
+        },
+        "history": {
+          "title": "Historia",
+          "description": "Ostendit dies solventium, summas solutas, et modum solutionis usum."
+        }
+      },
+      "m6": {
+        "title": "Modulus 6: Vehiculum & Configuratio Servitii",
+        "vehicles": {
+          "title": "Vehicula",
+          "description": "Ducatores vel onerarii plura vehicula registrare possunt. Imagines vehiculorum necessariae:",
+          "images": [
+            "Aspectus frontalis (tabula visibilis)",
+            "Aspectus posterior (tabula visibilis)",
+            "Aspectus sinistrus",
+            "Aspectus dexter"
+          ],
+          "footer": "Imagines obscurae vel incertae non verificabuntur."
+        },
+        "capacity": {
+          "title": "Icones Capacitatis",
+          "description": "Repraesentant capacitatem sedendi vel oneris actualem. Selige tantum capacitates reales (ex. vehiculum 4-viatorum non potest seligi ut Minibus vel Bus)."
+        },
+        "type_toggles": {
+          "title": "Toggle Typorum Vehiculorum",
+          "description": "Haec repraesentant categoriam servitii quam offerre potes. Typi praesto:",
+          "list": "Economy • Comfort • Premium VIP • Negotium • SUV • Van • Minibus • Bus • Delivery",
+          "on": "Toggle ON → Peticiones pro illo vehiculo recipis.",
+          "off": "Toggle OFF → Nulla petitiones pro illo vehiculo."
+        }
+      },
+      "m7": {
+        "title": "Modulus 7: Documenta & Verificatio",
+        "items": [
+          "Omnia documenta necessaria upload; nulla documenta obscura vel incerta accipienda sunt.",
+          "Status verificatus significat documenta recensita et approbata esse a turma subsidii GetTranzport."
+        ]
+      },
+      "m8": {
+        "title": "Modulus 8: Logica Areae Pickup",
+        "description": "Regiones et provincias/states praefectae pickup determinant radius geographicum operationis tuae.",
+        "example": "Exemplum: Si Canada + Ontario seligis, petitiones tantum intra Ontario recipis."
+      }
+    }
+  },
+  "driver_manual_part_4": {
+    "s": {
+      "m9": {
+        "title": "Modulus 9: Notificationes Control",
+        "description": "Serva omnes notificationes in ON semper.",
+        "items": [
+          "ON → Recepis real-time nuntios de itineribus",
+          "OFF → Potest te deficere a petitionibus itinerum et renovationibus"
+        ]
+      },
+      "m10": {
+        "title": "Modulus 10: Recensiones & Performantia",
+        "items": {
+          "reviews": "Recensiones — Feedback a vectoribus de moribus et habitu vehiculorum",
+          "ratings": "Aestimations — Ex stellis aestimationibus calculatae; afficiunt tuam visibilitatem, fidem, et opportunitates itinerum"
+        }
+      },
+      "m11": {
+        "title": "Modulus 11: Administratio Carrier / Flotta",
+        "items": {
+          "carrier": "Carrier — Entitas legalis vel individuum plures duces administrans (proprietarius solus, societas, vel societas incorporata)",
+          "driver": "Dux — Individuum cum vehiculo approbato et documentis verificatis",
+          "drivers_under_me": "Ducentes sub me — Applicat cum carrier vel dux alios duces sub uno ratione administrat"
+        }
+      },
+      "m12": {
+        "title": "Modulus 12: Personal Information & Configurationes",
+        "items": {
+          "profile": "Profilis sustentatio — Informationes personales et corporatae renovari possunt; omnia data et documenta secure encrypta sunt",
+          "other": "Aliae configurationes — Exitus, app versionis display"
+        }
+      },
+      "footer": {
+        "text": "Finis Manualis Ductor. Pro auxilio, visita",
+        "link_text": "GetTranzport Support"
+      }
+    }
+  },
+  "faq": {
+    "faq_0": {
+      "s": {
+        "tag": "FAQs",
+        "t": "Quaestiones Saepe Rogatae",
+        "tabs": [
+          {
+            "label": "Generale",
+            "key": "general",
+            "items": [
+              {
+                "t": "Quid est GetTranzport.com?",
+                "d": "GetTranzport.com est globalis longi itineris vehiculum conducendi suggestum, ubi conductores professionales suas ipsorum pretium statuant, et vectores optiones optimas statim in foro aperto eligunt."
+              },
+              {
+                "t": "Quomodo operatur suggestum?",
+                "d": "Conductores diversas pretium submissiones faciunt, vectores optiones comparant, optimam oblationem eligunt, et suum iter confirmant—celeriter, aequabiliter, et aperte."
+              },
+              {
+                "t": "Estne GetTranzport.com in toto orbe terrarum?",
+                "d": "Ita. Suggestum in omnibus urbibus et regionibus operatur, plures linguas sustinet, et omnes monetarum formas accipit."
+              },
+              {
+                "t": "Quomodo iter conducere possum?",
+                "d": "Intra locum tuum sumendi et destinationem, recensere submissiones pretium conductorum, optimam oblationem eligere, et tuam reservationem confirmare."
+              },
+              {
+                "t": "Quid genus itinerum suggestum sustinet?",
+                "d": "Suggestum in longis itineribus, interurbani, transstatales, et transfrontales itineribus specialiter versatur."
+              }
+            ]
+          },
+          {
+            "label": "Personale",
+            "key": "personal",
+            "items": [
+              {
+                "t": "Possumne meum praefertum conductorem eligere?",
+                "d": "Ita. Potes plures pretium conductorum comparare et tuum praefertum conductorem eligere secundum sumptus, commoditatem, aestimationem, vel disponibilitatem."
+              },
+              {
+                "t": "Quae personalia notitia requiruntur?",
+                "d": "Solum notitia fundamentalia, ut nomen tuum, punctum sumendi, destinationem, et activam contactum informationem."
+              },
+              {
+                "t": "Estne mea personalis data protecta?",
+                "d": "Certe. Omnis notitia usoris encrypta est et secundum internationalis data-protectionis normas tractatur."
+              },
+              {
+                "t": "Possumne iter conductum cancellare?",
+                "d": "Ita. Cancellations permittuntur secundum nostram officialem cancellationem consilium, quod regulas refundendi explicat secundum tempus et statum itineris."
+              },
+              {
+                "t": "Possumne reservationem pro alio facere?",
+                "d": "Ita. Potes longi itineris vehicula pro membris familiae, amicis, vel clientibus reservare, praebendo eorum accurata notitia."
+              }
+            ]
+          },
+          {
+            "label": "Negotium",
+            "key": "business",
+            "items": [
+              {
+                "t": "Sustinetne GetTranzport.com negotium vel iter corporatum?",
+                "d": "Ita. Societates possunt longi itineris vehicula pro operariis, moderatoribus, vel clientibus cum claris praemissis pretium reservare."
+              },
+              {
+                "t": "Possuntne negotia futuros itineres disponere?",
+                "d": "Ita. Organizationes possunt longi itineris itinera, transferentias ad aeroportus, vel iter recurrentes praeschedulare."
+              },
+              {
+                "t": "Quomodo pretium transparentis negotiis prodest?",
+                "d": "Negotia possunt plures pretium conductorum statim comparare, quod adiuvat eos ad administrandum itineris budget magis efficaciter."
+              },
+              {
+                "t": "Estne optio pro rationibus negotiis?",
+                "d": "Portal negotialis permittet societatibus administrare reservationes, sequi itinera, et iter pro pluribus membris staff ordinare."
+              },
+              {
+                "t": "Accipiuntne negotia facturas vel receptas?",
+                "d": "Ita. Receptae digitales et facturae automatice generantur pro omnibus completis itineribus."
+              }
+            ]
+          },
+          {
+            "label": "Conductores & Politica Pretium",
+            "key": "drivers-pricing-policy",
+            "items": [
+              {
+                "t": "Quomodo conductores in GetTranzport.com subscripsere possunt?",
+                "d": "Conductores registrare possunt submittendo documenta necessaria, informationem vehiculi, identificationem, et probationem eligibilitatis ad longi itineris vehicula operanda."
+              },
+              {
+                "t": "Quis pretium statuit?",
+                "d": "Conductores sua ipsorum pretium itinerum statuunt. Hoc creat forum privatum, ubi vectores ex pluribus oblationibus submissionibus conductorum eligunt."
+              },
+              {
+                "t": "Quomodo suggestum aequitatem pretii curat?",
+                "d": "Vectores omnia pretium conductorum statim ante reservationem vident, quod apertionem, competitionem, et decisionem transparentem curat."
+              },
+              {
+                "t": "Quae documenta conductores ad iungendum necessaria sunt?",
+                "d": "Conductores debent praebere: Licentiam validam, Documenta vehiculi, Probationem assecurationis, ID nationalem, Photographem conductoris, Photographem vehiculi, Litteras auctoritatis si dominus vehiculi ab conductore differat, ID nationalem domini (si applicabile)."
+              },
+              {
+                "t": "Solventne conductores commissiones?",
+                "d": "Ita. Parva merces servitii mercatus per completum iter deducta est ad operationes suggesti sustinendas."
+              },
+              {
+                "t": "Possuntne conductores itineres cancellare?",
+                "d": "Ita, sed tantum pro validis causis, ut quaestiones vehiculi, casus, incorrectae notitiae vectores, vel curas de securitate. Frequentiae cancellationes poenas attrahere possunt."
+              },
+              {
+                "t": "Quam cito conductores solvuntur?",
+                "d": "Solutiones secure processae sunt et ad methodum solutionis praefertam conductoris transferuntur secundum consilium solutionis eorum regionis."
+              },
+              {
+                "t": "Permittunturne mutationes pretii?",
+                "d": "Conductores possunt suas pretium itinerum quovis tempore antequam vector oblationem eligat. Semel acceptum, pretium fit finale."
+              }
+            ]
+          }
+        ],
+        "footer": {
+          "t": "Plura auxilium opus est?",
+          "link": "contactus"
+        }
+      }
+    }
+  },
   "footer": {
     "s": {
       "0": {
@@ -542,6 +871,191 @@
       }
     }
   },
+  "passenger_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Passenger Web & Mobile Apps",
+        "subtitle": "Tutorialis operativus accuratus — dux ad button ad button pro passengeribus."
+      },
+      "nav": {
+        "title": "Contenta",
+        "module_label": "Modulus"
+      },
+      "m1": {
+        "title": "Modulus 1: Login & Accessus Ratio",
+        "description": "GetTranzport unam authenticationis rationem adhibet pro tam novo passenger sign-up quam existing passenger login. Eadem login/OTP paginae adhibentur ad utrumque.",
+        "methods_title": "Methodi login",
+        "methods": [
+          "Perge cum Google Account",
+          "Perge cum Inscriptione Electronica",
+          "Perge cum Numero Telephonico"
+        ],
+        "steps_title": "Gradus",
+        "steps": [
+          "Aperi GetTranzport Web App vel Mobile App",
+          "Elige unam methodum login (Google, Email, vel Phone)",
+          "Introduce necessarium credentiale",
+          "Clica Request Login Code",
+          "Introduce 6-digit OTP tibi missum",
+          "Clica Verify"
+        ],
+        "system_behavior": {
+          "title": "Systematis comportamentum",
+          "items": [
+            "Si credentiale novum est → ratio passengeris automatice creatur",
+            "Si credentiale iam existit → in ratione existenti logatus es",
+            "Nulla tessera creatur aut servatur"
+          ]
+        }
+      },
+      "m2": {
+        "title": "Modulus 2: Crea Iter vel Petitionem Traditionis",
+        "types_title": "Genera itinerum praesto",
+        "types": [
+          "Iter / Km (itineribus distantiae fundatis)",
+          "Iter / Hr (itineribus horariis)",
+          "Traditio / Kg (traditio sarcinae)"
+        ],
+        "actions_title": "Tuae actiones",
+        "actions": [
+          "Elige genus itineris (Iter/Km, Iter/Hr, vel Traditio/Kg)",
+          "Introduce locum sumendi",
+          "Introduce locum tradendi",
+          "Elige diem et horam sumendi",
+          "Elige numerum passengerum vel pondus sarcinae",
+          "Elige genus vehiculi praefertum (si applicabile)",
+          "Submitte petitionem itineris vel traditionis"
+        ],
+        "next_steps": {
+          "title": "Quid fit postea",
+          "text": "Petitionem tuam ad conductores diffunditur quorum area sumendi petitioni locum, genus vehiculi petitioni, et disponibilitas activa convenit."
+        }
+      }
+    }
+  },
+  "passenger_manual_part_2": {
+    "s": {
+      "m3": {
+        "title": "Modulus 3: Offertae et Selectio Vectorum",
+        "description": "Postquam petitionem submisisti, multi vectores offertae mercedis submittunt. Unaquaeque offerta nomen vectoris, details vehiculi, genus vehiculi, et pretium mercedis oblatae ostendit.",
+        "actions_title": "Tuae actiones",
+        "actions": [
+          "Omnes offertae vectorum diligenter recensere",
+          "Pretium, genus vehiculi, et profile vectoris comparare",
+          "Unum vectorem praefertum eligere"
+        ],
+        "next_steps": {
+          "title": "Quid postea fit",
+          "text": "Electus vector in Iter Programmatum transit. Aliae offertae vectorum automatice clauduntur."
+        }
+      },
+      "m4": {
+        "title": "Modulus 4: Solutio et Confirmatio Iter",
+        "methods_title": "Modi solutionis",
+        "methods": [
+          "Stripe (solutio per chartam)",
+          "PayPal (login in ratione PayPal)"
+        ],
+        "actions_title": "Tuae actiones",
+        "actions": [
+          "Confirmare electum vectorem",
+          "Procedere ad solutionem",
+          "Completere solutionem utens Stripe vel PayPal"
+        ],
+        "after_payment": {
+          "title": "Post solutionem",
+          "items": [
+            "Confirmatio solutionis statim iter confirmat et details itineris claudit",
+            "Vocatio et chat in-app activantur",
+            "Status itineris statim post solutionem feliciter confirmatur"
+          ]
+        }
+      },
+      "m5": {
+        "title": "Modulus 5: Communicatio cum Vectore",
+        "channels_title": "Canales",
+        "channels": [
+          "Vocatio in-app",
+          "Chat Messenger in-app"
+        ],
+        "rules_title": "Regulae",
+        "rules": [
+          "Communicatio tantum post solutionem praesto fit",
+          "Omnes vocationes et chats sine pretio, secure, et ad salutem et auxilium adnotantur"
+        ],
+        "best_practice": {
+          "title": "Optima praxis",
+          "text": "Utere chat ad confirmationes subvectionis; utere vocatio ad coordinationem urgentem."
+        }
+      },
+      "m6": {
+        "title": "Modulus 6: Vita Iteris (Visus Passengeris)",
+        "items": {
+          "scheduled": {
+            "title": "Iter Programmata",
+            "text": "Iter reservatum et confirmatum est; tempus subvectionis exspectat."
+          },
+          "in_progress": {
+            "title": "In Progressu",
+            "text": "Status itineris in Progressu mutatur cum vector iter incipit. Progressum itineris sequi potes."
+          },
+          "completed": {
+            "title": "Iter Completa",
+            "text": "Iter completur cum ad destinatum reservatum pervenis. In historiam Iterum Completorum transit."
+          },
+          "cancelled": {
+            "title": "Iter Annullatum",
+            "text": "Quodlibet iter annullatum ante tempus programmata in Itera Completa ad recordationem apparet."
+          }
+        }
+      }
+    }
+  },
+  "passenger_manual_part_3": {
+    "s": {
+      "m7": {
+        "title": "Modulus 7: Ratings et Recensiones",
+        "p1": "Post completum iter, adductor ad te rogatur ut aurigam per stellas aestimes et optionalem scriptam responsionem relinque.",
+        "p2": "Aestimationes afficiunt aurigae perficiendi punctum; tua responsio adiuvat ad qualitatem servitii emendandam."
+      },
+      "m8": {
+        "title": "Modulus 8: Solutiones et Receipts",
+        "description": "Potes videre solutiones completas, recepta itineris, et modum solutionis adhibitum.",
+        "receipts_title": "Receipts includunt",
+        "items": [
+          "Details de pickup et drop-off",
+          "Tariffa soluta",
+          "Data et hora",
+          "Referentia solutionis"
+        ]
+      },
+      "m9": {
+        "title": "Modulus 9: Notificationes",
+        "description": "Notificationes includunt aurigae oblationes receptas, confirmationem itineris, updates de adventu aurigae, et notificationes de completione itineris.",
+        "note": "Serva notificationes ON ne updates desint."
+      },
+      "m10": {
+        "title": "Modulus 10: Profilum et Instillationes",
+        "items": [
+          "Administratio profili — Update informationes personales et contactus. Omnia data vectorum secure encrypta sunt.",
+          "Aliae optiones — Exire, app versionem ostendere"
+        ]
+      },
+      "notes": {
+        "title": "Notae Importantes Vectorum",
+        "items": [
+          "Semper diligenter recensere aurigae oblationes ante selectionem",
+          "Certe solutionem completam esse ad confirmandum iter tuum",
+          "Utere communicatione in-app pro salute",
+          "Praebe honestas aestimationes post singula itinera"
+        ]
+      },
+      "footer": {
+        "text": "Finis Manualis Vectorum. Pro auxilio, visita",
+        "link_text": "GetTranzport Support"
+      }
+    }
+  },
   "resend_otp_code": "Codicem iterum mitte in",
   "resend_otp_email": "Non accepisti codicem?",
   "ride_pick_up_am": "AM",
@@ -556,6 +1070,37 @@
   "sign_up_email_text": "Per registrationem, consentis ad nostra",
   "sign_up_email_text_2": "ut etiam",
   "sign_up_phone_label": "Numerus Telephonicus",
+  "support": {
+    "support_0": {
+      "s": {
+        "tag": "supportus clientium",
+        "t": "Habes quaestionem? mitte nuntium",
+        "cards": [
+          {
+            "t": "24/7 Chat Vivum",
+            "badge": "IN LINEA",
+            "d": "Contactus cum ministeriis clientium."
+          },
+          {
+            "t": "Conferentiam Constitue",
+            "d": "Semper praesto (solum horis officii).",
+            "label": "Constitue"
+          }
+        ],
+        "form": {
+          "t": "Nuntium Nobis Per Formam Contactus",
+          "d": "Adsumus ut te adiuvemus cum quaestionibus quas habere potes. Quaeso, implere formam infra et cito ad te revertamur.",
+          "l_01": "Nomen",
+          "lp_01": "Tuum plenum nomen",
+          "l_02": "Email",
+          "lp_02": "Tua inscriptio electronica",
+          "l_03": "Nuntius",
+          "lp_03": "Tuus nuntius",
+          "b_01": "Mitte Nuntium"
+        }
+      }
+    }
+  },
   "tab_return": "Redde",
   "verify_email_text": "Codicem ad te misimus",
   "verify_email_text_2": "quaeso reprehende id et inserere codicem",

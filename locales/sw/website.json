@@ -184,6 +184,335 @@
       }
     }
   },
+  "driver_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Dereva Tovuti & Programu za Simu",
+        "subtitle": "Mwongozo wa kina wa operesheni — mwongozo wa kitufe hadi kitufe kwa madereva."
+      },
+      "nav": {
+        "title": "Maudhui",
+        "module_label": "Moduli"
+      },
+      "m1": {
+        "title": "Moduli 1: Ingia & Ufikiaji wa Akaunti",
+        "description": "GetTranzport inatumia mtiririko mmoja wa uthibitishaji kwa ajili ya usajili wa dereva mpya na kuingia kwa dereva aliyepo. Skrini za kuingia/OTP zinafaa kwa kila mmoja.",
+        "methods_title": "Njia za kuingia",
+        "methods": [
+          "Endelea na Akaunti ya Google",
+          "Endelea na Anwani ya Barua Pepe",
+          "Endelea na Nambari ya Simu"
+        ],
+        "steps_title": "Hatua",
+        "steps": [
+          "Fungua Programu ya Tovuti ya GetTranzport Dereva au Programu ya Simu",
+          "Chagua njia moja ya kuingia (Google, Barua Pepe, au Simu)",
+          "Ingiza kitambulisho kinachohitajika",
+          "Bonyeza Ombi la Nambari ya Kuingia",
+          "Ingiza OTP ya tarakimu 6 iliyotumwa kwako",
+          "Bonyeza Thibitisha"
+        ],
+        "system_behavior": {
+          "title": "Tabia ya mfumo",
+          "items": [
+            "Ikiwa kitambulisho ni kipya → akaunti ya dereva inaundwa kiotomatiki",
+            "Ikiwa kitambulisho tayari kinapatikana → umeingia kwenye akaunti iliyopo,",
+            "Hakuna nenosiri linaloundwa au kuhifadhiwa"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_2": {
+    "s": {
+      "m2": {
+        "title": "Moduli 2: Nyumbani kwa Dereva – Maombi na Mipango",
+        "description": "Nyumbani kwa Dereva imeandaliwa kwa tabo na vichujio vya aina ya safari: Safari/Km, Safari/Saa, na Uwasilishaji/Kg.",
+        "tabs_title": "Tabo",
+        "tabs": {
+          "new_requests": "Maombi Mapya — Maombi yote ya abiria au uwasilishaji ambayo maeneo ya kuchukua yan falling ndani ya mzunguko wako wa kijiografia",
+          "my_offers": "Mipango Yangu — Maombi yote ya safari ambapo tayari umewasilisha bei ya fare; inasubiri uchaguzi wa abiria"
+        },
+        "actions_title": "Maombi Mapya – vitendo vyako",
+        "actions": [
+          "Kagua maelezo ya ombi",
+          "Bonyeza Bei ya Mipango",
+          "Ingiza kiasi cha fare",
+          "Wasilisha mpango"
+        ],
+        "footer_note": "Baada ya kuwasilisha, ombi linahamia kutoka Maombi Mapya hadi Mipango Yangu."
+      },
+      "m3": {
+        "title": "Moduli 3: Mzunguko wa Safari",
+        "scheduled": {
+          "title": "Safari Zilizopangwa",
+          "items": [
+            "Abiria anachagua dereva na kukamilisha malipo",
+            "Safari inahamia kutoka Mipango Yangu hadi Safari Zilizopangwa",
+            "Dereva na abiria wanaunganishwa kupitia simu na gumzo ndani ya programu (bila malipo)"
+          ]
+        },
+        "confirmed": {
+          "title": "Safari Zilizothibitishwa",
+          "description": "Safari inathibitishwa mara moja baada ya malipo. Njia za malipo: Stripe (kadi) au PayPal (kuingia kwenye akaunti ya PayPal)."
+        },
+        "in_progress": {
+          "title": "Inayoendelea",
+          "description": "Unapoanza kumpeleka abiria kwenye eneo alilokata tiketi, hali ya safari inabadilika kuwa Inayoendelea."
+        },
+        "completed": {
+          "title": "Safari Zilizokamilika",
+          "description": "Safari inahamia kwenye Safari Zilizokamilika wakati abiria anafika kwenye eneo alilokata tiketi, au wakati safari inaghairiwa kabla ya tarehe/saa iliyopangwa. Safari Zilizokamilika pia hutumika kama rekodi na kufuatilia."
+        }
+      },
+      "m4": {
+        "title": "Moduli 4: Mawasiliano",
+        "description": "Mawasiliano yanaanza tu baada ya malipo ya abiria.",
+        "methods": {
+          "call": "Simu ndani ya programu — Simu za sauti ndani ya programu",
+          "chat": "Mjumbe wa Gumzo ndani ya programu — Ujumbe wa maandiko ndani ya programu"
+        },
+        "rules": {
+          "title": "Sheria",
+          "items": [
+            "Mawasiliano ni bure",
+            "Hapana nambari za simu za kibinafsi zinahitajika au kuhamasishwa"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_3": {
+    "s": {
+      "m5": {
+        "title": "Moduli 5: Mapato na Malipo",
+        "earnings": {
+          "title": "Mapato",
+          "description": "Unapata 70.01% ya bei iliyoelezwa kwa kila safari. GetTranzport inashikilia 29.99% kwa ajili ya matengenezo na gharama za uendeshaji."
+        },
+        "pending": {
+          "title": "Mapato Yanayosubiri",
+          "description": "Mapato ambayo yamekusanywa lakini bado hayajalipwa. Yanapewa wakati wa mzunguko wa malipo wa kila wiki."
+        },
+        "payout_methods": {
+          "title": "Njia za Malipo",
+          "items": [
+            "Akaunti ya PayPal",
+            "Akaunti ya Payoneer"
+          ]
+        },
+        "history": {
+          "title": "Historia",
+          "description": "Inaonyesha tarehe za malipo, kiasi kilicholipwa, na njia ya malipo iliyotumika."
+        }
+      },
+      "m6": {
+        "title": "Moduli 6: Usanidi wa Gari na Huduma",
+        "vehicles": {
+          "title": "Magari",
+          "description": "Madereva au wabebaji wanaweza kujiandikisha magari zaidi ya moja. Picha za gari zinazohitajika:",
+          "images": [
+            "Mtazamo wa mbele (nambari ya usajili inaonekana)",
+            "Mtazamo wa nyuma (nambari ya usajili inaonekana)",
+            "Mtazamo wa upande wa kushoto",
+            "Mtazamo wa upande wa kulia"
+          ],
+          "footer": "Picha zilizofifishwa au zisizo wazi hazitathminiwa."
+        },
+        "capacity": {
+          "title": "Ikoni za Uwezo",
+          "description": "Zinaonyesha uwezo halisi wa kukalia au kubeba. Chagua uwezo halisi tu (mfano: gari la abiria 4 haliwezi kuchaguliwa kama Minibus au Bus)."
+        },
+        "type_toggles": {
+          "title": "Mabadiliko ya Aina ya Gari",
+          "description": "Hizi zinaonyesha kundi la huduma unaloweza kutoa. Aina zinazopatikana:",
+          "list": "Uchumi • Faraja • Premium VIP • Biashara • SUV • Van • Minibus • Bus • Uwasilishaji",
+          "on": "Geuza KATI → Unapata maombi kwa aina hiyo ya gari.",
+          "off": "Geuza OFF → Hakuna maombi kwa aina hiyo ya gari."
+        }
+      },
+      "m7": {
+        "title": "Moduli 7: Nyaraka na Uthibitishaji",
+        "items": [
+          "Pakia nyaraka zote zinazohitajika; nyaraka zilizofifishwa au zisizo wazi hazikubaliwi.",
+          "Hali ya kuthibitishwa inamaanisha nyaraka zimeangaliwa na kuidhinishwa na timu ya msaada ya GetTranzport."
+        ]
+      },
+      "m8": {
+        "title": "Moduli 8: Mantiki ya Eneo la Kuchukua",
+        "description": "Nchi na mikoa/mikoa inayopendekezwa za kuchukua zinatengeneza radius ya kijiografia ya shughuli zako.",
+        "example": "Mfano: Ikiwa unachagua Canada + Ontario, unapata maombi tu ndani ya Ontario."
+      }
+    }
+  },
+  "driver_manual_part_4": {
+    "s": {
+      "m9": {
+        "title": "Moduli ya 9: Udhibiti wa Arifa",
+        "description": "Hifadhi kila swichi ya arifa ikiwa ON kila wakati.",
+        "items": [
+          "ON → Unapata arifa za safari za wakati halisi",
+          "OFF → Unaweza kukosa maombi ya safari na masasisho"
+        ]
+      },
+      "m10": {
+        "title": "Moduli ya 10: Mapitio na Utendaji",
+        "items": {
+          "reviews": "Mapitio — Maoni ya abiria kuhusu tabia na mtazamo wa dereva",
+          "ratings": "Madaraja — Yanahesabiwa kutoka kwa madaraja ya nyota; yanathiri mwonekano wako, uaminifu, na fursa za safari"
+        }
+      },
+      "m11": {
+        "title": "Moduli ya 11: Usimamizi wa Watoa Huduma / Fleet",
+        "items": {
+          "carrier": "Mtoa huduma — Kituo cha kisheria au mtu binafsi anayesimamia madereva wengi (mwenye biashara binafsi, ushirikiano, au kampuni iliyoanzishwa)",
+          "driver": "Dereva — Mtu mwenye gari lililothibitishwa na nyaraka zilizothibitishwa",
+          "drivers_under_me": "Madereva chini yangu — Inatumika wakati mtoa huduma au dereva anasimamia madereva wengine chini ya akaunti moja"
+        }
+      },
+      "m12": {
+        "title": "Moduli ya 12: Taarifa Binafsi na Mipangilio",
+        "items": {
+          "profile": "Matengenezo ya wasifu — Taarifa za kibinafsi na za kampuni zinaweza kusasishwa; data na nyaraka zote zimehifadhiwa kwa usalama",
+          "other": "Mipangilio mingine — Kutoka, kuonyesha toleo la programu"
+        }
+      },
+      "footer": {
+        "text": "Mwisho wa Mwongozo wa Dereva. Kwa msaada, tembelea",
+        "link_text": "Msaada wa GetTranzport"
+      }
+    }
+  },
+  "faq": {
+    "faq_0": {
+      "s": {
+        "tag": "Maswali ya Mara kwa Mara",
+        "t": "Maswali Yanayoulizwa Mara kwa Mara",
+        "tabs": [
+          {
+            "label": "Kawaida",
+            "key": "general",
+            "items": [
+              {
+                "t": "GetTranzport.com ni nini?",
+                "d": "GetTranzport.com ni jukwaa la kimataifa la kukodisha magari kwa umbali mrefu ambapo madereva wa kitaalamu huweka bei zao, na abiria huchagua chaguo bora mara moja katika soko wazi."
+              },
+              {
+                "t": "Jukwaa linafanya kazi vipi?",
+                "d": "Madereva huwasilisha bei tofauti, abiria hulinganisha chaguzi, kuchagua ofa bora, na kuthibitisha safari yao—haraka, haki, na wazi."
+              },
+              {
+                "t": "Je, GetTranzport.com inapatikana duniani kote?",
+                "d": "Ndio. Jukwaa linafanya kazi katika miji na nchi zote, linaunga mkono lugha nyingi, na linakubali sarafu zote."
+              },
+              {
+                "t": "Ninavyoweza kuagiza safari?",
+                "d": "Ingiza eneo lako la kuchukuliwa na marudio, pitia bei za madereva, chagua ofa bora, na uthibitisha booking yako."
+              },
+              {
+                "t": "Ni aina gani za safari jukwaa linaunga mkono?",
+                "d": "Jukwaa linafanya kazi katika safari za umbali mrefu, kati ya miji, kati ya majimbo, na safari za kuvuka mipaka."
+              }
+            ]
+          },
+          {
+            "label": "Binafsi",
+            "key": "personal",
+            "items": [
+              {
+                "t": "Je, naweza kuchagua dereva ninayempenda?",
+                "d": "Ndio. Unaweza kulinganisha bei za madereva wengi na kuchagua dereva unayempenda kulingana na gharama, faraja, kiwango, au upatikanaji."
+              },
+              {
+                "t": "Ni taarifa gani za kibinafsi zinahitajika?",
+                "d": "Taarifa za msingi tu kama vile jina lako, eneo la kuchukuliwa, marudio, na taarifa za mawasiliano zinazofanya kazi."
+              },
+              {
+                "t": "Je, data zangu za kibinafsi zinalindwa?",
+                "d": "Hakika. Taarifa zote za watumiaji zimefichwa na kushughulikiwa kulingana na viwango vya kimataifa vya ulinzi wa data."
+              },
+              {
+                "t": "Je, naweza kufuta safari niliyoiagiza?",
+                "d": "Ndio. Kufutwa kunaruhusiwa kulingana na sera yetu rasmi ya kufuta, ambayo inaelezea sheria za kurejesha kulingana na wakati na hali ya safari."
+              },
+              {
+                "t": "Je, naweza kufanya booking kwa mtu mwingine?",
+                "d": "Ndio. Unaweza kuagiza safari za umbali mrefu kwa wanachama wa familia, marafiki, au wateja kwa kutoa maelezo yao sahihi."
+              }
+            ]
+          },
+          {
+            "label": "Biashara",
+            "key": "business",
+            "items": [
+              {
+                "t": "Je, GetTranzport.com inaunga mkono safari za biashara?",
+                "d": "Ndio. Makampuni yanaweza kuagiza safari za umbali mrefu kwa wafanyakazi, wakurugenzi, au wateja kwa bei wazi kabla."
+              },
+              {
+                "t": "Je, biashara zinaweza kupanga safari za baadaye?",
+                "d": "Ndio. Mashirika yanaweza kupanga safari za umbali mrefu, usafiri wa uwanja wa ndege, au mahitaji ya safari yanayorudiwa."
+              },
+              {
+                "t": "Je, bei wazi inafaidi biashara vipi?",
+                "d": "Biashara zinaweza kulinganisha viwango vya madereva wengi mara moja, ambayo inawasaidia kudhibiti bajeti za safari kwa ufanisi zaidi."
+              },
+              {
+                "t": "Je, kuna chaguo la akaunti za biashara?",
+                "d": "Portali ya biashara itawawezesha makampuni kusimamia bookings, kufuatilia safari, na kupanga safari kwa wafanyakazi wengi."
+              },
+              {
+                "t": "Je, biashara zinapata ankara au risiti?",
+                "d": "Ndio. Risiti za kidijitali na ankara zinaandaliwa moja kwa moja kwa safari zote zilizokamilika."
+              }
+            ]
+          },
+          {
+            "label": "Madereva na Sera ya Bei",
+            "key": "drivers-pricing-policy",
+            "items": [
+              {
+                "t": "Madereva wanaweza kujiandikisha vipi kwenye GetTranzport.com?",
+                "d": "Madereva wanaweza kujiandikisha kwa kuwasilisha nyaraka zinazohitajika, taarifa za gari, kitambulisho, na uthibitisho wa uwezo wa kufanya safari za umbali mrefu."
+              },
+              {
+                "t": "Nani anayeweka bei za safari?",
+                "d": "Madereva huweka bei zao za safari. Hii inaunda soko linaloendeshwa na sekta binafsi ambapo abiria huchagua kutoka kwa ofa nyingi zilizowasilishwa na madereva."
+              },
+              {
+                "t": "Jukwaa linawezaje kuhakikisha haki ya bei?",
+                "d": "Abiria wanaona bei zote za madereva mara moja kabla ya kuagiza, kuhakikisha uwazi, ushindani, na maamuzi wazi."
+              },
+              {
+                "t": "Ni nyaraka gani madereva wanahitaji kujiunga?",
+                "d": "Madereva lazima watoe: Leseni halali ya dereva, Nyaraka za gari, Uthibitisho wa bima, Kitambulisho cha kitaifa, Picha ya dereva, Picha ya gari, Barua ya idhini ikiwa mmiliki wa gari ni tofauti na dereva, Kitambulisho cha kitaifa cha mmiliki (ikiwa inahitajika)."
+              },
+              {
+                "t": "Je, madereva wanalipa kamisheni?",
+                "d": "Ndio. Ada ndogo ya huduma ya soko inakatwa kwa kila safari iliyokamilika ili kusaidia shughuli za jukwaa."
+              },
+              {
+                "t": "Je, madereva wanaweza kufuta safari?",
+                "d": "Ndio, lakini tu kwa sababu halali kama vile matatizo ya gari, dharura, maelezo yasiyo sahihi ya abiria, au wasiwasi wa usalama. Kufutwa mara kwa mara kunaweza kuvutia adhabu."
+              },
+              {
+                "t": "Madereva wanapata malipo kwa haraka vipi?",
+                "d": "Malipo yanashughulikiwa kwa usalama na kuhamishwa kwa njia ya malipo inayopendekezwa na dereva kulingana na sera ya malipo ya nchi yao."
+              },
+              {
+                "t": "Je, mabadiliko ya bei yanaruhusiwa?",
+                "d": "Madereva wanaweza kubadilisha bei zao za safari wakati wowote kabla ya abiria kuchagua ofa. Mara ikikubaliwa, bei inakuwa ya mwisho."
+              }
+            ]
+          }
+        ],
+        "footer": {
+          "t": "Unahitaji msaada zaidi?",
+          "link": "wasiliana nasi"
+        }
+      }
+    }
+  },
   "footer": {
     "s": {
       "0": {
@@ -542,6 +871,191 @@
       }
     }
   },
+  "passenger_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Abiria Mtandaoni & Programu za Simu",
+        "subtitle": "Mwongozo wa kina wa operesheni - mwongozo wa kitufe hadi kitufe kwa abiria."
+      },
+      "nav": {
+        "title": "Maudhui",
+        "module_label": "Moduli"
+      },
+      "m1": {
+        "title": "Moduli 1: Ingia & Upatikanaji wa Akaunti",
+        "description": "GetTranzport inatumia mtiririko mmoja wa uthibitishaji kwa usajili wa abiria wapya na kuingia kwa abiria waliopo. Skrini za kuingia/OTP zinafaa kwa kila mmoja.",
+        "methods_title": "Njia za kuingia",
+        "methods": [
+          "Endelea na Akaunti ya Google",
+          "Endelea na Anwani ya Barua pepe",
+          "Endelea na Nambari ya Simu"
+        ],
+        "steps_title": "Hatua",
+        "steps": [
+          "Fungua Programu ya Mtandaoni ya GetTranzport au Programu ya Simu",
+          "Chagua njia moja ya kuingia (Google, Barua pepe, au Simu)",
+          "Ingiza kitambulisho kinachohitajika",
+          "Bonyeza Ombi la Koodi ya Kuingia",
+          "Ingiza OTP ya tarakimu 6 iliyotumwa kwako",
+          "Bonyeza Thibitisha"
+        ],
+        "system_behavior": {
+          "title": "Tabia ya mfumo",
+          "items": [
+            "Ikiwa kitambulisho ni kipya → akaunti ya abiria inaundwa kiotomatiki",
+            "Ikiwa kitambulisho tayari kinapatikana → umeingia kwenye akaunti iliyopo",
+            "Hakuna nenosiri linaloundwa au kuhifadhiwa"
+          ]
+        }
+      },
+      "m2": {
+        "title": "Moduli 2: Unda Ombi la Safari au Uwasilishaji",
+        "types_title": "Aina za safari zinazopatikana",
+        "types": [
+          "Safari / Km (safari zinazotegemea umbali)",
+          "Safari / Hr (safari za saa)",
+          "Uwasilishaji / Kg (uwasilishaji wa kifurushi)"
+        ],
+        "actions_title": "Vitendo vyako",
+        "actions": [
+          "Chagua aina ya safari (Safari/Km, Safari/Hr, au Uwasilishaji/Kg)",
+          "Ingiza eneo la kuchukuliwa",
+          "Ingiza eneo la kushushia",
+          "Chagua tarehe na wakati wa kuchukuliwa",
+          "Chagua idadi ya abiria au uzito wa kifurushi",
+          "Chagua aina ya gari inayopendelewa (ikiwa inahitajika)",
+          "Wasilisha ombi la safari au uwasilishaji"
+        ],
+        "next_steps": {
+          "title": "Nini kinatokea baadaye",
+          "text": "Ombi lako linatangazwa kwa madereva ambao eneo la kuchukuliwa linalingana na eneo la ombi, aina ya gari inalingana na ombi, na upatikanaji ni hai."
+        }
+      }
+    }
+  },
+  "passenger_manual_part_2": {
+    "s": {
+      "m3": {
+        "title": "Moduli 3: Ofa za Dereva na Uchaguzi",
+        "description": "Baada ya kuwasilisha ombi, madereva wengi wanaweza kuwasilisha ofa za nauli. Kila ofa inaonyesha jina la dereva, maelezo ya gari, aina ya gari, na bei ya ofa iliyotolewa.",
+        "actions_title": "Vitendo vyako",
+        "actions": [
+          "Pitia ofa zote za madereva kwa makini",
+          "Linganisha bei, aina ya gari, na wasifu wa dereva",
+          "Chagua dereva mmoja unayependelea"
+        ],
+        "next_steps": {
+          "title": "Nini kinatokea baadaye",
+          "text": "Dereva aliyechaguliwa anahamia kwenye Safari Iliyojadiliwa. Ofa nyingine za madereva zinafungwa moja kwa moja."
+        }
+      },
+      "m4": {
+        "title": "Moduli 4: Malipo na Uthibitisho wa Safari",
+        "methods_title": "Njia za malipo",
+        "methods": [
+          "Stripe (malipo kwa kadi)",
+          "PayPal (kuingia kwenye akaunti ya PayPal)"
+        ],
+        "actions_title": "Vitendo vyako",
+        "actions": [
+          "Thibitisha dereva uliyemchagua",
+          "Endelea na malipo",
+          "Kamilisha malipo kwa kutumia Stripe au PayPal"
+        ],
+        "after_payment": {
+          "title": "Baada ya malipo",
+          "items": [
+            "Uthibitisho wa malipo unathibitisha safari mara moja na kufunga maelezo ya safari",
+            "Kipiga simu na gumzo ndani ya programu vinawashwa",
+            "Hali ya safari inakuwa Imehakikishwa mara moja baada ya malipo kufanikiwa"
+          ]
+        }
+      },
+      "m5": {
+        "title": "Moduli 5: Mawasiliano na Dereva",
+        "channels_title": "Mik channels",
+        "channels": [
+          "Kipiga simu ndani ya programu",
+          "Gumzo la ndani ya programu"
+        ],
+        "rules_title": "Sheria",
+        "rules": [
+          "Mawasiliano yanapatikana tu baada ya malipo",
+          "Mawasiliano yote ya simu na gumzo ni bure, salama, na yanaandikwa kwa ajili ya usalama na msaada"
+        ],
+        "best_practice": {
+          "title": "Njia bora",
+          "text": "Tumia gumzo kwa uthibitisho wa kuchukuliwa; tumia simu kwa uratibu wa dharura."
+        }
+      },
+      "m6": {
+        "title": "Moduli 6: Mzunguko wa Safari (Mtazamo wa Abiria)",
+        "items": {
+          "scheduled": {
+            "title": "Safari Iliyojadiliwa",
+            "text": "Safari imepangwa na kuthibitishwa; inasubiri muda wa kuchukuliwa."
+          },
+          "in_progress": {
+            "title": "Inaendelea",
+            "text": "Hali ya safari inabadilika kuwa Inaendelea wakati dereva anaanza safari. Unaweza kufuatilia maendeleo ya safari."
+          },
+          "completed": {
+            "title": "Safari Imeisha",
+            "text": "Safari inakamilika unapofika kwenye eneo ulilopanga. Inahamia kwenye historia ya Safari Iliyokamilika."
+          },
+          "cancelled": {
+            "title": "Safari Imeghairiwa",
+            "text": "Safari yoyote iliyoghairiwa kabla ya muda uliopangwa inaonekana kwenye Safari Iliyokamilika kwa ajili ya kumbukumbu."
+          }
+        }
+      }
+    }
+  },
+  "passenger_manual_part_3": {
+    "s": {
+      "m7": {
+        "title": "Moduli ya 7: Nafasi na Maoni",
+        "p1": "Baada ya kumaliza safari, unahimizwa kutoa alama kwa dereva kwa kutumia alama za nyota na kuacha maoni ya hiari kwa maandiko.",
+        "p2": "Nafasi zinaathiri alama ya utendaji wa dereva; maoni yako yanasaidia kuboresha ubora wa huduma."
+      },
+      "m8": {
+        "title": "Moduli ya 8: Malipo na Risiti",
+        "description": "Unaweza kuona malipo yaliyokamilika, risiti za safari, na njia ya malipo iliyotumika.",
+        "receipts_title": "Risiti zinajumuisha",
+        "items": [
+          "Maelezo ya kuchukua na kuacha",
+          "Kiasi kilicholipwa",
+          "Tarehe na wakati",
+          "Marejeo ya malipo"
+        ]
+      },
+      "m9": {
+        "title": "Moduli ya 9: Arifa",
+        "description": "Arifa za onyo zinajumuisha ofa za dereva zilizopokelewa, uthibitisho wa safari, masasisho ya kuwasili kwa dereva, na arifa za kukamilika kwa safari.",
+        "note": "Hifadhi arifa ZILIZO ON ili kuepuka kukosa masasisho."
+      },
+      "m10": {
+        "title": "Moduli ya 10: Profaili na Mipangilio",
+        "items": [
+          "Usimamizi wa profaili — Sasisha taarifa za kibinafsi na maelezo ya mawasiliano. Taarifa zote za abiria zimehifadhiwa kwa usalama.",
+          "Chaguzi nyingine — Toka, onyesha toleo la programu"
+        ]
+      },
+      "notes": {
+        "title": "Maelezo Muhimu ya Abiria",
+        "items": [
+          "Daima angalia ofa za dereva kwa makini kabla ya kuchagua",
+          "Hakikisha malipo yamekamilika ili kuthibitisha safari yako",
+          "Tumia mawasiliano ya ndani ya programu kwa usalama",
+          "Toa alama za ukweli baada ya kila safari"
+        ]
+      },
+      "footer": {
+        "text": "Mwisho wa Mwongozo wa Abiria. Kwa msaada, tembelea",
+        "link_text": "Pata Msaada wa GetTranzport"
+      }
+    }
+  },
   "resend_otp_code": "Tuma tena msimbo katika",
   "resend_otp_email": "Hukupata nambari?",
   "ride_pick_up_am": "AM",
@@ -556,6 +1070,37 @@
   "sign_up_email_text": "Kwa kujiandikisha, unakubali masharti yetu",
   "sign_up_email_text_2": "pamoja na",
   "sign_up_phone_label": "Nambari ya Simu",
+  "support": {
+    "support_0": {
+      "s": {
+        "tag": "usaidizi wa wateja",
+        "t": "Una swali lolote? tuma ujumbe",
+        "cards": [
+          {
+            "t": "Chat ya Moja kwa Moja 24/7",
+            "badge": "MTANDAONI",
+            "d": "Wasiliana na huduma za wateja."
+          },
+          {
+            "t": "Panga Simu",
+            "d": "Inapatikana kila wakati (saa za ofisi tu).",
+            "label": "Panga"
+          }
+        ],
+        "form": {
+          "t": "Tuma Ujumbe Kwetu Kupitia Fomu ya Mawasiliano",
+          "d": "Tuko hapa kukusaidia na maswali yoyote unayoweza kuwa nayo. Tafadhali jaza fomu hapa chini na tutakurudi haraka iwezekanavyo.",
+          "l_01": "Jina",
+          "lp_01": "Jina lako kamili",
+          "l_02": "Barua pepe",
+          "lp_02": "Anuani yako ya barua pepe",
+          "l_03": "Ujumbe",
+          "lp_03": "Ujumbe wako",
+          "b_01": "Tuma Ujumbe"
+        }
+      }
+    }
+  },
   "tab_return": "Rudisha",
   "verify_email_text": "Tumetuma msimbo kwa yako",
   "verify_email_text_2": "tafadhali angalia na ingiza msimbo",

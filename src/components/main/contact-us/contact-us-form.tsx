@@ -4,8 +4,9 @@ import SubmitButton from "@/components/ui/buttons/submit-button";
 import useContact from "./hook/use-contact";
 import InputField from "@/components/ui/form/input-field";
 import TextareaField from "@/components/ui/form/textarea-field";
+import { SupportForm } from "@/types/translation";
 
-export default function ContactUsForm() {
+export default function ContactUsForm({ ftd }: { ftd: SupportForm }) {
   const { register, onSubmit, formState } = useContact();
   const { errors, isSubmitting } = formState;
 
@@ -15,9 +16,9 @@ export default function ContactUsForm() {
         <InputField
           icon={""}
           showIcon={false}
-          label="Name"
+          label={ftd.l_01}
           type="text"
-          placeholder="Your full name"
+          placeholder={ftd.lp_01}
           {...register("name")}
           errorMessage={errors.name}
           inputClassName="!pr-0"
@@ -25,22 +26,22 @@ export default function ContactUsForm() {
         <InputField
           icon={""}
           showIcon={false}
-          label="Email"
-          placeholder="Your email address"
+          label={ftd.l_02}
+          placeholder={ftd.lp_02}
           type="email"
           {...register("email")}
           errorMessage={errors.email}
           className="md:col-span-2"
         />
         <TextareaField
-          label="Message"
-          placeholder="Your message"
+          label={ftd.l_03}
+          placeholder={ftd.lp_03}
           {...register("message")}
           errorMessage={errors.message}
         />
       </div>
       <SubmitButton isSubmitting={isSubmitting} className="w-full">
-        Send Message
+        {ftd.b_01}
       </SubmitButton>
     </form>
   );

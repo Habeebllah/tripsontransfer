@@ -184,6 +184,335 @@
       }
     }
   },
+  "driver_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Driver Web & Mobile Apps",
+        "subtitle": "Detailed operational tutorial — button-to-button guide for drivers."
+      },
+      "nav": {
+        "title": "Contents",
+        "module_label": "Module"
+      },
+      "m1": {
+        "title": "Module 1: Login & Account Access",
+        "description": "GetTranzport uses a single authentication flow for both new driver sign-up and existing driver login. The same login/OTP screens apply to each.",
+        "methods_title": "Login methods",
+        "methods": [
+          "Continue with Google Account",
+          "Continue with Email Address",
+          "Continue with Phone Number"
+        ],
+        "steps_title": "Steps",
+        "steps": [
+          "Open the GetTranzport Driver Web App or Mobile App",
+          "Select one login method (Google, Email, or Phone)",
+          "Enter the required credential",
+          "Click Request Login Code",
+          "Enter the 6-digit OTP sent to you",
+          "Click Verify"
+        ],
+        "system_behavior": {
+          "title": "System behaviour",
+          "items": [
+            "If the credential is new → a driver account is automatically created",
+            "If the credential already exists → you are logged into the existing account",
+            "No password is created or stored"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_2": {
+    "s": {
+      "m2": {
+        "title": "Modulo 2: Ŝoforo Hejmen - Petoj kaj Ofertoj",
+        "description": "Ŝoforo Hejmen estas organizita laŭ langetoj kaj filtriloj por veturtipoj: Veturo/Km, Veturo/Horo, kaj Liverado/Kg.",
+        "tabs_title": "Langetoj",
+        "tabs": {
+          "new_requests": "Novaj Petoj - Ĉiuj petoj pri pasaĝeraj veturoj aŭ liveradoj, kies preno-lokoj falas ene de via geografia radiuso",
+          "my_offers": "Miaj Ofertoj - Ĉiuj petoj pri veturoj, kie vi jam sendis prezon; atendante elekton de pasaĝero"
+        },
+        "actions_title": "Novaj Petoj - viaj agoj",
+        "actions": [
+          "Revizii detalojn pri la peto",
+          "Alklaki Ofertan Prezon",
+          "Enigi prezon",
+          "Sendi oferton"
+        ],
+        "footer_note": "Post kiam vi sendas, la peto moviĝas de Novaj Petoj al Miaj Ofertoj."
+      },
+      "m3": {
+        "title": "Modulo 3: Veturciklo",
+        "scheduled": {
+          "title": "Planitaj Veturoj",
+          "items": [
+            "Pasaĝero elektas ŝoforon kaj kompletigas pagon",
+            "Veturo moviĝas de Miaj Ofertoj al Planitaj Veturoj",
+            "Ŝoforo kaj pasaĝero estas konektitaj per en-aplika voko kaj babilejo (senpage)"
+          ]
+        },
+        "confirmed": {
+          "title": "Konfirmitaj Veturoj",
+          "description": "Veturo estas konfirmita tuj post pago. Pagmetodoj: Stripe (karto) aŭ PayPal (ensaluto al PayPal-konto)."
+        },
+        "in_progress": {
+          "title": "En progreso",
+          "description": "Kiam vi komencas veturigi la pasaĝeron al la mendita celloko, la veturstato ŝanĝiĝas al En progreso."
+        },
+        "completed": {
+          "title": "Finitaj Veturoj",
+          "description": "Veturo moviĝas al Finitaj Veturoj kiam la pasaĝero atingas la menditan celloko, aŭ kiam la veturo estas nuligita antaŭ la planita dato/horo. Finitaj Veturoj ankaŭ servas kiel registro kaj spurado."
+        }
+      },
+      "m4": {
+        "title": "Modulo 4: Komunikado",
+        "description": "Komunikado komenciĝas nur post la pago de la pasaĝero.",
+        "methods": {
+          "call": "En-aplikaĵa Voko — Voĉvokoj ene de la aplikaĵo",
+          "chat": "En-aplikaĵa Babilejo Mesaĝilo — Tekstmesaĝado ene de la aplikaĵo"
+        },
+        "rules": {
+          "title": "Reguloj",
+          "items": [
+            "Komunikado estas senpaga",
+            "Neniuj personaj telefonnumeroj estas necesaj aŭ kuraĝigataj"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_3": {
+    "s": {
+      "m5": {
+        "title": "Modulo 5: Gajnoj kaj Pagoj",
+        "earnings": {
+          "title": "Gajnoj",
+          "description": "Vi gajnas 70.01% de la deklarita prezo por ĉiu veturo. GetTranzport retenas 29.99% por bontenado kaj funkciaj kostoj."
+        },
+        "pending": {
+          "title": "Atendantaj Gajnoj",
+          "description": "Gajnoj kiuj akumuliĝis sed ankoraŭ ne estis pagitaj. Ili estas pagataj dum la semajna pagciklo."
+        },
+        "payout_methods": {
+          "title": "Pagmetodoj",
+          "items": [
+            "PayPal-Konto",
+            "Payoneer-Konto"
+          ]
+        },
+        "history": {
+          "title": "Historio",
+          "description": "Montras pagdatojn, pagitajn sumojn kaj la uzitan pagmetodon."
+        }
+      },
+      "m6": {
+        "title": "Modulo 6: Veturila & Serva Agordo",
+        "vehicles": {
+          "title": "Veturiloj",
+          "description": "Ŝoforoj aŭ transportistoj rajtas registri pli ol unu veturilon. Bezonataj veturilaj bildoj:",
+          "images": [
+            "Antaŭa vido (videbla numerplato)",
+            "Malantaŭa vido (videbla numerplato)",
+            "Maldekstra vido",
+            "Dekstra vido"
+          ],
+          "footer": "Malklaraj aŭ neklaraj bildoj ne estos kontrolitaj."
+        },
+        "capacity": {
+          "title": "Kapacitajn ikonojn",
+          "description": "Reprezentas faktan sidlokon aŭ ŝarĝkapaciton. Elektu nur realismajn kapacitojn (ekz. 4-persona veturilo ne povas esti elektita kiel Mikrobuso aŭ Buso)."
+        },
+        "type_toggles": {
+          "title": "Ŝaltiloj por veturiltipo",
+          "description": "Ĉi tiuj reprezentas la servokategorion, kiun vi povas oferti. Haveblaj tipoj:",
+          "list": "Ekonomia • Komforta • Premium VIP • Komerca • SUV • Kamioneto • Mikrobuso • Buso • Liverado",
+          "on": "Ŝalti → Vi ricevas petojn por tiu veturiltipo.",
+          "off": "MALŜALTI → Neniuj petoj por tiu veturiltipo."
+        }
+      },
+      "m7": {
+        "title": "Modulo 7: Dokumentoj kaj Konfirmo",
+        "items": [
+          "Alŝutu ĉiujn bezonatajn dokumentojn; neniuj malklaraj aŭ neklaraj dokumentoj estas akceptitaj.",
+          "Konfirmita stato signifas, ke dokumentoj estis reviziitaj kaj aprobitaj de la subtena teamo de GetTranzport."
+        ]
+      },
+      "m8": {
+        "title": "Modulo 8: Logiko de Prena Areo",
+        "description": "Preferataj prenolandoj kaj provincoj/ŝtatoj determinas la geografian radiuson de via operacio.",
+        "example": "Ekzemplo: Se vi elektas Kanado + Ontario, vi ricevas petojn nur ene de Ontario."
+      }
+    }
+  },
+  "driver_manual_part_4": {
+    "s": {
+      "m9": {
+        "title": "Modulo 9: Kontrolo de Sciigoj",
+        "description": "Tenu ĉiujn sciigajn ŝaltilojn ĉiam ŜALTITAJ.",
+        "items": [
+          "ŜALTITA → Vi ricevas realtempajn veturajn alarmojn",
+          "MALŜALTITA → Vi eble maltrafos veturpetojn kaj ĝisdatigojn"
+        ]
+      },
+      "m10": {
+        "title": "Modulo 10: Recenzoj kaj Elfaro",
+        "items": {
+          "reviews": "Recenzoj — Pasaĝeraj komentoj pri veturkonduto kaj sinteno",
+          "ratings": "Rangigoj — Kalkulitaj el stelrangigoj; ili influas vian videblecon, fidon kaj veturŝancojn"
+        }
+      },
+      "m11": {
+        "title": "Modulo 11: Transportisto / Flotadministrado",
+        "items": {
+          "carrier": "Transportisto — Jura ento aŭ individuo administranta plurajn ŝoforojn (sola posedanto, partnereco aŭ korporacio)",
+          "driver": "Ŝoforo — Individuo kun aprobita veturilo kaj konfirmitaj dokumentoj",
+          "drivers_under_me": "Ŝoforoj sub mi — Validas kiam transportisto aŭ ŝoforo administras aliajn ŝoforojn sub unu konto"
+        }
+      },
+      "m12": {
+        "title": "Modulo 12: Personaj Informoj kaj Agordoj",
+        "items": {
+          "profile": "Profilprizorgado — Personaj kaj entreprenaj informoj povas esti ĝisdatigitaj; ĉiuj datumoj kaj dokumentoj estas sekure ĉifritaj",
+          "other": "Aliaj agordoj — Elsaluti, montriĝo de aplikaĵversio"
+        }
+      },
+      "footer": {
+        "text": "Fino de la Ŝofora Manlibro. Por subteno, vizitu",
+        "link_text": "GetTranzport-Subteno"
+      }
+    }
+  },
+  "faq": {
+    "faq_0": {
+      "s": {
+        "tag": "FAQs",
+        "t": "Oftaj Demandoj",
+        "tabs": [
+          {
+            "label": "Ĝenerala",
+            "key": "ĝenerala",
+            "items": [
+              {
+                "t": "Kio estas GetTranzport.com?",
+                "d": "GetTranzport.com estas tutmonda platformo por lui longdistancajn veturojn, kie profesiaj ŝoforoj mem difinas siajn prezojn, kaj pasaĝeroj tuj elektas la plej bonan opcion en travidebla merkato."
+              },
+              {
+                "t": "Kiel funkcias la platformo?",
+                "d": "Ŝoforoj sendas malsamajn prezojn, pasaĝeroj komparas opciojn, elektas la plej bonan oferton kaj konfirmas sian veturon - rapide, juste kaj travidebla."
+              },
+              {
+                "t": "Ĉu GetTranzport.com estas havebla tutmonde?",
+                "d": "Jes. La platformo funkcias en ĉiuj urboj kaj landoj, subtenas plurajn lingvojn kaj akceptas ĉiujn valutojn."
+              },
+              {
+                "t": "Kiel mi mendas veturon?",
+                "d": "Enigu vian veturon kaj cellokon, kontrolu la prezojn de ŝoforoj, elektu la plej bonan oferton kaj konfirmu vian rezervon."
+              },
+              {
+                "t": "Kiajn veturojn subtenas la platformo?",
+                "d": "La platformo specialiĝas pri longdistancaj, interurbaj, transŝtataj kaj translimaj vojaĝoj."
+              }
+            ]
+          },
+          {
+            "label": "Persona",
+            "key": "personala",
+            "items": [
+              {
+                "t": "Ĉu mi povas elekti mian preferatan ŝoforon?",
+                "d": "Jes. Vi povas kompari prezojn por pluraj ŝoforoj kaj elekti vian preferatan ŝoforon laŭ kosto, komforto, rangigo aŭ havebleco."
+              },
+              {
+                "t": "Kiaj personaj informoj estas bezonataj?",
+                "d": "Nur bazaj detaloj kiel via nomo, prenopunkto, celloko kaj aktivaj kontaktinformoj."
+              },
+              {
+                "t": "Ĉu miaj personaj datumoj estas protektitaj?",
+                "d": "Absolute. Ĉiuj uzantinformoj estas ĉifritaj kaj traktataj laŭ internaciaj datenprotektaj normoj."
+              },
+              {
+                "t": "Ĉu mi povas nuligi menditan veturon?",
+                "d": "Jes. Nuligoj estas permesitaj laŭ nia oficiala nuliga politiko, kiu klarigas repagajn regulojn depende de la tempo kaj veturstato."
+              },
+              {
+                "t": "Ĉu mi povas rezervi por iu alia?",
+                "d": "Jes. Vi povas rezervi longdistancajn veturojn por familianoj, amikoj aŭ klientoj provizante iliajn precizajn detalojn."
+              }
+            ]
+          },
+          {
+            "label": "Business",
+            "key": "business",
+            "items": [
+              {
+                "t": "Ĉu GetTranzport.com subtenas entreprenajn aŭ komercajn vojaĝojn?",
+                "d": "Jes. Firmaoj povas rezervi longdistancajn veturojn por dungitoj, oficuloj aŭ klientoj kun klaraj antaŭaj prezoj."
+              },
+              {
+                "t": "Ĉu entreprenoj povas plani estontajn veturojn?",
+                "d": "Jes. Organizoj povas antaŭplani longdistancajn vojaĝojn, flughavenajn translokigojn aŭ ripetantajn vojaĝbezonojn."
+              },
+              {
+                "t": "Kiel travidebla prezo profitigas entreprenojn?",
+                "d": "Entreprenoj povas tuj kompari tarifojn por pluraj ŝoforoj, kio helpas ilin pli efike administri vojaĝbuĝetojn."
+              },
+              {
+                "t": "Ĉu ekzistas opcio por komercaj kontoj?",
+                "d": "Komerca portalo permesos al kompanioj administri rezervojn, spuri veturojn kaj organizi vojaĝojn por pluraj dungitoj."
+              },
+              {
+                "t": "Ĉu entreprenoj ricevas fakturojn aŭ kvitancojn?",
+                "d": "Jes. Ciferecaj kvitancoj kaj fakturoj estas aŭtomate generitaj por ĉiuj finitaj veturoj."
+              }
+            ]
+          },
+          {
+            "label": "Ŝoforoj kaj Prezpolitiko",
+            "key": "drivers-prezidaj-politiko",
+            "items": [
+              {
+                "t": "Kiel ŝoforoj registriĝas ĉe GetTranzport.com?",
+                "d": "Ŝoforoj povas registriĝi per sendado de necesaj dokumentoj, veturilinformoj, identigo kaj pruvo de rajto funkciigi longdistancajn veturojn."
+              },
+              {
+                "t": "Kiu difinas la prezojn?",
+                "d": "Ŝoforoj mem difinas siajn veturprezojn. Ĉi tio kreas privatan merkaton, kie pasaĝeroj elektas el pluraj ofertoj senditaj de ŝoforoj."
+              },
+              {
+                "t": "Kiel la platformo certigas prezojustecon?",
+                "d": "Pasaĝeroj vidas ĉiujn prezojn de ŝoforoj tuj antaŭ ol rezervi, certigante malfermitecon, konkurencon kaj travideblan decidiĝon."
+              },
+              {
+                "t": "Kiujn dokumentojn ŝoforoj bezonas por aliĝi?",
+                "d": "Ŝoforoj devas provizi: Validan stirpermesilon, Veturilajn dokumentojn, Pruvon pri asekuro, Nacian identigilon, Foton de ŝoforo, Foton de veturilo, Rajtigan leteron se la aŭtoposedanto estas malsama ol la ŝoforo, Nacian identigilon de la posedanto (se aplikeble)."
+              },
+              {
+                "t": "Ĉu ŝoforoj pagas komisionojn?",
+                "d": "Jes. Malgranda foirejo-servokosto estas subtrahata por ĉiu kompletigita veturo por subteni la funkciadon de la platformo."
+              },
+              {
+                "t": "Ĉu ŝoforoj povas nuligi veturojn?",
+                "d": "Jes, sed nur pro validaj kialoj kiel veturilaj problemoj, krizoj, malĝustaj pasaĝeraj detaloj aŭ sekurecaj zorgoj. Oftaj nuligoj povas altiri punojn."
+              },
+              {
+                "t": "Kiom rapide ŝoforoj estas pagataj?",
+                "d": "Pagoj estas prilaboritaj sekure kaj transdonitaj al la preferata pagmetodo de la ŝoforo laŭ la pagpolitiko de ilia lando."
+              },
+              {
+                "t": "Ĉu prezŝanĝoj estas permesitaj?",
+                "d": "Ŝoforoj povas ĝustigi siajn biletprezojn iam ajn antaŭ ol la pasaĝero elektas oferton. Post akcepto, la prezo fariĝas fina."
+              }
+            ]
+          }
+        ],
+        "footer": {
+          "t": "Ĉu vi bezonas pli da helpo?",
+          "link": "kontaktu nin"
+        }
+      }
+    }
+  },
   "footer": {
     "s": {
       "0": {
@@ -542,6 +871,191 @@
       }
     }
   },
+  "passenger_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Pasaĝeraj TTT- kaj Poŝtelefonaj Aplikaĵoj",
+        "subtitle": "Detala funkciiga lernilo — buton-al-butona gvidilo por pasaĝeroj."
+      },
+      "nav": {
+        "title": "Enhavo",
+        "module_label": "Modulo"
+      },
+      "m1": {
+        "title": "Modulo 1: Ensaluto kaj Aliro al Konto",
+        "description": "GetTranzport uzas unuopan aŭtentikan fluon por kaj nova pasaĝera registrado kaj ekzistanta pasaĝera ensaluto. La samaj ensalutaj/OTP-ekranoj validas por ĉiu.",
+        "methods_title": "Ensalutaj metodoj",
+        "methods": [
+          "Daŭrigu kun Google-Konto",
+          "Daŭrigu kun Retpoŝtadreso",
+          "Daŭrigu kun Telefonnumero"
+        ],
+        "steps_title": "Paŝoj",
+        "steps": [
+          "Malfermu la GetTranzport TTT-Aplikaĵon aŭ Poŝtelefonan Aplikaĵon",
+          "Elektu unu ensalutan metodon (Google, Retpoŝto aŭ Telefono)",
+          "Enigu la bezonatan akreditaĵon",
+          "Alklaku Peti Ensalutan Kodon",
+          "Enigu la 6-ciferan OTP senditan al vi",
+          "Alklaku Konfirmi"
+        ],
+        "system_behavior": {
+          "title": "Sistema konduto",
+          "items": [
+            "Se la akreditaĵo estas nova → pasaĝera konto estas aŭtomate kreita",
+            "Se la akreditaĵo jam ekzistas → vi estas ensalutitaj en la ekzistantan konton",
+            "Neniu pasvorto estas kreita aŭ konservita"
+          ]
+        }
+      },
+      "m2": {
+        "title": "Modulo 2: Krei Veturpeton aŭ Liveran Peton",
+        "types_title": "Disponeblaj veturtipoj",
+        "types": [
+          "Veturo / Km (distanc-bazitaj veturoj)",
+          "Veturo / Horo (horaj veturoj)",
+          "Liverado / Kg (pakaĵliverado)"
+        ],
+        "actions_title": "Viaj agoj",
+        "actions": [
+          "Elektu veturtipon (Veturo/Km, Veturo/Horo, aŭ Liverado/Kg)",
+          "Enigu prenolokon",
+          "Enigu liverlokon",
+          "Elektu prenodaton kaj horon",
+          "Elektu nombron da pasaĝeroj aŭ pakaĵpezon",
+          "Elektu preferatan veturiltipon (se aplikeble)",
+          "Sendi veturpeton aŭ liveran"
+        ],
+        "next_steps": {
+          "title": "Kio okazas poste",
+          "text": "Via peto estas elsendita al ŝoforoj kies prenoareo kongruas kun la petoloko, veturiltipo kongruas kun la peto, kaj havebleco estas aktiva."
+        }
+      }
+    }
+  },
+  "passenger_manual_part_2": {
+    "s": {
+      "m3": {
+        "title": "Modulo 3: Ŝoforaj Ofertoj kaj Elekto",
+        "description": "Post kiam vi sendas peton, pluraj ŝoforoj povas sendi tarifofertojn. Ĉiu oferto montras la nomon de la ŝoforo, veturilajn detalojn, veturilan tipon kaj la ofertitan tarifprezon.",
+        "actions_title": "Viaj agoj",
+        "actions": [
+          "Zorge reviziu ĉiujn ŝoforajn ofertojn",
+          "Komparu prezon, veturilan tipon kaj ŝoforan profilon",
+          "Elektu unu preferatan ŝoforon"
+        ],
+        "next_steps": {
+          "title": "Kio okazas poste",
+          "text": "La elektita ŝoforo moviĝas al Planita Veturo. Aliaj ŝoforaj ofertoj estas aŭtomate fermitaj."
+        }
+      },
+      "m4": {
+        "title": "Modulo 4: Pago & Konfirmo de Veturo",
+        "methods_title": "Pagmetodoj",
+        "methods": [
+          "Stripe (karta pago)",
+          "PayPal (ensaluto al PayPal-konto)"
+        ],
+        "actions_title": "Viaj agoj",
+        "actions": [
+          "Konfirmi elektitan ŝoforon",
+          "Daŭrigi al pago",
+          "Kompletigi pagon per Stripe aŭ PayPal"
+        ],
+        "after_payment": {
+          "title": "Post pago",
+          "items": [
+            "Pagkonfirmo tuj konfirmas la veturon kaj ŝlosas veturdetalojn",
+            "En-aplika voko kaj babilejo estas aktivigitaj",
+            "Veturstato fariĝas Konfirmita tuj post sukcesa pago"
+          ]
+        }
+      },
+      "m5": {
+        "title": "Modulo 5: Komunikado kun Ŝoforo",
+        "channels_title": "Kanaloj",
+        "channels": [
+          "En-aplika Voko",
+          "En-aplika Babileja Mesaĝisto"
+        ],
+        "rules_title": "Reguloj",
+        "rules": [
+          "Komunikado fariĝas havebla nur post pago",
+          "Ĉiuj vokoj kaj babilejoj estas senpagaj de ŝargita, sekura, kaj registrita por sekureco kaj subteno"
+        ],
+        "best_practice": {
+          "title": "Plej bona praktiko",
+          "text": "Uzu babilejon por konfirmoj pri prenado; uzu vokon por urĝa kunordigo."
+        }
+      },
+      "m6": {
+        "title": "Modulo 6: Veturciklo (Pasaĝera Vido)",
+        "items": {
+          "scheduled": {
+            "title": "Planita Veturo",
+            "text": "Veturo estas mendita kaj konfirmita; atendas prentempon."
+          },
+          "in_progress": {
+            "title": "En Progreso",
+            "text": "La veturstato ŝanĝiĝas al En Progreso kiam la ŝoforo komencas la vojaĝon. Vi povas spuri la progreson de la veturo."
+          },
+          "completed": {
+            "title": "Finita Veturo",
+            "text": "La veturo finiĝas kiam vi atingas la menditan cellokon. Ĝi moviĝas al la historio de Finitaj Veturoj."
+          },
+          "cancelled": {
+            "title": "Nuligita Veturo",
+            "text": "Ĉiu veturo nuligita antaŭ la planita tempo aperas en Finitaj Veturoj por registraj celoj."
+          }
+        }
+      }
+    }
+  },
+  "passenger_manual_part_3": {
+    "s": {
+      "m7": {
+        "title": "Modulo 7: Taksoj kaj Recenzoj",
+        "p1": "Post veturkompleto, vi estas instigita taksi la ŝoforon per stelaj taksoj kaj lasi laŭvolan skriban retrosciigon.",
+        "p2": "Taksoj influas la rendimentan poentaron de la ŝoforo; via retrosciigo helpas plibonigi la servokvaliton."
+      },
+      "m8": {
+        "title": "Modulo 8: Pagoj kaj Kvitancoj",
+        "description": "Vi povas vidi kompletigitajn pagojn, veturkvitancojn kaj la uzitan pagmetodon.",
+        "receipts_title": "Kvitancoj inkluzivas",
+        "items": [
+          "Detaloj pri prenado kaj liverado",
+          "Pagita biletprezo",
+          "Dato kaj horo",
+          "Pagreferenco"
+        ]
+      },
+      "m9": {
+        "title": "Modulo 9: Sciigoj",
+        "description": "Sciigaj alarmoj inkluzivas ricevitajn ofertojn de ŝoforoj, veturkonfirmojn, ĝisdatigojn pri alveno de ŝoforo kaj alarmojn pri veturkompleto.",
+        "note": "Konservu sciigojn ŜALTITAJ por eviti maltrafi ĝisdatigojn."
+      },
+      "m10": {
+        "title": "Modulo 10: Profilo kaj Agordoj",
+        "items": [
+          "Profiladministrado — Ĝisdatigu personajn informojn kaj kontaktinformojn. Ĉiuj pasaĝeraj datumoj estas sekure ĉifritaj.",
+          "Aliaj opcioj — Elsaluti, montriĝo de la aplikaĵa versio"
+        ]
+      },
+      "notes": {
+        "title": "Gravaj Pasaĝeraj Notoj",
+        "items": [
+          "Ĉiam zorge reviziu la ofertojn de la ŝoforo antaŭ elekto",
+          "Certigu, ke la pago estas kompletigita por konfirmi vian veturon",
+          "Uzu en-aplikaĵan komunikadon por sekureco",
+          "Provizu honestajn taksojn post ĉiu veturo"
+        ]
+      },
+      "footer": {
+        "text": "Fino de la Pasaĝera Manlibro. Por subteno, vizitu",
+        "link_text": "GetTranzport-Subteno"
+      }
+    }
+  },
   "resend_otp_code": "Resendu kodon en",
   "resend_otp_email": "Ĉu vi ne ricevis kodon?",
   "ride_pick_up_am": "AM",
@@ -556,6 +1070,37 @@
   "sign_up_email_text": "Registriĝante, vi konsentas pri niaj",
   "sign_up_email_text_2": "same kiel la",
   "sign_up_phone_label": "Telefonnumero",
+  "support": {
+    "support_0": {
+      "s": {
+        "tag": "klienta subteno",
+        "t": "Ĉu vi havas demandon? Lasu mesaĝon",
+        "cards": [
+          {
+            "t": "Babilejo 24/7",
+            "badge": "RETE",
+            "d": "Kontaktu klientan servon."
+          },
+          {
+            "t": "Plani Vokon",
+            "d": "Ĉiam havebla (nur oficejaj horoj).",
+            "label": "Plani"
+          }
+        ],
+        "form": {
+          "t": "Sendu al ni mesaĝon per la kontaktformularo",
+          "d": "Ni estas ĉi tie por helpi vin pri iuj ajn demandoj, kiujn vi eble havas. Bonvolu plenigi la suban formularon kaj ni respondos al vi kiel eble plej baldaŭ.",
+          "l_01": "Nomo",
+          "lp_01": "Via plena nomo",
+          "l_02": "Retpoŝto",
+          "lp_02": "Via retpoŝtadreso",
+          "l_03": "Mesaĝo",
+          "lp_03": "Via mesaĝo",
+          "b_01": "Sendi Mesaĝon"
+        }
+      }
+    }
+  },
   "tab_return": "Reveno",
   "verify_email_text": "Ni sendis la kodon al via",
   "verify_email_text_2": "bonvolu kontroli ĝin kaj enigi la kodon",

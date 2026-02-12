@@ -184,6 +184,335 @@
       }
     }
   },
+  "driver_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "Ứng dụng Web và Di động GetTranzport cho Tài xế",
+        "subtitle": "Hướng dẫn vận hành chi tiết — hướng dẫn từng bước cho tài xế."
+      },
+      "nav": {
+        "title": "Nội dung",
+        "module_label": "Mô-đun"
+      },
+      "m1": {
+        "title": "Mô-đun 1: Đăng nhập và Truy cập Tài khoản",
+        "description": "GetTranzport sử dụng một quy trình xác thực duy nhất cho cả việc đăng ký tài xế mới và đăng nhập tài xế hiện có. Các màn hình đăng nhập/OTP giống nhau áp dụng cho mỗi trường hợp.",
+        "methods_title": "Phương thức đăng nhập",
+        "methods": [
+          "Tiếp tục với Tài khoản Google",
+          "Tiếp tục với Địa chỉ Email",
+          "Tiếp tục với Số điện thoại"
+        ],
+        "steps_title": "Các bước",
+        "steps": [
+          "Mở Ứng dụng Web hoặc Ứng dụng Di động GetTranzport",
+          "Chọn một phương thức đăng nhập (Google, Email hoặc Điện thoại)",
+          "Nhập thông tin xác thực cần thiết",
+          "Nhấp vào Yêu cầu Mã Đăng nhập",
+          "Nhập mã OTP 6 chữ số đã gửi cho bạn",
+          "Nhấp vào Xác minh"
+        ],
+        "system_behavior": {
+          "title": "Hành vi của hệ thống",
+          "items": [
+            "Nếu thông tin xác thực là mới → một tài khoản tài xế sẽ được tạo tự động",
+            "Nếu thông tin xác thực đã tồn tại → bạn sẽ đăng nhập vào tài khoản hiện có",
+            "Không có mật khẩu nào được tạo hoặc lưu trữ"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_2": {
+    "s": {
+      "m2": {
+        "title": "Module 2: Trang Chủ Tài Xế – Yêu Cầu & Đề Nghị",
+        "description": "Trang Chủ Tài Xế được tổ chức theo các tab và bộ lọc loại chuyến đi: Chuyến Đi/Km, Chuyến Đi/Giờ, và Giao Hàng/Kg.",
+        "tabs_title": "Các Tab",
+        "tabs": {
+          "new_requests": "Yêu Cầu Mới — Tất cả yêu cầu chuyến đi hoặc giao hàng của hành khách có địa điểm đón nằm trong bán kính địa lý của bạn",
+          "my_offers": "Đề Nghị Của Tôi — Tất cả yêu cầu chuyến đi mà bạn đã gửi giá cước; đang chờ hành khách chọn"
+        },
+        "actions_title": "Yêu Cầu Mới – hành động của bạn",
+        "actions": [
+          "Xem chi tiết yêu cầu",
+          "Nhấp vào Giá Đề Nghị",
+          "Nhập số tiền cước",
+          "Gửi đề nghị"
+        ],
+        "footer_note": "Sau khi bạn gửi, yêu cầu sẽ chuyển từ Yêu Cầu Mới sang Đề Nghị Của Tôi."
+      },
+      "m3": {
+        "title": "Module 3: Quy Trình Chuyến Đi",
+        "scheduled": {
+          "title": "Chuyến Đi Đã Lên Lịch",
+          "items": [
+            "Hành khách chọn một tài xế và hoàn tất thanh toán",
+            "Chuyến đi chuyển từ Đề Nghị Của Tôi sang Chuyến Đi Đã Lên Lịch",
+            "Tài xế và hành khách được kết nối qua cuộc gọi và trò chuyện trong ứng dụng (miễn phí)"
+          ]
+        },
+        "confirmed": {
+          "title": "Chuyến Đi Đã Xác Nhận",
+          "description": "Chuyến đi được xác nhận ngay sau khi thanh toán. Phương thức thanh toán: Stripe (thẻ) hoặc PayPal (đăng nhập tài khoản PayPal)."
+        },
+        "in_progress": {
+          "title": "Đang Tiến Hành",
+          "description": "Khi bạn bắt đầu lái hành khách đến điểm đến đã đặt, trạng thái chuyến đi sẽ chuyển sang Đang Tiến Hành."
+        },
+        "completed": {
+          "title": "Chuyến Đi Đã Hoàn Thành",
+          "description": "Một chuyến đi chuyển sang Chuyến Đi Đã Hoàn Thành khi hành khách đến điểm đến đã đặt, hoặc khi chuyến đi bị hủy trước thời gian/ngày đã lên lịch. Chuyến Đi Đã Hoàn Thành cũng phục vụ như một bản ghi và theo dõi."
+        }
+      },
+      "m4": {
+        "title": "Module 4: Giao Tiếp",
+        "description": "Giao tiếp chỉ bắt đầu sau khi hành khách thanh toán.",
+        "methods": {
+          "call": "Cuộc Gọi Trong Ứng Dụng — Cuộc gọi thoại trong ứng dụng",
+          "chat": "Trò Chuyện Trong Ứng Dụng — Nhắn tin văn bản trong ứng dụng"
+        },
+        "rules": {
+          "title": "Quy Tắc",
+          "items": [
+            "Giao tiếp là miễn phí",
+            "Không yêu cầu hoặc khuyến khích số điện thoại cá nhân"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_3": {
+    "s": {
+      "m5": {
+        "title": "Module 5: Thu nhập & Thanh toán",
+        "earnings": {
+          "title": "Thu nhập",
+          "description": "Bạn kiếm được 70,01% giá cước đã nêu cho mỗi chuyến đi. GetTranzport giữ lại 29,99% cho chi phí bảo trì và vận hành."
+        },
+        "pending": {
+          "title": "Thu nhập đang chờ",
+          "description": "Thu nhập đã tích lũy nhưng chưa được thanh toán. Chúng sẽ được thanh toán trong chu kỳ thanh toán hàng tuần."
+        },
+        "payout_methods": {
+          "title": "Phương thức thanh toán",
+          "items": [
+            "Tài khoản PayPal",
+            "Tài khoản Payoneer"
+          ]
+        },
+        "history": {
+          "title": "Lịch sử",
+          "description": "Hiển thị ngày thanh toán, số tiền đã thanh toán và phương thức thanh toán đã sử dụng."
+        }
+      },
+      "m6": {
+        "title": "Module 6: Cấu hình Xe & Dịch vụ",
+        "vehicles": {
+          "title": "Xe cộ",
+          "description": "Tài xế hoặc nhà vận chuyển có thể đăng ký nhiều xe. Hình ảnh xe yêu cầu:",
+          "images": [
+            "Hình trước (biển số rõ ràng)",
+            "Hình sau (biển số rõ ràng)",
+            "Hình bên trái",
+            "Hình bên phải"
+          ],
+          "footer": "Hình ảnh mờ hoặc không rõ sẽ không được xác minh."
+        },
+        "capacity": {
+          "title": "Biểu tượng sức chứa",
+          "description": "Đại diện cho sức chứa chỗ ngồi hoặc tải thực tế. Chỉ chọn sức chứa thực tế (ví dụ: một xe 4 chỗ không thể được chọn là Xe buýt hoặc Xe khách)."
+        },
+        "type_toggles": {
+          "title": "Chuyển đổi loại xe",
+          "description": "Những điều này đại diện cho loại dịch vụ bạn có thể cung cấp. Các loại có sẵn:",
+          "list": "Kinh tế • Thoải mái • VIP Cao cấp • Doanh nghiệp • SUV • Xe tải • Xe buýt nhỏ • Xe buýt • Giao hàng",
+          "on": "Bật ON → Bạn nhận được yêu cầu cho loại xe đó.",
+          "off": "Tắt OFF → Không có yêu cầu cho loại xe đó."
+        }
+      },
+      "m7": {
+        "title": "Module 7: Tài liệu & Xác minh",
+        "items": [
+          "Tải lên tất cả tài liệu cần thiết; không chấp nhận tài liệu mờ hoặc không rõ.",
+          "Trạng thái đã xác minh có nghĩa là tài liệu đã được nhóm hỗ trợ GetTranzport xem xét và phê duyệt."
+        ]
+      },
+      "m8": {
+        "title": "Module 8: Logic Khu vực Đón",
+        "description": "Các quốc gia và tỉnh/tiểu bang đón ưu tiên xác định bán kính địa lý của hoạt động của bạn.",
+        "example": "Ví dụ: Nếu bạn chọn Canada + Ontario, bạn chỉ nhận được yêu cầu trong Ontario."
+      }
+    }
+  },
+  "driver_manual_part_4": {
+    "s": {
+      "m9": {
+        "title": "Mô-đun 9: Kiểm soát Thông báo",
+        "description": "Giữ tất cả các công tắc thông báo ở trạng thái BẬT mọi lúc.",
+        "items": [
+          "BẬT → Bạn nhận được thông báo chuyến đi theo thời gian thực",
+          "TẮT → Bạn có thể bỏ lỡ yêu cầu và cập nhật chuyến đi"
+        ]
+      },
+      "m10": {
+        "title": "Mô-đun 10: Đánh giá & Hiệu suất",
+        "items": {
+          "reviews": "Đánh giá — Phản hồi của hành khách về hành vi và thái độ lái xe",
+          "ratings": "Xếp hạng — Tính toán từ xếp hạng sao; chúng ảnh hưởng đến khả năng hiển thị, độ tin cậy và cơ hội chuyến đi"
+        }
+      },
+      "m11": {
+        "title": "Mô-đun 11: Quản lý Nhà cung cấp / Đội xe",
+        "items": {
+          "carrier": "Nhà cung cấp — Thực thể pháp lý hoặc cá nhân quản lý nhiều tài xế (chủ sở hữu duy nhất, đối tác hoặc công ty cổ phần)",
+          "driver": "Tài xế — Cá nhân có xe được phê duyệt và tài liệu đã được xác minh",
+          "drivers_under_me": "Tài xế dưới quyền tôi — Áp dụng khi một nhà cung cấp hoặc tài xế quản lý các tài xế khác dưới một tài khoản"
+        }
+      },
+      "m12": {
+        "title": "Mô-đun 12: Thông tin Cá nhân & Cài đặt",
+        "items": {
+          "profile": "Bảo trì hồ sơ — Thông tin cá nhân và doanh nghiệp có thể được cập nhật; tất cả dữ liệu và tài liệu được mã hóa an toàn",
+          "other": "Cài đặt khác — Đăng xuất, hiển thị phiên bản ứng dụng"
+        }
+      },
+      "footer": {
+        "text": "Kết thúc Sổ tay Tài xế. Để được hỗ trợ, hãy truy cập",
+        "link_text": "Hỗ trợ GetTranzport"
+      }
+    }
+  },
+  "faq": {
+    "faq_0": {
+      "s": {
+        "tag": "Câu hỏi thường gặp",
+        "t": "Câu hỏi thường gặp",
+        "tabs": [
+          {
+            "label": "Chung",
+            "key": "general",
+            "items": [
+              {
+                "t": "GetTranzport.com là gì?",
+                "d": "GetTranzport.com là một nền tảng thuê xe đường dài toàn cầu, nơi các tài xế chuyên nghiệp tự đặt giá cước của mình, và hành khách chọn lựa tùy chọn tốt nhất ngay lập tức trong một thị trường minh bạch."
+              },
+              {
+                "t": "Nền tảng hoạt động như thế nào?",
+                "d": "Các tài xế gửi giá cước khác nhau, hành khách so sánh các tùy chọn, chọn đề nghị tốt nhất và xác nhận chuyến đi của họ - nhanh chóng, công bằng và minh bạch."
+              },
+              {
+                "t": "GetTranzport.com có sẵn trên toàn thế giới không?",
+                "d": "Có. Nền tảng hoạt động tại tất cả các thành phố và quốc gia, hỗ trợ nhiều ngôn ngữ và chấp nhận tất cả các loại tiền tệ."
+              },
+              {
+                "t": "Làm thế nào để tôi đặt một chuyến đi?",
+                "d": "Nhập điểm đón và điểm đến của bạn, xem xét các giá cước của tài xế, chọn đề nghị tốt nhất và xác nhận đặt chỗ của bạn."
+              },
+              {
+                "t": "Nền tảng hỗ trợ loại hình chuyến đi nào?",
+                "d": "Nền tảng chuyên về các chuyến đi đường dài, liên thành phố, xuyên bang và xuyên biên giới."
+              }
+            ]
+          },
+          {
+            "label": "Cá nhân",
+            "key": "personal",
+            "items": [
+              {
+                "t": "Tôi có thể chọn tài xế ưa thích của mình không?",
+                "d": "Có. Bạn có thể so sánh giá cước của nhiều tài xế và chọn tài xế ưa thích của mình dựa trên chi phí, sự thoải mái, đánh giá hoặc tính khả dụng."
+              },
+              {
+                "t": "Thông tin cá nhân nào là cần thiết?",
+                "d": "Chỉ cần các thông tin cơ bản như tên của bạn, điểm đón, điểm đến và thông tin liên lạc đang hoạt động."
+              },
+              {
+                "t": "Dữ liệu cá nhân của tôi có được bảo vệ không?",
+                "d": "Chắc chắn rồi. Tất cả thông tin người dùng đều được mã hóa và xử lý theo tiêu chuẩn bảo vệ dữ liệu quốc tế."
+              },
+              {
+                "t": "Tôi có thể hủy chuyến đi đã đặt không?",
+                "d": "Có. Việc hủy bỏ được phép dựa trên chính sách hủy bỏ chính thức của chúng tôi, giải thích các quy tắc hoàn tiền tùy thuộc vào thời gian và trạng thái chuyến đi."
+              },
+              {
+                "t": "Tôi có thể đặt chuyến đi cho người khác không?",
+                "d": "Có. Bạn có thể đặt chuyến đi đường dài cho các thành viên trong gia đình, bạn bè hoặc khách hàng bằng cách cung cấp thông tin chính xác của họ."
+              }
+            ]
+          },
+          {
+            "label": "Doanh nghiệp",
+            "key": "business",
+            "items": [
+              {
+                "t": "GetTranzport.com có hỗ trợ du lịch doanh nghiệp không?",
+                "d": "Có. Các công ty có thể đặt chuyến đi đường dài cho nhân viên, giám đốc hoặc khách hàng với giá cả rõ ràng ngay từ đầu."
+              },
+              {
+                "t": "Các doanh nghiệp có thể lên lịch chuyến đi trong tương lai không?",
+                "d": "Có. Các tổ chức có thể lên lịch trước các chuyến đi đường dài, chuyển sân bay hoặc nhu cầu đi lại định kỳ."
+              },
+              {
+                "t": "Giá cả minh bạch mang lại lợi ích gì cho doanh nghiệp?",
+                "d": "Các doanh nghiệp có thể so sánh nhiều mức giá của tài xế ngay lập tức, giúp họ quản lý ngân sách đi lại hiệu quả hơn."
+              },
+              {
+                "t": "Có tùy chọn cho tài khoản doanh nghiệp không?",
+                "d": "Một cổng thông tin doanh nghiệp sẽ cho phép các công ty quản lý đặt chỗ, theo dõi chuyến đi và tổ chức đi lại cho nhiều nhân viên."
+              },
+              {
+                "t": "Các doanh nghiệp có nhận hóa đơn hoặc biên lai không?",
+                "d": "Có. Biên lai và hóa đơn điện tử được tự động tạo cho tất cả các chuyến đi đã hoàn thành."
+              }
+            ]
+          },
+          {
+            "label": "Tài xế & Chính sách giá cả",
+            "key": "drivers-pricing-policy",
+            "items": [
+              {
+                "t": "Tài xế đăng ký trên GetTranzport.com như thế nào?",
+                "d": "Tài xế có thể đăng ký bằng cách gửi các tài liệu cần thiết, thông tin xe, giấy tờ tùy thân và chứng minh đủ điều kiện để hoạt động các chuyến đi đường dài."
+              },
+              {
+                "t": "Ai đặt giá cước?",
+                "d": "Tài xế tự đặt giá cước cho chuyến đi của mình. Điều này tạo ra một thị trường do khu vực tư nhân điều hành, nơi hành khách chọn từ nhiều đề nghị do tài xế gửi."
+              },
+              {
+                "t": "Nền tảng đảm bảo tính công bằng về giá cả như thế nào?",
+                "d": "Hành khách thấy tất cả giá cước của tài xế ngay lập tức trước khi đặt chỗ, đảm bảo tính minh bạch, cạnh tranh và quyết định rõ ràng."
+              },
+              {
+                "t": "Tài xế cần những tài liệu gì để tham gia?",
+                "d": "Tài xế phải cung cấp: Giấy phép lái xe hợp lệ, Giấy tờ xe, Chứng minh bảo hiểm, CMND, Ảnh tài xế, Ảnh xe, Thư ủy quyền nếu chủ xe khác với tài xế, CMND của chủ xe (nếu có)."
+              },
+              {
+                "t": "Tài xế có phải trả hoa hồng không?",
+                "d": "Có. Một khoản phí dịch vụ nhỏ sẽ được trừ vào mỗi chuyến đi đã hoàn thành để hỗ trợ hoạt động của nền tảng."
+              },
+              {
+                "t": "Tài xế có thể hủy chuyến đi không?",
+                "d": "Có, nhưng chỉ vì lý do hợp lệ như sự cố xe, tình huống khẩn cấp, thông tin hành khách không chính xác hoặc lo ngại về an toàn. Việc hủy chuyến thường xuyên có thể bị phạt."
+              },
+              {
+                "t": "Tài xế nhận tiền thanh toán nhanh chóng không?",
+                "d": "Các khoản thanh toán được xử lý an toàn và chuyển đến phương thức thanh toán ưa thích của tài xế dựa trên chính sách thanh toán của quốc gia họ."
+              },
+              {
+                "t": "Có cho phép thay đổi giá không?",
+                "d": "Tài xế có thể điều chỉnh giá cước của họ bất cứ lúc nào trước khi hành khách chọn một đề nghị. Khi đã được chấp nhận, giá sẽ trở thành cuối cùng."
+              }
+            ]
+          }
+        ],
+        "footer": {
+          "t": "Cần thêm trợ giúp?",
+          "link": "liên hệ với chúng tôi"
+        }
+      }
+    }
+  },
   "footer": {
     "s": {
       "0": {
@@ -542,6 +871,191 @@
       }
     }
   },
+  "passenger_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "Ứng dụng Web và Di động GetTranzport",
+        "subtitle": "Hướng dẫn vận hành chi tiết — hướng dẫn từng bước cho hành khách."
+      },
+      "nav": {
+        "title": "Nội dung",
+        "module_label": "Mô-đun"
+      },
+      "m1": {
+        "title": "Mô-đun 1: Đăng nhập & Truy cập Tài khoản",
+        "description": "GetTranzport sử dụng một quy trình xác thực duy nhất cho cả việc đăng ký hành khách mới và đăng nhập hành khách hiện có. Các màn hình đăng nhập/OTP giống nhau áp dụng cho mỗi trường hợp.",
+        "methods_title": "Phương thức đăng nhập",
+        "methods": [
+          "Tiếp tục với Tài khoản Google",
+          "Tiếp tục với Địa chỉ Email",
+          "Tiếp tục với Số điện thoại"
+        ],
+        "steps_title": "Các bước",
+        "steps": [
+          "Mở Ứng dụng Web hoặc Ứng dụng Di động GetTranzport",
+          "Chọn một phương thức đăng nhập (Google, Email hoặc Điện thoại)",
+          "Nhập thông tin xác thực cần thiết",
+          "Nhấp vào Yêu cầu Mã Đăng nhập",
+          "Nhập mã OTP 6 chữ số đã gửi cho bạn",
+          "Nhấp vào Xác minh"
+        ],
+        "system_behavior": {
+          "title": "Hành vi của hệ thống",
+          "items": [
+            "Nếu thông tin xác thực là mới → một tài khoản hành khách sẽ được tạo tự động",
+            "Nếu thông tin xác thực đã tồn tại → bạn sẽ đăng nhập vào tài khoản hiện có",
+            "Không có mật khẩu nào được tạo hoặc lưu trữ"
+          ]
+        }
+      },
+      "m2": {
+        "title": "Mô-đun 2: Tạo yêu cầu Đặt xe hoặc Giao hàng",
+        "types_title": "Các loại xe có sẵn",
+        "types": [
+          "Xe / Km (xe tính theo khoảng cách)",
+          "Xe / Giờ (xe tính theo giờ)",
+          "Giao hàng / Kg (giao hàng bưu kiện)"
+        ],
+        "actions_title": "Hành động của bạn",
+        "actions": [
+          "Chọn loại xe (Xe/Km, Xe/Giờ, hoặc Giao hàng/Kg)",
+          "Nhập địa điểm đón",
+          "Nhập địa điểm trả",
+          "Chọn ngày và giờ đón",
+          "Chọn số lượng hành khách hoặc trọng lượng bưu kiện",
+          "Chọn loại xe ưa thích (nếu có)",
+          "Gửi yêu cầu đặt xe hoặc giao hàng"
+        ],
+        "next_steps": {
+          "title": "Điều gì sẽ xảy ra tiếp theo",
+          "text": "Yêu cầu của bạn sẽ được phát đến các tài xế có khu vực đón phù hợp với địa điểm yêu cầu, loại xe phù hợp với yêu cầu và tình trạng sẵn có đang hoạt động."
+        }
+      }
+    }
+  },
+  "passenger_manual_part_2": {
+    "s": {
+      "m3": {
+        "title": "Module 3: Đề nghị và Lựa chọn Tài xế",
+        "description": "Sau khi bạn gửi yêu cầu, nhiều tài xế có thể gửi đề nghị giá. Mỗi đề nghị hiển thị tên tài xế, chi tiết xe, loại xe và giá đề nghị.",
+        "actions_title": "Hành động của bạn",
+        "actions": [
+          "Xem xét tất cả các đề nghị của tài xế một cách cẩn thận",
+          "So sánh giá, loại xe và hồ sơ tài xế",
+          "Chọn một tài xế ưa thích"
+        ],
+        "next_steps": {
+          "title": "Điều gì sẽ xảy ra tiếp theo",
+          "text": "Tài xế được chọn sẽ chuyển vào Chuyến đi Đã Lên Lịch. Các đề nghị của tài xế khác sẽ tự động bị đóng."
+        }
+      },
+      "m4": {
+        "title": "Module 4: Thanh toán và Xác nhận Chuyến đi",
+        "methods_title": "Phương thức thanh toán",
+        "methods": [
+          "Stripe (thanh toán bằng thẻ)",
+          "PayPal (đăng nhập tài khoản PayPal)"
+        ],
+        "actions_title": "Hành động của bạn",
+        "actions": [
+          "Xác nhận tài xế đã chọn",
+          "Tiến hành thanh toán",
+          "Hoàn tất thanh toán bằng Stripe hoặc PayPal"
+        ],
+        "after_payment": {
+          "title": "Sau khi thanh toán",
+          "items": [
+            "Xác nhận thanh toán ngay lập tức xác nhận chuyến đi và khóa thông tin chuyến đi",
+            "Cuộc gọi và trò chuyện trong ứng dụng được kích hoạt",
+            "Trạng thái chuyến đi trở thành Đã Xác Nhận ngay sau khi thanh toán thành công"
+          ]
+        }
+      },
+      "m5": {
+        "title": "Module 5: Giao tiếp với Tài xế",
+        "channels_title": "Kênh",
+        "channels": [
+          "Cuộc gọi trong ứng dụng",
+          "Trò chuyện trong ứng dụng"
+        ],
+        "rules_title": "Quy tắc",
+        "rules": [
+          "Giao tiếp chỉ khả dụng sau khi thanh toán",
+          "Tất cả cuộc gọi và trò chuyện đều miễn phí, an toàn và được ghi lại để đảm bảo an toàn và hỗ trợ"
+        ],
+        "best_practice": {
+          "title": "Thực hành tốt nhất",
+          "text": "Sử dụng trò chuyện để xác nhận đón; sử dụng cuộc gọi cho sự phối hợp khẩn cấp."
+        }
+      },
+      "m6": {
+        "title": "Module 6: Quy trình Chuyến đi (Góc nhìn Hành khách)",
+        "items": {
+          "scheduled": {
+            "title": "Chuyến đi Đã Lên Lịch",
+            "text": "Chuyến đi đã được đặt và xác nhận; đang chờ thời gian đón."
+          },
+          "in_progress": {
+            "title": "Đang Tiến Hành",
+            "text": "Trạng thái chuyến đi thay đổi thành Đang Tiến Hành khi tài xế bắt đầu chuyến đi. Bạn có thể theo dõi tiến trình chuyến đi."
+          },
+          "completed": {
+            "title": "Chuyến đi Hoàn Thành",
+            "text": "Chuyến đi hoàn thành khi bạn đến đích đã đặt. Nó sẽ chuyển vào lịch sử Chuyến đi Hoàn Thành."
+          },
+          "cancelled": {
+            "title": "Chuyến đi Bị Hủy",
+            "text": "Bất kỳ chuyến đi nào bị hủy trước thời gian đã lên lịch sẽ xuất hiện trong Chuyến đi Hoàn Thành để ghi lại."
+          }
+        }
+      }
+    }
+  },
+  "passenger_manual_part_3": {
+    "s": {
+      "m7": {
+        "title": "Module 7: Đánh giá & Nhận xét",
+        "p1": "Sau khi hoàn thành chuyến đi, bạn sẽ được yêu cầu đánh giá tài xế bằng cách sử dụng đánh giá sao và để lại phản hồi bằng văn bản tùy chọn.",
+        "p2": "Đánh giá ảnh hưởng đến điểm hiệu suất của tài xế; phản hồi của bạn giúp cải thiện chất lượng dịch vụ."
+      },
+      "m8": {
+        "title": "Module 8: Thanh toán & Biên lai",
+        "description": "Bạn có thể xem các khoản thanh toán đã hoàn thành, biên lai chuyến đi và phương thức thanh toán đã sử dụng.",
+        "receipts_title": "Biên lai bao gồm",
+        "items": [
+          "Chi tiết đón và trả khách",
+          "Giá cước đã thanh toán",
+          "Ngày và giờ",
+          "Tham chiếu thanh toán"
+        ]
+      },
+      "m9": {
+        "title": "Module 9: Thông báo",
+        "description": "Các thông báo bao gồm các đề nghị từ tài xế, xác nhận chuyến đi, cập nhật thời gian đến của tài xế và thông báo hoàn thành chuyến đi.",
+        "note": "Giữ thông báo BẬT để tránh bỏ lỡ các cập nhật."
+      },
+      "m10": {
+        "title": "Module 10: Hồ sơ & Cài đặt",
+        "items": [
+          "Quản lý hồ sơ — Cập nhật thông tin cá nhân và chi tiết liên lạc. Tất cả dữ liệu hành khách được mã hóa an toàn.",
+          "Các tùy chọn khác — Đăng xuất, hiển thị phiên bản ứng dụng"
+        ]
+      },
+      "notes": {
+        "title": "Ghi chú quan trọng cho hành khách",
+        "items": [
+          "Luôn xem xét kỹ lưỡng các đề nghị của tài xế trước khi chọn",
+          "Đảm bảo thanh toán đã hoàn tất để xác nhận chuyến đi của bạn",
+          "Sử dụng giao tiếp trong ứng dụng để đảm bảo an toàn",
+          "Cung cấp đánh giá trung thực sau mỗi chuyến đi"
+        ]
+      },
+      "footer": {
+        "text": "Kết thúc Hướng dẫn Hành khách. Để được hỗ trợ, hãy truy cập",
+        "link_text": "Hỗ trợ GetTranzport"
+      }
+    }
+  },
   "resend_otp_code": "Gửi lại mã trong",
   "resend_otp_email": "Không nhận được mã?",
   "ride_pick_up_am": "AM",
@@ -556,6 +1070,37 @@
   "sign_up_email_text": "Bằng cách đăng ký, bạn đồng ý với chúng tôi",
   "sign_up_email_text_2": "cũng như",
   "sign_up_phone_label": "Số điện thoại",
+  "support": {
+    "support_0": {
+      "s": {
+        "tag": "hỗ trợ khách hàng",
+        "t": "Có câu hỏi nào không? gửi một tin nhắn",
+        "cards": [
+          {
+            "t": "Trò chuyện trực tiếp 24/7",
+            "badge": "TRỰC TUYẾN",
+            "d": "Liên hệ với dịch vụ khách hàng."
+          },
+          {
+            "t": "Lên lịch cuộc gọi",
+            "d": "Luôn sẵn sàng (chỉ trong giờ làm việc).",
+            "label": "Lên lịch"
+          }
+        ],
+        "form": {
+          "t": "Gửi tin nhắn cho chúng tôi qua mẫu liên hệ",
+          "d": "Chúng tôi ở đây để giúp bạn với bất kỳ câu hỏi nào bạn có thể có. Vui lòng điền vào mẫu dưới đây và chúng tôi sẽ phản hồi bạn sớm nhất có thể.",
+          "l_01": "Tên",
+          "lp_01": "Họ và tên của bạn",
+          "l_02": "Email",
+          "lp_02": "Địa chỉ email của bạn",
+          "l_03": "Tin nhắn",
+          "lp_03": "Tin nhắn của bạn",
+          "b_01": "Gửi tin nhắn"
+        }
+      }
+    }
+  },
   "tab_return": "Trở lại",
   "verify_email_text": "Chúng tôi đã gửi mã đến của bạn",
   "verify_email_text_2": "vui lòng kiểm tra và nhập mã",

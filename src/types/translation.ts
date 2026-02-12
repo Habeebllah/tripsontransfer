@@ -50,6 +50,7 @@ export interface MinifiedSection {
   i: string[];
 }
 
+export type MenuI18nStructure = Record<string, MinifiedSection>;
 
 export interface FooterSchema {
   "0": MinifiedSection;
@@ -58,7 +59,7 @@ export interface FooterSchema {
   "3": MinifiedSection;
   "4": MinifiedSection;
   "5": FooterAppsSection;
-  "6": string; 
+  "6": string;
 }
 
 export interface HeroSchema {
@@ -228,7 +229,7 @@ export interface ServicesContentSchema {
   td_f7: string[];
 }
 
-export interface AboutUsWhatWeOfferItem {
+export interface ContentItem {
   t: string;
   d: string;
 }
@@ -255,7 +256,7 @@ export interface AboutUsSchema {
 
   w_h1: string;
 
-  wo: AboutUsWhatWeOfferItem[];
+  wo: ContentItem[];
   oo: AboutUsOtherOfferItem[];
 }
 
@@ -288,7 +289,7 @@ export interface DriverSchema {
   d_02: string;
   w_t0: string;
   w_t1: string;
-  f: AboutUsWhatWeOfferItem[];
+  f: ContentItem[];
 }
 
 export interface BusinessSchema {
@@ -297,13 +298,315 @@ export interface BusinessSchema {
   d_02: string;
   w_t0: string;
   w_t1: string;
-  f: AboutUsWhatWeOfferItem[];
+  f: ContentItem[];
   q_01: string;
   a_01: string;
   q_02: string;
   a_02: string;
   q_03: string;
   a_03: string;
+}
+
+export interface SupportCard {
+  t: string;
+  d: string;
+  badge?: string;
+  label?: string;
+}
+
+export interface SupportForm {
+  t: string;
+  d: string;
+  l_01: string;
+  lp_01: string;
+  l_02: string;
+  lp_02: string;
+  l_03: string;
+  lp_03: string;
+  b_01: string;
+}
+
+export interface SupportSection {
+  tag: string;
+  t: string;
+  cards: SupportCard[];
+  form: SupportForm;
+}
+
+export interface FaqTabData {
+  label: string;
+  key: string;
+  items: ContentItem[];
+}
+
+export interface FaqFooter {
+  t: string;
+  link: string;
+}
+
+export interface FaqSectionDataSchema {
+  tag: string;
+  t: string;
+  tabs: FaqTabData[];
+  footer: FaqFooter;
+}
+
+// Shared sub-types to keep things clean
+export interface TitleDescription {
+  title: string;
+  description: string;
+}
+
+export interface TitleItems {
+  title: string;
+  items: string[];
+}
+
+// Module Specific Types
+export interface ModuleLogin {
+  title: string;
+  description: string;
+  methods_title: string;
+  methods: string[];
+  steps_title: string;
+  steps: string[];
+  system_behavior: TitleItems;
+}
+
+export interface ModuleHome {
+  title: string;
+  description: string;
+  tabs_title: string;
+  tabs: {
+    new_requests: string;
+    my_offers: string;
+  };
+  actions_title: string;
+  actions: string[];
+  footer_note: string;
+}
+
+export interface ModuleLifecycle {
+  title: string;
+  scheduled: TitleItems;
+  confirmed: TitleDescription;
+  in_progress: TitleDescription;
+  completed: TitleDescription;
+}
+
+export interface ModuleCommunication {
+  title: string;
+  description: string;
+  methods: {
+    call: string;
+    chat: string;
+  };
+  rules: TitleItems;
+}
+
+export interface ModuleEarnings {
+  title: string;
+  earnings: TitleDescription;
+  pending: TitleDescription;
+  payout_methods: TitleItems;
+  history: TitleDescription;
+}
+
+export interface ModuleConfig {
+  title: string;
+  vehicles: {
+    title: string;
+    description: string;
+    images: string[];
+    footer: string;
+  };
+  capacity: TitleDescription;
+  type_toggles: {
+    title: string;
+    description: string;
+    list: string;
+    on: string;
+    off: string;
+  };
+}
+
+export interface ModuleSimpleList {
+  title: string;
+  items: string[];
+}
+
+export interface ModuleSimpleDescription {
+  title: string;
+  description: string;
+  example: string;
+}
+
+export interface ModuleKeyValueList {
+  title: string;
+  items: Record<string, string>;
+}
+
+// THE MAIN SCHEMA
+export interface DriverManualDataSchema {
+  header: {
+    title: string;
+    subtitle: string;
+  };
+  nav: {
+    title: string;
+    module_label: string;
+  };
+  modules: {
+    m1: ModuleLogin;
+    m2: ModuleHome;
+    m3: ModuleLifecycle;
+    m4: ModuleCommunication;
+    m5: ModuleEarnings;
+    m6: ModuleConfig;
+    m7: ModuleSimpleList;
+    m8: ModuleSimpleDescription;
+    m9: { title: string; description: string; items: string[] };
+    m10: ModuleKeyValueList;
+    m11: ModuleKeyValueList;
+    m12: ModuleKeyValueList;
+  };
+  footer: {
+    text: string;
+    link_text: string;
+  };
+}
+
+export interface PassengerManualPart1 {
+  header: { title: string; subtitle: string };
+  nav: { title: string; module_label: string };
+  m1: {
+    title: string;
+    description: string;
+    methods_title: string;
+    methods: string[];
+    steps_title: string;
+    steps: string[];
+    system_behavior: { title: string; items: string[] };
+  };
+  m2: {
+    title: string;
+    types_title: string;
+    types: string[];
+    actions_title: string;
+    actions: string[];
+    next_steps: { title: string; text: string };
+  };
+}
+
+export interface PassengerManualPart2 {
+  m3: {
+    title: string;
+    description: string;
+    actions_title: string;
+    actions: string[];
+    next_steps: { title: string; text: string };
+  };
+  m4: {
+    title: string;
+    methods_title: string;
+    methods: string[];
+    actions_title: string;
+    actions: string[];
+    after_payment: { title: string; items: string[] };
+  };
+  m5: {
+    title: string;
+    channels_title: string;
+    channels: string[];
+    rules_title: string;
+    rules: string[];
+    best_practice: { title: string; text: string };
+  };
+  m6: {
+    title: string;
+    items: {
+      scheduled: { title: string; text: string };
+      in_progress: { title: string; text: string };
+      completed: { title: string; text: string };
+      cancelled: { title: string; text: string };
+    };
+  };
+}
+
+export interface PassengerManualPart3 {
+  m7: { title: string; p1: string; p2: string };
+  m8: {
+    title: string;
+    description: string;
+    receipts_title: string;
+    items: string[];
+  };
+  m9: { title: string; description: string; note: string };
+  m10: { title: string; items: string[] };
+  notes: { title: string; items: string[] };
+  footer: { text: string; link_text: string };
+}
+
+export interface PassengerManualData {
+  header: { title: string; subtitle: string };
+  nav: { title: string; module_label: string };
+  modules: {
+    m1: {
+      title: string;
+      description: string;
+      methods_title: string;
+      methods: string[];
+      steps_title: string;
+      steps: string[];
+      system_behavior: { title: string; items: string[] };
+    };
+    m2: {
+      title: string;
+      types_title: string;
+      types: string[];
+      actions_title: string;
+      actions: string[];
+      next_steps: { title: string; text: string };
+    };
+    m3: {
+      title: string;
+      description: string;
+      actions_title: string;
+      actions: string[];
+      next_steps: { title: string; text: string };
+    };
+    m4: {
+      title: string;
+      methods_title: string;
+      methods: string[];
+      actions_title: string;
+      actions: string[];
+      after_payment: { title: string; items: string[] };
+    };
+    m5: {
+      title: string;
+      channels_title: string;
+      channels: string[];
+      rules_title: string;
+      rules: string[];
+      best_practice: { title: string; text: string };
+    };
+    m6: {
+      title: string;
+      items: Record<string, { title: string; text: string }>;
+    };
+    m7: { title: string; p1: string; p2: string };
+    m8: {
+      title: string;
+      description: string;
+      receipts_title: string;
+      items: string[];
+    };
+    m9: { title: string; description: string; note: string };
+    m10: { title: string; items: string[] };
+  };
+  notes: { title: string; items: string[] };
+  footer: { text: string; link_text: string };
 }
 
 // Add this to your main translation interface if you have one
@@ -354,5 +657,17 @@ export interface RootTranslation {
   };
   agent: {
     s: BusinessSchema;
+  };
+  support: {
+    s: SupportSection;
+  };
+  faq: {
+    s: FaqSectionDataSchema;
+  };
+  driver_manual: {
+    s: DriverManualDataSchema;
+  };
+  passenger_manual: {
+    s: PassengerManualData;
   };
 }

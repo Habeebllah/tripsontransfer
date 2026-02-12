@@ -184,6 +184,335 @@
       }
     }
   },
+  "driver_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Driver Web & Mobile Apps",
+        "subtitle": "Detailed operational tutorial — button-to-button guide for drivers."
+      },
+      "nav": {
+        "title": "Contents",
+        "module_label": "Module"
+      },
+      "m1": {
+        "title": "Module 1: Login & Account Access",
+        "description": "GetTranzport uses a single authentication flow for both new driver sign-up and existing driver login. The same login/OTP screens apply to each.",
+        "methods_title": "Login methods",
+        "methods": [
+          "Continue with Google Account",
+          "Continue with Email Address",
+          "Continue with Phone Number"
+        ],
+        "steps_title": "Steps",
+        "steps": [
+          "Open the GetTranzport Driver Web App or Mobile App",
+          "Select one login method (Google, Email, or Phone)",
+          "Enter the required credential",
+          "Click Request Login Code",
+          "Enter the 6-digit OTP sent to you",
+          "Click Verify"
+        ],
+        "system_behavior": {
+          "title": "System behaviour",
+          "items": [
+            "If the credential is new → a driver account is automatically created",
+            "If the credential already exists → you are logged into the existing account",
+            "No password is created or stored"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_2": {
+    "s": {
+      "m2": {
+        "title": "Mokulele 2: Ka Hale ʻĀkau – Nā Kōkua & Nā Hoʻololi",
+        "description": "Ke kūkulu ʻia ka Hale ʻĀkau e nā pā a me nā ʻano hoʻokele: Hoʻokipa/Km, Hoʻokipa/Hr, a me Ka Hoʻouna/Kg.",
+        "tabs_title": "Nā Pā",
+        "tabs": {
+          "new_requests": "Nā Kōkua Hou — Nā hoʻokele noho a i ʻole nā kōkua hoʻouna e noho ana i loko o kāu ʻāina",
+          "my_offers": "Nā Hoʻololi Oʻu — Nā hoʻokele e noho ana i loko o nā kumukūʻai i hoʻouna ʻia; e kali ana i ka koho ʻana o nā mea noho"
+        },
+        "actions_title": "Nā Kōkua Hou – nā hana a kāu",
+        "actions": [
+          "Nānā i nā kikoʻī o nā kōkua",
+          "Pili i ka Kumukūʻai Hoʻololi",
+          "E komo i ka nui o ka hoʻokele",
+          "E hoʻouna i ka hoʻololi"
+        ],
+        "footer_note": "Ma hope o kāu hoʻouna ʻana, e neʻe ana ka kōkua mai nā Kōkua Hou i nā Hoʻololi Oʻu."
+      },
+      "m3": {
+        "title": "Mokulele 3: Ke Ola o ka Hoʻokipa",
+        "scheduled": {
+          "title": "Nā Hoʻokipa I Hoʻokomo ʻia",
+          "items": [
+            "E koho ana ka mea noho i ka mea hoʻokele a hoʻokomo i ka uku",
+            "E neʻe ana ka hoʻokele mai nā Hoʻololi Oʻu i nā Hoʻokipa I Hoʻokomo ʻia",
+            "E pili ana ka mea hoʻokele a me ka mea noho ma ke koho ʻana a me ka leka (free)"
+          ]
+        },
+        "confirmed": {
+          "title": "Nā Hoʻokipa I Kōkua ʻia",
+          "description": "Kōkua ʻia ka hoʻokele i ka manawa e hoʻokomo ai i ka uku. Nā ʻano uku: Stripe (ka ʻākau) a i ʻole PayPal (login ka ʻāina PayPal)."
+        },
+        "in_progress": {
+          "title": "I Ke Kipa",
+          "description": "I ka manawa e hoʻomaka ai ʻoe e hoʻokele i ka mea noho i ke koho ʻia, e hoʻololi ana ka ʻike o ka hoʻokele i ke Kipa."
+        },
+        "completed": {
+          "title": "Nā Hoʻokipa I Pono ʻia",
+          "description": "E neʻe ana ka hoʻokele i nā Hoʻokipa I Pono ʻia i ka manawa e loaʻa ana ka mea noho i ke koho ʻia, a i ʻole i ka manawa e hoʻokuʻu ʻia ai ka hoʻokele ma mua o ka lā/wa e hoʻokomo ʻia. ʻO nā Hoʻokipa I Pono ʻia hoʻi e hoʻokomo i ka ʻike a me ka ʻike."
+        }
+      },
+      "m4": {
+        "title": "Mokulele 4: Ke Kōkua",
+        "description": "E hoʻomaka ana ka kōkua ma hope o ka uku ʻana o ka mea noho.",
+        "methods": {
+          "call": "Kōkua Ma ke Kumu — Nā kelepona leo i loko o ka polokalamu",
+          "chat": "Kōkua Ma ke Kumu — Nā leka i loko o ka polokalamu"
+        },
+        "rules": {
+          "title": "Nā Kānāwai",
+          "items": [
+            "He mea ʻole ka kōkua",
+            "Aia nō nā helu kelepona kūloko e pono ai a i ʻole e hoʻoikaika ʻia"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_3": {
+    "s": {
+      "m5": {
+        "title": "Mokupuni 5: Nā ʻĀkau & Nā ʻĀkau",
+        "earnings": {
+          "title": "Nā ʻĀkau",
+          "description": "E loaʻa iā ʻoe ka 70.01% o ka kumukūʻai i ʻōlelo ʻia no kēlā me kēia huakaʻi. E mālama ana ʻo GetTranzport i ka 29.99% no nā kumukūʻai mālama a me nā kumukūʻai hana."
+        },
+        "pending": {
+          "title": "Nā ʻĀkau e noho ana",
+          "description": "Nā ʻĀkau i hoʻokomo ʻia akā, ʻaʻole i uku ʻia. E uku ʻia lākou i loko o ka huakaʻi uku o ka pule."
+        },
+        "payout_methods": {
+          "title": "Nā ʻano uku",
+          "items": [
+            "Akau PayPal",
+            "Akau Payoneer"
+          ]
+        },
+        "history": {
+          "title": "Moʻolelo",
+          "description": "Hōʻike i nā lā uku, nā ʻākau i uku ʻia, a me ke ʻano uku i hoʻohana ʻia."
+        }
+      },
+      "m6": {
+        "title": "Mokupuni 6: Nā Kaʻa & Nā Hoʻololi K服务",
+        "vehicles": {
+          "title": "Nā Kaʻa",
+          "description": "Hiki i nā mea hoʻokele a i ʻole nā mea hoʻokele ke kuleana i nā kaʻa ʻelima. Nā kiʻi kaʻa e pono ai:",
+          "images": [
+            "Kiʻi ʻĀkau (ka palena ʻike ʻia)",
+            "Kiʻi ʻĀkau (ka palena ʻike ʻia)",
+            "Kiʻi ʻĀkau hema",
+            "Kiʻi ʻĀkau ʻākau"
+          ],
+          "footer": "ʻAʻole e hoʻokomo ʻia nā kiʻi ʻālohilohi a i ʻole nā kiʻi e ʻike ʻole ʻia."
+        },
+        "capacity": {
+          "title": "Nā ikona kūlana",
+          "description": "Hōʻike i ka noho ʻana a i ʻole ka hoʻoload ʻana. E koho wale i nā kūlana kūpono (e like me, ʻaʻole hiki ke koho i kaʻa 4-pax e like me ka Minibus a i ʻole ka Bus)."
+        },
+        "type_toggles": {
+          "title": "Nā hoʻololi ʻano kaʻa",
+          "description": "Hōʻike kēia i ka ʻāina lawelawe e hiki iā ʻoe ke hāʻawi. Nā ʻano e loaʻa ana:",
+          "list": "ʻIke ʻĀkau • ʻIke Pono • ʻIke ʻĀkau VIP • ʻIke Pākīpika • SUV • Van • Minibus • Bus • Hoʻouna",
+          "on": "Hoʻokomo ʻO ia → E loaʻa iā ʻoe nā noi no ia ʻano kaʻa.",
+          "off": "Hoʻokomo ʻAʻole → ʻAʻole loaʻa nā noi no ia ʻano kaʻa."
+        }
+      },
+      "m7": {
+        "title": "Mokupuni 7: Nā Dokumente & Nā Hoʻomaikaʻi",
+        "items": [
+          "E hoʻokuʻu i nā dokumente e pono ai; ʻaʻohe dokumente e ʻike ʻole ʻia e hoʻokomo ʻia.",
+          "Ke ʻano hoʻomaikaʻi e hōʻike ana i nā dokumente i nānā ʻia a me ka mea e hoʻokomo ʻia e nā hui kākoʻo o GetTranzport."
+        ]
+      },
+      "m8": {
+        "title": "Mokupuni 8: Nā ʻĀkau Kipa",
+        "description": "Nā ʻāina a me nā mokupuni e makemake ʻia e hoʻokomo i ka radius ʻāina o kāu hana.",
+        "example": "Kumu: Inā koho ʻoe i Kanada + Ontario, e loaʻa iā ʻoe nā noi wale nō i loko o Ontario."
+      }
+    }
+  },
+  "driver_manual_part_4": {
+    "s": {
+      "m9": {
+        "title": "Mokulele 9: Ka Manaʻo o nā Kūkala",
+        "description": "E mālama i nā toggle kūkala i loko o ka wā e noho ana.",
+        "items": [
+          "ON → E loaʻa iā ʻoe nā ʻike koho ʻana i ka manawa",
+          "OFF → E hiki iā ʻoe ke nalowale i nā noi a me nā ʻike hou aku"
+        ]
+      },
+      "m10": {
+        "title": "Mokulele 10: Nā Kumu a me nā Hana",
+        "items": {
+          "reviews": "Nā Kumu — Nā manaʻo o nā mea lawe i ka hana a me ka manaʻo",
+          "ratings": "Nā ʻĀkau — Hoʻololi ʻia mai nā ʻākau hōkū; loaʻa iā lākou ka ʻike, ka manaʻo, a me nā manawa hoʻokele"
+        }
+      },
+      "m11": {
+        "title": "Mokulele 11: Ka Mākau / Ka Hoʻokele Kōmike",
+        "items": {
+          "carrier": "Ka Mākau — ʻO ia hoʻi ke kuleana o ka poʻe e mālama i nā mea hoʻokele he nui (ʻo ia hoʻi, ke kuleana kū hoʻokumu, ke aupuni, a i ʻole ka hui hoʻokumu)",
+          "driver": "Ka Mea Hoʻokele — ʻO ia hoʻi ke kanaka me nā kaʻa i hoʻokomo ʻia a me nā palena i hōʻoia ʻia",
+          "drivers_under_me": "Nā Mea Hoʻokele i lalo oʻu — E pili ana i ka mea e mālama ana i nā mea hoʻokele ʻē aʻe ma lalo o hoʻokomo hoʻokahi"
+        }
+      },
+      "m12": {
+        "title": "Mokulele 12: Nā ʻike Pākīpika a me nā Kūkala",
+        "items": {
+          "profile": "Nā mālama ʻana i ka ʻike — E hiki ke hoʻomaikaʻi i nā ʻike kūloko a me nā ʻoihana; e mālama ʻia ana nā ʻike a me nā palena i loko o ka ʻike palena",
+          "other": "Nā Kūkala ʻē aʻe — Ka hoʻokuʻu ʻana, ka hōʻike ʻana i ka ʻano o ka polokalamu"
+        }
+      },
+      "footer": {
+        "text": "Ka pau ʻana o ka Manual o nā Mea Hoʻokele. No ka kōkua, e kipa i",
+        "link_text": "Kōkua GetTranzport"
+      }
+    }
+  },
+  "faq": {
+    "faq_0": {
+      "s": {
+        "tag": "FAQs",
+        "t": "Nā Nīnau i Nīnau ʻia Nui",
+        "tabs": [
+          {
+            "label": "Kākoʻo",
+            "key": "general",
+            "items": [
+              {
+                "t": "He aha ia o GetTranzport.com?",
+                "d": "O GetTranzport.com he papahana hoʻokele ʻana i nā huakaʻi lōʻihi o ke ao, kahi e hoʻokomo ai nā mea hoʻokele i kā lākou mau kumukūʻai, a e koho nā mea noho i ka mea kūpono i loko o kahi mākeke ʻike ʻia."
+              },
+              {
+                "t": "Pehea e hana ai ka papahana?",
+                "d": "Hoʻokomo nā mea hoʻokele i nā kumukūʻai like ʻole, e nānā nā mea noho i nā koho, e koho i ka mea kūpono, a e hōʻoia i kā lākou huakaʻi—wikiwiki, kūpono, a me ka ʻike."
+              },
+              {
+                "t": "Aia anei o GetTranzport.com ma nā mokupuni a pau?",
+                "d": "ʻAe. Hana ka papahana i nā kūlana a me nā ʻāina a pau, e kākoʻo ana i nā ʻōlelo he nui, a e ʻoluʻolu ana i nā kālā a pau."
+              },
+              {
+                "t": "Pehea e kau ai i ka huakaʻi?",
+                "d": "E komo i kāu wahi e koho ai a me ka wahi e hele ai, e nānā i nā kumukūʻai a nā mea hoʻokele, e koho i ka mea kūpono, a e hōʻoia i kāu kau."
+              },
+              {
+                "t": "He ʻano huakaʻi ko ka papahana?",
+                "d": "Hoʻokomo ka papahana i nā huakaʻi lōʻihi, nā huakaʻi kūloko, nā huakaʻi ma nā mokupuni, a me nā huakaʻi ma nā mokupuni."
+              }
+            ]
+          },
+          {
+            "label": "Kākoʻo Pākīpika",
+            "key": "personal",
+            "items": [
+              {
+                "t": "E hiki iaʻu ke koho i ka mea hoʻokele e makemake ai?",
+                "d": "ʻAe. E hiki iā ʻoe ke hoʻohālikelike i nā kumukūʻai o nā mea hoʻokele a koho i ka mea e makemake ai e pili ana i ka kumukūʻai, ka nohona, ka hoʻoʻike, a i ʻole ka loaʻa."
+              },
+              {
+                "t": "He mau ʻike koho e pono ana?",
+                "d": "No nā ʻike maʻamau e like me kāu inoa, wahi e koho ai, wahi e hele ai, a me nā ʻike hoʻopili e noho ana."
+              },
+              {
+                "t": "E mālama ana ka ʻike pono i ka poʻe?",
+                "d": "Oiaʻiʻo. Hoʻokomo ʻia nā ʻike o nā mea hoʻohana a me nā kaʻina hana e like me nā kūlana mālama ʻike o ke ao."
+              },
+              {
+                "t": "E hiki iaʻu ke hoʻokuʻu i kahi huakaʻi i kau ʻia?",
+                "d": "ʻAe. E ʻoluʻolu ana ka hoʻokuʻu ʻana e pili ana i kā mākou kuleana hoʻokuʻu, e hōʻike ana i nā kuleana hoʻi e pili ana i ka manawa a me ka kūlana huakaʻi."
+              },
+              {
+                "t": "E hiki iaʻu ke hoʻokomo i kahi kau no kekahi?",
+                "d": "ʻAe. E hiki iā ʻoe ke kau i nā huakaʻi lōʻihi no nā lāʻau, nā hoa, a i ʻole nā mea kūʻai ma ke koho ʻana i nā ʻike kūpono."
+              }
+            ]
+          },
+          {
+            "label": "Kālepa",
+            "key": "business",
+            "items": [
+              {
+                "t": "E kākoʻo anei o GetTranzport.com i nā huakaʻi kūloko a i ʻole nā huakaʻi kālepa?",
+                "d": "ʻAe. E hiki i nā hui ke kau i nā huakaʻi lōʻihi no nā mea hana, nā luna, a i ʻole nā mea kūʻai me nā kumukūʻai i ʻike ʻia."
+              },
+              {
+                "t": "E hiki i nā ʻoihana ke hoʻololi i nā huakaʻi i loko o nā lā?",
+                "d": "ʻAe. E hiki i nā hui ke hoʻololi i nā huakaʻi lōʻihi, nā hoʻokuʻu mokupuni, a i ʻole nā pono huakaʻi e noho ana."
+              },
+              {
+                "t": "Pehea e pono ai ka ʻike kumukūʻai i nā ʻoihana?",
+                "d": "E hiki i nā ʻoihana ke hoʻohālikelike i nā kumukūʻai o nā mea hoʻokele i loko o nā manawa, e kōkua ana iā lākou e mālama i nā kumukūʻai huakaʻi."
+              },
+              {
+                "t": "Aia anei ka koho no nā akau kālepa?",
+                "d": "E hāʻawi ana kahi pākīpika kālepa i nā hui e mālama i nā kau, e nānā i nā huakaʻi, a me ka hoʻonohonoho ʻana i nā huakaʻi no nā lāʻau ʻelua."
+              },
+              {
+                "t": "E loaʻa ana i nā ʻoihana nā palena a i ʻole nā palena?",
+                "d": "ʻAe. Hoʻokomo ʻia nā palena a me nā palena no nā huakaʻi i hoʻokomo ʻia."
+              }
+            ]
+          },
+          {
+            "label": "Nā Mea Hoʻokele a me ka Pāʻoihana Kumukūʻai",
+            "key": "drivers-pricing-policy",
+            "items": [
+              {
+                "t": "Pehea e komo ai nā mea hoʻokele i GetTranzport.com?",
+                "d": "E hiki i nā mea hoʻokele ke komo ma ke koho ʻana i nā palena e pono ai, ʻike o nā kaʻa, ʻike koho, a me ka ʻike e pono ai e hana i nā huakaʻi lōʻihi."
+              },
+              {
+                "t": "O wai e hoʻokomo i nā kumukūʻai?",
+                "d": "E hoʻokomo nā mea hoʻokele i kā lākou mau kumukūʻai. Hoʻokomo kēia i kahi mākeke e hoʻokomo ʻia e nā mea noho e koho i nā koho i hoʻokomo ʻia e nā mea hoʻokele."
+              },
+              {
+                "t": "Pehea e hōʻoia ai ka papahana i ka pono o nā kumukūʻai?",
+                "d": "E ʻike nā mea noho i nā kumukūʻai a nā mea hoʻokele i loko o nā manawa, e hōʻoia ana i ka ʻike, ka hoʻokūkū, a me ka ʻike."
+              },
+              {
+                "t": "He mau palena e pono ana i nā mea hoʻokele e komo?",
+                "d": "Pono nā mea hoʻokele e hāʻawi: ʻO ka palena ʻāina, nā palena kaʻa, ka ʻike o ka palena, ka ʻike koho, ka ʻike kiʻi, ka ʻike kiʻi kaʻa, a me ka palena aupuni inā he mea ʻē aʻe."
+              },
+              {
+                "t": "E uku ana nā mea hoʻokele i nā kumukūʻai?",
+                "d": "ʻAe. E hoʻokuʻu ʻia kahi kumukūʻai liʻiliʻi no kēlā me kēia huakaʻi i hoʻokomo ʻia e kākoʻo i nā hana o ka papahana."
+              },
+              {
+                "t": "E hiki i nā mea hoʻokele ke hoʻokuʻu i nā huakaʻi?",
+                "d": "ʻAe, akā, no nā kumu kūpono e like me nā pilikia kaʻa, nā kūlana, nā ʻike ʻole e pili ana i nā mea noho, a i ʻole nā pilikia."
+              },
+              {
+                "t": "Pehea ka wikiwiki e loaʻa ai nā mea hoʻokele i ka uku?",
+                "d": "E hoʻokuʻu ʻia nā uku me ka palena a e hoʻokuʻu ʻia i ka ʻano uku e makemake ai nā mea hoʻokele e pili ana i ka palena uku o ko lākou ʻāina."
+              },
+              {
+                "t": "E ʻoluʻolu ana nā hoʻololi kumukūʻai?",
+                "d": "E hiki i nā mea hoʻokele ke hoʻololi i nā kumukūʻai i kēlā me kēia manawa ma mua o ka koho ʻana o nā mea noho. I ka manawa e hoʻokomo ʻia, e lilo ana ka kumukūʻai i ka mea i hoʻokomo ʻia."
+              }
+            ]
+          }
+        ],
+        "footer": {
+          "t": "E makemake ana i ka ʻike hou aku?",
+          "link": "kipa iā mākou"
+        }
+      }
+    }
+  },
   "footer": {
     "s": {
       "0": {
@@ -542,6 +871,191 @@
       }
     }
   },
+  "passenger_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Passenger Web & Mobile Apps",
+        "subtitle": "Detailed operational tutorial — button-to-button guide for passengers."
+      },
+      "nav": {
+        "title": "Contents",
+        "module_label": "Module"
+      },
+      "m1": {
+        "title": "Module 1: Login & Account Access",
+        "description": "GetTranzport uses a single authentication flow for both new passenger sign-up and existing passenger login. The same login/OTP screens apply to each.",
+        "methods_title": "Login methods",
+        "methods": [
+          "Continue with Google Account",
+          "Continue with Email Address",
+          "Continue with Phone Number"
+        ],
+        "steps_title": "Steps",
+        "steps": [
+          "Open the GetTranzport Web App or Mobile App",
+          "Select one login method (Google, Email, or Phone)",
+          "Enter the required credential",
+          "Click Request Login Code",
+          "Enter the 6-digit OTP sent to you",
+          "Click Verify"
+        ],
+        "system_behavior": {
+          "title": "System behaviour",
+          "items": [
+            "If the credential is new → a passenger account is automatically created",
+            "If the credential already exists → you are logged into the existing account",
+            "No password is created or stored"
+          ]
+        }
+      },
+      "m2": {
+        "title": "Module 2: Create a Ride or Delivery Request",
+        "types_title": "Ride types available",
+        "types": [
+          "Ride / Km (distance-based rides)",
+          "Ride / Hr (hourly rides)",
+          "Delivery / Kg (parcel delivery)"
+        ],
+        "actions_title": "Your actions",
+        "actions": [
+          "Select ride type (Ride/Km, Ride/Hr, or Delivery/Kg)",
+          "Enter pickup location",
+          "Enter drop-off location",
+          "Select pickup date and time",
+          "Select number of passengers or parcel weight",
+          "Select preferred vehicle type (if applicable)",
+          "Submit ride or delivery request"
+        ],
+        "next_steps": {
+          "title": "What happens next",
+          "text": "Your request is broadcast to drivers whose pickup area matches the request location, vehicle type matches the request, and availability is active."
+        }
+      }
+    }
+  },
+  "passenger_manual_part_2": {
+    "s": {
+      "m3": {
+        "title": "Mokulele 3: Nā Hoʻolauna a me ke koho ʻana",
+        "description": "Ma hope o kāu hoʻouna ʻana i ka noi, hiki i nā mea hoʻokele ke hoʻouna i nā hoʻololi kumukūʻai. ʻO nā hoʻololi kēlā me kēia e hōʻike ana i ka inoa o ka mea hoʻokele, nā kikoʻī o ka moku, ke ʻano o ka moku, a me ka kumukūʻai i hāʻawi ʻia.",
+        "actions_title": "Nā hana a kāu",
+        "actions": [
+          "E nānā i nā hoʻololi a pau me ka hoʻoikaika",
+          "E hoʻohālikelike i ka kumukūʻai, ke ʻano o ka moku, a me ka ʻike o ka mea hoʻokele",
+          "E koho i kekahi mea hoʻokele i makemake ʻia"
+        ],
+        "next_steps": {
+          "title": "He aha ka mea e hiki mai ana",
+          "text": "E neʻe ana ka mea hoʻokele i koho ʻia i loko o ka ʻAʻohe Kipa. ʻO nā hoʻololi a me nā mea hoʻokele e paʻa ana e hoʻopili ʻia."
+        }
+      },
+      "m4": {
+        "title": "Mokulele 4: Nā Kālā a me ka ʻĀkau Kipa",
+        "methods_title": "Nā ʻano kālā",
+        "methods": [
+          "Stripe (kāleka kālā)",
+          "PayPal (login ka ʻāina PayPal)"
+        ],
+        "actions_title": "Nā hana a kāu",
+        "actions": [
+          "E hōʻoia i ka mea hoʻokele i koho ʻia",
+          "E hoʻomau i ka hoʻouna kālā",
+          "E hoʻopau i ka hoʻouna kālā me Stripe a i ʻole PayPal"
+        ],
+        "after_payment": {
+          "title": "Ma hope o ka hoʻouna kālā",
+          "items": [
+            "Hoʻohana ʻia ka hōʻoia ʻana i ka hoʻouna kālā e hōʻoia i ka kipa a me ka paʻa i nā kikoʻī o ka kipa",
+            "E hoʻoikaika ana ka ʻike a me ka leka uila i loko o ka polokalamu",
+            "E lilo ana ka kūlana kipa i ʻOiaʻiʻo ma hope o ka hoʻouna kālā kūpono"
+          ]
+        }
+      },
+      "m5": {
+        "title": "Mokulele 5: Ke Kipa ʻana me ka Mea Hoʻokele",
+        "channels_title": "Nā ʻĀkau",
+        "channels": [
+          "Kipa i loko o ka polokalamu",
+          "Leka uila i loko o ka polokalamu"
+        ],
+        "rules_title": "Nā kuleana",
+        "rules": [
+          "E loaʻa ana ka ʻike ʻana i ka mea hoʻokele ma hope o ka hoʻouna kālā",
+          "O nā kele a me nā leka uila a pau, he mea ʻole ke kumukūʻai, he palena, a me ka hoʻopaʻa ʻana no ka palena a me ka kākoʻo"
+        ],
+        "best_practice": {
+          "title": "Nā hana maikaʻi",
+          "text": "E hoʻohana i ka leka uila no nā hōʻoia ʻana i ka hoʻokuʻu; e hoʻohana i ka kele i loko o ka polokalamu no ka hoʻokele koʻikoʻi."
+        }
+      },
+      "m6": {
+        "title": "Mokulele 6: Ke Ola Kipa (Nā Mea ʻĀkau)",
+        "items": {
+          "scheduled": {
+            "title": "Kipa i hoʻokomo ʻia",
+            "text": "Ua hoʻokomo ʻia a me ka hōʻoia ʻia ka kipa; e kali ana i ka manawa hoʻokuʻu."
+          },
+          "in_progress": {
+            "title": "I loko o ka hana",
+            "text": "E hoʻololi ana ka kūlana kipa i loko o ka hana ke hoʻomaka ka mea hoʻokele i ka huakaʻi. Hiki iā ʻoe ke nānā i ka hoʻomau ʻana o ka kipa."
+          },
+          "completed": {
+            "title": "Kipa i hoʻopau ʻia",
+            "text": "E hoʻopau ana ka kipa ke hiki iā ʻoe i ka wahi i hoʻokomo ʻia. E neʻe ana i ka moʻokāki Kipa i hoʻopau ʻia."
+          },
+          "cancelled": {
+            "title": "Kipa i hoʻokuʻu ʻia",
+            "text": "He kipa e hoʻokuʻu ʻia ma mua o ka manawa hoʻokomo e ʻike ʻia i loko o nā Kipa i hoʻopau ʻia no nā kumu palena."
+          }
+        }
+      }
+    }
+  },
+  "passenger_manual_part_3": {
+    "s": {
+      "m7": {
+        "title": "Mokupuni 7: Nā ʻĀkau & Nā Kipa",
+        "p1": "Ma hope o ka hoʻokō ʻana i ka huakaʻi, e hoʻoikaika ʻia ʻoe e ʻākoakoa i ka mea hoʻokele me nā ʻākau hōkū a me nā manaʻo i waiho ʻole ʻia.",
+        "p2": "Nā ʻĀkau e pili ana i ka ʻike o ka mea hoʻokele; kōkua kāu manaʻo e hoʻomaikaʻi i ka maikaʻi o ke koho."
+      },
+      "m8": {
+        "title": "Mokupuni 8: Nā Kipa & Nā Kīʻaha",
+        "description": "Hiki iā ʻoe ke nānā i nā kipa i hoʻokō ʻia, nā kīʻaha huakaʻi, a me ke ʻano o ka uku i hoʻohana ʻia.",
+        "receipts_title": "Nā kīʻaha e komo pū",
+        "items": [
+          "Nā ʻike e pili ana i ka hoʻoikaika a me ka hoʻokuʻu ʻana",
+          "Ka uku i hāʻawi ʻia",
+          "Ka lā a me ka manawa",
+          "Ka ʻike koho o ka uku"
+        ]
+      },
+      "m9": {
+        "title": "Mokupuni 9: Nā Kipa",
+        "description": "Nā hōʻailona ʻike e komo pū i nā hāʻawi a ka mea hoʻokele, ka hoʻokomo ʻana i ka huakaʻi, nā ʻike e pili ana i ka hiki ʻana o ka mea hoʻokele, a me nā hōʻailona hoʻokō ʻana i ka huakaʻi.",
+        "note": "E mālama i nā hōʻailona ʻike ON e noho ʻole i ka ʻike ʻole."
+      },
+      "m10": {
+        "title": "Mokupuni 10: ʻŌlelo a me nā K設定",
+        "items": [
+          "Ke kaʻina hana ʻŌlelo — Hoʻololi i ka ʻike kūlana a me nā ʻike kūkala. ʻO nā ʻike a pau o nā mea hoʻokele e mālama ʻia me ka palena.",
+          "Nā koho ʻē aʻe — Ka hoʻokuʻu ʻana, ka hōʻike ʻana i ke ʻano o ka polokalamu"
+        ]
+      },
+      "notes": {
+        "title": "Nā Kī ʻĀkau No nā Mea Hoʻokele",
+        "items": [
+          "E nānā mau i nā hāʻawi a ka mea hoʻokele ma ke ʻano kūpono ma mua o ka koho ʻana",
+          "E hōʻoia i ka hoʻokō ʻana o ka uku e hoʻokomo i kāu huakaʻi",
+          "E hoʻohana i ka ʻike ʻana i loko o ka polokalamu no ka palena",
+          "E hāʻawi i nā ʻākau pono ma hope o kēlā me kēia huakaʻi"
+        ]
+      },
+      "footer": {
+        "text": "Pau ka Puke a nā Mea Hoʻokele. No ka kōkua, e kipa i",
+        "link_text": "Kōkua GetTranzport"
+      }
+    }
+  },
   "resend_otp_code": "E hoʻouna hou i ka code i loko o",
   "resend_otp_email": "Aʻole loaʻa ka code?",
   "ride_pick_up_am": "AM",
@@ -556,6 +1070,37 @@
   "sign_up_email_text": "Ma ke koho ʻana, e hoʻokomo ana ʻoe i kā mākou",
   "sign_up_email_text_2": "me nā",
   "sign_up_phone_label": "Nūmero Kelepona",
+  "support": {
+    "support_0": {
+      "s": {
+        "tag": "kākoʻo mea kūʻai",
+        "t": "He nīnau ko kāu? e hoʻouna i ka leka",
+        "cards": [
+          {
+            "t": "24/7 Kōkua Ola",
+            "badge": "ONLINE",
+            "d": "Kipa i nā lawelawe mea kūʻai."
+          },
+          {
+            "t": "Kipa i ka Kōkua",
+            "d": "E loaʻa ana i nā manawa a pau (nā hola keʻena wale nō).",
+            "label": "Kipa"
+          }
+        ],
+        "form": {
+          "t": "E hoʻouna i ka leka iā mākou ma ke ʻano koho",
+          "d": "Aia mākou e kōkua iā ʻoe me nā nīnau a pau. E ʻoluʻolu e hoʻopiha i ke ʻano ma lalo a e hoʻihoʻi mākou iā ʻoe i ka manawa e hiki mai ana.",
+          "l_01": "Inoa",
+          "lp_01": "Kākoʻo inoa piha",
+          "l_02": "ʻIke",
+          "lp_02": "Kākoʻo ʻīkau",
+          "l_03": "Leka",
+          "lp_03": "Kākoʻo leka",
+          "b_01": "E hoʻouna i ka leka"
+        }
+      }
+    }
+  },
   "tab_return": "Hoʻokuʻu",
   "verify_email_text": "Ua hoʻouna mākou i ka code i kāu",
   "verify_email_text_2": "e ʻoluʻolu e nānā i kēia a hoʻokomo i ka code",

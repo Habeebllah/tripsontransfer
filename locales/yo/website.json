@@ -184,6 +184,334 @@
       }
     }
   },
+  "driver_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Driver Web & Mobile Apps",
+        "subtitle": "Ìkọ́ni nípa iṣẹ́ tó ṣe kedere — ìtọ́sọ́nà bọ́tìnì sí bọ́tìnì fún àwọn awakọ̀."
+      },
+      "nav": {
+        "title": "Awọn akoonu",
+        "module_label": "Module"
+      },
+      "m1": {
+        "title": "Module 1: Wọlé & Wíwọlé Àkọọ́lẹ̀",
+        "àpèjúwe": "GetTranzport lo ìṣàn ìfọwọ́sowọ́pọ̀ kan ṣoṣo fún ìforúkọsílẹ̀ awakọ̀ tuntun àti wíwọlé awakọ̀ tó wà tẹ́lẹ̀. Àwọn ibojú ìwọlé/OTP kan náà ló kan ọ̀kọ̀ọ̀kan.",
+        "methods_title": "Àwọn ọ̀nà ìwọlé",
+        "methods": [
+          "Tẹ̀síwájú pẹ̀lú Àkọọ́lẹ̀ Google",
+          "Tẹ̀síwájú pẹ̀lú Àdírẹ́sì Ìmeeli",
+          "Tẹ̀síwájú pẹ̀lú Nọ́mbà Fóònù"
+        ],
+        "steps_title": "Àwọn ìgbésẹ̀",
+        "igbesẹ̀": [
+          "Ṣí Àpù Wẹ́ẹ̀bù Awakọ̀ GetTranzport tàbí Àpù Mobile",
+          "Yan ọ̀nà ìwọlé kan (Google, Ìmeeli, tàbí Fóònù)",
+          "Tẹ àmì ìfọwọ́sowọ́pọ̀ tó yẹ sínú rẹ̀",
+          "Tẹ àmì ìfọwọ́sowọ́pọ̀ ìbéèrè",
+          "Tẹ àmì ìfọwọ́sowọ́pọ̀ oní nọ́mbà mẹ́fà tí a fi ránṣẹ́ sí ọ",
+          "Tẹ àmì ìfọwọ́sowọ́pọ̀"
+        ],
+        "system_behavior": {
+          "title": "Ìwà ètò",
+          "àwọn nǹkan": [
+            "Tí àmì ìfọwọ́sowọ́pọ̀ bá jẹ́ tuntun → àkọọ́lẹ̀ awakọ̀ kan ni a ṣẹ̀dá láìfọwọ́sowọ́pọ̀",
+            "Tẹ àmì ìfọwọ́sowọ́pọ̀ náà bá wà → o ti wọlé sínú àkọọ́lẹ̀ tó wà tẹ́lẹ̀",
+            "A kò ṣẹ̀dá ọ̀rọ̀ìpamọ́ tàbí tọ́jú rẹ̀"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_2": {
+    "s": {
+      "m2": {
+        "title": "Module 2: Driver Home – Àwọn ìbéèrè àti àwọn ìfilọ́lẹ̀",
+        "apejuwe": "A ṣètò Driver Home nípasẹ̀ àwọn tábù àti àwọn àlẹ̀mọ́ irú ìrìnàjò: Ride/Km, Ride/Hr, àti Delivery/Kg.",
+        "tabs_title": "Tabs",
+        "tabs": {
+          "new_requests": "Àwọn ìbéèrè tuntun — Gbogbo ìrìnàjò arìnrìnàjò tàbí ìbéèrè ìfijiṣẹ́ tí àwọn ibi gbígbé wọn bá wà láàrín rédíọ̀mù ilẹ̀ ayé rẹ",
+          "my_offers": "Àwọn ìfilọ́lẹ̀ mi — Gbogbo ìbéèrè ìrìnàjò níbi tí o ti fi iye owó ìrìnàjò sílẹ̀; tí ń dúró de yíyàn arìnrìnàjò"
+        },
+        "actions_title": "Àwọn ìbéèrè tuntun – àwọn ìṣe rẹ",
+        "àwọn ìṣe": [
+          "Àtúnyẹ̀wò àwọn àlàyé ìbéèrè",
+          "Tẹ Iye Owó Ìfijiṣẹ́",
+          "Tẹ iye owó ìrìnàjò sílẹ̀",
+          "Fi ìfilọ́lẹ̀ ránṣẹ́"
+        ],
+        "footer_note": "Lẹ́yìn tí o bá fi ránṣẹ́, ìbéèrè náà yóò yí padà láti Àwọn Ìbéèrè Tuntun sí Àwọn Ìfijiṣẹ́ Mi."
+      },
+      "m3": {
+        "title": "Module 3: Ride Lifecycle",
+        "scheduled": {
+          "title": "Scheduled Rides",
+          "items": [
+            "Arìnrìn-àjò yan awakọ̀ kan ó sì parí ìsanwó",
+            "Ride transitions láti My Provides sí Scheduled Rides",
+            "A so awakọ̀ àti arìnrìn-àjò pọ̀ nípasẹ̀ ìpè nínú app àti ìfọ̀rọ̀wérọ̀ (ọ̀fẹ́)"
+          ]
+        },
+        "confirmed": {
+          "title": "Confirmed Rides",
+          "description": "Ride a ti jẹ́rìí sí lẹ́sẹ̀kẹsẹ̀ lẹ́yìn ìsanwó. Àwọn ọ̀nà ìsanwó: Stripe (kaadi) tàbí PayPal (Wíwọlé àkọọ́lẹ̀ PayPal)."
+        },
+        "in_progress": {
+          "title": "In Progress",
+          "description": "Nígbà tí o bá bẹ̀rẹ̀ sí wakọ̀ arìnrìn-àjò lọ sí ibi tí a ti ṣe ìforúkọsílẹ̀, ipò ìrìn-àjò yípadà sí In Progress."
+        },
+        "pari": {
+          "title": "Paried Rides",
+          "description": "Ride transitions sí Completed Rides nígbà tí arìnrìn-àjò bá dé ibi tí a ti ṣe ìforúkọsílẹ̀, tàbí nígbà tí a bá fagilé ìrìn-àjò náà kí ó tó di ọjọ́/àkókò tí a ti ṣe ìforúkọsílẹ̀. Àwọn ìrìn-àjò tí a ti parí tún ń ṣiṣẹ́ gẹ́gẹ́ bí àkọsílẹ̀ àti ìtọ́pinpin."
+        }
+      },
+      "m4": {
+        "title": "Module 4: Ìbánisọ̀rọ̀",
+        "àpèjúwe": "Ìbánisọ̀rọ̀ bẹ̀rẹ̀ lẹ́yìn ìsanwó àwọn arìnrìn-àjò nìkan.",
+        "methods": {
+          "call": "Ìpè Nínú-app — Ìpè Ohùn Nínú-app",
+          "chat": "In-app Chat Messenger — Ìfiranṣẹ́ Ọ̀rọ̀ Nínú-app"
+        },
+        "rules": {
+          "title": "Àwọn Òfin",
+          "àwọn nǹkan": [
+            "Ìbánisọ̀rọ̀ jẹ́ ọ̀fẹ́",
+            "A kò nílò tàbí gba àwọn nọ́ńbà tẹlifóònù ara ẹni níyànjú"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_3": {
+    "s": {
+      "m5": {
+        "title": "Module 5: Èrè & Ìsanwó",
+        "èrè": {
+          "title": "Èrè",
+          "àpèjúwe": "O jo'gun 70.01% ti iye owo ti a sọ fun gigun kọọkan. GetTranzport ni 29.99% fun awọn idiyele itọju ati iṣiṣẹ."
+        },
+        "pending": {
+          "title": "Èrè tí a ń retí",
+          "àpèjúwe": "Èrè tí a ti kó jọ ṣùgbọ́n tí a kò tí ì san. A san wọ́n ní àkókò ìsanwó ọ̀sọ̀ọ̀sẹ̀."
+        },
+        "payout_methods": {
+          "title": "Àwọn ọ̀nà ìsanwó",
+          "àwọn nǹkan": [
+            "Àkọọ́lẹ̀ PayPal",
+            "Àkọọ́lẹ̀ Payoneer"
+          ]
+        },
+        "history": {
+          "title": "Ìtàn",
+          "àpèjúwe": "Ó ń fi àwọn ọjọ́ ìsanwó hàn, iye owó tí a san, àti ọ̀nà ìsanwó tí a lò."
+        }
+      },
+      "m6": {
+        "title": "Module 6: Ìṣètò Ọkọ̀ àti Iṣẹ́",
+        "àwọn ọkọ̀": {
+          "title": "Àwọn ọkọ̀",
+          "àpèjúwe": "Àwọn awakọ̀ tàbí àwọn ọkọ̀ lè forúkọ sílẹ̀ ju ọkọ̀ kan lọ. Àwọn àwòrán ọkọ̀ tí a nílò:",
+          "àwòrán": [
+            "Ìwò iwájú (àwo tí a lè rí)",
+            "Ìwò ẹ̀yìn (àwo tí a lè rí)",
+            "Ìwò apá òsì",
+            "Ìwò apá ọ̀tún"
+          ],
+          "footer": "Àwọn àwòrán tí kò hàn gbangba tàbí tí kò ṣe kedere kò ní jẹ́rìí sí."
+        },
+        "agbára": {
+          "title": "Àwọn àmì agbára",
+          "àpèjúwe": "Ṣe àfihàn agbára ìjókòó tàbí ẹrù gidi. Yan agbára gidi nìkan (fún àpẹẹrẹ ọkọ̀ akérò mẹ́rin kò le yan gẹ́gẹ́ bí Minibus tàbí Bọ́ọ̀sì)."
+        },
+        "type_toggles": {
+          "title": "Àwọn ìyípadà irú ọkọ̀",
+          "àpèjúwe": "Àwọn wọ̀nyí dúró fún ẹ̀ka iṣẹ́ tí o lè fúnni. Àwọn irú tó wà:",
+          "àkójọ": "Ètò-ọrọ̀ • Ìtùnú • VIP Púpọ̀ • Iṣẹ́ • SUV • Fánkì • Bọ́ọ̀sì kékeré • Bọ́ọ̀sì • Ìfijiṣẹ́",
+          "on": "Yípadà ON → O gba àwọn ìbéèrè fún irú ọkọ̀ yẹn.",
+          "pa": "Yípadà ON → Kò sí ìbéèrè fún irú ọkọ̀ yẹn."
+        }
+      },
+      "m7": {
+        "title": "Module 7: Àwọn Ìwé & Ìfìdíkalẹ̀",
+        "àwọn ohun kan": [
+          "Gbé gbogbo àwọn ìwé tó yẹ sókè; a kò gba àwọn ìwé tó ṣókùnkùn tàbí tó ṣe kedere.",
+          "Ipò tó jẹ́rìí sí i túmọ̀ sí pé ẹgbẹ́ àtìlẹ́yìn GetTranzport ti ṣe àtúnyẹ̀wò àti fọwọ́ sí àwọn ìwé náà."
+        ]
+      },
+      "m8": {
+        "title": "Module 8: Ìlànà Agbègbè Gbígbé",
+        "àpèjúwe": "Àwọn orílẹ̀-èdè àti ìpínlẹ̀/ìpínlẹ̀ gbígbà tí a fẹ́ràn ló ń pinnu rédíọ̀mù ilẹ̀ tí iṣẹ́ rẹ wà.",
+        "àpẹẹrẹ": "Àpẹẹrẹ: Tí o bá yan Canada + Ontario, o máa gba àwọn ìbéèrè láàárín Ontario nìkan."
+      }
+    }
+  },
+  "driver_manual_part_4": {
+    "s": {
+      "m9": {
+        "title": "Module 9: Ìṣàkóso Ìfitónilétí",
+        "àpèjúwe": "Jẹ́ kí gbogbo ìfitónilétí máa tàn ní gbogbo ìgbà.",
+        "àwọn nǹkan": [
+          "TÓN → O gba àwọn ìkìlọ̀ ìrìnàjò ní àkókò gidi",
+          "PA → O lè pàdánù àwọn ìbéèrè ìrìnàjò àti àwọn àtúnṣe"
+        ]
+      },
+      "m10": {
+        "title": "Module 10: Àwọn Àtúnyẹ̀wò & Ìṣe",
+        "àwọn nǹkan": {
+          "àtúnyẹ̀wò": "Àwọn Àtúnyẹ̀wò - Èsì àwọn arìnrìnàjò lórí ìwà àti ìwà ìwakọ̀",
+          "ìwọ̀n": "Àwọn ìdíyelé - A ṣírò láti inú àwọn ìdíyelé ìràwọ̀; wọ́n ní ipa lórí ìrísí rẹ, ìgbẹ́kẹ̀lé, àti àwọn àǹfààní ìrìnàjò rẹ"
+        }
+      },
+      "m11": {
+        "title": "Module 11: Olùgbé / Ìṣàkóso Ọkọ̀ Ojú Omi",
+        "àwọn nǹkan": {
+          "agbéròyìn": "Agbéròyìn - Ẹgbẹ́ òfin tàbí ẹni kọ̀ọ̀kan tí ó ń ṣàkóso ọ̀pọ̀ awakọ̀ (olùnílé kan ṣoṣo, àjọṣepọ̀, tàbí ilé-iṣẹ́ tí a fìdí rẹ̀ múlẹ̀)",
+          "awakọ̀": "Agbéròyìn - Ẹni kọ̀ọ̀kan pẹ̀lú ọkọ̀ tí a fọwọ́ sí àti àwọn ìwé tí a fìdí rẹ̀ múlẹ̀",
+          "drivers_under_me": "Àwọn awakọ̀ lábẹ́ mi - Ó kan nígbà tí olùgbéròyìn tàbí awakọ̀ bá ń ṣàkóso àwọn awakọ̀ mìíràn lábẹ́ àkọọ́lẹ̀ kan"
+        }
+      },
+      "m12": {
+        "title": "Module 12: Ìwífún Àdáni & Ètò",
+        "àwọn nǹkan": {
+          "profile": "Ìtọ́jú fáìlì — A lè ṣe àtúnṣe ìwífún àdáni àti ti ilé-iṣẹ́; gbogbo dátà àti àwọn ìwé ni a fi ààbò pamọ́",
+          "other": "Àwọn ètò míràn — Jáde, ìfihàn ẹ̀yà àpù"
+        }
+      },
+      "footer": {
+        "ọ̀rọ̀": "Ìparí Ìwé Ìtọ́sọ́nà Awakọ̀. Fún àtìlẹ́yìn, ṣèbẹ̀wò",
+        "link_text": "GetTranzport Support"
+      }
+    }
+  },
+  "faq": {
+    "faq_0": {
+      "s": {
+        "tag": "FAQs",
+        "t": "Awọn Ibeere Nigbagbogbo",
+        "tabs": [
+          {
+            "label": "Gbogbogbo",
+            "key": "gbogbogbo",
+            "items": [
+              {
+                "t": "Kí ni GetTranzport.com?",
+                "d": "GetTranzport.com jẹ́ pẹpẹ ìgbàniṣiṣẹ́ ìrìnàjò gígùn kárí ayé níbi tí àwọn awakọ̀ ọ̀jọ̀gbọ́n ti ṣètò iye owó ìrìnàjò tiwọn, àti àwọn arìnrìnàjò yan àṣàyàn tí ó dára jùlọ lẹ́sẹ̀kẹsẹ̀ ní ọjà tí ó ṣe kedere."
+              },
+              {
+                "t": "Báwo ni pẹpẹ náà ṣe ń ṣiṣẹ́?",
+                "d": "Àwọn awakọ̀ fi iye owó ìrìnàjò ọ̀tọ̀ọ̀tọ̀ sílẹ̀, àwọn arìnrìnàjò fi àwọn àṣàyàn wéra, yan ìfilọ́lẹ̀ tí ó dára jùlọ, wọ́n sì jẹ́rìí ìrìnàjò wọn—kíákíá, òdodo, àti kedere."
+              },
+              {
+                "t": "Ṣé GetTranzport.com wà kárí ayé?",
+                "d": "Bẹ́ẹ̀ni. Pẹpẹ náà ń ṣiṣẹ́ ní gbogbo ìlú àti orílẹ̀-èdè, ó ń ṣe àtìlẹ́yìn fún ọ̀pọ̀lọpọ̀ èdè, ó sì ń gba gbogbo owó."
+              },
+              {
+                "t": "Báwo ni mo ṣe lè ṣe ìforúkọsílẹ̀ ìrìnàjò?",
+                "d": "Tẹ ibi tí o fẹ́ gbé ọkọ̀ rẹ sí àti ibi tí o fẹ́ lọ, ṣe àtúnyẹ̀wò iye owó tí o fi ránṣẹ́ sí awakọ̀, yan ìfilọ́lẹ̀ tó dára jùlọ, kí o sì jẹ́rìí sí ìforúkọsílẹ̀ rẹ."
+              },
+              {
+                "t": "Irú ìrìnàjò wo ni pẹpẹ náà ń ṣe àtìlẹ́yìn fún?",
+                "d": "Pẹpẹ náà ṣe pàtàkì ní ìrìnàjò gígùn, àárín ìlú, àárín ìpínlẹ̀, àti kọjá ààlà."
+              }
+            ]
+          },
+          {
+            "label": "Personal",
+            "key": "personal",
+            "items": [
+              {
+                "t": "Ṣé mo lè yan awakọ̀ tí mo fẹ́?",
+                "d": "Bẹ́ẹ̀ni. O lè fi iye owó awakọ̀ tó pọ̀ wéra kí o sì yan awakọ̀ tí o fẹ́ dá lórí iye owó, ìtùnú, ìdíyelé, tàbí wíwà."
+              },
+              {
+                "t": "Ìwífún nípa ara ẹni wo ni a nílò?",
+                "d": "Àwọn àlàyé ìpìlẹ̀ nìkan bíi orúkọ rẹ, ibi ìgbafẹ́, ibi tí o fẹ́ lọ, àti ìwífún nípa ìfọwọ́sowọ́pọ̀."
+              },
+              {
+                "t": "Ṣé ìwífún nípa ara mi ni a dáàbò bò?",
+                "d": "Dájúdájú. Gbogbo ìwífún nípa olùlò ni a fi ìkọ̀kọ̀ ṣe àti bí a ṣe ń tọ́jú rẹ̀ gẹ́gẹ́ bí àwọn ìlànà ààbò dátà kárí ayé."
+              },
+              {
+                "t": "Ṣé mo lè fagilé ìrìnàjò tí a ti ṣe ìforúkọsílẹ̀?",
+                "d": "Bẹ́ẹ̀ni. A gbà láyè láti fagilé ìrìnàjò nítorí ìlànà ìfagilé wa, èyí tí ó ṣàlàyé àwọn òfin àtúnpadà ní ìbámu pẹ̀lú àkókò àti ipò ìrìnàjò."
+              },
+              {
+                "t": "Ṣé mo lè ṣe ìforúkọsílẹ̀ fún ẹlòmíràn?",
+                "d": "Bẹ́ẹ̀ni. O lè ṣe ìforúkọsílẹ̀ ìrìnàjò gígùn fún àwọn mẹ́ḿbà ìdílé, àwọn ọ̀rẹ́, tàbí àwọn oníbàárà nípa fífún wọn ní àwọn àlàyé pípéye."
+              }
+            ]
+          },
+          {
+            "label": "Iṣẹ́",
+            "key": "iṣẹ́",
+            "items": [
+              {
+                "t": "Ṣé GetTranzport.com ń ṣe àtìlẹ́yìn fún ìrìnàjò àjọ tàbí ti ìṣòwò?",
+                "d": "Bẹ́ẹ̀ni. Àwọn ilé-iṣẹ́ lè ṣe ìforúkọsílẹ̀ ìrìnàjò gígùn fún àwọn òṣìṣẹ́, àwọn olórí, tàbí àwọn oníbàárà pẹ̀lú iye owó tí ó ṣe kedere ní iwájú."
+              },
+              {
+                "t": "Ṣé àwọn ilé-iṣẹ́ lè ṣe ìforúkọsílẹ̀ ìrìnàjò gígùn, ìrìnàjò pápákọ̀ òfúrufú, tàbí àìní ìrìnàjò tí ó ń wáyé nígbà gbogbo."
+              },
+              {
+                "t": "Báwo ni iye owó tí ó ṣe kedere ṣe ń ṣe àǹfààní fún àwọn oníbàárà?",
+                "d": "Àwọn oníṣòwò lè fi ọ̀pọ̀lọpọ̀ iye owó awakọ̀ wéra lẹ́sẹ̀kẹsẹ̀, èyí tí ó ń ràn wọ́n lọ́wọ́ láti ṣàkóso ìnáwó ìrìnàjò lọ́nà tí ó gbéṣẹ́ jù."
+              },
+              {
+                "t": "Ṣé àṣàyàn kan wà fún àkọọ́lẹ̀ ìṣòwò?",
+                "d": "Ìbánisọ̀rọ̀ ìṣòwò kan yóò gba àwọn ilé-iṣẹ́ láàyè láti ṣàkóso àwọn ìforúkọsílẹ̀, tọ́pasẹ̀ àwọn ìrìnàjò, àti ṣètò ìrìnàjò fún ọ̀pọ̀ òṣìṣẹ́."
+              },
+              {
+                "t": "Ṣé àwọn ilé-iṣẹ́ ń gba àwọn ìwé-ẹ̀rí tàbí ìwé-ẹ̀rí?",
+                "d": "Bẹ́ẹ̀ni. Àwọn ìwé-ẹ̀rí àti ìwé-ẹ̀rí oní-nọ́ńbà ni a ń ṣe láìfọwọ́sí fún gbogbo ìrìnàjò tí a ti parí."
+              }
+            ]
+          },
+          {
+            "label": "Awakọ̀ & Ìlànà Ìforúkọsílẹ̀",
+            "key": "drivers-pricing-policy",
+            "items": [
+              {
+                "t": "Báwo ni àwọn awakọ̀ ṣe ń forúkọ sílẹ̀ lórí GetTranzport.com?",
+                "d": "Àwọn awakọ̀ lè forúkọ sílẹ̀ nípa fífi àwọn ìwé tí a nílò sílẹ̀, ìwífún nípa ọkọ̀, ìdámọ̀, àti ẹ̀rí ìyẹ láti ṣiṣẹ́ ìrìnàjò gígùn."
+              },
+              {
+                "t": "Ta ló ń ṣètò iye owó ọkọ̀?",
+                "d": "Àwọn awakọ̀ ṣètò iye owó ìrìnàjò tiwọn. Èyí ṣẹ̀dá ọjà ìkọ̀kọ̀ kan níbi tí àwọn arìnrìnàjò ti ń yan láti inú ọ̀pọ̀lọpọ̀ ìfilọ́lẹ̀ tí awakọ̀ fi sílẹ̀."
+              },
+              {
+                "t": "Báwo ni pẹpẹ náà ṣe rí i dájú pé owó ìnáwó jẹ́ òótọ́?",
+                "d": "Àwọn arìnrìn-àjò máa ń rí gbogbo iye owó awakọ̀ lójúkan náà kí wọ́n tó ṣe ìforúkọsílẹ̀, kí wọ́n sì rí i dájú pé wọ́n ṣí sílẹ̀, wọ́n ń díje, wọ́n sì ń ṣe ìpinnu tó ṣe kedere."
+              },
+              {
+                "t": "Àwọn ìwé wo ni awakọ̀ gbọ́dọ̀ dara pọ̀ mọ́?",
+                "d": "Àwọn awakọ̀ gbọ́dọ̀ pèsè: Ìwé àṣẹ awakọ̀ tó wúlò, Àwọn ìwé ọkọ̀, Ẹ̀rí ìbánigbófò, ID orílẹ̀-èdè, Fọ́tò awakọ̀, Fọ́tò ọkọ̀, Lẹ́tà àṣẹ tí ẹni tó ni ọkọ̀ náà bá yàtọ̀ sí awakọ̀, ID orílẹ̀-èdè ẹni tó ni ọkọ̀ náà (tí ó bá wúlò)."
+              },
+              {
+                "t": "Ṣé àwọn awakọ̀ máa ń san owó iṣẹ́?",
+                "d": "Bẹ́ẹ̀ni. A máa ń yọ owó iṣẹ́ ọjà kékeré kúrò fún ìrìn-àjò kọ̀ọ̀kan láti ṣètìlẹ́yìn fún iṣẹ́ ìṣiṣẹ́ pẹpẹ."
+              },
+              {
+                "t": "Ṣé àwọn awakọ̀ lè fagilé ìrìn-àjò?",
+                "d": "Bẹ́ẹ̀ni, ṣùgbọ́n fún àwọn ìdí tó wúlò bíi ìṣòro ọkọ̀, àwọn ìṣẹ̀lẹ̀ pajawiri, àwọn àlàyé arìnrìn-àjò tí kò tọ́, tàbí àwọn àníyàn ààbò. Àwọn ìfagilé le fa ìyà."
+              },
+              {
+                "t": "Báwo ni a ṣe ń san owó fún àwọn awakọ̀ kíákíá?",
+                "d": "A máa ń ṣe ìsanwó ní ààbò, a sì máa ń gbé e lọ sí ọ̀nà ìsanwó tí awakọ̀ fẹ́ràn ní ìbámu pẹ̀lú ìlànà ìsanwó orílẹ̀-èdè wọn."
+              },
+              {
+                "t": "Ṣé a gbà láyè láti yí iye owó padà?",
+                "d": "Àwọn awakọ̀ lè ṣàtúnṣe iye owó wọn nígbàkúgbà kí arìnrìn-àjò tó yan ìfilọ́lẹ̀ kan. Nígbà tí a bá ti gbà á, iye owó náà yóò di èyí tí a parí."
+              }
+            ]
+          }
+        ],
+        "footer": {
+          "t": "Ṣé o nílò ìrànlọ́wọ́ sí i?",
+          "link": "contact us"
+        }
+      }
+    }
+  },
   "footer": {
     "s": {
       "0": {
@@ -542,6 +870,191 @@
       }
     }
   },
+  "passenger_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Passenger Web & Mobile Apps",
+        "subtitle": "Detailed operational tutorial — button-to-button guide for passengers."
+      },
+      "nav": {
+        "title": "Contents",
+        "module_label": "Module"
+      },
+      "m1": {
+        "title": "Module 1: Login & Account Access",
+        "description": "GetTranzport uses a single authentication flow for both new passenger sign-up and existing passenger login. The same login/OTP screens apply to each.",
+        "methods_title": "Login methods",
+        "methods": [
+          "Continue with Google Account",
+          "Continue with Email Address",
+          "Continue with Phone Number"
+        ],
+        "steps_title": "Steps",
+        "steps": [
+          "Open the GetTranzport Web App or Mobile App",
+          "Select one login method (Google, Email, or Phone)",
+          "Enter the required credential",
+          "Click Request Login Code",
+          "Enter the 6-digit OTP sent to you",
+          "Click Verify"
+        ],
+        "system_behavior": {
+          "title": "System behaviour",
+          "items": [
+            "If the credential is new → a passenger account is automatically created",
+            "If the credential already exists → you are logged into the existing account",
+            "No password is created or stored"
+          ]
+        }
+      },
+      "m2": {
+        "title": "Module 2: Create a Ride or Delivery Request",
+        "types_title": "Ride types available",
+        "types": [
+          "Ride / Km (distance-based rides)",
+          "Ride / Hr (hourly rides)",
+          "Delivery / Kg (parcel delivery)"
+        ],
+        "actions_title": "Your actions",
+        "actions": [
+          "Select ride type (Ride/Km, Ride/Hr, or Delivery/Kg)",
+          "Enter pickup location",
+          "Enter drop-off location",
+          "Select pickup date and time",
+          "Select number of passengers or parcel weight",
+          "Select preferred vehicle type (if applicable)",
+          "Submit ride or delivery request"
+        ],
+        "next_steps": {
+          "title": "What happens next",
+          "text": "Your request is broadcast to drivers whose pickup area matches the request location, vehicle type matches the request, and availability is active."
+        }
+      }
+    }
+  },
+  "passenger_manual_part_2": {
+    "s": {
+      "m3": {
+        "title": "Module 3: Driver Offers & Selection",
+        "description": "After you submit a request, multiple drivers may submit fare offers. Each offer shows driver name, vehicle details, vehicle type, and the offered fare price.",
+        "actions_title": "Your actions",
+        "actions": [
+          "Review all driver offers carefully",
+          "Compare price, vehicle type, and driver profile",
+          "Select one preferred driver"
+        ],
+        "next_steps": {
+          "title": "What happens next",
+          "text": "The selected driver moves into Scheduled Ride. Other driver offers are automatically closed."
+        }
+      },
+      "m4": {
+        "title": "Module 4: Payment & Ride Confirmation",
+        "methods_title": "Payment methods",
+        "methods": [
+          "Stripe (card payment)",
+          "PayPal (PayPal account login)"
+        ],
+        "actions_title": "Your actions",
+        "actions": [
+          "Confirm selected driver",
+          "Proceed to payment",
+          "Complete payment using Stripe or PayPal"
+        ],
+        "after_payment": {
+          "title": "After payment",
+          "items": [
+            "Payment confirmation instantly confirms the ride and locks ride details",
+            "In-app call and chat are activated",
+            "Ride status becomes Confirmed immediately after successful payment"
+          ]
+        }
+      },
+      "m5": {
+        "title": "Module 5: Communication with Driver",
+        "channels_title": "Channels",
+        "channels": [
+          "In-app Call",
+          "In-app Chat Messenger"
+        ],
+        "rules_title": "Rules",
+        "rules": [
+          "Communication becomes available only after payment",
+          "All calls and chats are free of charge, secure, and logged for safety and support"
+        ],
+        "best_practice": {
+          "title": "Best practice",
+          "text": "Use chat for pickup confirmations; use call for urgent coordination."
+        }
+      },
+      "m6": {
+        "title": "Module 6: Ride Lifecycle (Passenger View)",
+        "items": {
+          "scheduled": {
+            "title": "Scheduled Ride",
+            "text": "Ride is booked and confirmed; awaiting pickup time."
+          },
+          "in_progress": {
+            "title": "In Progress",
+            "text": "Ride status changes to In Progress when the driver starts the trip. You can track ride progress."
+          },
+          "completed": {
+            "title": "Completed Ride",
+            "text": "Ride completes when you reach the booked destination. It moves to Completed Rides history."
+          },
+          "cancelled": {
+            "title": "Cancelled Ride",
+            "text": "Any ride cancelled before the scheduled time appears in Completed Rides for record purposes."
+          }
+        }
+      }
+    }
+  },
+  "passenger_manual_part_3": {
+    "s": {
+      "m7": {
+        "title": "Module 7: Awọn Idiyele & Awọn Atunyẹwo",
+        "p1": "Lẹhin ti o ba pari gigun kẹkẹ, a o beere lọwọ rẹ lati ṣe idiyele awakọ naa nipa lilo awọn idiyele irawọ ki o fi esi kikọ silẹ ti o fẹ.",
+        "p2": "Awọn idiyele ni ipa lori ami iṣẹ awakọ naa; esi rẹ ṣe iranlọwọ lati mu didara iṣẹ dara si."
+      },
+      "m8": {
+        "title": "Module 8: Awọn isanwo & Awọn iwe-ẹri",
+        "apejuwe": "O le wo awọn sisanwo ti a ti pari, awọn iwe-ẹri gigun kẹkẹ, ati ọna isanwo ti a lo.",
+        "receipts_title": "Awọn iwe-ẹri pẹlu",
+        "awọn nkan": [
+          "Awọn alaye gbigba ati silẹ",
+          "Owo idiyele ti a san",
+          "Ọjọ ati akoko",
+          "Itọkasi isanwo"
+        ]
+      },
+      "m9": {
+        "title": "Module 9: Awọn Iwifunni",
+        "apejuwe": "Awọn itaniji iwifunni pẹlu awọn ipese awakọ ti a gba, ijẹrisi gigun kẹkẹ, awọn imudojuiwọn dide awakọ, ati awọn itaniji ipari gigun kẹkẹ.",
+        "akiyesi": "Pa awọn iwifunni mọ lati yago fun awọn imudojuiwọn ti o padanu."
+      },
+      "m10": {
+        "title": "Module 10: Profile & Settings",
+        "items": [
+          "Ìṣàkóso Profile — Ṣe àtúnṣe ìwífún ara ẹni àti àwọn ìwífún ìbáṣepọ̀. Gbogbo ìwífún arìnrìn-àjò ni a fi ààbò pamọ́.",
+          "Àwọn àṣàyàn mìíràn — Jáde, àfihàn àtúnṣe app"
+        ]
+      },
+      "notes": {
+        "title": "Àwọn Àkíyèsí Arìnrìn-àjò Pàtàkì",
+        "items": [
+          "Máa ṣe àtúnyẹ̀wò àwọn ìfilọ́lẹ̀ awakọ̀ dáadáa kí o tó yan",
+          "Rí i dájú pé ìsanwó ti parí láti jẹ́rìí sí ìrìn-àjò rẹ",
+          "Lo ìbánisọ̀rọ̀ inú app fún ààbò",
+          "Pèsè àwọn ìdíyelé òótọ́ lẹ́yìn ìrìn-àjò kọ̀ọ̀kan"
+        ]
+      },
+      "footer": {
+        "text": "Ìparí Ìwé Ìtọ́sọ́nà Arìnrìn-àjò. Fún ìtìlẹ́yìn, ṣèbẹ̀wò",
+        "link_text": "GetTranzport Support"
+      }
+    }
+  },
   "resend_otp_code": "Tun koodu ranṣẹ sinu",
   "resend_otp_email": "Ko gba koodu kan?",
   "ride_pick_up_am": "AM",
@@ -556,6 +1069,37 @@
   "sign_up_email_text": "Nipa iforukọsilẹ, o gba si wa",
   "sign_up_email_text_2": "daradara bi awọn",
   "sign_up_phone_label": "Nomba fonu",
+  "support": {
+    "support_0": {
+      "s": {
+        "tag": "support alabara",
+        "t": "Ṣé o ní ìbéèrè kankan? fi ìránṣẹ́ sílẹ̀",
+        "kaadi": [
+          {
+            "t": "Ìfọ̀rọ̀wérọ̀ láyè ní gbogbo ìgbà ní gbogbo ìgbà",
+            "badge": "ONLINE",
+            "d": "Kan sí àwọn iṣẹ́ oníbàárà."
+          },
+          {
+            "t": "Ṣe ìpè kan",
+            "d": "Wà nígbà gbogbo (àkókò ọ́fíìsì nìkan).",
+            "label": "Ìṣètò"
+          }
+        ],
+        "fọọmu": {
+          "t": "Fi ìránṣẹ́ ránṣẹ́ sí wa nípasẹ̀ fọ́ọmù olùbáṣepọ̀",
+          "d": "A wà níbí láti ràn ọ́ lọ́wọ́ pẹ̀lú àwọn ìbéèrè èyíkéyìí tí o lè ní. Jọ̀wọ́ kún fọ́ọ̀mù ìsàlẹ̀ yìí, a ó sì padà wá bá ọ ní kíákíá.",
+          "l_01": "Orúkọ",
+          "lp_01": "Orúkọ rẹ ní kíkún",
+          "l_02": "Imeeli",
+          "lp_02": "Àdírẹ́sì ìmeeli rẹ",
+          "l_03": "Ìfọ̀rọ̀wérọ̀",
+          "lp_03": "Ìfọ̀rọ̀wérọ̀ rẹ",
+          "b_01": "Fi ìránṣẹ́ ránṣẹ́"
+        }
+      }
+    }
+  },
   "tab_return": "Pada",
   "verify_email_text": "A ti fi koodu naa ranṣẹ si ọ",
   "verify_email_text_2": "jọwọ ṣayẹwo rẹ ki o tẹ koodu sii",

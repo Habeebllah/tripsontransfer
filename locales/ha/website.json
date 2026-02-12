@@ -184,6 +184,335 @@
       }
     }
   },
+  "driver_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Driver Web & Mobile Apps",
+        "subtitle": "Cikakken koyaswar aiki - jagorar maɓalli-zuwa-maɓalli ga direbobi."
+      },
+      "nav": {
+        "title": "Abubuwan da ke Ciki",
+        "module_label": "Module"
+      },
+      "m1": {
+        "title": "Module 1: Shiga & Shiga Asusu",
+        "bayani": "GetTranzport yana amfani da kwararar tantancewa guda ɗaya don sabbin rajistar direba da kuma shigar direban da ke akwai. Fuskokin shiga/OTP iri ɗaya suna aiki ga kowannensu.",
+        "methods_title": "Hanyoyin shiga",
+        "methods": [
+          "Ci gaba da Asusun Google",
+          "Ci gaba da Adireshin Imel",
+          "Ci gaba da Lambar Waya"
+        ],
+        "steps_title": "Matakai",
+        "matakai": [
+          "Buɗe Manhajar Yanar Gizo ta Direban GetTranzport ko Manhajar Wayar Salula",
+          "Zaɓi hanyar shiga ɗaya (Google, Imel, ko Waya)",
+          "Shigar da takardar shaidar da ake buƙata",
+          "Danna Neman Lambar Shiga",
+          "Shigar da OTP mai lambobi 6 da aka aiko muku",
+          "Danna Tabbatarwa"
+        ],
+        "system_behavior": {
+          "title": "Halin tsarin",
+          "items": [
+            "Idan takardar shaidar sabo ne → ana ƙirƙirar asusun direba ta atomatik",
+            "Idan takardar shaidar ta riga ta wanzu → an shigar da ku cikin asusun da ke akwai",
+            "Ba a ƙirƙiri ko adana kalmar sirri ba"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_2": {
+    "s": {
+      "m2": {
+        "title": "Module 2: Direban Gida – Buƙatu & Tayi",
+        "bayani": "Direban Gida an tsara shi ta hanyar shafuka da matattara nau'in hawa: Ride/Km, Ride/Hr, da Isarwa/Kg.",
+        "tabs_title": "Tabs",
+        "tabs": {
+          "new_requests": "Sabbin Buƙatu - Duk fasinjojin da ke hawa ko kuma waɗanda wuraren ɗaukar kaya suka faɗi a cikin radius na yankinku",
+          "my_offers": "Tayina - Duk buƙatun hawa inda kuka riga kuka ƙaddamar da farashin tafiya; jiran zaɓin fasinja"
+        },
+        "actions_title": "Sabbin Buƙatu - ayyukanku",
+        "ayyuka": [
+          "Bayanin buƙatar bita",
+          "Danna Farashin Tayin",
+          "Shigar da adadin kuɗin tafiya",
+          "Aika tayin"
+        ],
+        "footer_note": "Bayan kun ƙaddamar, buƙatar za ta motsa daga Sabbin Buƙatu zuwa Tayina."
+      },
+      "m3": {
+        "title": "Module 3: Hawan Rayuwa",
+        "scheduled": {
+          "title": "Hawan Da Aka Shirya",
+          "items": [
+            "Fasinja ya zaɓi direba ya kammala biyan kuɗi",
+            "Hawan da aka yi daga Tayina zuwa Hawan da aka Shirya",
+            "An haɗa direba da fasinja ta hanyar kiran a cikin manhaja da hira (kyauta)"
+          ]
+        },
+        "confirmed": {
+          "title": "Hawan Da Aka Tabbatar",
+          "bayani": "Ana tabbatar da Hawan nan da nan bayan biyan kuɗi. Hanyoyin biyan kuɗi: Riga (kati) ko PayPal (shiga asusun PayPal)."
+        },
+        "in_progress": {
+          "title": "Ana Ci Gaba",
+          "bayani": "Lokacin da ka fara tuƙa fasinja zuwa inda aka yi booking, yanayin hawan zai canza zuwa In Progress."
+        },
+        "completed": {
+          "title": "Hawan Da Aka Kammala",
+          "bayani": "Hawan da aka Kammala zuwa Hawan da aka Kammala lokacin da fasinja ya isa inda aka yi booking, ko kuma lokacin da aka soke hawan kafin ranar/lokacin da aka tsara. Hawan da aka Kammala kuma yana aiki azaman rikodi da bin diddigi."
+        }
+      },
+      "m4": {
+        "title": "Module 4: Sadarwa",
+        "bayani": "Sadarwa tana farawa ne kawai bayan biyan kuɗin fasinja.",
+        "methods": {
+          "kira": "Kira a cikin manhaja - Kiran murya a cikin manhajar",
+          "hira": "Mai Hira a cikin manhaja - Saƙon rubutu a cikin manhajar"
+        },
+        "dokoki": {
+          "title": "Dokoki",
+          "abubuwa": [
+            "Sadarwa kyauta ce",
+            "Ba a buƙatar lambobin wayar mutum ko a ƙarfafa su ba"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_3": {
+    "s": {
+      "m5": {
+        "title": "Module 5: Riba da Biyan Kuɗi",
+        "riba": {
+          "title": "Riba",
+          "bayani": "Kuna samun kashi 70.01% na farashin da aka ambata a kowace tafiya. GetTranzport yana riƙe da kashi 29.99% don biyan kuɗi da gyaran kuɗi."
+        },
+        "pending": {
+          "title": "Riba Mai Jiran Kuɗi",
+          "bayani": "Riba da ta tara amma ba a biya ta ba tukuna. Ana biyan su a lokacin zagayen biyan kuɗi na mako-mako."
+        },
+        "payout_methods": {
+          "title": "Hanyoyin biyan kuɗi",
+          "items": [
+            "Asusun PayPal",
+            "Asusun Payoneer"
+          ]
+        },
+        "history": {
+          "title": "Tarihi",
+          "bayani": "Yana nuna kwanakin biyan kuɗi, adadin da aka biya, da hanyar biyan kuɗi da aka yi amfani da ita."
+        }
+      },
+      "m6": {
+        "title": "Module 6: Tsarin Mota & Sabis",
+        "motoci": {
+          "title": "Motoci",
+          "bayani": "Direbobi ko masu ɗaukar kaya na iya yin rijistar fiye da mota ɗaya. Hotunan abin hawa da ake buƙata:",
+          "hotuna": [
+            "Duba gaba (ana iya ganin farantin)",
+            "duba baya (ana iya ganin farantin)",
+            "duba gefen hagu",
+            "duba gefen dama"
+          ],
+          "footer": "Ba za a tabbatar da hotunan da ba su da haske ko marasa tabbas ba."
+        },
+        "iko": {
+          "title": "Alamomin ƙarfin aiki",
+          "bayani": "Wakiltar ainihin wurin zama ko ɗaukar kaya. Zaɓi ƙarfin gaske kawai (misali ba za a iya zaɓar motar fasinja 4 a matsayin Minibus ko Bas ba)."
+        },
+        "type_toggles": {
+          "title": "Maɓallan nau'in abin hawa",
+          "bayani": "Waɗannan suna wakiltar nau'in sabis ɗin da za ku iya bayarwa. Nau'ikan da ake da su:",
+          "list": "Tattalin Arziki • Jin Daɗi • Babban VIP • Kasuwanci • SUV • Van • Ƙananan bas • Bas • Isarwa",
+          "on": "Kunna → Kuna karɓar buƙatun wannan nau'in abin hawa.",
+          "kashe": "Kunna → Babu buƙatun wannan nau'in abin hawa."
+        }
+      },
+      "m7": {
+        "title": "Module 7: Takardu & Tabbatarwa",
+        "items": [
+          "Loda duk takaddun da ake buƙata; ba a karɓar takardu masu duhu ko marasa tabbas ba.",
+          "Matsayin da aka tabbatar yana nufin an sake duba takardu kuma ƙungiyar tallafawa GetTranzport ta amince da su."
+        ]
+      },
+      "m8": {
+        "title": "Module 8: Manhajar Yankin Ɗauka",
+        "bayani": "Ƙasashen da aka fi so da larduna/jihohi suna ƙayyade radius na yanayin aikinku.",
+        "misali": "Misali: Idan kun zaɓi Kanada + Ontario, kuna karɓar buƙatun ne kawai a cikin Ontario."
+      }
+    }
+  },
+  "driver_manual_part_4": {
+    "s": {
+      "m9": {
+        "title": "Module 9: Kula da Sanarwa",
+        "bayani": "Ana kunna duk sanarwar a kowane lokaci.",
+        "items": [
+          "KUNNA → Kuna karɓar faɗakarwar hawa a ainihin lokaci",
+          "KASHE → Kuna iya rasa buƙatun hawa da sabuntawa"
+        ]
+      },
+      "m10": {
+        "title": "Module 10: Sharhi & Aiki",
+        "items": {
+          "sake dubawa": "Sharhi - Ra'ayoyin fasinjoji kan halayen tuki da halayensu",
+          "ƙimawa": "Ƙimar - An ƙididdige ta daga ƙimar taurari; suna shafar ganin ku, amincewa, da damar hawa"
+        }
+      },
+      "m11": {
+        "title": "Module 11: Mai ɗaukar kaya / Gudanar da Jiragen Ruwa",
+        "items": {
+          "mai ɗaukar kaya": "Mai ɗaukar kaya - Hukumar shari'a ko mutum ɗaya da ke kula da direbobi da yawa (mai shi kaɗai, haɗin gwiwa, ko kamfanin da aka haɗa)",
+          "direba": "Direba - Mutum ɗaya tare da abin hawa da aka amince da shi da takaddun da aka tabbatar",
+          "drivers_under_me": "Direba a ƙarƙashina - Yana aiki lokacin da mai ɗaukar kaya ko direba ke sarrafa wasu direbobi a ƙarƙashin asusu ɗaya"
+        }
+      },
+      "m12": {
+        "title": "Module 12: Bayanan Keɓaɓɓu & Saituna",
+        "items": {
+          "profile": "Kula da bayanan sirri da na kamfani - Ana iya sabunta bayanan sirri da na kamfani; duk bayanai da takardu an ɓoye su cikin aminci",
+          "other": "Sauran saituna - Fita daga, nunin sigar aikace-aikace"
+        }
+      },
+      "footer": {
+        "rubutu": "Ƙarshen Littafin Jagorar Tuki. Don tallafi, ziyarci",
+        "link_text": "GetTranzport Support"
+      }
+    }
+  },
+  "faq": {
+    "faq_0": {
+      "s": {
+        "tag": "Tambayoyi Masu Yawa",
+        "t": "Tambayoyin da Ake Yawan Yi",
+        "tabs": [
+          {
+            "label": "Gabaɗaya",
+            "maɓalli": "gabaɗaya",
+            "items": [
+              {
+                "t": "Menene GetTranzport.com?",
+                "d": "GetTranzport.com dandamali ne na ɗaukar hayar mutane masu nisa a duniya inda direbobi ƙwararru ke saita farashin kuɗin tafiya, kuma fasinjoji suna zaɓar mafi kyawun zaɓi nan take a cikin kasuwa mai haske."
+              },
+              {
+                "t": "Ta yaya dandamalin yake aiki?",
+                "d": "Direbobi suna ƙaddamar da farashin tafiya daban-daban, fasinjoji suna kwatanta zaɓuɓɓuka, suna zaɓar mafi kyawun tayin, kuma suna tabbatar da tafiyarsu—da sauri, adalci, da gaskiya."
+              },
+              {
+                "t": "Shin GetTranzport.com yana samuwa a duk duniya?",
+                "d": "Ee. Dandalin yana aiki a duk birane da ƙasashe, yana tallafawa harsuna da yawa, kuma yana karɓar duk kuɗaɗen shiga."
+              },
+              {
+                "t": "Ta yaya zan yi booking na tafiya?",
+                "d": "Shigar da ɗaukar kaya da inda za ku je, ku sake duba takardun farashin direba, ku zaɓi mafi kyawun tayin, sannan ku tabbatar da yin booking ɗinku."
+              },
+              {
+                "t": "Wane irin tafiye-tafiye ne dandamalin ke tallafawa?",
+                "d": "Dandalin ya ƙware a tafiye-tafiyen nesa, tsakanin birane, tsakanin jihohi, da kuma tsakanin iyakoki."
+              }
+            ]
+          },
+          {
+            "label": "Na sirri",
+            "maɓalli": "na sirri",
+            "ihems": [
+              {
+                "t": "Zan iya zaɓar direban da na fi so?",
+                "d": "Eh. Kuna iya kwatanta farashin direba da yawa kuma ku zaɓi direban da kuka fi so bisa ga farashi, jin daɗi, ƙima, ko samuwa."
+              },
+              {
+                "t": "Wane bayanin sirri ake buƙata?",
+                "d": "Bayanan asali kawai kamar sunanku, wurin ɗaukar kaya, inda za ku je, da bayanan tuntuɓar da ke aiki."
+              },
+              {
+                "t": "An kare bayanan sirri na?",
+                "d": "Babu shakka. Ana ɓoye duk bayanan mai amfani kuma ana sarrafa su bisa ga ƙa'idodin kariyar bayanai na duniya."
+              },
+              {
+                "t": "Zan iya soke tafiyar da aka yi booking?",
+                "d": "Eh. An yarda da sokewa bisa ga manufarmu ta sokewa, wadda ke bayyana ƙa'idodin mayar da kuɗi dangane da lokaci da yanayin hawa."
+              },
+              {
+                "t": "Zan iya yin booking ga wani?",
+                "d": "Eh. Kuna iya yin booking na dogon lokaci ga 'yan uwa, abokai, ko abokan ciniki ta hanyar samar da cikakkun bayanai."
+              }
+            ]
+          },
+          {
+            "label": "Kasuwanci",
+            "key": "kasuwanci",
+            "items": [
+              {
+                "t": "Shin GetTranzport.com yana tallafawa tafiye-tafiyen kamfani ko na kasuwanci?",
+                "d": "Eh. Kamfanoni za su iya yin booking na dogon lokaci ga ma'aikata, manyan jami'ai, ko abokan ciniki tare da farashi mai kyau."
+              },
+              {
+                "t": "Shin kasuwanci za su iya tsara tafiye-tafiyen gaba?",
+                "d": "Eh. Ƙungiyoyi za su iya tsara tafiye-tafiyen nesa, canja wurin filin jirgin sama, ko buƙatun tafiye-tafiye masu maimaitawa."
+              },
+              {
+                "t": "Ta yaya farashi mai gaskiya yake amfanar kasuwanci?",
+                "d": "Kasuwanci za su iya kwatanta ƙimar direba da yawa nan take, wanda ke taimaka musu wajen sarrafa kasafin kuɗin tafiya yadda ya kamata."
+              },
+              {
+                "t": "Akwai wani zaɓi ga asusun kasuwanci?",
+                "d": "Tashar yanar gizo ta kasuwanci za ta ba wa kamfanoni damar sarrafa yin rajista, bin diddigin tafiye-tafiye, da kuma shirya tafiye-tafiye ga ma'aikata da yawa."
+              },
+              {
+                "t": "Shin kasuwanci suna samun rasit ko rasit?",
+                "d": "Eh. Ana samar da rasit na dijital da rasit ta atomatik don duk tafiye-tafiyen da aka kammala."
+              }
+            ]
+          },
+          {
+            "label": "Drivers & Pricing Policy",
+            "key": "drivers-pricing-policy",
+            "items": [
+              {
+                "t": "Ta yaya direbobi ke yin rajista a GetTranzport.com?",
+                "d": "Direbobi za su iya yin rijista ta hanyar ƙaddamar da takardu da ake buƙata, bayanan abin hawa, ganewa, da kuma shaidar cancantar gudanar da tafiye-tafiye masu nisa."
+              },
+              {
+                "t": "Wa ke saita farashin kuɗin tafiya?",
+                "d": "Direbobi suna saita farashin tafiyarsu. Wannan yana ƙirƙirar kasuwa mai zaman kansa inda fasinjoji ke zaɓar daga tayi da direbobi da yawa suka gabatar."
+              },
+              {
+                "t": "Ta yaya dandamalin yake tabbatar da adalci a farashi?",
+                "d": "Fasinjoji suna ganin duk farashin direba nan take kafin yin booking, suna tabbatar da budewa, gasa, da kuma yanke shawara mai ma'ana."
+              },
+              {
+                "t": "Waɗanne takardu direbobi ke buƙatar shiga?",
+                "d": "Dole ne direbobi su bayar: Lasisin tuki mai inganci, Takardun Mota, Takardar Inshora, Shaidar Inshora, Shaidar Ƙasa, Hoton Direba, Hoton Abin Hawa, Wasikar Izini idan mai motar ya bambanta da direban, Shaidar Ƙasa ta Mai shi (idan ya dace)."
+              },
+              {
+                "t": "Shin direbobi suna biyan kwamitoci?",
+                "d": "Eh. Ana cire ƙaramin kuɗin sabis na kasuwa a kowace tafiya da aka kammala don tallafawa ayyukan dandamali."
+              },
+              {
+                "t": "Shin direbobi za su iya soke hawa?",
+                "d": "Eh, amma kawai saboda dalilai masu inganci kamar matsalolin abin hawa, gaggawa, bayanan fasinja marasa daidai, ko damuwar tsaro. Sokewa akai-akai na iya jawo hukunci."
+              },
+              {
+                "t": "Yaya ake biyan direbobi da sauri?",
+                "d": "Ana sarrafa biyan kuɗi cikin aminci kuma ana canja su zuwa hanyar biyan kuɗi da direban ya fi so bisa ga manufar biyan kuɗi ta ƙasarsu."
+              },
+              {
+                "t": "Shin ana yarda da canjin farashi?",
+                "d": "Direbobi za su iya daidaita farashin kuɗinsu a kowane lokaci kafin fasinja ya zaɓi tayin. Da zarar an yarda, farashin zai zama na ƙarshe."
+              }
+            ]
+          }
+        ],
+        "footer": {
+          "t": "Kuna buƙatar ƙarin taimako?",
+          "link": "tuntuɓe mu"
+        }
+      }
+    }
+  },
   "footer": {
     "s": {
       "0": {
@@ -542,6 +871,190 @@
       }
     }
   },
+  "passenger_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Passenger Web & Mobile Apps",
+        "subtitle": "Detailed operational tutorial — button-to-button guide for passengers."
+      },
+      "nav": {
+        "title": "Contents",
+        "module_label": "Module"
+      },
+      "m1": {
+        "title": "Module 1: Login & Account Access",
+        "description": "GetTranzport uses a single authentication flow for both new passenger sign-up and existing passenger login. The same login/OTP screens apply to each.",
+        "methods_title": "Login methods",
+        "methods": [
+          "Continue with Google Account",
+          "Continue with Email Address",
+          "Continue with Phone Number"
+        ],
+        "steps_title": "Steps",
+        "steps": [
+          "Open the GetTranzport Web App or Mobile App",
+          "Select one login method (Google, Email, or Phone)",
+          "Enter the required credential",
+          "Click Request Login Code",
+          "Enter the 6-digit OTP sent to you",
+          "Click Verify"
+        ],
+        "system_behavior": {
+          "title": "System behaviour",
+          "items": [
+            "If the credential is new → a passenger account is automatically created",
+            "If the credential already exists → you are logged into the existing account",
+            "No password is created or stored"
+          ]
+        }
+      },
+      "m2": {
+        "title": "Module 2: Create a Ride or Delivery Request",
+        "types_title": "Ride types available",
+        "types": [
+          "Ride / Km (distance-based rides)",
+          "Ride / Hr (hourly rides)",
+          "Delivery / Kg (parcel delivery)"
+        ],
+        "actions_title": "Your actions",
+        "actions": [
+          "Select ride type (Ride/Km, Ride/Hr, or Delivery/Kg)",
+          "Enter pickup location",
+          "Enter drop-off location",
+          "Select pickup date and time",
+          "Select number of passengers or parcel weight",
+          "Select preferred vehicle type (if applicable)",
+          "Submit ride or delivery request"
+        ],
+        "next_steps": {
+          "title": "What happens next",
+          "text": "Your request is broadcast to drivers whose pickup area matches the request location, vehicle type matches the request, and availability is active."
+        }
+      }
+    }
+  },
+  "passenger_manual_part_2": {
+    "s": {
+      "m3": {
+        "title": "Module 3: Driver Offers & Selection",
+        "description": "After you submit a request, multiple drivers may submit fare offers. Each offer shows driver name, vehicle details, vehicle type, and the offered fare price.",
+        "actions_title": "Your actions",
+        "actions": [
+          "Review all driver offers carefully",
+          "Compare price, vehicle type, and driver profile",
+          "Select one preferred driver"
+        ],
+        "next_steps": {
+          "title": "What happens next",
+          "text": "The selected driver moves into Scheduled Ride. Other driver offers are automatically closed."
+        }
+      },
+      "m4": {
+        "title": "Module 4: Payment & Ride Confirmation",
+        "methods_title": "Payment methods",
+        "methods": [
+          "Stripe (card payment)",
+          "PayPal (PayPal account login)"
+        ],
+        "actions_title": "Your actions",
+        "actions": [
+          "Confirm selected driver",
+          "Proceed to payment",
+          "Complete payment using Stripe or PayPal"
+        ],
+        "after_payment": {
+          "title": "After payment",
+          "items": [
+            "Payment confirmation instantly confirms the ride and locks ride details",
+            "In-app call and chat are activated",
+            "Ride status becomes Confirmed immediately after successful payment"
+          ]
+        }
+      },
+      "m5": {
+        "title": "Module 5: Communication with Driver",
+        "channels_title": "Channels",
+        "channels": [
+          "In-app Call",
+          "In-app Chat Messenger"
+        ],
+        "rules_title": "Rules",
+        "rules": [
+          "Communication becomes available only after payment",
+          "All calls and chats are free of charge, secure, and logged for safety and support"
+        ],
+        "best_practice": {
+          "title": "Best practice",
+          "text": "Use chat for pickup confirmations; use call for urgent coordination."
+        }
+      },
+      "m6": {
+        "title": "Module 6: Ride Lifecycle (Passenger View)",
+        "items": {
+          "scheduled": {
+            "title": "Scheduled Ride",
+            "text": "Ride is booked and confirmed; awaiting pickup time."
+          },
+          "in_progress": {
+            "title": "In Progress",
+            "text": "Ride status changes to In Progress when the driver starts the trip. You can track ride progress."
+          },
+          "completed": {
+            "title": "Completed Ride",
+            "text": "Ride completes when you reach the booked destination. It moves to Completed Rides history."
+          },
+          "cancelled": {
+            "title": "Cancelled Ride",
+            "text": "Any ride cancelled before the scheduled time appears in Completed Rides for record purposes."
+          }
+        }
+      }
+    }
+  },
+  "passenger_manual_part_3": {
+    "s": {
+      "m7": {
+        "title": "Module 7: Ƙima & Sharhi",
+        "p1": "Bayan kammala hawa, za a umarce ku da ku kimanta direban ta amfani da ƙimar taurari kuma ku bar ra'ayoyin da aka rubuta na zaɓi.",
+        "p2": "Ƙimar tana shafar ƙimar aikin direban; ra'ayoyinku suna taimakawa wajen inganta ingancin sabis."
+      },
+      "m8": {
+        "title": "Module 8: Biyan Kuɗi & Rasidin",
+        "bayani": "Kuna iya duba biyan kuɗi da aka kammala, rasidin hawa, da hanyar biyan kuɗi da aka yi amfani da ita.",
+        "reciipts_title": "Rasidin ya haɗa da",
+        "abubuwa": [
+          "Bayanan ɗauka da sauke kaya",
+          "Kudin da aka biya",
+          "Kwanan wata da lokaci",
+          "Nazarin biyan kuɗi"
+        ]
+      },
+      "m9": {
+        "title": "Module 9: Sanarwa",
+        "bayani": "Ku ci gaba da sanar da ku don guje wa ɓacewar sabuntawa."
+      },
+      "m10": {
+        "title": "Module 10: Bayanin martaba & Saituna",
+        "abubuwa": [
+          "Gudanar da bayanan martaba - Sabunta bayanan sirri da bayanan tuntuɓar. Duk bayanan fasinja an ɓoye su cikin aminci.",
+          "Sauran zaɓuɓɓuka - Fita, nunin sigar aikace-aikacen"
+        ]
+      },
+      "notes": {
+        "title": "Bayanan Fasinja Masu Muhimmanci",
+        "abubuwa": [
+          "Koyaushe ku duba tayin direba a hankali kafin zaɓar",
+          "Tabbatar an kammala biyan kuɗi don tabbatar da tafiyarku",
+          "Yi amfani da sadarwa a cikin manhaja don aminci",
+          "Bayar da ƙimar gaskiya bayan kowace tafiya"
+        ]
+      },
+      "footer": {
+        "rubutu": "Ƙarshen Littafin Jagorar Fasinja. Don tallafi, ziyarci",
+        "link_text": "GetTranzport Tallafi"
+      }
+    }
+  },
   "resend_otp_code": "Sake aika lamba a ciki",
   "resend_otp_email": "Ban sami lambar ba?",
   "ride_pick_up_am": "AM",
@@ -556,6 +1069,37 @@
   "sign_up_email_text": "Ta hanyar yin rijista, kun yarda da mu",
   "sign_up_email_text_2": "haka kuma da",
   "sign_up_phone_label": "Lambar tarho",
+  "support": {
+    "support_0": {
+      "s": {
+        "tag": "tallafin abokin ciniki",
+        "t": "Kuna da wata tambaya? ku aika saƙo",
+        "katunan": [
+          {
+            "t": "Tattaunawa Kai Tsaye 24/7",
+            "badge": "ONLINE",
+            "d": "Tuntuɓi tare da ayyukan abokin ciniki."
+          },
+          {
+            "t": "Tsarin Kira",
+            "d": "Ana samuwa koyaushe (lokutan ofis kawai).",
+            "label": "Tsarin"
+          }
+        ],
+        "form": {
+          "t": "Saƙo Mu Ta Fom ɗin Tuntuɓa",
+          "d": "Muna nan don taimaka muku da duk wata tambaya da kuke da ita. Da fatan za a cike fom ɗin da ke ƙasa kuma za mu dawo muku da wuri-wuri.",
+          "l_01": "Suna",
+          "lp_01": "Cikakken sunanku",
+          "l_02": "Imel",
+          "lp_02": "Adireshin imel ɗinku",
+          "l_03": "Saƙo",
+          "lp_03": "Saƙonku",
+          "b_01": "Aika Saƙo"
+        }
+      }
+    }
+  },
   "tab_return": "Komawa",
   "verify_email_text": "Mun aika da lambar zuwa naka",
   "verify_email_text_2": "da fatan za a duba shi kuma shigar da lambar",

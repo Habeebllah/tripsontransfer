@@ -184,6 +184,335 @@
       }
     }
   },
+  "driver_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Driver Web & Mobile Apps",
+        "subtitle": "Detaljerad handledning — knapp-för-knapp-guide för förare."
+      },
+      "nav": {
+        "title": "Innehåll",
+        "module_label": "Modul"
+      },
+      "m1": {
+        "title": "Modul 1: Inloggning och kontoåtkomst",
+        "description": "GetTranzport använder ett enda autentiseringsflöde för både registrering av nya förare och inloggning av befintliga förare. Samma inloggnings-/OTP-skärmar gäller för varje.",
+        "methods_title": "Inloggningsmetoder",
+        "methods": [
+          "Fortsätt med Google-konto",
+          "Fortsätt med e-postadress",
+          "Fortsätt med telefonnummer"
+        ],
+        "steps_title": "Steg",
+        "steps": [
+          "Öppna GetTranzport Driver Web App eller Mobilapp",
+          "Välj en inloggningsmetod (Google, e-post eller telefon)",
+          "Ange de obligatoriska inloggningsuppgifterna",
+          "Klicka på Begär inloggningskod",
+          "Ange den 6-siffriga OTP som skickats till dig",
+          "Klicka på Verifiera"
+        ],
+        "system_behavior": {
+          "title": "Systembeteende",
+          "items": [
+            "Om inloggningsuppgifterna är nya → skapas ett förarkonto automatiskt",
+            "Om inloggningsuppgifterna redan finns → är du inloggad på det befintliga kontot",
+            "Inget lösenord skapas eller lagras"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_2": {
+    "s": {
+      "m2": {
+        "title": "Modul 2: Förarens startsida – Förfrågningar och erbjudanden",
+        "description": "Förarens startsida är organiserad efter flikar och filter för resetyp: Resa/km, Resa/timme och Leverans/kg.",
+        "tabs_title": "Flikar",
+        "tabs": {
+          "new_requests": "Nya förfrågningar — Alla förfrågningar om passagerarresor eller leveranser vars upphämtningsplatser ligger inom din geografiska radie",
+          "my_offers": "Mina erbjudanden — Alla förfrågningar om resor där du redan har skickat in ett pris; väntar på passagerarval"
+        },
+        "actions_title": "Nya förfrågningar – dina åtgärder",
+        "actions": [
+          "Granska förfrågningsdetaljer",
+          "Klicka på erbjudandepris",
+          "Ange prisbelopp",
+          "Skicka erbjudande"
+        ],
+        "footer_note": "När du har skickat in flyttas förfrågan från Nya förfrågningar till Mina erbjudanden."
+      },
+      "m3": {
+        "title": "Modul 3: Resans livscykel",
+        "scheduled": {
+          "title": "Schemalagda resor",
+          "items": [
+            "Passagerare väljer en förare och slutför betalning",
+            "Resan flyttas från Mina erbjudanden till Schemalagda resor",
+            "Förare och passagerare kopplas samman via samtal och chatt i appen (gratis)"
+          ]
+        },
+        "confirmed": {
+          "title": "Bekräftade resor",
+          "description": "Resan bekräftas omedelbart efter betalning. Betalningsmetoder: Stripe (kort) eller PayPal (inloggning för PayPal-konto)."
+        },
+        "in_progress": {
+          "title": "Pågår",
+          "description": "När du börjar köra passageraren till den bokade destinationen ändras resans status till Pågår."
+        },
+        "completed": {
+          "title": "Slutförda resor",
+          "description": "En resa flyttas till Slutförda resor när passageraren når den bokade destinationen, eller när resan avbokas före det schemalagda datumet/tiden. Slutförda resor fungerar också som registrering och spårning."
+        }
+      },
+      "m4": {
+        "title": "Modul 4: Kommunikation",
+        "description": "Kommunikationen börjar först efter att passageraren har betalat.",
+        "methods": {
+          "call": "Samtal i appen — Röstsamtal i appen",
+          "chat": "Chatt i appen — SMS i appen"
+        },
+        "rules": {
+          "title": "Regler",
+          "items": [
+            "Kommunikation är kostnadsfri",
+            "Inga personliga telefonnummer krävs eller uppmuntras"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_3": {
+    "s": {
+      "m5": {
+        "title": "Modul 5: Intäkter och utbetalningar",
+        "earnings": {
+          "title": "Intäkter",
+          "description": "Du tjänar 70,01 % av det angivna biljettpriset per resa. GetTranzport behåller 29,99 % för underhålls- och driftskostnader."
+        },
+        "pending": {
+          "title": "Väntande intäkter",
+          "description": "Intäkter som har ackumulerats men ännu inte betalats ut. De betalas ut under den veckovisa utbetalningscykeln."
+        },
+        "payout_methods": {
+          "title": "Utbetalningsmetoder",
+          "items": [
+            "PayPal-konto",
+            "Payoneer-konto"
+          ]
+        },
+        "history": {
+          "title": "Historik",
+          "description": "Visar utbetalningsdatum, betalda belopp och vilken betalningsmetod som använts."
+        }
+      },
+      "m6": {
+        "title": "Modul 6: Fordons- och servicekonfiguration",
+        "vehicles": {
+          "title": "Fordon",
+          "description": "Förare eller transportörer kan registrera mer än ett fordon. Obligatoriska fordonsbilder:",
+          "images": [
+            "Framifrån (skylt synlig)",
+            "Bakifrån (skylt synlig)",
+            "Vänstervy",
+            "Högervy"
+          ],
+          "footer": "Suddiga eller otydliga bilder kommer inte att verifieras."
+        },
+        "capacity": {
+          "title": "Kapacitetsikoner",
+          "description": "Representerar faktisk sitt- eller lastkapacitet. Välj endast realistiska kapaciteter (t.ex. ett fordon med fyra passagerare kan inte väljas som minibuss eller buss)."
+        },
+        "type_toggles": {
+          "title": "Växlar för fordonstyp",
+          "description": "Dessa representerar den servicekategori du kan erbjuda. Tillgängliga typer:",
+          "list": "Ekonomi • Komfort • Premium VIP • Business • SUV • Skåpbil • Minibuss • Buss • Leverans",
+          "on": "Växla PÅ → Du får förfrågningar för den fordonstypen.",
+          "off": "Växla AV → Inga förfrågningar för den fordonstypen."
+        }
+      },
+      "m7": {
+        "title": "Modul 7: Dokument och verifiering",
+        "items": [
+          "Ladda upp alla nödvändiga dokument; inga suddiga eller oklara dokument accepteras.",
+          "Verifierad status innebär att dokument har granskats och godkänts av GetTranzports supportteam."
+        ]
+      },
+      "m8": {
+        "title": "Modul 8: Logik för upphämtningsområdet",
+        "description": "Föredragna upphämtningsländer och provinser/stater avgör den geografiska radien för din verksamhet.",
+        "example": "Exempel: Om du väljer Kanada + Ontario får du endast förfrågningar inom Ontario."
+      }
+    }
+  },
+  "driver_manual_part_4": {
+    "s": {
+      "m9": {
+        "title": "Modul 9: Aviseringskontroll",
+        "description": "Håll alla aviseringsknappar PÅ hela tiden.",
+        "items": [
+          "PÅ → Du får reseaviseringar i realtid",
+          "AV → Du kan missa reseförfrågningar och uppdateringar"
+        ]
+      },
+      "m10": {
+        "title": "Modul 10: Recensioner och prestanda",
+        "items": {
+          "reviews": "Recensioner — Resenärers feedback om körbeteende och attityd",
+          "ratings": "Betyg — Beräknas från stjärnbetyg; de påverkar din synlighet, förtroende och resemöjligheter"
+        }
+      },
+      "m11": {
+        "title": "Modul 11: Transportör/Flotthantering",
+        "items": {
+          "carrier": "Transportör — Juridisk person eller individ som hanterar flera förare (enskild firma, handelsbolag eller aktiebolag)",
+          "driver": "Förare — Person med godkänt fordon och verifierade dokument",
+          "drivers_under_me": "Förare under mig — Gäller när en transportör eller förare hanterar andra förare under ett konto"
+        }
+      },
+      "m12": {
+        "title": "Modul 12: Personlig information och inställningar",
+        "items": {
+          "profile": "Profilunderhåll — Personlig och företagsinformation kan uppdateras; all data och alla dokument är säkert krypterade",
+          "other": "Andra inställningar — Logga ut, visning av appversion"
+        }
+      },
+      "footer": {
+        "text": "Slut på förarhandboken. För support, besök",
+        "link_text": "GetTranzport Support"
+      }
+    }
+  },
+  "faq": {
+    "faq_0": {
+      "s": {
+        "tag": "FAQs",
+        "t": "Vanliga frågor",
+        "tabs": [
+          {
+            "label": "Allmänt",
+            "key": "general",
+            "items": [
+              {
+                "t": "Vad är GetTranzport.com?",
+                "d": "GetTranzport.com är en global plattform för långfärdsresor där yrkesförare sätter sina egna priser och passagerare väljer det bästa alternativet direkt på en transparent marknadsplats."
+              },
+              {
+                "t": "Hur fungerar plattformen?",
+                "d": "Förare skickar in olika priser, passagerare jämför alternativ, väljer det bästa erbjudandet och bekräftar sin resa – snabb, rättvis och transparent."
+              },
+              {
+                "t": "Är GetTranzport.com tillgänglig över hela världen?",
+                "d": "Ja. Plattformen fungerar i alla städer och länder, stöder flera språk och accepterar alla valutor."
+              },
+              {
+                "t": "Hur bokar jag en resa?",
+                "d": "Ange din upphämtningsplats och destination, granska förarens prisuppgifter, välj det bästa erbjudandet och bekräfta din bokning."
+              },
+              {
+                "t": "Vilken typ av resor stöder plattformen?",
+                "d": "Plattformen specialiserar sig på långdistansresor, intercityresor, resor mellan delstater och gränsresor."
+              }
+            ]
+          },
+          {
+            "label": "Personlig",
+            "key": "personal",
+            "items": [
+              {
+                "t": "Kan jag välja min föredragna förare?",
+                "d": "Ja. Du kan jämföra flera förarpriser och välja din föredragna förare baserat på kostnad, komfort, betyg eller tillgänglighet."
+              },
+              {
+                "t": "Vilken personlig information krävs?",
+                "d": "Endast grundläggande uppgifter som ditt namn, upphämtningsplats, destination och aktiv kontaktinformation."
+              },
+              {
+                "t": "Är mina personuppgifter skyddade?",
+                "d": "Absolut. All användarinformation krypteras och hanteras enligt internationella dataskyddsstandarder."
+              },
+              {
+                "t": "Kan jag avboka en bokad resa?",
+                "d": "Ja. Avbokningar är tillåtna baserat på vår officiella avbokningspolicy, som förklarar återbetalningsregler beroende på tidpunkt och resa."
+              },
+              {
+                "t": "Kan jag göra en bokning för någon annan?",
+                "d": "Ja. Du kan boka långdistansresor för familjemedlemmar, vänner eller kunder genom att ange deras korrekta uppgifter."
+              }
+            ]
+          },
+          {
+            "label": "Företag",
+            "key": "företag",
+            "items": [
+              {
+                "t": "Stöder GetTranzport.com företags- eller affärsresor?",
+                "d": "Ja. Företag kan boka långdistansresor för anställda, chefer eller kunder med tydliga förskottspriser."
+              },
+              {
+                "t": "Kan företag schemalägga framtida resor?",
+                "d": "Ja. Organisationer kan förboka långdistansresor, flygplatstransfer eller återkommande resebehov."
+              },
+              {
+                "t": "Hur gynnar transparent prissättning företag?",
+                "d": "Företag kan jämföra flera förarpriser direkt, vilket hjälper dem att hantera resebudgetar mer effektivt."
+              },
+              {
+                "t": "Finns det ett alternativ för företagskonton?",
+                "d": "En företagsportal gör det möjligt för företag att hantera bokningar, spåra resor och organisera resor för flera anställda."
+              },
+              {
+                "t": "Får företag fakturor eller kvitton?",
+                "d": "Ja. Digitala kvitton och fakturor genereras automatiskt för alla genomförda resor."
+              }
+            ]
+          },
+          {
+            "label": "Förare och prispolicy",
+            "key": "drivers-pricing-policy",
+            "items": [
+              {
+                "t": "Hur registrerar sig förare på GetTranzport.com?",
+                "d": "Förare kan registrera sig genom att skicka in nödvändiga dokument, fordonsinformation, identifiering och bevis på behörighet att köra långdistansresor."
+              },
+              {
+                "t": "Vem sätter biljettpriserna?",
+                "d": "Förarna sätter sina egna priser. Detta skapar en privatdriven marknadsplats där passagerare väljer mellan flera erbjudanden som förarna lämnat in."
+              },
+              {
+                "t": "Hur säkerställer plattformen rättvisa priser?",
+                "d": "Passagerare ser alla förarpriser direkt innan de bokar, vilket säkerställer öppenhet, konkurrens och transparenta beslut."
+              },
+              {
+                "t": "Vilka dokument behöver förare för att gå med?",
+                "d": "Förare måste tillhandahålla: Giltigt körkort, fordonspapper, försäkringsbevis, nationellt ID, förarfoto, fordonsfoto, auktoriseringsbrev om bilägaren är en annan än föraren, ägarens nationella ID (om tillämpligt)."
+              },
+              {
+                "t": "Betalar förare provision?",
+                "d": "Ja. En liten serviceavgift för marknadsplatsen dras av per genomförd resa för att stödja plattformens drift."
+              },
+              {
+                "t": "Kan förare avboka resor?",
+                "d": "Ja, men endast av giltiga skäl som fordonsproblem, nödsituationer, felaktiga passageraruppgifter eller säkerhetsproblem. Frekventa avbokningar kan medföra straffavgifter."
+              },
+              {
+                "t": "Hur snabbt får förare betalt?",
+                "d": "Betalningar behandlas säkert och överförs till förarens föredragna utbetalningsmetod baserat på deras lands utbetalningspolicy."
+              },
+              {
+                "t": "Är prisändringar tillåtna?",
+                "d": "Förare kan justera sina biljettpriser när som helst innan passageraren väljer ett erbjudande. När priset har accepterats blir det slutgiltigt."
+              }
+            ]
+          }
+        ],
+        "footer": {
+          "t": "Behöver du mer hjälp?",
+          "link": "kontakta oss"
+        }
+      }
+    }
+  },
   "footer": {
     "s": {
       "0": {
@@ -542,6 +871,191 @@
       }
     }
   },
+  "passenger_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Passenger Web & Mobile Apps",
+        "subtitle": "Detaljerad handledning — knapp-för-knapp-guide för passagerare."
+      },
+      "nav": {
+        "title": "Innehåll",
+        "module_label": "Modul"
+      },
+      "m1": {
+        "title": "Modul 1: Inloggning och kontoåtkomst",
+        "description": "GetTranzport använder ett enda autentiseringsflöde för både registrering av nya passagerare och inloggning av befintliga passagerare. Samma inloggnings-/OTP-skärmar gäller för varje.",
+        "methods_title": "Inloggningsmetoder",
+        "methods": [
+          "Fortsätt med Google-konto",
+          "Fortsätt med e-postadress",
+          "Fortsätt med telefonnummer"
+        ],
+        "steps_title": "Steg",
+        "steps": [
+          "Öppna GetTranzport-webbappen eller mobilappen",
+          "Välj en inloggningsmetod (Google, e-post eller telefon)",
+          "Ange de obligatoriska inloggningsuppgifterna",
+          "Klicka på Begär inloggningskod",
+          "Ange den 6-siffriga OTP som skickats till dig",
+          "Klicka på Verifiera"
+        ],
+        "system_behavior": {
+          "title": "Systembeteende",
+          "items": [
+            "Om inloggningsuppgifterna är nya → skapas ett passagerarkonto automatiskt",
+            "Om inloggningsuppgifterna redan finns → är du inloggad på det befintliga kontot",
+            "Inget lösenord skapas eller lagras"
+          ]
+        }
+      },
+      "m2": {
+        "title": "Modul 2: Skapa en förfrågan om körning eller leverans",
+        "types_title": "Tillgängliga körtyper",
+        "types": [
+          "Körning / Km (distansbaserade körningar)",
+          "Körning / Timme (timkörningar)",
+          "Leverans / Kg (paketleverans)"
+        ],
+        "actions_title": "Dina åtgärder",
+        "actions": [
+          "Välj körtyp (Körning/Km, Körning/Timme eller Leverans/Kg)",
+          "Ange upphämtningsplats",
+          "Ange avlämningsplats",
+          "Välj upphämtningsdatum och tid",
+          "Välj antal passagerare eller paketvikt",
+          "Välj önskad fordonstyp (om tillämpligt)",
+          "Skicka förfrågan om körning eller leverans"
+        ],
+        "next_steps": {
+          "title": "Vad händer härnäst",
+          "text": "Din förfrågan skickas till förare vars upphämtningsområde matchar förfrågans plats, fordonstyp matchar förfrågan och tillgänglighet är aktiv."
+        }
+      }
+    }
+  },
+  "passenger_manual_part_2": {
+    "s": {
+      "m3": {
+        "title": "Module 3: Driver Offers & Selection",
+        "description": "After you submit a request, multiple drivers may submit fare offers. Each offer shows driver name, vehicle details, vehicle type, and the offered fare price.",
+        "actions_title": "Your actions",
+        "actions": [
+          "Review all driver offers carefully",
+          "Compare price, vehicle type, and driver profile",
+          "Select one preferred driver"
+        ],
+        "next_steps": {
+          "title": "What happens next",
+          "text": "The selected driver moves into Scheduled Ride. Other driver offers are automatically closed."
+        }
+      },
+      "m4": {
+        "title": "Module 4: Payment & Ride Confirmation",
+        "methods_title": "Payment methods",
+        "methods": [
+          "Stripe (card payment)",
+          "PayPal (PayPal account login)"
+        ],
+        "actions_title": "Your actions",
+        "actions": [
+          "Confirm selected driver",
+          "Proceed to payment",
+          "Complete payment using Stripe or PayPal"
+        ],
+        "after_payment": {
+          "title": "After payment",
+          "items": [
+            "Payment confirmation instantly confirms the ride and locks ride details",
+            "In-app call and chat are activated",
+            "Ride status becomes Confirmed immediately after successful payment"
+          ]
+        }
+      },
+      "m5": {
+        "title": "Module 5: Communication with Driver",
+        "channels_title": "Channels",
+        "channels": [
+          "In-app Call",
+          "In-app Chat Messenger"
+        ],
+        "rules_title": "Rules",
+        "rules": [
+          "Communication becomes available only after payment",
+          "All calls and chats are free of charge, secure, and logged for safety and support"
+        ],
+        "best_practice": {
+          "title": "Best practice",
+          "text": "Use chat for pickup confirmations; use call for urgent coordination."
+        }
+      },
+      "m6": {
+        "title": "Module 6: Ride Lifecycle (Passenger View)",
+        "items": {
+          "scheduled": {
+            "title": "Scheduled Ride",
+            "text": "Ride is booked and confirmed; awaiting pickup time."
+          },
+          "in_progress": {
+            "title": "In Progress",
+            "text": "Ride status changes to In Progress when the driver starts the trip. You can track ride progress."
+          },
+          "completed": {
+            "title": "Completed Ride",
+            "text": "Ride completes when you reach the booked destination. It moves to Completed Rides history."
+          },
+          "cancelled": {
+            "title": "Cancelled Ride",
+            "text": "Any ride cancelled before the scheduled time appears in Completed Rides for record purposes."
+          }
+        }
+      }
+    }
+  },
+  "passenger_manual_part_3": {
+    "s": {
+      "m7": {
+        "title": "Modul 7: Betyg och recensioner",
+        "p1": "Efter avslutad resa uppmanas du att betygsätta föraren med hjälp av stjärnbetyg och lämna skriftlig feedback (valfritt).",
+        "p2": "Betyg påverkar förarens prestationspoäng; din feedback hjälper till att förbättra servicekvaliteten."
+      },
+      "m8": {
+        "title": "Modul 8: Betalningar och kvitton",
+        "description": "Du kan se slutförda betalningar, resekvitton och den betalningsmetod som använts.",
+        "receipts_title": "Kvitton inkluderar",
+        "items": [
+          "Upphämtnings- och avlämningsuppgifter",
+          "Betald biljett",
+          "Datum och tid",
+          "Betalningsreferens"
+        ]
+      },
+      "m9": {
+        "title": "Modul 9: Meddelanden",
+        "description": "Meddelanden inkluderar mottagna förarerbjudanden, resebekräftelser, uppdateringar om förarens ankomst och aviseringar om avslutad resa.",
+        "note": "Håll aviseringarna PÅ för att undvika att missa uppdateringar."
+      },
+      "m10": {
+        "title": "Modul 10: Profil och inställningar",
+        "items": [
+          "Profilhantering — Uppdatera personlig information och kontaktuppgifter. All passagerardata är säkert krypterad.",
+          "Andra alternativ — Logga ut, visning av appversion"
+        ]
+      },
+      "notes": {
+        "title": "Viktiga passageraranteckningar",
+        "items": [
+          "Granska alltid förarens erbjudanden noggrant innan du väljer",
+          "Se till att betalningen är slutförd för att bekräfta din resa",
+          "Använd kommunikation i appen för säkerhet",
+          "Ge ärliga betyg efter varje resa"
+        ]
+      },
+      "footer": {
+        "text": "Slut på passagerarmanualen. För support, besök",
+        "link_text": "GetTranzport Support"
+      }
+    }
+  },
   "resend_otp_code": "Skicka om koden",
   "resend_otp_email": "Fick du ingen kod?",
   "ride_pick_up_am": "FM",
@@ -556,6 +1070,37 @@
   "sign_up_email_text": "Genom att registrera dig godkänner du våra",
   "sign_up_email_text_2": "såväl som",
   "sign_up_phone_label": "Telefonnummer",
+  "support": {
+    "support_0": {
+      "s": {
+        "tag": "kundsupport",
+        "t": "Har du några frågor? Skicka ett meddelande",
+        "cards": [
+          {
+            "t": "Livechatt dygnet runt",
+            "badge": "ONLINE",
+            "d": "Kontakt med kundtjänst."
+          },
+          {
+            "t": "Boka ett samtal",
+            "d": "Alltid tillgänglig (endast kontorstid).",
+            "label": "Boka"
+          }
+        ],
+        "form": {
+          "t": "Skicka meddelande till oss via kontaktformuläret",
+          "d": "Vi finns här för att hjälpa dig med alla frågor du kan ha. Vänligen fyll i formuläret nedan så återkommer vi till dig så snart som möjligt.",
+          "l_01": "Namn",
+          "lp_01": "Ditt fullständiga namn",
+          "l_02": "E-post",
+          "lp_02": "Din e-postadress",
+          "l_03": "Meddelande",
+          "lp_03": "Ditt meddelande",
+          "b_01": "Skicka meddelande"
+        }
+      }
+    }
+  },
   "tab_return": "Återvända",
   "verify_email_text": "Vi har skickat koden till dig",
   "verify_email_text_2": "vänligen kontrollera det och ange koden",

@@ -184,6 +184,335 @@
       }
     }
   },
+  "driver_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "Aplikacje internetowe i mobilne GetTranzport dla kierowców",
+        "subtitle": "Szczegółowy podręcznik operacyjny — przewodnik krok po kroku dla kierowców."
+      },
+      "nav": {
+        "title": "Zawartość",
+        "module_label": "Moduł"
+      },
+      "m1": {
+        "title": "Moduł 1: Logowanie i dostęp do konta",
+        "description": "GetTranzport używa jednego procesu uwierzytelniania zarówno dla nowych kierowców, jak i dla istniejących. Te same ekrany logowania/OTP stosują się do obu przypadków.",
+        "methods_title": "Metody logowania",
+        "methods": [
+          "Kontynuuj z kontem Google",
+          "Kontynuuj z adresem e-mail",
+          "Kontynuuj z numerem telefonu"
+        ],
+        "steps_title": "Kroki",
+        "steps": [
+          "Otwórz aplikację internetową lub mobilną GetTranzport dla kierowców",
+          "Wybierz jedną metodę logowania (Google, E-mail lub Telefon)",
+          "Wprowadź wymagane dane uwierzytelniające",
+          "Kliknij Żądaj kodu logowania",
+          "Wprowadź 6-cyfrowy OTP, który został do Ciebie wysłany",
+          "Kliknij Weryfikuj"
+        ],
+        "system_behavior": {
+          "title": "Zachowanie systemu",
+          "items": [
+            "Jeśli dane uwierzytelniające są nowe → konto kierowcy jest automatycznie tworzone",
+            "Jeśli dane uwierzytelniające już istnieją → logujesz się do istniejącego konta",
+            "Nie jest tworzone ani przechowywane hasło"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_2": {
+    "s": {
+      "m2": {
+        "title": "Moduł 2: Strona kierowcy – Żądania i oferty",
+        "description": "Strona kierowcy jest zorganizowana w zakładki i filtry typu przejazdu: Przejazd/Km, Przejazd/Godz., i Dostawa/Kg.",
+        "tabs_title": "Zakładki",
+        "tabs": {
+          "new_requests": "Nowe żądania — Wszystkie żądania przejazdu lub dostawy pasażerów, których miejsca odbioru mieszczą się w Twoim zasięgu geograficznym",
+          "my_offers": "Moje oferty — Wszystkie żądania przejazdu, w których już złożyłeś cenę; oczekiwanie na wybór pasażera"
+        },
+        "actions_title": "Nowe żądania – Twoje działania",
+        "actions": [
+          "Przejrzyj szczegóły żądania",
+          "Kliknij cenę oferty",
+          "Wprowadź kwotę fare",
+          "Złóż ofertę"
+        ],
+        "footer_note": "Po złożeniu, żądanie przechodzi z Nowych żądań do Moich ofert."
+      },
+      "m3": {
+        "title": "Moduł 3: Cykl życia przejazdu",
+        "scheduled": {
+          "title": "Zaplanowane przejazdy",
+          "items": [
+            "Pasażer wybiera kierowcę i dokonuje płatności",
+            "Przejazd przechodzi z Moich ofert do Zaplanowanych przejazdów",
+            "Kierowca i pasażer są połączeni za pomocą połączenia i czatu w aplikacji (bezpłatnie)"
+          ]
+        },
+        "confirmed": {
+          "title": "Potwierdzone przejazdy",
+          "description": "Przejazd jest potwierdzany natychmiast po dokonaniu płatności. Metody płatności: Stripe (karta) lub PayPal (logowanie do konta PayPal)."
+        },
+        "in_progress": {
+          "title": "W trakcie",
+          "description": "Gdy zaczynasz przewozić pasażera do zarezerwowanego miejsca docelowego, status przejazdu zmienia się na W trakcie."
+        },
+        "completed": {
+          "title": "Zakończone przejazdy",
+          "description": "Przejazd przechodzi do Zakończonych przejazdów, gdy pasażer dotrze do zarezerwowanego miejsca docelowego lub gdy przejazd zostanie anulowany przed zaplanowaną datą/godziną. Zakończone przejazdy służą również jako zapis i śledzenie."
+        }
+      },
+      "m4": {
+        "title": "Moduł 4: Komunikacja",
+        "description": "Komunikacja zaczyna się dopiero po dokonaniu płatności przez pasażera.",
+        "methods": {
+          "call": "Połączenie w aplikacji — Połączenia głosowe w aplikacji",
+          "chat": "Czat w aplikacji — Wiadomości tekstowe w aplikacji"
+        },
+        "rules": {
+          "title": "Zasady",
+          "items": [
+            "Komunikacja jest bezpłatna",
+            "Nie są wymagane ani zachęcane żadne osobiste numery telefonów"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_3": {
+    "s": {
+      "m5": {
+        "title": "Moduł 5: Zarobki i Wypłaty",
+        "earnings": {
+          "title": "Zarobki",
+          "description": "Zarabiasz 70,01% podanej ceny za przejazd. GetTranzport zatrzymuje 29,99% na koszty utrzymania i operacyjne."
+        },
+        "pending": {
+          "title": "Oczekujące Zarobki",
+          "description": "Zarobki, które się zgromadziły, ale jeszcze nie zostały wypłacone. Są wypłacane w trakcie tygodniowego cyklu wypłat."
+        },
+        "payout_methods": {
+          "title": "Metody wypłaty",
+          "items": [
+            "Konto PayPal",
+            "Konto Payoneer"
+          ]
+        },
+        "history": {
+          "title": "Historia",
+          "description": "Pokazuje daty wypłat, kwoty wypłacone oraz używaną metodę płatności."
+        }
+      },
+      "m6": {
+        "title": "Moduł 6: Konfiguracja Pojazdu i Usługi",
+        "vehicles": {
+          "title": "Pojazdy",
+          "description": "Kierowcy lub przewoźnicy mogą zarejestrować więcej niż jeden pojazd. Wymagane zdjęcia pojazdu:",
+          "images": [
+            "Widok z przodu (numer rejestracyjny widoczny)",
+            "Widok z tyłu (numer rejestracyjny widoczny)",
+            "Widok z lewej strony",
+            "Widok z prawej strony"
+          ],
+          "footer": "Rozmyte lub nieczytelne zdjęcia nie będą weryfikowane."
+        },
+        "capacity": {
+          "title": "Ikony pojemności",
+          "description": "Reprezentują rzeczywistą pojemność siedzeń lub ładunku. Wybieraj tylko realistyczne pojemności (np. pojazd dla 4 pasażerów nie może być wybrany jako Minibus lub Autobus)."
+        },
+        "type_toggles": {
+          "title": "Przełączniki typu pojazdu",
+          "description": "Reprezentują kategorię usługi, którą możesz oferować. Dostępne typy:",
+          "list": "Ekonomia • Komfort • Premium VIP • Biznes • SUV • Van • Minibus • Autobus • Dostawa",
+          "on": "Przełącznik WŁĄCZONY → Otrzymujesz zapytania o ten typ pojazdu.",
+          "off": "Przełącznik WYŁĄCZONY → Brak zapytań o ten typ pojazdu."
+        }
+      },
+      "m7": {
+        "title": "Moduł 7: Dokumenty i Weryfikacja",
+        "items": [
+          "Prześlij wszystkie wymagane dokumenty; nie akceptuje się rozmytych lub nieczytelnych dokumentów.",
+          "Status zweryfikowany oznacza, że dokumenty zostały sprawdzone i zatwierdzone przez zespół wsparcia GetTranzport."
+        ]
+      },
+      "m8": {
+        "title": "Moduł 8: Logika Obszaru Odbioru",
+        "description": "Preferowane kraje i prowincje/stany odbioru określają geograficzny zasięg Twojej działalności.",
+        "example": "Przykład: Jeśli wybierzesz Kanadę + Ontario, otrzymujesz zapytania tylko w Ontario."
+      }
+    }
+  },
+  "driver_manual_part_4": {
+    "s": {
+      "m9": {
+        "title": "Moduł 9: Kontrola powiadomień",
+        "description": "Zachowaj wszystkie przełączniki powiadomień włączone przez cały czas.",
+        "items": [
+          "WŁĄCZONE → Otrzymujesz powiadomienia o przejazdach w czasie rzeczywistym",
+          "WYŁĄCZONE → Możesz przegapić prośby o przejazdy i aktualizacje"
+        ]
+      },
+      "m10": {
+        "title": "Moduł 10: Opinie i Wydajność",
+        "items": {
+          "reviews": "Opinie — Opinie pasażerów na temat zachowania i postawy kierowcy",
+          "ratings": "Oceny — Obliczane na podstawie ocen gwiazdkowych; wpływają na Twoją widoczność, zaufanie i możliwości przejazdów"
+        }
+      },
+      "m11": {
+        "title": "Moduł 11: Zarządzanie Przewoźnikiem / Flotą",
+        "items": {
+          "carrier": "Przewoźnik — Podmiot prawny lub osoba zarządzająca wieloma kierowcami (jednoosobowa działalność, spółka partnerska lub spółka akcyjna)",
+          "driver": "Kierowca — Osoba z zatwierdzonym pojazdem i zweryfikowanymi dokumentami",
+          "drivers_under_me": "Kierowcy pod moim zarządem — Dotyczy sytuacji, gdy przewoźnik lub kierowca zarządza innymi kierowcami w ramach jednego konta"
+        }
+      },
+      "m12": {
+        "title": "Moduł 12: Informacje osobiste i Ustawienia",
+        "items": {
+          "profile": "Zarządzanie profilem — Informacje osobiste i korporacyjne mogą być aktualizowane; wszystkie dane i dokumenty są bezpiecznie szyfrowane",
+          "other": "Inne ustawienia — Wylogowanie, wyświetlanie wersji aplikacji"
+        }
+      },
+      "footer": {
+        "text": "Koniec podręcznika kierowcy. Aby uzyskać wsparcie, odwiedź",
+        "link_text": "Wsparcie GetTranzport"
+      }
+    }
+  },
+  "faq": {
+    "faq_0": {
+      "s": {
+        "tag": "FAQs",
+        "t": "Najczęściej Zadawane Pytania",
+        "tabs": [
+          {
+            "label": "Ogólne",
+            "key": "general",
+            "items": [
+              {
+                "t": "Czym jest GetTranzport.com?",
+                "d": "GetTranzport.com to globalna platforma wynajmu długodystansowych przejazdów, na której profesjonalni kierowcy ustalają własne ceny, a pasażerowie wybierają najlepszą opcję natychmiast w przejrzystym rynku."
+              },
+              {
+                "t": "Jak działa platforma?",
+                "d": "Kierowcy zgłaszają różne ceny, pasażerowie porównują opcje, wybierają najlepszą ofertę i potwierdzają przejazd - szybko, sprawiedliwie i przejrzyście."
+              },
+              {
+                "t": "Czy GetTranzport.com jest dostępne na całym świecie?",
+                "d": "Tak. Platforma działa we wszystkich miastach i krajach, obsługuje wiele języków i akceptuje wszystkie waluty."
+              },
+              {
+                "t": "Jak zarezerwować przejazd?",
+                "d": "Wprowadź miejsce odbioru i cel, przeglądaj zgłoszone ceny kierowców, wybierz najlepszą ofertę i potwierdź rezerwację."
+              },
+              {
+                "t": "Jakie rodzaje przejazdów obsługuje platforma?",
+                "d": "Platforma specjalizuje się w długodystansowych, międzymiastowych, międzystanowych i transgranicznych podróżach."
+              }
+            ]
+          },
+          {
+            "label": "Osobiste",
+            "key": "personal",
+            "items": [
+              {
+                "t": "Czy mogę wybrać preferowanego kierowcę?",
+                "d": "Tak. Możesz porównać ceny wielu kierowców i wybrać preferowanego kierowcę na podstawie kosztów, komfortu, oceny lub dostępności."
+              },
+              {
+                "t": "Jakie dane osobowe są wymagane?",
+                "d": "Tylko podstawowe dane, takie jak imię, miejsce odbioru, cel i aktywne dane kontaktowe."
+              },
+              {
+                "t": "Czy moje dane osobowe są chronione?",
+                "d": "Absolutnie. Wszystkie informacje użytkowników są szyfrowane i przetwarzane zgodnie z międzynarodowymi standardami ochrony danych."
+              },
+              {
+                "t": "Czy mogę anulować zarezerwowany przejazd?",
+                "d": "Tak. Anulacje są dozwolone zgodnie z naszą oficjalną polityką anulacji, która wyjaśnia zasady zwrotu w zależności od czasu i statusu przejazdu."
+              },
+              {
+                "t": "Czy mogę zarezerwować przejazd dla kogoś innego?",
+                "d": "Tak. Możesz zarezerwować długodystansowe przejazdy dla członków rodziny, przyjaciół lub klientów, podając ich dokładne dane."
+              }
+            ]
+          },
+          {
+            "label": "Biznes",
+            "key": "business",
+            "items": [
+              {
+                "t": "Czy GetTranzport.com wspiera podróże służbowe?",
+                "d": "Tak. Firmy mogą rezerwować długodystansowe przejazdy dla pracowników, kierowników lub klientów z jasnymi cenami z góry."
+              },
+              {
+                "t": "Czy firmy mogą planować przyszłe przejazdy?",
+                "d": "Tak. Organizacje mogą wstępnie planować długodystansowe podróże, transfery na lotnisko lub powtarzające się potrzeby podróżne."
+              },
+              {
+                "t": "Jak przejrzyste ceny korzystają z biznesu?",
+                "d": "Firmy mogą natychmiast porównywać wiele stawek kierowców, co pomaga im skuteczniej zarządzać budżetami podróżnymi."
+              },
+              {
+                "t": "Czy istnieje opcja kont biznesowych?",
+                "d": "Portal biznesowy umożliwi firmom zarządzanie rezerwacjami, śledzenie przejazdów i organizowanie podróży dla wielu pracowników."
+              },
+              {
+                "t": "Czy firmy otrzymują faktury lub paragony?",
+                "d": "Tak. Cyfrowe paragony i faktury są automatycznie generowane dla wszystkich zakończonych przejazdów."
+              }
+            ]
+          },
+          {
+            "label": "Kierowcy i Polityka Cenowa",
+            "key": "drivers-pricing-policy",
+            "items": [
+              {
+                "t": "Jak kierowcy rejestrują się na GetTranzport.com?",
+                "d": "Kierowcy mogą zarejestrować się, składając wymagane dokumenty, informacje o pojeździe, identyfikację i dowód uprawnień do prowadzenia długodystansowych przejazdów."
+              },
+              {
+                "t": "Kto ustala ceny przejazdów?",
+                "d": "Kierowcy ustalają własne ceny przejazdów. Tworzy to rynek napędzany przez sektor prywatny, na którym pasażerowie wybierają spośród wielu ofert zgłoszonych przez kierowców."
+              },
+              {
+                "t": "Jak platforma zapewnia uczciwość cenową?",
+                "d": "Pasażerowie widzą wszystkie ceny kierowców natychmiast przed rezerwacją, co zapewnia przejrzystość, konkurencję i przejrzyste podejmowanie decyzji."
+              },
+              {
+                "t": "Jakie dokumenty potrzebują kierowcy, aby dołączyć?",
+                "d": "Kierowcy muszą dostarczyć: Ważne prawo jazdy, Dokumenty pojazdu, Dowód ubezpieczenia, Dowód tożsamości, Zdjęcie kierowcy, Zdjęcie pojazdu, List autoryzacyjny, jeśli właściciel samochodu różni się od kierowcy, Dowód tożsamości właściciela (jeśli dotyczy)."
+              },
+              {
+                "t": "Czy kierowcy płacą prowizje?",
+                "d": "Tak. Niewielka opłata serwisowa rynku jest potrącana za każdy zakończony przejazd, aby wspierać operacje platformy."
+              },
+              {
+                "t": "Czy kierowcy mogą anulować przejazdy?",
+                "d": "Tak, ale tylko z ważnych powodów, takich jak problemy z pojazdem, sytuacje awaryjne, błędne dane pasażera lub obawy dotyczące bezpieczeństwa. Częste anulacje mogą wiązać się z karami."
+              },
+              {
+                "t": "Jak szybko kierowcy otrzymują zapłatę?",
+                "d": "Płatności są przetwarzane bezpiecznie i przekazywane do preferowanej metody wypłaty kierowcy w oparciu o politykę wypłat w ich kraju."
+              },
+              {
+                "t": "Czy zmiany cen są dozwolone?",
+                "d": "Kierowcy mogą dostosować swoje ceny przejazdów w dowolnym momencie przed wyborem oferty przez pasażera. Po zaakceptowaniu cena staje się ostateczna."
+              }
+            ]
+          }
+        ],
+        "footer": {
+          "t": "Potrzebujesz więcej pomocy?",
+          "link": "skontaktuj się z nami"
+        }
+      }
+    }
+  },
   "footer": {
     "s": {
       "0": {
@@ -542,6 +871,191 @@
       }
     }
   },
+  "passenger_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "Aplikacje internetowe i mobilne GetTranzport dla pasażerów",
+        "subtitle": "Szczegółowy podręcznik operacyjny — przewodnik krok po kroku dla pasażerów."
+      },
+      "nav": {
+        "title": "Zawartość",
+        "module_label": "Moduł"
+      },
+      "m1": {
+        "title": "Moduł 1: Logowanie i dostęp do konta",
+        "description": "GetTranzport używa jednego przepływu uwierzytelniania zarówno dla nowych pasażerów, jak i dla istniejących. Te same ekrany logowania/OTP stosują się do każdego.",
+        "methods_title": "Metody logowania",
+        "methods": [
+          "Kontynuuj z kontem Google",
+          "Kontynuuj z adresem e-mail",
+          "Kontynuuj z numerem telefonu"
+        ],
+        "steps_title": "Kroki",
+        "steps": [
+          "Otwórz aplikację internetową lub mobilną GetTranzport",
+          "Wybierz jedną metodę logowania (Google, E-mail lub Telefon)",
+          "Wprowadź wymagane dane uwierzytelniające",
+          "Kliknij Żądaj kodu logowania",
+          "Wprowadź 6-cyfrowy OTP wysłany do Ciebie",
+          "Kliknij Zweryfikuj"
+        ],
+        "system_behavior": {
+          "title": "Zachowanie systemu",
+          "items": [
+            "Jeśli dane uwierzytelniające są nowe → konto pasażera jest automatycznie tworzone",
+            "Jeśli dane uwierzytelniające już istnieją → logujesz się do istniejącego konta",
+            "Nie jest tworzony ani przechowywany żaden hasło"
+          ]
+        }
+      },
+      "m2": {
+        "title": "Moduł 2: Utwórz prośbę o przejazd lub dostawę",
+        "types_title": "Dostępne typy przejazdów",
+        "types": [
+          "Przejazd / Km (przejazdy oparte na odległości)",
+          "Przejazd / Hr (przejazdy godzinowe)",
+          "Dostawa / Kg (dostawa paczek)"
+        ],
+        "actions_title": "Twoje działania",
+        "actions": [
+          "Wybierz typ przejazdu (Przejazd/Km, Przejazd/Hr lub Dostawa/Kg)",
+          "Wprowadź lokalizację odbioru",
+          "Wprowadź lokalizację dostawy",
+          "Wybierz datę i godzinę odbioru",
+          "Wybierz liczbę pasażerów lub wagę paczki",
+          "Wybierz preferowany typ pojazdu (jeśli dotyczy)",
+          "Złóż prośbę o przejazd lub dostawę"
+        ],
+        "next_steps": {
+          "title": "Co się stanie dalej",
+          "text": "Twoja prośba jest przesyłana do kierowców, których obszar odbioru odpowiada lokalizacji prośby, typ pojazdu odpowiada prośbie, a dostępność jest aktywna."
+        }
+      }
+    }
+  },
+  "passenger_manual_part_2": {
+    "s": {
+      "m3": {
+        "title": "Moduł 3: Oferty kierowców i wybór",
+        "description": "Po złożeniu wniosku, wielu kierowców może złożyć oferty cenowe. Każda oferta pokazuje imię kierowcy, szczegóły pojazdu, typ pojazdu oraz oferowaną cenę za przejazd.",
+        "actions_title": "Twoje działania",
+        "actions": [
+          "Dokładnie przejrzyj wszystkie oferty kierowców",
+          "Porównaj cenę, typ pojazdu i profil kierowcy",
+          "Wybierz jednego preferowanego kierowcę"
+        ],
+        "next_steps": {
+          "title": "Co się stanie następnie",
+          "text": "Wybrany kierowca przechodzi do zaplanowanej jazdy. Inne oferty kierowców są automatycznie zamykane."
+        }
+      },
+      "m4": {
+        "title": "Moduł 4: Płatność i potwierdzenie przejazdu",
+        "methods_title": "Metody płatności",
+        "methods": [
+          "Stripe (płatność kartą)",
+          "PayPal (logowanie do konta PayPal)"
+        ],
+        "actions_title": "Twoje działania",
+        "actions": [
+          "Potwierdź wybranego kierowcę",
+          "Przejdź do płatności",
+          "Zakończ płatność za pomocą Stripe lub PayPal"
+        ],
+        "after_payment": {
+          "title": "Po płatności",
+          "items": [
+            "Potwierdzenie płatności natychmiast potwierdza przejazd i blokuje szczegóły przejazdu",
+            "W aplikacji aktywowane są połączenia i czat",
+            "Status przejazdu staje się potwierdzony natychmiast po udanej płatności"
+          ]
+        }
+      },
+      "m5": {
+        "title": "Moduł 5: Komunikacja z kierowcą",
+        "channels_title": "Kanały",
+        "channels": [
+          "Połączenie w aplikacji",
+          "Czat w aplikacji"
+        ],
+        "rules_title": "Zasady",
+        "rules": [
+          "Komunikacja staje się dostępna dopiero po płatności",
+          "Wszystkie połączenia i czaty są bezpłatne, bezpieczne i rejestrowane dla bezpieczeństwa i wsparcia"
+        ],
+        "best_practice": {
+          "title": "Najlepsza praktyka",
+          "text": "Użyj czatu do potwierdzenia odbioru; użyj połączenia do pilnej koordynacji."
+        }
+      },
+      "m6": {
+        "title": "Moduł 6: Cykl życia przejazdu (widok pasażera)",
+        "items": {
+          "scheduled": {
+            "title": "Zaplanowany przejazd",
+            "text": "Przejazd jest zarezerwowany i potwierdzony; oczekiwanie na czas odbioru."
+          },
+          "in_progress": {
+            "title": "W trakcie",
+            "text": "Status przejazdu zmienia się na W trakcie, gdy kierowca rozpoczyna podróż. Możesz śledzić postęp przejazdu."
+          },
+          "completed": {
+            "title": "Zakończony przejazd",
+            "text": "Przejazd kończy się, gdy dotrzesz do zarezerwowanego celu. Przechodzi do historii zakończonych przejazdów."
+          },
+          "cancelled": {
+            "title": "Anulowany przejazd",
+            "text": "Każdy przejazd anulowany przed zaplanowanym czasem pojawia się w zakończonych przejazdach w celach archiwalnych."
+          }
+        }
+      }
+    }
+  },
+  "passenger_manual_part_3": {
+    "s": {
+      "m7": {
+        "title": "Moduł 7: Oceny i Recenzje",
+        "p1": "Po zakończeniu przejazdu zostaniesz poproszony o ocenę kierowcy za pomocą ocen gwiazdkowych oraz o pozostawienie opcjonalnej pisemnej opinii.",
+        "p2": "Oceny wpływają na wynik wydajności kierowcy; Twoja opinia pomaga poprawić jakość usług."
+      },
+      "m8": {
+        "title": "Moduł 8: Płatności i Paragony",
+        "description": "Możesz przeglądać zrealizowane płatności, paragony za przejazdy oraz używaną metodę płatności.",
+        "receipts_title": "Paragony zawierają",
+        "items": [
+          "Szczegóły odbioru i dostarczenia",
+          "Zapłacona kwota",
+          "Data i czas",
+          "Referencja płatności"
+        ]
+      },
+      "m9": {
+        "title": "Moduł 9: Powiadomienia",
+        "description": "Powiadomienia obejmują oferty kierowców, potwierdzenie przejazdu, aktualizacje przybycia kierowcy oraz powiadomienia o zakończeniu przejazdu.",
+        "note": "Zachowaj powiadomienia WŁĄCZONE, aby nie przegapić aktualizacji."
+      },
+      "m10": {
+        "title": "Moduł 10: Profil i Ustawienia",
+        "items": [
+          "Zarządzanie profilem — Aktualizuj dane osobowe i kontaktowe. Wszystkie dane pasażerów są bezpiecznie szyfrowane.",
+          "Inne opcje — Wyloguj się, wyświetl wersję aplikacji"
+        ]
+      },
+      "notes": {
+        "title": "Ważne Uwagi dla Pasażerów",
+        "items": [
+          "Zawsze dokładnie przeglądaj oferty kierowców przed dokonaniem wyboru",
+          "Upewnij się, że płatność została zrealizowana, aby potwierdzić swój przejazd",
+          "Używaj komunikacji w aplikacji dla bezpieczeństwa",
+          "Podawaj szczere oceny po każdym przejeździe"
+        ]
+      },
+      "footer": {
+        "text": "Koniec podręcznika pasażera. Aby uzyskać pomoc, odwiedź",
+        "link_text": "Wsparcie GetTranzport"
+      }
+    }
+  },
   "resend_otp_code": "Wyślij kod ponownie w",
   "resend_otp_email": "Nie otrzymałeś kodu?",
   "ride_pick_up_am": "AM",
@@ -556,6 +1070,37 @@
   "sign_up_email_text": "Rejestrując się, zgadzasz się na nasze",
   "sign_up_email_text_2": "jak również",
   "sign_up_phone_label": "Numer telefonu",
+  "support": {
+    "support_0": {
+      "s": {
+        "tag": "wsparcie klienta",
+        "t": "Masz pytanie? Napisz wiadomość",
+        "cards": [
+          {
+            "t": "Czat na żywo 24/7",
+            "badge": "ONLINE",
+            "d": "Skontaktuj się z obsługą klienta."
+          },
+          {
+            "t": "Umów się na rozmowę",
+            "d": "Dostępny zawsze (tylko w godzinach pracy).",
+            "label": "Umów"
+          }
+        ],
+        "form": {
+          "t": "Skontaktuj się z nami przez formularz kontaktowy",
+          "d": "Jesteśmy tutaj, aby pomóc Ci w wszelkich pytaniach, które możesz mieć. Proszę wypełnij poniższy formularz, a my skontaktujemy się z Tobą tak szybko, jak to możliwe.",
+          "l_01": "Imię",
+          "lp_01": "Twoje pełne imię",
+          "l_02": "Email",
+          "lp_02": "Twój adres email",
+          "l_03": "Wiadomość",
+          "lp_03": "Twoja wiadomość",
+          "b_01": "Wyślij wiadomość"
+        }
+      }
+    }
+  },
   "tab_return": "Zwróć",
   "verify_email_text": "Wysłaliśmy kod na twój",
   "verify_email_text_2": "proszę to sprawdzić i wprowadzić kod",

@@ -184,6 +184,335 @@
       }
     }
   },
+  "driver_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Sürücü Veb & Mobil Tətbiqləri",
+        "subtitle": "Ətraflı əməliyyat təlimatı — sürücülər üçün düymədən düyməyə bələdçi."
+      },
+      "nav": {
+        "title": "Məzmun",
+        "module_label": "Modul"
+      },
+      "m1": {
+        "title": "Modul 1: Daxil Olma & Hesab Girişi",
+        "description": "GetTranzport həm yeni sürücü qeydiyyatı, həm də mövcud sürücü girişi üçün tək bir autentifikasiya axını istifadə edir. Eyni daxil olma/OTP ekranları hər biri üçün tətbiq olunur.",
+        "methods_title": "Daxil olma üsulları",
+        "methods": [
+          "Google Hesabı ilə Davam Et",
+          "E-poçt Ünvanı ilə Davam Et",
+          "Telefon Nömrəsi ilə Davam Et"
+        ],
+        "steps_title": "Addımlar",
+        "steps": [
+          "GetTranzport Sürücü Veb Tətbiqini və ya Mobil Tətbiqi açın",
+          "Bir daxil olma üsulunu seçin (Google, E-poçt və ya Telefon)",
+          "Tələb olunan məlumatları daxil edin",
+          "Daxil Olma Kodunu İstəyin düyməsini basın",
+          "Sizə göndərilən 6 rəqəmli OTP-ni daxil edin",
+          "Təsdiqlə düyməsini basın"
+        ],
+        "system_behavior": {
+          "title": "Sistem davranışı",
+          "items": [
+            "Əgər məlumat yeni isə → sürücü hesabı avtomatik yaradılır",
+            "Əgər məlumat artıq mövcuddursa → siz mövcud hesabınıza daxil olursunuz",
+            "Heç bir parol yaradılmır və saxlanılmır"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_2": {
+    "s": {
+      "m2": {
+        "title": "Modul 2: Sürücü Evi – Sorğular və Təkliflər",
+        "description": "Sürücü Evi tablar və gediş növü filtrleri ilə təşkil olunub: Gediş/Km, Gediş/Saat və Çatdırılma/Kg.",
+        "tabs_title": "Tablar",
+        "tabs": {
+          "new_requests": "Yeni Sorğular — Sizin coğrafi radiusunuza düşən bütün sərnişin gediş və ya çatdırılma sorğuları",
+          "my_offers": "Mənim Təkliflərim — Siz artıq qiymət təqdim etdiyiniz bütün gediş sorğuları; sərnişin seçimini gözləyir"
+        },
+        "actions_title": "Yeni Sorğular – sizin fəaliyyətləriniz",
+        "actions": [
+          "Sorğu detalları ilə tanış olun",
+          "Təklif Qiymətinə klikləyin",
+          "Tarif məbləğini daxil edin",
+          "Təklifi təqdim edin"
+        ],
+        "footer_note": "Təqdim etdikdən sonra, sorğu Yeni Sorğulardan Mənim Təkliflərimə keçir."
+      },
+      "m3": {
+        "title": "Modul 3: Gediş Həyat Döngüsü",
+        "scheduled": {
+          "title": "Planlaşdırılmış Gedişlər",
+          "items": [
+            "Sərnişin sürücünü seçir və ödənişi tamamlayır",
+            "Gediş Mənim Təkliflərimdən Planlaşdırılmış Gedişlərə keçir",
+            "Sürücü və sərnişin tətbiq içində zəng və söhbət (pulsuz) vasitəsilə əlaqə qurur"
+          ]
+        },
+        "confirmed": {
+          "title": "Təsdiqlənmiş Gedişlər",
+          "description": "Gediş ödəniş tamamlandıqdan dərhal sonra təsdiqlənir. Ödəniş üsulları: Stripe (kart) və ya PayPal (PayPal hesabına giriş)."
+        },
+        "in_progress": {
+          "title": "İcra Olunur",
+          "description": "Siz sərnişini sifariş olunan təyinat yerinə aparmağa başladığınızda, gedişin statusu İcra Olunur olaraq dəyişir."
+        },
+        "completed": {
+          "title": "Tamamlanmış Gedişlər",
+          "description": "Sərnişin sifariş olunan təyinat yerinə çatdıqda, ya da gediş planlaşdırılan tarix/saatdan əvvəl ləğv edildikdə, gediş Tamamlanmış Gedişlərə keçir. Tamamlanmış Gedişlər həm də qeyd və izləmə üçün xidmət edir."
+        }
+      },
+      "m4": {
+        "title": "Modul 4: Ünsiyyət",
+        "description": "Ünsiyyət yalnız sərnişin ödənişindən sonra başlayır.",
+        "methods": {
+          "call": "Tətbiq İçi Zəng — Tətbiq içində səsli zənglər",
+          "chat": "Tətbiq İçi Söhbət Mesencer — Tətbiq içində mətn mesajlaşması"
+        },
+        "rules": {
+          "title": "Qaydalar",
+          "items": [
+            "Ünsiyyət pulsuzdur",
+            "Şəxsi telefon nömrələri tələb olunmur və ya təşviq edilmir"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_3": {
+    "s": {
+      "m5": {
+        "title": "Modul 5: Qazanc və Ödənişlər",
+        "earnings": {
+          "title": "Qazanc",
+          "description": "Siz hər bir gediş üçün göstərilən tarif qiymətinin 70.01%-ni qazanırsınız. GetTranzport 29.99%-ni texniki xidmət və əməliyyat xərcləri üçün saxlayır."
+        },
+        "pending": {
+          "title": "Gözləyən Qazanc",
+          "description": "Toplanmış, lakin hələ ödənilməmiş qazanc. Onlar həftəlik ödəniş dövründə ödənilir."
+        },
+        "payout_methods": {
+          "title": "Ödəniş metodları",
+          "items": [
+            "PayPal Hesabı",
+            "Payoneer Hesabı"
+          ]
+        },
+        "history": {
+          "title": "Tarixçə",
+          "description": "Ödəniş tarixlərini, ödənilən məbləğləri və istifadə olunan ödəniş metodunu göstərir."
+        }
+      },
+      "m6": {
+        "title": "Modul 6: Nəqliyyat və Xidmət Konfiqurasiyası",
+        "vehicles": {
+          "title": "Nəqliyyat Vasitələri",
+          "description": "Sürücülər və daşıyıcılar bir neçə nəqliyyat vasitəsi qeydiyyatdan keçirə bilərlər. Tələb olunan nəqliyyat vasitəsi şəkilləri:",
+          "images": [
+            "Ön görünüş (nömrə görünür)",
+            "Arxa görünüş (nömrə görünür)",
+            "Sol tərəf görünüşü",
+            "Sağ tərəf görünüşü"
+          ],
+          "footer": "Bulanıq və ya qeyri-müəyyən şəkillər təsdiqlənməyəcək."
+        },
+        "capacity": {
+          "title": "Tutum ikonları",
+          "description": "Gerçək oturacaq və ya yük tutumunu təmsil edir. Yalnız reallığa uyğun tutumları seçin (məsələn, 4 sərnişinlik nəqliyyat vasitəsi Minibus və ya Avtobus kimi seçilə bilməz)."
+        },
+        "type_toggles": {
+          "title": "Nəqliyyat növü açarları",
+          "description": "Bunlar təqdim edə biləcəyiniz xidmət kateqoriyasını təmsil edir. Mövcud növlər:",
+          "list": "İqtisadi • Komfort • Premium VIP • Biznes • SUV • Miniven • Minibus • Avtobus • Çatdırılma",
+          "on": "Açıq → Bu nəqliyyat növü üçün tələbləri alırsınız.",
+          "off": "Bağlı → Bu nəqliyyat növü üçün heç bir tələblər yoxdur."
+        }
+      },
+      "m7": {
+        "title": "Modul 7: Sənədlər və Təsdiq",
+        "items": [
+          "Bütün tələb olunan sənədləri yükləyin; bulanıq və ya qeyri-müəyyən sənədlər qəbul edilmir.",
+          "Təsdiqlənmiş status sənədlərin GetTranzport dəstək komandası tərəfindən nəzərdən keçirildiyini və təsdiq edildiyini bildirir."
+        ]
+      },
+      "m8": {
+        "title": "Modul 8: Yükleme Sahəsi Mantiqi",
+        "description": "Seçilmiş yükleme ölkələri və vilayətlər/ştatlar sizin fəaliyyətinizin coğrafi radiusunu müəyyən edir.",
+        "example": "Məsələn: Əgər siz Kanada + Ontario seçsəniz, yalnız Ontarionun daxilində tələbləri alırsınız."
+      }
+    }
+  },
+  "driver_manual_part_4": {
+    "s": {
+      "m9": {
+        "title": "Modul 9: Bildirişlərin İdarə Edilməsi",
+        "description": "Bütün bildiriş açarlarını hər zaman AÇIQ saxlayın.",
+        "items": [
+          "AÇIQ → Siz real vaxtda gediş bildirişləri alırsınız",
+          "BAĞLI → Siz gediş tələblərini və yeniləmələri qaçıra bilərsiniz"
+        ]
+      },
+      "m10": {
+        "title": "Modul 10: Rəylər və Performans",
+        "items": {
+          "reviews": "Rəylər — Sərnişinlərin sürücülük davranışı və münasibəti haqqında geribildirim",
+          "ratings": "Reytinqlər — Ulduz reytinqlərindən hesablanır; onlar sizin görünürlüğünüzə, etibarınıza və gediş imkanlarınıza təsir edir"
+        }
+      },
+      "m11": {
+        "title": "Modul 11: Daşıyıcı / Donanma İdarəetməsi",
+        "items": {
+          "carrier": "Daşıyıcı — Bir neçə sürücünü idarə edən hüquqi şəxs və ya fərdi (tək sahibkar, tərəfdaşlıq və ya təsis olunmuş şirkət)",
+          "driver": "Sürücü — Təsdiqlənmiş nəqliyyat vasitəsi və sənədləri olan fərdi",
+          "drivers_under_me": "Mənim altımda olan sürücülər — Daşıyıcı və ya sürücü bir hesab altında digər sürücüləri idarə etdikdə tətbiq olunur"
+        }
+      },
+      "m12": {
+        "title": "Modul 12: Şəxsi Məlumatlar və Parametrlər",
+        "items": {
+          "profile": "Profilin saxlanması — Şəxsi və korporativ məlumatlar yenilənə bilər; bütün məlumatlar və sənədlər təhlükəsiz şəkildə şifrələnir",
+          "other": "Digər parametrlər — Çıxış, tətbiq versiyasının göstərilməsi"
+        }
+      },
+      "footer": {
+        "text": "Sürücü Bələdçisinin Sonu. Dəstək üçün, ziyarət edin",
+        "link_text": "GetTranzport Dəstəyi"
+      }
+    }
+  },
+  "faq": {
+    "faq_0": {
+      "s": {
+        "tag": "Tez-tez verilən suallar",
+        "t": "Tez-tez verilən suallar",
+        "tabs": [
+          {
+            "label": "Ümumi",
+            "key": "general",
+            "items": [
+              {
+                "t": "GetTranzport.com nədir?",
+                "d": "GetTranzport.com, peşəkar sürücülərin öz tariflərini müəyyən etdiyi və sərnişinlərin şəffaf bazarda ən yaxşı variantı dərhal seçdiyi qlobal uzun məsafəli sürücü icarə platformasıdır."
+              },
+              {
+                "t": "Platforma necə işləyir?",
+                "d": "Sürücülər müxtəlif tarif qiymətləri təqdim edir, sərnişinlər variantları müqayisə edir, ən yaxşı təklifi seçir və sürüşlərini təsdiqləyirlər - sürətli, ədalətli və şəffaf."
+              },
+              {
+                "t": "GetTranzport.com dünya miqyasında mövcuddurmu?",
+                "d": "Bəli. Platforma bütün şəhərlərdə və ölkələrdə fəaliyyət göstərir, bir neçə dili dəstəkləyir və bütün valyutaları qəbul edir."
+              },
+              {
+                "t": "Sürüşü necə sifariş edə bilərəm?",
+                "d": "Yerləşdirmə və təyinatınızı daxil edin, sürücü qiymət təqdimatlarını nəzərdən keçirin, ən yaxşı təklifi seçin və sifarişinizi təsdiqləyin."
+              },
+              {
+                "t": "Platforma hansı növ sürüşləri dəstəkləyir?",
+                "d": "Platforma uzun məsafəli, şəhərlərarası, əyalətlərarası və sərhəd keçidini ixtisaslaşdırır."
+              }
+            ]
+          },
+          {
+            "label": "Şəxsi",
+            "key": "personal",
+            "items": [
+              {
+                "t": "Seçdiyim sürücünü seçə bilərəmmi?",
+                "d": "Bəli. Siz bir neçə sürücünün qiymətlərini müqayisə edə və qiymət, rahatlıq, reytinq və ya mövcudluğa əsaslanaraq seçdiyiniz sürücünü seçə bilərsiniz."
+              },
+              {
+                "t": "Hansı şəxsi məlumatlar tələb olunur?",
+                "d": "Sadəcə adınız, yerləşdirmə nöqtəniz, təyinatınız və aktiv əlaqə məlumatlarınız kimi əsas məlumatlar."
+              },
+              {
+                "t": "Şəxsi məlumatlarım qorunurmu?",
+                "d": "Tamamilə. Bütün istifadəçi məlumatları şifrələnir və beynəlxalq məlumat qoruma standartlarına uyğun olaraq idarə olunur."
+              },
+              {
+                "t": "Sifariş edilmiş sürüşü ləğv edə bilərəmmi?",
+                "d": "Bəli. Ləğv etmələr rəsmi ləğv siyasətimizə əsasən icazə verilir, bu da vaxt və sürüş statusuna görə geri ödəmə qaydalarını izah edir."
+              },
+              {
+                "t": "Başqa biri üçün sifariş edə bilərəmmi?",
+                "d": "Bəli. Siz ailə üzvləri, dostlar və ya müştərilər üçün dəqiq məlumatlarını təqdim edərək uzun məsafəli sürüşlər sifariş edə bilərsiniz."
+              }
+            ]
+          },
+          {
+            "label": "Biznes",
+            "key": "business",
+            "items": [
+              {
+                "t": "GetTranzport.com korporativ və ya biznes səyahətini dəstəkləyirmi?",
+                "d": "Bəli. Şirkətlər işçilər, icraçılar və ya müştərilər üçün uzun məsafəli sürüşlər sifariş edə bilərlər, aydın əvvəlcədən qiymətləndirmə ilə."
+              },
+              {
+                "t": "Bizneslər gələcək sürüşləri planlaşdıra bilərmi?",
+                "d": "Bəli. Təşkilatlar uzun məsafəli səyahətləri, hava limanı transferlərini və ya təkrarlanan səyahət ehtiyaclarını əvvəlcədən planlaşdıra bilərlər."
+              },
+              {
+                "t": "Şəffaf qiymətlərin bizneslərə faydası nədir?",
+                "d": "Bizneslər bir anda bir neçə sürücü qiymətini müqayisə edə bilərlər ki, bu da onların səyahət büdcələrini daha effektiv idarə etməyə kömək edir."
+              },
+              {
+                "t": "Biznes hesabları üçün seçim varmı?",
+                "d": "Biznes portalı şirkətlərə sifarişləri idarə etməyə, sürüşləri izləməyə və bir neçə işçi üçün səyahət təşkil etməyə imkan verəcək."
+              },
+              {
+                "t": "Bizneslər faktura və ya qəbz alırmı?",
+                "d": "Bəli. Bütün tamamlanmış sürüşlər üçün rəqəmsal qəbzlər və fakturalar avtomatik olaraq yaradılır."
+              }
+            ]
+          },
+          {
+            "label": "Sürücülər və Qiymət Siyasəti",
+            "key": "drivers-pricing-policy",
+            "items": [
+              {
+                "t": "Sürücülər GetTranzport.com-da necə qeydiyyatdan keçirlər?",
+                "d": "Sürücülər tələb olunan sənədləri, nəqliyyat vasitəsi məlumatlarını, şəxsiyyəti və uzun məsafəli sürüşləri idarə etmək üçün uyğunluq sübutunu təqdim edərək qeydiyyatdan keçə bilərlər."
+              },
+              {
+                "t": "Tarif qiymətlərini kim müəyyən edir?",
+                "d": "Sürücülər öz sürüş qiymətlərini müəyyən edirlər. Bu, sərnişinlərin bir neçə sürücü tərəfindən təqdim olunan təkliflərdən seçməsini təmin edən özəl sektorda idarə olunan bir bazar yaradır."
+              },
+              {
+                "t": "Platforma qiymət ədalətini necə təmin edir?",
+                "d": "Sərnişinlər sifariş etmədən əvvəl bütün sürücü qiymətlərini dərhal görürlər, bu da açıq, rəqabətli və şəffaf qərar qəbul etməyə imkan verir."
+              },
+              {
+                "t": "Sürücülərin qoşulması üçün hansı sənədlər tələb olunur?",
+                "d": "Sürücülər təqdim etməlidirlər: Keçərli sürücü vəsiqəsi, Nəqliyyat vasitəsi sənədləri, Sığorta sübutu, Milli ID, Sürücü fotosu, Nəqliyyat vasitəsi fotosu, Əgər avtomobil sahibi sürücü ilə fərqlidirsə, icazə məktubu, Sahibin milli ID (əgər tətbiq olunursa)."
+              },
+              {
+                "t": "Sürücülər komissiya ödəyirmi?",
+                "d": "Bəli. Platforma əməliyyatlarını dəstəkləmək üçün tamamlanmış sürüş başına kiçik bir bazar xidmət haqqı tutulur."
+              },
+              {
+                "t": "Sürücülər sürüşləri ləğv edə bilərmi?",
+                "d": "Bəli, lakin yalnız avtomobil problemləri, təcili hallar, səhv sərnişin məlumatları və ya təhlükəsizlik narahatlıqları kimi etibarlı səbəblər üçün. Tez-tez ləğv etmələr cəzalarla nəticələnə bilər."
+              },
+              {
+                "t": "Sürücülər nə vaxt ödəniş alırlar?",
+                "d": "Ödənişlər təhlükəsiz şəkildə işlənir və sürücünün ölkəsinin ödəniş siyasətinə əsasən onun seçdiyi ödəniş metoduna köçürülür."
+              },
+              {
+                "t": "Qiymət dəyişikliklərinə icazə verilir?",
+                "d": "Sürücülər sərnişin təklifi seçmədən əvvəl istədikləri zaman tarif qiymətlərini tənzimləyə bilərlər. Bir dəfə qəbul edildikdə, qiymət son olur."
+              }
+            ]
+          }
+        ],
+        "footer": {
+          "t": "Daha çox köməyə ehtiyacınız var?",
+          "link": "bizimlə əlaqə saxlayın"
+        }
+      }
+    }
+  },
   "footer": {
     "s": {
       "0": {
@@ -542,6 +871,191 @@
       }
     }
   },
+  "passenger_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Sərnişin Veb & Mobil Tətbiqləri",
+        "subtitle": "Ətraflı əməliyyat təlimatı — sərnişinlər üçün düymədən düyməyə bələdçi."
+      },
+      "nav": {
+        "title": "Məzmun",
+        "module_label": "Modul"
+      },
+      "m1": {
+        "title": "Modul 1: Daxil Olma & Hesab Girişi",
+        "description": "GetTranzport həm yeni sərnişin qeydiyyatı, həm də mövcud sərnişin girişi üçün tək bir autentifikasiya axını istifadə edir. Eyni daxil olma/OTP ekranları hər biri üçün tətbiq olunur.",
+        "methods_title": "Daxil olma metodları",
+        "methods": [
+          "Google Hesabı ilə Davam Et",
+          "Email Ünvanı ilə Davam Et",
+          "Telefon Nömrəsi ilə Davam Et"
+        ],
+        "steps_title": "Addımlar",
+        "steps": [
+          "GetTranzport Veb Tətbiqini və ya Mobil Tətbiqi açın",
+          "Bir daxil olma metodunu seçin (Google, Email, və ya Telefon)",
+          "Tələb olunan məlumatları daxil edin",
+          "Daxil Olma Kodu İstəyin düyməsini basın",
+          "Sizə göndərilən 6-rəqəmli OTP-ni daxil edin",
+          "Təsdiqlə düyməsini basın"
+        ],
+        "system_behavior": {
+          "title": "Sistem davranışı",
+          "items": [
+            "Əgər məlumat yeni isə → sərnişin hesabı avtomatik yaradılır",
+            "Əgər məlumat artıq mövcuddursa → siz mövcud hesabınıza daxil olursunuz",
+            "Heç bir parol yaradılmır və saxlanılmır"
+          ]
+        }
+      },
+      "m2": {
+        "title": "Modul 2: Səyahət və ya Göndəriş Tələbi Yaradın",
+        "types_title": "Mövcud səyahət növləri",
+        "types": [
+          "Səyahət / Km (məsafəyə əsaslanan səyahətlər)",
+          "Səyahət / Hr (saatlıq səyahətlər)",
+          "Göndəriş / Kg (paket göndərişi)"
+        ],
+        "actions_title": "Sizin hərəkətləriniz",
+        "actions": [
+          "Səyahət növünü seçin (Səyahət/Km, Səyahət/Hr, və ya Göndəriş/Kg)",
+          "Yerləşdirmə yerini daxil edin",
+          "Tərk etmə yerini daxil edin",
+          "Yerləşdirmə tarixi və vaxtını seçin",
+          "Sərnişinlərin sayını və ya paket çəkisini seçin",
+          "Tələb olunan nəqliyyat vasitəsi növünü seçin (əgər varsa)",
+          "Səyahət və ya göndəriş tələbi göndərin"
+        ],
+        "next_steps": {
+          "title": "Növbəti nə baş verir",
+          "text": "Tələbiniz, yerdəyişmə sahəsi tələbinizlə uyğun olan sürücülərə, nəqliyyat vasitəsi növü tələblə uyğun olanlara və aktiv mövcudluğa yayılır."
+        }
+      }
+    }
+  },
+  "passenger_manual_part_2": {
+    "s": {
+      "m3": {
+        "title": "Module 3: Driver Offers & Selection",
+        "description": "After you submit a request, multiple drivers may submit fare offers. Each offer shows driver name, vehicle details, vehicle type, and the offered fare price.",
+        "actions_title": "Your actions",
+        "actions": [
+          "Review all driver offers carefully",
+          "Compare price, vehicle type, and driver profile",
+          "Select one preferred driver"
+        ],
+        "next_steps": {
+          "title": "What happens next",
+          "text": "The selected driver moves into Scheduled Ride. Other driver offers are automatically closed."
+        }
+      },
+      "m4": {
+        "title": "Module 4: Payment & Ride Confirmation",
+        "methods_title": "Payment methods",
+        "methods": [
+          "Stripe (card payment)",
+          "PayPal (PayPal account login)"
+        ],
+        "actions_title": "Your actions",
+        "actions": [
+          "Confirm selected driver",
+          "Proceed to payment",
+          "Complete payment using Stripe or PayPal"
+        ],
+        "after_payment": {
+          "title": "After payment",
+          "items": [
+            "Payment confirmation instantly confirms the ride and locks ride details",
+            "In-app call and chat are activated",
+            "Ride status becomes Confirmed immediately after successful payment"
+          ]
+        }
+      },
+      "m5": {
+        "title": "Module 5: Communication with Driver",
+        "channels_title": "Channels",
+        "channels": [
+          "In-app Call",
+          "In-app Chat Messenger"
+        ],
+        "rules_title": "Rules",
+        "rules": [
+          "Communication becomes available only after payment",
+          "All calls and chats are free of charge, secure, and logged for safety and support"
+        ],
+        "best_practice": {
+          "title": "Best practice",
+          "text": "Use chat for pickup confirmations; use call for urgent coordination."
+        }
+      },
+      "m6": {
+        "title": "Module 6: Ride Lifecycle (Passenger View)",
+        "items": {
+          "scheduled": {
+            "title": "Scheduled Ride",
+            "text": "Ride is booked and confirmed; awaiting pickup time."
+          },
+          "in_progress": {
+            "title": "In Progress",
+            "text": "Ride status changes to In Progress when the driver starts the trip. You can track ride progress."
+          },
+          "completed": {
+            "title": "Completed Ride",
+            "text": "Ride completes when you reach the booked destination. It moves to Completed Rides history."
+          },
+          "cancelled": {
+            "title": "Cancelled Ride",
+            "text": "Any ride cancelled before the scheduled time appears in Completed Rides for record purposes."
+          }
+        }
+      }
+    }
+  },
+  "passenger_manual_part_3": {
+    "s": {
+      "m7": {
+        "title": "Modul 7: Reytinq və Rəylər",
+        "p1": "Səyahət tamamlandıqdan sonra, sürücünü ulduz reytinqləri ilə qiymətləndirmək və əlavə yazılı rəy vermək üçün sizə təklif olunur.",
+        "p2": "Reytinqlər sürücünün performans balına təsir edir; sizin rəyiniz xidmət keyfiyyətini artırmağa kömək edir."
+      },
+      "m8": {
+        "title": "Modul 8: Ödənişlər və Qaimələr",
+        "description": "Tamamlanmış ödənişləri, səyahət qaimələrini və istifadə olunan ödəniş metodunu görə bilərsiniz.",
+        "receipts_title": "Qaimələrə daxildir",
+        "items": [
+          "Yığma və endirmə detalları",
+          "Ödənilən məbləğ",
+          "Tarix və vaxt",
+          "Ödəniş istinadı"
+        ]
+      },
+      "m9": {
+        "title": "Modul 9: Bildirişlər",
+        "description": "Bildiriş xəbərdarlıqları sürücü təklifləri, səyahət təsdiqi, sürücünün gəliş yeniləmələri və səyahət tamamlanma xəbərdarlıqlarını əhatə edir.",
+        "note": "Yeniləmələri qaçırmamaq üçün bildirişləri AÇIQ saxlayın."
+      },
+      "m10": {
+        "title": "Modul 10: Profil və Parametrlər",
+        "items": [
+          "Profil idarəetməsi — Şəxsi məlumatları və əlaqə detalları yeniləyin. Bütün sərnişin məlumatları təhlükəsiz şəkildə şifrələnir.",
+          "Digər seçimlər — Çıxış, tətbiq versiyasını göstər"
+        ]
+      },
+      "notes": {
+        "title": "Vacib Sərnişin Qeydləri",
+        "items": [
+          "Həmişə sürücü təkliflərini diqqətlə nəzərdən keçirin",
+          "Səyahətinizi təsdiqləmək üçün ödənişin tamamlandığından əmin olun",
+          "Təhlükəsizlik üçün tətbiq içi ünsiyyətdən istifadə edin",
+          "Hər səyahətdən sonra dürüst reytinqlər verin"
+        ]
+      },
+      "footer": {
+        "text": "Sərnişin Təlimatının Sonu. Dəstək üçün, ziyarət edin",
+        "link_text": "GetTranzport Dəstəyi"
+      }
+    }
+  },
   "resend_otp_code": "Kodu yenidən göndərin",
   "resend_otp_email": "Kod almadınız?",
   "ride_pick_up_am": "AM",
@@ -556,6 +1070,37 @@
   "sign_up_email_text": "Qeydiyyatdan keçməklə, bizimlə razılaşırsınız",
   "sign_up_email_text_2": "eləcə də",
   "sign_up_phone_label": "Telefon Nömrəsi",
+  "support": {
+    "support_0": {
+      "s": {
+        "tag": "müştəri dəstəyi",
+        "t": "Hər hansı bir sualınız varmı? Mesaj göndərin",
+        "cards": [
+          {
+            "t": "24/7 Canlı Çat",
+            "badge": "ONLAYN",
+            "d": "Müştəri xidmətləri ilə əlaqə saxlayın."
+          },
+          {
+            "t": "Zəng Cədvəli",
+            "d": "Həmişə mövcuddur (ofis saatları ərzində).",
+            "label": "Cədvəl"
+          }
+        ],
+        "form": {
+          "t": "Bizə Əlaqə Forması ilə Mesaj Göndərin",
+          "d": "Hər hansı bir sualınız varsa, sizə kömək etmək üçün buradayıq. Aşağıdakı formu doldurun və biz sizinlə mümkün qədər tez əlaqə saxlayacağıq.",
+          "l_01": "Ad",
+          "lp_01": "Tam adınız",
+          "l_02": "Email",
+          "lp_02": "Email ünvanınız",
+          "l_03": "Mesaj",
+          "lp_03": "Mesajınız",
+          "b_01": "Mesaj Göndər"
+        }
+      }
+    }
+  },
   "tab_return": "Qayıt",
   "verify_email_text": "Kodunuzu göndərdik",
   "verify_email_text_2": "zəhmət olmasa bunu yoxlayın və kodu daxil edin",

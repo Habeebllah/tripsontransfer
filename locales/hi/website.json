@@ -184,6 +184,335 @@
       }
     }
   },
+  "driver_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport ड्राइवर वेब और मोबाइल ऐप्स",
+        "subtitle": "विस्तृत परिचालन ट्यूटोरियल — ड्राइवरों के लिए बटन-दर-बटन गाइड।"
+      },
+      "nav": {
+        "title": "विषय-सूची",
+        "module_label": "मॉड्यूल"
+      },
+      "m1": {
+        "title": "मॉड्यूल 1: लॉगिन और खाता एक्सेस",
+        "description": "GetTranzport नए ड्राइवर साइन-अप और मौजूदा ड्राइवर लॉगिन दोनों के लिए एक ही प्रमाणीकरण प्रवाह का उपयोग करता है। प्रत्येक के लिए समान लॉगिन/OTP स्क्रीन लागू होती हैं।",
+        "methods_title": "लॉगिन विधियाँ",
+        "methods": [
+          "Google खाते से जारी रखें",
+          "ईमेल पते से जारी रखें",
+          "फ़ोन नंबर से जारी रखें"
+        ],
+        "steps_title": "चरण",
+        "steps": [
+          "GetTranzport ड्राइवर वेब ऐप या मोबाइल ऐप खोलें",
+          "एक लॉगिन विधि चुनें (Google, ईमेल, या फ़ोन)",
+          "आवश्यक क्रेडेंशियल दर्ज करें",
+          "लॉगिन कोड का अनुरोध करें पर क्लिक करें",
+          "आपको भेजा गया 6-अंकीय OTP दर्ज करें",
+          "सत्यापित करें पर क्लिक करें"
+        ],
+        "system_behavior": {
+          "title": "सिस्टम व्यवहार",
+          "आइटम": [
+            "यदि क्रेडेंशियल नया है → एक ड्राइवर खाता स्वचालित रूप से बनाया जाता है",
+            "यदि क्रेडेंशियल पहले से मौजूद है → आप मौजूदा खाते में लॉग इन हो जाते हैं",
+            "कोई पासवर्ड नहीं बनाया या संग्रहीत किया जाता है"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_2": {
+    "s": {
+      "m2": {
+        "title": "मॉड्यूल 2: ड्राइवर होम – अनुरोध और ऑफ़र",
+        "description": "ड्राइवर होम को टैब और राइड प्रकार फ़िल्टर द्वारा व्यवस्थित किया गया है: राइड/किमी, राइड/घंटा, और डिलीवरी/किग्रा.",
+        "tabs_title": "टैब",
+        "tabs": {
+          "new_requests": "नए अनुरोध — सभी यात्री राइड या डिलीवरी अनुरोध जिनके पिकअप स्थान आपके भौगोलिक दायरे में आते हैं",
+          "my_offers": "मेरे ऑफ़र — सभी राइड अनुरोध जिनके लिए आपने पहले ही किराया मूल्य जमा कर दिया है; यात्री चयन की प्रतीक्षा है"
+        },
+        "actions_title": "नए अनुरोध – आपकी कार्रवाइयाँ",
+        "actions": [
+          "अनुरोध विवरण की समीक्षा करें",
+          "ऑफ़र मूल्य पर क्लिक करें",
+          "किराया राशि दर्ज करें",
+          "ऑफ़र सबमिट करें"
+        ],
+        "footer_note": "सबमिट करने के बाद, अनुरोध नए अनुरोधों से मेरे ऑफ़र में चला जाता है।"
+      },
+      "m3": {
+        "शीर्षक": "मॉड्यूल 3: राइड लाइफसाइकिल",
+        "निर्धारित": {
+          "शीर्षक": "निर्धारित राइड",
+          "आइटम": [
+            "यात्री ड्राइवर का चयन करता है और भुगतान पूरा करता है",
+            "राइड 'मेरे ऑफ़र' से निर्धारित राइड में चली जाती है",
+            "ड्राइवर और यात्री इन-ऐप कॉल और चैट (मुफ़्त) के माध्यम से जुड़ जाते हैं"
+          ]
+        },
+        "पुष्टि": {
+          "शीर्षक": "पुष्टि की गई राइड",
+          "विवरण": "भुगतान के तुरंत बाद राइड की पुष्टि हो जाती है। भुगतान के तरीके: स्ट्राइप (कार्ड) या पेपाल (पेपाल खाता लॉगिन)।"
+        },
+        "प्रगति में": {
+          "शीर्षक": "प्रगति में",
+          "विवरण": "जब आप यात्री को बुक किए गए गंतव्य तक ले जाना शुरू करते हैं, तो राइड की स्थिति 'प्रगति में' में बदल जाती है।"
+        },
+        "पूर्ण": {
+          "शीर्षक": "पूर्ण की गई राइड",
+          "विवरण": "यात्री द्वारा बुक किए गए गंतव्य पर पहुंचने पर, या निर्धारित तिथि/समय से पहले राइड रद्द होने पर, राइड पूर्ण की गई राइड की श्रेणी में आ जाती है। पूर्ण की गई राइड रिकॉर्ड और ट्रैकिंग के रूप में भी काम करती हैं।"
+        }
+      },
+      "m4": {
+        "शीर्षक": "मॉड्यूल 4: संचार",
+        "विवरण": "यात्री के भुगतान के बाद ही संचार शुरू होता है।",
+        "विधियाँ": {
+          "कॉल": "इन-ऐप कॉल - ऐप के भीतर वॉइस कॉल",
+          "चैट": "इन-ऐप चैट मैसेंजर - ऐप के भीतर टेक्स्ट मैसेजिंग"
+        },
+        "नियम": {
+          "शीर्षक": "नियम",
+          "आइटम": [
+            "संचार निःशुल्क है",
+            "किसी भी व्यक्तिगत फ़ोन नंबर की आवश्यकता नहीं है और न ही इसे प्रोत्साहित किया जाता है"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_3": {
+    "s": {
+      "m5": {
+        "title": "मॉड्यूल 5: कमाई और भुगतान",
+        "earnings": {
+          "title": "कमाई",
+          "description": "आप प्रति सवारी निर्धारित किराए का 70.01% कमाते हैं। GetTranzport रखरखाव और परिचालन लागत के लिए 29.99% रखता है।"
+        },
+        "pending": {
+          "title": "लंबित कमाई",
+          "description": "वह कमाई जो जमा हो गई है लेकिन अभी तक भुगतान नहीं की गई है। इनका भुगतान साप्ताहिक भुगतान चक्र के दौरान किया जाता है।"
+        },
+        "payout_methods": {
+          "title": "भुगतान के तरीके",
+          "items": [
+            "PayPal खाता",
+            "Payoneer खाता"
+          ]
+        },
+        "history": {
+          "title": "इतिहास",
+          "description": "भुगतान की तारीखें, भुगतान की गई राशि और उपयोग की गई भुगतान विधि दिखाता है।"
+        }
+      },
+      "m6": {
+        "शीर्षक": "मॉड्यूल 6: वाहन और सेवा विन्यास",
+        "वाहन": {
+          "शीर्षक": "वाहन",
+          "विवरण": "चालक या वाहक एक से अधिक वाहन पंजीकृत कर सकते हैं। आवश्यक वाहन चित्र:",
+          "चित्र": [
+            "सामने का दृश्य (प्लेट दिखाई दे रही है)",
+            "पीछे का दृश्य (प्लेट दिखाई दे रही है)",
+            "बाएँ तरफ का दृश्य",
+            "दाएँ तरफ का दृश्य"
+          ],
+          "पादक": "धुंधली या अस्पष्ट छवियों का सत्यापन नहीं किया जाएगा।"
+        },
+        "क्षमता": {
+          "शीर्षक": "क्षमता आइकन",
+          "विवरण": "वास्तविक बैठने या भार क्षमता को दर्शाते हैं। केवल यथार्थवादी क्षमताएँ चुनें (उदाहरण के लिए, 4-यात्री वाहन को मिनीबस या बस के रूप में नहीं चुना जा सकता है)।"
+        },
+        "type_toggles": {
+          "title": "वाहन प्रकार टॉगल",
+          "description": "ये उन सेवा श्रेणियों को दर्शाते हैं जिन्हें आप प्रदान कर सकते हैं। उपलब्ध प्रकार:",
+          "list": "इकोनॉमी • कम्फर्ट • प्रीमियम वीआईपी • बिजनेस • एसयूवी • वैन • मिनीबस • बस • डिलीवरी",
+          "on": "टॉगल चालू करें → आपको उस वाहन प्रकार के लिए अनुरोध प्राप्त होंगे।",
+          "off": "टॉगल बंद करें → उस वाहन प्रकार के लिए कोई अनुरोध नहीं।"
+        }
+      },
+      "m7": {
+        "title": "मॉड्यूल 7: दस्तावेज़ और सत्यापन",
+        "items": [
+          "सभी आवश्यक दस्तावेज़ अपलोड करें; धुंधले या अस्पष्ट दस्तावेज़ स्वीकार नहीं किए जाते हैं।",
+          "सत्यापित स्थिति का अर्थ है कि दस्तावेज़ों की समीक्षा की गई है और GetTranzport सहायता टीम द्वारा अनुमोदित किया गया है।"
+        ]
+      },
+      "m8": {
+        "शीर्षक": "मॉड्यूल 8: पिकअप क्षेत्र तर्क",
+        "विवरण": "पसंदीदा पिकअप देश और प्रांत/राज्य आपके संचालन की भौगोलिक त्रिज्या निर्धारित करते हैं।",
+        "उदाहरण": "उदाहरण: यदि आप कनाडा + ओंटारियो का चयन करते हैं, तो आपको केवल ओंटारियो के भीतर ही अनुरोध प्राप्त होंगे।"
+      }
+    }
+  },
+  "driver_manual_part_4": {
+    "s": {
+      "m9": {
+        "title": "मॉड्यूल 9: सूचनाएं नियंत्रण",
+        "description": "सभी सूचना टॉगल को हर समय चालू रखें।",
+        "items": [
+          "चालू → आपको वास्तविक समय में सवारी संबंधी अलर्ट प्राप्त होंगे",
+          "बंद → आप सवारी अनुरोध और अपडेट चूक सकते हैं"
+        ]
+      },
+      "m10": {
+        "title": "मॉड्यूल 10: समीक्षाएं और प्रदर्शन",
+        "items": {
+          "reviews": "समीक्षाएं - ड्राइविंग व्यवहार और रवैये पर यात्रियों की प्रतिक्रिया",
+          "ratings": "रेटिंग - स्टार रेटिंग से गणना की जाती है; वे आपकी दृश्यता, विश्वास और सवारी के अवसरों को प्रभावित करती हैं"
+        }
+      },
+      "m11": {
+        "title": "मॉड्यूल 11: वाहक / बेड़ा प्रबंधन",
+        "items": {
+          "carrier": "वाहक - एकाधिक ड्राइवरों का प्रबंधन करने वाली कानूनी इकाई या व्यक्ति (एकल मालिक, साझेदारी या निगमित कंपनी)",
+          "driver": "ड्राइवर - अनुमोदित वाहन और सत्यापित दस्तावेजों वाला व्यक्ति",
+          "drivers_under_me": "मेरे अधीन ड्राइवर — यह तब लागू होता है जब कोई कैरियर या ड्राइवर एक खाते के तहत अन्य ड्राइवरों का प्रबंधन करता है"
+        }
+      },
+      "m12": {
+        "title": "मॉड्यूल 12: व्यक्तिगत जानकारी और सेटिंग्स",
+        "items": {
+          "profile": "प्रोफ़ाइल रखरखाव — व्यक्तिगत और कॉर्पोरेट जानकारी अपडेट की जा सकती है; सभी डेटा और दस्तावेज़ सुरक्षित रूप से एन्क्रिप्टेड हैं",
+          "other": "अन्य सेटिंग्स — लॉगआउट, ऐप संस्करण प्रदर्शन"
+        }
+      },
+      "footer": {
+        "text": "ड्राइवर मैनुअल का अंत। सहायता के लिए, यहां जाएं",
+        "link_text": "GetTranzport Support"
+      }
+    }
+  },
+  "faq": {
+    "faq_0": {
+      "s": {
+        "tag": "FAQs",
+        "t": "Frequently Asked Questions",
+        "tabs": [
+          {
+            "label": "General",
+            "key": "general",
+            "items": [
+              {
+                "t": "What is GetTranzport.com?",
+                "d": "GetTranzport.com is a global long-distance ride-hiring platform where professional drivers set their own fare prices, and passengers choose the best option instantly in a transparent marketplace."
+              },
+              {
+                "t": "How does the platform work?",
+                "d": "Drivers submit different fare prices, passengers compare options, select the best offer, and confirm their ride—quick, fair, and transparent."
+              },
+              {
+                "t": "Is GetTranzport.com available worldwide?",
+                "d": "Yes. The platform operates in all cities and countries, supports multiple languages, and accepts all currencies."
+              },
+              {
+                "t": "How do I book a ride?",
+                "d": "Enter your pickup and destination, review driver price submissions, choose the best offer, and confirm your booking."
+              },
+              {
+                "t": "What type of rides does the platform support?",
+                "d": "The platform specializes in long-distance, intercity, cross-state, and cross-border travel."
+              }
+            ]
+          },
+          {
+            "label": "Personal",
+            "key": "personal",
+            "items": [
+              {
+                "t": "Can I choose my preferred driver?",
+                "d": "Yes. You can compare multiple driver prices and select your preferred driver based on cost, comfort, rating, or availability."
+              },
+              {
+                "t": "What personal information is required?",
+                "d": "Only basic details such as your name, pickup point, destination, and active contact information."
+              },
+              {
+                "t": "Is my personal data protected?",
+                "d": "Absolutely. All user information is encrypted and handled according to international data-protection standards."
+              },
+              {
+                "t": "Can I cancel a booked ride?",
+                "d": "Yes. Cancellations are allowed based on our official cancellation policy, which explains refund rules depending on timing and ride status."
+              },
+              {
+                "t": "Can I make a booking for someone else?",
+                "d": "Yes. You can book long-distance rides for family members, friends, or clients by providing their accurate details."
+              }
+            ]
+          },
+          {
+            "label": "Business",
+            "key": "business",
+            "items": [
+              {
+                "t": "Does GetTranzport.com support corporate or business travel?",
+                "d": "Yes. Companies can book long-distance rides for employees, executives, or clients with clear upfront pricing."
+              },
+              {
+                "t": "Can businesses schedule future rides?",
+                "d": "Yes. Organizations can pre-schedule long-distance trips, airport transfers, or recurring travel needs."
+              },
+              {
+                "t": "How does transparent pricing benefit businesses?",
+                "d": "Businesses can compare multiple driver rates instantly, which helps them manage travel budgets more effectively."
+              },
+              {
+                "t": "Is there an option for business accounts?",
+                "d": "A business portal will allow companies to manage bookings, track rides, and organize travel for multiple staff members."
+              },
+              {
+                "t": "Do businesses get invoices or receipts?",
+                "d": "Yes. Digital receipts and invoices are automatically generated for all completed rides."
+              }
+            ]
+          },
+          {
+            "label": "Drivers & Pricing Policy",
+            "key": "drivers-pricing-policy",
+            "items": [
+              {
+                "t": "How do drivers sign up on GetTranzport.com?",
+                "d": "Drivers can register by submitting required documents, vehicle information, identification, and proof of eligibility to operate long-distance rides."
+              },
+              {
+                "t": "Who sets the fare prices?",
+                "d": "Drivers set their own ride prices. This creates a private-sector-driven marketplace where passengers choose from multiple driver-submitted offers."
+              },
+              {
+                "t": "How does the platform ensure pricing fairness?",
+                "d": "Passengers see all driver prices instantly before booking, ensuring openness, competition, and transparent decision-making."
+              },
+              {
+                "t": "What documents do drivers need to join?",
+                "d": "Drivers must provide: Valid driver’s license, Vehicle papers, Proof of insurance, National ID, Driver photo, Vehicle photo, Authorization letter if the car owner is different from the driver, Owner’s national ID (if applicable)."
+              },
+              {
+                "t": "Do drivers pay commissions?",
+                "d": "Yes. A small marketplace service fee is deducted per completed ride to support platform operations."
+              },
+              {
+                "t": "Can drivers cancel rides?",
+                "d": "Yes, but only for valid reasons such as vehicle issues, emergencies, incorrect passenger details, or safety concerns. Frequent cancellations may attract penalties."
+              },
+              {
+                "t": "How quickly do drivers get paid?",
+                "d": "Payments are processed securely and transferred to the driver’s preferred payout method based on their country’s payout policy."
+              },
+              {
+                "t": "Are pricing changes allowed?",
+                "d": "Drivers can adjust their fare prices anytime before the passenger selects an offer. Once accepted, the price becomes final."
+              }
+            ]
+          }
+        ],
+        "footer": {
+          "t": "Need more help?",
+          "link": "contact us"
+        }
+      }
+    }
+  },
   "footer": {
     "s": {
       "0": {
@@ -542,6 +871,191 @@
       }
     }
   },
+  "passenger_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Passenger Web & Mobile Apps",
+        "subtitle": "विस्तृत परिचालन ट्यूटोरियल — यात्रियों के लिए बटन-दर-बटन गाइड।"
+      },
+      "nav": {
+        "title": "विषय-सूची",
+        "module_label": "मॉड्यूल"
+      },
+      "m1": {
+        "title": "मॉड्यूल 1: लॉगिन और खाता एक्सेस",
+        "description": "GetTranzport नए यात्री साइन-अप और मौजूदा यात्री लॉगिन दोनों के लिए एक ही प्रमाणीकरण प्रवाह का उपयोग करता है। प्रत्येक के लिए समान लॉगिन/OTP स्क्रीन लागू होती हैं।",
+        "methods_title": "लॉगिन विधियाँ",
+        "methods": [
+          "Google खाते से जारी रखें",
+          "ईमेल पते से जारी रखें",
+          "फ़ोन नंबर से जारी रखें"
+        ],
+        "steps_title": "चरण",
+        "steps": [
+          "GetTranzport वेब ऐप या मोबाइल ऐप खोलें",
+          "एक लॉगिन विधि चुनें (Google, ईमेल, या फ़ोन)",
+          "आवश्यक क्रेडेंशियल दर्ज करें",
+          "लॉगिन कोड का अनुरोध करें पर क्लिक करें",
+          "आपको भेजा गया 6-अंकीय OTP दर्ज करें",
+          "सत्यापित करें पर क्लिक करें"
+        ],
+        "system_behavior": {
+          "title": "सिस्टम व्यवहार",
+          "आइटम": [
+            "यदि क्रेडेंशियल नया है → एक यात्री खाता स्वचालित रूप से बनाया जाता है",
+            "यदि क्रेडेंशियल पहले से मौजूद है → आप मौजूदा खाते में लॉग इन हो जाते हैं",
+            "कोई पासवर्ड नहीं बनाया या संग्रहीत किया जाता है"
+          ]
+        }
+      },
+      "m2": {
+        "शीर्षक": "मॉड्यूल 2: सवारी या डिलीवरी अनुरोध बनाएँ",
+        "प्रकार_शीर्षक": "उपलब्ध सवारी प्रकार",
+        "प्रकार": [
+          "सवारी / किमी (दूरी-आधारित सवारी)",
+          "सवारी / घंटा (घंटेवार सवारी)",
+          "डिलीवरी / कि.ग्रा. (पार्सल डिलीवरी)"
+        ],
+        "क्रिया_शीर्षक": "आपकी क्रियाएँ",
+        "क्रियाएँ": [
+          "सवारी प्रकार चुनें (सवारी/कि.ग्रा., सवारी/घंटा, या डिलीवरी/कि.ग्रा.)",
+          "पिकअप स्थान दर्ज करें",
+          "ड्रॉप-ऑफ स्थान दर्ज करें",
+          "पिकअप तिथि और समय चुनें",
+          "यात्रियों की संख्या या पार्सल का वजन चुनें",
+          "पसंदीदा वाहन प्रकार चुनें (यदि लागू हो)",
+          "सवारी जमा करें या डिलीवरी अनुरोध"
+        ],
+        "अगले चरण": {
+          "शीर्षक": "आगे क्या होगा",
+          "पाठ": "आपका अनुरोध उन ड्राइवरों को प्रसारित किया जाता है जिनका पिकअप क्षेत्र अनुरोध स्थान से मेल खाता है, वाहन का प्रकार अनुरोध से मेल खाता है, और उपलब्धता सक्रिय है।"
+        }
+      }
+    }
+  },
+  "passenger_manual_part_2": {
+    "s": {
+      "m3": {
+        "title": "Module 3: Driver Offers & Selection",
+        "description": "After you submit a request, multiple drivers may submit fare offers. Each offer shows driver name, vehicle details, vehicle type, and the offered fare price.",
+        "actions_title": "Your actions",
+        "actions": [
+          "Review all driver offers carefully",
+          "Compare price, vehicle type, and driver profile",
+          "Select one preferred driver"
+        ],
+        "next_steps": {
+          "title": "What happens next",
+          "text": "The selected driver moves into Scheduled Ride. Other driver offers are automatically closed."
+        }
+      },
+      "m4": {
+        "title": "Module 4: Payment & Ride Confirmation",
+        "methods_title": "Payment methods",
+        "methods": [
+          "Stripe (card payment)",
+          "PayPal (PayPal account login)"
+        ],
+        "actions_title": "Your actions",
+        "actions": [
+          "Confirm selected driver",
+          "Proceed to payment",
+          "Complete payment using Stripe or PayPal"
+        ],
+        "after_payment": {
+          "title": "After payment",
+          "items": [
+            "Payment confirmation instantly confirms the ride and locks ride details",
+            "In-app call and chat are activated",
+            "Ride status becomes Confirmed immediately after successful payment"
+          ]
+        }
+      },
+      "m5": {
+        "title": "Module 5: Communication with Driver",
+        "channels_title": "Channels",
+        "channels": [
+          "In-app Call",
+          "In-app Chat Messenger"
+        ],
+        "rules_title": "Rules",
+        "rules": [
+          "Communication becomes available only after payment",
+          "All calls and chats are free of charge, secure, and logged for safety and support"
+        ],
+        "best_practice": {
+          "title": "Best practice",
+          "text": "Use chat for pickup confirmations; use call for urgent coordination."
+        }
+      },
+      "m6": {
+        "title": "Module 6: Ride Lifecycle (Passenger View)",
+        "items": {
+          "scheduled": {
+            "title": "Scheduled Ride",
+            "text": "Ride is booked and confirmed; awaiting pickup time."
+          },
+          "in_progress": {
+            "title": "In Progress",
+            "text": "Ride status changes to In Progress when the driver starts the trip. You can track ride progress."
+          },
+          "completed": {
+            "title": "Completed Ride",
+            "text": "Ride completes when you reach the booked destination. It moves to Completed Rides history."
+          },
+          "cancelled": {
+            "title": "Cancelled Ride",
+            "text": "Any ride cancelled before the scheduled time appears in Completed Rides for record purposes."
+          }
+        }
+      }
+    }
+  },
+  "passenger_manual_part_3": {
+    "s": {
+      "m7": {
+        "title": "मॉड्यूल 7: रेटिंग और समीक्षाएँ",
+        "p1": "राइड पूरी होने के बाद, आपको स्टार रेटिंग का उपयोग करके ड्राइवर को रेट करने और वैकल्पिक लिखित प्रतिक्रिया छोड़ने के लिए कहा जाता है।",
+        "p2": "रेटिंग ड्राइवर के प्रदर्शन स्कोर को प्रभावित करती है; आपकी प्रतिक्रिया सेवा की गुणवत्ता में सुधार करने में मदद करती है।"
+      },
+      "m8": {
+        "शीर्षक": "मॉड्यूल 8: भुगतान और रसीदें",
+        "विवरण": "आप पूर्ण किए गए भुगतान, राइड रसीदें और उपयोग की गई भुगतान विधि देख सकते हैं।",
+        "रसीदों का शीर्षक": "रसीदों में शामिल हैं",
+        "आइटम": [
+          "पिकअप और ड्रॉप-ऑफ विवरण",
+          "भुगतान किया गया किराया",
+          "दिनांक और समय",
+          "भुगतान संदर्भ"
+        ]
+      },
+      "m9": {
+        "शीर्षक": "मॉड्यूल 9: सूचनाएं",
+        "विवरण": "सूचना अलर्ट में ड्राइवर द्वारा प्राप्त ऑफ़र, राइड की पुष्टि, ड्राइवर के आगमन की जानकारी और राइड पूर्ण होने की जानकारी शामिल है।",
+        "नोट": "अपडेट छूटने से बचने के लिए सूचनाएं चालू रखें।"
+      },
+      "m10": {
+        "शीर्षक": "मॉड्यूल 10: प्रोफ़ाइल और सेटिंग्स",
+        "आइटम": [
+          "प्रोफ़ाइल प्रबंधन — व्यक्तिगत जानकारी और संपर्क विवरण अपडेट करें। सभी यात्री डेटा सुरक्षित रूप से एन्क्रिप्टेड है।",
+          "अन्य विकल्प — लॉगआउट, ऐप संस्करण प्रदर्शन"
+        ]
+      },
+      "नोट्स": {
+        "शीर्षक": "महत्वपूर्ण यात्री नोट्स",
+        "आइटम": [
+          "चयन करने से पहले हमेशा ड्राइवर के ऑफ़र की सावधानीपूर्वक समीक्षा करें",
+          "अपनी सवारी की पुष्टि करने के लिए सुनिश्चित करें कि भुगतान पूरा हो गया है",
+          "सुरक्षा के लिए इन-ऐप संचार का उपयोग करें",
+          "प्रत्येक सवारी के बाद ईमानदार रेटिंग दें"
+        ]
+      },
+      "फुटर": {
+        "पाठ": "यात्री मैनुअल का अंत। सहायता के लिए, यहां जाएं",
+        "लिंक_पाठ": "GetTranzport सहायता"
+      }
+    }
+  },
   "resend_otp_code": "कोड पुनः भेजें",
   "resend_otp_email": "कोड नहीं मिला?",
   "ride_pick_up_am": "पूर्वाह्न",
@@ -556,6 +1070,37 @@
   "sign_up_email_text": "पंजीकरण करके, आप हमारी शर्तों से सहमत होते हैं।",
   "sign_up_email_text_2": "इसके साथ ही",
   "sign_up_phone_label": "फ़ोन नंबर",
+  "support": {
+    "support_0": {
+      "s": {
+        "tag": "customer support",
+        "t": "Have any question? drop a message",
+        "cards": [
+          {
+            "t": "24/7 Live Chat",
+            "badge": "ONLINE",
+            "d": "Contact with customer services."
+          },
+          {
+            "t": "Schedule a Call",
+            "d": "Available always (office hours only).",
+            "label": "Schedule"
+          }
+        ],
+        "form": {
+          "t": "Message Us Through Contact Form",
+          "d": "We are here to help you with any questions you may have. Please fill out the form below and we will get back to you as soon as possible.",
+          "l_01": "Name",
+          "lp_01": "Your full name",
+          "l_02": "Email",
+          "lp_02": "Your email address",
+          "l_03": "Message",
+          "lp_03": "Your message",
+          "b_01": "Send Message"
+        }
+      }
+    }
+  },
   "tab_return": "वापस करना",
   "verify_email_text": "हमने कोड आपको भेज दिया है।",
   "verify_email_text_2": "कृपया इसे जांचें और कोड दर्ज करें।",

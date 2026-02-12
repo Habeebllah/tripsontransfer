@@ -184,6 +184,335 @@
       }
     }
   },
+  "driver_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Driver Web & Mobile Apps",
+        "subtitle": "Detailed operational tutorial — button-to-button guide for drivers."
+      },
+      "nav": {
+        "title": "Contents",
+        "module_label": "Module"
+      },
+      "m1": {
+        "title": "Module 1: Login & Account Access",
+        "description": "GetTranzport uses a single authentication flow for both new driver sign-up and existing driver login. The same login/OTP screens apply to each.",
+        "methods_title": "Login methods",
+        "methods": [
+          "Continue with Google Account",
+          "Continue with Email Address",
+          "Continue with Phone Number"
+        ],
+        "steps_title": "Steps",
+        "steps": [
+          "Open the GetTranzport Driver Web App or Mobile App",
+          "Select one login method (Google, Email, or Phone)",
+          "Enter the required credential",
+          "Click Request Login Code",
+          "Enter the 6-digit OTP sent to you",
+          "Click Verify"
+        ],
+        "system_behavior": {
+          "title": "System behaviour",
+          "items": [
+            "If the credential is new → a driver account is automatically created",
+            "If the credential already exists → you are logged into the existing account",
+            "No password is created or stored"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_2": {
+    "s": {
+      "m2": {
+        "title": "Module 2: Driver Home – Requests & Offers",
+        "description": "Driver Home is organised by tabs and ride type filters: Ride/Km, Ride/Hr, and Delivery/Kg.",
+        "tabs_title": "Tabs",
+        "tabs": {
+          "new_requests": "New Requests — All passenger ride or delivery requests whose pickup locations fall within your geographical radius",
+          "my_offers": "My Offers — All ride requests where you have already submitted a fare price; awaiting passenger selection"
+        },
+        "actions_title": "New Requests – your actions",
+        "actions": [
+          "Review request details",
+          "Click Offer Price",
+          "Enter fare amount",
+          "Submit offer"
+        ],
+        "footer_note": "After you submit, the request moves from New Requests to My Offers."
+      },
+      "m3": {
+        "title": "Module 3: Ride Lifecycle",
+        "scheduled": {
+          "title": "Scheduled Rides",
+          "items": [
+            "Passenger selects a driver and completes payment",
+            "Ride moves from My Offers to Scheduled Rides",
+            "Driver and passenger are connected via in-app call and chat (free)"
+          ]
+        },
+        "confirmed": {
+          "title": "Confirmed Rides",
+          "description": "Ride is confirmed immediately after payment. Payment methods: Stripe (card) or PayPal (PayPal account login)."
+        },
+        "in_progress": {
+          "title": "In Progress",
+          "description": "When you start driving the passenger to the booked destination, the ride status changes to In Progress."
+        },
+        "completed": {
+          "title": "Completed Rides",
+          "description": "A ride moves to Completed Rides when the passenger reaches the booked destination, or when the ride is cancelled before the scheduled date/time. Completed Rides also serve as record and tracing."
+        }
+      },
+      "m4": {
+        "title": "Module 4: Communication",
+        "description": "Communication begins only after passenger payment.",
+        "methods": {
+          "call": "In-app Call — Voice calls within the app",
+          "chat": "In-app Chat Messenger — Text messaging within the app"
+        },
+        "rules": {
+          "title": "Rules",
+          "items": [
+            "Communication is free of charge",
+            "No personal phone numbers are required or encouraged"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_3": {
+    "s": {
+      "m5": {
+        "title": "Module 5: Earnings & Payouts",
+        "earnings": {
+          "title": "Earnings",
+          "description": "You earn 70.01% of the stated fare price per ride. GetTranzport retains 29.99% for maintenance and operational costs."
+        },
+        "pending": {
+          "title": "Pending Earnings",
+          "description": "Earnings that have accumulated but not yet been paid. They are paid during the weekly payout cycle."
+        },
+        "payout_methods": {
+          "title": "Payout methods",
+          "items": [
+            "PayPal Account",
+            "Payoneer Account"
+          ]
+        },
+        "history": {
+          "title": "History",
+          "description": "Shows payout dates, amounts paid, and the payment method used."
+        }
+      },
+      "m6": {
+        "title": "Module 6: Vehicle & Service Configuration",
+        "vehicles": {
+          "title": "Vehicles",
+          "description": "Drivers or carriers may register more than one vehicle. Required vehicle images:",
+          "images": [
+            "Front view (plate visible)",
+            "Back view (plate visible)",
+            "Left-side view",
+            "Right-side view"
+          ],
+          "footer": "Blurred or unclear images will not be verified."
+        },
+        "capacity": {
+          "title": "Capacity icons",
+          "description": "Represent actual seating or load capacity. Select only realistic capacities (e.g. a 4-passenger vehicle cannot be selected as Minibus or Bus)."
+        },
+        "type_toggles": {
+          "title": "Vehicle type toggles",
+          "description": "These represent the service category you can offer. Available types:",
+          "list": "Economy • Comfort • Premium VIP • Business • SUV • Van • Minibus • Bus • Delivery",
+          "on": "Toggle ON → You receive requests for that vehicle type.",
+          "off": "Toggle OFF → No requests for that vehicle type."
+        }
+      },
+      "m7": {
+        "title": "Module 7: Documents & Verification",
+        "items": [
+          "Upload all required documents; no blurred or unclear documents are accepted.",
+          "Verified status means documents have been reviewed and approved by the GetTranzport support team."
+        ]
+      },
+      "m8": {
+        "title": "Module 8: Pickup Area Logic",
+        "description": "Preferred pickup countries and provinces/states determine the geographical radius of your operation.",
+        "example": "Example: If you select Canada + Ontario, you receive requests only within Ontario."
+      }
+    }
+  },
+  "driver_manual_part_4": {
+    "s": {
+      "m9": {
+        "title": "Module 9: Notifications Control",
+        "description": "Keep all notification toggles ON at all times.",
+        "items": [
+          "ON → You receive real-time ride alerts",
+          "OFF → You may miss ride requests and updates"
+        ]
+      },
+      "m10": {
+        "title": "Module 10: Reviews & Performance",
+        "items": {
+          "reviews": "Reviews — Passenger feedback on driving behaviour and attitude",
+          "ratings": "Ratings — Calculated from star ratings; they affect your visibility, trust, and ride opportunities"
+        }
+      },
+      "m11": {
+        "title": "Module 11: Carrier / Fleet Management",
+        "items": {
+          "carrier": "Carrier — Legal entity or individual managing multiple drivers (sole proprietor, partnership, or incorporated company)",
+          "driver": "Driver — Individual with approved vehicle and verified documents",
+          "drivers_under_me": "Drivers under me — Applies when a carrier or driver manages other drivers under one account"
+        }
+      },
+      "m12": {
+        "title": "Module 12: Personal Info & Settings",
+        "items": {
+          "profile": "Profile maintenance — Personal and corporate information can be updated; all data and documents are securely encrypted",
+          "other": "Other settings — Logout, app version display"
+        }
+      },
+      "footer": {
+        "text": "End of Driver Manual. For support, visit",
+        "link_text": "GetTranzport Support"
+      }
+    }
+  },
+  "faq": {
+    "faq_0": {
+      "s": {
+        "tag": "FAQs",
+        "t": "Frequently Asked Questions",
+        "tabs": [
+          {
+            "label": "General",
+            "key": "general",
+            "items": [
+              {
+                "t": "What is GetTranzport.com?",
+                "d": "GetTranzport.com is a global long-distance ride-hiring platform where professional drivers set their own fare prices, and passengers choose the best option instantly in a transparent marketplace."
+              },
+              {
+                "t": "How does the platform work?",
+                "d": "Drivers submit different fare prices, passengers compare options, select the best offer, and confirm their ride—quick, fair, and transparent."
+              },
+              {
+                "t": "Is GetTranzport.com available worldwide?",
+                "d": "Yes. The platform operates in all cities and countries, supports multiple languages, and accepts all currencies."
+              },
+              {
+                "t": "How do I book a ride?",
+                "d": "Enter your pickup and destination, review driver price submissions, choose the best offer, and confirm your booking."
+              },
+              {
+                "t": "What type of rides does the platform support?",
+                "d": "The platform specializes in long-distance, intercity, cross-state, and cross-border travel."
+              }
+            ]
+          },
+          {
+            "label": "Personal",
+            "key": "personal",
+            "items": [
+              {
+                "t": "Can I choose my preferred driver?",
+                "d": "Yes. You can compare multiple driver prices and select your preferred driver based on cost, comfort, rating, or availability."
+              },
+              {
+                "t": "What personal information is required?",
+                "d": "Only basic details such as your name, pickup point, destination, and active contact information."
+              },
+              {
+                "t": "Is my personal data protected?",
+                "d": "Absolutely. All user information is encrypted and handled according to international data-protection standards."
+              },
+              {
+                "t": "Can I cancel a booked ride?",
+                "d": "Yes. Cancellations are allowed based on our official cancellation policy, which explains refund rules depending on timing and ride status."
+              },
+              {
+                "t": "Can I make a booking for someone else?",
+                "d": "Yes. You can book long-distance rides for family members, friends, or clients by providing their accurate details."
+              }
+            ]
+          },
+          {
+            "label": "Business",
+            "key": "business",
+            "items": [
+              {
+                "t": "Does GetTranzport.com support corporate or business travel?",
+                "d": "Yes. Companies can book long-distance rides for employees, executives, or clients with clear upfront pricing."
+              },
+              {
+                "t": "Can businesses schedule future rides?",
+                "d": "Yes. Organizations can pre-schedule long-distance trips, airport transfers, or recurring travel needs."
+              },
+              {
+                "t": "How does transparent pricing benefit businesses?",
+                "d": "Businesses can compare multiple driver rates instantly, which helps them manage travel budgets more effectively."
+              },
+              {
+                "t": "Is there an option for business accounts?",
+                "d": "A business portal will allow companies to manage bookings, track rides, and organize travel for multiple staff members."
+              },
+              {
+                "t": "Do businesses get invoices or receipts?",
+                "d": "Yes. Digital receipts and invoices are automatically generated for all completed rides."
+              }
+            ]
+          },
+          {
+            "label": "Drivers & Pricing Policy",
+            "key": "drivers-pricing-policy",
+            "items": [
+              {
+                "t": "How do drivers sign up on GetTranzport.com?",
+                "d": "Drivers can register by submitting required documents, vehicle information, identification, and proof of eligibility to operate long-distance rides."
+              },
+              {
+                "t": "Who sets the fare prices?",
+                "d": "Drivers set their own ride prices. This creates a private-sector-driven marketplace where passengers choose from multiple driver-submitted offers."
+              },
+              {
+                "t": "How does the platform ensure pricing fairness?",
+                "d": "Passengers see all driver prices instantly before booking, ensuring openness, competition, and transparent decision-making."
+              },
+              {
+                "t": "What documents do drivers need to join?",
+                "d": "Drivers must provide: Valid driver’s license, Vehicle papers, Proof of insurance, National ID, Driver photo, Vehicle photo, Authorization letter if the car owner is different from the driver, Owner’s national ID (if applicable)."
+              },
+              {
+                "t": "Do drivers pay commissions?",
+                "d": "Yes. A small marketplace service fee is deducted per completed ride to support platform operations."
+              },
+              {
+                "t": "Can drivers cancel rides?",
+                "d": "Yes, but only for valid reasons such as vehicle issues, emergencies, incorrect passenger details, or safety concerns. Frequent cancellations may attract penalties."
+              },
+              {
+                "t": "How quickly do drivers get paid?",
+                "d": "Payments are processed securely and transferred to the driver’s preferred payout method based on their country’s payout policy."
+              },
+              {
+                "t": "Are pricing changes allowed?",
+                "d": "Drivers can adjust their fare prices anytime before the passenger selects an offer. Once accepted, the price becomes final."
+              }
+            ]
+          }
+        ],
+        "footer": {
+          "t": "Need more help?",
+          "link": "contact us"
+        }
+      }
+    }
+  },
   "footer": {
     "s": {
       "0": {
@@ -542,6 +871,191 @@
       }
     }
   },
+  "passenger_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Passenger Web & Mobile Apps",
+        "subtitle": "Detailed operational tutorial — button-to-button guide for passengers."
+      },
+      "nav": {
+        "title": "Contents",
+        "module_label": "Module"
+      },
+      "m1": {
+        "title": "Module 1: Login & Account Access",
+        "description": "GetTranzport uses a single authentication flow for both new passenger sign-up and existing passenger login. The same login/OTP screens apply to each.",
+        "methods_title": "Login methods",
+        "methods": [
+          "Continue with Google Account",
+          "Continue with Email Address",
+          "Continue with Phone Number"
+        ],
+        "steps_title": "Steps",
+        "steps": [
+          "Open the GetTranzport Web App or Mobile App",
+          "Select one login method (Google, Email, or Phone)",
+          "Enter the required credential",
+          "Click Request Login Code",
+          "Enter the 6-digit OTP sent to you",
+          "Click Verify"
+        ],
+        "system_behavior": {
+          "title": "System behaviour",
+          "items": [
+            "If the credential is new → a passenger account is automatically created",
+            "If the credential already exists → you are logged into the existing account",
+            "No password is created or stored"
+          ]
+        }
+      },
+      "m2": {
+        "title": "Module 2: Create a Ride or Delivery Request",
+        "types_title": "Ride types available",
+        "types": [
+          "Ride / Km (distance-based rides)",
+          "Ride / Hr (hourly rides)",
+          "Delivery / Kg (parcel delivery)"
+        ],
+        "actions_title": "Your actions",
+        "actions": [
+          "Select ride type (Ride/Km, Ride/Hr, or Delivery/Kg)",
+          "Enter pickup location",
+          "Enter drop-off location",
+          "Select pickup date and time",
+          "Select number of passengers or parcel weight",
+          "Select preferred vehicle type (if applicable)",
+          "Submit ride or delivery request"
+        ],
+        "next_steps": {
+          "title": "What happens next",
+          "text": "Your request is broadcast to drivers whose pickup area matches the request location, vehicle type matches the request, and availability is active."
+        }
+      }
+    }
+  },
+  "passenger_manual_part_2": {
+    "s": {
+      "m3": {
+        "title": "Module 3: Driver Offers & Selection",
+        "description": "After you submit a request, multiple drivers may submit fare offers. Each offer shows driver name, vehicle details, vehicle type, and the offered fare price.",
+        "actions_title": "Your actions",
+        "actions": [
+          "Review all driver offers carefully",
+          "Compare price, vehicle type, and driver profile",
+          "Select one preferred driver"
+        ],
+        "next_steps": {
+          "title": "What happens next",
+          "text": "The selected driver moves into Scheduled Ride. Other driver offers are automatically closed."
+        }
+      },
+      "m4": {
+        "title": "Module 4: Payment & Ride Confirmation",
+        "methods_title": "Payment methods",
+        "methods": [
+          "Stripe (card payment)",
+          "PayPal (PayPal account login)"
+        ],
+        "actions_title": "Your actions",
+        "actions": [
+          "Confirm selected driver",
+          "Proceed to payment",
+          "Complete payment using Stripe or PayPal"
+        ],
+        "after_payment": {
+          "title": "After payment",
+          "items": [
+            "Payment confirmation instantly confirms the ride and locks ride details",
+            "In-app call and chat are activated",
+            "Ride status becomes Confirmed immediately after successful payment"
+          ]
+        }
+      },
+      "m5": {
+        "title": "Module 5: Communication with Driver",
+        "channels_title": "Channels",
+        "channels": [
+          "In-app Call",
+          "In-app Chat Messenger"
+        ],
+        "rules_title": "Rules",
+        "rules": [
+          "Communication becomes available only after payment",
+          "All calls and chats are free of charge, secure, and logged for safety and support"
+        ],
+        "best_practice": {
+          "title": "Best practice",
+          "text": "Use chat for pickup confirmations; use call for urgent coordination."
+        }
+      },
+      "m6": {
+        "title": "Module 6: Ride Lifecycle (Passenger View)",
+        "items": {
+          "scheduled": {
+            "title": "Scheduled Ride",
+            "text": "Ride is booked and confirmed; awaiting pickup time."
+          },
+          "in_progress": {
+            "title": "In Progress",
+            "text": "Ride status changes to In Progress when the driver starts the trip. You can track ride progress."
+          },
+          "completed": {
+            "title": "Completed Ride",
+            "text": "Ride completes when you reach the booked destination. It moves to Completed Rides history."
+          },
+          "cancelled": {
+            "title": "Cancelled Ride",
+            "text": "Any ride cancelled before the scheduled time appears in Completed Rides for record purposes."
+          }
+        }
+      }
+    }
+  },
+  "passenger_manual_part_3": {
+    "s": {
+      "m7": {
+        "title": "Module 7: Ratings & Reviews",
+        "p1": "After ride completion, you are prompted to rate the driver using star ratings and leave optional written feedback.",
+        "p2": "Ratings affect the driver's performance score; your feedback helps improve service quality."
+      },
+      "m8": {
+        "title": "Module 8: Payments & Receipts",
+        "description": "You can view completed payments, ride receipts, and the payment method used.",
+        "receipts_title": "Receipts include",
+        "items": [
+          "Pickup and drop-off details",
+          "Fare paid",
+          "Date and time",
+          "Payment reference"
+        ]
+      },
+      "m9": {
+        "title": "Module 9: Notifications",
+        "description": "Notification alerts include driver offers received, ride confirmation, driver arrival updates, and ride completion alerts.",
+        "note": "Keep notifications ON to avoid missing updates."
+      },
+      "m10": {
+        "title": "Module 10: Profile & Settings",
+        "items": [
+          "Profile management — Update personal information and contact details. All passenger data is securely encrypted.",
+          "Other options — Logout, app version display"
+        ]
+      },
+      "notes": {
+        "title": "Important Passenger Notes",
+        "items": [
+          "Always review driver offers carefully before selection",
+          "Ensure payment is completed to confirm your ride",
+          "Use in-app communication for safety",
+          "Provide honest ratings after each ride"
+        ]
+      },
+      "footer": {
+        "text": "End of Passenger Manual. For support, visit",
+        "link_text": "GetTranzport Support"
+      }
+    }
+  },
   "resend_otp_code": "Resend code in",
   "resend_otp_email": "Didn’t get a code?",
   "ride_pick_up_am": "AM",
@@ -556,6 +1070,37 @@
   "sign_up_email_text": "By registering, you agree to our",
   "sign_up_email_text_2": "as well as the",
   "sign_up_phone_label": "Phone Number",
+  "support": {
+    "support_0": {
+      "s": {
+        "tag": "customer support",
+        "t": "Have any question? drop a message",
+        "cards": [
+          {
+            "t": "24/7 Live Chat",
+            "badge": "ONLINE",
+            "d": "Contact with customer services."
+          },
+          {
+            "t": "Schedule a Call",
+            "d": "Available always (office hours only).",
+            "label": "Schedule"
+          }
+        ],
+        "form": {
+          "t": "Message Us Through Contact Form",
+          "d": "We are here to help you with any questions you may have. Please fill out the form below and we will get back to you as soon as possible.",
+          "l_01": "Name",
+          "lp_01": "Your full name",
+          "l_02": "Email",
+          "lp_02": "Your email address",
+          "l_03": "Message",
+          "lp_03": "Your message",
+          "b_01": "Send Message"
+        }
+      }
+    }
+  },
   "tab_return": "Return",
   "verify_email_text": "We’ve sent the code to your",
   "verify_email_text_2": "please check it and input the code",

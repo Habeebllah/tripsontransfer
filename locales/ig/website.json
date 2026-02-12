@@ -184,6 +184,335 @@
       }
     }
   },
+  "driver_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Driver Web & Mobile Apps",
+        "subtitle": "Detailed operational tutorial — button-to-button guide for drivers."
+      },
+      "nav": {
+        "title": "Contents",
+        "module_label": "Module"
+      },
+      "m1": {
+        "title": "Module 1: Login & Account Access",
+        "description": "GetTranzport uses a single authentication flow for both new driver sign-up and existing driver login. The same login/OTP screens apply to each.",
+        "methods_title": "Login methods",
+        "methods": [
+          "Continue with Google Account",
+          "Continue with Email Address",
+          "Continue with Phone Number"
+        ],
+        "steps_title": "Steps",
+        "steps": [
+          "Open the GetTranzport Driver Web App or Mobile App",
+          "Select one login method (Google, Email, or Phone)",
+          "Enter the required credential",
+          "Click Request Login Code",
+          "Enter the 6-digit OTP sent to you",
+          "Click Verify"
+        ],
+        "system_behavior": {
+          "title": "System behaviour",
+          "items": [
+            "If the credential is new → a driver account is automatically created",
+            "If the credential already exists → you are logged into the existing account",
+            "No password is created or stored"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_2": {
+    "s": {
+      "m2": {
+        "title": "Module 2: Driver Home – Requests & Offers",
+        "description": "Driver Home is organised by tabs and ride type filters: Ride/Km, Ride/Hr, and Delivery/Kg.",
+        "tabs_title": "Tabs",
+        "tabs": {
+          "new_requests": "New Requests — All passenger ride or delivery requests whose pickup locations fall within your geographical radius",
+          "my_offers": "My Offers — All ride requests where you have already submitted a fare price; awaiting passenger selection"
+        },
+        "actions_title": "New Requests – your actions",
+        "actions": [
+          "Review request details",
+          "Click Offer Price",
+          "Enter fare amount",
+          "Submit offer"
+        ],
+        "footer_note": "After you submit, the request moves from New Requests to My Offers."
+      },
+      "m3": {
+        "title": "Module 3: Ride Lifecycle",
+        "scheduled": {
+          "title": "Scheduled Rides",
+          "items": [
+            "Passenger selects a driver and completes payment",
+            "Ride moves from My Offers to Scheduled Rides",
+            "Driver and passenger are connected via in-app call and chat (free)"
+          ]
+        },
+        "confirmed": {
+          "title": "Confirmed Rides",
+          "description": "Ride is confirmed immediately after payment. Payment methods: Stripe (card) or PayPal (PayPal account login)."
+        },
+        "in_progress": {
+          "title": "In Progress",
+          "description": "When you start driving the passenger to the booked destination, the ride status changes to In Progress."
+        },
+        "completed": {
+          "title": "Completed Rides",
+          "description": "A ride moves to Completed Rides when the passenger reaches the booked destination, or when the ride is cancelled before the scheduled date/time. Completed Rides also serve as record and tracing."
+        }
+      },
+      "m4": {
+        "title": "Module 4: Communication",
+        "description": "Communication begins only after passenger payment.",
+        "methods": {
+          "call": "In-app Call — Voice calls within the app",
+          "chat": "In-app Chat Messenger — Text messaging within the app"
+        },
+        "rules": {
+          "title": "Rules",
+          "items": [
+            "Communication is free of charge",
+            "No personal phone numbers are required or encouraged"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_3": {
+    "s": {
+      "m5": {
+        "title": "Module 5: Ego na Ụgwọ",
+        "ego": {
+          "title": "Ego",
+          "nkọwa": "Ị na-enweta 70.01% nke ọnụahịa ụgwọ a kapịrị ọnụ kwa njem. GetTranzport na-ejide 29.99% maka mmezi na ụgwọ ọrụ."
+        },
+        "pending": {
+          "title": "Ego na-echere",
+          "nkọwa": "Ego ndị a chịkọtara mana a kwụbeghị ha. A na-akwụ ha ụgwọ n'oge usoro ịkwụ ụgwọ kwa izu."
+        },
+        "payout_methods": {
+          "title": "Ụzọ ịkwụ ụgwọ",
+          "ihe": [
+            "Akaụntụ PayPal",
+            "Akaụntụ Payoneer"
+          ]
+        },
+        "history": {
+          "title": "Akụkọ",
+          "nkọwa": "Na-egosi ụbọchị ịkwụ ụgwọ, ego a kwụrụ, na ụzọ ịkwụ ụgwọ ejiri."
+        }
+      },
+      "m6": {
+        "title": "Modulu 6: Nhazi Ụgbọala na Ọrụ",
+        "ụgbọala": {
+          "title": "Ụgbọala",
+          "nkọwa": "Ndị ọkwọ ụgbọala ma ọ bụ ndị na-ebu ụgbọala nwere ike ịdenye ihe karịrị otu ụgbọala. Foto ụgbọala achọrọ:",
+          "foto": [
+            "Nlele ihu (efere a na-ahụ anya)",
+            "Nlele azụ (efere a na-ahụ anya)",
+            "Nlele aka ekpe",
+            "Nlele aka nri"
+          ],
+          "footer": "A gaghị enyocha onyonyo ndị na-adịghị mma ma ọ bụ ndị na-edoghị anya."
+        },
+        "ike": {
+          "title": "Akara ikike",
+          "nkọwa": "Na-anọchite anya ikike oche ma ọ bụ ibu n'ezie. Họrọ naanị ikike ezi uche dị na ya (dịka ọmụmaatụ, enweghị ike ịhọrọ ụgbọala nwere ndị njem anọ dị ka Minibus ma ọ bụ Bọs)."
+        },
+        "type_toggles": {
+          "title": "Ụdị ihe ndọgharị ụdị ụgbọala",
+          "nkọwa": "Ndị a na-anọchite anya ụdị ọrụ ị nwere ike inye. Ụdị dị:",
+          "list": "Akụnụba • Nkasi Obi • VIP Dị Elu • Azụmahịa • SUV • Van • Obere bọs • Bọs • Nnyefe",
+          "na": "Gbanwee → Ị na-enweta arịrịọ maka ụdị ụgbọala ahụ.",
+          "gbanyụọ": "Gbanwee → Enweghị arịrịọ maka ụdị ụgbọala ahụ."
+        }
+      },
+      "m7": {
+        "title": "Module 7: Akwụkwọ & Nkwenye",
+        "ihe": [
+          "Bulite akwụkwọ niile achọrọ; a naghị anabata akwụkwọ ndị na-adịghị mma ma ọ bụ ndị na-edoghị anya.",
+          "Ọnọdụ akwadoro pụtara na ndị otu nkwado GetTranzport enyochala ma kwado akwụkwọ ndị ahụ."
+        ]
+      },
+      "m8": {
+        "title": "Module 8: Ebumnuche Mpaghara Ibu",
+        "nkọwa": "Mba ndị a họọrọ na mpaghara/steeti na-ekpebi radius mpaghara nke ọrụ gị.",
+        "ihe atụ": "Ọmụmaatụ: Ọ bụrụ na ị họrọ Canada + Ontario, ị na-enweta arịrịọ naanị n'ime Ontario."
+      }
+    }
+  },
+  "driver_manual_part_4": {
+    "s": {
+      "m9": {
+        "title": "Module 9: Notifications Control",
+        "description": "Keep all notification toggles ON at all times.",
+        "items": [
+          "ON → You receive real-time ride alerts",
+          "OFF → You may miss ride requests and updates"
+        ]
+      },
+      "m10": {
+        "title": "Module 10: Reviews & Performance",
+        "items": {
+          "reviews": "Reviews — Passenger feedback on driving behaviour and attitude",
+          "ratings": "Ratings — Calculated from star ratings; they affect your visibility, trust, and ride opportunities"
+        }
+      },
+      "m11": {
+        "title": "Module 11: Carrier / Fleet Management",
+        "items": {
+          "carrier": "Carrier — Legal entity or individual managing multiple drivers (sole proprietor, partnership, or incorporated company)",
+          "driver": "Driver — Individual with approved vehicle and verified documents",
+          "drivers_under_me": "Drivers under me — Applies when a carrier or driver manages other drivers under one account"
+        }
+      },
+      "m12": {
+        "title": "Module 12: Personal Info & Settings",
+        "items": {
+          "profile": "Profile maintenance — Personal and corporate information can be updated; all data and documents are securely encrypted",
+          "other": "Other settings — Logout, app version display"
+        }
+      },
+      "footer": {
+        "text": "End of Driver Manual. For support, visit",
+        "link_text": "GetTranzport Support"
+      }
+    }
+  },
+  "faq": {
+    "faq_0": {
+      "s": {
+        "tag": "FAQs",
+        "t": "Ajụjụ Ndị A Na-ajụkarị",
+        "tabs": [
+          {
+            "label": "Izugbe",
+            "igodo": "izugbe",
+            "ihe": [
+              {
+                "t": "Gịnị bụ GetTranzport.com?",
+                "d": "GetTranzport.com bụ ikpo okwu zuru ụwa ọnụ maka ịnye ndị ọkwọ ụgbọala ọkachamara ọnụahịa ụgbọ ala nke ha, ndị njem na-ahọrọkwa nhọrọ kacha mma ozugbo n'ahịa doro anya."
+              },
+              {
+                "t": "Kedu ka ikpo okwu si arụ ọrụ?",
+                "d": "Ndị ọkwọ ụgbọala na-enye ọnụahịa ụgbọ ala dị iche iche, ndị njem na-atụnyere nhọrọ, na-ahọrọ onyinye kacha mma, ma na-akwado njem ha—ngwa ngwa, ziri ezi, na doro anya."
+              },
+              {
+                "t": "GetTranzport.com ọ dị n'ụwa niile?",
+                "d": "Ee. Ikpo okwu ahụ na-arụ ọrụ n'obodo na mba niile, na-akwado ọtụtụ asụsụ, ma na-anabata ego niile."
+              },
+              {
+                "t": "Kedu ka m ga-esi denye aha maka ịnya ụgbọala?",
+                "d": "Tinye ebe ị ga-eburu ụgbọala na ebe ị ga-aga, lelee ntinye ọnụahịa onye ọkwọ ụgbọala, họrọ onyinye kacha mma, ma kwado ndoputa gị."
+              },
+              {
+                "t": "Kedu ụdị njem ndị ikpo okwu ahụ na-akwado?",
+                "d": "Ikpo okwu a bụ ọkachamara na njem dị anya, obodo dị n'etiti, steeti dị n'ofe, na njem gafere ókèala."
+              }
+            ]
+          },
+          {
+            "label": "Personal",
+            "key": "personal",
+            "items": [
+              {
+                "t": "Enwere m ike ịhọrọ onye ọkwọ ụgbọala m họọrọ?",
+                "d": "Ee. Ị nwere ike iji ọtụtụ ọnụahịa onye ọkwọ ụgbọala tụnyere ma họrọ onye ọkwọ ụgbọala ị họọrọ dabere na ọnụ ahịa, nkasi obi, ọkwa, ma ọ bụ nnweta."
+              },
+              {
+                "t": "Kedu ozi nkeonwe achọrọ?",
+                "d": "Naanị nkọwa ndị bụ isi dịka aha gị, ebe ị ga-eburu ụgbọala, ebe ị ga-aga, na ozi kọntaktị na-arụ ọrụ."
+              },
+              {
+                "t": "Echekwara data nkeonwe m?",
+                "d": "N'ezie. A na-ezochi ma na-ejikwa ozi onye ọrụ niile dịka ụkpụrụ nchekwa data mba ụwa si dị."
+              },
+              {
+                "t": "Enwere m ike ịkagbu njem e tinyere n'akwụkwọ?",
+                "d": "Ee. A na-ekwe ka a kagbuo ya dabere na amụma anyị maka ịkagbu, nke na-akọwa iwu nkwụghachi ego dabere na oge na ọnọdụ njem."
+              },
+              {
+                "t": "Enwere m ike ịdenye aha maka onye ọzọ?",
+                "d": "Ee. Ị nwere ike ịdenye aha njem ogologo maka ndị ezinụlọ, ndị enyi, ma ọ bụ ndị ahịa site n'inye nkọwa ziri ezi ha."
+              }
+            ]
+          },
+          {
+            "label": "Azụmaahịa",
+            "key": "azụmaahịa",
+            "ihe": [
+              {
+                "t": "GetTranzport.com ọ na-akwado njem ụlọ ọrụ ma ọ bụ azụmahịa?",
+                "d": "Ee. Ụlọ ọrụ nwere ike ịdenye aha njem ogologo maka ndị ọrụ, ndị isi, ma ọ bụ ndị ahịa nwere ọnụahịa doro anya na mbụ."
+              },
+              {
+                "t": "Azụmaahịa nwere ike ịhazi njem n'ọdịnihu?",
+                "d": "Ee. Ụlọ ọrụ nwere ike ịhazi njem ogologo oge, mbufe ọdụ ụgbọ elu, ma ọ bụ mkpa njem ugboro ugboro."
+              },
+              {
+                "t": "Kedu ka ọnụahịa doro anya si abara azụmaahịa uru?",
+                "d": "Azụmaahịa nwere ike iji ọtụtụ ọnụego ọkwọ ụgbọala tụnyere ozugbo, nke na-enyere ha aka ijikwa mmefu ego njem nke ọma."
+              },
+              {
+                "t": "Enwere nhọrọ maka akaụntụ azụmaahịa?",
+                "d": "Ọnọdụ azụmahịa ga-enye ụlọ ọrụ ohere ijikwa ndoputa, soro njem, ma hazie njem maka ọtụtụ ndị ọrụ."
+              },
+              {
+                "t": "Azụmaahịa ọ na-enweta akwụkwọ ọnụahịa ma ọ bụ akwụkwọ ọnụahịa?",
+                "d": "Ee. A na-emepụta akwụkwọ nnata dijitalụ na akwụkwọ ọnụahịa na akpaghị aka maka njem niile emechara."
+              }
+            ]
+          },
+          {
+            "label": "Amụma Ọkwọ Ụgbọala & Ọnụahịa",
+            "key": "drivers-pricing-policy",
+            "items": [
+              {
+                "t": "Kedu ka ndị ọkwọ ụgbọala si edebanye aha na GetTranzport.com?",
+                "d": "Ndị ọkwọ ụgbọala nwere ike ịdebanye aha site na izipu akwụkwọ achọrọ, ozi ụgbọ ala, njirimara, na ihe akaebe nke ntozu iji rụọ ọrụ njem dị anya."
+              },
+              {
+                "t": "Ònye na-edobe ọnụahịa ụgwọ?",
+                "d": "Ndị ọkwọ ụgbọala na-edobe ọnụahịa njem nke ha. Nke a na-emepụta ahịa nkeonwe ebe ndị njem na-ahọrọ site na ọtụtụ onyinye ndị ọkwọ ụgbọala nyefere."
+              },
+              {
+                "t": "Kedu ka ikpo okwu si hụ na ọnụahịa ziri ezi?",
+                "d": "Ndị njem na-ahụ ọnụahịa ọkwọ ụgbọala niile ozugbo tupu ha edee akwụkwọ, na-ahụ na ha mepere emepe, asọmpi, na mkpebi doro anya."
+              },
+              {
+                "t": "Akwụkwọ ndị ọkwọ ụgbọala kwesịrị isonye?",
+                "d": "Ndị ọkwọ ụgbọala ga-enyerịrị: Akwụkwọ ikike ịnya ụgbọala dị irè, Akwụkwọ ụgbọ ala, Ihe akaebe nke mkpuchi, NJ mba, Foto ọkwọ ụgbọala, Foto ụgbọ ala, Akwụkwọ ikike ma ọ bụrụ na onye nwe ụgbọala dị iche na onye ọkwọ ụgbọala, NJ mba nke onye nwe ya (ọ bụrụ na ọ dị mkpa)."
+              },
+              {
+                "t": "Ndị ọkwọ ụgbọala ọ na-akwụ ụgwọ ọrụ?",
+                "d": "Ee. A na-ewepụ obere ụgwọ ọrụ ahịa maka njem ọ bụla emechara iji kwado ọrụ ikpo okwu."
+              },
+              {
+                "t": "Ndị ọkwọ ụgbọala ọ nwere ike ịkagbu njem?",
+                "d": "Ee, mana naanị maka ihe ndị dị mkpa dịka nsogbu ụgbọala, ihe mberede, nkọwa ndị njem na-ezighi ezi, ma ọ bụ nchegbu nchekwa. Mkagbu ugboro ugboro nwere ike ịdọta ntaramahụhụ."
+              },
+              {
+                "t": "Olee ngwa ngwa a na-akwụ ndị ọkwọ ụgbọala ụgwọ?",
+                "d": "A na-ahazi ụgwọ n'enweghị nsogbu ma nyefee ya na ụzọ ịkwụ ụgwọ nke onye ọkwọ ụgbọala họọrọ dabere na amụma ịkwụ ụgwọ obodo ha."
+              },
+              {
+                "t": "A na-ekwe ka mgbanwe ọnụahịa dị?",
+                "d": "Ndị ọkwọ ụgbọala nwere ike ịgbanwe ọnụahịa ụgwọ ha oge ọ bụla tupu onye njem ahọrọ onyinye. Ozugbo anabatara ya, ọnụahịa ahụ ga-abụ nke ikpeazụ."
+              }
+            ]
+          }
+        ],
+        "footer": {
+          "t": "Ị chọrọ enyemaka ọzọ?",
+          "njikọ": "kpọtụrụ anyị"
+        }
+      }
+    }
+  },
   "footer": {
     "s": {
       "0": {
@@ -542,6 +871,191 @@
       }
     }
   },
+  "passenger_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Passenger Web & Mobile Apps",
+        "subtitle": "Detailed operational tutorial — button-to-button guide for passengers."
+      },
+      "nav": {
+        "title": "Contents",
+        "module_label": "Module"
+      },
+      "m1": {
+        "title": "Module 1: Login & Account Access",
+        "description": "GetTranzport uses a single authentication flow for both new passenger sign-up and existing passenger login. The same login/OTP screens apply to each.",
+        "methods_title": "Login methods",
+        "methods": [
+          "Continue with Google Account",
+          "Continue with Email Address",
+          "Continue with Phone Number"
+        ],
+        "steps_title": "Steps",
+        "steps": [
+          "Open the GetTranzport Web App or Mobile App",
+          "Select one login method (Google, Email, or Phone)",
+          "Enter the required credential",
+          "Click Request Login Code",
+          "Enter the 6-digit OTP sent to you",
+          "Click Verify"
+        ],
+        "system_behavior": {
+          "title": "System behaviour",
+          "items": [
+            "If the credential is new → a passenger account is automatically created",
+            "If the credential already exists → you are logged into the existing account",
+            "No password is created or stored"
+          ]
+        }
+      },
+      "m2": {
+        "title": "Module 2: Create a Ride or Delivery Request",
+        "types_title": "Ride types available",
+        "types": [
+          "Ride / Km (distance-based rides)",
+          "Ride / Hr (hourly rides)",
+          "Delivery / Kg (parcel delivery)"
+        ],
+        "actions_title": "Your actions",
+        "actions": [
+          "Select ride type (Ride/Km, Ride/Hr, or Delivery/Kg)",
+          "Enter pickup location",
+          "Enter drop-off location",
+          "Select pickup date and time",
+          "Select number of passengers or parcel weight",
+          "Select preferred vehicle type (if applicable)",
+          "Submit ride or delivery request"
+        ],
+        "next_steps": {
+          "title": "What happens next",
+          "text": "Your request is broadcast to drivers whose pickup area matches the request location, vehicle type matches the request, and availability is active."
+        }
+      }
+    }
+  },
+  "passenger_manual_part_2": {
+    "s": {
+      "m3": {
+        "title": "Modulu nke 3: Onyinye na Nhọrọ nke Onye Ọkwọ Ụgbọala",
+        "nkọwa": "Mgbe ị nyefere arịrịọ, ọtụtụ ndị ọkwọ ụgbọala nwere ike ịnye onyinye ụgwọ. Onyinye ọ bụla na-egosi aha onye ọkwọ ụgbọala, nkọwa ụgbọala, ụdị ụgbọala, na ọnụahịa ụgwọ enyere.",
+        "actions_title": "Ihe omume gị",
+        "ihe omume": [
+          "Lelee onyinye onye ọkwọ ụgbọala niile nke ọma",
+          "Tụlee ọnụahịa, ụdị ụgbọala, na profaịlụ onye ọkwọ ụgbọala",
+          "Họrọ otu onye ọkwọ ụgbọala a họọrọ"
+        ],
+        "next_steps": {
+          "title": "Ihe na-eme na-esote",
+          "ederede": "Onye ọkwọ ụgbọala ahọpụtara na-abanye na njem a haziri ahazi. A na-emechi onyinye onye ọkwọ ụgbọala ndị ọzọ na akpaghị aka."
+        }
+      },
+      "m4": {
+        "title": "Modulu 4: Nkwenye Ịkwụ Ụgwọ na Ịnya Ụgbọala",
+        "methods_title": "Ụzọ ịkwụ ụgwọ",
+        "ụzọ": [
+          "Stripe (ịkwụ ụgwọ kaadị)",
+          "PayPal (nbanye akaụntụ PayPal)"
+        ],
+        "actions_title": "Ihe omume gị",
+        "omume": [
+          "Kwenye onye ọkwọ ụgbọala ahọpụtara",
+          "Gaa n'ihu ịkwụ ụgwọ",
+          "Mezue ịkwụ ụgwọ site na iji Stripe ma ọ bụ PayPal"
+        ],
+        "after_payment": {
+          "title": "Mgbe ịkwụ ụgwọ gasịrị",
+          "ihe": [
+            "Nkwenye ịkwụ ụgwọ na-akwado ozugbo ịgba ọsọ ahụ ma mechie nkọwa ịgba ọsọ",
+            "A na-arụ ọrụ oku na nkata n'ime ngwa",
+            "Ọkwa ịgba ọsọ ahụ na-aghọ nke akwadoro ozugbo ịkwụ ụgwọ gara nke ọma"
+          ]
+        }
+      },
+      "m5": {
+        "title": "Modulu 5: Nkwurịta okwu na onye ọkwọ ụgbọala",
+        "channels_title": "Ọwa",
+        "ọwa": [
+          "Oku n'ime ngwa",
+          "Onye Nkata Nkata n'ime ngwa"
+        ],
+        "rules_title": "Iwu",
+        "iwu": [
+          "Nkwukọrịta na-adị naanị mgbe ịkwụ ụgwọ gasịrị",
+          "Niile oku na nkata bụ n'efu, nchekwa, ma debanye aha maka nchekwa na nkwado"
+        ],
+        "best_practice": {
+          "title": "Omume kacha mma",
+          "ederede": "Jiri nkata maka nkwenye nnata; jiri oku maka nhazi ngwa ngwa."
+        }
+      },
+      "m6": {
+        "title": "Module 6: Ride Lifecycle (Nlele Onye Njem)",
+        "ihe": {
+          "scheduled": {
+            "title": "Scheduled Ride",
+            "text": "A na-ede akwụkwọ ma kwado Ride; na-eche oge nnata."
+          },
+          "in_progress": {
+            "title": "Na-aga n'ihu",
+            "text": "Ọnọdụ ịnya ụgbọala na-agbanwe gaa na In Progress mgbe onye ọkwọ ụgbọala malitere njem ahụ. Ị nwere ike soro ọganihu ịnya ụgbọala."
+          },
+          "completed": {
+            "title": "Emechara Ride",
+            "text": "Ịnya ụgbọala na-agwụ mgbe ị ruru ebe a na-aga. Ọ na-aga na akụkọ njem Emechara."
+          },
+          "akagbuola": {
+            "title": "Ịnya ụgbọala kagburu",
+            "text": "Akagbuola njem ọ bụla tupu oge a kara aka apụta na Mgbata Emechara maka ebumnuche ndekọ."
+          }
+        }
+      }
+    }
+  },
+  "passenger_manual_part_3": {
+    "s": {
+      "m7": {
+        "title": "Module 7: Ọkwa na Nyocha",
+        "p1": "Mgbe emechara njem ahụ, a na-agwa gị ka ị nye onye ọkwọ ụgbọala ọkwa site na iji ọkwa kpakpando ma hapụ nzaghachi ederede nhọrọ.",
+        "p2": "Ọkwa na-emetụta akara arụmọrụ onye ọkwọ ụgbọala; nzaghachi gị na-enyere aka imeziwanye mma ọrụ."
+      },
+      "m8": {
+        "title": "Module 8: Ịkwụ ụgwọ na Nnata",
+        "nkọwa": "Ị nwere ike ịhụ ụgwọ emechara, nnata njem, na ụzọ ịkwụ ụgwọ ejiri.",
+        "receipts_title": "Ndepụta gụnyere",
+        "ihe": [
+          "Nkọwa mbuli na nkwụsị",
+          "Ụgwọ akwụrụ",
+          "Ụbọchị na oge",
+          "Ntụaka ịkwụ ụgwọ"
+        ]
+      },
+      "m9": {
+        "title": "Module 9: Ọkwa",
+        "nkọwa": "Ọkwa ọkwa gụnyere onyinye onye ọkwọ ụgbọala natara, nkwenye ịnya ụgbọ, mmelite mbata onye ọkwọ ụgbọala, na ịdọ aka ná ntị mmecha ịnya ụgbọ.",
+        "dee": "Debe ọkwa iji zere mmelite efu."
+      },
+      "m10": {
+        "title": "Modulu 10: Profaịlụ & Ntọala",
+        "ihe": [
+          "Njikwa profaịlụ — Melite ozi nkeonwe na nkọwa kọntaktị. E zoro ezoro ezo data onye njem niile nke ọma.",
+          "Nhọrọ ndị ọzọ — Pụọ, ngosipụta ụdị ngwa"
+        ]
+      },
+      "ndetu": {
+        "title": "Ndetu njem dị mkpa",
+        "ihe": [
+          "Na-enyocha onyinye onye ọkwọ ụgbọala nke ọma tupu ịhọrọ",
+          "Hụ na akwụchara ụgwọ iji kwado njem gị",
+          "Jiri nkwukọrịta n'ime ngwa maka nchekwa",
+          "Nye ọkwa ziri ezi mgbe njem ọ bụla gasịrị"
+        ]
+      },
+      "footer": {
+        "ederede": "Ngwụcha Akwụkwọ ntuziaka Onye Njem. Maka nkwado, gaa na",
+        "link_text": "Nkwado NwetaTranzport"
+      }
+    }
+  },
   "resend_otp_code": "Nyegharịa koodu n'ime",
   "resend_otp_email": "Enwetaghị koodu?",
   "ride_pick_up_am": "AM",
@@ -556,6 +1070,37 @@
   "sign_up_email_text": "Site na ịdenye aha, ị kwenyere na anyị",
   "sign_up_email_text_2": "nakwa nke",
   "sign_up_phone_label": "Nọmba ekwentị",
+  "support": {
+    "support_0": {
+      "s": {
+        "tag": "nkwado ndị ahịa",
+        "t": "Ị nwere ajụjụ ọ bụla? zipu ozi",
+        "kaadị": [
+          {
+            "t": "Nkata Ndụ 24/7",
+            "badge": "N'ỊNTANETỊ",
+            "d": "Kpọtụrụ ndị ọrụ ndị ahịa."
+          },
+          {
+            "t": "Hazie oge oku",
+            "d": "Dị mgbe niile (naanị awa ọrụ).",
+            "label": "Hazie oge"
+          }
+        ],
+        "form": {
+          "t": "Zipu ozi anyị site na fọm kọntaktị",
+          "d": "Anyị nọ ebe a iji nyere gị aka na ajụjụ ọ bụla ị nwere. Biko dejupụta fọm dị n'okpuru anyị ga-azaghachi gị ozugbo enwere ike.",
+          "l_01": "Aha",
+          "lp_01": "Aha gị zuru oke",
+          "l_02": "Email",
+          "lp_02": "Adreesị ozi ịntanetị gị",
+          "l_03": "Ozi",
+          "lp_03": "Ozi gị",
+          "b_01": "Zipu ozi"
+        }
+      }
+    }
+  },
   "tab_return": "laghachi",
   "verify_email_text": "Anyị ezipụla gị koodu ahụ",
   "verify_email_text_2": "biko lelee ya wee tinye koodu",

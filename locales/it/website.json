@@ -184,6 +184,335 @@
       }
     }
   },
+  "driver_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Driver Web & Mobile Apps",
+        "subtitle": "Tutorial operativo dettagliato — guida passo-passo per i conducenti."
+      },
+      "nav": {
+        "title": "Contenuti",
+        "module_label": "Modulo"
+      },
+      "m1": {
+        "title": "Modulo 1: Accesso & Login Account",
+        "description": "GetTranzport utilizza un'unica procedura di autenticazione sia per la registrazione di nuovi conducenti che per il login dei conducenti esistenti. Le stesse schermate di login/OTP si applicano a ciascuno.",
+        "methods_title": "Metodi di login",
+        "methods": [
+          "Continua con Google Account",
+          "Continua con Indirizzo Email",
+          "Continua con Numero di Telefono"
+        ],
+        "steps_title": "Passaggi",
+        "steps": [
+          "Apri l'App Web o l'App Mobile di GetTranzport",
+          "Seleziona un metodo di login (Google, Email o Telefono)",
+          "Inserisci le credenziali richieste",
+          "Clicca su Richiedi Codice di Login",
+          "Inserisci l'OTP a 6 cifre inviato a te",
+          "Clicca su Verifica"
+        ],
+        "system_behavior": {
+          "title": "Comportamento del sistema",
+          "items": [
+            "Se le credenziali sono nuove → un account conducente viene creato automaticamente",
+            "Se le credenziali esistono già → accedi all'account esistente",
+            "Nessuna password viene creata o memorizzata"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_2": {
+    "s": {
+      "m2": {
+        "title": "Modulo 2: Home del Conducente – Richieste e Offerte",
+        "description": "La Home del Conducente è organizzata in schede e filtri per tipo di corsa: Corsa/Km, Corsa/Ora e Consegna/Kg.",
+        "tabs_title": "Schede",
+        "tabs": {
+          "new_requests": "Nuove Richieste — Tutte le richieste di corsa o consegna dei passeggeri le cui posizioni di ritiro rientrano nel tuo raggio geografico",
+          "my_offers": "Le Mie Offerte — Tutte le richieste di corsa per le quali hai già inviato un prezzo; in attesa della selezione del passeggero"
+        },
+        "actions_title": "Nuove Richieste – le tue azioni",
+        "actions": [
+          "Rivedi i dettagli della richiesta",
+          "Clicca su Prezzo Offerta",
+          "Inserisci l'importo della tariffa",
+          "Invia offerta"
+        ],
+        "footer_note": "Dopo aver inviato, la richiesta passa da Nuove Richieste a Le Mie Offerte."
+      },
+      "m3": {
+        "title": "Modulo 3: Ciclo di Vita della Corsa",
+        "scheduled": {
+          "title": "Corse Programmate",
+          "items": [
+            "Il passeggero seleziona un conducente e completa il pagamento",
+            "La corsa passa da Le Mie Offerte a Corse Programmate",
+            "Il conducente e il passeggero sono connessi tramite chiamata e chat in-app (gratuito)"
+          ]
+        },
+        "confirmed": {
+          "title": "Corse Confermate",
+          "description": "La corsa è confermata immediatamente dopo il pagamento. Metodi di pagamento: Stripe (carta) o PayPal (accesso all'account PayPal)."
+        },
+        "in_progress": {
+          "title": "In Corso",
+          "description": "Quando inizi a portare il passeggero alla destinazione prenotata, lo stato della corsa cambia in In Corso."
+        },
+        "completed": {
+          "title": "Corse Completate",
+          "description": "Una corsa passa a Corse Completate quando il passeggero raggiunge la destinazione prenotata, o quando la corsa viene annullata prima della data/ora programmata. Le Corse Completate servono anche come registrazione e tracciamento."
+        }
+      },
+      "m4": {
+        "title": "Modulo 4: Comunicazione",
+        "description": "La comunicazione inizia solo dopo il pagamento del passeggero.",
+        "methods": {
+          "call": "Chiamata in-app — Chiamate vocali all'interno dell'app",
+          "chat": "Chat Messenger in-app — Messaggistica testuale all'interno dell'app"
+        },
+        "rules": {
+          "title": "Regole",
+          "items": [
+            "La comunicazione è gratuita",
+            "Non sono richiesti o incoraggiati numeri di telefono personali"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_3": {
+    "s": {
+      "m5": {
+        "title": "Modulo 5: Guadagni e Pagamenti",
+        "earnings": {
+          "title": "Guadagni",
+          "description": "Guadagni il 70,01% del prezzo della corsa dichiarato per viaggio. GetTranzport trattiene il 29,99% per costi di manutenzione e operativi."
+        },
+        "pending": {
+          "title": "Guadagni in attesa",
+          "description": "Guadagni accumulati ma non ancora pagati. Vengono pagati durante il ciclo di pagamento settimanale."
+        },
+        "payout_methods": {
+          "title": "Metodi di pagamento",
+          "items": [
+            "Account PayPal",
+            "Account Payoneer"
+          ]
+        },
+        "history": {
+          "title": "Storico",
+          "description": "Mostra le date di pagamento, gli importi pagati e il metodo di pagamento utilizzato."
+        }
+      },
+      "m6": {
+        "title": "Modulo 6: Configurazione Veicolo e Servizio",
+        "vehicles": {
+          "title": "Veicoli",
+          "description": "I conducenti o i vettori possono registrare più di un veicolo. Immagini del veicolo richieste:",
+          "images": [
+            "Vista frontale (targa visibile)",
+            "Vista posteriore (targa visibile)",
+            "Vista laterale sinistra",
+            "Vista laterale destra"
+          ],
+          "footer": "Immagini sfocate o poco chiare non saranno verificate."
+        },
+        "capacity": {
+          "title": "Icone di capacità",
+          "description": "Rappresentano la reale capacità di posti a sedere o di carico. Seleziona solo capacità realistiche (ad esempio, un veicolo per 4 passeggeri non può essere selezionato come Minibus o Autobus)."
+        },
+        "type_toggles": {
+          "title": "Interruttori di tipo veicolo",
+          "description": "Questi rappresentano la categoria di servizio che puoi offrire. Tipi disponibili:",
+          "list": "Economy • Comfort • Premium VIP • Business • SUV • Van • Minibus • Autobus • Consegna",
+          "on": "Attiva → Ricevi richieste per quel tipo di veicolo.",
+          "off": "Disattiva → Nessuna richiesta per quel tipo di veicolo."
+        }
+      },
+      "m7": {
+        "title": "Modulo 7: Documenti e Verifica",
+        "items": [
+          "Carica tutti i documenti richiesti; non sono accettati documenti sfocati o poco chiari.",
+          "Lo stato verificato significa che i documenti sono stati esaminati e approvati dal team di supporto di GetTranzport."
+        ]
+      },
+      "m8": {
+        "title": "Modulo 8: Logica dell'Area di Ritiro",
+        "description": "I paesi e le province/stati di ritiro preferiti determinano il raggio geografico della tua operazione.",
+        "example": "Esempio: Se selezioni Canada + Ontario, ricevi richieste solo all'interno dell'Ontario."
+      }
+    }
+  },
+  "driver_manual_part_4": {
+    "s": {
+      "m9": {
+        "title": "Modulo 9: Controllo delle Notifiche",
+        "description": "Mantieni tutti gli interruttori delle notifiche ATTIVI in ogni momento.",
+        "items": [
+          "ATTIVO → Ricevi avvisi in tempo reale sulle corse",
+          "DISATTIVO → Potresti perdere richieste di corsa e aggiornamenti"
+        ]
+      },
+      "m10": {
+        "title": "Modulo 10: Recensioni e Prestazioni",
+        "items": {
+          "reviews": "Recensioni — Feedback dei passeggeri sul comportamento e l'atteggiamento alla guida",
+          "ratings": "Valutazioni — Calcolate in base alle valutazioni a stelle; influenzano la tua visibilità, fiducia e opportunità di corsa"
+        }
+      },
+      "m11": {
+        "title": "Modulo 11: Gestione del Vettore / Flotta",
+        "items": {
+          "carrier": "Vettore — Entità legale o individuo che gestisce più conducenti (proprietario unico, partnership o società incorporata)",
+          "driver": "Conducente — Individuo con veicolo approvato e documenti verificati",
+          "drivers_under_me": "Conducenti sotto di me — Si applica quando un vettore o un conducente gestisce altri conducenti sotto un unico account"
+        }
+      },
+      "m12": {
+        "title": "Modulo 12: Informazioni Personali e Impostazioni",
+        "items": {
+          "profile": "Manutenzione del profilo — Le informazioni personali e aziendali possono essere aggiornate; tutti i dati e i documenti sono crittografati in modo sicuro",
+          "other": "Altre impostazioni — Disconnetti, visualizzazione della versione dell'app"
+        }
+      },
+      "footer": {
+        "text": "Fine del Manuale del Conducente. Per supporto, visita",
+        "link_text": "Supporto GetTranzport"
+      }
+    }
+  },
+  "faq": {
+    "faq_0": {
+      "s": {
+        "tag": "FAQ",
+        "t": "Domande Frequenti",
+        "tabs": [
+          {
+            "label": "Generale",
+            "key": "general",
+            "items": [
+              {
+                "t": "Cos'è GetTranzport.com?",
+                "d": "GetTranzport.com è una piattaforma globale per il noleggio di viaggi a lungo raggio dove i conducenti professionisti stabiliscono i propri prezzi, e i passeggeri scelgono l'opzione migliore istantaneamente in un mercato trasparente."
+              },
+              {
+                "t": "Come funziona la piattaforma?",
+                "d": "I conducenti inviano diversi prezzi, i passeggeri confrontano le opzioni, selezionano l'offerta migliore e confermano il loro viaggio: rapido, equo e trasparente."
+              },
+              {
+                "t": "GetTranzport.com è disponibile in tutto il mondo?",
+                "d": "Sì. La piattaforma opera in tutte le città e paesi, supporta più lingue e accetta tutte le valute."
+              },
+              {
+                "t": "Come prenoto un viaggio?",
+                "d": "Inserisci il tuo punto di partenza e la destinazione, rivedi le proposte di prezzo dei conducenti, scegli l'offerta migliore e conferma la tua prenotazione."
+              },
+              {
+                "t": "Quali tipi di viaggi supporta la piattaforma?",
+                "d": "La piattaforma si specializza in viaggi a lungo raggio, intercity, tra stati e oltre confine."
+              }
+            ]
+          },
+          {
+            "label": "Personale",
+            "key": "personal",
+            "items": [
+              {
+                "t": "Posso scegliere il mio conducente preferito?",
+                "d": "Sì. Puoi confrontare i prezzi di più conducenti e selezionare il tuo conducente preferito in base a costo, comfort, valutazione o disponibilità."
+              },
+              {
+                "t": "Quali informazioni personali sono richieste?",
+                "d": "Solo dettagli di base come il tuo nome, punto di partenza, destinazione e informazioni di contatto attive."
+              },
+              {
+                "t": "I miei dati personali sono protetti?",
+                "d": "Assolutamente. Tutte le informazioni degli utenti sono criptate e gestite secondo gli standard internazionali di protezione dei dati."
+              },
+              {
+                "t": "Posso annullare un viaggio prenotato?",
+                "d": "Sì. Le cancellazioni sono consentite in base alla nostra politica ufficiale di cancellazione, che spiega le regole di rimborso a seconda del tempo e dello stato del viaggio."
+              },
+              {
+                "t": "Posso fare una prenotazione per qualcun altro?",
+                "d": "Sì. Puoi prenotare viaggi a lungo raggio per membri della famiglia, amici o clienti fornendo i loro dettagli accurati."
+              }
+            ]
+          },
+          {
+            "label": "Business",
+            "key": "business",
+            "items": [
+              {
+                "t": "GetTranzport.com supporta viaggi aziendali?",
+                "d": "Sì. Le aziende possono prenotare viaggi a lungo raggio per dipendenti, dirigenti o clienti con prezzi chiari e trasparenti."
+              },
+              {
+                "t": "Le aziende possono programmare viaggi futuri?",
+                "d": "Sì. Le organizzazioni possono pre-programmare viaggi a lungo raggio, trasferimenti aeroportuali o esigenze di viaggio ricorrenti."
+              },
+              {
+                "t": "Come beneficia la trasparenza dei prezzi le aziende?",
+                "d": "Le aziende possono confrontare istantaneamente più tariffe dei conducenti, il che aiuta a gestire i budget di viaggio in modo più efficace."
+              },
+              {
+                "t": "Esiste un'opzione per conti aziendali?",
+                "d": "Un portale aziendale consentirà alle aziende di gestire le prenotazioni, monitorare i viaggi e organizzare i viaggi per più membri dello staff."
+              },
+              {
+                "t": "Le aziende ricevono fatture o ricevute?",
+                "d": "Sì. Ricevute digitali e fatture vengono generate automaticamente per tutti i viaggi completati."
+              }
+            ]
+          },
+          {
+            "label": "Conducenti e Politica dei Prezzi",
+            "key": "drivers-pricing-policy",
+            "items": [
+              {
+                "t": "Come si registrano i conducenti su GetTranzport.com?",
+                "d": "I conducenti possono registrarsi presentando i documenti richiesti, informazioni sul veicolo, identificazione e prova di idoneità per operare viaggi a lungo raggio."
+              },
+              {
+                "t": "Chi stabilisce i prezzi?",
+                "d": "I conducenti stabiliscono i propri prezzi. Questo crea un mercato guidato dal settore privato dove i passeggeri scelgono tra più offerte presentate dai conducenti."
+              },
+              {
+                "t": "Come garantisce la piattaforma l'equità dei prezzi?",
+                "d": "I passeggeri vedono tutti i prezzi dei conducenti istantaneamente prima di prenotare, garantendo apertura, concorrenza e decisioni trasparenti."
+              },
+              {
+                "t": "Quali documenti devono fornire i conducenti per unirsi?",
+                "d": "I conducenti devono fornire: Patente di guida valida, Documenti del veicolo, Prova di assicurazione, ID nazionale, Foto del conducente, Foto del veicolo, Lettera di autorizzazione se il proprietario dell'auto è diverso dal conducente, ID nazionale del proprietario (se applicabile)."
+              },
+              {
+                "t": "I conducenti pagano commissioni?",
+                "d": "Sì. Una piccola commissione di servizio del mercato viene detratta per ogni viaggio completato per supportare le operazioni della piattaforma."
+              },
+              {
+                "t": "I conducenti possono annullare i viaggi?",
+                "d": "Sì, ma solo per motivi validi come problemi con il veicolo, emergenze, dettagli errati del passeggero o preoccupazioni per la sicurezza. Cancellazioni frequenti possono comportare penalità."
+              },
+              {
+                "t": "Quanto velocemente vengono pagati i conducenti?",
+                "d": "I pagamenti vengono elaborati in modo sicuro e trasferiti al metodo di pagamento preferito del conducente in base alla politica di pagamento del loro paese."
+              },
+              {
+                "t": "Sono consentiti cambiamenti di prezzo?",
+                "d": "I conducenti possono modificare i propri prezzi in qualsiasi momento prima che il passeggero selezioni un'offerta. Una volta accettato, il prezzo diventa definitivo."
+              }
+            ]
+          }
+        ],
+        "footer": {
+          "t": "Hai bisogno di ulteriore aiuto?",
+          "link": "contattaci"
+        }
+      }
+    }
+  },
   "footer": {
     "s": {
       "0": {
@@ -542,6 +871,191 @@
       }
     }
   },
+  "passenger_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport App Web e Mobile per Passeggeri",
+        "subtitle": "Tutorial operativo dettagliato — guida passo-passo per i passeggeri."
+      },
+      "nav": {
+        "title": "Contenuti",
+        "module_label": "Modulo"
+      },
+      "m1": {
+        "title": "Modulo 1: Accesso e Login all'Account",
+        "description": "GetTranzport utilizza un'unica procedura di autenticazione sia per la registrazione di nuovi passeggeri che per il login dei passeggeri esistenti. Le stesse schermate di login/OTP si applicano a ciascuno.",
+        "methods_title": "Metodi di accesso",
+        "methods": [
+          "Continua con Google Account",
+          "Continua con Indirizzo Email",
+          "Continua con Numero di Telefono"
+        ],
+        "steps_title": "Passaggi",
+        "steps": [
+          "Apri l'App Web o l'App Mobile di GetTranzport",
+          "Seleziona un metodo di accesso (Google, Email o Telefono)",
+          "Inserisci le credenziali richieste",
+          "Clicca su Richiedi Codice di Accesso",
+          "Inserisci l'OTP a 6 cifre inviato a te",
+          "Clicca su Verifica"
+        ],
+        "system_behavior": {
+          "title": "Comportamento del sistema",
+          "items": [
+            "Se le credenziali sono nuove → viene automaticamente creato un account passeggero",
+            "Se le credenziali esistono già → accedi all'account esistente",
+            "Nessuna password viene creata o memorizzata"
+          ]
+        }
+      },
+      "m2": {
+        "title": "Modulo 2: Crea una Richiesta di Viaggio o Consegna",
+        "types_title": "Tipi di viaggio disponibili",
+        "types": [
+          "Viaggio / Km (viaggi basati sulla distanza)",
+          "Viaggio / Hr (viaggi orari)",
+          "Consegna / Kg (consegna pacchi)"
+        ],
+        "actions_title": "Le tue azioni",
+        "actions": [
+          "Seleziona il tipo di viaggio (Viaggio/Km, Viaggio/Hr o Consegna/Kg)",
+          "Inserisci la posizione di ritiro",
+          "Inserisci la posizione di consegna",
+          "Seleziona data e ora di ritiro",
+          "Seleziona numero di passeggeri o peso del pacco",
+          "Seleziona il tipo di veicolo preferito (se applicabile)",
+          "Invia richiesta di viaggio o consegna"
+        ],
+        "next_steps": {
+          "title": "Cosa succede dopo",
+          "text": "La tua richiesta viene trasmessa ai conducenti la cui area di ritiro corrisponde alla posizione della richiesta, il tipo di veicolo corrisponde alla richiesta e la disponibilità è attiva."
+        }
+      }
+    }
+  },
+  "passenger_manual_part_2": {
+    "s": {
+      "m3": {
+        "title": "Modulo 3: Offerte e Selezione del Conducente",
+        "description": "Dopo aver inviato una richiesta, più conducenti possono inviare offerte di tariffa. Ogni offerta mostra il nome del conducente, i dettagli del veicolo, il tipo di veicolo e il prezzo della tariffa offerta.",
+        "actions_title": "Le tue azioni",
+        "actions": [
+          "Esamina attentamente tutte le offerte dei conducenti",
+          "Confronta prezzo, tipo di veicolo e profilo del conducente",
+          "Seleziona un conducente preferito"
+        ],
+        "next_steps": {
+          "title": "Cosa succede dopo",
+          "text": "Il conducente selezionato passa a Viaggio Programmato. Altre offerte dei conducenti vengono automaticamente chiuse."
+        }
+      },
+      "m4": {
+        "title": "Modulo 4: Pagamento e Conferma del Viaggio",
+        "methods_title": "Metodi di pagamento",
+        "methods": [
+          "Stripe (pagamento con carta)",
+          "PayPal (accesso all'account PayPal)"
+        ],
+        "actions_title": "Le tue azioni",
+        "actions": [
+          "Conferma il conducente selezionato",
+          "Procedi al pagamento",
+          "Completa il pagamento utilizzando Stripe o PayPal"
+        ],
+        "after_payment": {
+          "title": "Dopo il pagamento",
+          "items": [
+            "La conferma del pagamento conferma istantaneamente il viaggio e blocca i dettagli del viaggio",
+            "La chiamata e la chat in-app vengono attivate",
+            "Lo stato del viaggio diventa Confermato immediatamente dopo il pagamento riuscito"
+          ]
+        }
+      },
+      "m5": {
+        "title": "Modulo 5: Comunicazione con il Conducente",
+        "channels_title": "Canali",
+        "channels": [
+          "Chiamata in-app",
+          "Chat Messenger in-app"
+        ],
+        "rules_title": "Regole",
+        "rules": [
+          "La comunicazione diventa disponibile solo dopo il pagamento",
+          "Tutte le chiamate e le chat sono gratuite, sicure e registrate per sicurezza e supporto"
+        ],
+        "best_practice": {
+          "title": "Migliore pratica",
+          "text": "Usa la chat per conferme di ritiro; usa la chiamata per coordinamenti urgenti."
+        }
+      },
+      "m6": {
+        "title": "Modulo 6: Ciclo di Vita del Viaggio (Vista Passeggero)",
+        "items": {
+          "scheduled": {
+            "title": "Viaggio Programmato",
+            "text": "Il viaggio è prenotato e confermato; in attesa dell'orario di ritiro."
+          },
+          "in_progress": {
+            "title": "In Corso",
+            "text": "Lo stato del viaggio cambia in In Corso quando il conducente inizia il viaggio. Puoi monitorare il progresso del viaggio."
+          },
+          "completed": {
+            "title": "Viaggio Completato",
+            "text": "Il viaggio si completa quando raggiungi la destinazione prenotata. Passa alla cronologia dei Viaggi Completati."
+          },
+          "cancelled": {
+            "title": "Viaggio Annullato",
+            "text": "Qualsiasi viaggio annullato prima dell'orario programmato appare nei Viaggi Completati per motivi di registrazione."
+          }
+        }
+      }
+    }
+  },
+  "passenger_manual_part_3": {
+    "s": {
+      "m7": {
+        "title": "Modulo 7: Valutazioni e Recensioni",
+        "p1": "Dopo il completamento della corsa, ti verrà chiesto di valutare il conducente utilizzando le stelle e di lasciare un feedback scritto facoltativo.",
+        "p2": "Le valutazioni influenzano il punteggio di prestazione del conducente; il tuo feedback aiuta a migliorare la qualità del servizio."
+      },
+      "m8": {
+        "title": "Modulo 8: Pagamenti e Ricevute",
+        "description": "Puoi visualizzare i pagamenti completati, le ricevute delle corse e il metodo di pagamento utilizzato.",
+        "receipts_title": "Le ricevute includono",
+        "items": [
+          "Dettagli di ritiro e riconsegna",
+          "Tariffa pagata",
+          "Data e ora",
+          "Riferimento di pagamento"
+        ]
+      },
+      "m9": {
+        "title": "Modulo 9: Notifiche",
+        "description": "Gli avvisi di notifica includono le offerte ricevute dai conducenti, la conferma della corsa, gli aggiornamenti sull'arrivo del conducente e gli avvisi di completamento della corsa.",
+        "note": "Mantieni le notifiche attive per non perdere aggiornamenti."
+      },
+      "m10": {
+        "title": "Modulo 10: Profilo e Impostazioni",
+        "items": [
+          "Gestione del profilo — Aggiorna le informazioni personali e i dettagli di contatto. Tutti i dati dei passeggeri sono crittografati in modo sicuro.",
+          "Altre opzioni — Disconnettersi, visualizzazione della versione dell'app"
+        ]
+      },
+      "notes": {
+        "title": "Note Importanti per i Passeggeri",
+        "items": [
+          "Rivedi sempre attentamente le offerte dei conducenti prima della selezione",
+          "Assicurati che il pagamento sia completato per confermare la tua corsa",
+          "Utilizza la comunicazione in-app per la sicurezza",
+          "Fornisci valutazioni oneste dopo ogni corsa"
+        ]
+      },
+      "footer": {
+        "text": "Fine del Manuale del Passeggero. Per assistenza, visita",
+        "link_text": "Supporto GetTranzport"
+      }
+    }
+  },
   "resend_otp_code": "Invia nuovamente il codice in",
   "resend_otp_email": "Non hai ricevuto un codice?",
   "ride_pick_up_am": "AM",
@@ -556,6 +1070,37 @@
   "sign_up_email_text": "Registrandoti, accetti i nostri",
   "sign_up_email_text_2": "così come il",
   "sign_up_phone_label": "Numero di telefono",
+  "support": {
+    "support_0": {
+      "s": {
+        "tag": "assistenza clienti",
+        "t": "Hai domande? Inviaci un messaggio",
+        "cards": [
+          {
+            "t": "Chat dal vivo 24/7",
+            "badge": "ONLINE",
+            "d": "Contatta il servizio clienti."
+          },
+          {
+            "t": "Pianifica una chiamata",
+            "d": "Sempre disponibile (solo durante l'orario d'ufficio).",
+            "label": "Pianifica"
+          }
+        ],
+        "form": {
+          "t": "Contattaci tramite il modulo",
+          "d": "Siamo qui per aiutarti con qualsiasi domanda tu possa avere. Compila il modulo qui sotto e ti risponderemo il prima possibile.",
+          "l_01": "Nome",
+          "lp_01": "Il tuo nome completo",
+          "l_02": "Email",
+          "lp_02": "Il tuo indirizzo email",
+          "l_03": "Messaggio",
+          "lp_03": "Il tuo messaggio",
+          "b_01": "Invia messaggio"
+        }
+      }
+    }
+  },
   "tab_return": "Restituisci",
   "verify_email_text": "Abbiamo inviato il codice al tuo",
   "verify_email_text_2": "per favore controllalo e inserisci il codice",

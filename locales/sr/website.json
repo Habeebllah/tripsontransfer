@@ -184,6 +184,335 @@
       }
     }
   },
+  "driver_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Vozač Web & Mobilne Aplikacije",
+        "subtitle": "Detaljan operativni vodič — vodič od dugmeta do dugmeta za vozače."
+      },
+      "nav": {
+        "title": "Sadržaj",
+        "module_label": "Modul"
+      },
+      "m1": {
+        "title": "Modul 1: Prijava & Pristup Računu",
+        "description": "GetTranzport koristi jedinstveni tok autentifikacije za registraciju novih vozača i prijavu postojećih vozača. Iste prijavne/OTP stranice se primenjuju na svaku.",
+        "methods_title": "Metode prijave",
+        "methods": [
+          "Nastavi sa Google Računom",
+          "Nastavi sa Email Adresom",
+          "Nastavi sa Brojem Telefona"
+        ],
+        "steps_title": "Koraci",
+        "steps": [
+          "Otvorite GetTranzport Vozač Web Aplikaciju ili Mobilnu Aplikaciju",
+          "Izaberite jednu metodu prijave (Google, Email ili Telefon)",
+          "Unesite potrebne podatke",
+          "Kliknite na Zahtev za Prijavni Kod",
+          "Unesite 6-cifreni OTP koji vam je poslat",
+          "Kliknite na Verifikuj"
+        ],
+        "system_behavior": {
+          "title": "Ponašanje sistema",
+          "items": [
+            "Ako su podaci novi → vozački račun se automatski kreira",
+            "Ako podaci već postoje → prijavljujete se na postojeći račun",
+            "Nema lozinke koja se kreira ili čuva"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_2": {
+    "s": {
+      "m2": {
+        "title": "Modul 2: Početna stranica vozača – Zahtevi i ponude",
+        "description": "Početna stranica vozača je organizovana po karticama i filtrima tipa vožnje: Vožnja/Km, Vožnja/Čas, i Dostava/Kg.",
+        "tabs_title": "Kartice",
+        "tabs": {
+          "new_requests": "Novi zahtevi — Svi zahtevi za vožnju ili dostavu putnika čije lokacije preuzimanja se nalaze unutar vašeg geografskog radijusa",
+          "my_offers": "Moje ponude — Svi zahtevi za vožnju gde ste već poslali cenu; čekajući izbor putnika"
+        },
+        "actions_title": "Novi zahtevi – vaše akcije",
+        "actions": [
+          "Pregledajte detalje zahteva",
+          "Kliknite na cenu ponude",
+          "Unesite iznos cene",
+          "Pošaljite ponudu"
+        ],
+        "footer_note": "Nakon što pošaljete, zahtev prelazi iz Novih zahteva u Moje ponude."
+      },
+      "m3": {
+        "title": "Modul 3: Životni ciklus vožnje",
+        "scheduled": {
+          "title": "Zakazane vožnje",
+          "items": [
+            "Putnik bira vozača i završava uplatu",
+            "Vožnja prelazi iz Mojih ponuda u Zakazane vožnje",
+            "Vozač i putnik su povezani putem poziva i četa unutar aplikacije (besplatno)"
+          ]
+        },
+        "confirmed": {
+          "title": "Potvrđene vožnje",
+          "description": "Vožnja se potvrđuje odmah nakon uplate. Metode plaćanja: Stripe (kartica) ili PayPal (prijava na PayPal nalog)."
+        },
+        "in_progress": {
+          "title": "U toku",
+          "description": "Kada počnete da vozite putnika do rezervisane destinacije, status vožnje se menja u U toku."
+        },
+        "completed": {
+          "title": "Završene vožnje",
+          "description": "Vožnja prelazi u Završene vožnje kada putnik stigne na rezervisanu destinaciju, ili kada se vožnja otkaže pre zakazanog datuma/vremena. Završene vožnje takođe služe kao evidencija i praćenje."
+        }
+      },
+      "m4": {
+        "title": "Modul 4: Komunikacija",
+        "description": "Komunikacija počinje tek nakon uplate putnika.",
+        "methods": {
+          "call": "Poziv unutar aplikacije — Glasovni pozivi unutar aplikacije",
+          "chat": "Čat unutar aplikacije — Tekstualno slanje poruka unutar aplikacije"
+        },
+        "rules": {
+          "title": "Pravila",
+          "items": [
+            "Komunikacija je besplatna",
+            "Nema potrebe za ličnim brojevima telefona ili ih ne preporučujemo"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_3": {
+    "s": {
+      "m5": {
+        "title": "Modul 5: Prihodi i isplate",
+        "earnings": {
+          "title": "Prihodi",
+          "description": "Zarađujete 70.01% od navedene cene vožnje po vožnji. GetTranzport zadržava 29.99% za troškove održavanja i operativne troškove."
+        },
+        "pending": {
+          "title": "Neisplaćeni prihodi",
+          "description": "Prihodi koji su se akumulirali, ali još nisu isplaćeni. Isplaćuju se tokom nedeljnog ciklusa isplate."
+        },
+        "payout_methods": {
+          "title": "Metode isplate",
+          "items": [
+            "PayPal nalog",
+            "Payoneer nalog"
+          ]
+        },
+        "history": {
+          "title": "Istorija",
+          "description": "Prikazuje datume isplate, iznose isplaćene i korišćenu metodu plaćanja."
+        }
+      },
+      "m6": {
+        "title": "Modul 6: Konfiguracija vozila i usluga",
+        "vehicles": {
+          "title": "Vozila",
+          "description": "Vozači ili prevoznici mogu registrovati više od jednog vozila. Potrebne slike vozila:",
+          "images": [
+            "Prednji pogled (registracija vidljiva)",
+            "Zadnji pogled (registracija vidljiva)",
+            "Pogled sa leve strane",
+            "Pogled sa desne strane"
+          ],
+          "footer": "Zamućene ili nejasne slike neće biti verifikovane."
+        },
+        "capacity": {
+          "title": "Ikone kapaciteta",
+          "description": "Predstavljaju stvarni kapacitet sedenja ili nosivosti. Izaberite samo realne kapacitete (npr. vozilo za 4 putnika ne može se izabrati kao Minibus ili Autobus)."
+        },
+        "type_toggles": {
+          "title": "Prekidači tipa vozila",
+          "description": "Oni predstavljaju kategoriju usluge koju možete ponuditi. Dostupni tipovi:",
+          "list": "Ekonomija • Udobnost • Premium VIP • Biznis • SUV • Van • Minibus • Autobus • Dostava",
+          "on": "Prekidač Uključeno → Primaćete zahteve za taj tip vozila.",
+          "off": "Prekidač Isključeno → Nema zahteva za taj tip vozila."
+        }
+      },
+      "m7": {
+        "title": "Modul 7: Dokumenti i verifikacija",
+        "items": [
+          "Otpremite sve potrebne dokumente; ne prihvataju se zamućeni ili nejasni dokumenti.",
+          "Verifikovani status znači da su dokumenti pregledani i odobreni od strane GetTranzport tima za podršku."
+        ]
+      },
+      "m8": {
+        "title": "Modul 8: Logika područja preuzimanja",
+        "description": "Preferisane zemlje i provincije/države preuzimanja određuju geografski radijus vaše operacije.",
+        "example": "Primer: Ako izaberete Kanadu + Ontario, primaćete zahteve samo unutar Ontarija."
+      }
+    }
+  },
+  "driver_manual_part_4": {
+    "s": {
+      "m9": {
+        "title": "Modul 9: Kontrola obaveštenja",
+        "description": "Držite sve prekidače za obaveštenja uključenim u svakom trenutku.",
+        "items": [
+          "Uključeno → Primaćete obaveštenja o vožnji u realnom vremenu",
+          "Isključeno → Možete propustiti zahteve za vožnju i ažuriranja"
+        ]
+      },
+      "m10": {
+        "title": "Modul 10: Recenzije i Performanse",
+        "items": {
+          "reviews": "Recenzije — Povratne informacije putnika o ponašanju i stavu vozača",
+          "ratings": "Ocene — Izračunate na osnovu ocena zvezdama; utiču na vašu vidljivost, poverenje i mogućnosti vožnje"
+        }
+      },
+      "m11": {
+        "title": "Modul 11: Upravljanje prevoznikom / Flotom",
+        "items": {
+          "carrier": "Prevoznik — Pravni entitet ili pojedinac koji upravlja više vozača (jedinica, partnerstvo ili akcionarsko društvo)",
+          "driver": "Vozač — Pojedinac sa odobrenim vozilom i verifikovanim dokumentima",
+          "drivers_under_me": "Vozači pod mnom — Primjenjuje se kada prevoznik ili vozač upravlja drugim vozačima pod jednim nalogom"
+        }
+      },
+      "m12": {
+        "title": "Modul 12: Lične informacije i Podešavanja",
+        "items": {
+          "profile": "Održavanje profila — Lične i korporativne informacije mogu se ažurirati; svi podaci i dokumenti su sigurno enkriptovani",
+          "other": "Ostala podešavanja — Odjava, prikaz verzije aplikacije"
+        }
+      },
+      "footer": {
+        "text": "Kraj priručnika za vozače. Za podršku, posetite",
+        "link_text": "GetTranzport podrška"
+      }
+    }
+  },
+  "faq": {
+    "faq_0": {
+      "s": {
+        "tag": "Česta pitanja",
+        "t": "Često postavljana pitanja",
+        "tabs": [
+          {
+            "label": "Opšte",
+            "key": "general",
+            "items": [
+              {
+                "t": "Šta je GetTranzport.com?",
+                "d": "GetTranzport.com je globalna platforma za iznajmljivanje vožnji na duže distance gde profesionalni vozači postavljaju svoje cene, a putnici biraju najbolju opciju odmah u transparentnom tržištu."
+              },
+              {
+                "t": "Kako funkcioniše platforma?",
+                "d": "Vozači dostavljaju različite cene, putnici upoređuju opcije, biraju najbolju ponudu i potvrđuju svoju vožnju—brzo, pošteno i transparentno."
+              },
+              {
+                "t": "Da li je GetTranzport.com dostupan širom sveta?",
+                "d": "Da. Platforma deluje u svim gradovima i zemljama, podržava više jezika i prihvata sve valute."
+              },
+              {
+                "t": "Kako da rezervišem vožnju?",
+                "d": "Unesite svoju tačku preuzimanja i destinaciju, pregledajte cene vozača, izaberite najbolju ponudu i potvrdite svoju rezervaciju."
+              },
+              {
+                "t": "Kakve vožnje podržava platforma?",
+                "d": "Platforma se specijalizuje za vožnje na duže distance, međugradske, međudržavne i prekogranične putovanja."
+              }
+            ]
+          },
+          {
+            "label": "Lični podaci",
+            "key": "personal",
+            "items": [
+              {
+                "t": "Mogu li da izaberem svog omiljenog vozača?",
+                "d": "Da. Možete uporediti cene više vozača i izabrati svog omiljenog vozača na osnovu cene, udobnosti, ocene ili dostupnosti."
+              },
+              {
+                "t": "Koje lične informacije su potrebne?",
+                "d": "Samo osnovni podaci kao što su vaše ime, tačka preuzimanja, destinacija i aktivne kontakt informacije."
+              },
+              {
+                "t": "Da li su moji lični podaci zaštićeni?",
+                "d": "Apsolutno. Sve informacije korisnika su šifrovane i obrađene u skladu sa međunarodnim standardima zaštite podataka."
+              },
+              {
+                "t": "Mogu li da otkažem rezervisanu vožnju?",
+                "d": "Da. Otkazivanja su dozvoljena prema našoj zvaničnoj politici otkazivanja, koja objašnjava pravila povrata u zavisnosti od vremena i statusa vožnje."
+              },
+              {
+                "t": "Mogu li da rezervišem vožnju za nekog drugog?",
+                "d": "Da. Možete rezervisati vožnje na duže distance za članove porodice, prijatelje ili klijente tako što ćete pružiti njihove tačne podatke."
+              }
+            ]
+          },
+          {
+            "label": "Poslovno",
+            "key": "business",
+            "items": [
+              {
+                "t": "Da li GetTranzport.com podržava korporativna ili poslovna putovanja?",
+                "d": "Da. Kompanije mogu rezervisati vožnje na duže distance za zaposlene, izvršne direktore ili klijente sa jasnim unapred definisanim cenama."
+              },
+              {
+                "t": "Mogu li preduzeća zakazati buduće vožnje?",
+                "d": "Da. Organizacije mogu unapred zakazati vožnje na duže distance, aerodromske transfere ili ponavljajuće potrebe za putovanjem."
+              },
+              {
+                "t": "Kako transparentno određivanje cena koristi preduzećima?",
+                "d": "Preduzeća mogu odmah uporediti više cena vozača, što im pomaže da efikasnije upravljaju budžetima za putovanja."
+              },
+              {
+                "t": "Da li postoji opcija za poslovne račune?",
+                "d": "Poslovni portal će omogućiti kompanijama da upravljaju rezervacijama, prate vožnje i organizuju putovanja za više članova osoblja."
+              },
+              {
+                "t": "Da li preduzeća dobijaju fakture ili račune?",
+                "d": "Da. Digitalni računi i fakture se automatski generišu za sve završene vožnje."
+              }
+            ]
+          },
+          {
+            "label": "Vozači i politika cena",
+            "key": "drivers-pricing-policy",
+            "items": [
+              {
+                "t": "Kako se vozači prijavljuju na GetTranzport.com?",
+                "d": "Vozači se mogu registrovati dostavljanjem potrebnih dokumenata, informacija o vozilu, identifikacije i dokaza o podobnosti za obavljanje vožnji na duže distance."
+              },
+              {
+                "t": "Ko postavlja cene vožnji?",
+                "d": "Vozači postavljaju svoje cene vožnji. Ovo stvara tržište vođeno privatnim sektorom gde putnici biraju između više ponuda koje su dostavili vozači."
+              },
+              {
+                "t": "Kako platforma osigurava pravednost cena?",
+                "d": "Putnici vide sve cene vozača odmah pre rezervacije, što osigurava otvorenost, konkurenciju i transparentno donošenje odluka."
+              },
+              {
+                "t": "Koje dokumente vozači treba da dostave da bi se pridružili?",
+                "d": "Vozači moraju dostaviti: Važeću vozačku dozvolu, papire za vozilo, dokaz o osiguranju, nacionalni identitet, fotografiju vozača, fotografiju vozila, ovlašćenje ako je vlasnik automobila drugačiji od vozača, nacionalni identitet vlasnika (ako je primenljivo)."
+              },
+              {
+                "t": "Da li vozači plaćaju provizije?",
+                "d": "Da. Mala naknada za uslugu tržišta se odbija po završenoj vožnji kako bi se podržale operacije platforme."
+              },
+              {
+                "t": "Mogu li vozači otkazati vožnje?",
+                "d": "Da, ali samo iz validnih razloga kao što su problemi sa vozilom, hitne situacije, netačni podaci putnika ili bezbednosne brige. Česta otkazivanja mogu privući kazne."
+              },
+              {
+                "t": "Koliko brzo vozači dobijaju isplatu?",
+                "d": "Isplate se obrađuju sigurno i prebacuju na preferirani način isplate vozača na osnovu politike isplate njihove zemlje."
+              },
+              {
+                "t": "Da li su promene cena dozvoljene?",
+                "d": "Vozači mogu prilagoditi svoje cene vožnji u bilo kojem trenutku pre nego što putnik izabere ponudu. Kada je prihvaćena, cena postaje konačna."
+              }
+            ]
+          }
+        ],
+        "footer": {
+          "t": "Treba vam još pomoći?",
+          "link": "kontaktirajte nas"
+        }
+      }
+    }
+  },
   "footer": {
     "s": {
       "0": {
@@ -542,6 +871,191 @@
       }
     }
   },
+  "passenger_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Putničke Web i Mobilne Aplikacije",
+        "subtitle": "Detaljan operativni vodič — vodič od dugmeta do dugmeta za putnike."
+      },
+      "nav": {
+        "title": "Sadržaj",
+        "module_label": "Modul"
+      },
+      "m1": {
+        "title": "Modul 1: Prijava i Pristup Računu",
+        "description": "GetTranzport koristi jedinstveni tok autentifikacije za novu registraciju putnika i prijavu postojećih putnika. Iste prijavne/OTP stranice se primenjuju na svima.",
+        "methods_title": "Metode prijave",
+        "methods": [
+          "Nastavi sa Google nalogom",
+          "Nastavi sa Email adresom",
+          "Nastavi sa Brojem telefona"
+        ],
+        "steps_title": "Koraci",
+        "steps": [
+          "Otvorite GetTranzport Web Aplikaciju ili Mobilnu Aplikaciju",
+          "Izaberite jednu metodu prijave (Google, Email ili Telefon)",
+          "Unesite potrebne podatke",
+          "Kliknite na Zahtev za Prijavni Kod",
+          "Unesite 6-cifreni OTP koji vam je poslat",
+          "Kliknite na Verifikuj"
+        ],
+        "system_behavior": {
+          "title": "Ponašanje sistema",
+          "items": [
+            "Ako su podaci novi → putnički račun se automatski kreira",
+            "Ako podaci već postoje → prijavljujete se na postojeći račun",
+            "Lozinka se ne kreira niti čuva"
+          ]
+        }
+      },
+      "m2": {
+        "title": "Modul 2: Kreirajte Zahtev za Vožnju ili Dostavu",
+        "types_title": "Dostupni tipovi vožnji",
+        "types": [
+          "Vožnja / Km (vožnje zasnovane na udaljenosti)",
+          "Vožnja / Hr (vožnje po satu)",
+          "Dostava / Kg (dostava paketa)"
+        ],
+        "actions_title": "Vaše akcije",
+        "actions": [
+          "Izaberite tip vožnje (Vožnja/Km, Vožnja/Hr ili Dostava/Kg)",
+          "Unesite lokaciju preuzimanja",
+          "Unesite lokaciju isporuke",
+          "Izaberite datum i vreme preuzimanja",
+          "Izaberite broj putnika ili težinu paketa",
+          "Izaberite preferirani tip vozila (ako je primenljivo)",
+          "Pošaljite zahtev za vožnju ili dostavu"
+        ],
+        "next_steps": {
+          "title": "Šta se dešava dalje",
+          "text": "Vaš zahtev se šalje vozačima čija oblast preuzimanja odgovara lokaciji zahteva, tip vozila odgovara zahtevu, i dostupnost je aktivna."
+        }
+      }
+    }
+  },
+  "passenger_manual_part_2": {
+    "s": {
+      "m3": {
+        "title": "Modul 3: Ponude vozača i izbor",
+        "description": "Nakon što pošaljete zahtev, više vozača može poslati ponude za cenu. Svaka ponuda prikazuje ime vozača, detalje o vozilu, tip vozila i ponuđenu cenu.",
+        "actions_title": "Vaše akcije",
+        "actions": [
+          "Pažljivo pregledajte sve ponude vozača",
+          "Uporedite cenu, tip vozila i profil vozača",
+          "Izaberite jednog preferiranog vozača"
+        ],
+        "next_steps": {
+          "title": "Šta se dešava dalje",
+          "text": "Izabrani vozač prelazi u zakazanu vožnju. Ostale ponude vozača se automatski zatvaraju."
+        }
+      },
+      "m4": {
+        "title": "Modul 4: Plaćanje i potvrda vožnje",
+        "methods_title": "Metode plaćanja",
+        "methods": [
+          "Stripe (plaćanje karticom)",
+          "PayPal (prijava na PayPal nalog)"
+        ],
+        "actions_title": "Vaše akcije",
+        "actions": [
+          "Potvrdite izabranog vozača",
+          "Pređite na plaćanje",
+          "Završite plaćanje koristeći Stripe ili PayPal"
+        ],
+        "after_payment": {
+          "title": "Nakon plaćanja",
+          "items": [
+            "Potvrda plaćanja odmah potvrđuje vožnju i zaključava detalje vožnje",
+            "Poziv i chat unutar aplikacije su aktivirani",
+            "Status vožnje postaje potvrđen odmah nakon uspešnog plaćanja"
+          ]
+        }
+      },
+      "m5": {
+        "title": "Modul 5: Komunikacija sa vozačem",
+        "channels_title": "Kanali",
+        "channels": [
+          "Poziv unutar aplikacije",
+          "Chat unutar aplikacije"
+        ],
+        "rules_title": "Pravila",
+        "rules": [
+          "Komunikacija postaje dostupna samo nakon plaćanja",
+          "Svi pozivi i chatovi su besplatni, sigurni i zabeleženi za bezbednost i podršku"
+        ],
+        "best_practice": {
+          "title": "Najbolja praksa",
+          "text": "Koristite chat za potvrde preuzimanja; koristite poziv za hitnu koordinaciju."
+        }
+      },
+      "m6": {
+        "title": "Modul 6: Životni ciklus vožnje (Pogled putnika)",
+        "items": {
+          "scheduled": {
+            "title": "Zakazana vožnja",
+            "text": "Vožnja je rezervisana i potvrđena; čeka se vreme preuzimanja."
+          },
+          "in_progress": {
+            "title": "U toku",
+            "text": "Status vožnje se menja u U toku kada vozač započne put. Možete pratiti napredak vožnje."
+          },
+          "completed": {
+            "title": "Završena vožnja",
+            "text": "Vožnja se završava kada stignete na rezervisanu destinaciju. Prelazi u istoriju završenih vožnji."
+          },
+          "cancelled": {
+            "title": "Otkažena vožnja",
+            "text": "Svaka vožnja otkazana pre zakazanog vremena pojavljuje se u završenim vožnjama u svrhu evidencije."
+          }
+        }
+      }
+    }
+  },
+  "passenger_manual_part_3": {
+    "s": {
+      "m7": {
+        "title": "Modul 7: Ocene i Recenzije",
+        "p1": "Nakon završetka vožnje, bićete upitani da ocenite vozača koristeći ocene zvezdama i ostavite opcionalnu pisanu povratnu informaciju.",
+        "p2": "Ocene utiču na rezultat performansi vozača; vaša povratna informacija pomaže u poboljšanju kvaliteta usluge."
+      },
+      "m8": {
+        "title": "Modul 8: Plaćanja i Računi",
+        "description": "Možete pregledati završena plaćanja, račune za vožnju i korišćenu metodu plaćanja.",
+        "receipts_title": "Računi uključuju",
+        "items": [
+          "Detalji o preuzimanju i isporuci",
+          "Plaćena tarifa",
+          "Datum i vreme",
+          "Referenca plaćanja"
+        ]
+      },
+      "m9": {
+        "title": "Modul 9: Obaveštenja",
+        "description": "Obaveštenja uključuju ponude vozača, potvrdu vožnje, ažuriranja o dolasku vozača i obaveštenja o završetku vožnje.",
+        "note": "Držite obaveštenja uključenim da ne biste propustili ažuriranja."
+      },
+      "m10": {
+        "title": "Modul 10: Profil i Podešavanja",
+        "items": [
+          "Upravljanje profilom — Ažurirajte lične informacije i kontakt detalje. Svi podaci putnika su sigurno enkriptovani.",
+          "Druge opcije — Odjava, prikaz verzije aplikacije"
+        ]
+      },
+      "notes": {
+        "title": "Važne Napomene za Putnike",
+        "items": [
+          "Uvek pažljivo pregledajte ponude vozača pre izbora",
+          "Osigurajte da je plaćanje završeno kako biste potvrdili svoju vožnju",
+          "Koristite komunikaciju unutar aplikacije radi bezbednosti",
+          "Pružite iskrene ocene nakon svake vožnje"
+        ]
+      },
+      "footer": {
+        "text": "Kraj Priručnika za Putnike. Za podršku, posetite",
+        "link_text": "GetTranzport Podrška"
+      }
+    }
+  },
   "resend_otp_code": "Ponovo pošaljite kod u",
   "resend_otp_email": "Niste dobili kod?",
   "ride_pick_up_am": "AM",
@@ -556,6 +1070,37 @@
   "sign_up_email_text": "Registracijom se slažete sa našim",
   "sign_up_email_text_2": "kao i",
   "sign_up_phone_label": "Broj telefona",
+  "support": {
+    "support_0": {
+      "s": {
+        "tag": "korisnička podrška",
+        "t": "Imate pitanje? Pošaljite poruku",
+        "cards": [
+          {
+            "t": "24/7 Uživanje u Čatu",
+            "badge": "ONLINE",
+            "d": "Kontaktirajte korisničke usluge."
+          },
+          {
+            "t": "Zakazivanje Poziva",
+            "d": "Uvek dostupno (samo radno vreme).",
+            "label": "Zakazivanje"
+          }
+        ],
+        "form": {
+          "t": "Pošaljite nam poruku putem kontakt forme",
+          "d": "Tu smo da vam pomognemo sa svim pitanjima koja imate. Molimo vas da popunite formu ispod i javićemo vam se što je pre moguće.",
+          "l_01": "Ime",
+          "lp_01": "Vaše puno ime",
+          "l_02": "Email",
+          "lp_02": "Vaša email adresa",
+          "l_03": "Poruka",
+          "lp_03": "Vaša poruka",
+          "b_01": "Pošaljite Poruku"
+        }
+      }
+    }
+  },
   "tab_return": "Vrati",
   "verify_email_text": "Poslali smo kod na vašu",
   "verify_email_text_2": "molimo vas da proverite i unesete kod",

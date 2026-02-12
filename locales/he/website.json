@@ -184,6 +184,335 @@
       }
     }
   },
+  "driver_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Driver Web & Mobile Apps",
+        "subtitle": "Detailed operational tutorial — button-to-button guide for drivers."
+      },
+      "nav": {
+        "title": "Contents",
+        "module_label": "Module"
+      },
+      "m1": {
+        "title": "Module 1: Login & Account Access",
+        "description": "GetTranzport uses a single authentication flow for both new driver sign-up and existing driver login. The same login/OTP screens apply to each.",
+        "methods_title": "Login methods",
+        "methods": [
+          "Continue with Google Account",
+          "Continue with Email Address",
+          "Continue with Phone Number"
+        ],
+        "steps_title": "Steps",
+        "steps": [
+          "Open the GetTranzport Driver Web App or Mobile App",
+          "Select one login method (Google, Email, or Phone)",
+          "Enter the required credential",
+          "Click Request Login Code",
+          "Enter the 6-digit OTP sent to you",
+          "Click Verify"
+        ],
+        "system_behavior": {
+          "title": "System behaviour",
+          "items": [
+            "If the credential is new → a driver account is automatically created",
+            "If the credential already exists → you are logged into the existing account",
+            "No password is created or stored"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_2": {
+    "s": {
+      "m2": {
+        "title": "Module 2: Driver Home – Requests & Offers",
+        "description": "Driver Home is organised by tabs and ride type filters: Ride/Km, Ride/Hr, and Delivery/Kg.",
+        "tabs_title": "Tabs",
+        "tabs": {
+          "new_requests": "New Requests — All passenger ride or delivery requests whose pickup locations fall within your geographical radius",
+          "my_offers": "My Offers — All ride requests where you have already submitted a fare price; awaiting passenger selection"
+        },
+        "actions_title": "New Requests – your actions",
+        "actions": [
+          "Review request details",
+          "Click Offer Price",
+          "Enter fare amount",
+          "Submit offer"
+        ],
+        "footer_note": "After you submit, the request moves from New Requests to My Offers."
+      },
+      "m3": {
+        "title": "Module 3: Ride Lifecycle",
+        "scheduled": {
+          "title": "Scheduled Rides",
+          "items": [
+            "Passenger selects a driver and completes payment",
+            "Ride moves from My Offers to Scheduled Rides",
+            "Driver and passenger are connected via in-app call and chat (free)"
+          ]
+        },
+        "confirmed": {
+          "title": "Confirmed Rides",
+          "description": "Ride is confirmed immediately after payment. Payment methods: Stripe (card) or PayPal (PayPal account login)."
+        },
+        "in_progress": {
+          "title": "In Progress",
+          "description": "When you start driving the passenger to the booked destination, the ride status changes to In Progress."
+        },
+        "completed": {
+          "title": "Completed Rides",
+          "description": "A ride moves to Completed Rides when the passenger reaches the booked destination, or when the ride is cancelled before the scheduled date/time. Completed Rides also serve as record and tracing."
+        }
+      },
+      "m4": {
+        "title": "Module 4: Communication",
+        "description": "Communication begins only after passenger payment.",
+        "methods": {
+          "call": "In-app Call — Voice calls within the app",
+          "chat": "In-app Chat Messenger — Text messaging within the app"
+        },
+        "rules": {
+          "title": "Rules",
+          "items": [
+            "Communication is free of charge",
+            "No personal phone numbers are required or encouraged"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_3": {
+    "s": {
+      "m5": {
+        "title": "מודול 5: הכנסות ותשלומים",
+        "earnings": {
+          "title": "הכנסות",
+          "description": "אתה מרוויח 70.01% ממחיר הנסיעה המוצהר לכל נסיעה. GetTranzport שומרת 29.99% עבור תחזוקה ועלויות תפעול."
+        },
+        "pending": {
+          "title": "הכנסות ממתינות",
+          "description": "הכנסות שהצטברו אך עדיין לא שולמו. הן משולמות במהלך מחזור התשלום השבועי."
+        },
+        "payout_methods": {
+          "title": "שיטות תשלום",
+          "items": [
+            "חשבון PayPal",
+            "חשבון Payoneer"
+          ]
+        },
+        "history": {
+          "title": "היסטוריה",
+          "description": "מציג תאריכי תשלום, סכומים ששולמו, ושיטת התשלום בה השתמשו."
+        }
+      },
+      "m6": {
+        "title": "מודול 6: רכב ותצורת שירות",
+        "vehicles": {
+          "title": "רכבים",
+          "description": "נהגים או מובילים יכולים לרשום יותר מרכב אחד. תמונות רכב נדרשות:",
+          "images": [
+            "מבט קדמי (מספר רכב נראה)",
+            "מבט אחורי (מספר רכב נראה)",
+            "מבט צד שמאל",
+            "מבט צד ימין"
+          ],
+          "footer": "תמונות מטושטשות או לא ברורות לא יאושרו."
+        },
+        "capacity": {
+          "title": "אייקוני קיבולת",
+          "description": "מייצגים את קיבולת הישיבה או העומס בפועל. בחר רק קיבולות ריאליות (למשל, רכב ל-4 נוסעים לא יכול להיבחר כמיניבוס או אוטובוס)."
+        },
+        "type_toggles": {
+          "title": "מתגים לסוג רכב",
+          "description": "אלו מייצגים את קטגוריית השירות שאתה יכול להציע. סוגים זמינים:",
+          "list": "כלכלה • נוחות • פרימיום VIP • עסקי • SUV • ואן • מיניבוס • אוטובוס • משלוח",
+          "on": "הפעל → אתה מקבל בקשות לסוג רכב זה.",
+          "off": "כבה → אין בקשות לסוג רכב זה."
+        }
+      },
+      "m7": {
+        "title": "מודול 7: מסמכים ואימות",
+        "items": [
+          "העלה את כל המסמכים הנדרשים; אין לקבל מסמכים מטושטשים או לא ברורים.",
+          "סטטוס מאומת פירושו שהמסמכים נבדקו ואושרו על ידי צוות התמיכה של GetTranzport."
+        ]
+      },
+      "m8": {
+        "title": "מודול 8: לוגיקת אזור האיסוף",
+        "description": "מדינות ופרובינציות/מדינות מועדפות לאיסוף קובעות את הרדיוס הגיאוגרפי של הפעולה שלך.",
+        "example": "דוגמה: אם תבחר קנדה + אונטריו, תקבל בקשות רק בתוך אונטריו."
+      }
+    }
+  },
+  "driver_manual_part_4": {
+    "s": {
+      "m9": {
+        "title": "מודול 9: שליטת התראות",
+        "description": "שמור את כל המתגים של ההתראות דלוקים בכל עת.",
+        "items": [
+          "דלוק → אתה מקבל התראות על נסיעות בזמן אמת",
+          "כבוי → ייתכן שתפספס בקשות לנסיעות ועדכונים"
+        ]
+      },
+      "m10": {
+        "title": "מודול 10: ביקורות וביצועים",
+        "items": {
+          "reviews": "ביקורות — משוב נוסעים על התנהגות נהיגה ועמדה",
+          "ratings": "דירוגים — מחושבים מדירוגי כוכבים; הם משפיעים על הנראות שלך, אמון והזדמנויות לנסיעות"
+        }
+      },
+      "m11": {
+        "title": "מודול 11: ניהול ספקים / צי",
+        "items": {
+          "carrier": "ספק — ישות משפטית או אדם המנהל מספר נהגים (בעל עסק עצמאי, שותפות או חברה רשומה)",
+          "driver": "נהג — אדם עם רכב מאושר ומסמכים מאומתים",
+          "drivers_under_me": "נהגים תחתיי — חל כאשר ספק או נהג מנהל נהגים אחרים תחת חשבון אחד"
+        }
+      },
+      "m12": {
+        "title": "מודול 12: מידע אישי והגדרות",
+        "items": {
+          "profile": "תחזוקת פרופיל — מידע אישי ותאגידי ניתן לעדכון; כל הנתונים והמסמכים מוצפנים בצורה מאובטחת",
+          "other": "הגדרות נוספות — התנתקות, הצגת גרסת האפליקציה"
+        }
+      },
+      "footer": {
+        "text": "סוף המדריך לנהג. לקבלת תמיכה, בקר ב",
+        "link_text": "תמיכת GetTranzport"
+      }
+    }
+  },
+  "faq": {
+    "faq_0": {
+      "s": {
+        "tag": "שאלות נפוצות",
+        "t": "שאלות נפוצות",
+        "tabs": [
+          {
+            "label": "כללי",
+            "key": "general",
+            "items": [
+              {
+                "t": "מה זה GetTranzport.com?",
+                "d": "GetTranzport.com היא פלטפורמת השכרת רכבים לנסיעות ארוכות מרחבי העולם, שבה נהגים מקצועיים קובעים את מחירי הנסיעה שלהם, והנוסעים בוחרים את האפשרות הטובה ביותר מיד בשוק שקוף."
+              },
+              {
+                "t": "איך הפלטפורמה פועלת?",
+                "d": "נהגים מגישים מחירים שונים, נוסעים משווים אפשרויות, בוחרים את ההצעה הטובה ביותר ומאשרים את הנסיעה שלהם - מהיר, הוגן ושקוף."
+              },
+              {
+                "t": "האם GetTranzport.com זמינה ברחבי העולם?",
+                "d": "כן. הפלטפורמה פועלת בכל הערים והמדינות, תומכת בשפות רבות ומקבלת את כל המטבעות."
+              },
+              {
+                "t": "איך אני מזמין נסיעה?",
+                "d": "הכנס את נקודת האיסוף והיעד שלך, בדוק את הצעות המחיר של הנהגים, בחר את ההצעה הטובה ביותר ואשר את ההזמנה שלך."
+              },
+              {
+                "t": "איזה סוג של נסיעות הפלטפורמה תומכת?",
+                "d": "הפלטפורמה מתמחה בנסיעות ארוכות, בין ערים, בין מדינות ובין גבולות."
+              }
+            ]
+          },
+          {
+            "label": "אישי",
+            "key": "personal",
+            "items": [
+              {
+                "t": "האם אני יכול לבחור את הנהג המועדף עליי?",
+                "d": "כן. אתה יכול להשוות מחירים של מספר נהגים ולבחור את הנהג המועדף עליך על סמך עלות, נוחות, דירוג או זמינות."
+              },
+              {
+                "t": "איזה מידע אישי נדרש?",
+                "d": "רק פרטים בסיסיים כמו שמך, נקודת האיסוף, היעד ומידע ליצירת קשר פעיל."
+              },
+              {
+                "t": "האם הנתונים האישיים שלי מוגנים?",
+                "d": "בהחלט. כל המידע של המשתמשים מוצפן ומטופל בהתאם לסטנדרטים הבינלאומיים להגנת נתונים."
+              },
+              {
+                "t": "האם אני יכול לבטל נסיעה שהוזמנה?",
+                "d": "כן. ביטולים מותרים בהתאם למדיניות הביטול הרשמית שלנו, שמסבירה את כללי ההחזר בהתאם לזמן ולמצב הנסיעה."
+              },
+              {
+                "t": "האם אני יכול לבצע הזמנה עבור מישהו אחר?",
+                "d": "כן. אתה יכול להזמין נסיעות ארוכות עבור בני משפחה, חברים או לקוחות על ידי מתן הפרטים המדויקים שלהם."
+              }
+            ]
+          },
+          {
+            "label": "עסקי",
+            "key": "business",
+            "items": [
+              {
+                "t": "האם GetTranzport.com תומכת בנסיעות עסקיות?",
+                "d": "כן. חברות יכולות להזמין נסיעות ארוכות עבור עובדים, מנהלים או לקוחות עם מחירים ברורים מראש."
+              },
+              {
+                "t": "האם עסקים יכולים לתכנן נסיעות עתידיות?",
+                "d": "כן. ארגונים יכולים לתכנן מראש נסיעות ארוכות, העברות משדה התעופה או צרכים נסיעות חוזרים."
+              },
+              {
+                "t": "איך מחירים שקופים מועילים לעסקים?",
+                "d": "עסקים יכולים להשוות מחירים של מספר נהגים מיד, מה שעוזר להם לנהל את תקציבי הנסיעות בצורה יעילה יותר."
+              },
+              {
+                "t": "האם יש אפשרות לחשבונות עסקיים?",
+                "d": "פורטל עסקי יאפשר לחברות לנהל הזמנות, לעקוב אחרי נסיעות ולארגן נסיעות עבור מספר עובדים."
+              },
+              {
+                "t": "האם עסקים מקבלים חשבוניות או קבלות?",
+                "d": "כן. קבלות וחשבוניות דיגיטליות נוצרות אוטומטית עבור כל הנסיעות שהושלמו."
+              }
+            ]
+          },
+          {
+            "label": "נהגים ומדיניות מחירים",
+            "key": "drivers-pricing-policy",
+            "items": [
+              {
+                "t": "איך נהגים נרשמים ב-GetTranzport.com?",
+                "d": "נהגים יכולים להירשם על ידי הגשת מסמכים נדרשים, מידע על הרכב, זיהוי והוכחת זכאות לפעול בנסיעות ארוכות."
+              },
+              {
+                "t": "מי קובע את מחירי הנסיעה?",
+                "d": "נהגים קובעים את מחירי הנסיעה שלהם. זה יוצר שוק מונחה מגזר פרטי שבו נוסעים בוחרים מתוך מספר הצעות שהוגשו על ידי נהגים."
+              },
+              {
+                "t": "איך הפלטפורמה מבטיחה הוגנות במחירים?",
+                "d": "נוסעים רואים את כל מחירי הנהגים מיד לפני ההזמנה, מה שמבטיח שקיפות, תחרות וקבלת החלטות שקופה."
+              },
+              {
+                "t": "אילו מסמכים צריכים נהגים כדי להצטרף?",
+                "d": "נהגים חייבים לספק: רישיון נהיגה בתוקף, מסמכי רכב, הוכחת ביטוח, תעודת זהות לאומית, תמונת נהג, תמונת רכב, מכתב הרשאה אם בעל הרכב שונה מהנהג, תעודת זהות של הבעלים (אם רלוונטי)."
+              },
+              {
+                "t": "האם נהגים משלמים עמלות?",
+                "d": "כן. דמי שירות קטנים ניכרים לכל נסיעה שהושלמה כדי לתמוך בפעולות הפלטפורמה."
+              },
+              {
+                "t": "האם נהגים יכולים לבטל נסיעות?",
+                "d": "כן, אבל רק מסיבות תקפות כמו בעיות רכב, חירום, פרטי נוסע שגויים או חששות בטיחות. ביטולים תכופים עשויים למשוך קנסות."
+              },
+              {
+                "t": "כמה מהר נהגים מקבלים תשלום?",
+                "d": "תשלומים מעובדים בצורה מאובטחת ומועברים לשיטת התשלום המועדפת של הנהג בהתאם למדיניות התשלום של מדינתם."
+              },
+              {
+                "t": "האם שינויים במחירים מותרים?",
+                "d": "נהגים יכולים להתאים את מחירי הנסיעה שלהם בכל עת לפני שהנוסע בוחר הצעה. לאחר שההצעה התקבלה, המחיר הופך להיות סופי."
+              }
+            ]
+          }
+        ],
+        "footer": {
+          "t": "צריך עוד עזרה?",
+          "link": "צור קשר"
+        }
+      }
+    }
+  },
   "footer": {
     "s": {
       "0": {
@@ -542,6 +871,191 @@
       }
     }
   },
+  "passenger_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Passenger Web & Mobile Apps",
+        "subtitle": "Detailed operational tutorial — button-to-button guide for passengers."
+      },
+      "nav": {
+        "title": "Contents",
+        "module_label": "Module"
+      },
+      "m1": {
+        "title": "Module 1: Login & Account Access",
+        "description": "GetTranzport uses a single authentication flow for both new passenger sign-up and existing passenger login. The same login/OTP screens apply to each.",
+        "methods_title": "Login methods",
+        "methods": [
+          "Continue with Google Account",
+          "Continue with Email Address",
+          "Continue with Phone Number"
+        ],
+        "steps_title": "Steps",
+        "steps": [
+          "Open the GetTranzport Web App or Mobile App",
+          "Select one login method (Google, Email, or Phone)",
+          "Enter the required credential",
+          "Click Request Login Code",
+          "Enter the 6-digit OTP sent to you",
+          "Click Verify"
+        ],
+        "system_behavior": {
+          "title": "System behaviour",
+          "items": [
+            "If the credential is new → a passenger account is automatically created",
+            "If the credential already exists → you are logged into the existing account",
+            "No password is created or stored"
+          ]
+        }
+      },
+      "m2": {
+        "title": "Module 2: Create a Ride or Delivery Request",
+        "types_title": "Ride types available",
+        "types": [
+          "Ride / Km (distance-based rides)",
+          "Ride / Hr (hourly rides)",
+          "Delivery / Kg (parcel delivery)"
+        ],
+        "actions_title": "Your actions",
+        "actions": [
+          "Select ride type (Ride/Km, Ride/Hr, or Delivery/Kg)",
+          "Enter pickup location",
+          "Enter drop-off location",
+          "Select pickup date and time",
+          "Select number of passengers or parcel weight",
+          "Select preferred vehicle type (if applicable)",
+          "Submit ride or delivery request"
+        ],
+        "next_steps": {
+          "title": "What happens next",
+          "text": "Your request is broadcast to drivers whose pickup area matches the request location, vehicle type matches the request, and availability is active."
+        }
+      }
+    }
+  },
+  "passenger_manual_part_2": {
+    "s": {
+      "m3": {
+        "title": "מודול 3: הצעות נהג ובחירה",
+        "description": "לאחר שתשלח בקשה, מספר נהגים עשויים להגיש הצעות מחיר. כל הצעה מציגה את שם הנהג, פרטי הרכב, סוג הרכב, ואת מחיר ההצעה.",
+        "actions_title": "הפעולות שלך",
+        "actions": [
+          "סקור את כל הצעות הנהג בזהירות",
+          "השווה מחיר, סוג רכב, ופרופיל נהג",
+          "בחר נהג מועדף אחד"
+        ],
+        "next_steps": {
+          "title": "מה קורה בהמשך",
+          "text": "הנהג הנבחר עובר לנסיעה מתוכננת. הצעות נהגים אחרות נסגרות אוטומטית."
+        }
+      },
+      "m4": {
+        "title": "מודול 4: תשלום ואישור נסיעה",
+        "methods_title": "שיטות תשלום",
+        "methods": [
+          "Stripe (תשלום בכרטיס אשראי)",
+          "PayPal (כניסה לחשבון PayPal)"
+        ],
+        "actions_title": "הפעולות שלך",
+        "actions": [
+          "אשר את הנהג הנבחר",
+          "המשך לתשלום",
+          "השלם את התשלום באמצעות Stripe או PayPal"
+        ],
+        "after_payment": {
+          "title": "לאחר התשלום",
+          "items": [
+            "אישור התשלום מאשר מיד את הנסיעה ומנע את פרטי הנסיעה",
+            "שיחה וצ'אט בתוך האפליקציה מופעלים",
+            "סטטוס הנסיעה הופך לאושר מיד לאחר תשלום מוצלח"
+          ]
+        }
+      },
+      "m5": {
+        "title": "מודול 5: תקשורת עם הנהג",
+        "channels_title": "ערוצים",
+        "channels": [
+          "שיחה בתוך האפליקציה",
+          "צ'אט בתוך האפליקציה"
+        ],
+        "rules_title": "כללים",
+        "rules": [
+          "התקשורת זמינה רק לאחר התשלום",
+          "כל השיחות והצ'אטים הם ללא תשלום, מאובטחים, ומוקלטים לבטיחות ולתמיכה"
+        ],
+        "best_practice": {
+          "title": "שיטה מומלצת",
+          "text": "השתמש בצ'אט לאישור איסוף; השתמש בשיחה לתיאום דחוף."
+        }
+      },
+      "m6": {
+        "title": "מודול 6: מחזור חיי הנסיעה (מבט נוסע)",
+        "items": {
+          "scheduled": {
+            "title": "נסיעה מתוכננת",
+            "text": "הנסיעה הוזמנה ואושרה; ממתינה לזמן האיסוף."
+          },
+          "in_progress": {
+            "title": "בתהליך",
+            "text": "סטטוס הנסיעה משתנה ל'בתהליך' כאשר הנהג מתחיל את הנסיעה. אתה יכול לעקוב אחרי התקדמות הנסיעה."
+          },
+          "completed": {
+            "title": "נסיעה הושלמה",
+            "text": "הנסיעה מסתיימת כאשר אתה מגיע ליעד שהוזמן. היא עוברת להיסטוריית הנסיעות המושלמות."
+          },
+          "cancelled": {
+            "title": "נסיעה בוטלה",
+            "text": "כל נסיעה שבוטלה לפני הזמן המתוכנן מופיעה בהיסטוריית הנסיעות המושלמות לצורכי תיעוד."
+          }
+        }
+      }
+    }
+  },
+  "passenger_manual_part_3": {
+    "s": {
+      "m7": {
+        "title": "מודול 7: דירוגים וביקורות",
+        "p1": "לאחר סיום הנסיעה, תתבקש לדרג את הנהג באמצעות דירוגי כוכבים ולספק משוב כתוב אופציונלי.",
+        "p2": "דירוגים משפיעים על ציון הביצועים של הנהג; המשוב שלך מסייע לשפר את איכות השירות."
+      },
+      "m8": {
+        "title": "מודול 8: תשלומים וקבלות",
+        "description": "אתה יכול לצפות בתשלומים שהושלמו, בקבלות על הנסיעות, ובשיטת התשלום שבה השתמשת.",
+        "receipts_title": "הקבלות כוללות",
+        "items": [
+          "פרטי איסוף והורדה",
+          "תעריף ששולם",
+          "תאריך ושעה",
+          "הפניה לתשלום"
+        ]
+      },
+      "m9": {
+        "title": "מודול 9: התראות",
+        "description": "התראות כוללות הצעות מהנהג שהתקבלו, אישור נסיעה, עדכוני הגעת נהג, והתראות על סיום הנסיעה.",
+        "note": "שמור על התראות דלוקות כדי לא לפספס עדכונים."
+      },
+      "m10": {
+        "title": "מודול 10: פרופיל והגדרות",
+        "items": [
+          "ניהול פרופיל — עדכון מידע אישי ופרטי קשר. כל נתוני הנוסעים מוצפנים בצורה מאובטחת.",
+          "אפשרויות נוספות — התנתקות, הצגת גרסת האפליקציה"
+        ]
+      },
+      "notes": {
+        "title": "הערות חשובות לנוסעים",
+        "items": [
+          "תמיד בדוק את הצעות הנהג בקפידה לפני הבחירה",
+          "ודא שהתשלום הושלם כדי לאשר את הנסיעה שלך",
+          "השתמש בתקשורת בתוך האפליקציה לבטיחות",
+          "ספק דירוגים כנים לאחר כל נסיעה"
+        ]
+      },
+      "footer": {
+        "text": "סוף המדריך לנוסעים. לקבלת תמיכה, בקר ב",
+        "link_text": "תמיכת GetTranzport"
+      }
+    }
+  },
   "resend_otp_code": "שלח קוד מחדש ב",
   "resend_otp_email": "לא קיבלת קוד?",
   "ride_pick_up_am": "אֵיֵם",
@@ -556,6 +1070,37 @@
   "sign_up_email_text": "על ידי הרשמה, אתה מסכים ל",
   "sign_up_email_text_2": "כמו גם את",
   "sign_up_phone_label": "מספר טלפון",
+  "support": {
+    "support_0": {
+      "s": {
+        "tag": "תמיכת לקוחות",
+        "t": "יש לך שאלה? שלח הודעה",
+        "cards": [
+          {
+            "t": "צ'אט חי 24/7",
+            "badge": "בְּעִנְיָן",
+            "d": "צור קשר עם שירות הלקוחות."
+          },
+          {
+            "t": "תאם שיחה",
+            "d": "זמין תמיד (שעות עבודה בלבד).",
+            "label": "תאם"
+          }
+        ],
+        "form": {
+          "t": "שלח לנו הודעה דרך טופס יצירת קשר",
+          "d": "אנחנו כאן כדי לעזור לך עם כל שאלה שיש לך. אנא מלא את הטופס למטה ואנחנו נחזור אליך בהקדם האפשרי.",
+          "l_01": "שם",
+          "lp_01": "שמך המלא",
+          "l_02": "אימייל",
+          "lp_02": "כתובת האימייל שלך",
+          "l_03": "הודעה",
+          "lp_03": "ההודעה שלך",
+          "b_01": "שלח הודעה"
+        }
+      }
+    }
+  },
   "tab_return": "החזר",
   "verify_email_text": "שלחנו את הקוד שלך ל",
   "verify_email_text_2": "אנא בדוק את זה והזן את הקוד",

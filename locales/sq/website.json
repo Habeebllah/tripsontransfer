@@ -184,6 +184,335 @@
       }
     }
   },
+  "driver_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Shofer Web & Aplikacione Mobile",
+        "subtitle": "Tutorial i detajuar operativ — udhëzues nga butoni në buton për shoferët."
+      },
+      "nav": {
+        "title": "Përmbajtja",
+        "module_label": "Moduli"
+      },
+      "m1": {
+        "title": "Moduli 1: Hyrja & Qasja në Llogari",
+        "description": "GetTranzport përdor një rrjedhë të vetme autentikimi për regjistrimin e shoferëve të rinj dhe hyrjen e shoferëve ekzistues. E njëjta ekran/OTP hyrjeje aplikohet për secilin.",
+        "methods_title": "Metodat e hyrjes",
+        "methods": [
+          "Vazhdo me Llogarinë Google",
+          "Vazhdo me adresën e Email-it",
+          "Vazhdo me Numrin e Telefonit"
+        ],
+        "steps_title": "Hapat",
+        "steps": [
+          "Hapni Aplikacionin Web të Shoferit GetTranzport ose Aplikacionin Mobile",
+          "Zgjidhni një metodë hyrjeje (Google, Email, ose Telefon)",
+          "Shkruani kredencialin e kërkuar",
+          "Klikoni Kërko Kodin e Hyrjes",
+          "Shkruani OTP-në 6-shifrore që ju është dërguar",
+          "Klikoni Verifiko"
+        ],
+        "system_behavior": {
+          "title": "Shtimi i sistemit",
+          "items": [
+            "Nëse kredenciali është i ri → një llogari shoferi krijohet automatikisht",
+            "Nëse kredenciali ekziston tashmë → ju jeni të kyçur në llogarinë ekzistuese",
+            "Nuk krijohet ose ruhet asnjë fjalëkalim"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_2": {
+    "s": {
+      "m2": {
+        "title": "Moduli 2: Shtëpia e Shoferit – Kërkesat dhe Ofertat",
+        "description": "Shtëpia e Shoferit është e organizuar nga skedat dhe filtrat e llojit të udhëtimit: Udhëtim/Km, Udhëtim/Orë, dhe Dorëzim/Kg.",
+        "tabs_title": "Skedat",
+        "tabs": {
+          "new_requests": "Kërkesat e Reja — Të gjitha kërkesat për udhëtime ose dorëzime pasagjerësh të cilat vendndodhjet e marrjes bien brenda rrethit tuaj gjeografik",
+          "my_offers": "Ofertat e Mia — Të gjitha kërkesat për udhëtime ku ju keni dorëzuar tashmë një çmim; duke pritur përzgjedhjen e pasagjerit"
+        },
+        "actions_title": "Kërkesat e Reja – veprimet tuaja",
+        "actions": [
+          "Rishikoni detajet e kërkesës",
+          "Klikoni Çmimin e Ofertës",
+          "Shkruani shumën e çmimit",
+          "Dërgoni ofertën"
+        ],
+        "footer_note": "Pas dorëzimit, kërkesa kalon nga Kërkesat e Reja në Ofertat e Mia."
+      },
+      "m3": {
+        "title": "Moduli 3: Jeta e Udhëtimit",
+        "scheduled": {
+          "title": "Udhëtimet e Planifikuara",
+          "items": [
+            "Pasagjeri zgjedh një shofer dhe përfundon pagesën",
+            "Udhëtimi kalon nga Ofertat e Mia në Udhëtimet e Planifikuara",
+            "Shoferi dhe pasagjeri lidhen përmes thirrjes dhe bisedës në aplikacion (falas)"
+          ]
+        },
+        "confirmed": {
+          "title": "Udhëtimet e Konfirmuara",
+          "description": "Udhëtimi konfirmohet menjëherë pas pagesës. Metodat e pagesës: Stripe (kartë) ose PayPal (hyrje në llogarinë PayPal)."
+        },
+        "in_progress": {
+          "title": "Në Progres",
+          "description": "Kur filloni të çoni pasagjerin në destinacionin e rezervuar, statusi i udhëtimit ndryshon në Në Progres."
+        },
+        "completed": {
+          "title": "Udhëtimet e Përfunduara",
+          "description": "Një udhëtim kalon në Udhëtimet e Përfunduara kur pasagjeri arrin në destinacionin e rezervuar, ose kur udhëtimi anulohet para datës/ora të planifikuar. Udhëtimet e Përfunduara gjithashtu shërbejnë si regjistrim dhe gjurmim."
+        }
+      },
+      "m4": {
+        "title": "Moduli 4: Komunikimi",
+        "description": "Komunikimi fillon vetëm pas pagesës së pasagjerit.",
+        "methods": {
+          "call": "Thirrje në aplikacion — Thirrje me zë brenda aplikacionit",
+          "chat": "Bisedë në aplikacion — Mesazhe tekstuale brenda aplikacionit"
+        },
+        "rules": {
+          "title": "Rregullat",
+          "items": [
+            "Komunikimi është falas",
+            "Nuk kërkohen ose inkurajohen numra personalë të telefonit"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_3": {
+    "s": {
+      "m5": {
+        "title": "Moduli 5: Të Ardhurat & Pagesat",
+        "earnings": {
+          "title": "Të Ardhurat",
+          "description": "Ju fitoni 70.01% të çmimit të caktuar për çdo udhëtim. GetTranzport mban 29.99% për kostot e mirëmbajtjes dhe operacionit."
+        },
+        "pending": {
+          "title": "Të Ardhurat në Pritje",
+          "description": "Të ardhurat që janë akumuluar por ende nuk janë paguar. Ato paguhen gjatë ciklit të pagesës javore."
+        },
+        "payout_methods": {
+          "title": "Metodat e Pagesës",
+          "items": [
+            "Llogari PayPal",
+            "Llogari Payoneer"
+          ]
+        },
+        "history": {
+          "title": "Historia",
+          "description": "Tregon datat e pagesave, shumat e paguara dhe metodën e pagesës të përdorur."
+        }
+      },
+      "m6": {
+        "title": "Moduli 6: Konfigurimi i Mjetit & Shërbimit",
+        "vehicles": {
+          "title": "Mjetet",
+          "description": "Shoferët ose transportuesit mund të regjistrojnë më shumë se një mjet. Imazhet e kërkuara të mjeteve:",
+          "images": [
+            "Pamja e përparme (targa e dukshme)",
+            "Pamja e pasme (targa e dukshme)",
+            "Pamja nga ana e majtë",
+            "Pamja nga ana e djathtë"
+          ],
+          "footer": "Imazhet e paqarta ose të paqarta nuk do të verifikohen."
+        },
+        "capacity": {
+          "title": "Ikona e Kapacitetit",
+          "description": "Përfaqësojnë kapacitetin aktual të uljes ose ngarkesës. Zgjidhni vetëm kapacitetet realiste (p.sh. një mjet me 4 pasagjerë nuk mund të zgjidhet si Minibus ose Autobus)."
+        },
+        "type_toggles": {
+          "title": "Ndërruesit e Llojit të Mjetit",
+          "description": "Këto përfaqësojnë kategorinë e shërbimit që mund të ofroni. Llojet e disponueshme:",
+          "list": "Ekonomi • Komoditet • Premium VIP • Biznes • SUV • Van • Minibus • Autobus • Dorëzim",
+          "on": "Ndërroni ON → Ju merrni kërkesa për atë lloj mjeti.",
+          "off": "Ndërroni OFF → Nuk ka kërkesa për atë lloj mjeti."
+        }
+      },
+      "m7": {
+        "title": "Moduli 7: Dokumentet & Verifikimi",
+        "items": [
+          "Ngarko të gjitha dokumentet e kërkuara; nuk pranohen dokumente të paqarta ose të paqarta.",
+          "Statusi i verifikuar do të thotë që dokumentet janë shqyrtuar dhe miratuar nga ekipi mbështetës i GetTranzport."
+        ]
+      },
+      "m8": {
+        "title": "Moduli 8: Logjika e Zonës së Marrjes",
+        "description": "Vendet dhe provincat/shtetet e preferuara për marrje përcaktojnë rrezen gjeografike të operacionit tuaj.",
+        "example": "Shembull: Nëse zgjidhni Kanada + Ontario, merrni kërkesa vetëm brenda Ontarios."
+      }
+    }
+  },
+  "driver_manual_part_4": {
+    "s": {
+      "m9": {
+        "title": "Moduli 9: Kontrolli i Njoftimeve",
+        "description": "Mbani të gjitha kalimtarët e njoftimeve TË KALUAR në çdo kohë.",
+        "items": [
+          "TË KALUAR → Merrni njoftime në kohë reale për udhëtimet",
+          "JASHTË → Mund të humbni kërkesat dhe përditësimet e udhëtimit"
+        ]
+      },
+      "m10": {
+        "title": "Moduli 10: Rishikimet & Performanca",
+        "items": {
+          "reviews": "Rishikimet — Feedback nga pasagjerët mbi sjelljen dhe qëndrimin e drejtuesit",
+          "ratings": "Vlerësimet — Të llogaritura nga vlerësimet me yje; ato ndikojnë në dukshmërinë tuaj, besimin dhe mundësitë për udhëtime"
+        }
+      },
+      "m11": {
+        "title": "Moduli 11: Menaxhimi i Transportuesve / Flotës",
+        "items": {
+          "carrier": "Transportuesi — Entitet ligjor ose individ që menaxhon disa drejtues (pronari i vetëm, partneriteti, ose kompani e inkorporuar)",
+          "driver": "Drejtuesi — Individ me automjet të miratuar dhe dokumente të verifikuara",
+          "drivers_under_me": "Drejtuesit nën mua — Zbaton kur një transportues ose drejtues menaxhon drejtues të tjerë nën një llogari"
+        }
+      },
+      "m12": {
+        "title": "Moduli 12: Informacioni Personal & Cilësimet",
+        "items": {
+          "profile": "Mirëmbajtja e profilit — Informacioni personal dhe korporativ mund të përditësohet; të dhënat dhe dokumentet janë të koduara në mënyrë të sigurt",
+          "other": "Cilësime të tjera — Çkyçja, shfaqja e versionit të aplikacionit"
+        }
+      },
+      "footer": {
+        "text": "Fund i Manualit të Drejtuesit. Për mbështetje, vizitoni",
+        "link_text": "Mbështetje GetTranzport"
+      }
+    }
+  },
+  "faq": {
+    "faq_0": {
+      "s": {
+        "tag": "FAQs",
+        "t": "Pyetje të Shpeshta",
+        "tabs": [
+          {
+            "label": "Të Përgjithshme",
+            "key": "general",
+            "items": [
+              {
+                "t": "Çfarë është GetTranzport.com?",
+                "d": "GetTranzport.com është një platformë globale për marrjen me qira të udhëtimeve të gjata, ku shoferët profesionistë vendosin çmimet e tyre, dhe pasagjerët zgjedhin opsionin më të mirë menjëherë në një treg transparent."
+              },
+              {
+                "t": "Si funksionon platforma?",
+                "d": "Shoferët paraqesin çmime të ndryshme, pasagjerët krahasojnë opsionet, zgjedhin ofertën më të mirë dhe konfirmojnë udhëtimin e tyre—shpejt, drejtë dhe transparent."
+              },
+              {
+                "t": "A është GetTranzport.com e disponueshme në mbarë botën?",
+                "d": "Po. Platforma operon në të gjitha qytetet dhe vendet, mbështet shumë gjuhë dhe pranon të gjitha monedhat."
+              },
+              {
+                "t": "Si mund të rezervoj një udhëtim?",
+                "d": "Shkruani pikën tuaj të marrjes dhe destinacionin, shqyrtoni ofertat e çmimeve të shoferëve, zgjidhni ofertën më të mirë dhe konfirmoni rezervimin tuaj."
+              },
+              {
+                "t": "Çfarë lloj udhëtimesh mbështet platforma?",
+                "d": "Platforma specializohet në udhëtime të gjata, ndërqytet, ndër-shtet dhe ndër-kufitare."
+              }
+            ]
+          },
+          {
+            "label": "Personale",
+            "key": "personal",
+            "items": [
+              {
+                "t": "Mund të zgjedh shoferin tim të preferuar?",
+                "d": "Po. Mund të krahasoni çmimet e shumë shoferëve dhe të zgjidhni shoferin tuaj të preferuar bazuar në kosto, komoditet, vlerësim ose disponueshmëri."
+              },
+              {
+                "t": "Cilat informacione personale kërkohen?",
+                "d": "Vetëm detaje bazike si emri juaj, pika e marrjes, destinacioni dhe informacioni aktiv i kontaktit."
+              },
+              {
+                "t": "A është e mbrojtur të dhënat e mia personale?",
+                "d": "Absolutisht. Të gjitha informacionet e përdoruesve janë të enkriptuara dhe trajtohen sipas standardeve ndërkombëtare të mbrojtjes së të dhënave."
+              },
+              {
+                "t": "Mund të anuloj një udhëtim të rezervuar?",
+                "d": "Po. Anulimet lejohet sipas politikës sonë zyrtare të anulimit, e cila shpjegon rregullat e rimbursimit në varësi të kohës dhe statusit të udhëtimit."
+              },
+              {
+                "t": "Mund të bëj një rezervim për dikë tjetër?",
+                "d": "Po. Mund të rezervoni udhëtime të gjata për anëtarët e familjes, miqtë ose klientët duke ofruar detajet e tyre të sakta."
+              }
+            ]
+          },
+          {
+            "label": "Biznes",
+            "key": "business",
+            "items": [
+              {
+                "t": "A mbështet GetTranzport.com udhëtimet korporative ose të biznesit?",
+                "d": "Po. Kompanitë mund të rezervojnë udhëtime të gjata për punonjësit, ekzekutivët ose klientët me çmime të qarta përpara."
+              },
+              {
+                "t": "Mund të planifikojnë bizneset udhëtime të ardhshme?",
+                "d": "Po. Organizatat mund të planifikojnë përpara udhëtime të gjata, transferime në aeroport ose nevoja të përsëritura për udhëtime."
+              },
+              {
+                "t": "Si përfiton bizneset çmimi transparent?",
+                "d": "Bizneset mund të krahasojnë menjëherë çmimet e shumë shoferëve, gjë që i ndihmon ata të menaxhojnë buxhetet e udhëtimit më efektivisht."
+              },
+              {
+                "t": "A ka një opsion për llogaritë e biznesit?",
+                "d": "Një portal biznesi do të lejojë kompanitë të menaxhojnë rezervimet, të ndjekin udhëtimet dhe të organizojnë udhëtimet për shumë anëtarë të stafit."
+              },
+              {
+                "t": "A marrin bizneset faturat ose kuponat?",
+                "d": "Po. Faturat dhe kuponat digjitalë krijohen automatikisht për të gjitha udhëtimet e përfunduara."
+              }
+            ]
+          },
+          {
+            "label": "Shoferët & Politika e Çmimeve",
+            "key": "drivers-pricing-policy",
+            "items": [
+              {
+                "t": "Si regjistrohen shoferët në GetTranzport.com?",
+                "d": "Shoferët mund të regjistrohen duke paraqitur dokumentet e kërkuara, informacionin mbi automjetin, identifikimin dhe provën e aftësisë për të operuar udhëtime të gjata."
+              },
+              {
+                "t": "Kush vendos çmimet e udhëtimeve?",
+                "d": "Shoferët vendosin çmimet e tyre të udhëtimeve. Kjo krijon një treg të drejtuar nga sektori privat ku pasagjerët zgjedhin nga ofertat e shumta të paraqitura nga shoferët."
+              },
+              {
+                "t": "Si e siguron platforma drejtësinë e çmimeve?",
+                "d": "Pasagjerët shohin të gjitha çmimet e shoferëve menjëherë para se të rezervojnë, duke siguruar hapësirë, konkurrencë dhe vendimmarrje transparente."
+              },
+              {
+                "t": "Cilat dokumente duhet të paraqesin shoferët për t'u bashkuar?",
+                "d": "Shoferët duhet të ofrojnë: Licencë valide të shoferit, Dokumentet e automjetit, Provë sigurimi, ID kombëtare, Foto e shoferit, Foto e automjetit, Letër autorizimi nëse pronari i automjetit është ndryshe nga shoferi, ID kombëtare e pronarit (nëse është e aplikueshme)."
+              },
+              {
+                "t": "A paguajnë shoferët komisione?",
+                "d": "Po. Një tarifë e vogël shërbimi të tregut zbritet për çdo udhëtim të përfunduar për të mbështetur operacionet e platformës."
+              },
+              {
+                "t": "Mund të anulojnë shoferët udhëtimet?",
+                "d": "Po, por vetëm për arsye të vlefshme si problemet me automjetin, emergjencat, detajet e pasagjerëve të gabuara ose shqetësimet për sigurinë. Anulimet e shpeshta mund të tërheqin ndëshkime."
+              },
+              {
+                "t": "Sa shpejt paguhen shoferët?",
+                "d": "Pagesat përpunohen në mënyrë të sigurt dhe transferohen në metodën e preferuar të pagesës të shoferit në përputhje me politikën e pagesës së vendit të tyre."
+              },
+              {
+                "t": "A lejohet ndryshimi i çmimeve?",
+                "d": "Shoferët mund të rregullojnë çmimet e tyre të udhëtimeve në çdo kohë para se pasagjeri të zgjedhë një ofertë. Pasi të pranohet, çmimi bëhet përfundimtar."
+              }
+            ]
+          }
+        ],
+        "footer": {
+          "t": "Keni nevojë për ndihmë më shumë?",
+          "link": "na kontaktoni"
+        }
+      }
+    }
+  },
   "footer": {
     "s": {
       "0": {
@@ -542,6 +871,191 @@
       }
     }
   },
+  "passenger_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Aplikacioni për Pasagjerë Web & Mobil",
+        "subtitle": "Tutorial i detajuar operativ — udhëzues nga butoni në buton për pasagjerët."
+      },
+      "nav": {
+        "title": "Përmbajtja",
+        "module_label": "Moduli"
+      },
+      "m1": {
+        "title": "Moduli 1: Hyrja & Qasja në Llogari",
+        "description": "GetTranzport përdor një rrjedhë të vetme autentikimi për regjistrimin e pasagjerëve të rinj dhe hyrjen e pasagjerëve ekzistues. E njëjta ekran hyrjeje/OTP aplikohet për secilin.",
+        "methods_title": "Metodat e hyrjes",
+        "methods": [
+          "Vazhdo me Llogarinë Google",
+          "Vazhdo me adresën e Email-it",
+          "Vazhdo me Numrin e Telefonit"
+        ],
+        "steps_title": "Hapat",
+        "steps": [
+          "Hap aplikacionin GetTranzport Web ose Mobil",
+          "Zgjidh një metodë hyrjeje (Google, Email, ose Telefon)",
+          "Shkruaj kredencialin e kërkuar",
+          "Kliko Kërko Kodin e Hyrjes",
+          "Shkruaj OTP-në 6-shifrore që të është dërguar",
+          "Kliko Verifiko"
+        ],
+        "system_behavior": {
+          "title": "Shtimi i sistemit",
+          "items": [
+            "Nëse kredenciali është i ri → një llogari pasagjeri krijohet automatikisht",
+            "Nëse kredenciali ekziston tashmë → ju jeni të kyçur në llogarinë ekzistuese",
+            "Nuk krijohet ose ruhet asnjë fjalëkalim"
+          ]
+        }
+      },
+      "m2": {
+        "title": "Moduli 2: Krijo një Kërkesë për Udhëtim ose Dorëzim",
+        "types_title": "Llojet e udhëtimeve të disponueshme",
+        "types": [
+          "Udhëtim / Km (udhëtime të bazuara në distancë)",
+          "Udhëtim / Hr (udhëtime me orë)",
+          "Dorëzim / Kg (dorëzim pakete)"
+        ],
+        "actions_title": "Veprimet tuaja",
+        "actions": [
+          "Zgjidh llojin e udhëtimit (Udhëtim/Km, Udhëtim/Orë, ose Dorëzim/Kg)",
+          "Shkruaj vendndodhjen e marrjes",
+          "Shkruaj vendndodhjen e dorëzimit",
+          "Zgjidh datën dhe orën e marrjes",
+          "Zgjidh numrin e pasagjerëve ose peshën e paketës",
+          "Zgjidh llojin e preferuar të mjetit (nëse është e aplikueshme)",
+          "Dërgo kërkesën për udhëtim ose dorëzim"
+        ],
+        "next_steps": {
+          "title": "Çfarë ndodh më pas",
+          "text": "Kërkesa juaj transmetohet te shoferët të cilët zona e marrjes përputhet me vendndodhjen e kërkesës, lloji i mjetit përputhet me kërkesën, dhe disponueshmëria është aktive."
+        }
+      }
+    }
+  },
+  "passenger_manual_part_2": {
+    "s": {
+      "m3": {
+        "title": "Module 3: Driver Offers & Selection",
+        "description": "After you submit a request, multiple drivers may submit fare offers. Each offer shows driver name, vehicle details, vehicle type, and the offered fare price.",
+        "actions_title": "Your actions",
+        "actions": [
+          "Review all driver offers carefully",
+          "Compare price, vehicle type, and driver profile",
+          "Select one preferred driver"
+        ],
+        "next_steps": {
+          "title": "What happens next",
+          "text": "The selected driver moves into Scheduled Ride. Other driver offers are automatically closed."
+        }
+      },
+      "m4": {
+        "title": "Module 4: Payment & Ride Confirmation",
+        "methods_title": "Payment methods",
+        "methods": [
+          "Stripe (card payment)",
+          "PayPal (PayPal account login)"
+        ],
+        "actions_title": "Your actions",
+        "actions": [
+          "Confirm selected driver",
+          "Proceed to payment",
+          "Complete payment using Stripe or PayPal"
+        ],
+        "after_payment": {
+          "title": "After payment",
+          "items": [
+            "Payment confirmation instantly confirms the ride and locks ride details",
+            "In-app call and chat are activated",
+            "Ride status becomes Confirmed immediately after successful payment"
+          ]
+        }
+      },
+      "m5": {
+        "title": "Module 5: Communication with Driver",
+        "channels_title": "Channels",
+        "channels": [
+          "In-app Call",
+          "In-app Chat Messenger"
+        ],
+        "rules_title": "Rules",
+        "rules": [
+          "Communication becomes available only after payment",
+          "All calls and chats are free of charge, secure, and logged for safety and support"
+        ],
+        "best_practice": {
+          "title": "Best practice",
+          "text": "Use chat for pickup confirmations; use call for urgent coordination."
+        }
+      },
+      "m6": {
+        "title": "Module 6: Ride Lifecycle (Passenger View)",
+        "items": {
+          "scheduled": {
+            "title": "Scheduled Ride",
+            "text": "Ride is booked and confirmed; awaiting pickup time."
+          },
+          "in_progress": {
+            "title": "In Progress",
+            "text": "Ride status changes to In Progress when the driver starts the trip. You can track ride progress."
+          },
+          "completed": {
+            "title": "Completed Ride",
+            "text": "Ride completes when you reach the booked destination. It moves to Completed Rides history."
+          },
+          "cancelled": {
+            "title": "Cancelled Ride",
+            "text": "Any ride cancelled before the scheduled time appears in Completed Rides for record purposes."
+          }
+        }
+      }
+    }
+  },
+  "passenger_manual_part_3": {
+    "s": {
+      "m7": {
+        "title": "Moduli 7: Vlerësime dhe Rishikime",
+        "p1": "Pas përfundimit të udhëtimit, ju kërkohet të vlerësoni shoferin duke përdorur vlerësime me yje dhe të lini komente të shkruara sipas dëshirës.",
+        "p2": "Vlerësimet ndikojnë në pikët e performancës së shoferit; feedback-u juaj ndihmon në përmirësimin e cilësisë së shërbimit."
+      },
+      "m8": {
+        "title": "Moduli 8: Pagesat dhe Faturat",
+        "description": "Mund të shihni pagesat e përfunduara, faturat e udhëtimit dhe metodën e pagesës së përdorur.",
+        "receipts_title": "Faturat përfshijnë",
+        "items": [
+          "Detajet e marrjes dhe lëshimit",
+          "Tarifa e paguar",
+          "Data dhe ora",
+          "Referenca e pagesës"
+        ]
+      },
+      "m9": {
+        "title": "Moduli 9: Njoftimet",
+        "description": "Njoftimet përfshijnë ofertat e shoferëve të marra, konfirmimin e udhëtimit, përditësimet e mbërritjes së shoferit dhe njoftimet për përfundimin e udhëtimit.",
+        "note": "Mbani njoftimet aktiv për të shmangur humbjen e përditësimeve."
+      },
+      "m10": {
+        "title": "Moduli 10: Profili dhe Cilësimet",
+        "items": [
+          "Menaxhimi i profilit — Përditësoni informacionet personale dhe detajet e kontaktit. Të dhënat e të gjithë pasagjerëve janë të koduara në mënyrë të sigurt.",
+          "Opsione të tjera — Shkyçuni, shfaqja e versionit të aplikacionit"
+        ]
+      },
+      "notes": {
+        "title": "Shënime të Rëndësishme për Pasagjerët",
+        "items": [
+          "Gjithmonë rishikoni ofertat e shoferëve me kujdes para se të zgjidhni",
+          "Sigurohuni që pagesa të jetë përfunduar për të konfirmuar udhëtimin tuaj",
+          "Përdorni komunikimin brenda aplikacionit për siguri",
+          "Jepni vlerësime të sinqerta pas çdo udhëtimi"
+        ]
+      },
+      "footer": {
+        "text": "Fund i Manualit të Pasagjerëve. Për mbështetje, vizitoni",
+        "link_text": "Mbështetje GetTranzport"
+      }
+    }
+  },
   "resend_otp_code": "Riposhtoni kodin në",
   "resend_otp_email": "Nuk morët një kod?",
   "ride_pick_up_am": "AM",
@@ -556,6 +1070,37 @@
   "sign_up_email_text": "Duke u regjistruar, pranoni kushtet tona",
   "sign_up_email_text_2": "si dhe",
   "sign_up_phone_label": "Numri i Telefonit",
+  "support": {
+    "support_0": {
+      "s": {
+        "tag": "mbështetje për klientët",
+        "t": "Keni ndonjë pyetje? dërgoni një mesazh",
+        "cards": [
+          {
+            "t": "Bisedë Live 24/7",
+            "badge": "ONLINE",
+            "d": "Kontaktoni shërbimin ndaj klientit."
+          },
+          {
+            "t": "Planifikoni një Telefonatë",
+            "d": "Disponueshëm gjithmonë (vetëm gjatë orarit të punës).",
+            "label": "Planifiko"
+          }
+        ],
+        "form": {
+          "t": "Na Dërgoni Mesazh përmes Formularit të Kontaktit",
+          "d": "Ne jemi këtu për t'ju ndihmuar me çdo pyetje që mund të keni. Ju lutemi plotësoni formularin më poshtë dhe ne do t'ju kthehemi sa më shpejt të jetë e mundur.",
+          "l_01": "Emri",
+          "lp_01": "Emri juaj i plotë",
+          "l_02": "Email",
+          "lp_02": "Adresa juaj e emailit",
+          "l_03": "Mesazhi",
+          "lp_03": "Mesazhi juaj",
+          "b_01": "Dërgo Mesazhin"
+        }
+      }
+    }
+  },
   "tab_return": "Kthehu",
   "verify_email_text": "Ne kemi dërguar kodin në tuajin",
   "verify_email_text_2": "ju lutem kontrolloni dhe vendosni kodin",

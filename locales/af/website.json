@@ -184,6 +184,335 @@
       }
     }
   },
+  "driver_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Bestuurder Web & Mobiele Apps",
+        "subtitle": "Gedetailleerde operasionele tutoriaal — knoppie-vir-knoppie gids vir bestuurders."
+      },
+      "nav": {
+        "title": "Inhoud",
+        "module_label": "Module"
+      },
+      "m1": {
+        "title": "Module 1: Teken In & Rekening Toegang",
+        "description": "GetTranzport gebruik 'n enkele verifikasievloei vir beide nuwe bestuurder registrasie en bestaande bestuurder teken in. Dieselfde teken in/OTP skerms geld vir elkeen.",
+        "methods_title": "Teken in metodes",
+        "methods": [
+          "Gaan voort met Google Rekening",
+          "Gaan voort met E-posadres",
+          "Gaan voort met Telefoonnommer"
+        ],
+        "steps_title": "Stappe",
+        "steps": [
+          "Maak die GetTranzport Bestuurder Web App of Mobiele App oop",
+          "Kies een teken in metode (Google, E-pos, of Telefoon)",
+          "Voer die vereiste geloofsbrief in",
+          "Klik versoek teken in kode",
+          "Voer die 6-syfer OTP wat aan jou gestuur is in",
+          "Klik verifieer"
+        ],
+        "system_behavior": {
+          "title": "Stelsels gedrag",
+          "items": [
+            "As die geloofsbrief nuut is → 'n bestuurder rekening word outomaties geskep",
+            "As die geloofsbrief reeds bestaan → jy is ingelog op die bestaande rekening",
+            "Geen wagwoord word geskep of gestoor"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_2": {
+    "s": {
+      "m2": {
+        "title": "Module 2: Bestuurder Tuis – Versoeke & Aanbiedinge",
+        "description": "Bestuurder Tuis is georganiseer volgens oortjies en rit tipe filters: Rit/Km, Rit/Uur, en Aflewering/Kg.",
+        "tabs_title": "Oortjies",
+        "tabs": {
+          "new_requests": "Nuwe Versoeke — Alle passasiers rit of aflewering versoeke waarvan die ophaal plekke binne jou geografiese radius val",
+          "my_offers": "My Aanbiedinge — Alle rit versoeke waar jy reeds 'n tarief prys ingedien het; wag vir passasier se keuse"
+        },
+        "actions_title": "Nuwe Versoeke – jou aksies",
+        "actions": [
+          "Herbekyk versoek besonderhede",
+          "Klik Aanbod Prys",
+          "Voer tarief bedrag in",
+          "Dien aanbod in"
+        ],
+        "footer_note": "Nadat jy ingedien het, beweeg die versoek van Nuwe Versoeke na My Aanbiedinge."
+      },
+      "m3": {
+        "title": "Module 3: Rit Lewe Siklus",
+        "scheduled": {
+          "title": "Geplande Ritte",
+          "items": [
+            "Passasier kies 'n bestuurder en voltooi betaling",
+            "Rit beweeg van My Aanbiedinge na Geplande Ritte",
+            "Bestuurder en passasier is via in-app oproep en klets (gratis) gekoppel"
+          ]
+        },
+        "confirmed": {
+          "title": "Bevestigde Ritte",
+          "description": "Rit word onmiddellik na betaling bevestig. Betalingsmetodes: Stripe (kaart) of PayPal (PayPal rekening aanmelding)."
+        },
+        "in_progress": {
+          "title": "In Vordering",
+          "description": "Wanneer jy begin ry die passasier na die geboekte bestemming, verander die rit status na In Vordering."
+        },
+        "completed": {
+          "title": "Voltooide Ritte",
+          "description": "'n Rit beweeg na Voltooide Ritte wanneer die passasier die geboekte bestemming bereik, of wanneer die rit gekanselleer word voor die geskeduleerde datum/tyd. Voltooide Ritte dien ook as rekord en opsporing."
+        }
+      },
+      "m4": {
+        "title": "Module 4: Kommunikasie",
+        "description": "Kommunikasie begin slegs na passasier se betaling.",
+        "methods": {
+          "call": "In-app Oproep — Stem oproepe binne die app",
+          "chat": "In-app Klets Messenger — Teksboodskappe binne die app"
+        },
+        "rules": {
+          "title": "Reëls",
+          "items": [
+            "Kommunikasie is gratis",
+            "Geen persoonlike telefoonnommers is nodig of aangemoedig"
+          ]
+        }
+      }
+    }
+  },
+  "driver_manual_part_3": {
+    "s": {
+      "m5": {
+        "title": "Module 5: Verdienste & Betalings",
+        "earnings": {
+          "title": "Verdienste",
+          "description": "Jy verdien 70.01% van die genoemde tarief per rit. GetTranzport hou 29.99% in vir onderhoud en operasionele koste."
+        },
+        "pending": {
+          "title": "Hangende Verdienste",
+          "description": "Verdienste wat opgeloop het maar nog nie betaal is nie. Hulle word tydens die weeklikse betalingsiklus betaal."
+        },
+        "payout_methods": {
+          "title": "Betalingsmetodes",
+          "items": [
+            "PayPal-rekening",
+            "Payoneer-rekening"
+          ]
+        },
+        "history": {
+          "title": "Gesiedenis",
+          "description": "Wys betalingsdatums, betaalde bedrae, en die betaalmetode wat gebruik is."
+        }
+      },
+      "m6": {
+        "title": "Module 6: Voertuig & Dienskonfigurasie",
+        "vehicles": {
+          "title": "Voertuie",
+          "description": "Bestuurders of draers kan meer as een voertuig registreer. Vereiste voertuigbeelde:",
+          "images": [
+            "Voorste aansig (plaat sigbaar)",
+            "Agterste aansig (plaat sigbaar)",
+            "Linkerkant aansig",
+            "Regterkant aansig"
+          ],
+          "footer": "Vervaagde of onduidelike beelde sal nie geverifieer word nie."
+        },
+        "capacity": {
+          "title": "Kapaciteit ikone",
+          "description": "Verteenwoordig werklike sitplek of laaikapasiteit. Kies slegs realistiese kapasiteite (bv. 'n 4-passasier voertuig kan nie as Minibus of Bus gekies word nie)."
+        },
+        "type_toggles": {
+          "title": "Voertuig tipe skakelaars",
+          "description": "Hierdie verteenwoordig die dienskategorie wat jy kan aanbied. Beskikbare tipes:",
+          "list": "Ekonomie • Troos • Premium VIP • Besigheid • SUV • Van • Minibus • Bus • Aflewering",
+          "on": "Skakel AAN → Jy ontvang versoeke vir daardie voertuig tipe.",
+          "off": "Skakel AF → Geen versoeke vir daardie voertuig tipe."
+        }
+      },
+      "m7": {
+        "title": "Module 7: Dokumente & Verifikasie",
+        "items": [
+          "Laai al die vereiste dokumente op; geen vervaagde of onduidelike dokumente word aanvaar nie.",
+          "Geverifieerde status beteken dokumente is hersien en goedgekeur deur die GetTranzport ondersteuningspan."
+        ]
+      },
+      "m8": {
+        "title": "Module 8: Optelarea Logika",
+        "description": "Gunsteling optel lande en provinsies/state bepaal die geografiese radius van jou operasie.",
+        "example": "Voorbeeld: As jy Kanada + Ontario kies, ontvang jy versoeke slegs binne Ontario."
+      }
+    }
+  },
+  "driver_manual_part_4": {
+    "s": {
+      "m9": {
+        "title": "Module 9: Kennisgewingsbeheer",
+        "description": "Hou alle kennisgewing skakelaars altyd AAN.",
+        "items": [
+          "AAN → Jy ontvang regstreekse rit kennisgewings",
+          "AF → Jy mag rit versoeke en opdaterings misloop"
+        ]
+      },
+      "m10": {
+        "title": "Module 10: Resensies & Prestasie",
+        "items": {
+          "reviews": "Resensies — Passasier terugvoer oor ry gedrag en houding",
+          "ratings": "Graderings — Berekende uit stergraderings; dit beïnvloed jou sigbaarheid, vertroue, en rit geleenthede"
+        }
+      },
+      "m11": {
+        "title": "Module 11: Draer / Vlootbestuur",
+        "items": {
+          "carrier": "Draer — Regs entiteit of individu wat verskeie bestuurders bestuur (alleen eienaar, vennootskap, of ingelyfde maatskappy)",
+          "driver": "Bestuurder — Individu met goedgekeurde voertuig en geverifieerde dokumente",
+          "drivers_under_me": "Bestuurders onder my — Geld wanneer 'n draer of bestuurder ander bestuurders onder een rekening bestuur"
+        }
+      },
+      "m12": {
+        "title": "Module 12: Persoonlike Inligting & Instellings",
+        "items": {
+          "profile": "Profielonderhoud — Persoonlike en korporatiewe inligting kan opgedateer word; alle data en dokumente is veilig versleuteld",
+          "other": "Ander instellings — Teken uit, app weergawe vertoon"
+        }
+      },
+      "footer": {
+        "text": "Einde van Bestuurder Handleiding. Vir ondersteuning, besoek",
+        "link_text": "KryTranzport Ondersteuning"
+      }
+    }
+  },
+  "faq": {
+    "faq_0": {
+      "s": {
+        "tag": "Vrae",
+        "t": "Gereelde Vrae",
+        "tabs": [
+          {
+            "label": "Algemeen",
+            "key": "general",
+            "items": [
+              {
+                "t": "Wat is GetTranzport.com?",
+                "d": "GetTranzport.com is 'n globale langafstand rit-huur platform waar professionele bestuurders hul eie tariewe stel, en passasiers die beste opsie onmiddellik in 'n deursigtige mark kies."
+              },
+              {
+                "t": "Hoe werk die platform?",
+                "d": "Bestuurders dien verskillende tariewe in, passasiers vergelyk opsies, kies die beste aanbod, en bevestig hul rit—vinnige, regverdig, en deursigtig."
+              },
+              {
+                "t": "Is GetTranzport.com wêreldwyd beskikbaar?",
+                "d": "Ja. Die platform werk in alle stede en lande, ondersteun verskeie tale, en aanvaar alle geldeenhede."
+              },
+              {
+                "t": "Hoe boek ek 'n rit?",
+                "d": "Voer jou afhaal- en bestemming in, hersien bestuurder prys indienings, kies die beste aanbod, en bevestig jou bespreking."
+              },
+              {
+                "t": "Watter tipe ritte ondersteun die platform?",
+                "d": "Die platform spesialiseer in langafstand, interstad, tussenstate, en grensoverschrijdende reise."
+              }
+            ]
+          },
+          {
+            "label": "Persoonlik",
+            "key": "personal",
+            "items": [
+              {
+                "t": "Kan ek my voorkeur bestuurder kies?",
+                "d": "Ja. Jy kan verskeie bestuurder pryse vergelyk en jou voorkeur bestuurder kies op grond van koste, gemak, gradering, of beskikbaarheid."
+              },
+              {
+                "t": "Watter persoonlike inligting is nodig?",
+                "d": "Slegs basiese besonderhede soos jou naam, afhaalpunt, bestemming, en aktiewe kontakbesonderhede."
+              },
+              {
+                "t": "Is my persoonlike data beskerm?",
+                "d": "Absoluut. Alle gebruikersinligting is versleuteld en hanteer volgens internasionale data-beskermingsstandaarde."
+              },
+              {
+                "t": "Kan ek 'n geboekte rit kanselleer?",
+                "d": "Ja. Kansellasies is toegelaat op grond van ons amptelike kansellasiebeleid, wat terugbetalingsreëls verduidelik afhangende van tyd en ritstatus."
+              },
+              {
+                "t": "Kan ek 'n bespreking vir iemand anders maak?",
+                "d": "Ja. Jy kan langafstand ritte vir familielede, vriende, of kliënte bespreek deur hul akkurate besonderhede te verskaf."
+              }
+            ]
+          },
+          {
+            "label": "Besigheid",
+            "key": "business",
+            "items": [
+              {
+                "t": "Ondersteun GetTranzport.com korporatiewe of besigheidsreise?",
+                "d": "Ja. Maatskappye kan langafstand ritte vir werknemers, uitvoerende beamptes, of kliënte bespreek met duidelike vooraf prysstelling."
+              },
+              {
+                "t": "Kan besighede toekomstige ritte skeduleer?",
+                "d": "Ja. Organisasies kan langafstand reise, lughawe oordragte, of herhalende reisbehoeftes vooraf skeduleer."
+              },
+              {
+                "t": "Hoe bevoordeel deursigtige prysstelling besighede?",
+                "d": "Besighede kan verskeie bestuurder tariewe onmiddellik vergelyk, wat hulle help om reisbegrotings meer effektief te bestuur."
+              },
+              {
+                "t": "Is daar 'n opsie vir besigheidsrekeninge?",
+                "d": "'n Besigheidsportaal sal maatskappye toelaat om besprekings te bestuur, ritte te volg, en reise vir verskeie personeel te organiseer."
+              },
+              {
+                "t": "Kry besighede fakture of kwitansies?",
+                "d": "Ja. Digitale kwitansies en fakture word outomaties gegenereer vir alle voltooide ritte."
+              }
+            ]
+          },
+          {
+            "label": "Bestuurders & Prysbeleid",
+            "key": "drivers-pricing-policy",
+            "items": [
+              {
+                "t": "Hoe teken bestuurders aan op GetTranzport.com?",
+                "d": "Bestuurders kan registreer deur vereiste dokumente, voertuig inligting, identifikasie, en bewys van geskiktheid om langafstand ritte te bedryf in te dien."
+              },
+              {
+                "t": "Wie stel die tariewe?",
+                "d": "Bestuurders stel hul eie rit pryse. Dit skep 'n privaatsektor-gedrewe mark waar passasiers uit verskeie bestuurder-ingediende aanbiedinge kan kies."
+              },
+              {
+                "t": "Hoe verseker die platform prys billikheid?",
+                "d": "Passasiers sien alle bestuurder pryse onmiddellik voor besprekings, wat openheid, mededinging, en deursigtige besluitneming verseker."
+              },
+              {
+                "t": "Watter dokumente het bestuurders nodig om aan te sluit?",
+                "d": "Bestuurders moet verskaf: Geldige bestuurder se lisensie, Voertuig dokumente, Bewys van versekering, Nasionale ID, Bestuurder foto, Voertuig foto, Magtigingsbrief indien die voertuig eienaar verskil van die bestuurder, Eienaar se nasionale ID (indien van toepassing)."
+              },
+              {
+                "t": "Betaal bestuurders kommissies?",
+                "d": "Ja. 'n Klein markdiensfooi word afgetrek per voltooide rit om platformbedrywighede te ondersteun."
+              },
+              {
+                "t": "Kan bestuurders ritte kanselleer?",
+                "d": "Ja, maar slegs vir geldige redes soos voertuig probleme, noodgevalle, verkeerde passasier besonderhede, of veiligheidskwessies. Gereelde kansellasies kan boetes aantrek."
+              },
+              {
+                "t": "Hoe vinnig ontvang bestuurders betaling?",
+                "d": "Betalings word veilig verwerk en oorgedra na die bestuurder se voorkeur uitbetalingsmetode gebaseer op hul land se uitbetalingsbeleid."
+              },
+              {
+                "t": "Is prysveranderinge toegelaat?",
+                "d": "Bestuurders kan hul tariewe enige tyd aanpas voordat die passasier 'n aanbod kies. Sodra aanvaar, word die prys finaal."
+              }
+            ]
+          }
+        ],
+        "footer": {
+          "t": "Het jy meer hulp nodig?",
+          "link": "kontak ons"
+        }
+      }
+    }
+  },
   "footer": {
     "s": {
       "0": {
@@ -542,6 +871,191 @@
       }
     }
   },
+  "passenger_manual_part_1": {
+    "s": {
+      "header": {
+        "title": "GetTranzport Passasier Web & Mobiele Toepassings",
+        "subtitle": "Gedetailleerde operasionele tutoriaal — knoppie-tot-knoppie gids vir passasiers."
+      },
+      "nav": {
+        "title": "Inhoud",
+        "module_label": "Module"
+      },
+      "m1": {
+        "title": "Module 1: Teken in & Rekening Toegang",
+        "description": "GetTranzport gebruik 'n enkele verifikasievloei vir beide nuwe passasier registrasie en bestaande passasier teken in. Dieselfde teken in/OTP skerms geld vir elkeen.",
+        "methods_title": "Teken in metodes",
+        "methods": [
+          "Gaan voort met Google Rekening",
+          "Gaan voort met E-posadres",
+          "Gaan voort met Telefoonnommer"
+        ],
+        "steps_title": "Stappe",
+        "steps": [
+          "Maak die GetTranzport Web Toepassing of Mobiele Toepassing oop",
+          "Kies een teken in metode (Google, E-pos, of Telefoon)",
+          "Voer die vereiste geloofsbrief in",
+          "Klik op Versoek Teken in Kode",
+          "Voer die 6-syfer OTP wat aan jou gestuur is in",
+          "Klik op Verifieer"
+        ],
+        "system_behavior": {
+          "title": "Stelsels gedrag",
+          "items": [
+            "As die geloofsbrief nuut is → 'n passasier rekening word outomaties geskep",
+            "As die geloofsbrief reeds bestaan → jy is ingelog op die bestaande rekening",
+            "Geen wagwoord word geskep of gestoor"
+          ]
+        }
+      },
+      "m2": {
+        "title": "Module 2: Skep 'n Rit of Aflewering Versoek",
+        "types_title": "Rit tipes beskikbaar",
+        "types": [
+          "Rit / Km (afstand-gebaseerde ritte)",
+          "Rit / Uur (uurlikse ritte)",
+          "Aflewering / Kg (pakket aflewering)"
+        ],
+        "actions_title": "Jou aksies",
+        "actions": [
+          "Kies rit tipe (Rit/Km, Rit/Uur, of Aflewering/Kg)",
+          "Voer afhaal plek in",
+          "Voer aflewer plek in",
+          "Kies afhaal datum en tyd",
+          "Kies aantal passasiers of pakket gewig",
+          "Kies voorkeur voertuig tipe (indien van toepassing)",
+          "Dien rit of aflewering versoek in"
+        ],
+        "next_steps": {
+          "title": "Wat gebeur volgende",
+          "text": "Jou versoek word uitgesaai na bestuurders wie se afhaal area ooreenstem met die versoek plek, voertuig tipe ooreenstem met die versoek, en beskikbaarheid aktief is."
+        }
+      }
+    }
+  },
+  "passenger_manual_part_2": {
+    "s": {
+      "m3": {
+        "title": "Module 3: Bestuurder Aanbiedinge & Keuse",
+        "description": "Nadat jy 'n versoek ingedien het, kan verskeie bestuurders tariewe aanbied. Elke aanbod toon die bestuurder se naam, voertuigbesonderhede, voertuig tipe, en die aangebied tariefprys.",
+        "actions_title": "Jou aksies",
+        "actions": [
+          "Herbekijk alle bestuurder aanbiedinge versigtig",
+          "Vergelyk prys, voertuig tipe, en bestuurder profiel",
+          "Kies een voorkeur bestuurder"
+        ],
+        "next_steps": {
+          "title": "Wat gebeur volgende",
+          "text": "Die geselekteerde bestuurder beweeg na Geskeduleerde Rit. Ander bestuurder aanbiedinge word outomaties gesluit."
+        }
+      },
+      "m4": {
+        "title": "Module 4: Betaling & Rit Bevestiging",
+        "methods_title": "Betalingsmetodes",
+        "methods": [
+          "Stripe (kaartbetaling)",
+          "PayPal (PayPal rekening aanmelding)"
+        ],
+        "actions_title": "Jou aksies",
+        "actions": [
+          "Bevestig geselekteerde bestuurder",
+          "Gaan voort na betaling",
+          "Voltooi betaling met Stripe of PayPal"
+        ],
+        "after_payment": {
+          "title": "Na betaling",
+          "items": [
+            "Betalingsbevestiging bevestig onmiddellik die rit en sluit ritbesonderhede",
+            "In-app oproep en klets word geaktiveer",
+            "Ritstatus word onmiddellik Bevestig na suksesvolle betaling"
+          ]
+        }
+      },
+      "m5": {
+        "title": "Module 5: Kommunikasie met Bestuurder",
+        "channels_title": "Kanale",
+        "channels": [
+          "In-app Oproep",
+          "In-app Klets Messenger"
+        ],
+        "rules_title": "Reëls",
+        "rules": [
+          "Kommunikasie word slegs beskikbaar na betaling",
+          "Alle oproepe en klets is gratis, veilig, en word vir veiligheid en ondersteuning geregistreer"
+        ],
+        "best_practice": {
+          "title": "Beste praktyk",
+          "text": "Gebruik klets vir afhaalbevestigings; gebruik oproep vir dringende koördinering."
+        }
+      },
+      "m6": {
+        "title": "Module 6: Rit Lewe Siklus (Passasier Uitsig)",
+        "items": {
+          "scheduled": {
+            "title": "Geskeduleerde Rit",
+            "text": "Rit is bespreek en bevestig; wag vir afhaaltyd."
+          },
+          "in_progress": {
+            "title": "In Vordering",
+            "text": "Ritstatus verander na In Vordering wanneer die bestuurder die reis begin. Jy kan rit vordering volg."
+          },
+          "completed": {
+            "title": "Voltooide Rit",
+            "text": "Rit voltooi wanneer jy die bespreekte bestemming bereik. Dit beweeg na Voltooide Ritte geskiedenis."
+          },
+          "cancelled": {
+            "title": "Gekanselleerde Rit",
+            "text": "Enige rit wat gekanselleer word voor die geskeduleerde tyd verskyn in Voltooide Ritte vir rekorddoeleindes."
+          }
+        }
+      }
+    }
+  },
+  "passenger_manual_part_3": {
+    "s": {
+      "m7": {
+        "title": "Module 7: Graderings & Resensies",
+        "p1": "Na voltooiing van die rit, word jy gevra om die bestuurder te gradeer met stergraderings en om opsionele skriftelike terugvoer te gee.",
+        "p2": "Graderings beïnvloed die bestuurder se prestasiescore; jou terugvoer help om dienskwaliteit te verbeter."
+      },
+      "m8": {
+        "title": "Module 8: Betalings & Ontvangste",
+        "description": "Jy kan voltooide betalings, rit ontvangste, en die betaalmetode wat gebruik is, sien.",
+        "receipts_title": "Ontvangste sluit in",
+        "items": [
+          "Afhaal- en afleweringsbesonderhede",
+          "Betaalde tarief",
+          "Datum en tyd",
+          "Betalingsverwysing"
+        ]
+      },
+      "m9": {
+        "title": "Module 9: Kennisgewings",
+        "description": "Kennisgewing waarskuwings sluit bestuurder aanbiedinge, rit bevestiging, bestuurder aankomsopdaterings, en rit voltooiing kennisgewings in.",
+        "note": "Hou kennisgewings AAN om te verhoed dat jy opdaterings mis."
+      },
+      "m10": {
+        "title": "Module 10: Profiel & Instellings",
+        "items": [
+          "Profielbestuur — Werk persoonlike inligting en kontakbesonderhede by. Alle passasiersdata is veilig versleuteld.",
+          "Ander opsies — Teken uit, app weergawe vertoon"
+        ]
+      },
+      "notes": {
+        "title": "Belangrike Passasier Notas",
+        "items": [
+          "Herlees altyd bestuurder aanbiedinge versigtig voor seleksie",
+          "Verseker dat betaling voltooi is om jou rit te bevestig",
+          "Gebruik in-app kommunikasie vir veiligheid",
+          "Gee eerlike graderings na elke rit"
+        ]
+      },
+      "footer": {
+        "text": "Einde van Passasier Handleiding. Vir ondersteuning, besoek",
+        "link_text": "KryTranzport Ondersteuning"
+      }
+    }
+  },
   "resend_otp_code": "Stuur kode weer in",
   "resend_otp_email": "Het nie 'n kode gekry nie?",
   "ride_pick_up_am": "AM",
@@ -556,6 +1070,37 @@
   "sign_up_email_text": "Deur te registreer, stem jy in tot ons",
   "sign_up_email_text_2": "soosook die",
   "sign_up_phone_label": "Telefoon Nommer",
+  "support": {
+    "support_0": {
+      "s": {
+        "tag": "klantondersteuning",
+        "t": "Het u enige vraag? Stuur 'n boodskap",
+        "cards": [
+          {
+            "t": "24/7 Lewende Klets",
+            "badge": "AANLYN",
+            "d": "Kontak met kliëntediens."
+          },
+          {
+            "t": "Skeduleer 'n Bel",
+            "d": "Altijd beskikbaar (slegs kantoorure).",
+            "label": "Skeduleer"
+          }
+        ],
+        "form": {
+          "t": "Stuur 'n Boodskap Deur Kontakvorm",
+          "d": "Ons is hier om u te help met enige vrae wat u mag hê. Vul asseblief die onderstaande vorm in en ons sal so gou as moontlik by u terugkom.",
+          "l_01": "Naam",
+          "lp_01": "U volle naam",
+          "l_02": "E-pos",
+          "lp_02": "U e-posadres",
+          "l_03": "Boodskap",
+          "lp_03": "U boodskap",
+          "b_01": "Stuur Boodskap"
+        }
+      }
+    }
+  },
   "tab_return": "Terug",
   "verify_email_text": "Ons het die kode na jou gestuur",
   "verify_email_text_2": "asseblief, kyk daarna en voer die kode in",
