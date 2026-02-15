@@ -9,6 +9,9 @@ import ReviewsTab from "@/components/main/carriers/settings/tabs/reviews-tab";
 import SupportTab from "@/components/main/carriers/settings/tabs/support-tab";
 import UsersTab from "@/components/main/carriers/settings/tabs/users-tab";
 import VehicleTab from "@/components/main/carriers/settings/tabs/vehicle-tab";
+import BackButton from "@/components/ui/buttons/back-button";
+import EmptyUI from "@/components/ui/empty-ui/empty-ui";
+import { cn } from "@/lib/utils";
 import { Metadata } from "next";
 import { use } from "react";
 
@@ -21,7 +24,7 @@ export default function Page(props: {
 }) {
   const { tab, query, page } = use(props.searchParams);
 
-  const currentTab = tab || "carrier-profile";
+  const currentTab = tab;
   const currentQuery = query || "overview";
 
   const renderTabContent = () => {
@@ -52,10 +55,32 @@ export default function Page(props: {
   };
 
   return (
-    <main className="grid size-full gap-6 overflow-hidden bg-white px-4 py-8 pb-20 lg:grid-cols-[283px_1fr] lg:pb-8">
-      <SettingsTab currentTab={currentTab} />
-      <section className="border-Grey-50 h-full w-full overflow-hidden rounded-xl border px-4 py-8 hover:overflow-x-hidden hover:overflow-y-auto">
-        {renderTabContent()}
+    <main className="grid size-full gap-6 overflow-hidden bg-white px-4 py-8 pb-20 lg:grid-cols-[283px_1fr] lg:pb-14">
+      <div className={cn(currentTab ? "hidden lg:block" : "block")}>
+        <SettingsTab currentTab={currentTab ?? ""} />
+      </div>
+      <section
+        className={cn(
+          "border-Grey-50 h-full w-full overflow-hidden rounded-xl border px-4 py-8 hover:overflow-x-hidden hover:overflow-y-auto",
+          !currentTab ? "hidden lg:block" : "block",
+        )}
+      >
+        {currentTab && (
+          <div className="mb-6 lg:hidden">
+            <BackButton />
+          </div>
+        )}
+        {currentTab ? (
+          renderTabContent()
+        ) : (
+          <div className="h-full lg:flex lg:items-center lg:justify-center">
+            <EmptyUI
+              iconSource="/svgs/setting.svg"
+              content="Carrier/driver settings"
+              descripton="Choose a setting from the menu to get started"
+            />
+          </div>
+        )}
       </section>
     </main>
   );
