@@ -17,7 +17,7 @@ export default async function CarrierProfileTab({
       <h2 className="text-xl font-semibold text-black">
         {entityType === "individual"
           ? "Individual Driver Profile"
-          : "Carrier / Legal Entity profile"}
+          : "Carrier / Legal Entity Profile"}
       </h2>
       <CarrierProfileForm
         entityType={entityType}
