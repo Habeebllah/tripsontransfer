@@ -10,12 +10,12 @@ export const settingsTabs = [
   {
     icon: UsersIcon,
     query: "carrier-profile",
-    text: "Carrier profile",
+    text: "Carrier Profile",
   },
   {
     icon: UsersIcon,
     query: "carrier-individual-profile",
-    text: "Carrier Individual profile",
+    text: "Individual Driver Profile",
   },
   {
     icon: VehicleIcon,
