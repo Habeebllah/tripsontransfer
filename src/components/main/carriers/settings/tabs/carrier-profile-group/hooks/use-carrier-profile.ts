@@ -41,9 +41,9 @@ export const useCarrierProfile = () => {
   }, [reset]);
 
   const onSubmit = async (data: CarrierProfileFormSchemaType) => {
-    console.log("Carrier Profile Data:", data);
+    console.log("Carrier / Legal Entity profile Data:", data);
     await new Promise((resolve) => setTimeout(resolve, 1000));
-    showToast("Updated carrier profile successfully");
+    showToast("Updated Carrier / Legal Entity profile successfully");
   };
 
   return {
