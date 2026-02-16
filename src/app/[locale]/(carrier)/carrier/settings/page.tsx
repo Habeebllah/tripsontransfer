@@ -30,7 +30,9 @@ export default function Page(props: {
   const renderTabContent = () => {
     switch (currentTab) {
       case "carrier-profile":
-        return <CarrierProfileTab />;
+        return <CarrierProfileTab entityType="legalEntity" />;
+      case "carrier-individual-profile":
+        return <CarrierProfileTab entityType="individual" />;
       case "personal-info":
         return <AccountProfileTab />;
       case "vehicle":

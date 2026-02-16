@@ -13,6 +13,11 @@ export const settingsTabs = [
     text: "Carrier profile",
   },
   {
+    icon: UsersIcon,
+    query: "carrier-individual-profile",
+    text: "Carrier Individual profile",
+  },
+  {
     icon: VehicleIcon,
     query: "vehicle",
     text: "Vehicles",

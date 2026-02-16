@@ -1,39 +1,36 @@
 "use client";
 
-import RadioButton from "@/components/ui/form/radio-button";
-import { useCarrierProfile } from "./hooks/use-carrier-profile";
 import IndividualCarrierForm from "./individual-carrier-form";
 import LegalEntityCarrierForm from "./legal-entity-carrier-form";
-import { cn } from "@/lib/utils";
 
-const ENTITYTYPES: {
-  name: string;
-  value: "individual" | "legalEntity";
-  desc: string;
-}[] = [
-  {
-    name: "Driver (Individual)",
-    value: "individual",
-    desc: "",
-  },
-  {
-    name: "Carrier (Company or Sole Proprietor)",
-    value: "legalEntity",
-    desc: "",
-  },
-];
+// const ENTITYTYPES: {
+//   name: string;
+//   value: "individual" | "legalEntity";
+//   desc: string;
+// }[] = [
+//   {
+//     name: "Driver (Individual)",
+//     value: "individual",
+//     desc: "",
+//   },
+//   {
+//     name: "Carrier (Company or Sole Proprietor)",
+//     value: "legalEntity",
+//     desc: "",
+//   },
+// ];
 
 type CarrierProfileFormProps = {
   individualProfile: IndividualCarrierData | null;
   legalProfile: LegalCarrierData | null;
+  entityType: "individual" | "legalEntity";
 };
 
 export default function CarrierProfileForm({
   individualProfile,
   legalProfile,
+  entityType,
 }: CarrierProfileFormProps) {
-  const { setValue, entityType } = useCarrierProfile();
-
   const renderSetupStep = () => {
     switch (entityType) {
       case "individual":
@@ -41,13 +38,13 @@ export default function CarrierProfileForm({
       case "legalEntity":
         return <LegalEntityCarrierForm profile={legalProfile} />;
       default:
-        return;
+        return null;
     }
   };
 
   return (
-    <div className="col-start w-full gap-6">
-      <div className="col-start w-full gap-2">
+    <div className="w-full pb-10">
+      {/* <div className="col-start w-full gap-2">
         {ENTITYTYPES.map((type, idx) => (
           <button
             onClick={() => setValue("entityType", type.value)}
@@ -68,7 +65,7 @@ export default function CarrierProfileForm({
             </div>
           </button>
         ))}
-      </div>
+      </div> */}
       <div className="w-full">{renderSetupStep()}</div>
     </div>
   );
