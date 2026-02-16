@@ -16,7 +16,7 @@ export default async function CarrierProfileTab({
     <div className="col-center gap-5">
       <h2 className="text-xl font-semibold text-black">
         {entityType === "individual"
-          ? "Carrier Individual Profile"
+          ? "Individual Driver Profile"
           : "Carrier Profile"}
       </h2>
       <CarrierProfileForm

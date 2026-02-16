@@ -240,7 +240,7 @@ export const useLegalEntityCarrierForm = (profile: LegalCarrierData | null) => {
       } else {
         showToast(
           response.message ||
-            "Carrier individual profile Updated successfully!",
+            "Individual Driver profile Updated successfully!",
         );
       }
     } catch{
