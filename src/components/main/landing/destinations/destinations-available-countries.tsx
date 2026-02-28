@@ -1,16 +1,8 @@
-"use client";
-
-import { getI18nData } from "@/helpers/i18n-helper";
-import { CountryOfOperationSchema } from "@/types/translation";
 import countries from "@/utils/country.json";
 import languageToCountryCodeMap from "@/utils/language-country-map";
 import Image from "next/image";
-import { useTranslation } from "react-i18next";
 
 export default function DestinationsAvailableCountries() {
-  const { t } = useTranslation();
-  const td = getI18nData<CountryOfOperationSchema>(t, "operation", "des_01.s");
-
   return (
     <section>
       <div className="container py-12 md:py-20">
@@ -32,10 +24,10 @@ export default function DestinationsAvailableCountries() {
                   strokeLinejoin="round"
                 />
               </svg>
-              {td?.wt_01}
+              Why GetTranzport
             </h4>
             <h2 className="max-w-101.25 text-center text-3xl font-bold md:text-4xl lg:text-5xl">
-              {td?.wp_01}
+              Our Extensive Coverage
             </h2>
           </div>
           <ul className="mt-6 grid w-full grid-cols-2 items-start gap-5 px-4 md:grid-cols-3 md:px-8 lg:grid-cols-4">

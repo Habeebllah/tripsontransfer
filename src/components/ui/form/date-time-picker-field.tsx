@@ -10,7 +10,6 @@ import {
   PopoverTrigger,
 } from "@/components/ui/popover";
 import { Button } from "@/components/ui/button";
-import { useTranslation } from "react-i18next";
 
 type DateTimePickerFieldProps = InputHTMLAttributes<HTMLInputElement> & {
   label: string;
@@ -43,7 +42,6 @@ export default function DateTimePickerField({
   showRenderLabel = false,
   renderLabel,
 }: DateTimePickerFieldProps) {
-  const { t } = useTranslation();
   const [isCalendarOpen, setIsCalendarOpen] = useState(false);
   const [isTimePickerOpen, setIsTimePickerOpen] = useState(false);
 
@@ -154,11 +152,7 @@ export default function DateTimePickerField({
               )}
             >
               <CalendarIcon className="h-4 w-4" />
-              {date ? (
-                format(date, "PPP")
-              ) : (
-                <span>{t("ride_pick_up_date")}</span>
-              )}
+              {date ? format(date, "PPP") : <span>Select date</span>}
             </Button>
           </PopoverTrigger>
           <PopoverContent className="w-auto p-0">
@@ -185,7 +179,7 @@ export default function DateTimePickerField({
                 inputClassName,
               )}
             >
-              {time ? time : <span>{t("ride_pick_up_time")}</span>}
+              {time ? time : <span>Select time</span>}
             </Button>
           </PopoverTrigger>
           <PopoverContent className="w-auto p-0">
@@ -240,14 +234,14 @@ export default function DateTimePickerField({
                     onClick={() => setAmpm("AM")}
                     className="bg-Secondary-900 h-10 w-16 text-white uppercase"
                   >
-                    {t("ride_pick_up_am")}
+                    AM
                   </Button>
                   <Button
                     variant={ampm === "PM" ? "default" : "outline"}
                     onClick={() => setAmpm("PM")}
                     className="bg-Secondary-900 h-10 w-16 text-white uppercase"
                   >
-                    {t("ride_pick_up_pm")}
+                    PM
                   </Button>
                 </div>
               </div>
@@ -255,7 +249,7 @@ export default function DateTimePickerField({
                 onClick={handleDoneClick}
                 className="bg-Secondary-900 mt-4"
               >
-                {t("ride_pick_up_done_text")}
+                Done
               </Button>
             </div>
           </PopoverContent>

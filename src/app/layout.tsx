@@ -1,18 +1,16 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import "../globals.css";
+import "./globals.css";
 import { cn } from "@/lib/utils";
-import { inter } from "../../../public/fonts";
 import { Toaster } from "sonner";
 import { ApplicationProvider } from "@/context/application-context";
 import NextTopLoader from "nextjs-toploader";
-import initTranslations from "../i18n";
-import TranslationsProvider from "@/context/translations-provider";
 import MapProvider from "@/context/map-provider";
 import { GoogleOAuthProvider } from "@react-oauth/google";
 import { AuthProvider } from "@/context/authenticaion-context";
 import { getUserApi } from "@/services/apis/auth.api";
 import SiteUnderConstructionInfo from "@/components/ui/widgets/site-under-construction-info";
+import { inter } from "../../public/fonts";
 
 export const metadata: Metadata = {
   title: {
@@ -23,18 +21,11 @@ export const metadata: Metadata = {
     "GetTranzport.com is a world-wide long-distance ride-hiring and intercity mobility platform created to transform the global transportation landscape. Registered on August 20, 2024, GetTranzport.com was founded by Mr. Adewale Raheem with a clear mission to end the era of transportation companies dictating unfair fare prices to passengers. The platform introduces a revolutionary model where professional drivers set their own fare prices, and passengers instantly receive multiple quotes to choose from. This transparent pricing method is known as a 'private-sector-driven marketplace', where GetTranzport.com acts purely as an intermediary, ensuring fairness and balance without interfering in fare decisions. ",
 };
 
-const i18nNamespaces = ["website"];
-
 interface LayoutProps {
-  params: Promise<{
-    locale: string;
-  }>;
   children: React.ReactNode;
 }
 
-export default async function RootLayout({ children, params }: LayoutProps) {
-  const { locale } = await params;
-  const { resources } = await initTranslations(locale, i18nNamespaces);
+export default async function RootLayout({ children }: LayoutProps) {
   const user = await getUserApi();
 
   return (
@@ -70,29 +61,23 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             gtag('config', 'AW-17776055891');
           `}
         </Script>
-        <TranslationsProvider
-          resources={resources}
-          locale={locale}
-          namespaces={i18nNamespaces}
+        <GoogleOAuthProvider
+          clientId={process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID as string}
         >
-          <GoogleOAuthProvider
-            clientId={process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID as string}
-          >
-            <ApplicationProvider>
-              <AuthProvider
-                initialUser={user.ok ? user.body.data : null}
-                authenticated={user.ok}
-              >
-                <MapProvider>
-                  <SiteUnderConstructionInfo />
-                  <NextTopLoader showSpinner={false} />
-                  {children}
-                  <Toaster position="top-right" />
-                </MapProvider>
-              </AuthProvider>
-            </ApplicationProvider>
-          </GoogleOAuthProvider>
-        </TranslationsProvider>
+          <ApplicationProvider>
+            <AuthProvider
+              initialUser={user.ok ? user.body.data : null}
+              authenticated={user.ok}
+            >
+              <MapProvider>
+                <SiteUnderConstructionInfo />
+                <NextTopLoader showSpinner={false} />
+                {children}
+                <Toaster position="top-right" />
+              </MapProvider>
+            </AuthProvider>
+          </ApplicationProvider>
+        </GoogleOAuthProvider>
       </body>
     </html>
   );

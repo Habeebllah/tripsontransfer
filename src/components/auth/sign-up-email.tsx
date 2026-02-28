@@ -6,7 +6,6 @@ import InputField from "../ui/form/input-field";
 import { EmailSignUpSchemaType } from "./schemas"; // Updated import to specific schema
 import SubmitButton from "../ui/buttons/submit-button";
 import { DialogClose } from "../ui/dialog";
-import { useTranslation } from "react-i18next";
 
 type SignUpEmailProps = {
   register: UseFormRegister<EmailSignUpSchemaType>;
@@ -23,16 +22,14 @@ export default function SignUpEmail({
   email,
   isSubmitting,
 }: SignUpEmailProps) {
-  const { t } = useTranslation();
-
   return (
     <div className="col-start gap-5">
       <form onSubmit={onSubmit} className="w-full space-y-5">
         <InputField
           icon={""}
           showIcon={false}
-          label={t("sign_up_email_label")}
-          placeholder={t("sign_up_email_placeholder")}
+          label={"Email"}
+          placeholder={"Your email address"}
           type="email"
           {...register("email")}
           errorMessage={errors}
@@ -43,26 +40,26 @@ export default function SignUpEmail({
           isSubmitting={isSubmitting}
           className="w-full"
         >
-          {t("sign_up_email_button")}
+          Request OTP
         </SubmitButton>
       </form>
       <p className="mx-auto max-w-100 text-center text-sm font-normal md:text-base">
-        {t("sign_up_email_text")}{" "}
+        By registering, you agree to our{" "}
         <DialogClose asChild>
           <Link
             href={"/privacy-policy"}
             className="text-Aqua-300 font-semibold"
           >
-            {t("link_privacy_policy")}
+            Privacy Policy
           </Link>
         </DialogClose>
-        , {t("sign_up_email_text_2")}{" "}
+        , as well as the{" "}
         <DialogClose asChild>
           <Link
             href={"/service-agreement"}
             className="text-Aqua-300 font-semibold"
           >
-            {t("link_service_agreement")}
+            Service Agreement
           </Link>
         </DialogClose>
       </p>

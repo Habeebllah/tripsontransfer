@@ -134,7 +134,7 @@ export function MapDisplay({ className, from, to }: MapDisplayProps) {
   return (
     <div
       className={cn(
-        "relative order-1 h-[250px] w-full max-w-full border bg-gray-200 lg:order-2 lg:h-full lg:rounded-2xl",
+        "relative order-1 h-62.5 w-full max-w-full border bg-gray-200 lg:order-2 lg:h-full lg:rounded-2xl",
         className,
       )}
     >

@@ -1,14 +1,6 @@
-"use client";
-
-import { getI18nData } from "@/helpers/i18n-helper";
-import { DriverSchema } from "@/types/translation";
 import Image from "next/image";
-import { useTranslation } from "react-i18next";
 
 export default function DriverWhy() {
-  const { t } = useTranslation();
-  const td = getI18nData<DriverSchema>(t, "driver", "d_0.s");
-
   return (
     <section>
       <div className="container py-12 md:py-20">
@@ -30,37 +22,49 @@ export default function DriverWhy() {
                   strokeLinejoin="round"
                 />
               </svg>
-              {td?.w_t0}
+              Why GetTranzport
             </h4>
             <h2 className="max-w-101.25 text-center text-3xl font-bold md:text-4xl lg:text-5xl">
-              {td?.w_t1}
+              Why Partner with Us
             </h2>
           </div>
         </div>
         <div className="grid w-full gap-6 lg:grid-cols-3">
           <div className="col-start gap-6">
-            {td &&
-              td.f.slice(0, 2).map((feature, idx) => (
-                <div
-                  key={idx}
-                  className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6"
-                >
-                  <Image
-                    src={`/svgs/driver-${idx + 1}.svg`}
-                    alt="icon"
-                    width={80}
-                    height={80}
-                  />
-                  <div className="col-start gap-4">
-                    <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
-                      {feature.t}
-                    </h3>
-                    <p className="text-Grey-500 text-sm font-normal md:text-base">
-                      {feature.d}
-                    </p>
-                  </div>
-                </div>
-              ))}
+            <div className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6">
+              <Image
+                src="/svgs/driver-1.svg"
+                alt="icon"
+                width={80}
+                height={80}
+              />
+              <div className="col-start gap-4">
+                <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
+                  Choose Your Hours
+                </h3>
+                <p className="text-Grey-500 text-sm font-normal md:text-base">
+                  Work when it suits you—day, night, weekends. Accept rides that
+                  match your own routine without minimum or maximum limits.
+                </p>
+              </div>
+            </div>
+            <div className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6">
+              <Image
+                src="/svgs/driver-2.svg"
+                alt="icon"
+                width={80}
+                height={80}
+              />
+              <div className="col-start gap-4">
+                <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
+                  Transparent & Fair Pay
+                </h3>
+                <p className="text-Grey-500 text-sm font-normal md:text-base">
+                  We guarantee clear rates—what you see is what you earn. No
+                  surprises or phantom deductions.
+                </p>
+              </div>
+            </div>
           </div>
           <div className="w-full">
             <Image
@@ -72,28 +76,40 @@ export default function DriverWhy() {
             />
           </div>
           <div className="col-start gap-6">
-            {td &&
-              td.f.slice(2).map((feature, idx) => (
-                <div
-                  key={idx}
-                  className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6"
-                >
-                  <Image
-                    src={`/svgs/driver-${idx + 3}.svg`}
-                    alt="icon"
-                    width={80}
-                    height={80}
-                  />
-                  <div className="col-start gap-4">
-                    <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
-                      {feature.t}
-                    </h3>
-                    <p className="text-Grey-500 text-sm font-normal md:text-base">
-                      {feature.d}
-                    </p>
-                  </div>
-                </div>
-              ))}
+            <div className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6">
+              <Image
+                src="/svgs/driver-3.svg"
+                alt="icon"
+                width={80}
+                height={80}
+              />
+              <div className="col-start gap-4">
+                <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
+                  More Rides, More Income
+                </h3>
+                <p className="text-Grey-500 text-sm font-normal md:text-base">
+                  Tap into our growing user base. Receive ride requests
+                  automatically in your preferred geofenced area.
+                </p>
+              </div>
+            </div>
+            <div className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6">
+              <Image
+                src="/svgs/driver-4.svg"
+                alt="icon"
+                width={80}
+                height={80}
+              />
+              <div className="col-start gap-4">
+                <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
+                  Tools & Support You Can Trust
+                </h3>
+                <p className="text-Grey-500 text-sm font-normal md:text-base">
+                  Access real-time trip tracking, driver ratings, local support,
+                  and a dashboard that makes managing rides easy.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </div>

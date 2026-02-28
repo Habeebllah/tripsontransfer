@@ -13,14 +13,12 @@ import { Minus, Plus } from "lucide-react";
 import Image from "next/image";
 import { useBooking } from "@/context/booking-context";
 import BaseButton from "@/components/ui/buttons/base-button";
-import { HeroSchema } from "@/types/translation";
 
 interface KidsSeatModalProps {
   children: React.ReactNode;
-  td: HeroSchema;
 }
 
-export default function KidsSeatModal({ children, td }: KidsSeatModalProps) {
+export default function KidsSeatModal({ children }: KidsSeatModalProps) {
   const { kids, setKids } = useBooking();
   const [open, setOpen] = useState(false);
   const [infant, setInfant] = useState(kids.infant);
@@ -43,9 +41,10 @@ export default function KidsSeatModal({ children, td }: KidsSeatModalProps) {
       <DialogTrigger asChild>{children}</DialogTrigger>
       <DialogContent className="max-h-[89vh] overflow-auto p-2! sm:max-w-106.25 md:p-6!">
         <DialogHeader>
-          <DialogTitle className="text-start!">{td.tk_02}</DialogTitle>
+          <DialogTitle className="text-start!">Kids</DialogTitle>
         </DialogHeader>
         <div className="grid gap-4 py-4">
+          {/* Infant Carrier */}
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
               <Image
@@ -57,10 +56,10 @@ export default function KidsSeatModal({ children, td }: KidsSeatModalProps) {
               />
               <div>
                 <p className="text-sm font-medium sm:text-base">
-                  {td.tk_001}
+                  Infant carrier
                 </p>
                 <p className="text-xs text-gray-500 sm:text-sm">
-                  {td.tkd_001}
+                  Up to 10 kg, 6 months
                 </p>
               </div>
             </div>
@@ -69,25 +68,26 @@ export default function KidsSeatModal({ children, td }: KidsSeatModalProps) {
                 type="button"
                 variant="ghost"
                 onClick={() => setInfant(Math.max(0, infant - 1))}
-                className="border-Grey-900 bg-Grey-900 flex-center size-6 rounded-full border p-0 text-white md:size-8"
+                className="border-Grey-900 bg-Grey-900 flex size-6 items-center justify-center rounded-full border p-0 text-white md:size-8"
                 disabled={infant === 0}
               >
                 <Minus />
               </Button>
-              <span className="flex-center bg-Grey-10 border-Grey-100 size-12 rounded-lg border text-center">
+              <span className="bg-Grey-10 border-Grey-100 flex size-12 items-center justify-center rounded-lg border text-center">
                 {infant}
               </span>
               <Button
                 type="button"
                 variant="ghost"
                 onClick={() => setInfant(infant + 1)}
-                className="border-Grey-900 bg-Grey-900 flex-center size-6 rounded-full border p-0 text-white md:size-8"
+                className="border-Grey-900 bg-Grey-900 flex size-6 items-center justify-center rounded-full border p-0 text-white md:size-8"
               >
                 <Plus />
               </Button>
             </div>
           </div>
 
+          {/* Convertible Seat */}
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
               <Image
@@ -99,10 +99,10 @@ export default function KidsSeatModal({ children, td }: KidsSeatModalProps) {
               />
               <div>
                 <p className="text-sm font-medium sm:text-base">
-                  {td.tk_002}
+                  Convertible seat
                 </p>
                 <p className="text-xs text-gray-500 sm:text-sm">
-                  {td.tkd_002}
+                  9-10 kg, 0-7 years
                 </p>
               </div>
             </div>
@@ -111,25 +111,26 @@ export default function KidsSeatModal({ children, td }: KidsSeatModalProps) {
                 type="button"
                 variant="ghost"
                 onClick={() => setConvertible(Math.max(0, convertible - 1))}
-                className="border-Grey-900 bg-Grey-900 flex-center size-6 rounded-full border p-0 text-white md:size-8"
+                className="border-Grey-900 bg-Grey-900 flex size-6 items-center justify-center rounded-full border p-0 text-white md:size-8"
                 disabled={convertible === 0}
               >
                 <Minus />
               </Button>
-              <span className="flex-center bg-Grey-10 border-Grey-100 size-12 rounded-lg border text-center">
+              <span className="bg-Grey-10 border-Grey-100 flex size-12 items-center justify-center rounded-lg border text-center">
                 {convertible}
               </span>
               <Button
                 type="button"
                 variant="ghost"
                 onClick={() => setConvertible(convertible + 1)}
-                className="border-Grey-900 bg-Grey-900 flex-center size-6 rounded-full border p-0 text-white md:size-8"
+                className="border-Grey-900 bg-Grey-900 flex size-6 items-center justify-center rounded-full border p-0 text-white md:size-8"
               >
                 <Plus />
               </Button>
             </div>
           </div>
 
+          {/* Booster Seat */}
           <div className="flex items-center justify-between">
             <div className="flex items-center gap-2">
               <Image
@@ -140,9 +141,9 @@ export default function KidsSeatModal({ children, td }: KidsSeatModalProps) {
                 height={56}
               />
               <div>
-                <p className="text-sm font-medium sm:text-base">{td.tk_003}</p>
+                <p className="text-sm font-medium sm:text-base">Booster seat</p>
                 <p className="text-xs text-gray-500 sm:text-sm">
-                  {td.tkd_003}
+                  22-36 kg, 6-12 years
                 </p>
               </div>
             </div>
@@ -151,19 +152,19 @@ export default function KidsSeatModal({ children, td }: KidsSeatModalProps) {
                 type="button"
                 variant="ghost"
                 onClick={() => setBooster(Math.max(0, booster - 1))}
-                className="border-Grey-900 bg-Grey-900 flex-center size-6 rounded-full border p-0 text-white md:size-8"
+                className="border-Grey-900 bg-Grey-900 flex size-6 items-center justify-center rounded-full border p-0 text-white md:size-8"
                 disabled={booster === 0}
               >
                 <Minus />
               </Button>
-              <span className="flex-center bg-Grey-10 border-Grey-100 size-12 rounded-lg border text-center">
+              <span className="bg-Grey-10 border-Grey-100 flex size-12 items-center justify-center rounded-lg border text-center">
                 {booster}
               </span>
               <Button
                 type="button"
                 variant="ghost"
                 onClick={() => setBooster(booster + 1)}
-                className="border-Grey-900 bg-Grey-900 flex-center size-6 rounded-full border p-0 text-white md:size-8"
+                className="border-Grey-900 bg-Grey-900 flex size-6 items-center justify-center rounded-full border p-0 text-white md:size-8"
               >
                 <Plus />
               </Button>
@@ -175,7 +176,7 @@ export default function KidsSeatModal({ children, td }: KidsSeatModalProps) {
           onClick={handleSave}
           className="border-Grey-900! bg-Grey-900! w-full"
         >
-          {td.gd__10}
+          Done
         </BaseButton>
       </DialogContent>
     </Dialog>

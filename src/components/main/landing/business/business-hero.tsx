@@ -2,28 +2,22 @@
 
 import BaseButton from "@/components/ui/buttons/base-button";
 import { useAuthentication } from "@/context/authenticaion-context";
-import { getI18nData } from "@/helpers/i18n-helper";
-import { CountryOfOperationSchema, BusinessSchema } from "@/types/translation";
-import { useTranslation } from "react-i18next";
 
 export default function BusinessHero() {
   const { openAuthModal, isAuthenticated } = useAuthentication();
-  const { t } = useTranslation();
-  const td = getI18nData<BusinessSchema>(t, "business", "b_0.s");
-  const od = getI18nData<CountryOfOperationSchema>(t, "operation", "des_01.s");
 
   return (
     <div className="col-start w-full max-w-172.5 gap-5">
       <h1 className="text-4xl font-semibold md:text-5xl lg:text-6xl xl:text-7xl">
-        {td?.t}
+        Seamless Transport Solutions for Your Business
       </h1>
       <p className="text-lg font-normal md:text-xl">
-        {td?.d_01}
-        <br className="hidden lg:block" /> {td?.d_02}
+        Corporate travel simplified — reliable transfers, custom
+        <br className="hidden lg:block" /> pricing, and dedicated support.
       </p>
 
       <div className="flex flex-col items-center justify-center">
-        <h3 className="text-sm font-semibold md:text-lg">{od?.ga_1}</h3>
+        <h3 className="text-sm font-semibold md:text-lg">Get The App</h3>
         <div className="flex-start gap-3">
           <BaseButton href="#" className="bg-transparent! px-0!">
             <svg
@@ -214,7 +208,7 @@ export default function BusinessHero() {
             <div className="flex-between w-full gap-x-6 py-6">
               <div className="bg-Grey-300 h-px w-2/4 md:w-34.75" />
               <span className="text-Grey-25 text-sm font-medium uppercase">
-                {od?.oa_1}
+                or
               </span>
               <div className="bg-Grey-300 h-px w-2/4 md:w-34.75" />
             </div>
@@ -222,7 +216,7 @@ export default function BusinessHero() {
               onClick={openAuthModal}
               className="text-Grey-900! bg-white! font-semibold!"
             >
-              {od?.su_2}
+              Sign up
             </BaseButton>
           </>
         )}

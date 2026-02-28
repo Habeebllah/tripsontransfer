@@ -2,9 +2,6 @@
 
 import DynamicSwiper from "@/components/ui/swiper/dynamic-swiper";
 import GetUserName from "../header/get-user-name";
-import { useTranslation } from "react-i18next";
-import { getI18nData } from "@/helpers/i18n-helper";
-import { TestimonySectionSchema } from "@/types/translation";
 
 const testimonials = [
   {
@@ -50,13 +47,6 @@ const testimonials = [
 ];
 
 export default function Testimony() {
-  const { t } = useTranslation();
-  const data = getI18nData<TestimonySectionSchema>(
-    t,
-    "landing_page",
-    "t_05.s",
-  );
-
   return (
     <section className="bg-Aqua-300 text-white">
       <div className="container py-12 md:py-20">
@@ -75,10 +65,10 @@ export default function Testimony() {
                   fill="white"
                 />
               </svg>
-              {data?.t_h_t_06}
+              Testimonies
             </h4>
             <h2 className="max-w-76.25 text-center text-3xl font-bold md:text-4xl lg:text-5xl">
-              {data?.t_h_t_01}
+              Stories From the Road
             </h2>
           </div>
         </div>

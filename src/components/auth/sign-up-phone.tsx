@@ -12,7 +12,6 @@ import SubmitButton from "../ui/buttons/submit-button";
 import { PhoneInput } from "react-international-phone";
 import "react-international-phone/style.css";
 import { DialogClose } from "../ui/dialog";
-import { useTranslation } from "react-i18next";
 
 type SignUpPhoneProps = {
   register: UseFormRegister<PhoneSignUpSchemaType>;
@@ -29,14 +28,12 @@ export default function SignUpPhone({
   control,
   isSubmitting,
 }: SignUpPhoneProps) {
-  const { t } = useTranslation();
-
   return (
     <div className="col-start gap-5">
       <form onSubmit={onSubmit} className="w-full space-y-5">
         <div className="col-start gap-2">
           <label className="text-Grey-900 text-sm font-medium">
-            {t("sign_up_phone_label")}
+            Phone Number
           </label>
           <div className="border-Grey-100 bg-Grey-10 has-[input:focus]:border-Primary-500 flex w-full items-center rounded-lg">
             <Controller
@@ -64,26 +61,26 @@ export default function SignUpPhone({
           isSubmitting={isSubmitting}
           className="w-full"
         >
-          {t("sign_up_email_button")}
+          Request OTP
         </SubmitButton>
       </form>
       <p className="mx-auto max-w-100 text-center text-sm font-normal md:text-base">
-        {t("sign_up_email_text")}{" "}
+        By registering, you agree to our{" "}
         <DialogClose asChild>
           <Link
             href={"/privacy-policy"}
             className="text-Aqua-300 font-semibold"
           >
-            {t("link_privacy_policy")}
+            Privacy Policy
           </Link>
         </DialogClose>
-        , {t("sign_up_email_text_2")}{" "}
+        , as well as the{" "}
         <DialogClose asChild>
           <Link
             href={"/service-agreement"}
             className="text-Aqua-300 font-semibold"
           >
-            {t("link_service_agreement")}
+            Service Agreement
           </Link>
         </DialogClose>
       </p>

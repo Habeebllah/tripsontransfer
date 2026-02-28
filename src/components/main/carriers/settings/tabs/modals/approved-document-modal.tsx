@@ -36,7 +36,7 @@ const ApprovedDocumentModal = ({
 
   return (
     <Dialog open={isOpen} onOpenChange={onClose}>
-      <DialogContent className="p-0! sm:max-w-[425px]">
+      <DialogContent className="p-0! sm:max-w-106.25">
         <DialogHeader className="border-Grey-100 border-b px-4 py-6">
           <DialogTitle className="text-start!">{document.name}</DialogTitle>
         </DialogHeader>

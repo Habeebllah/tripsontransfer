@@ -1,25 +1,18 @@
-"use client";
-import { useTranslation } from "react-i18next";
 import Faq from "../faq";
-import { getI18nData } from "@/helpers/i18n-helper";
-import { BusinessSchema } from "@/types/translation";
 
 export default function BusinessFaq() {
-  const { t } = useTranslation();
-  const td = getI18nData<BusinessSchema>(t, "business", "b_0.s");
-
   const faqQuestions = [
     {
-      title: td ? td.q_01 : "",
-      content: td ? td.a_01 : "",
+      title: "Can I set up payments on invoice?",
+      content: "Yes — for approved business partners, we offer monthly invoicing or scheduled billing as needed.",
     },
     {
-      title: td ? td.q_02 : "",
-      content: td ? td.a_02 : "",
+      title: "What if I need multiple transfers at once?",
+      content: "We support bulk bookings and recurring reservations, ideal for corporate shuttles, events, or airport transfers.",
     },
     {
-      title: td ? td.q_03 : "",
-      content: td ? td.a_03 : "",
+      title: "Are there volume discounts or special rates?",
+      content: "Absolutely — the more you travel, the better the pricing. Custom rates are possible based on partnership scale.",
     },
   ];
 

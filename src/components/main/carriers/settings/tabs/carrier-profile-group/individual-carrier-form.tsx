@@ -19,7 +19,6 @@ import {
 } from "@/components/ui/dialog";
 import { Checkbox } from "@/components/ui/checkbox";
 import { ChevronDown, Search } from "lucide-react";
-import { useTranslation } from "react-i18next";
 
 interface IndividualCarrierFormProps {
   profile: IndividualCarrierData | null;
@@ -28,7 +27,6 @@ interface IndividualCarrierFormProps {
 const IndividualCarrierForm: React.FC<IndividualCarrierFormProps> = ({
   profile,
 }) => {
-  const { t } = useTranslation();
   const [search, setSearch] = useState("");
   const {
     control,
@@ -196,7 +194,7 @@ const IndividualCarrierForm: React.FC<IndividualCarrierFormProps> = ({
                   <Search className="text-muted-foreground absolute top-8 left-8 h-4 w-4" />
                   <input
                     type="text"
-                    placeholder={t("header_language_search")}
+                    placeholder={"Search"}
                     className="border-input bg-background ring-offset-background placeholder:text-muted-foreground focus-visible:ring-ring flex h-10 w-full rounded-md border px-3 py-2 pl-8 text-sm file:border-0 file:bg-transparent file:text-sm file:font-medium focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:outline-none disabled:cursor-not-allowed disabled:opacity-50"
                     value={search}
                     onChange={(e: React.ChangeEvent<HTMLInputElement>) =>

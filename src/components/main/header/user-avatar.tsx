@@ -12,9 +12,6 @@ import GetUserName from "./get-user-name";
 import Logout from "./logout";
 import Image from "next/image";
 import { cn } from "@/lib/utils";
-import { useTranslation } from "react-i18next";
-import { getI18nData } from "@/helpers/i18n-helper";
-import { RelatedUI } from "@/types/translation";
 
 const UserAvatar: React.FC<AuthUserData> = ({
   fullName,
@@ -23,13 +20,11 @@ const UserAvatar: React.FC<AuthUserData> = ({
 }) => {
   const [isOpen, setIsOpen] = useState(false);
   const pathname = usePathname();
-  const { t } = useTranslation();
-  const td = getI18nData<RelatedUI>(t, "related_content", "ui");
 
   const links = [
     {
       href: "/user/my-orders",
-      label: td?.s4.v1 || "Passenger account",
+      label: "Passenger account",
       icon: (
         <svg
           width="20"
@@ -57,7 +52,7 @@ const UserAvatar: React.FC<AuthUserData> = ({
     },
     {
       href: "/carrier/request",
-      label: td?.s4.v2 || "Carrier/Driver account",
+      label: "Carrier/Driver account",
       icon: (
         <svg
           width="24"

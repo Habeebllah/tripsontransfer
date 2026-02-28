@@ -1,11 +1,9 @@
 "use client";
 
 import UserAvatar from "./user-avatar";
-import { useTranslation } from "react-i18next";
 import { useAuthentication } from "@/context/authenticaion-context";
 
 export default function AuthStatus() {
-  const { t } = useTranslation();
   const { openAuthModal, user } = useAuthentication();
 
   if (!user || !user.email) {
@@ -15,7 +13,7 @@ export default function AuthStatus() {
         onClick={openAuthModal}
         className="truncate text-xs font-semibold md:text-base"
       >
-        {t("header_auth_title")}
+        Register
       </button>
     );
   }

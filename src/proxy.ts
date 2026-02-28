@@ -1,5 +1,3 @@
-import { i18nRouter } from "next-i18n-router";
-import i18nConfig from "./i18nConfig";
 import { NextRequest, NextResponse } from "next/server";
 import { updateSession, getUserSession } from "./services/sessions";
 
@@ -11,11 +9,14 @@ export async function proxy(request: NextRequest) {
     return NextResponse.redirect(new URL("/", request.url));
   }
 
-  const response = i18nRouter(request, i18nConfig);
- 
+  // 2. Prepare the standard response
+  const response = NextResponse.next();
+
+  // 3. Session Refresh: Update session if the user is logged in
   if (user) {
     await updateSession(request);
   }
+
   return response;
 }
 

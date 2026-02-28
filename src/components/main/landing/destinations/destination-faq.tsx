@@ -1,29 +1,30 @@
-"use client";
-import { useTranslation } from "react-i18next";
 import Faq from "../faq";
-import { getI18nData } from "@/helpers/i18n-helper";
-import { CountryOfOperationSchema } from "@/types/translation";
 
 export default function DestinationFaq() {
-  const { t } = useTranslation();
-  const td = getI18nData<CountryOfOperationSchema>(t, "operation", "des_01.s");
-
   const faqQuestions = [
     {
-      title: td ? td.q_01 : "",
-      content: td ? td.a_01 : "",
+      id: 1,
+      title: "How often do I get paid?",
+      content:
+        "Payments are processed weekly (or more often, depending on region) once your earnings reach a minimum threshold.",
     },
     {
-      title: td ? td.q_02 : "",
-      content: td ? td.a_02 : "",
+      id: 2,
+      title: "Is there a loyalty or bonus plan?",
+      content:
+        "Yes — agents who reach performance milestones unlock higher commission rates and bonuses.",
     },
     {
-      title: td ? td.q_03 : "",
-      content: td ? td.a_03 : "",
+      id: 3,
+      title: "Can I promote multiple vehicle types?",
+      content:
+        "Absolutely. You can refer rides across all vehicle classes available in your region.",
     },
     {
-      title: td ? td.q_04 : "",
-      content: td ? td.a_04 : "",
+      id: 4,
+      title: "What support do I get?",
+      content:
+        "You’ll have access to multilingual support, training resources, and a dedicated partner manager.",
     },
   ];
 

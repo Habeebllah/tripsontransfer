@@ -9,16 +9,9 @@ import { cn } from "@/lib/utils";
 import AutocompleteInputField from "@/components/ui/form/autocomplete-input-field";
 import { Controller } from "react-hook-form";
 import SelectField from "@/components/ui/form/select-field";
-import { CostructionInfoSchema, HeroSchema } from "@/types/translation";
-import { getPackageTypeOptions } from "@/mocks/constants";
+import { PACKAGE_TYPES_OPTIONS } from "@/mocks/constants";
 
-export default function DeliveryTab({
-  td,
-  otd,
-}: {
-  td: HeroSchema;
-  otd: CostructionInfoSchema;
-}) {
+export default function DeliveryTab() {
   const {
     register,
     onSubmit,
@@ -31,15 +24,14 @@ export default function DeliveryTab({
     control,
   } = useDelivery();
   const { errors, isSubmitting } = formState;
-  const PACKAGE_TYPES_OPTIONS = getPackageTypeOptions(td);
 
   return (
-    <div className="col-start w-full gap-5 rounded-xl bg-white p-4">
+    <div className="flex w-full flex-col items-start gap-5 rounded-xl bg-white p-4">
       <form onSubmit={onSubmit} className="w-full space-y-3">
         <AutocompleteInputField
           icon={"/svgs/location.svg"}
-          label={td.rft_01}
-          placeholder={td.rfplt_03}
+          label="From"
+          placeholder="Address, airport, hotel"
           name="from"
           register={register("from")}
           setValue={setValue}
@@ -47,12 +39,12 @@ export default function DeliveryTab({
           errorMessage={errors.from}
           inputClassName="!pr-0"
           useCurrentLocation={true}
-          currentLocationText={otd.ucl_01}
+          currentLocationText="Use Current Location"
         />
         <AutocompleteInputField
           icon={"/svgs/location.svg"}
-          label={td.rt_02}
-          placeholder={td.rfplt_03}
+          label="To"
+          placeholder="Address, airport, hotel"
           name="to"
           register={register("to")}
           setValue={setValue}
@@ -64,42 +56,32 @@ export default function DeliveryTab({
         <div className="relative w-full">
           <DateTimePickerField
             name="pickup"
-            label={td.rpu_01}
+            label="Pick Up"
             showRenderLabel={true}
             renderLabel={
               <Button
                 type="button"
                 variant="outline"
-                className={cn(
-                  "bg-Secondary-900 hover:bg-Secondary-800 px-3 py-1! text-xs text-white hover:text-white md:mr-3",
-                )}
+                className="bg-Secondary-900 hover:bg-Secondary-800 px-3 py-1! text-xs text-white hover:text-white md:mr-3"
                 onClick={() => {
                   const now = new Date();
-                  // 👉 Add 15 minutes
                   now.setMinutes(now.getMinutes() + 15);
                   const currentHour = now.getHours();
                   const currentMinute = now.getMinutes();
-
                   let displayHour = currentHour;
                   let ampm = "AM";
                   if (currentHour >= 12) {
                     ampm = "PM";
-                    if (currentHour > 12) {
-                      displayHour -= 12;
-                    }
-                  } else if (currentHour === 0) {
-                    displayHour = 12;
-                  }
-
+                    if (currentHour > 12) displayHour -= 12;
+                  } else if (currentHour === 0) displayHour = 12;
                   const formattedMinute = Math.round(currentMinute / 5) * 5;
                   const formattedTime = `${displayHour.toString().padStart(2, "0")}:${formattedMinute.toString().padStart(2, "0")} ${ampm}`;
-
                   setIsInstant(true);
                   setValue("pickup", now);
                   setValue("time", formattedTime);
                 }}
               >
-                {td.dl_01}
+                Instant Delivery
               </Button>
             }
             date={pickupDate ? new Date(pickupDate) : undefined}
@@ -116,12 +98,12 @@ export default function DeliveryTab({
           control={control}
           render={({ field }) => (
             <SelectField
-              label={td.dl_pt_01}
+              label="Package Type"
               className={cn(
                 "text-Grey-900! bg-Grey-10 border-Grey-100 mt-2 min-h-12 w-full rounded-lg border px-4",
                 errors.packageType && "border-Red-100",
               )}
-              placeholder={td.dl_com_01_pl}
+              placeholder="Select"
               options={PACKAGE_TYPES_OPTIONS}
               {...field}
               handleValue={field.onChange}
@@ -132,14 +114,14 @@ export default function DeliveryTab({
         <InputField
           icon={"/svgs/chat.svg"}
           showIcon={true}
-          label={td.dl_com_01}
-          placeholder={td.dl_com_01_dp}
+          label="Comment"
+          placeholder="Please specify weight, dimensions and contents of your deliv..."
           type="text"
           {...register("comment")}
           disabled={false}
         />
 
-        <SubmitButton isSubmitting={isSubmitting}>{td.gt__10}</SubmitButton>
+        <SubmitButton isSubmitting={isSubmitting}>Get Offers</SubmitButton>
       </form>
     </div>
   );
