@@ -69,22 +69,22 @@ export default function BookingInfo({
             <div className="flex items-center gap-3">
               <div className="col-start gap-1">
                 <span className="text-Grey-400 text-sm">Pickup</span>
-                <p className="max-w-[300px] md:text-base">{from || "-"}</p>
+                <p className="max-w-75 md:text-base">{from || "-"}</p>
               </div>
             </div>
           </div>
           {rideEndsDate && rideEndsDate.length > 0 ? (
             <div className="flex-start gap-3">
               <div className="bg-Aqua-300 relative my-1 h-14 w-0.5">
-                <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
+                <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-1.75" />
               </div>
               <div className="bg-Aqua-300 relative my-1 ml-2 h-14 w-0.5">
-                <DownIcon className="text-Aqua-300 absolute -top-2 -left-[7px] rotate-180" />
+                <DownIcon className="text-Aqua-300 absolute -top-2 -left-1.75 rotate-180" />
               </div>
             </div>
           ) : (
             <div className="bg-Aqua-300 relative my-1 ml-2 h-14 w-0.5">
-              <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-[7px]" />
+              <DownIcon className="text-Aqua-300 absolute -bottom-2 -left-1.75" />
             </div>
           )}
           {to && (
@@ -116,9 +116,19 @@ export default function BookingInfo({
             <div className="col-start text-Grey-900 gap-1 text-sm">
               <p className="font-medium">{vehicleDetails.name}</p>
               <div className="flex items-center gap-1">
-                <Image src="/svgs/user.svg" alt="passengers" width={16} height={16} />
+                <Image
+                  src="/svgs/user.svg"
+                  alt="passengers"
+                  width={16}
+                  height={16}
+                />
                 <span>x {vehicleDetails.no_of_passengers}</span>
-                <Image src="/svgs/briefcase.svg" alt="icon" width={16} height={16} />
+                <Image
+                  src="/svgs/briefcase.svg"
+                  alt="icon"
+                  width={16}
+                  height={16}
+                />
                 <span>x {vehicleDetails.no_of_bags}</span>
               </div>
             </div>
@@ -170,7 +180,12 @@ export default function BookingInfo({
                 <p>Adult {adults}</p>
               </div>
               <div className="flex-start gap-3">
-                <Image src="/svgs/kid-seat.svg" alt="kid-seat icon" width={24} height={24} />
+                <Image
+                  src="/svgs/kid-seat.svg"
+                  alt="kid-seat icon"
+                  width={24}
+                  height={24}
+                />
 
                 <p>Kids {kids.infant + kids.convertible + kids.booster}</p>
               </div>
@@ -183,7 +198,13 @@ export default function BookingInfo({
           )}
 
           <div className="flex-start gap-3">
-            <Image className="size-5" src="/svgs/chat.svg" alt="chat seat" width={20} height={20} />
+            <Image
+              className="size-5"
+              src="/svgs/chat.svg"
+              alt="chat seat"
+              width={20}
+              height={20}
+            />
 
             <p>{comment || "-"}</p>
           </div>

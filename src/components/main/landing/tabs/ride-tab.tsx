@@ -6,17 +6,9 @@ import DateTimePickerField from "@/components/ui/form/date-time-picker-field";
 import { Button } from "@/components/ui/button";
 import { Minus, Plus, X } from "lucide-react";
 import KidsSeatModal from "./kids-seat-modal";
-import { cn } from "@/lib/utils";
 import AutocompleteInputField from "@/components/ui/form/autocomplete-input-field";
-import { CostructionInfoSchema, HeroSchema } from "@/types/translation";
 
-export default function RideTab({
-  td,
-  otd,
-}: {
-  td: HeroSchema;
-  otd: CostructionInfoSchema;
-}) {
+export default function RideTab() {
   const {
     register,
     onSubmit,
@@ -39,12 +31,12 @@ export default function RideTab({
   const { errors, isSubmitting } = formState;
 
   return (
-    <div className="col-start w-full gap-5 rounded-xl bg-white p-4">
+    <div className="flex w-full flex-col items-start gap-5 rounded-xl bg-white p-4">
       <form onSubmit={onSubmit} className="w-full space-y-3">
         <AutocompleteInputField
           icon={"/svgs/location.svg"}
-          label={td.rft_01}
-          placeholder={td.rfplt_03}
+          label="From"
+          placeholder="Address, airport, hotel"
           name="from"
           register={register("from")}
           setValue={setValue}
@@ -52,12 +44,12 @@ export default function RideTab({
           errorMessage={errors.from}
           inputClassName="!pr-0"
           useCurrentLocation={true}
-          currentLocationText={otd?.ucl_01}
+          currentLocationText="Use Current Location"
         />
         <AutocompleteInputField
           icon={"/svgs/location.svg"}
-          label={td.rt_02}
-          placeholder={td.rfplt_03}
+          label="To"
+          placeholder="Address, airport, hotel"
           name="to"
           register={register("to")}
           setValue={setValue}
@@ -69,43 +61,32 @@ export default function RideTab({
         <div className="relative w-full">
           <DateTimePickerField
             name="pickup"
-            label={td.rpu_01}
+            label="Pick Up"
             showRenderLabel={true}
             renderLabel={
               <Button
                 type="button"
                 variant="outline"
-                className={cn(
-                  "bg-Secondary-900 hover:bg-Secondary-800 px-3 py-1! text-xs text-white hover:text-white md:mr-3",
-                )}
+                className="bg-Secondary-900 hover:bg-Secondary-800 px-3 py-1! text-xs text-white hover:text-white md:mr-3"
                 onClick={() => {
                   const now = new Date();
-                  // 👉 Add 15 minutes
                   now.setMinutes(now.getMinutes() + 15);
-
                   const currentHour = now.getHours();
                   const currentMinute = now.getMinutes();
-
                   let displayHour = currentHour;
                   let ampm = "AM";
                   if (currentHour >= 12) {
                     ampm = "PM";
-                    if (currentHour > 12) {
-                      displayHour -= 12;
-                    }
-                  } else if (currentHour === 0) {
-                    displayHour = 12;
-                  }
-
+                    if (currentHour > 12) displayHour -= 12;
+                  } else if (currentHour === 0) displayHour = 12;
                   const formattedMinute = Math.round(currentMinute / 5) * 5;
                   const formattedTime = `${displayHour.toString().padStart(2, "0")}:${formattedMinute.toString().padStart(2, "0")} ${ampm}`;
-
                   setIsInstant(true);
                   setValue("pickup", now);
                   setValue("time", formattedTime);
                 }}
               >
-                {td.irt_12}
+                Instant Ride
               </Button>
             }
             date={pickupDate ? new Date(pickupDate) : undefined}
@@ -122,7 +103,7 @@ export default function RideTab({
             <div className="w-full">
               <DateTimePickerField
                 name="rideEndsDate"
-                label={td.ret_02}
+                label="Ride ends"
                 date={rideEndsDate ? new Date(rideEndsDate) : undefined}
                 onDateChange={(date) => setValue("rideEndsDate", date as Date)}
                 time={rideEndsTime}
@@ -136,8 +117,6 @@ export default function RideTab({
               variant="outline"
               onClick={() => {
                 setShowReturn(false);
-
-                // Clear form values
                 setValue("rideEndsDate", undefined);
                 setValue("rideEndsTime", "");
               }}
@@ -152,25 +131,22 @@ export default function RideTab({
           <Button
             type="button"
             variant="outline"
-            onClick={() => {
-              setShowReturn(true);
-            }}
+            onClick={() => setShowReturn(true)}
             className="h-12 w-full border-dashed"
           >
-            {td.t1_0}
+            Add Return
           </Button>
         )}
+
         <div className="grid gap-4 md:grid-cols-3">
           <div className="flex flex-col gap-y-1.5">
-            <label htmlFor="adult" className="text-sm font-medium">
-              {td.ta_01}
-            </label>
+            <label className="text-sm font-medium">Adult</label>
             <div className="border-Grey-100 bg-Grey-10 flex items-center justify-between rounded-lg border px-2.5 py-2">
               <Button
                 type="button"
                 variant="ghost"
                 onClick={() => handleAdultChange(-1)}
-                className="border-Grey-900 bg-Grey-900 flex-center size-6 rounded-full border p-0 text-white md:size-8"
+                className="border-Grey-900 bg-Grey-900 flex size-6 items-center justify-center rounded-full border p-0 text-white md:size-8"
                 disabled={adults === 1}
               >
                 <Minus />
@@ -180,7 +156,7 @@ export default function RideTab({
                 type="button"
                 variant="ghost"
                 onClick={() => handleAdultChange(1)}
-                className="border-Grey-900 bg-Grey-900 flex-center size-6 rounded-full border p-0 text-white md:size-8"
+                className="border-Grey-900 bg-Grey-900 flex size-6 items-center justify-center rounded-full border p-0 text-white md:size-8"
               >
                 <Plus />
               </Button>
@@ -188,10 +164,8 @@ export default function RideTab({
           </div>
 
           <div className="flex flex-col gap-y-1.5">
-            <label htmlFor="kids" className="text-sm font-medium">
-              {td.tk_02}
-            </label>
-            <KidsSeatModal td={td}>
+            <label className="text-sm font-medium">Kids</label>
+            <KidsSeatModal>
               <Button
                 type="button"
                 variant="outline"
@@ -203,15 +177,13 @@ export default function RideTab({
           </div>
 
           <div className="flex flex-col gap-y-1.5">
-            <label htmlFor="luggage" className="text-sm font-medium">
-              {td.tl_01}
-            </label>
+            <label className="text-sm font-medium">Luggage</label>
             <div className="border-Grey-100 bg-Grey-10 flex items-center justify-between rounded-lg border px-2.5 py-2">
               <Button
                 type="button"
                 variant="ghost"
                 onClick={() => handleLuggageChange(-1)}
-                className="border-Grey-900 bg-Grey-900 flex-center size-6 rounded-full border p-0 text-white md:size-8"
+                className="border-Grey-900 bg-Grey-900 flex size-6 items-center justify-center rounded-full border p-0 text-white md:size-8"
                 disabled={luggage === 0}
               >
                 <Minus />
@@ -221,7 +193,7 @@ export default function RideTab({
                 type="button"
                 variant="ghost"
                 onClick={() => handleLuggageChange(1)}
-                className="border-Grey-900 bg-Grey-900 flex-center size-6 rounded-full border p-0 text-white md:size-8"
+                className="border-Grey-900 bg-Grey-900 flex size-6 items-center justify-center rounded-full border p-0 text-white md:size-8"
               >
                 <Plus />
               </Button>
@@ -229,7 +201,7 @@ export default function RideTab({
           </div>
         </div>
 
-        <SubmitButton isSubmitting={isSubmitting}>{td.gt__10}</SubmitButton>
+        <SubmitButton isSubmitting={isSubmitting}>Get Offers</SubmitButton>
       </form>
     </div>
   );

@@ -1,7 +1,4 @@
 import { Option } from "@/components/ui/form/select-field";
-import { getI18nData } from "@/helpers/i18n-helper";
-import { HeroSchema } from "@/types/translation";
-import { TFunction } from "i18next";
 
 export const DUMMYDISTANCE = "";
 
@@ -9,6 +6,144 @@ export const INITIAL_CAMERA = {
   center: { lat: 40.7, lng: -74 },
   zoom: 12,
 };
+
+export const GENERAL_FAQS = [
+  {
+    title: "What is GetTranzport.com?",
+    content:
+      "GetTranzport.com is a global long-distance ride-hiring platform where professional drivers set their own fare prices, and passengers choose the best option instantly in a transparent marketplace.",
+  },
+  {
+    title: "How does the platform work?",
+    content:
+      "Drivers submit different fare prices, passengers compare options, select the best offer, and confirm their ride—quick, fair, and transparent.",
+  },
+  {
+    title: "Is GetTranzport.com available worldwide?",
+    content:
+      "Yes. The platform operates in all cities and countries, supports multiple languages, and accepts all currencies.",
+  },
+  {
+    title: "How do I book a ride?",
+    content:
+      "Enter your pickup and destination, review driver price submissions, choose the best offer, and confirm your booking.",
+  },
+  {
+    title: "What type of rides does the platform support?",
+    content:
+      "The platform specializes in long-distance, intercity, cross-state, and cross-border travel.",
+  },
+];
+
+export const PERSONAL_FAQS = [
+  {
+    title: "Can I choose my preferred driver?",
+    content:
+      "Yes. You can compare multiple driver prices and select your preferred driver based on cost, comfort, rating, or availability.",
+  },
+  {
+    title: "What personal information is required?",
+    content:
+      "Only basic details such as your name, pickup point, destination, and active contact information.",
+  },
+  {
+    title: "Is my personal data protected?",
+    content:
+      "Absolutely. All user information is encrypted and handled according to international data-protection standards.",
+  },
+  {
+    title: "Can I cancel a booked ride?",
+    content:
+      "Yes. Cancellations are allowed based on our official cancellation policy, which explains refund rules depending on timing and ride status.",
+  },
+  {
+    title: "Can I make a booking for someone else?",
+    content:
+      "Yes. You can book long-distance rides for family members, friends, or clients by providing their accurate details.",
+  },
+];
+
+export const BUSINESS_FAQS = [
+  {
+    title: "Does GetTranzport.com support corporate or business travel?",
+    content:
+      "Yes. Companies can book long-distance rides for employees, executives, or clients with clear upfront pricing.",
+  },
+  {
+    title: "Can businesses schedule future rides?",
+    content:
+      "Yes. Organizations can pre-schedule long-distance trips, airport transfers, or recurring travel needs.",
+  },
+  {
+    title: "How does transparent pricing benefit businesses?",
+    content:
+      "Businesses can compare multiple driver rates instantly, which helps them manage travel budgets more effectively.",
+  },
+  {
+    title: "Is there an option for business accounts?",
+    content:
+      "A business portal will allow companies to manage bookings, track rides, and organize travel for multiple staff members.",
+  },
+  {
+    title: "Do businesses get invoices or receipts?",
+    content:
+      "Yes. Digital receipts and invoices are automatically generated for all completed rides.",
+  },
+];
+
+export const DRIVERS_PRICING_FAQS = [
+  {
+    title: "How do drivers sign up on GetTranzport.com?",
+    content:
+      "Drivers can register by submitting required documents, vehicle information, identification, and proof of eligibility to operate long-distance rides.",
+  },
+  {
+    title: "Who sets the fare prices?",
+    content:
+      "Drivers set their own ride prices. This creates a private-sector-driven marketplace where passengers choose from multiple driver-submitted offers.",
+  },
+  {
+    title: "How does the platform ensure pricing fairness?",
+    content:
+      "Passengers see all driver prices instantly before booking, ensuring openness, competition, and transparent decision-making.",
+  },
+  {
+    title: "What documents do drivers need to join?",
+    content: `<ul className="col-start w-full gap-2">
+        <li>Drivers must provide:</li>
+        <li class"text-xs font-normal text-Grey-500">Valid driver&apos;s license</li>
+        <li class"text-xs font-normal text-Grey-500">Vehicle papers</li>
+        <li class"text-xs font-normal text-Grey-500">Proof of insurance</li>
+        <li class"text-xs font-normal text-Grey-500">National ID</li>
+        <li class"text-xs font-normal text-Grey-500">Driver photo</li>
+        <li class"text-xs font-normal text-Grey-500">Vehicle photo</li>
+        <li class"text-xs font-normal text-Grey-500">
+          Authorization letter if the car owner is different from the driver
+        </li>
+        <li class"text-xs font-normal text-Grey-500">Owner’s national ID (if applicable)</li>
+      </ul>`,
+  },
+  {
+    title: "Do drivers pay commissions?",
+    content:
+      "Yes. A small marketplace service fee is deducted per completed ride to support platform operations.",
+  },
+  {
+    title: "Can drivers cancel rides?",
+    content:
+      "Yes, but only for valid reasons such as vehicle issues, emergencies, incorrect passenger details, or safety concerns. Frequent cancellations may attract penalties.",
+  },
+  {
+    title: "How quickly do drivers get paid?",
+    content:
+      "Payments are processed securely and transferred to the driver’s preferred payout method based on their country’s payout policy.",
+  },
+  {
+    title: "Are pricing changes allowed?",
+    content:
+      "Drivers can adjust their fare prices anytime before the passenger selects an offer. Once accepted, the price becomes final.",
+  },
+];
 
 export const CARRIERCANCELLATIONOPTIONS: Option[] = [
   {
@@ -161,17 +296,11 @@ export const PASSENGER_CANCELLATION_OPTIONS: Option[] = [
   },
 ];
 
-export const getHeroTabs = (t: TFunction) => {
-  const data = getI18nData<HeroSchema>(t, "landing_page", "hero.s");
-
-  if (!data) return [];
-
-  return [
-    { tab: "ride", text: data.h01 },
-    { tab: "hour", text: data.h02 },
-    { tab: "delivery", text: data.h03 },
-  ];
-};
+export const tabLinks = [
+  { tab: "ride", text: "Ride/Km" },
+  { tab: "hour", text: "Ride/Hr" },
+  { tab: "delivery", text: "Delivery/Kg" },
+];
 
 export const VEHICLES_OFFERS = [
   { name: "Wifi", icon: "/svgs/offers/wifi.svg", value: "wifi" },
@@ -194,30 +323,23 @@ export const VEHICLES_OFFERS = [
   },
 ];
 
-export const getPackageTypeOptions = (t: HeroSchema) => {
-
-
-  return [
-    { name: t.dt_01, value: "Food" },
-    { name: t.dt_02, value: "Groceries" },
-    { name: t.dt_03, value: "Documents" },
-    { name: t.dt_04, value: "Electronics" },
-    { name: t.dt_05, value: "Clothing & Accessories" },
-    { name: t.dt_06, value: "Medicines / Pharmacy" },
-    { name: t.dt_07, value: "Fragile Items" },
-    { name: t.dt_08, value: "Small Parcel" },
-    { name: t.dt_09, value: "Medium Parcel" },
-    { name: t.dt_10, value: "Large Parcel" },
-    { name: t.dt_11, value: "Furniture / Bulky Item" },
-    { name: t.dt_12, value: "Flowers & Gifts" },
-    { name: t.dt_13, value: "Pet Supplies" },
-    { name: t.dt_14, value: "Personal Items" },
-    {
-      name: t.dt_15,
-      value: "Stationery / Office Supplies",
-    },
-  ];
-};
+export const PACKAGE_TYPES_OPTIONS = [
+  { name: "Food", value: "food" },
+  { name: "Groceries", value: "groceries" },
+  { name: "Documents", value: "documents" },
+  { name: "Electronics", value: "electronics" },
+  { name: "Clothing & Accessories", value: "clothing" },
+  { name: "Medicines / Pharmacy", value: "medicines" },
+  { name: "Fragile Items", value: "fragile" },
+  { name: "Small Parcel", value: "small_parcel" },
+  { name: "Medium Parcel", value: "medium_parcel" },
+  { name: "Large Parcel", value: "large_parcel" },
+  { name: "Furniture / Bulky Item", value: "furniture" },
+  { name: "Flowers & Gifts", value: "flowers" },
+  { name: "Pet Supplies", value: "pet_supplies" },
+  { name: "Personal Items", value: "personal_items" },
+  { name: "Stationery / Office Supplies", value: "stationery" },
+];
 
 export const COLOR_OPTIONS = [
   { label: "Beige", value: "beige" },

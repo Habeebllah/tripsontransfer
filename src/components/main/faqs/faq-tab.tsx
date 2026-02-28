@@ -1,23 +1,16 @@
 "use client";
 
 import { cn } from "@/lib/utils";
-import { FaqTabData } from "@/types/translation";
 import { useRouter } from "next/navigation";
 
-export default function FaqTab({
-  currentTab,
-  data,
-}: {
-  currentTab: string;
-  data: FaqTabData[];
-}) {
+export default function FaqTab({ currentTab }: { currentTab: string }) {
   const { push } = useRouter();
 
   const faqTabs = [
-    { tab: "general", text: data[0].label },
-    { tab: "personal", text: data[1].label },
-    { tab: "business", text: data[2].label },
-    { tab: "drivers-pricing-policy", text: data[3].label },
+    { tab: "general", text: "General" },
+    { tab: "personal", text: "Personal" },
+    { tab: "business", text: "Business" },
+    { tab: "drivers-pricing-policy", text: "Drivers & Pricing Policy" },
   ];
 
   return (

@@ -3,7 +3,6 @@ import { Button } from "../ui/button";
 import { handleError, handleSuccess } from "@/helpers/status";
 import { useSocialHooks } from "@/hooks/use-social-hooks";
 import { useAuthentication } from "@/context/authenticaion-context";
-import { useTranslation } from "react-i18next";
 import { Loader2 } from "lucide-react";
 
 interface AuthOptionsProps {
@@ -11,16 +10,14 @@ interface AuthOptionsProps {
 }
 
 export default function AuthOptions({ setStep }: AuthOptionsProps) {
-  const { t } = useTranslation();
   const { closeAuthModal } = useAuthentication();
-  const { loginGoogle, isSubmittingGoogle } =
-    useSocialHooks({
-      onSuccess: (message) => {
-        handleSuccess(message);
-        closeAuthModal();
-      },
-      onError: (message) => handleError(message),
-    });
+  const { loginGoogle, isSubmittingGoogle } = useSocialHooks({
+    onSuccess: (message) => {
+      handleSuccess(message);
+      closeAuthModal();
+    },
+    onError: (message) => handleError(message),
+  });
 
   return (
     <div className="col-start w-full gap-5">
@@ -40,7 +37,7 @@ export default function AuthOptions({ setStep }: AuthOptionsProps) {
             height={24}
           />
         )}
-        <span>{t("auth_options_google")}</span>
+        <span>Continue with Google</span>
       </Button>
       {/* <Button
         onClick={() => loginApple()}
@@ -69,7 +66,7 @@ export default function AuthOptions({ setStep }: AuthOptionsProps) {
           width={24}
           height={24}
         />
-        <span>{t("auth_options_email")}</span>
+        <span>Continue with email</span>
       </Button>
       <Button
         className="border-Grey-100! flex-center text-Grey-900! relative min-h-12 w-full border bg-white! text-sm font-semibold shadow-[0px_1px_2px_0px_#0D0D120F] disabled:cursor-not-allowed disabled:opacity-90 md:text-base"
@@ -82,7 +79,7 @@ export default function AuthOptions({ setStep }: AuthOptionsProps) {
           width={24}
           height={24}
         />
-        <span>{t("auth_options_phone")}</span>
+        <span>Continue with phone</span>
       </Button>
     </div>
   );

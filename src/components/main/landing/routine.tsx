@@ -3,35 +3,32 @@
 import Image from "next/image";
 import { useState } from "react";
 import { cn } from "@/lib/utils";
-import { useTranslation } from "react-i18next";
-import { RouteSectionSchema } from "@/types/translation";
-import { getI18nData } from "@/helpers/i18n-helper";
 
-const routeData = (t: RouteSectionSchema) => [
+const ROUTE_STEPS = [
   {
     id: 1,
     icon: "/svgs/route.svg",
-    title: t.t_01,
-    content: t.td_01,
+    title: "Enter your route and select car",
+    content:
+      "Enter all the required data in the search field and then choose the desired vehicle.",
   },
   {
     id: 2,
     icon: "/svgs/car.svg",
-    title: t.t_02,
-    content: t.td_02,
+    title: "Complete booking form",
+    content:
+      "Enter the details of the lead passenger, add extras if you wish. Proceed to payment and receive your voucher.",
   },
   {
     id: 3,
     icon: "/svgs/driver.svg",
-    title: t.t_03,
-    content: t.td_03,
+    title: "Meet your driver",
+    content:
+      "You will receive your driver's details 6 hours prior to pickup and he will be waiting for you on-site with a Name Sign.",
   },
 ];
 
 export default function Routine() {
-  const { t } = useTranslation();
-  const data = getI18nData<RouteSectionSchema>(t, "landing_page", "r_04.s");
-  const routineLinks = routeData(data!);
   const [openInfo, setOpenInfo] = useState<number>(1);
 
   const toggleInfo = (id: number) => {
@@ -43,7 +40,7 @@ export default function Routine() {
       <div className="container py-12">
         <div className="grid w-full gap-8 lg:grid-cols-[688px_1fr]">
           <div className="col-start w-full gap-6">
-            {routineLinks.map((info, idx) => (
+            {ROUTE_STEPS.map((info, idx) => (
               <div
                 key={idx}
                 className="relative flex w-full items-start justify-between gap-5 md:w-[90%]"

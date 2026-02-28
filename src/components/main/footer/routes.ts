@@ -1,47 +1,134 @@
-import { FooterSchema } from "@/types/translation";
-
-export const getFooterLinks = (data: FooterSchema) => {
-  try {
-    const URLS = [
-      [
-        "?query=airport_transfer",
-        "?query=vip_transfer",
-        "?query=long_distance_ride_hire",
-        "?query=city_to_city_ride_hire",
-        "?query=airport_pickup_dropoff",
-        "?query=passenger_transfer",
-        "?query=item_delivery",
-        "?query=bus_rental",
-      ],
-      ["/about", "/destinations", "/drivers", "/business", "/agents"],
-      ["/support", "/faqs", "/driver-manual", "/passenger-manual"],
-      [
-        "/privacy-policy",
-        "/operations-articles",
-        "/service-agreement",
-        "/terms-of-use",
-        "/ride-cancellation-policy",
-      ],
-      [
-        "mailto:info@GetTranzport.com",
-        "mailto:support@GetTranzport.com",
-        "tel:+18123651362",
-        "https://wa.me/14313342841",
-      ],
-    ];
-
-    return (["0", "1", "2", "3", "4"] as const).map((key, idx) => ({
-      title: data[key].t,
-      links: data[key].i.map((text, i) => ({
-        href: URLS[idx][i] || "#",
-        text,
-      })),
-    }));
-  } catch (e) {
-    console.error("Footer JSON Parse Error:", e);
-    return [];
-  }
-};
+export const footerOptionLinks = [
+  {
+    title: "Core Services",
+    links: [
+      {
+        href: "?query=airport_transfer",
+        text: "Airport Transfer",
+      },
+      {
+        href: "?query=vip_transfer",
+        text: "VIP Transfer",
+      },
+      {
+        href: "?query=long_distance_ride_hire",
+        text: "Long Distance Ride-Hire",
+      },
+      {
+        href: "?query=city_to_city_ride_hire",
+        text: "City-to-City Ride-Hire",
+      },
+      {
+        href: "?query=airport_pickup_dropoff",
+        text: "Airport Pick-Up & Drop-Off",
+      },
+      {
+        href: "?query=passenger_transfer",
+        text: "Passenger Transfer",
+      },
+      {
+        href: "?query=item_delivery",
+        text: "Item Delivery",
+      },
+      {
+        href: "?query=bus_rental",
+        text: "Bus Rental",
+      },
+    ],
+  },
+  {
+    title: "Company",
+    links: [
+      {
+        href: "/about",
+        text: "About Us",
+      },
+      {
+        href: "/destinations",
+        text: "Countries of operations",
+      },
+      {
+        href: "/drivers",
+        text: "For Drivers",
+      },
+      {
+        href: "/business",
+        text: "For business",
+      },
+      {
+        href: "/agents",
+        text: "For Agents",
+      },
+    ],
+  },
+  {
+    title: "Support",
+    links: [
+      {
+        href: "/support",
+        text: "Get Help",
+      },
+      {
+        href: "/faqs",
+        text: "FAQS",
+      },
+      {
+        href: "/driver-manual",
+        text: "Driver Manual",
+      },
+      {
+        href: "/passenger-manual",
+        text: "Passenger Manual",
+      },
+    ],
+  },
+  {
+    title: "Legal",
+    links: [
+      {
+        text: "Privacy Policy",
+        href: "/privacy-policy",
+      },
+      {
+        text: "Operations Articles",
+        href: "/operations-articles",
+      },
+      {
+        text: "Service Agreement",
+        href: "/service-agreement",
+      },
+      {
+        text: "Terms & Conditions",
+        href: "/terms-of-use",
+      },
+      {
+        text: "Ride Cancellation & No-Show Policy with Guidelines",
+        href: "/ride-cancellation-policy",
+      },
+    ],
+  },
+  {
+    title: "Contact",
+    links: [
+      {
+        href: "mailto:info@GetTranzport.com",
+        text: "info@GetTranzport.com",
+      },
+      {
+        href: "mailto:support@GetTranzport.com",
+        text: "support@GetTranzport.com",
+      },
+      {
+        href: "tel:+18123651362",
+        text: "+1 812-365-1362 (Call & SMS only)",
+      },
+      {
+        href: "https://wa.me/14313342841",
+        text: "+1 431-334-2841 (WhatsApp chat only)",
+      },
+    ],
+  },
+];
 
 export const socialLinks = [
   {

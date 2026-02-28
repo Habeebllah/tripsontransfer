@@ -10,16 +10,11 @@ import {
 } from "@/components/ui/drawer";
 import Image from "next/image";
 import Link from "next/link";
-import { useTranslation } from "react-i18next";
+import { blogLinks, companyLinks, serviceLinks, supportLinks } from "./routes";
 import { X } from "lucide-react";
 import InfoModal from "./modals/info-modal";
-import { useMenuDrawerI18n } from "@/hooks/use-application-translation";
-import { SERVICE_ICON_MAP, SERVICE_QUERY_MAP } from "./routes";
 
 export default function MenuDrawer() {
-  const { t } = useTranslation();
-  const menu = useMenuDrawerI18n(t);
-
   return (
     <Drawer direction="right">
       <DrawerTrigger>
@@ -47,68 +42,59 @@ export default function MenuDrawer() {
         <div className="grid size-full grid-cols-1 gap-3 overflow-y-auto p-2 md:grid-cols-[1fr_240px]">
           <div className="col-start gap-3 py-3 md:h-full md:overflow-hidden md:hover:overflow-x-hidden md:hover:overflow-y-auto">
             <h3 className="flex-between w-full text-base font-semibold md:text-lg">
-              <span>{menu.sections.services.title}</span>
+              <span>Core Services</span>
               <DrawerClose className="md:hidden">
                 <X />
               </DrawerClose>
             </h3>
             <nav className="border-Grey-50 col-start w-full gap-2 rounded-lg border bg-white px-4 py-3">
-              {menu.sections.services.items.map((link) => {
-                const Icon = SERVICE_ICON_MAP[link.key];
-                const href = SERVICE_QUERY_MAP[link.key];
-
-                return (
-                  <DrawerClose key={link.label} asChild>
-                    <Link
-                      href={href}
-                      className="hover:text-Aqua-300 text-Grey-900 flex items-center justify-start gap-2 text-xs font-medium sm:text-sm md:text-base"
-                    >
-                      <div className="flex-center size-10 rounded-lg border-[#F3F3F5] bg-[#F9F9FA] sm:size-12">
-                        <Icon />
-                      </div>
-                      <span>{link.label}</span>
-                      {/* {link.isNew && (
+              {serviceLinks.map((link) => (
+                <DrawerClose key={link.text} asChild>
+                  <Link
+                    href={link.href}
+                    className="hover:text-Aqua-300 text-Grey-900 flex items-center justify-start gap-2 text-xs font-medium sm:text-sm md:text-base"
+                  >
+                    <div className="flex-center size-10 rounded-lg border-[#F3F3F5] bg-[#F9F9FA] sm:size-12">
+                      <link.icon />
+                    </div>
+                    <span>{link.text}</span>
+                    {/* {link.isNew && (
                       <span className="bg-Primary-0 border-Primary-25 flex-center text-Primary-300 gap-1 rounded-full px-1.5 py-0.5 text-xs font-bold uppercase">
                         <span>New</span>
                         <ChevronRight className="size-4" />
                       </span>
                     )} */}
-                    </Link>
-                  </DrawerClose>
-                );
-              })}
+                  </Link>
+                </DrawerClose>
+              ))}
             </nav>
           </div>
           <div className="bg-Grey-25 flex flex-col items-start justify-start gap-12 rounded-lg px-2 py-4 md:h-full md:justify-between md:overflow-hidden md:hover:overflow-x-hidden md:hover:overflow-y-auto">
             <div className="col-start gap-3">
-              <h3 className="text-base font-semibold md:text-lg">
-                {menu.sections.company.title}
-              </h3>
+              <h3 className="text-base font-semibold md:text-lg">Company</h3>
               <nav className="col-start gap-4">
-                {menu.sections.company.items.map((link) => (
-                  <DrawerClose key={link.label} asChild>
+                {companyLinks.map((link) => (
+                  <DrawerClose key={link.text} asChild>
                     <Link
                       href={link.href}
                       className="hover:text-Aqua-300 text-Grey-600 text-sm font-medium"
                     >
-                      {link.label}
+                      {link.text}
                     </Link>
                   </DrawerClose>
                 ))}
               </nav>
             </div>
             <div className="col-start gap-3">
-              <h3 className="text-base font-semibold md:text-lg">
-                {menu.sections.blogs.title}
-              </h3>
+              <h3 className="text-base font-semibold md:text-lg">Blogs</h3>
               <nav className="col-start gap-4">
-                {menu.sections.blogs.items.map((link) => (
-                  <DrawerClose key={link.label} asChild>
+                {blogLinks.map((link) => (
+                  <DrawerClose key={link.text} asChild>
                     <Link
                       href={link.href}
                       className="hover:text-Aqua-300 text-Grey-600 text-sm font-medium"
                     >
-                      {link.label}
+                      {link.text}
                     </Link>
                   </DrawerClose>
                 ))}
@@ -116,17 +102,15 @@ export default function MenuDrawer() {
             </div>
 
             <div className="col-start gap-3">
-              <h3 className="text-base font-semibold md:text-lg">
-                {menu.sections.support.title}
-              </h3>
+              <h3 className="text-base font-semibold md:text-lg">Support</h3>
               <nav className="col-start gap-4">
-                {menu.sections.support.items.map((link) => (
-                  <DrawerClose key={link.label} asChild>
+                {supportLinks.map((link) => (
+                  <DrawerClose key={link.text} asChild>
                     <Link
                       href={link.href}
                       className="hover:text-Aqua-300 text-Grey-600 text-sm font-medium"
                     >
-                      {link.label}
+                      {link.text}
                     </Link>
                   </DrawerClose>
                 ))}
@@ -134,7 +118,7 @@ export default function MenuDrawer() {
             </div>
             <div className="col-start gap-3">
               <h3 className="text-base font-semibold md:text-lg">
-                {menu.sections.apps.title}
+                Get the App
               </h3>
               <Image
                 src="/svgs/apple-store.svg"

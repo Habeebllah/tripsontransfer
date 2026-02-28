@@ -42,7 +42,7 @@ export default function UploadVehiclePhotoModal({ id }: { id: string }) {
       </DialogTrigger>
       <DialogContent
         aria-describedby={undefined}
-        className="max-h-[98vh] overflow-x-hidden overflow-y-auto p-0! sm:max-w-[425px]"
+        className="max-h-[98vh] overflow-x-hidden overflow-y-auto p-0! sm:max-w-106.25"
       >
         {showRequirements ? (
           <div className="p-4">

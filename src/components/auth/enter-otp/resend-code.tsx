@@ -3,7 +3,6 @@ import { showToast } from "@/lib/toast";
 import useTimeLeft from "@/hooks/use-time-left";
 import { sendOTPAction, sendPhoneOTPAction } from "@/lib/actions/auth.action";
 import { handleError, handleSuccess } from "@/helpers/status";
-import { useTranslation } from "react-i18next";
 
 export default function ResendCode({
   email,
@@ -14,8 +13,6 @@ export default function ResendCode({
   phoneNumber: string;
   resetOtpForm: () => void;
 }) {
-  const { t } = useTranslation();
-
   const {
     timeLeft,
     setTimeLeft,
@@ -56,7 +53,7 @@ export default function ResendCode({
     <div className="space-y-1 text-center text-sm">
       {timeLeft === 0 ? (
         <p className="text-Grey-900 text-sm">
-          {t("resend_otp_email")}{" "}
+          Didn’t get a code?{" "}
           <button
             type="button"
             disabled={timeLeft > 0 || isLoading}
@@ -68,7 +65,7 @@ export default function ResendCode({
         </p>
       ) : (
         <p className="text-Grey-900 text-sm font-normal">
-          {t("resend_otp_code")} <strong> {formatTime(timeLeft)}</strong>
+          Resend code in <strong> {formatTime(timeLeft)}</strong>
         </p>
       )}
     </div>

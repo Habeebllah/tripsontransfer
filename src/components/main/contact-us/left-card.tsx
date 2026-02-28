@@ -1,19 +1,14 @@
-"use client";
 import BaseButton from "@/components/ui/buttons/base-button";
 import TawkToWidget from "@/components/ui/widgets/tawk-to-widget";
-import { getI18nData } from "@/helpers/i18n-helper";
-import { SupportSection } from "@/types/translation";
-import { useTranslation } from "react-i18next";
 
 export default function LeftCard() {
-  const { t } = useTranslation();
-  const td = getI18nData<SupportSection>(t, "support", "support_0.s");
-
   return (
     <div className="flex w-full flex-col items-center justify-center gap-3 md:items-start md:justify-start">
-      <h6 className="text-Aqua-300 text-sm font-bold uppercase">{td?.tag}</h6>
+      <h6 className="text-Aqua-300 text-sm font-bold uppercase">
+        customer support
+      </h6>
       <h2 className="text-center text-4xl font-bold lg:max-w-127 lg:text-start lg:text-5xl">
-        {td?.t}
+        Have any question? drop a message
       </h2>
       <div className="mt-5 grid w-full gap-5 md:grid-cols-2">
         <div className="col-start w-full gap-2 rounded-xl border border-[#E7E8EA] p-4">
@@ -33,13 +28,13 @@ export default function LeftCard() {
           </div>
           <div className="col-start mt-5 gap-1">
             <h5 className="text-Grey-900 text-base font-bold">
-              {td?.cards[0].t}{" "}
+              24/7 Live Chat{" "}
               <span className="bg-Primary-300/10 text-Primary-900 rounded-full px-2 py-1 text-sm">
-                {td?.cards[0].badge}
+                ONLINE
               </span>
             </h5>
             <p className="text-Grey-700 text-sm font-normal">
-              {td?.cards[0].d}
+              Contact with customer services.
             </p>
           </div>
           <TawkToWidget />
@@ -61,17 +56,17 @@ export default function LeftCard() {
           </div>
           <div className="col-start mt-5 gap-1">
             <h5 className="text-Grey-900 text-base font-bold">
-              {td?.cards[1].t}
+              Schedule a Call
             </h5>
             <p className="text-Grey-700 text-sm font-normal">
-              {td?.cards[1].d}
+              Available always (office hours only).
             </p>
           </div>
           <BaseButton
             href="https://calendly.com/gettranzport/30min"
             className="bg-Secondary-900! mt-1 w-full font-semibold! text-white!"
           >
-            {td?.cards[1].label}
+            Schedule
           </BaseButton>
         </div>
       </div>

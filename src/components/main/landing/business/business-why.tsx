@@ -1,13 +1,6 @@
-"use client";
-import { getI18nData } from "@/helpers/i18n-helper";
-import { BusinessSchema } from "@/types/translation";
 import Image from "next/image";
-import { useTranslation } from "react-i18next";
 
 export default function BusinessWhy() {
-  const { t } = useTranslation();
-  const td = getI18nData<BusinessSchema>(t, "business", "b_0.s");
-
   return (
     <section>
       <div className="container py-12 md:py-20">
@@ -29,37 +22,49 @@ export default function BusinessWhy() {
                   strokeLinejoin="round"
                 />
               </svg>
-              {td?.w_t0}
+              Why GetTranzport
             </h4>
             <h2 className="max-w-101.25 text-center text-3xl font-bold md:text-4xl lg:text-5xl">
-              {td?.w_t1}
+              Why Partner with Us
             </h2>
           </div>
         </div>
         <div className="grid w-full gap-6 lg:grid-cols-3">
           <div className="col-start gap-6">
-            {td &&
-              td.f.slice(0, 2).map((feature, idx) => (
-                <div
-                  key={idx}
-                  className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6"
-                >
-                  <Image
-                    src={`/svgs/business-${idx + 1}.svg`}
-                    alt="icon"
-                    width={80}
-                    height={80}
-                  />
-                  <div className="col-start gap-4">
-                    <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
-                      {feature.t}
-                    </h3>
-                    <p className="text-Grey-500 text-sm font-normal md:text-base">
-                      {feature.d}
-                    </p>
-                  </div>
-                </div>
-              ))}
+            <div className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6">
+              <Image
+                src="/svgs/business-1.svg"
+                alt="icon"
+                width={80}
+                height={80}
+              />
+              <div className="col-start gap-4">
+                <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
+                  Customised Travel & Billing
+                </h3>
+                <p className="text-Grey-500 text-sm font-normal md:text-base">
+                  Get rates and invoicing designed for your organization’s needs
+                  — clear billing, flexible payment terms.
+                </p>
+              </div>
+            </div>
+            <div className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6">
+              <Image
+                src="/svgs/business-2.svg"
+                alt="icon"
+                width={80}
+                height={80}
+              />
+              <div className="col-start gap-4">
+                <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
+                  Scale with Ease
+                </h3>
+                <p className="text-Grey-500 text-sm font-normal md:text-base">
+                  Whether it’s single-day events or ongoing transport for staff
+                  & clients, we have the capacity and network globally.
+                </p>
+              </div>
+            </div>
           </div>
           <div className="w-full">
             <Image
@@ -71,28 +76,41 @@ export default function BusinessWhy() {
             />
           </div>
           <div className="col-start gap-6">
-            {td &&
-              td.f.slice(0, 2).map((feature, idx) => (
-                <div
-                  key={idx}
-                  className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6"
-                >
-                  <Image
-                    src={`/svgs/business-${idx + 3}.svg`}
-                    alt="icon"
-                    width={80}
-                    height={80}
-                  />
-                  <div className="col-start gap-4">
-                    <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
-                      {feature.t}
-                    </h3>
-                    <p className="text-Grey-500 text-sm font-normal md:text-base">
-                      {feature.d}
-                    </p>
-                  </div>
-                </div>
-              ))}
+            <div className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6">
+              <Image
+                src="/svgs/business-3.svg"
+                alt="icon"
+                width={80}
+                height={80}
+              />
+              <div className="col-start gap-4">
+                <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
+                  Reliable & Premium Service
+                </h3>
+                <p className="text-Grey-500 text-sm font-normal md:text-base">
+                  Maintain high standards: verified vehicles, professional
+                  drivers, and service consistent with your brand’s reputation.
+                </p>
+              </div>
+            </div>
+            <div className="border-Grey-100 col-start w-full gap-6 rounded-lg border p-4 md:p-6">
+              <Image
+                src="/svgs/business-4.svg"
+                alt="icon"
+                width={80}
+                height={80}
+              />
+              <div className="col-start gap-4">
+                <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
+                  Dedicated Support & Technology
+                </h3>
+                <p className="text-Grey-500 text-sm font-normal md:text-base">
+                  From account management to real-time ride tracking and
+                  reporting tools — manage your transfers efficiently and
+                  transparently.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </div>

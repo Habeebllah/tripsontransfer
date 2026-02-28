@@ -1,14 +1,9 @@
 "use client";
 import { useAuthentication } from "@/context/authenticaion-context";
 import BaseButton from "@/components/ui/buttons/base-button";
-import { useTranslation } from "react-i18next";
-import { getI18nData } from "@/helpers/i18n-helper";
-import { CountryOfOperationSchema } from "@/types/translation";
 
 export default function DestinationsHero() {
   const { openAuthModal, isAuthenticated } = useAuthentication();
-  const { t } = useTranslation();
-  const td = getI18nData<CountryOfOperationSchema>(t, "operation", "des_01.s");
 
   return (
     <section className="bg-Primary-25 bg-[url('/images/agent.png')] bg-cover bg-no-repeat text-white">
@@ -16,15 +11,17 @@ export default function DestinationsHero() {
         <div className="flex size-full flex-col items-center justify-center gap-6 lg:flex-row lg:items-start lg:justify-between lg:gap-0">
           <div className="col-start w-full max-w-172.5 gap-5">
             <h1 className="text-4xl font-semibold md:text-5xl lg:text-6xl xl:text-7xl">
-              {td?.ht_1} <br className="hidden lg:block" /> {td?.ht_2}{" "}
-              <br className="hidden lg:block" /> {td?.ht_3}
+              Explore <br className="hidden lg:block" /> Where We{" "}
+              <br className="hidden lg:block" /> Serve You Best
             </h1>
             <p className="text-lg font-normal md:text-xl">
-              {td?.p_0} <br className="hidden lg:block" /> {td?.p_1}
+              Check popular routes, fares & travel times — discover your{" "}
+              <br className="hidden lg:block" /> next seamless transfer
+              experience.
             </p>
 
             <div className="flex flex-col items-center justify-center">
-              <h3 className="text-sm font-semibold md:text-lg">{td?.ga_1}</h3>
+              <h3 className="text-sm font-semibold md:text-lg">Get The App</h3>
               <div className="flex-start gap-3">
                 <BaseButton href="#" className="bg-transparent! px-0!">
                   <svg
@@ -215,7 +212,7 @@ export default function DestinationsHero() {
                   <div className="flex-between w-full gap-x-6 py-6">
                     <div className="bg-Grey-300 h-px w-2/4 md:w-34.75" />
                     <span className="text-Grey-25 text-sm font-medium uppercase">
-                      {td?.oa_1}
+                      or
                     </span>
                     <div className="bg-Grey-300 h-px w-2/4 md:w-34.75" />
                   </div>
@@ -223,7 +220,7 @@ export default function DestinationsHero() {
                     onClick={openAuthModal}
                     className="text-Grey-900! bg-white! font-semibold!"
                   >
-                    {td?.su_2}
+                    Sign up
                   </BaseButton>
                 </>
               )}

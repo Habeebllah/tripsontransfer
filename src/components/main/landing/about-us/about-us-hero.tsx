@@ -1,26 +1,31 @@
 "use client";
-import { getI18nData } from "@/helpers/i18n-helper";
-import { AboutUsSchema } from "@/types/translation";
+
 import Image from "next/image";
-import { useTranslation } from "react-i18next";
 
 export default function AboutUsHero() {
-  const { t } = useTranslation();
-  const td = getI18nData<AboutUsSchema>(t, "about", "ab_01.s");
-
   return (
     <section className="bg-Secondary-900 text-white">
       <div className="container py-12 md:py-14">
         <div className="grid grid-cols-1 items-start justify-start gap-6 md:grid-cols-2 md:justify-between md:gap-12">
           <div className="col-start gap-6">
             <h1 className="text-4xl font-semibold capitalize md:text-5xl lg:text-6xl xl:text-7xl">
-              {td?.h1}
+              About us
             </h1>
             <p className="text-lg font-normal md:text-xl">
-              {td?.p_0}
+              GetTranzport.com is a world-wide long-distance ride-hiring and
+              intercity mobility platform created to transform the global
+              transportation landscape. Registered on August 20, 2024,
+              GetTranzport.com was founded by Mr. Adewale Raheem with a clear
+              mission to end the era of transportation companies dictating
+              unfair fare prices to passengers.
               <br />
               <br />
-              {td?.p_1}
+              The platform introduces a revolutionary model where professional
+              drivers set their own fare prices, and passengers instantly
+              receive multiple quotes to choose from. This transparent pricing
+              method is known as a private-sector-driven marketplace, where
+              GetTranzport.com acts purely as an intermediary, ensuring fairness
+              and balance without interfering in fare decisions.
             </p>
           </div>
           <div className="w-full">
@@ -29,6 +34,7 @@ export default function AboutUsHero() {
               alt="about image"
               width={600}
               height={400}
+              priority
             />
           </div>
         </div>

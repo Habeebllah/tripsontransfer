@@ -1,9 +1,5 @@
 "use client";
-
 import BaseButton from "@/components/ui/buttons/base-button";
-import { getI18nData } from "@/helpers/i18n-helper";
-import { CookiesInfoSchema } from "@/types/translation";
-import { useTranslation } from "react-i18next";
 
 declare global {
   interface Window {
@@ -16,9 +12,6 @@ declare global {
 }
 
 export default function TawkToWidget() {
-  const { t } = useTranslation();
-  const data = getI18nData<CookiesInfoSchema>(t, "others", "ci_01.s");
-
   const handleOpenChat = () => {
     // If Tawk.to is already loaded, just maximize the window
     if (window.Tawk_API && window.Tawk_API.maximize) {
@@ -50,7 +43,7 @@ export default function TawkToWidget() {
       className="bg-Secondary-900! mt-1 w-full font-semibold! text-white!"
       onClick={handleOpenChat}
     >
-      {data?.ct_1}
+      Contact
     </BaseButton>
   );
 }

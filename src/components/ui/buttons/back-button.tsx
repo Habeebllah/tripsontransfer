@@ -1,10 +1,7 @@
 "use client";
 
-import { getI18nData } from "@/helpers/i18n-helper";
 import { cn } from "@/lib/utils";
-import { RelatedUI } from "@/types/translation";
 import { useRouter } from "next/navigation";
-import { useTranslation } from "react-i18next";
 
 type BackButtonProps = {
   className?: string;
@@ -16,8 +13,6 @@ export default function BackButton({
   showTitle = false,
 }: BackButtonProps) {
   const { back } = useRouter();
-  const { t } = useTranslation();
-  const td = getI18nData<RelatedUI>(t, "related_content", "ui");
 
   return (
     <div className="flex-start w-full gap-2">
@@ -46,7 +41,7 @@ export default function BackButton({
         </svg>
       </button>
       {showTitle && (
-        <span className="text-sm font-medium md:text-base">{td?.s3.v1}</span>
+        <span className="text-sm font-medium md:text-base">Go back</span>
       )}
     </div>
   );

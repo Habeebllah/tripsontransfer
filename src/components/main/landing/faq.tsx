@@ -1,29 +1,30 @@
 "use client";
 
-import { getI18nData } from "@/helpers/i18n-helper";
 import { cn } from "@/lib/utils";
-import { FaqSectionSchema } from "@/types/translation";
 import { Minus, Plus } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
-import { useTranslation } from "react-i18next";
 
-export const faqQuestions = (t: FaqSectionSchema) => [
+const FAQ_DATA = [
   {
-    title: t.q_01,
-    content: t.a_01,
+    title: "How do I book a transfer?",
+    content:
+      "Simply enter your pickup and drop-off details, select your vehicle type, review the fare, and confirm your booking in minutes.",
   },
   {
-    title: t.q_02,
-    content: t.a_02,
+    title: "Are prices fixed or subject to change?",
+    content:
+      "All prices shown are upfront and fixed. There are no hidden charges — what you see is what you pay.",
   },
   {
-    title: t.q_03,
-    content: t.a_03,
+    title: "Can I modify or cancel my booking?",
+    content:
+      "Yes. You can easily modify or cancel a booking through your account dashboard. Cancellation policies may vary by trip type.",
   },
   {
-    title: t.q_04,
-    content: t.a_04,
+    title: "How are drivers selected?",
+    content:
+      "All drivers are verified professionals with valid licenses and well-maintained vehicles to ensure safety, reliability, and comfort.",
   },
 ];
 
@@ -32,33 +33,27 @@ type FaqSectionType = {
 };
 
 export default function Faq({ data }: FaqSectionType) {
-  const { t } = useTranslation();
-  const tdata = getI18nData<FaqSectionSchema>(t, "landing_page", "f_06.s");
-
-  const faqLinks = !data ? faqQuestions(tdata!) : data;
+  const faqLinks = data || FAQ_DATA;
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
   const toggleFaq = (id: number) => {
-    if (id === openFaq) {
-      setOpenFaq(null);
-    } else {
-      setOpenFaq(id);
-    }
+    setOpenFaq(openFaq === id ? null : id);
   };
 
   return (
     <section id="faq" className="text-Gray-900 w-full bg-white">
       <div className="container py-16">
         <div className="grid w-full gap-6 lg:grid-cols-[403px_1fr]">
+          {/* Sidebar Info */}
           <div className="flex w-full flex-col items-center justify-center gap-6 lg:items-start lg:justify-start">
             <h6 className="text-Aqua-300 text-center text-sm font-bold uppercase lg:text-start">
-              {tdata?.h06}
+              common questions
             </h6>
             <h2 className="text-center text-4xl font-bold lg:text-start lg:text-5xl">
-              {tdata?.h01}
+              Frequently asked questions
             </h2>
-            <Link href="/support" className="flex-start gap-2">
-              <div className="border-Aqua-25 bg-Aqua-0 flex-center size-12 rounded-full border">
+            <Link href="/support" className="flex items-start gap-2">
+              <div className="border-Aqua-25 bg-Aqua-0 flex size-12 items-center justify-center rounded-full border">
                 <svg
                   width="20"
                   height="21"
@@ -72,20 +67,22 @@ export default function Faq({ data }: FaqSectionType) {
                   />
                 </svg>
               </div>
-              <div className="col-start gap-1">
+              <div className="flex flex-col items-start gap-1">
                 <h5 className="text-Grey-900 text-base font-bold">
-                  {tdata?.hp1}{" "}
+                  Help desk{" "}
                   <span className="bg-Aqua-0 text-Aqua-300 rounded-full px-2 py-1 text-sm">
-                    {tdata?.lv1}
+                    LIVE CHAT
                   </span>
                 </h5>
                 <p className="text-Grey-700 text-sm font-normal">
-                  {tdata?.lv_d1}
+                  Contact with customer services.
                 </p>
               </div>
             </Link>
           </div>
-          <div className="col-start ml-auto w-full gap-y-3 lg:max-w-[90%]">
+
+          {/* Accordion List */}
+          <div className="ml-auto flex w-full flex-col items-start gap-y-3 lg:max-w-[90%]">
             {faqLinks.map((question, idx) => (
               <button
                 key={idx}
@@ -98,17 +95,23 @@ export default function Faq({ data }: FaqSectionType) {
                   </h4>
                   <span
                     className={cn(
-                      openFaq === idx &&
-                        "flex-center size-9 rounded-lg bg-[#F3F3F5]",
+                      "flex size-9 items-center justify-center rounded-lg transition-colors",
+                      openFaq === idx ? "bg-[#F3F3F5]" : "bg-transparent",
                     )}
                   >
-                    {openFaq === idx ? <Minus /> : <Plus />}
+                    {openFaq === idx ? (
+                      <Minus className="size-5" />
+                    ) : (
+                      <Plus className="size-5" />
+                    )}
                   </span>
                 </div>
                 <p
                   className={cn(
                     "w-full overflow-hidden text-sm font-normal transition-all duration-300 md:text-base",
-                    openFaq === idx ? "max-h-250 py-2" : "max-h-0",
+                    openFaq === idx
+                      ? "max-h-96 py-2 opacity-100"
+                      : "max-h-0 opacity-0",
                   )}
                 >
                   {question.content}

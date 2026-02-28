@@ -1,14 +1,8 @@
 "use client";
 
-import { getI18nData } from "@/helpers/i18n-helper";
-import { WhySchema } from "@/types/translation";
 import Image from "next/image";
-import { useTranslation } from "react-i18next";
 
 export default function Why() {
-  const { t } = useTranslation();
-  const data = getI18nData<WhySchema>(t, "landing_page", "w_1.s");
-
   return (
     <section>
       <div className="container py-12 md:py-20">
@@ -30,13 +24,18 @@ export default function Why() {
                   strokeLinejoin="round"
                 />
               </svg>
-              {data!.h06}
+              Why GetTranzport
             </h4>
             <h2 className="max-w-101.25 text-center text-3xl font-bold md:text-4xl lg:text-5xl">
-              {data!.h01}
+              Travel Made Simple & Reliable
             </h2>
             <p className="text-Grey-500 max-w-240 text-center text-sm font-normal md:text-base">
-              {data!.p01}
+              At GetTranzport.com, our mission is to redefine long-distance
+              travel by making every journey easier, safer, and more transparent
+              for both passengers and drivers. We operate in all cities and all
+              countries of the world — speaking every language and transacting
+              in every currency — to give you a reliable ride-hiring experience
+              anywhere you go.
             </p>
           </div>
         </div>
@@ -46,10 +45,11 @@ export default function Why() {
               <Image src="/svgs/why1.svg" alt="icon" width={80} height={80} />
               <div className="col-start gap-4">
                 <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
-                  {data?.ct_1}
+                  Reliable Every Time
                 </h3>
                 <p className="text-Grey-500 text-sm font-normal md:text-base">
-                  {data?.cd_1}
+                  We ensure timely pickups and smooth rides, so you never worry
+                  about delays or missed appointments.
                 </p>
               </div>
             </div>
@@ -57,10 +57,11 @@ export default function Why() {
               <Image src="/svgs/why2.svg" alt="icon" width={80} height={80} />
               <div className="col-start gap-4">
                 <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
-                  {data?.ct_2}
+                  Transparent Pricing
                 </h3>
                 <p className="text-Grey-500 text-sm font-normal md:text-base">
-                  {data?.cd_2}
+                  No hidden costs or surprise fees — get clear, upfront fares
+                  you can trust before you book.
                 </p>
               </div>
             </div>
@@ -69,7 +70,7 @@ export default function Why() {
             <Image
               src="/images/why.png"
               alt="why image"
-              className="rounded-lg"
+              className="h-full rounded-lg object-cover"
               width={600}
               height={400}
             />
@@ -79,10 +80,11 @@ export default function Why() {
               <Image src="/svgs/why3.svg" alt="icon" width={80} height={80} />
               <div className="col-start gap-4">
                 <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
-                  {data?.ct_3}
+                  Comfort & Choice
                 </h3>
                 <p className="text-Grey-500 text-sm font-normal md:text-base">
-                  {data?.cd_3}
+                  From economy cars to luxury vans, choose the ride that fits
+                  your style, group size, or occasion.
                 </p>
               </div>
             </div>
@@ -90,10 +92,12 @@ export default function Why() {
               <Image src="/svgs/why4.svg" alt="icon" width={80} height={80} />
               <div className="col-start gap-4">
                 <h3 className="text-Grey-900 text-lg font-semibold md:text-xl">
-                  {data?.ct_4}
+                  Safety First Always
                 </h3>
                 <p className="text-Grey-500 text-sm font-normal md:text-base">
-                  {data?.cd_4}
+                  All drivers are verified professionals, vehicles
+                  well-maintained, and your journey secured with strict safety
+                  standards.
                 </p>
               </div>
             </div>
