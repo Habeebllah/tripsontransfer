@@ -76,11 +76,11 @@ export default function SignUpPhone({
         </DialogClose>
         , as well as the{" "}
         <DialogClose asChild>
-          <Link
-            href={"/service-agreement"}
+           <Link
+            href={"/terms-&-conditions"}
             className="text-Aqua-300 font-semibold"
           >
-            Service Agreement
+            Terms & Conditions
           </Link>
         </DialogClose>
       </p>
