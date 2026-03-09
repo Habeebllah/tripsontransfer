@@ -56,10 +56,10 @@ export default function SignUpEmail({
         , as well as the{" "}
         <DialogClose asChild>
           <Link
-            href={"/service-agreement"}
+            href={"/terms-&-conditions"}
             className="text-Aqua-300 font-semibold"
           >
-            Service Agreement
+            Terms & Conditions
           </Link>
         </DialogClose>
       </p>
