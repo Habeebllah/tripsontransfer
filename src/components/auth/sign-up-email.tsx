@@ -44,7 +44,7 @@ export default function SignUpEmail({
         </SubmitButton>
       </form>
       <p className="mx-auto max-w-100 text-center text-sm font-normal md:text-base">
-        By registering, you agree to the{" "}
+        By registering, you agree to our{" "}
         <DialogClose asChild>
           <Link
             href={"/privacy-policy"}
@@ -53,7 +53,7 @@ export default function SignUpEmail({
             Privacy Policy
           </Link>
         </DialogClose>
-        , as well as the{" "}
+        , as well as our{" "}
         <DialogClose asChild>
           <Link
             href={"/terms-&-conditions"}

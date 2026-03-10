@@ -1,3 +1,4 @@
+"use client";
 import { JSX, type InputHTMLAttributes, useState, useEffect } from "react";
 import { cn } from "@/lib/utils";
 import { CalendarIcon, ChevronUp, ChevronDown } from "lucide-react";
@@ -42,6 +43,12 @@ export default function DateTimePickerField({
   showRenderLabel = false,
   renderLabel,
 }: DateTimePickerFieldProps) {
+  const [mounted, setMounted] = useState(false);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
   const [isCalendarOpen, setIsCalendarOpen] = useState(false);
   const [isTimePickerOpen, setIsTimePickerOpen] = useState(false);
 
@@ -122,6 +129,10 @@ export default function DateTimePickerField({
     onTimeChange(formattedTime);
     setIsTimePickerOpen(false);
   };
+
+  if (!mounted) {
+    return <div className="bg-Grey-10 h-12 w-full animate-pulse rounded-lg" />;
+  }
 
   return (
     <div className={cn("flex flex-col gap-y-1.5", className)}>
