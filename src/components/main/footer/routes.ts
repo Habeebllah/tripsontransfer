@@ -99,7 +99,7 @@ export const footerOptionLinks = [
       },
       {
         text: "Terms & Conditions",
-        href: "/terms-of-service",
+        href: "/terms-&-conditions",
       },
       {
         text: "Ride Cancellation & No-Show Policy with Guidelines",
