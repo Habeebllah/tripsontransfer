@@ -88,41 +88,43 @@ export default function AutocompleteInputField<
     }
 
     if (!geocodingLib) {
-      alert("Geocoding service is not available.");
+      showToast("Geocoding service is not available.", "error");
       return;
     }
 
     navigator.geolocation.getCurrentPosition(
       (position) => {
-        const geocoder = new geocodingLib.Geocoder();
-        const latlng = {
-          lat: position.coords.latitude,
-          lng: position.coords.longitude,
-        };
-        geocoder.geocode({ location: latlng }, (results, status) => {
-          if (status === "OK") {
-            if (results?.[0]) {
-              setValue(
-                name,
-                results[0].formatted_address as PathValue<
-                  TFieldValues,
-                  Path<TFieldValues>
-                >,
-              );
-              setShowSuggestionsList(false);
-              setIsAddressConfirmed(true);
+        try {
+          const geocoder = new geocodingLib.Geocoder();
+          const latlng = {
+            lat: position.coords.latitude,
+            lng: position.coords.longitude,
+          };
+          geocoder.geocode({ location: latlng }, (results, status) => {
+            if (status === "OK" && results?.[0]) {
+              if (results?.[0]) {
+                setValue(
+                  name,
+                  results[0].formatted_address as PathValue<
+                    TFieldValues,
+                    Path<TFieldValues>
+                  >,
+                );
+                setShowSuggestionsList(false);
+                setIsAddressConfirmed(true);
+              } else {
+                alert("No results found for your location.");
+              }
             } else {
-              alert("No results found for your location.");
+              showToast(`Location search failed: ${status}`, "error");
             }
-          } else {
-            alert(`Geocoder failed due to: ${status}`);
-          }
-        });
+          });
+        } catch {
+          showToast("Service error. Check Google Console Billing.", "error");
+        }
       },
       () => {
-        alert(
-          "Unable to retrieve your location. Please enable location services.",
-        );
+        showToast("Service error. Check Google Console Billing.", "error");
       },
     );
   };
