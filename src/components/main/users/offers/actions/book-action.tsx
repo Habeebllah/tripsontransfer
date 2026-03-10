@@ -158,7 +158,7 @@ export default function BookAction({
         </DrawerTrigger>
         <DrawerContent
           aria-describedby={undefined}
-          className="max-h-screen min-w-[300px] overflow-x-hidden overflow-y-auto p-0 md:min-w-[668px]"
+          className="max-h-screen min-w-75 overflow-x-hidden overflow-y-auto p-0 md:min-w-167"
         >
           <DrawerHeader className="border-Grey-50 w-full border-b p-2">
             <DrawerTitle className="text-Grey-900 flex items-center justify-between text-start text-xl font-semibold md:text-2xl">
@@ -173,7 +173,7 @@ export default function BookAction({
               <DynamicSwiper
                 data={vehiclePictures}
                 renderSlide={(image: VehiclePictureResponse) => (
-                  <div className="relative mx-auto h-[273px] w-full md:w-[522px]">
+                  <div className="relative mx-auto h-68.25 w-full md:w-130.5">
                     <Image src={image.url} alt="Car image" fill />
                   </div>
                 )}
@@ -310,7 +310,7 @@ export default function BookAction({
         </DrawerContent>
       </Drawer>
       <Dialog open={showPaymentDialog} onOpenChange={setShowPaymentDialog}>
-        <DialogContent className="sm:max-w-[425px]">
+        <DialogContent className="sm:max-w-106.25">
           <DialogHeader>
             <DialogTitle>Select Payment Method</DialogTitle>
           </DialogHeader>

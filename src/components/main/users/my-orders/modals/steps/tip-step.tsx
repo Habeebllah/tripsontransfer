@@ -121,7 +121,7 @@ export default function TipStep({ data }: StepProps) {
           <DialogTrigger asChild>
             <BaseButton
               disabled={!tipAmount}
-              className="!bg-Secondary-900! min-h-10! max-w-[366px]! py-3! text-white!"
+              className="!bg-Secondary-900! min-h-10! max-w-91.5! py-3! text-white!"
             >
               Proceed
             </BaseButton>

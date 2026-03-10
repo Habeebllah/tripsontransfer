@@ -10,7 +10,7 @@ export const settingsTabs = [
   {
     icon: UsersIcon,
     query: "carrier-profile",
-    text: "Carrier / Legal Entity profile",
+    text: "Carrier / Legal Entity Profile",
   },
   {
     icon: UsersIcon,
