@@ -13,7 +13,7 @@ export default function AuthStatus() {
         onClick={openAuthModal}
         className="truncate text-xs font-semibold md:text-base"
       >
-        Register
+        Login/Register
       </button>
     );
   }
