@@ -73,7 +73,7 @@ export default function Page(props: {
           </div>
         )}
         {currentTab ? (
-          renderTabContent()
+          <div className="pb-14">{renderTabContent()}</div>
         ) : (
           <div className="h-full lg:flex lg:items-center lg:justify-center">
             <EmptyUI
