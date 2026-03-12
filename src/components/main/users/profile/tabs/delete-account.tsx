@@ -3,7 +3,7 @@ import BaseButton from "@/components/ui/buttons/base-button";
 export default function DeleteAccount() {
   return (
     <div className="border-Grey-100 flex w-full flex-col items-start justify-start gap-4 rounded-xl border bg-white p-4">
-      <div className="col-start max-w-[368px] gap-2">
+      <div className="col-start max-w-92 gap-2">
         <h2 className="text-Grey-900 text-xl font-medium md:text-2xl">
           Delete my account
         </h2>
@@ -13,7 +13,7 @@ export default function DeleteAccount() {
         </p>
       </div>
       <BaseButton
-        href="/support"
+        href="/delete-account"
         className="flex-center bg-Red-100! gap-2 px-6 py-3! md:w-fit!"
       >
         Delete My Account
