@@ -10,7 +10,7 @@ import {
   DialogTrigger,
 } from "@/components/ui/dialog";
 import CustomizeSwitch from "@/components/ui/form/customize-switch";
-import { ChevronDown, Loader2 } from "lucide-react";
+import { ChevronRight, Loader2 } from "lucide-react";
 import { useEffect, useState } from "react";
 
 type NotificationState = {
@@ -92,8 +92,8 @@ export default function RideActions() {
 
   return (
     <Dialog>
-      <DialogTrigger className="border-Grey-50 bg-Grey-10 text-Grey-800 flex w-full flex-wrap items-start justify-between  rounded-xl border px-3 py-3 text-start! text-xs font-medium sm:px-5 sm:text-sm">
-        <div className="col-start gap-2">
+      <DialogTrigger className="border-Grey-50 bg-Grey-10 text-Grey-800 flex w-full flex-wrap items-start justify-between rounded-xl border px-3 py-3 text-start! text-xs font-medium sm:px-5 sm:text-sm relative">
+        <div className="col-start gap-2 ">
           <h6 className="text-Grey-600 text-sm font-medium">
             Receive notifications about new rides requests
           </h6>
@@ -102,7 +102,9 @@ export default function RideActions() {
             Delivery
           </h2>
         </div>
-        <ChevronDown className="size-5" />
+        <div className="flex-center size-10 lg:size-8 rounded-full bg-[#bf2424] lg:absolute lg:top-2 lg:right-2">
+          <ChevronRight className="size-8 lg:size-6 text-white" />
+        </div>
       </DialogTrigger>
       <DialogContent
         aria-describedby={undefined}
