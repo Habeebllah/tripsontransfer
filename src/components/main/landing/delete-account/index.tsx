@@ -91,7 +91,7 @@ export default function DeleteAccountSection() {
                 <p>
                   <strong>Warning:</strong> This action cannot be undone. All
                   your data associated with GetTranzport will be permanently
-                  removed.
+                  removed within 48 hours.
                 </p>
               </div>
 
