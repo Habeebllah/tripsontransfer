@@ -102,8 +102,8 @@ export default function RideActions() {
             Delivery
           </h2>
         </div>
-        <div className="flex-center size-10 lg:size-8 rounded-full bg-[#bf2424] lg:absolute lg:top-2 lg:right-2">
-          <ChevronRight className="size-8 lg:size-6 text-white" />
+        <div className="flex-center mt-2 lg:mt-0 size-8 rounded-full bg-[#bf2424] lg:absolute lg:top-2 lg:right-2">
+          <ChevronRight className="size-6 text-white" />
         </div>
       </DialogTrigger>
       <DialogContent
