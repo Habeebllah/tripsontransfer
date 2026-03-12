@@ -6,3 +6,10 @@ export const contactUsApi = async (body: ContactUsPayload) => {
     body,
   );
 };
+
+export const deleteAccountApi = async (body: DeleteAccountPayload) => {
+  return Api.post<DeleteAccountPayload, ApiResponse>(
+    "/app/account-delete-request/",
+    body,
+  );
+};

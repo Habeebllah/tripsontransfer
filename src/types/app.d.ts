@@ -4,6 +4,12 @@ type ContactUsPayload = {
   message: string;
 };
 
+type DeleteAccountPayload = {
+  fullName: string;
+  email: string;
+  reason: string;
+};
+
 type CurrencyCode =
   | "AED"
   | "AFN"

@@ -3,7 +3,7 @@
 import SubmitButton from "@/components/ui/buttons/submit-button";
 import InputField from "@/components/ui/form/input-field";
 import TextAreaField from "@/components/ui/form/textarea-field";
-import { ShieldCheck, Mail, UserRound, TriangleAlert } from "lucide-react";
+import { ShieldCheck, Mail, TriangleAlert } from "lucide-react";
 import useDeleteAccount from "./hooks/use-delete-account";
 
 export default function DeleteAccountSection() {
@@ -67,22 +67,6 @@ export default function DeleteAccountSection() {
                     </span>
                   }
                   showRenderLabel
-                />
-                <InputField
-                  icon={""}
-                  showIcon={false}
-                  label="Username"
-                  placeholder="e.g. transit_user01"
-                  type="text"
-                  {...register("username")}
-                  errorMessage={errors.username}
-                  renderLabel={
-                    <span className="text-Grey-400 flex items-center gap-1 text-xs font-normal">
-                      <UserRound size={14} /> Required for verification
-                    </span>
-                  }
-                  showRenderLabel
-                  className="md:col-span-2"
                 />
               </div>
 

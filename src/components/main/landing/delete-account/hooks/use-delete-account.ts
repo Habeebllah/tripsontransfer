@@ -1,4 +1,5 @@
 import { showToast } from "@/lib/toast";
+import { deleteAccountAction } from "@/lib/actions/app.action";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import {
@@ -14,15 +15,19 @@ export default function useDeleteAccount() {
         reason: "",
         fullName: "",
         email: "",
-        username: "",
       },
     });
 
   const onSubmit = async (values: DeleteAccountSchemaType) => {
     try {
-      // TODO: wire to backend endpoint when available
-      console.log("Delete account request:", values);
-      showToast("Your request has been received.");
+      const response = await deleteAccountAction(values);
+
+      if (response.error) {
+        showToast(response.message, "error");
+        return;
+      }
+
+      showToast(response.message);
       reset();
     } catch (error: unknown) {
       let errorMessage = "Something went wrong";
