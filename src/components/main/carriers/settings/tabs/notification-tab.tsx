@@ -3,9 +3,11 @@
 import CustomizeSwitch from "@/components/ui/form/customize-switch";
 import { useEffect, useState } from "react";
 import RideActions from "../actions/ride-actions";
+import { showErrorToast } from "@/lib/toast";
 
 export default function NotificationTab() {
   const [isLoaded, setIsLoaded] = useState(false);
+  console.log("🚀 ~ NotificationTab ~ isLoaded:", isLoaded)
   const [notification, setNotification] = useState({
     newRideRequest: true,
     newRideViaEmail: true,
@@ -23,54 +25,52 @@ export default function NotificationTab() {
     setIsLoaded(true);
   }, []);
 
-  useEffect(() => {
-    if (!isLoaded) return;
+  const handleToggle = async (type: keyof typeof notification) => {
+    if (!("Notification" in window)) {
+      showErrorToast("This browser does not support desktop notifications.");
+      return;
+    }
 
-    const requestNotificationPermission = async () => {
-      if ("Notification" in window) {
+    // iOS/Safari fix: Only ask if permission is currently 'default'
+    if (Notification.permission === "default") {
+      try {
         const permission = await Notification.requestPermission();
-        const allowNotifications = permission === "granted";
-
-        if (allowNotifications) {
-          setNotification((prev) => {
-            const updatedState = {
-              ...prev,
-              allowNotifications,
-              newRideRequest: allowNotifications,
-              newRideViaEmail: allowNotifications,
-              newRideViaSms: allowNotifications,
-              nearbyRequest: allowNotifications,
-              rideStart: allowNotifications,
-            };
-            localStorage.setItem("notifications", JSON.stringify(updatedState));
-            return updatedState;
-          });
+        if (permission !== "granted") {
+          showErrorToast(
+            "Permission denied. Please enable notifications in your browser settings.",
+          );
+          return;
         }
-      } else {
-        console.warn("Browser does not support notifications.");
+      } catch {
+        showErrorToast(
+          "Notifications must be enabled from your Home Screen on iOS.",
+        );
+        return;
       }
-    };
-
-    if (!notification.allowNotifications) {
-      requestNotificationPermission();
     }
-  }, [notification.allowNotifications, isLoaded]);
 
-  const handleToggle = (type: keyof typeof notification) => {
-    if (notification.allowNotifications) {
-      setNotification((prev) => {
-        const updatedState = {
-          ...prev,
-          [type]: !prev[type],
-        };
-        localStorage.setItem("notifications", JSON.stringify(updatedState));
-        return updatedState;
-      });
+    // If permission is already denied in settings
+    if (Notification.permission === "denied") {
+      showErrorToast(
+        "Notifications are blocked. Please reset permissions in your browser settings.",
+      );
+      return;
     }
+
+    // Update state and localStorage
+    setNotification((prev) => {
+      const updatedState = {
+        ...prev,
+        [type]: !prev[type],
+        allowNotifications: true,
+      };
+      localStorage.setItem("notifications", JSON.stringify(updatedState));
+      return updatedState;
+    });
   };
 
   return (
-    <div className="col-center gap-5">
+    <div className="col-center gap-5 pb-20">
       <h2 className="text-xl font-semibold text-black">Notification</h2>
       <div className="flex w-full flex-col gap-4">
         <RideActions />
