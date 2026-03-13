@@ -3,7 +3,7 @@ import { MetadataRoute } from "next";
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "GetTranzport",
-    short_name: "Tranzport",
+    short_name: "GetTranzport",
     description: "Travel Made Simple & Reliable",
     start_url: "/",
     display: "standalone",
