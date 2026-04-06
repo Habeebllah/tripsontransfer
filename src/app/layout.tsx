@@ -10,6 +10,7 @@ import { GoogleOAuthProvider } from "@react-oauth/google";
 import { AuthProvider } from "@/context/authenticaion-context";
 import { getUserApi } from "@/services/apis/auth.api";
 import SiteUnderConstructionInfo from "@/components/ui/widgets/site-under-construction-info";
+import { TawkToScript } from "@/components/tawk-to-script";
 import { inter } from "../../public/fonts";
 
 export const metadata: Metadata = {
@@ -61,6 +62,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             gtag('config', 'AW-17776055891');
           `}
         </Script>
+        <TawkToScript />
         <GoogleOAuthProvider
           clientId={process.env.NEXT_PUBLIC_GOOGLE_CLIENT_ID as string}
         >
