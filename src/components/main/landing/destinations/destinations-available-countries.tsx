@@ -1,6 +1,6 @@
 import countries from "@/utils/country.json";
 import languageToCountryCodeMap from "@/utils/language-country-map";
-import Image from "next/image";
+import { CountryFlagImage } from "./country-flag-image";
 
 export default function DestinationsAvailableCountries() {
   return (
@@ -37,17 +37,12 @@ export default function DestinationsAvailableCountries() {
                 value={countryCode}
                 className="text-Grey-800 flex-start gap-2 text-sm font-normal md:text-base"
               >
-                <Image
+                <CountryFlagImage
                   src={`https://purecatamphetamine.github.io/country-flag-icons/3x2/${
                     languageToCountryCodeMap[countryCode] ||
                     countryCode.toUpperCase()
                   }.svg`}
                   alt={`${countryCode} flag`}
-                  width={24}
-                  height={24}
-                  onError={(e) => {
-                    e.currentTarget.style.display = "none";
-                  }}
                 />{" "}
                 {name}
               </li>
